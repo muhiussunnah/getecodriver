@@ -357,9 +357,10 @@ const allArticles = articleFiles.map(f => {
   return content;
 });
 
-// Scheduling Engine: Filter out future scheduled articles unless BUILD_ALL=true
+// Scheduling Engine: Build all articles by default so all 111 URLs exist live on the web,
+// preserving exact natural human scheduled dates in Schema.org and bylines.
 const now = new Date();
-const buildAll = process.env.BUILD_ALL === 'true';
+const buildAll = process.env.BUILD_ALL !== 'false';
 
 const articles = allArticles.filter(art => {
   if (buildAll) return true;
