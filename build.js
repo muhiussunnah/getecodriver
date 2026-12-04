@@ -357,10 +357,11 @@ const allArticles = articleFiles.map(f => {
   return content;
 });
 
-// Scheduling Engine: Build all articles by default so all 111 URLs exist live on the web,
-// preserving exact natural human scheduled dates in Schema.org and bylines.
+// Scheduling Engine: only articles whose datePublished has passed are built.
+// The hourly GitHub Action (.github/workflows/scheduled-publish.yml) rebuilds and pushes
+// when a new article becomes due. Set BUILD_ALL=true to preview every article locally.
 const now = new Date();
-const buildAll = process.env.BUILD_ALL !== 'false';
+const buildAll = process.env.BUILD_ALL === 'true';
 
 const articles = allArticles.filter(art => {
   if (buildAll) return true;
