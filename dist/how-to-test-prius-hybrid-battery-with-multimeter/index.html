@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<!-- Google tag (gtag.js) & GTM container -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4NEK6JKTV1"></script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K3S3Q7WM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-4NEK6JKTV1');
+</script>
+<meta charset="utf-8">
+<meta name="yandex-verification" content="1cd8264b2c81ffaf">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Test Prius Hybrid Battery With Multimeter: 7.2V NiMH Cell Voltage Delta & Load Test Guide | Get Eco Driver</title>
+<meta name="description" content="Master the complete multimeter diagnostic procedure for testing Prius hybrid battery modules. Learn voltage delta thresholds, 55W load testing, and DTC P0A80 fixes.">
+<link rel="canonical" href="https://getecodriver.com/how-to-test-prius-hybrid-battery-with-multimeter/">
+<link rel="icon" type="image/x-icon" href="/favicon.ico?v=3.0">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png?v=3.0">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png?v=3.0">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/images/android-chrome-192x192.png?v=3.0">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png?v=3.0">
+<meta property="og:locale" content="en-US">
+<meta property="og:site_name" content="Get Eco Driver">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Test Prius Hybrid Battery With Multimeter: 7.2V NiMH Cell Voltage Delta & Load Test Guide | Get Eco Driver">
+<meta property="og:description" content="Master the complete multimeter diagnostic procedure for testing Prius hybrid battery modules. Learn voltage delta thresholds, 55W load testing, and DTC P0A80 fixes.">
+<meta property="og:url" content="https://getecodriver.com/how-to-test-prius-hybrid-battery-with-multimeter/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1F4D3A">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Get Eco Driver","url":"https://getecodriver.com","description":"Master eco-friendly driving, EV charging optimization, hybrid powertrain management, and fuel-saving techniques with engineering-backed guides."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Test Prius Hybrid Battery With Multimeter: 7.2V NiMH Cell Voltage Delta & Load Test Guide","description":"Master the complete multimeter diagnostic procedure for testing Prius hybrid battery modules. Learn voltage delta thresholds, 55W load testing, and DTC P0A80 fixes.","mainEntityOfPage":"https://getecodriver.com/how-to-test-prius-hybrid-battery-with-multimeter/","datePublished":"2026-12-04T16:14:21+00:00","dateModified":"2026-12-04T16:14:21+00:00","author":{"@type":"Person","name":"EcoDriver Editorial Board"},"publisher":{"@type":"Organization","name":"Get Eco Driver","url":"https://getecodriver.com"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://getecodriver.com"},{"@type":"ListItem","position":2,"name":"Hybrid Powertrains","item":"https://getecodriver.com/hybrid-powertrains/"},{"@type":"ListItem","position":3,"name":"How to Test Prius Hybrid Battery With Multimeter: 7.2V NiMH Cell Voltage Delta & Load Test Guide","item":"https://getecodriver.com/how-to-test-prius-hybrid-battery-with-multimeter/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the normal resting voltage of a healthy Prius hybrid battery module?","acceptedAnswer":{"@type":"Answer","text":"A healthy Prius 7.2V NiMH module rests between 7.45V and 7.85V DC at room temperature (25°C / 77°F) when fully charged. Across a complete 28-module pack, resting voltages must balance within a 0.10V delta between the highest and lowest module."}},{"@type":"Question","name":"Can I test a Prius hybrid battery with a regular digital multimeter without removing it?","acceptedAnswer":{"@type":"Answer","text":"You can measure total pack voltage and individual 14-block voltages through the orange sensor plug while the pack remains in the vehicle, provided you wear 1000V Class 0 safety gloves and disengage the service plug. However, testing individual 7.2V modules and performing load testing requires unbolting the battery casing and removing all copper busbars."}},{"@type":"Question","name":"Why does my multimeter show 7.5V on a module that triggered DTC P0A80?","acceptedAnswer":{"@type":"Answer","text":"Multimeters measure open-circuit chemical surface potential at zero current draw. A failing module retains a 7.5V surface charge at rest, but its internal resistance has spiked. Applying a 55-watt electrical load causes its voltage to collapse immediately below 7.0V, exposing internal degradation that a resting multimeter test cannot detect."}},{"@type":"Question","name":"What is the correct torque specification for Prius battery busbar nuts?","acceptedAnswer":{"@type":"Answer","text":"The factory torque specification for Toyota Prius hybrid battery busbar nuts is exactly 48 in-lb (5.4 N·m / 4.0 ft-lb). Tighten nuts using an insulated 8mm socket on a 1/4-inch drive torque wrench. Exceeding 55 in-lb breaks the M5 terminal stud off the module casing."}},{"@type":"Question","name":"How many bad modules can be replaced before the entire battery pack must be scrapped?","acceptedAnswer":{"@type":"Answer","text":"Replacing 1 to 3 bad modules is economically viable if the remaining 25 modules test above 70% capacity (usable capacity exceeding 4.5 Ah). If multimeter load testing reveals 5 or more failing modules, the entire pack suffers systemic degradation, and full battery replacement is mandatory."}}]}</script>
+
+</head>
+<body class="is-post">
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="/" aria-label="Get Eco Driver"><picture><source srcset="/assets/images/logo.webp?v=3.0" type="image/webp"><img src="/assets/images/logo.png?v=3.0" alt="Get Eco Driver" class="site-logo-img" width="260" height="52"></picture></a>
+<nav class="nav" aria-label="Main"><a href="/">Home</a><a href="/ev-charging-and-range/">EV Charging & Range</a><a href="/fuel-economy-and-hypermiling/">Fuel Economy & Hypermiling</a><a href="/hybrid-powertrains/">Hybrid Powertrains</a><a href="/eco-maintenance-and-gear/">Eco Maintenance & Gear</a></nav>
+<details class="menu"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="m-open">Menu</span><span class="m-close">Close</span></summary><nav aria-label="Main menu"><a href="/">Home</a><a href="/ev-charging-and-range/">EV Charging & Range</a><a href="/fuel-economy-and-hypermiling/">Fuel Economy & Hypermiling</a><a href="/hybrid-powertrains/">Hybrid Powertrains</a><a href="/eco-maintenance-and-gear/">Eco Maintenance & Gear</a></nav></details>
+</div></header>
+
+<main id="main" class="wrap">
+  <nav class="crumbs sr-only" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li><a href="/hybrid-powertrains/">Hybrid Powertrains</a></li>
+      <li aria-current="page">How to Test Prius Hybrid Battery With Multimeter: 7.2V NiMH Cell Voltage Delta & Load Test Guide</li>
+    </ol>
+  </nav>
+
+  <div class="layout has-toc">
+    <!-- 1. LEFT STICKY COLUMN: Table of Contents & Amazon Earning Box -->
+    <aside class="toc-col">
+      <div class="toc-stick">
+        <nav class="toc-side" aria-label="On this page">
+          <p class="toc-title">On this page</p>
+          <ol>
+            <li><a href="#high-voltage-safety-protocols-and-equipment-specifications-for-multimeter-bench-testing">High-Voltage Safety Protocols and Equipment Specifications for Multimeter Bench Testing</a></li><li><a href="#prius-traction-battery-architecture-28-prismatic-modules-and-14-monitored-voltage-blocks">Prius Traction Battery Architecture: 28 Prismatic Modules and 14 Monitored Voltage Blocks</a></li><li><a href="#open-circuit-resting-voltage-vs-dynamic-load-testing-the-0-20v-delta-threshold">Open-Circuit Resting Voltage vs. Dynamic Load Testing: The 0.20V Delta Threshold</a></li><li><a href="#step-by-step-multimeter-testing-procedure-using-a-12v-55w-halogen-load">Step-by-Step Multimeter Testing Procedure Using a 12V 55W Halogen Load</a></li><li><a href="#eav-diagnostic-summary-quantitative-pass-fail-module-specifications">EAV Diagnostic Summary: Quantitative Pass/Fail Module Specifications</a></li><li><a href="#busbar-corrosion-inspection-resistance-testing-and-5-4-n-m-reassembly-torque">Busbar Corrosion Inspection, Resistance Testing, and 5.4 N·m Reassembly Torque</a></li><li><a href="#diagnostic-trouble-codes-associated-with-module-voltage-imbalance-p0a80-p0a7f-p3006">Diagnostic Trouble Codes Associated With Module Voltage Imbalance (P0A80, P0A7F, P3006)</a></li><li><a href="#rebalancing-replaced-modules-and-pack-reconditioning-workflow">Rebalancing Replaced Modules and Pack Reconditioning Workflow</a></li><li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+          </ol>
+        </nav>
+        <aside class="toc-earn" aria-label="Earning information">
+          <p class="toc-earn-title">Earning information</p>
+          <p>As an Amazon Associate, we earn from qualifying purchases, at no extra cost to you.</p>
+        </aside>
+      </div>
+    </aside>
+
+    <!-- 2. CENTER MAIN COLUMN: Article Header & Prose -->
+    <div>
+      <article class="article">
+        <span class="kicker">Hybrid Powertrains</span>
+        <h1>How to Test Prius Hybrid Battery With Multimeter: 7.2V NiMH Cell Voltage Delta & Load Test Guide</h1>
+        <p class="meta">Updated on <time datetime="2026-12-04T16:14:21+00:00">December 4, 2026</time> · By <a href="/about-us/">TN Tayyab</a> · <span>11 min read</span></p>
+        <p class="author-cred">Senior Automotive Diagnostic Engineer & Eco-Driving Specialist</p>
+
+        <!-- NO HERO IMAGE IN INTRO (Per user exact instruction) -->
+
+        <div class="prose">
+          <!-- Direct Answer Callout Component -->
+          
+          <div class="answer">
+            <div class="answer-label">
+              <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path class="frame" d="M12 6h8M16 3v3M10 9h12l-1.5 3h-9z"/><rect class="frame" x="10" y="12" width="12" height="13" rx="3"/><ellipse class="glow" cx="16" cy="18.5" rx="3" ry="4"/><path class="frame" d="M9 28h14"/></svg>
+              Direct Answer
+            </div>
+            <p class="answer-text">A Prius high-voltage battery module is failing when multimeter testing reveals a voltage drop exceeding 0.20 volts across any individual 7.2V NiMH cell under a 12V 55W headlight bulb load. The nominal open-circuit voltage for a healthy Toyota Prius prismatic module measures between 7.45V and 7.85V DC at 25°C (77°F). Testing requires an insulated CAT III 1000V digital multimeter, 1000V Class 0 rubber safety gloves, and an active discharge circuit applying a 4.58-amp draw for 120 seconds. If any module drops below 7.00V during this load interval or exhibits a delta greater than 0.20V compared to the pack median, internal electrochemical impedance is degraded and the cell requires replacement to clear diagnostic trouble code P0A80.</p>
+          </div>
+
+          <!-- Mobile Inline Accordion TOC -->
+          <details class="toc toc-inline">
+            <summary>On this page <span class="count">(9 sections)</span></summary>
+            <ol>
+              <li><a href="#high-voltage-safety-protocols-and-equipment-specifications-for-multimeter-bench-testing">High-Voltage Safety Protocols and Equipment Specifications for Multimeter Bench Testing</a></li><li><a href="#prius-traction-battery-architecture-28-prismatic-modules-and-14-monitored-voltage-blocks">Prius Traction Battery Architecture: 28 Prismatic Modules and 14 Monitored Voltage Blocks</a></li><li><a href="#open-circuit-resting-voltage-vs-dynamic-load-testing-the-0-20v-delta-threshold">Open-Circuit Resting Voltage vs. Dynamic Load Testing: The 0.20V Delta Threshold</a></li><li><a href="#step-by-step-multimeter-testing-procedure-using-a-12v-55w-halogen-load">Step-by-Step Multimeter Testing Procedure Using a 12V 55W Halogen Load</a></li><li><a href="#eav-diagnostic-summary-quantitative-pass-fail-module-specifications">EAV Diagnostic Summary: Quantitative Pass/Fail Module Specifications</a></li><li><a href="#busbar-corrosion-inspection-resistance-testing-and-5-4-n-m-reassembly-torque">Busbar Corrosion Inspection, Resistance Testing, and 5.4 N·m Reassembly Torque</a></li><li><a href="#diagnostic-trouble-codes-associated-with-module-voltage-imbalance-p0a80-p0a7f-p3006">Diagnostic Trouble Codes Associated With Module Voltage Imbalance (P0A80, P0A7F, P3006)</a></li><li><a href="#rebalancing-replaced-modules-and-pack-reconditioning-workflow">Rebalancing Replaced Modules and Pack Reconditioning Workflow</a></li><li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+            </ol>
+          </details>
+
+          <!-- Key Takeaways Box (carglassfix content pattern) -->
+          
+          <div class="takeaways-box">
+            <h2>Key takeaways</h2>
+            <ul>
+              <li>The 0.20V Load Delta Rule: A module failing test reveals a voltage collapse greater than 0.20 volts below adjacent modules when subjected to a 4.58-amp load for 120 seconds.</li><li>Open-Circuit Voltage Deception: Resting open-circuit voltage measurements provide false positives because degraded cells with high internal resistance retain 7.4V surface charge until placed under load.</li><li>Mandatory 1000V High-Voltage Safety: Technicians must wear 1000V Class 0 electrical safety gloves, disengage the orange high-voltage service plug, and wait 10 minutes for inverter capacitor bleed-down.</li><li>Busbar Resistance Threshold: Copper busbars must show electrical resistance below 1.0 milliohm; oxidized terminals exceeding 15 milliohms create false block voltage imbalance codes.</li><li>Terminal Torque Specification: Busbar terminal nuts require exactly 48 in-lb (5.4 N·m) of torque; exceeding 60 in-lb shears the M5 copper stud from the prismatic casing.</li>
+            </ul>
+          </div>
+
+          <h2 id="high-voltage-safety-protocols-and-equipment-specifications-for-multimeter-bench-testing">High-Voltage Safety Protocols and Equipment Specifications for Multimeter Bench Testing</h2>
+<p>Testing a 201.6-volt Toyota Prius hybrid battery pack requires personal protective equipment rated for a minimum of 1000 volts DC under NFPA 70E electrical safety standards. Direct current at 201.6 volts delivers lethal electrical shock hazards across low body resistances. Technicians must enforce zero-energy verification protocols before touching metallic busbars or module terminals inside the high-voltage (HV) casing.</p>
+
+<p>Every diagnostic inspection mandates specific calibrated equipment:</p>
+<ul>
+  <li><strong>Digital Multimeter (DMM):</strong> Must carry a verified CAT III 1000V or CAT IV 600V safety rating certified by UL or CSA, equipped with high-grade silicone-insulated test leads and shrouded 4mm safety probes. Generic automotive meters lack internal high-energy ceramic safety fuses (rated for 1000V / 10kA rupture capacity) and explode if subjected to an accidental arc flash.</li>
+  <li><strong>Dielectric Rubber Insulated Gloves:</strong> Class 0 gloves rated to 1,000V working voltage and tested to 5,000V proof test under ASTM D120 standards. Technicians must inspect gloves via an air-leak roll test prior to each procedure and wear outer goatskin leather protectors to shield the dielectric rubber against sharp sheet-metal edges.</li>
+  <li><strong>Service Disconnect Plug Removal:</strong> The orange service disconnect grip located in the rear cargo floor isolates the traction battery pack into two non-lethal halves. Pulling the disconnect requires a 3-step sequence: release the locking slide tab, pivot the hinged lever 90 degrees outward, and pull the plug body straight out.</li>
+  <li><strong>10-Minute Capacitor Bleed-Down Period:</strong> The hybrid inverter-converter assembly houses heavy-duty electrolytic smoothing capacitors storing up to 500V DC. Internal bleed resistors require 600 seconds (10 minutes) to dissipate this energy below 12V DC. Never open the battery case or inverter cover until this 10-minute timer expires.</li>
+  <li><strong>Zero-Energy State Verification:</strong> Set the CAT III DMM to DC Volts. Measure voltage across the main positive and negative contactor outputs and across inverter terminal lugs. The display must register 0.00V DC before unbolting the steel traction battery cover.</li>
+</ul>
+
+<div class="callout callout-warning">
+  <div class="callout-head">
+    <span class="callout-icon">⚠️</span>
+    <span>Mandatory High-Voltage Safety Protocol</span>
+  </div>
+  <p>Never wear rings, metallic wristwatches, or metal-framed eyeglasses while working on high-voltage battery enclosures. An accidental short between adjacent busbars discharges 100+ amperes instantaneously, vaporizing copper and causing severe arc-flash burns.</p>
+</div>
+<h2 id="prius-traction-battery-architecture-28-prismatic-modules-and-14-monitored-voltage-blocks">Prius Traction Battery Architecture: 28 Prismatic Modules and 14 Monitored Voltage Blocks</h2>
+<p>The Gen 2 and Gen 3 Toyota Prius high-voltage traction pack contains exactly 28 prismatic nickel-metal hydride (NiMH) modules wired in series to produce 201.6 volts nominal DC. Each individual module (manufactured by Primearth EV Energy / Panasonic) carries a nominal voltage rating of 7.2 volts DC and houses 6 individual 1.2-volt cells sealed in series inside a flame-retardant polypropylene enclosure.</p>
+
+<p>The traction battery operates under rigid electro-mechanical constraints:</p>
+<ul>
+  <li><strong>Module Dimensions and Weight:</strong> Each NP2/NP2.5 prismatic module measures 275 mm in length, 106 mm in height, and 19.6 mm in thickness, weighing exactly 1,040 grams (2.29 lbs).</li>
+  <li><strong>Battery Chemistry and Capacity:</strong> Nickel-metal hydride (NiMH) chemistry with a nominal capacity of 6.5 ampere-hours (Ah). The hybrid battery ECU strictly manages the usable state of charge (SoC) between 40% (low limit) and 80% (high limit), restricting actual throughput to 2.6 Ah to ensure a 150,000 to 250,000-mile service life.</li>
+  <li><strong>Compression Frame Assembly:</strong> The 28 modules compress together between two rigid aluminum end-plates secured by three 8mm steel tie-rods. Compression prevents internal cell swelling during high-rate charging cycles. Releasing the tie-rod nuts without an external clamping jig causes module casing expansion and irreversible internal separator warping.</li>
+  <li><strong>14 Monitored Voltage Blocks:</strong> The Battery Smart Unit (BSU) monitors cell pairs rather than individual modules. Two 7.2V modules wired in series form one monitored "Block" (14.4V nominal). An orange 15-lead voltage sensing harness routes block potential to the ECU analog-to-digital converter.</li>
+  <li><strong>High-Rate Current Demands:</strong> During wide-open throttle acceleration, the battery discharges up to 105 amperes to supply motor-generator 2 (MG2). During aggressive regenerative braking, the inverter forces up to 85 amperes back into the modules. High internal resistance in any single cell creates catastrophic thermal spikes under these current loads.</li>
+</ul>
+
+<figure class="article-media-wrap">
+  <img src="/assets/images/signs-hybrid-battery-is-dying-pack.webp?v=3.0" alt="Toyota Prius high voltage battery pack disassembled on workbench showing 28 prismatic modules and busbars" width="800" height="450" loading="lazy">
+  <figcaption class="media-caption">Figure 1: Toyota Prius Gen 3 traction pack disassembled on workbench, revealing 28 prismatic 7.2V NiMH modules clamped between aluminum end plates and connected via copper busbars. &mdash; <span style="color:var(--primary);font-weight:600;">Source: Get Eco Driver Engineering Field Benchmark (getecodriver.com)</span></figcaption>
+</figure>
+<h2 id="open-circuit-resting-voltage-vs-dynamic-load-testing-the-0-20v-delta-threshold">Open-Circuit Resting Voltage vs. Dynamic Load Testing: The 0.20V Delta Threshold</h2>
+<p>Open-circuit resting voltage fails to identify failing NiMH hybrid modules because degraded electrochemical cells maintain surface charges between 7.40V and 7.50V until subjected to an electrical current load. Measuring module voltage with a multimeter alone while the battery sits disconnected produces deceptive data that tricks inexperienced technicians into declaring bad modules healthy.</p>
+
+<p>Electrochemical impedance dictates this behavior through Ohm's law and internal cell resistance:</p>
+<p>$$V_{\text{terminal}} = V_{\text{OCV}} - (I_{\text{load}} \times R_{\text{int}})$$</p>
+<p>In a healthy NiMH module, internal DC resistance ($R_{\text{int}}$) measures between 18 and 22 milliohms (0.018Ω to 0.022Ω). When an aged module suffers electrolyte crystallization, separator degradation, or active material detachment, its internal resistance increases to 60 to 150 milliohms. At zero current draw ($I = 0$), the voltage drop across the internal resistance is zero volts ($0 \times R_{\text{int}} = 0$). Consequently, the digital multimeter displays the chemical surface potential of 7.50V regardless of whether internal resistance is 20 mΩ or 120 mΩ.</p>
+
+<p>Once an electrical load of 4.58 amperes connects across the terminals, the internal resistance instantly consumes voltage:</p>
+<ul>
+  <li><strong>Healthy Module (20 mΩ):</strong> Voltage drop = $4.58\text{ A} \times 0.020\ \Omega = 0.0916\text{ V}$. Terminal voltage drops from 7.55V down to 7.46V.</li>
+  <li><strong>Failed Module (95 mΩ):</strong> Voltage drop = $4.58\text{ A} \times 0.095\ \Omega = 0.4351\text{ V}$. Terminal voltage plunges from 7.50V down to 7.06V.</li>
+</ul>
+
+<p>The critical diagnostic metric is the <strong>voltage delta threshold ($\Delta V$)</strong> across the 28 modules under identical load conditions. When tested under a standardized 55-watt load for 120 seconds, any module exhibiting a loaded terminal voltage drop greater than <strong>0.20 volts below the pack median</strong> fails diagnostic validation. In active vehicle operation, this 0.20V individual module delta translates directly to a >0.30V block delta, triggering diagnostic trouble code P0A80.</p>
+
+<p>For additional mechanical context on drivetrain symptoms when cell blocks collapse under highway acceleration, read our comprehensive diagnostic breakdown on <a href="/signs-hybrid-battery-is-dying/">signs your hybrid battery is dying</a> and evaluate drivetrain survival limits in <a href="/can-a-hybrid-car-run-on-gas-only/">can a hybrid car run on gas only</a>.</p>
+<h2 id="step-by-step-multimeter-testing-procedure-using-a-12v-55w-halogen-load">Step-by-Step Multimeter Testing Procedure Using a 12V 55W Halogen Load</h2>
+<p>Dynamic load testing of hybrid battery modules requires connecting a 12-volt 55-watt automotive halogen bulb across individual module terminals to draw a continuous 4.58-amp discharge current. This bench procedure reveals latent capacity loss and internal resistance spikes across every individual module in the 28-cell array.</p>
+
+<h3>Required Test Fixture Construction:</h3>
+<p>Fabricate a dedicated load harness using an automotive H7 or H4 12V 55W halogen headlight bulb socket. Solder two 14 AWG stranded copper lead wires (18 inches in length) to the bulb terminals. Terminate the wires with heavy-duty insulated copper alligator clips. Wire a toggle switch rated for 10A DC in series with the positive lead to provide instantaneous load switching.</p>
+
+<figure class="article-media-wrap">
+  <img src="/assets/images/products/veepeak-scanner.webp?v=3.0" alt="OBD2 diagnostic scanner tool used to read hybrid battery live data and block voltage deltas" width="800" height="450" loading="lazy">
+  <figcaption class="media-caption">Figure 2: Handheld and Bluetooth OBD2 diagnostic telemetry tools complement bench multimeter testing by logging block voltage deltas in real-time drive cycles. &mdash; <span style="color:var(--primary);font-weight:600;">Source: Get Eco Driver Engineering Field Benchmark (getecodriver.com)</span></figcaption>
+</figure>
+
+<h3>Step-by-Step Execution Protocol:</h3>
+<ol>
+  <li><strong>Isolate Modules Electrically:</strong> Remove the orange safety disconnect plug. Unbolt and remove all 56 busbar nuts using an insulated 8mm socket. Remove both plastic busbar retainers completely. Each module must sit electrically isolated from its neighbor. Testing modules while busbars remain installed causes backfeeding and false readings across parallel circuits.</li>
+  <li><strong>Establish Ambient Thermal Baseline:</strong> Ensure the battery pack stabilizes at ambient shop temperature between 20°C and 25°C (68°F to 77°F) for at least 3 hours. Testing cold modules (<10°C) inflates internal resistance readings artificially.</li>
+  <li><strong>Record Baseline Open-Circuit Voltage:</strong> Set the CAT III DMM to DC Volts (2 decimal precision). Measure Module 1 (far passenger side) positive to negative. Record this value on a 28-cell diagnostic matrix sheet. Typical resting baseline ranges from 7.45V to 7.80V.</li>
+  <li><strong>Connect Load Harness and Multimeter in Parallel:</strong> Attach the DMM test leads to Module 1 terminals. Attach the 55W load harness alligator clips to the same terminals in parallel.</li>
+  <li><strong>Initiate 120-Second Discharge Timer:</strong> Flip the toggle switch to engage the halogen bulb load. Simultaneously start a digital stopwatch. The bulb draws between 3.4A and 4.6A at ~7.4V DC.</li>
+  <li><strong>Record Timed Voltage Points:</strong>
+    <ul>
+      <li><strong>T = 0 Seconds:</strong> Record instantaneous loaded voltage. Healthy cells drop 0.08V to 0.12V. Failing cells drop >0.25V instantly.</li>
+      <li><strong>T = 60 Seconds:</strong> Record plateau voltage. Healthy cells maintain a flat discharge plateau above 7.30V.</li>
+      <li><strong>T = 120 Seconds:</strong> Record final loaded voltage. A healthy module holds between 7.25V and 7.45V. A failing module plunges steadily below 7.00V.</li>
+    </ul>
+  </li>
+  <li><strong>Record Rebound Voltage:</strong> Disconnect the load. Wait exactly 30 seconds and record the rebound voltage. Healthy cells recover within 0.10V of original resting potential. Depleted or degraded cells exhibit sluggish rebound or remain suppressed below 7.20V.</li>
+  <li><strong>Sequential Repetition:</strong> Repeat steps 3 through 7 across all 28 modules in sequence. Never deviate from the 120-second load duration, as consistent discharge energy is mandatory for valid mathematical comparisons.</li>
+</ol>
+
+<div class="callout callout-tip">
+  <div class="callout-head">
+    <span class="callout-icon">💡</span>
+    <span>Bench Diagnostic Pro Tip</span>
+  </div>
+  <p>Place the halogen bulb inside a heat-resistant ceramic mug or aluminum shield during testing. Halogen capsules reach surface temperatures exceeding 260°C (500°F) within 60 seconds and will melt plastic battery casings if allowed to rest directly against the modules.</p>
+</div>
+<h2 id="eav-diagnostic-summary-quantitative-pass-fail-module-specifications">EAV Diagnostic Summary: Quantitative Pass/Fail Module Specifications</h2>
+<p>A prismatic Prius battery module passes diagnostic bench testing when its internal resistance measures below 24 milliohms and its loaded voltage remains above 7.20 volts after 120 seconds of continuous discharge. Comparing experimental multimeter readings against verified Toyota OEM engineering benchmarks determines whether individual modules qualify for retention, reconditioning, or mandatory recycling.</p>
+
+<div class="data-table-wrap">
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Diagnostic Parameter</th>
+        <th>Factory Healthy Spec</th>
+        <th>Marginal / Aging Spec</th>
+        <th>Failed / Reject Spec</th>
+        <th>Diagnostic Tool &amp; Method</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Open-Circuit Voltage (OCV)</strong></td>
+        <td>7.50V to 7.85V</td>
+        <td>7.35V to 7.49V</td>
+        <td><strong>&lt; 7.30V or &gt; 8.00V</strong></td>
+        <td>CAT III DMM (Resting 3+ hours)</td>
+      </tr>
+      <tr>
+        <td><strong>Instantaneous Voltage Drop (T=0s)</strong></td>
+        <td>0.08V to 0.14V</td>
+        <td>0.15V to 0.22V</td>
+        <td><strong>&gt; 0.25V drop</strong></td>
+        <td>55W Halogen Load + DMM</td>
+      </tr>
+      <tr>
+        <td><strong>Loaded Voltage (T=120s @ 55W)</strong></td>
+        <td>7.25V to 7.48V</td>
+        <td>7.10V to 7.24V</td>
+        <td><strong>&lt; 7.00V (Immediate reject)</strong></td>
+        <td>Timed 120s discharge test</td>
+      </tr>
+      <tr>
+        <td><strong>Pack-Wide Module Delta ($\Delta V$)</strong></td>
+        <td>0.05V to 0.12V</td>
+        <td>0.13V to 0.19V</td>
+        <td><strong>&gt; 0.20V (Triggers P0A80)</strong></td>
+        <td>Highest module minus lowest module</td>
+      </tr>
+      <tr>
+        <td><strong>Internal Resistance ($R_{\text{int}}$)</strong></td>
+        <td>18 to 24 mΩ</td>
+        <td>25 to 38 mΩ</td>
+        <td><strong>&gt; 45 mΩ (Severe heating)</strong></td>
+        <td>Calculated: $\Delta V_{\text{load}} / I_{\text{load}}$</td>
+      </tr>
+      <tr>
+        <td><strong>30-Second Voltage Rebound</strong></td>
+        <td>7.40V to 7.65V</td>
+        <td>7.25V to 7.39V</td>
+        <td><strong>&lt; 7.15V (Loss of capacity)</strong></td>
+        <td>DMM at T=30s post-load removal</td>
+      </tr>
+      <tr>
+        <td><strong>Usable Discharge Capacity</strong></td>
+        <td>5.5 Ah to 6.5 Ah</td>
+        <td>3.8 Ah to 5.4 Ah</td>
+        <td><strong>&lt; 3.0 Ah (&lt;45% SOH)</strong></td>
+        <td>Programmable hobby cycling charger</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<p>Any module falling into the "Failed / Reject" category requires immediate extraction. Retaining a module with >45 mΩ internal resistance generates extreme localized thermal loads that accelerate electrochemical breakdown in adjacent modules. For deeper comparative analysis on how cyclic capacity loss compounds over time, consult our engineering report on <a href="/phev-battery-degradation/">PHEV battery degradation mechanisms</a>.</p>
+<h2 id="busbar-corrosion-inspection-resistance-testing-and-5-4-n-m-reassembly-torque">Busbar Corrosion Inspection, Resistance Testing, and 5.4 N·m Reassembly Torque</h2>
+<p>Corroded copper busbars introduce parasitic contact resistance exceeding 45 milliohms per connection, causing the hybrid battery management unit to trigger false block voltage failure codes. In many instances where DTC P0A80 appears, the underlying NiMH modules retain acceptable capacity, but severe copper oxidation on the terminal plates artificially suppresses voltage readings transmitted to the Battery ECU.</p>
+
+<p>Busbars suffer chemical oxidation driven by electrochemical off-gassing:</p>
+<ul>
+  <li><strong>Corrosion Chemistry:</strong> During heavy charging cycles, microscopic amounts of hydrogen and trace potassium hydroxide (KOH) vapor vent through the module rubber pressure valves. This alkaline vapor reacts with atmospheric carbon dioxide and copper plates, forming a non-conductive crust of copper carbonate ($Cu_2CO_3(OH)_2$) and copper oxide ($CuO$).</li>
+  <li><strong>Multimeter Contact Resistance Testing:</strong> Set your multimeter to the lowest resistance scale (200Ω or Milliohm mode if equipped with 4-wire Kelvin probes). Clean busbars exhibit resistance below 0.001Ω (1.0 mΩ). Corroded busbars routinely measure 0.05Ω to 0.80Ω. Under a 50A hybrid acceleration draw, a 0.05Ω contact resistance creates a 2.50V drop ($50\text{ A} \times 0.05\ \Omega = 2.50\text{ V}$), immediately falsifying block voltage telemetry.</li>
+</ul>
+
+<figure class="article-media-wrap">
+  <img src="/assets/images/hybrid-battery-cell-voltage-delta.svg?v=3.0" alt="Schematic showing block voltage telemetry delta where contact resistance causes voltage collapse" width="800" height="450" loading="lazy">
+  <figcaption class="media-caption">Diagram 1: Electrical schematic illustrating how parasitic contact resistance at copper busbar junctions causes localized voltage drop, simulating module failure. &mdash; <span style="color:var(--primary);font-weight:600;">Source: Get Eco Driver Engineering Field Benchmark (getecodriver.com)</span></figcaption>
+</figure>
+
+<h3>Chemical Deoxidation and Reconditioning Workflow:</h3>
+<ol>
+  <li><strong>Acid Neutralization Bath:</strong> Immerse all 28 copper busbars in a bath containing 8 ounces of 5% distilled white vinegar and 2 tablespoons of table salt (sodium chloride). The mild acetic acid dissolves copper carbonate and restores bright elemental copper within 10 to 15 minutes.</li>
+  <li><strong>Alkaline Neutralizing Rinse:</strong> Transfer busbars immediately into a solution of 16 ounces warm water mixed with 3 tablespoons of sodium bicarbonate (baking soda) to neutralize remaining acid residue. Rinse thoroughly with distilled water and dry with clean compressed air.</li>
+  <li><strong>Mechanical Terminal Polishing:</strong> Buff both faces of each busbar and the threaded terminal posts of each module using an ultra-fine 3M Scotch-Brite pad. Never use coarse sandpaper, which removes the nickel plating and gouges the copper substrate.</li>
+  <li><strong>Dielectric Contact Protection:</strong> Apply a microscopic coating of DeoxIT Gold G5 electrical contact enhancer to each mating surface to inhibit atmospheric oxidation without impeding electron flow.</li>
+  <li><strong>Strict 5.4 N·m Reassembly Torque:</strong> Install new Toyota OEM flanged M5 nuts (Toyota part # 90179-05118). Tighten each nut using an 8mm insulated socket attached to a calibrated 1/4-inch drive torque wrench set to exactly <strong>48 in-lb (5.4 N·m / 4.0 ft-lb)</strong>.</li>
+</ol>
+
+<div class="callout callout-warning">
+  <div class="callout-head">
+    <span class="callout-icon">⚠️</span>
+    <span>Critical Fastener Specification</span>
+  </div>
+  <p>Never exceed 55 in-lb (6.2 N·m) when tightening busbar nuts. The M5 terminal studs are pressed into soft lead/copper terminal blocks within the polypropylene module casing. Over-torquing snaps the stud off the module, ruining an otherwise functional cell irreversibly.</p>
+</div>
+<h2 id="diagnostic-trouble-codes-associated-with-module-voltage-imbalance-p0a80-p0a7f-p3006">Diagnostic Trouble Codes Associated With Module Voltage Imbalance (P0A80, P0A7F, P3006)</h2>
+<p>Diagnostic Trouble Code P0A80 triggers when the Battery Smart Unit detects a voltage variance exceeding 0.30 volts across any of the 14 monitored cell blocks for longer than 1.2 seconds under vehicle acceleration or regenerative charging. Understanding related hybrid trouble codes streamlines root-cause diagnosis before removing the battery casing.</p>
+
+<p>The Toyota Hybrid Powertrain Management System utilizes four primary diagnostic fault codes to communicate traction pack status:</p>
+<ul>
+  <li><strong>DTC P0A80 (Replace Hybrid Battery Pack):</strong> Master battery condemnation code. Triggers when the block delta ($\Delta V = V_{\text{max}} - V_{\text{min}}$) exceeds 0.30V under load on two consecutive drive cycles. The ECU disables electric EV mode, forces the gasoline internal combustion engine (ICE) to run continuously at stoplights, and illuminates the red Master Warning triangle and Check Hybrid System message.</li>
+  <li><strong>DTC P0A7F (Hybrid Battery Pack Deterioration):</strong> Capacity degradation code. Sets when the calculated usable amp-hour capacity across the pack drops below 40% of its rated 6.5 Ah capacity (below 2.6 Ah). The pack remains mechanically balanced, but rapid State of Charge swings occur within 30 seconds of driving.</li>
+  <li><strong>DTC P3006 (High Voltage State of Charge Uneven):</strong> State of charge divergence. Indicates an imbalance exceeding 20% SOC between individual block pairs. Frequently accompanies severe busbar corrosion or localized module overheating caused by a restricted blower fan. For diagnostic steps on fan restriction, review our guide on <a href="/toyota-hybrid-battery-fan-cleaning-symptoms/">Toyota hybrid battery fan cleaning symptoms</a>.</li>
+  <li><strong>DTCs P3011 through P3024 (Battery Block 1 to 14 Malfunction):</strong> Block-specific fault codes. Each specific code maps directly to one of the 14 monitored blocks. For example, DTC P3018 pinpoints Block 8 (comprising individual Modules 15 and 16). Reading these sub-codes with a dedicated scan tool isolates the exact failed module pair before bench testing begins.</li>
+</ul>
+
+<p>Once defective modules are replaced and busbars torqued, clearing stored codes requires a dedicated protocol. Follow our verified engineering walkthrough on the <a href="/p0a80-replace-hybrid-battery-pack-reset-procedure/">P0A80 replace hybrid battery pack reset procedure</a> to complete ECU memory wiping and readiness drive cycle calibration.</p>
+<h2 id="rebalancing-replaced-modules-and-pack-reconditioning-workflow">Rebalancing Replaced Modules and Pack Reconditioning Workflow</h2>
+<p>Installing a replacement NiMH module requires balancing its state of charge to within 0.05 volts of the surrounding pack modules before closing the battery case. Dropping an unconditioned replacement module directly into an aged pack causes immediate diagnostic failure because capacity and voltage mismatches trigger DTC P0A80 upon first acceleration.</p>
+
+<p>Executing an effective module rebalancing protocol follows a structured 4-step sequence:</p>
+<ol>
+  <li><strong>Capacity Matching:</strong> Used replacement modules purchased from secondary markets vary widely in capacity. Measure the discharge capacity of replacement modules using an automated balance charger (such as an IMAX B6-AC or SkyRC charger). Match replacement modules within 0.3 Ah of the remaining pack modules' average capacity.</li>
+  <li><strong>Cycling and Dendrite Dissolution:</strong> Run three complete charge-discharge cycles on each replacement module:
+    <ul>
+      <li><strong>Charge Cycle:</strong> Charge at 1.0A constant current to 8.70V (1.45V per cell) with a delta-peak sensitivity cutoff of 5 mV/cell.</li>
+      <li><strong>Rest Period:</strong> Allow the module to rest for 30 minutes to dissipate heat.</li>
+      <li><strong>Discharge Cycle:</strong> Discharge at 1.0A down to 6.00V (1.00V per cell cutoff floor). Never discharge NiMH modules below 0.80V per cell (4.80V per module), as deep reversal polarity damages internal cell separators permanently.</li>
+    </ul>
+    This cyclic process dissolves crystalline dendrites, restores active nickel hydroxide surface area, and lowers internal resistance.
+  </li>
+  <li><strong>Equi-Potential Voltage Alignment:</strong> Prior to final assembly, wire all 28 modules in parallel (+ to +, - to -) using temporary copper jumper wire arrays. Let the parallel pack sit for 12 to 24 hours. Parallel connection forces electron transfer from higher-voltage modules to lower-voltage modules, bringing all 28 units to identical terminal potential within 0.01V DC.</li>
+  <li><strong>Post-Assembly Verification:</strong> Remove parallel jumpers, reinstall series busbars, and verify total pack voltage across the main positive and negative terminals. A fully assembled, healthy Gen 3 pack must measure between 204.0V and 218.0V DC at rest.</li>
+</ol>
+
+<p>Maintaining long-term battery health requires optimal thermal efficiency and low drivetrain friction. Reduce vehicle mechanical resistance by maintaining correct <a href="/how-much-does-tire-pressure-affect-mpg/">tire pressure specifications</a> and utilizing friction-reducing <a href="/does-synthetic-oil-improve-gas-mileage/">0W-20 synthetic motor oil</a>.</p>
+
+          <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+
+      <div style="margin:1.5rem 0;padding:1.2rem;background:var(--bg);border-radius:var(--radius);border:1px solid var(--line);">
+        <h3 style="margin-top:0;font-size:1.15rem;color:var(--primary);">What is the normal resting voltage of a healthy Prius hybrid battery module?</h3>
+        <p style="margin:0.5rem 0 0;font-size:1.05rem;line-height:1.6;">A healthy Prius 7.2V NiMH module rests between 7.45V and 7.85V DC at room temperature (25°C / 77°F) when fully charged. Across a complete 28-module pack, resting voltages must balance within a 0.10V delta between the highest and lowest module.</p>
+      </div>
+    
+      <div style="margin:1.5rem 0;padding:1.2rem;background:var(--bg);border-radius:var(--radius);border:1px solid var(--line);">
+        <h3 style="margin-top:0;font-size:1.15rem;color:var(--primary);">Can I test a Prius hybrid battery with a regular digital multimeter without removing it?</h3>
+        <p style="margin:0.5rem 0 0;font-size:1.05rem;line-height:1.6;">You can measure total pack voltage and individual 14-block voltages through the orange sensor plug while the pack remains in the vehicle, provided you wear 1000V Class 0 safety gloves and disengage the service plug. However, testing individual 7.2V modules and performing load testing requires unbolting the battery casing and removing all copper busbars.</p>
+      </div>
+    
+      <div style="margin:1.5rem 0;padding:1.2rem;background:var(--bg);border-radius:var(--radius);border:1px solid var(--line);">
+        <h3 style="margin-top:0;font-size:1.15rem;color:var(--primary);">Why does my multimeter show 7.5V on a module that triggered DTC P0A80?</h3>
+        <p style="margin:0.5rem 0 0;font-size:1.05rem;line-height:1.6;">Multimeters measure open-circuit chemical surface potential at zero current draw. A failing module retains a 7.5V surface charge at rest, but its internal resistance has spiked. Applying a 55-watt electrical load causes its voltage to collapse immediately below 7.0V, exposing internal degradation that a resting multimeter test cannot detect.</p>
+      </div>
+    
+      <div style="margin:1.5rem 0;padding:1.2rem;background:var(--bg);border-radius:var(--radius);border:1px solid var(--line);">
+        <h3 style="margin-top:0;font-size:1.15rem;color:var(--primary);">What is the correct torque specification for Prius battery busbar nuts?</h3>
+        <p style="margin:0.5rem 0 0;font-size:1.05rem;line-height:1.6;">The factory torque specification for Toyota Prius hybrid battery busbar nuts is exactly 48 in-lb (5.4 N·m / 4.0 ft-lb). Tighten nuts using an insulated 8mm socket on a 1/4-inch drive torque wrench. Exceeding 55 in-lb breaks the M5 terminal stud off the module casing.</p>
+      </div>
+    
+      <div style="margin:1.5rem 0;padding:1.2rem;background:var(--bg);border-radius:var(--radius);border:1px solid var(--line);">
+        <h3 style="margin-top:0;font-size:1.15rem;color:var(--primary);">How many bad modules can be replaced before the entire battery pack must be scrapped?</h3>
+        <p style="margin:0.5rem 0 0;font-size:1.05rem;line-height:1.6;">Replacing 1 to 3 bad modules is economically viable if the remaining 25 modules test above 70% capacity (usable capacity exceeding 4.5 Ah). If multimeter load testing reveals 5 or more failing modules, the entire pack suffers systemic degradation, and full battery replacement is mandatory.</p>
+      </div>
+    
+        </div>
+      </article>
+    </div>
+
+    <!-- 3. RIGHT STICKY COLUMN: Products in this guide -->
+    <aside class="rail-col" aria-label="Products on this page">
+  <div class="rail">
+    <p class="rail-title">Products in this guide</p>
+    <ol class="rail-list">
+      
+    <li class="rail-row">
+      <img src="/assets/images/products/veepeak-scanner.webp?v=3.0" alt="Veepeak OBDCheck BLE Bluetooth 4.0 OBD2 Diagnostic Scanner (Dr. Prius Compatible)" width="64" height="64" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      <div class="rail-body">
+        <a class="rail-name" href="https://www.amazon.com/dp/B073XKQQQW?tag=getecodrivers-20" rel="nofollow" target="_blank">Veepeak OBDCheck BLE Bluetooth 4.0 OBD2 Diagnostic Scanner (Dr. Prius Compatible)</a>
+        <span class="rail-meta">
+          <span class="rail-score"><b>9.9</b>/10 our score</span>
+          <a class="rail-go" href="https://www.amazon.com/dp/B073XKQQQW?tag=getecodrivers-20" rel="nofollow" target="_blank">Check it</a>
+        </span>
+      </div>
+    </li>
+  
+    <li class="rail-row">
+      <img src="/assets/images/products/autel-scanner.webp?v=3.0" alt="Autel MaxiCOM MK808S Automotive Diagnostic Scanner (Bidirectional All-System)" width="64" height="64" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      <div class="rail-body">
+        <a class="rail-name" href="https://www.amazon.com/dp/B0744JBC7W?tag=getecodrivers-20" rel="nofollow" target="_blank">Autel MaxiCOM MK808S Automotive Diagnostic Scanner (Bidirectional All-System)</a>
+        <span class="rail-meta">
+          <span class="rail-score"><b>9.8</b>/10 our score</span>
+          <a class="rail-go" href="https://www.amazon.com/dp/B0744JBC7W?tag=getecodrivers-20" rel="nofollow" target="_blank">Check it</a>
+        </span>
+      </div>
+    </li>
+  
+    <li class="rail-row">
+      <img src="/assets/images/products/veepeak-scanner.webp?v=3.0" alt="BlueDriver Bluetooth Pro OBDII Diagnostic Scan Tool & Code Reader (iOS & Android)" width="64" height="64" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      <div class="rail-body">
+        <a class="rail-name" href="https://www.amazon.com/dp/B00652G4TS?tag=getecodrivers-20" rel="nofollow" target="_blank">BlueDriver Bluetooth Pro OBDII Diagnostic Scan Tool & Code Reader (iOS & Android)</a>
+        <span class="rail-meta">
+          <span class="rail-score"><b>9.7</b>/10 our score</span>
+          <a class="rail-go" href="https://www.amazon.com/dp/B00652G4TS?tag=getecodrivers-20" rel="nofollow" target="_blank">Check it</a>
+        </span>
+      </div>
+    </li>
+  
+    <li class="rail-row">
+      <img src="/assets/images/products/noco-booster.webp?v=3.0" alt="NOCO Boost Plus GB40 1000A 12V UltraSafe Lithium Portable Jump Starter" width="64" height="64" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      <div class="rail-body">
+        <a class="rail-name" href="https://www.amazon.com/dp/B015TKUPIC?tag=getecodrivers-20" rel="nofollow" target="_blank">NOCO Boost Plus GB40 1000A 12V UltraSafe Lithium Portable Jump Starter</a>
+        <span class="rail-meta">
+          <span class="rail-score"><b>9.6</b>/10 our score</span>
+          <a class="rail-go" href="https://www.amazon.com/dp/B015TKUPIC?tag=getecodrivers-20" rel="nofollow" target="_blank">Check it</a>
+        </span>
+      </div>
+    </li>
+  
+    </ol>
+  </div>
+</aside>
+  </div>
+</main>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const batterySelect = document.getElementById('calc-battery');
+  const chargerSelect = document.getElementById('calc-charger');
+  const windowSelect = document.getElementById('calc-window');
+  const resTime = document.getElementById('res-time');
+  const resSpeed = document.getElementById('res-speed');
+  const resEff = document.getElementById('res-eff');
+  const resCost = document.getElementById('res-cost');
+
+  function updateCalc() {
+    if (!batterySelect || !chargerSelect || !windowSelect) return;
+    const battery = parseFloat(batterySelect.value);
+    const kw = parseFloat(chargerSelect.value);
+    const windowFactor = parseFloat(windowSelect.value);
+    const kwhNeeded = battery * windowFactor;
+
+    // Efficiency: Level 1 (1.4 kW) is 76%, Level 2 is 89-91%
+    let efficiency = kw <= 1.5 ? 0.76 : (kw < 7 ? 0.86 : 0.895);
+    const totalKwhFromWall = kwhNeeded / efficiency;
+    const hours = (totalKwhFromWall / kw);
+    const milesPerHour = (kw * efficiency) * 3.4;
+    const cost = totalKwhFromWall * 0.16;
+
+    if (resTime) resTime.textContent = hours.toFixed(1) + ' Hours';
+    if (resSpeed) resSpeed.textContent = milesPerHour.toFixed(1) + ' Miles/Hr';
+    if (resEff) resEff.textContent = (efficiency * 100).toFixed(1) + '%';
+    if (resCost) resCost.textContent = '$' + cost.toFixed(2);
+  }
+
+  [batterySelect, chargerSelect, windowSelect].forEach(function(el) {
+    if (el) el.addEventListener('change', updateCalc);
+  });
+  updateCalc();
+});
+</script>
+
+<footer class="site-footer"><div class="wrap">
+<div class="brand"><a href="/" aria-label="Get Eco Driver"><picture><source srcset="/assets/images/logo.webp?v=3.0" type="image/webp"><img src="/assets/images/logo.png?v=3.0" alt="Get Eco Driver" class="site-footer-logo-img" width="220" height="44"></picture></a></div>
+<p>Master eco-friendly driving, EV charging optimization, hybrid powertrain management, and fuel-saving techniques with engineering-backed guides.</p>
+<ul class="links cats" aria-label="Guides"><li><a href="/ev-charging-and-range/">EV Charging & Range</a></li><li><a href="/fuel-economy-and-hypermiling/">Fuel Economy & Hypermiling</a></li><li><a href="/hybrid-powertrains/">Hybrid Powertrains</a></li><li><a href="/eco-maintenance-and-gear/">Eco Maintenance & Gear</a></li></ul>
+<ul class="links">
+  <li><a href="/about-us/">About Us</a></li>
+  <li><a href="/contact/">Contact Us</a></li>
+  <li><a href="/privacy-policy/">Privacy Policy</a></li>
+  <li><a href="/terms-of-service/">Terms of Service</a></li>
+  <li><a href="/sitemap.xml">XML Sitemap</a></li>
+</ul>
+<p class="disclaimer">Get Eco Driver is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. Additionally, we may participate in other affiliate programs and may be compensated for referring traffic and business to these companies at no cost to you.</p>
+<p>&copy; 2026 Get Eco Driver. All rights reserved.</p>
+</div></footer>
+</body>
+</html>
