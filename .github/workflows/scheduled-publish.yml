@@ -30,6 +30,7 @@ jobs:
         run: node build.js
 
       - name: Commit and push if a new article went live
+        id: publish
         run: |
           if [ -z "$(git status --porcelain dist | grep -v 'dist/sitemap.xml')" ]; then
             echo "No article due this hour."
@@ -38,6 +39,22 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A dist
+          # New article pages in this run, as live URLs, for the IndexNow ping below.
+          git diff --cached --name-only --diff-filter=A -- 'dist/*/index.html' \
+            | sed -E 's#^dist/(.*)/index\.html$#https://getecodriver.com/\1/#' > /tmp/new-urls.txt
           git commit -m "Publish scheduled article(s) $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase origin main
           git push origin HEAD:main
+          echo "published=true" >> "$GITHUB_OUTPUT"
+
+      # Tells Bing, Yandex and other IndexNow engines about the new pages. Waits for the
+      # Cloudflare deploy first. The key file is served at the site root (static/).
+      - name: Ping IndexNow for new articles
+        if: steps.publish.outputs.published == 'true'
+        run: |
+          [ -s /tmp/new-urls.txt ] || { echo "No new article URLs."; exit 0; }
+          cat /tmp/new-urls.txt
+          sleep 120
+          jq -R . /tmp/new-urls.txt | jq -s '{host: "getecodriver.com", key: "7797eaa11104a52379ef1a66d5df5ba6", keyLocation: "https://getecodriver.com/7797eaa11104a52379ef1a66d5df5ba6.txt", urlList: .}' > /tmp/indexnow.json
+          curl -s -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' --data @/tmp/indexnow.json || true
