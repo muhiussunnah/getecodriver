@@ -1,0 +1,148 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/does-cold-weather-reduce-tire-pressure-infographic.webp",
+  "slug": "does-cold-weather-reduce-tire-pressure",
+  "kicker": "Winter tire care",
+  "title": "Cold weather and tire pressure",
+  "subtitle": "Why the low-pressure light comes on on the first cold morning, and the 4-step fix that also protects your gas mileage.",
+  "hero": {
+    "value": "~1 psi",
+    "label": "lost for every 10°F the air temperature drops",
+    "note": "Gas law, 35 psi tire set at 70°F: 0.94 psi per 10°F (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Same tire, colder morning",
+      "icon": "thermo",
+      "unit": " psi",
+      "max": 36,
+      "items": [
+        {
+          "label": "70°F garage",
+          "value": 35.0,
+          "text": "35.0 psi",
+          "tone": "green"
+        },
+        {
+          "label": "50°F",
+          "value": 33.1,
+          "text": "33.1 psi",
+          "tone": "cyan"
+        },
+        {
+          "label": "30°F",
+          "value": 31.3,
+          "text": "31.3 psi",
+          "tone": "cyan"
+        },
+        {
+          "label": "10°F",
+          "value": 29.4,
+          "text": "29.4 psi",
+          "tone": "amber"
+        },
+        {
+          "label": "-10°F",
+          "value": 27.5,
+          "text": "27.5 psi",
+          "tone": "red"
+        }
+      ],
+      "note": "Gauge pressure of a tire set to 35 psi at 70°F (our arithmetic from the gas law)."
+    },
+    {
+      "type": "stats",
+      "title": "The numbers behind the warning light",
+      "icon": "alert",
+      "items": [
+        {
+          "value": "25%",
+          "label": "below the door-jamb pressure turns the TPMS light on (FMVSS 138)",
+          "icon": "law",
+          "tone": "amber"
+        },
+        {
+          "value": "up to 1 psi",
+          "label": "tires can lose each month on their own (Michelin)",
+          "icon": "clock",
+          "tone": "blue"
+        },
+        {
+          "value": "0.2%",
+          "label": "MPG lost for every 1 psi of underinflation (fueleconomy.gov)",
+          "icon": "percent",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Why the light came on this morning",
+      "icon": "eye",
+      "left": {
+        "title": "Tire set right",
+        "icon": "check",
+        "tone": "green",
+        "value": "-23°F",
+        "caption": "outside before a 35 psi tire set at 70°F trips the light",
+        "points": [
+          "Starts at the full 35 psi",
+          "Cold alone rarely triggers it"
+        ]
+      },
+      "right": {
+        "title": "Tire already 3 psi low",
+        "icon": "alert",
+        "tone": "red",
+        "value": "5°F",
+        "caption": "trips the light if the tire started at 32 psi",
+        "points": [
+          "Monthly loss plus cold adds up",
+          "The light is the TPMS doing its job"
+        ]
+      },
+      "note": "Warning point 26.3 psi = 75% of a 35 psi placard (our arithmetic)."
+    },
+    {
+      "type": "steps",
+      "title": "The 4-step winter fix",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Check cold",
+          "text": "Before driving, or 3 hours after (Michelin).",
+          "icon": "clock"
+        },
+        {
+          "title": "Use the door-jamb number",
+          "text": "Not the maximum printed on the sidewall.",
+          "icon": "info"
+        },
+        {
+          "title": "Fill outdoors",
+          "text": "Set pressure at the temperature you will drive in.",
+          "icon": "thermo"
+        },
+        {
+          "title": "Recheck after cold snaps",
+          "text": "Every 10°F drop takes about 1 psi.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Myth check",
+      "text": "Nitrogen-filled tires follow the same gas law, so they lose pressure in the cold too.",
+      "icon": "info",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "FMVSS No. 138, 49 CFR 571.138 S4.2",
+    "fueleconomy.gov: Keeping Your Vehicle in Shape; Fuel Economy in Cold Weather",
+    "Michelin: Tire pressure",
+    "Gas law arithmetic by Get Eco Driver"
+  ]
+}

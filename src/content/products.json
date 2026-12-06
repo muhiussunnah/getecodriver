@@ -1,0 +1,182 @@
+{
+  "_note": "Amazon product registry. Articles list product keys in \"products\" and may place {{picks}}, {{pick:key}} or {{product:key}} markers in section HTML. Facts come from the maker's own listing; no prices, no star ratings. Scores compare listings against the guide's job; they are not lab results. Links use the ASIN when it is known, otherwise an Amazon search with the tag.",
+  "items": {
+    "astroai-digital-tire-gauge": {
+      "name": "AstroAI Digital Tire Pressure Gauge",
+      "short": "AstroAI Digital Tire Gauge",
+      "image": "/assets/images/products/astroai-gauge.webp",
+      "query": "AstroAI digital tire pressure gauge",
+      "bestFor": "Accurate cold-morning readings",
+      "score": 9.6,
+      "specs": ["Digital LCD readout", "Backlit screen", "Lighted nozzle", "Reads psi, bar and kPa"],
+      "blurb": "A digital gauge removes the guesswork of a pencil gauge, so you can set every tire to the door-jamb number in a dark garage.",
+      "pros": ["Easy-to-read digital display", "Backlight for winter mornings", "Small enough for the glovebox"],
+      "cons": ["Needs batteries", "Measures only; it does not add air"]
+    },
+    "portable-tire-inflator": {
+      "name": "AstroAI L7 Portable Tire Inflator",
+      "short": "AstroAI L7 Tire Inflator",
+      "image": "/assets/images/products/tire-inflator.svg",
+      "illustration": true,
+      "query": "AstroAI L7 portable tire inflator",
+      "bestFor": "Topping up air at home",
+      "score": 9.4,
+      "specs": ["12V car-socket power", "Digital pressure display", "Auto shut-off at preset psi", "Built-in light"],
+      "blurb": "A 12-volt inflator lets you add the 3 to 5 psi that winter takes away without driving to a gas-station air pump.",
+      "pros": ["Stops at the pressure you set", "Runs from the car's 12V socket", "Works for car, bike and ball valves"],
+      "cons": ["Slower than a shop compressor on large truck tires", "Cord must reach all four wheels"]
+    },
+    "tpms-relearn-tool": {
+      "name": "Autel MaxiTPMS TS408S TPMS Tool",
+      "short": "Autel TS408S TPMS Tool",
+      "image": "/assets/images/products/tpms-tool.svg",
+      "illustration": true,
+      "query": "Autel MaxiTPMS TS408S TPMS relearn tool",
+      "bestFor": "Sensor relearn after a tire or sensor swap",
+      "score": 9.2,
+      "specs": ["Activates TPMS sensors", "Reads sensor ID, pressure and battery", "Helps with relearn procedures", "Handheld"],
+      "blurb": "When the light will not clear after inflation, a TPMS tool reads each sensor so you can see which one is dead or unregistered.",
+      "pros": ["Shows each sensor's pressure and battery status", "Finds the one bad sensor", "Covers many makes"],
+      "cons": ["More than most drivers need for a simple reset", "Some cars still need a dealer relearn"]
+    },
+    "scangauge-ii": {
+      "name": "ScanGauge II Real-Time MPG Gauge",
+      "short": "ScanGauge II MPG Gauge",
+      "image": "/assets/images/products/scangauge-computer.webp",
+      "query": "ScanGauge II fuel economy gauge",
+      "bestFor": "Live MPG feedback while you drive",
+      "score": 9.7,
+      "specs": ["Plugs into the OBD-II port", "Shows 4 gauges at once", "Real-time MPG", "Trip computers"],
+      "blurb": "Instant MPG on the dash turns fuel-saving habits into numbers you can see change as you lift off the throttle.",
+      "pros": ["Live MPG on screen, no phone needed", "Four gauges at once (MPG, speed, coolant, volts)", "Reads and clears check-engine codes"],
+      "cons": ["Older screen design", "Needs a spot on the dash"]
+    },
+    "veepeak-obdcheck-ble-plus": {
+      "name": "Veepeak OBDCheck BLE+ Bluetooth OBD2 Adapter",
+      "short": "Veepeak OBDCheck BLE+",
+      "image": "/assets/images/products/veepeak-scanner.webp",
+      "query": "Veepeak OBDCheck BLE+ Bluetooth OBD2",
+      "bestFor": "Phone-based MPG and fuel-trim data",
+      "score": 9.5,
+      "specs": ["Bluetooth OBD2 adapter", "Works with iPhone and Android apps", "Live sensor data", "Reads check-engine codes"],
+      "blurb": "A small Bluetooth adapter sends live engine data to a phone app, so you can log MPG, fuel trims and trouble codes.",
+      "pros": ["Pocket-size, stays in the port", "Works with many free and paid apps", "Low cost way to see live data"],
+      "cons": ["Features depend on the app you pick", "Phone must stay paired"]
+    },
+    "mobil-1-afe-0w-20": {
+      "name": "Mobil 1 Advanced Fuel Economy 0W-20 Full Synthetic Motor Oil",
+      "short": "Mobil 1 AFE 0W-20",
+      "image": "/assets/images/products/mobil1-oil.webp",
+      "query": "Mobil 1 Advanced Fuel Economy 0W-20 full synthetic 5 quart",
+      "bestFor": "Engines that call for 0W-20",
+      "score": 9.3,
+      "specs": ["0W-20 viscosity", "Full synthetic", "5-quart jug", "Made for fuel-economy engines"],
+      "blurb": "Use the oil grade your owner's manual lists; for engines that call for 0W-20, this is a widely sold full-synthetic option.",
+      "pros": ["Thin cold-start viscosity", "Full synthetic", "Easy to find"],
+      "cons": ["Only right if your manual lists 0W-20", "Costs more than conventional oil"]
+    },
+    "curt-18153-hitch-cargo-carrier": {
+      "name": "CURT 18153 Folding Hitch Cargo Carrier",
+      "short": "CURT 18153 Hitch Carrier",
+      "image": "/assets/images/products/curt-hitch-carrier.webp",
+      "query": "CURT 18153 folding hitch cargo carrier",
+      "bestFor": "Carrying gear without roof drag",
+      "score": 9.1,
+      "specs": ["60 x 24 inch basket", "500 lb capacity", "Folds up when empty", "Fits 2-inch receivers"],
+      "blurb": "A rear hitch carrier sits in the car's wake instead of the airstream, so it costs far less fuel than a rooftop box.",
+      "pros": ["Low drag behind the car", "Folds up when not in use", "Easy to load at waist height"],
+      "cons": ["Needs a 2-inch hitch receiver", "Cargo needs its own weather cover"]
+    },
+    "noco-boost-plus-gb40": {
+      "name": "NOCO Boost Plus GB40 1000A Jump Starter",
+      "short": "NOCO Boost Plus GB40",
+      "image": "/assets/images/products/noco-booster.webp",
+      "asin": "B015TKUPIC",
+      "query": "NOCO Boost Plus GB40 jump starter",
+      "bestFor": "Cold-weather dead batteries",
+      "score": 9.4,
+      "specs": ["1000 amp peak", "12V lithium pack", "Gas engines up to 6.0L", "Diesel engines up to 3.0L"],
+      "blurb": "Cold mornings weaken 12-volt batteries; a lithium jump pack starts the car without a second vehicle.",
+      "pros": ["Starts most cars without another vehicle", "Doubles as a USB power bank", "Spark-proof clamps"],
+      "cons": ["Must be recharged every few months", "Not sized for big diesel trucks"]
+    },
+    "emporia-level-2-charger": {
+      "name": "Emporia Level 2 EV Charger",
+      "short": "Emporia Level 2 Charger",
+      "image": "/assets/images/products/emporia-charger.webp",
+      "query": "Emporia Level 2 EV charger 48 amp",
+      "bestFor": "Smart home Level 2 charging",
+      "score": 9.6,
+      "specs": ["Level 2, 240V", "J1772 connector", "Wi-Fi app scheduling", "Hardwired or plug-in versions"],
+      "blurb": "A wall-mounted Level 2 charger adds range several times faster than a 120V outlet and lets you schedule off-peak charging.",
+      "pros": ["App scheduling for off-peak rates", "Energy use tracking", "Indoor and outdoor rated"],
+      "cons": ["Needs a 240V circuit", "Installation adds cost"]
+    },
+    "lectron-portable-level-2-charger": {
+      "name": "Lectron Portable Level 2 EV Charger (NEMA 14-50)",
+      "short": "Lectron Portable Level 2",
+      "image": "/assets/images/products/lectron-charger.webp",
+      "query": "Lectron portable level 2 EV charger NEMA 14-50",
+      "bestFor": "Plug-in Level 2 at home or on trips",
+      "score": 9.4,
+      "specs": ["Level 2, 240V", "NEMA 14-50 plug", "J1772 connector", "Portable"],
+      "blurb": "A portable Level 2 unit plugs into a NEMA 14-50 outlet, so it moves with you between home, cabin and campground.",
+      "pros": ["No hardwiring needed", "Packs into the trunk", "J1772 works with most EVs (Tesla with adapter)"],
+      "cons": ["Needs a 14-50 outlet", "Lower power than top hardwired units"]
+    },
+    "schumacher-sc1455-ev-charger": {
+      "name": "Schumacher SC1455 Level 1 and 2 Portable EV Charger",
+      "short": "Schumacher SC1455",
+      "image": "/assets/images/products/schumacher-charger.webp",
+      "query": "Schumacher SC1455 level 1 level 2 portable EV charger",
+      "bestFor": "One charger for 120V and 240V",
+      "score": 9.1,
+      "specs": ["Level 1 and Level 2", "Portable", "J1772 connector", "Status lights"],
+      "blurb": "A dual-voltage portable charger covers a standard outlet today and a 240V outlet once you add one.",
+      "pros": ["Works on 120V and 240V", "Portable case", "Simple status lights"],
+      "cons": ["No app scheduling", "Slower than a full-power wall unit"]
+    },
+    "autel-maxicom-mk808s": {
+      "name": "Autel MaxiCOM MK808S Diagnostic Scanner",
+      "short": "Autel MaxiCOM MK808S",
+      "image": "/assets/images/products/autel-scanner.webp",
+      "query": "Autel MaxiCOM MK808S scanner",
+      "bestFor": "All-system diagnostics at home",
+      "score": 9.3,
+      "specs": ["Tablet scan tool", "All-system diagnostics", "Live data graphs", "Service resets"],
+      "blurb": "A tablet scan tool reads more than engine codes, including hybrid, ABS and body modules on supported vehicles.",
+      "pros": ["Large touch screen", "Live data graphing", "Common service resets"],
+      "cons": ["Costs more than a code reader", "Coverage varies by make and year"]
+    },
+    "thule-rooftop-cargo-box": {
+      "name": "Thule Rooftop Cargo Box",
+      "short": "Thule Rooftop Cargo Box",
+      "image": "/assets/images/products/thule-roof-box.webp",
+      "query": "Thule rooftop cargo box",
+      "bestFor": "Enclosed roof storage when you must",
+      "score": 8.6,
+      "specs": ["Roof-mounted", "Lockable lid", "Aerodynamic shell", "Fits most crossbars"],
+      "blurb": "If gear has to go on the roof, a shaped, lockable box is better than loose bags, but it still adds drag.",
+      "pros": ["Weatherproof and lockable", "Shaped to cut wind noise", "Keeps cabin free"],
+      "cons": ["Adds highway drag even when empty", "Remove it between trips to save fuel"]
+    },
+    "garmin-drivesmart": {
+      "name": "Garmin DriveSmart GPS Navigator",
+      "short": "Garmin DriveSmart",
+      "image": "/assets/images/products/garmin-navigator.webp",
+      "query": "Garmin DriveSmart GPS navigator",
+      "bestFor": "Route planning that avoids stop-and-go",
+      "score": 8.9,
+      "specs": ["Dedicated GPS screen", "Live traffic with app", "Speed limit display", "Voice guidance"],
+      "blurb": "Smoother routes with fewer stops save fuel; a dedicated GPS shows traffic and speed limits without draining your phone.",
+      "pros": ["Big, clear screen", "Speed limit warnings", "No phone battery drain"],
+      "cons": ["Phones do much of the same", "Map updates take time"]
+    }
+  },
+  "categoryDefaults": {
+    "ev-charging-and-range": ["emporia-level-2-charger", "lectron-portable-level-2-charger", "schumacher-sc1455-ev-charger", "astroai-digital-tire-gauge"],
+    "hybrid-powertrains": ["veepeak-obdcheck-ble-plus", "autel-maxicom-mk808s", "scangauge-ii", "noco-boost-plus-gb40"],
+    "eco-maintenance-and-gear": ["astroai-digital-tire-gauge", "mobil-1-afe-0w-20", "curt-18153-hitch-cargo-carrier", "portable-tire-inflator"],
+    "fuel-economy-and-hypermiling": ["scangauge-ii", "veepeak-obdcheck-ble-plus", "astroai-digital-tire-gauge", "curt-18153-hitch-cargo-carrier"]
+  }
+}

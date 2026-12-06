@@ -1,0 +1,21 @@
+{
+  "file": "../assets/images/how-to-get-better-gas-mileage-mpg-loss-ranges.webp",
+  "slug": "how-to-get-better-gas-mileage",
+  "brand_name": "Get Eco Driver", "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Better gas mileage",
+  "title": "Driving style costs more MPG than any part you can buy",
+  "subtitle": "How much gas mileage each habit or condition takes away, as a percent of MPG.",
+  "blocks": [
+    {"title": "MPG lost (range reported by fueleconomy.gov)", "type": "ranges", "unit": "%", "min": 0, "max": 40, "items": [
+      {"label": "Aggressive driving, stop-and-go", "lo": 10, "hi": 40, "tone": "bad"},
+      {"label": "Aggressive driving, highway", "lo": 15, "hi": 30, "tone": "bad"},
+      {"label": "Roof cargo box, 65-75 mph", "lo": 10, "hi": 25, "tone": "warn"},
+      {"label": "Cold 20°F vs 77°F, gas car", "lo": 15, "hi": 24, "tone": "warn"},
+      {"label": "Rear cargo box, highway", "lo": 1, "hi": 5, "tone": "teal"},
+      {"label": "Underinflated tires", "lo": 0.6, "hi": 3, "tone": "teal"},
+      {"label": "Wrong grade of motor oil", "lo": 1, "hi": 2, "tone": "teal"}
+    ]}
+  ],
+  "source": "fueleconomy.gov: Driving More Efficiently, Keeping Your Vehicle in Shape, Fuel Economy in Cold Weather"
+}

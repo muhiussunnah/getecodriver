@@ -1,0 +1,16 @@
+{
+  "file": "../assets/images/tire-pressure-light-solid-vs-flashing.webp",
+  "slug": "how-to-reset-tire-pressure-light",
+  "brand_name": "Get Eco Driver", "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Tire pressure light",
+  "title": "Solid light means low air. Flashing means a TPMS fault.",
+  "subtitle": "What the US TPMS rule (FMVSS No. 138) makes the warning light do, and the fix for each case.",
+  "blocks": [
+    {"type": "compare",
+     "left": {"title": "Light stays on (solid)", "tone": "warn", "points": ["A tire is 25% or more below the door-jamb pressure", "Check all tires cold with a gauge", "Fill to the placard, then drive a few minutes"]},
+     "right": {"title": "Flashes 60-90 s, then stays on", "tone": "bad", "points": ["The TPMS itself has a malfunction", "Common causes: dead sensor battery, new wheel, unregistered sensor", "Scan the sensors; replace or relearn"]}},
+    {"title": "When the light comes on, by door-jamb pressure", "type": "table", "columns": ["Door-jamb pressure", "30 psi", "33 psi", "35 psi", "38 psi", "41 psi"], "rows": [["Light at or below", "22.5 psi", "24.8 psi", "26.3 psi", "28.5 psi", "30.8 psi"]], "highlight": [0]}
+  ],
+  "source": "49 CFR 571.138 (FMVSS No. 138) S4.2 and S4.4; thresholds are 75% of placard (our arithmetic)"
+}

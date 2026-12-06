@@ -1,0 +1,153 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-to-get-better-gas-mileage-infographic.webp",
+  "slug": "how-to-get-better-gas-mileage",
+  "kicker": "Fuel economy",
+  "title": "How to get better gas mileage",
+  "subtitle": "The habits that move MPG the most, ranked with US government figures.",
+  "hero": {
+    "value": "40%",
+    "label": "of your MPG can go to aggressive driving in stop-and-go traffic",
+    "note": "fueleconomy.gov: 10-40% in stop-and-go, 15-30% on the highway"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Biggest MPG losses (upper end of each range)",
+      "icon": "percent",
+      "unit": "%",
+      "max": 40,
+      "items": [
+        {
+          "label": "Aggressive driving, city",
+          "value": 40,
+          "text": "40%",
+          "tone": "red"
+        },
+        {
+          "label": "Aggressive driving, highway",
+          "value": 30,
+          "text": "30%",
+          "tone": "red"
+        },
+        {
+          "label": "AC in very hot weather",
+          "value": 25,
+          "text": "25%+",
+          "tone": "amber"
+        },
+        {
+          "label": "Roof box at 65-75 mph",
+          "value": 25,
+          "text": "25%",
+          "tone": "amber"
+        },
+        {
+          "label": "Cold 20°F, short trips",
+          "value": 24,
+          "text": "24%",
+          "tone": "amber"
+        },
+        {
+          "label": "Underinflated tires",
+          "value": 3,
+          "text": "3%",
+          "tone": "blue"
+        }
+      ],
+      "note": "Upper end of each range reported by fueleconomy.gov. AC figure is for conventional cars on short trips."
+    },
+    {
+      "type": "stats",
+      "title": "Small leaks that add up",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "$0.25",
+          "label": "extra per gallon for every 5 mph you drive over 50 mph",
+          "icon": "dollar",
+          "tone": "amber"
+        },
+        {
+          "value": "1/4-1/2 gal",
+          "label": "of fuel burned per hour of idling",
+          "icon": "clock",
+          "tone": "blue"
+        },
+        {
+          "value": "1%",
+          "label": "MPG lost per extra 100 lb of cargo",
+          "icon": "layers",
+          "tone": "blue"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Carrying gear: roof or hitch?",
+      "icon": "car",
+      "left": {
+        "title": "Roof cargo box",
+        "icon": "alert",
+        "tone": "red",
+        "value": "6-17%",
+        "caption": "MPG lost on the highway",
+        "points": [
+          "10% to 25% at 65 to 75 mph",
+          "Remove it between trips"
+        ]
+      },
+      "right": {
+        "title": "Rear hitch carrier",
+        "icon": "check",
+        "tone": "green",
+        "value": "1-5%",
+        "caption": "MPG lost on the highway",
+        "points": [
+          "Sits in the car's wake",
+          "1% to 2% in city driving"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "title": "A weekly routine that keeps MPG high",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Smooth starts and stops",
+          "text": "Accelerate gently and look ahead.",
+          "icon": "spark"
+        },
+        {
+          "title": "Ease off above 50 mph",
+          "text": "Gas mileage drops fast at higher speeds.",
+          "icon": "car"
+        },
+        {
+          "title": "Check tire pressure monthly",
+          "text": "Use the door-jamb number.",
+          "icon": "tool"
+        },
+        {
+          "title": "Watch live MPG",
+          "text": "An OBD-II gauge shows what each habit costs.",
+          "icon": "eye"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Myth check",
+      "text": "A new air filter does not raise MPG on modern fuel-injected engines. It can improve acceleration.",
+      "icon": "info",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "fueleconomy.gov: Driving More Efficiently",
+    "fueleconomy.gov: Keeping Your Vehicle in Shape",
+    "fueleconomy.gov: Fuel Economy in Cold Weather",
+    "fueleconomy.gov: Fuel Economy in Hot Weather"
+  ]
+}

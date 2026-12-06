@@ -1,0 +1,195 @@
+{
+  "_note": "Koray-style topical map. Pillar = category hub page. Each cluster has one lead article (cluster hub) and supporting articles. Internal links run support -> lead -> pillar, plus sibling links inside a cluster.",
+  "centralEntity": "Vehicle energy efficiency (MPG for gas and hybrid cars, miles per kWh and range for EVs)",
+  "sourceContext": "Independent US information site that helps drivers cut fuel and energy cost per mile, funded by Amazon links to the gear that measures and maintains efficiency.",
+  "clusters": [
+    {
+      "id": "driving-habits",
+      "pillar": "fuel-economy-and-hypermiling",
+      "name": "Fuel-saving driving habits",
+      "lead": "how-to-get-better-gas-mileage",
+      "support": [
+        "coasting-in-neutral-vs-in-gear-fuel-consumption",
+        "does-cruise-control-save-gas-in-hilly-terrain",
+        "does-cruise-control-waste-gas",
+        "does-drafting-a-semi-truck-save-gas-safely",
+        "does-engine-braking-save-fuel-or-waste-gas",
+        "fuel-efficiency-differences-between-eco-mode-and-normal",
+        "how-much-does-idling-your-car-waste-gas",
+        "pulse-and-glide-driving",
+        "pulse-and-glide-driving-technique-explained-with-automatic"
+      ]
+    },
+    {
+      "id": "speed-and-drag",
+      "pillar": "fuel-economy-and-hypermiling",
+      "name": "Speed, load and aerodynamic drag",
+      "lead": "most-fuel-efficient-highway-speed",
+      "support": [
+        "best-driving-speed-for-fuel-economy-in-pickup-trucks",
+        "does-tire-width-affect-gas-mileage",
+        "driving-70-vs-80-mph-gas-mileage-difference",
+        "driving-with-tailgate-down-gas-mileage-mythbusters",
+        "how-driving-uphill-and-downhill-affects-mpg",
+        "how-much-does-ac-really-reduce-gas-mileage",
+        "how-much-weight-does-it-take-to-reduce-mpg"
+      ]
+    },
+    {
+      "id": "measuring-mpg",
+      "pillar": "fuel-economy-and-hypermiling",
+      "name": "Measuring real MPG and fuel trims",
+      "lead": "how-to-calculate-real-mpg-without-trip-computer",
+      "support": [
+        "best-bluetooth-obd2-adapter-for-real-time-mpg-tracking",
+        "does-premium-gas-give-better-mileage-in-regular-cars",
+        "how-cold-weather-affects-gas-car-mpg-compared-to-ev",
+        "how-to-read-instant-fuel-economy-on-obd2-scanner",
+        "how-to-read-long-term-fuel-trim-on-scan-tool",
+        "scangauge-ii-vs-scangauge-3-differences-review",
+        "why-does-my-car-get-better-mileage-in-summer-than-winter",
+        "why-is-my-gas-mileage-getting-worse-all-of-a-sudden"
+      ]
+    },
+    {
+      "id": "home-charging",
+      "pillar": "ev-charging-and-range",
+      "name": "Home charging: Level 1, Level 2 and circuits",
+      "lead": "level-1-vs-level-2-charger",
+      "support": [
+        "best-extension-cord-for-level-2-ev-charger",
+        "best-portable-level-2-ev-charger-for-road-trips",
+        "can-an-ev-charge-in-the-rain-outside-safely",
+        "can-you-leave-an-ev-plugged-in-when-going-on-vacation",
+        "how-long-does-a-40-amp-level-2-charger-take-to-charge",
+        "how-many-amps-do-i-need-for-level-2-home-charger",
+        "how-much-does-level-2-charger-increase-electric-bill",
+        "how-to-fix-j1772-ev-charging-handle-stuck-in-port",
+        "is-hardwired-ev-charger-better-than-plug-in",
+        "level-1-vs-level-2-charger-energy-efficiency-comparison",
+        "nema-14-50-vs-6-50-for-ev-charging-differences",
+        "solar-panel-setup-required-to-charge-an-electric-car",
+        "why-is-my-ev-charging-slower-at-home"
+      ]
+    },
+    {
+      "id": "battery-health",
+      "pillar": "ev-charging-and-range",
+      "name": "EV battery health and charging habits",
+      "lead": "charging-ev-to-80-vs-100-daily-degradation-difference",
+      "support": [
+        "does-dc-fast-charging-ruin-battery-health",
+        "ev-battery-preconditioning-before-fast-charging-time",
+        "how-to-test-ev-battery-health-before-buying-used",
+        "lfp-vs-nmc-battery-charging-habits-comparison",
+        "phantom-drain-in-electric-cars-causes-and-prevention",
+        "why-does-ev-charging-slow-down-after-80-percent"
+      ]
+    },
+    {
+      "id": "ev-range",
+      "pillar": "ev-charging-and-range",
+      "name": "EV range in cold, heat and highway driving",
+      "lead": "how-to-maximize-ev-range",
+      "support": [
+        "ev-heat-pump-vs-resistive-heater-energy-consumption",
+        "ev-tire-pressure-for-maximum-range-in-winter",
+        "how-much-does-cold-weather-reduce-ev-range",
+        "what-is-ev-regenerative-braking-one-pedal-driving-efficiency",
+        "why-does-ev-range-drop-suddenly-on-the-highway"
+      ]
+    },
+    {
+      "id": "hybrid-battery",
+      "pillar": "hybrid-powertrains",
+      "name": "Hybrid battery health, codes and replacement",
+      "lead": "signs-hybrid-battery-is-dying",
+      "support": [
+        "best-aftermarket-hybrid-battery-replacement-companies",
+        "best-obd2-scanner-for-hybrid-battery-health",
+        "dr-prius-app-battery-health-test-accuracy",
+        "honda-civic-hybrid-ima-battery-bypass-switch",
+        "how-to-test-prius-hybrid-battery-with-multimeter",
+        "hyundai-sonata-hybrid-battery-reset-switch-location",
+        "is-it-worth-replacing-cells-in-a-hybrid-battery",
+        "nickel-metal-hydride-vs-lithium-ion-hybrid-battery-life",
+        "p0a7f-hybrid-battery-pack-deterioration-fix",
+        "p0a80-replace-hybrid-battery-pack-reset-procedure",
+        "phev-battery-degradation",
+        "reconditioning-hybrid-battery-cells-at-home",
+        "toyota-hybrid-battery-fan-cleaning-symptoms"
+      ]
+    },
+    {
+      "id": "hybrid-system",
+      "pillar": "hybrid-powertrains",
+      "name": "Hybrid system operation, warning lights and 12V care",
+      "lead": "can-a-hybrid-car-run-on-gas-only",
+      "support": [
+        "camry-hybrid-check-hybrid-system-warning-light-reset",
+        "can-you-drive-a-hybrid-car-with-a-bad-inverter",
+        "do-hybrid-brakes-last-longer-than-regular-brakes",
+        "ford-fusion-hybrid-wrench-light-comes-and-goes",
+        "how-long-can-a-hybrid-sit-without-driving",
+        "how-to-jumpstart-a-hybrid-car-dead-12v-battery",
+        "hybrid-car-hesitates-when-switching-from-electric-to-gas",
+        "hybrid-inverter-cooling-pump-symptoms-of-failure",
+        "prius-catalytic-converter-theft-prevention-shield",
+        "prius-red-triangle-of-death-causes-and-fixes",
+        "signs-of-weak-12v-battery-in-hybrid-car",
+        "toyota-hybrid-transmission-fluid-change-interval",
+        "what-happens-if-hybrid-car-runs-out-of-gas"
+      ]
+    },
+    {
+      "id": "tires-and-pressure",
+      "pillar": "eco-maintenance-and-gear",
+      "name": "Tires, pressure and alignment",
+      "lead": "how-much-does-tire-pressure-affect-mpg",
+      "support": [
+        "best-digital-tire-pressure-gauge-with-bleeder-valve-review",
+        "best-low-rolling-resistance-tires-for-highway-mpg",
+        "does-cold-weather-reduce-tire-pressure",
+        "does-wheel-alignment-affect-gas-mileage",
+        "ev-and-hybrid-wheel-alignment-specifications-differences",
+        "how-to-reset-tire-pressure-light",
+        "tire-tread-depth-effect-on-gas-mileage"
+      ]
+    },
+    {
+      "id": "engine-and-fluids",
+      "pillar": "eco-maintenance-and-gear",
+      "name": "Engine, oil, filters and sensors",
+      "lead": "does-synthetic-oil-improve-gas-mileage",
+      "support": [
+        "0w-20-vs-5w-30-gas-mileage-difference-in-hybrid",
+        "best-synthetic-0w-20-motor-oil-for-maximum-fuel-economy",
+        "dirty-engine-air-filter-reduce-gas-mileage-modern-cars",
+        "does-changing-fuel-filter-improve-gas-mileage",
+        "fuel-injector-cleaner-do-they-really-improve-gas-mileage",
+        "how-bad-spark-plugs-affect-gas-mileage-symptoms",
+        "how-often-should-you-change-transmission-fluid-for-best-mpg",
+        "how-oxygen-sensor-failure-causes-poor-gas-mileage",
+        "how-sticking-brake-caliper-ruins-gas-mileage",
+        "how-to-clean-egr-valve-on-toyota-hybrid-to-stop-engine-knock",
+        "how-to-clean-mass-air-flow-sensor-to-improve-mpg",
+        "how-to-test-for-a-dragging-brake-caliper-at-home"
+      ]
+    },
+    {
+      "id": "aero-and-cargo",
+      "pillar": "eco-maintenance-and-gear",
+      "name": "Aerodynamic accessories and cargo carriers",
+      "lead": "do-roof-racks-hurt-gas-mileage",
+      "support": [
+        "aerodynamic-hubcaps-vs-alloy-wheels-ev-range-test",
+        "curt-18153-folding-hitch-cargo-carrier-review-mpg-test",
+        "do-roof-cargo-boxes-hurt-gas-mileage-more-than-hitch-carriers",
+        "front-air-dam-removal-effect-on-highway-mpg",
+        "how-much-mpg-do-you-lose-with-roof-rack",
+        "thule-canyon-xt-roof-basket-wind-noise-and-mpg-review",
+        "underbody-aerodynamic-panels-do-they-work"
+      ]
+    }
+  ]
+}

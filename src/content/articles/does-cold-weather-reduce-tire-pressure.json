@@ -1,0 +1,116 @@
+{
+  "slug": "does-cold-weather-reduce-tire-pressure",
+  "title": "Does Cold Weather Reduce Tire Pressure? About 1 PSI per 10°F, Explained",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "description": "Yes. Cold air lowers tire pressure by about 1 psi for every 10°F drop. See the psi chart by temperature, when the TPMS light trips and how to fill tires in winter.",
+  "datePublished": "2026-12-06T12:00:00+00:00",
+  "dateModified": "2026-12-06T12:00:00+00:00",
+  "readTime": "9 min read",
+  "products": [
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 9.7
+    },
+    {
+      "key": "portable-tire-inflator",
+      "score": 9.5
+    },
+    {
+      "key": "noco-boost-plus-gb40",
+      "score": 9.1,
+      "bestFor": "Cold mornings with a weak 12V battery"
+    }
+  ],
+  "intro": "<p>The first cold morning of winter turns on more tire pressure lights than any other day of the year, and the tires are rarely punctured. Air inside a tire shrinks as it cools, so the same tire that read 35 psi in a warm garage reads several psi lower at dawn. A {{link:astroai-digital-tire-gauge|digital tire gauge}} and a {{link:portable-tire-inflator|12V tire inflator}} fix it in five minutes at home.</p><p>This guide gives the exact pressure drop at each temperature, the point where the warning light must come on under US law, and the right way to fill tires in winter. It is part of our <a href=\"/how-much-does-tire-pressure-affect-mpg/\">tire pressure and MPG</a> series.</p>",
+  "directAnswer": "Yes. Cold weather reduces tire pressure by about 1 psi for every 10°F drop in air temperature, because the air sealed in a tire contracts as it cools. A tire set to 35 psi in a 70°F garage reads about 31 psi at 30°F and about 28 psi at 0°F. Check tires cold, outdoors, and refill them to the pressure on the driver's door-jamb sticker, not the maximum on the sidewall.",
+  "keyTakeaways": [
+    "<b>About 1 psi per 10°F:</b> a 35 psi tire set at 70°F loses 0.94 psi for each 10°F of cooling (gas-law arithmetic).",
+    "<b>The TPMS light trips at 25% low:</b> 26.3 psi for a 35 psi door-jamb rating, under FMVSS No. 138.",
+    "<b>Cold plus slow leaks:</b> tires can lose up to 1 psi a month on their own (Michelin), so a slightly low tire crosses the warning point on the first cold snap.",
+    "<b>Gas mileage:</b> every 1 psi drop in average tire pressure lowers MPG by about 0.2% (fueleconomy.gov).",
+    "<b>The fix:</b> fill to the door-jamb number while the tires are cold, at the outdoor temperature you will drive in."
+  ],
+  "sections": [
+    {
+      "heading": "Why does cold weather lower tire pressure?",
+      "content": "<p>Cold weather lowers tire pressure because a gas in a fixed space loses pressure in proportion to its absolute temperature. A tire is close to a fixed space, so when the air inside cools from 70°F to 30°F, its pressure falls with it. Nothing leaks out; the same air simply pushes less hard on the tire walls.</p><p>The drop looks bigger on a tire gauge than the physics suggests, because gauges read pressure above the atmosphere. A tire at 35 psi on the gauge holds about 49.7 psi of absolute pressure (35 plus 14.7 psi of atmosphere). Cooling that air from 70°F (529.7 Rankine) to 30°F (489.7 Rankine) scales the absolute pressure by 0.925, which takes the gauge reading to 31.2 psi.</p><p>Nitrogen follows the same gas law as air. Nitrogen-filled tires leak more slowly through the rubber, but they still lose about the same pressure when the temperature drops.</p>"
+    },
+    {
+      "heading": "How much tire pressure do you lose per 10°F?",
+      "content": "<p>A passenger car tire loses about 0.9 to 1 psi for every 10°F the air temperature drops. The exact figure depends on the starting pressure: higher-pressure tires lose slightly more psi for the same temperature change. The table shows the gauge reading of tires filled at 70°F, at lower outdoor temperatures.</p><div class=\"scroll\"><table><caption class=\"sr-only\">Tire pressure by outdoor temperature for tires filled at 70°F</caption><thead><tr><th>Outdoor temperature</th><th>30 psi tire</th><th>33 psi tire</th><th>35 psi tire</th><th>38 psi tire</th></tr></thead><tbody><tr><td>70°F (filled)</td><td>30.0</td><td>33.0</td><td>35.0</td><td>38.0</td></tr><tr><td>50°F</td><td>28.3</td><td>31.2</td><td>33.1</td><td>36.0</td></tr><tr><td>30°F</td><td>26.6</td><td>29.4</td><td>31.2</td><td>34.0</td></tr><tr><td>10°F</td><td>24.9</td><td>27.6</td><td>29.4</td><td>32.0</td></tr><tr><td>0°F</td><td>24.1</td><td>26.7</td><td>28.4</td><td>31.0</td></tr><tr><td>-10°F</td><td>23.2</td><td>25.8</td><td>27.5</td><td>30.0</td></tr></tbody></table></div><p class=\"note\">Values in psi on a tire gauge. Our arithmetic from the gas law, using 14.7 psi atmospheric pressure at sea level.</p><figure class=\"diagram\"><img src=\"/assets/images/cold-weather-tire-pressure-drop-chart.webp\" alt=\"Bar chart: a tire set to 35 psi at 70°F reads 33.1 psi at 50°F, 31.3 psi at 30°F, 29.4 psi at 10°F and 27.5 psi at -10°F; about 0.94 psi lost per 10°F; TPMS warning at 26.3 psi for a 35 psi placard.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>A 35 psi tire filled in a warm garage drops below 30 psi by 10°F outside.</figcaption></figure>"
+    },
+    {
+      "heading": "Why does the tire pressure light come on when it is cold?",
+      "content": "<p>The tire pressure light comes on when a tire falls 25% or more below the pressure on the door-jamb sticker. US rule FMVSS No. 138 requires every new passenger vehicle since the 2008 model year to warn at that point (or at a fixed minimum, whichever is higher). For a 35 psi door-jamb rating, the warning point is 26.3 psi.</p><p>Cold alone rarely gets a correctly filled tire that low. A 35 psi tire set at 70°F would need about -23°F outside before it reaches 26.3 psi. A tire that already lost 3 psi through slow seepage, and starts at 32 psi, reaches the same warning point at about 5°F. That is why the light often shows up on the first hard freeze after weeks without a pressure check.</p><p>A light that is on in the morning and off by the afternoon means the tire is sitting right at the warning point. Driving warms the tire, the pressure climbs back above the line, and the light switches off. The tire is still low, so add air. Our guide to <a href=\"/how-to-reset-tire-pressure-light/\">resetting the tire pressure light</a> covers lights that stay on after inflation.</p>{{product:astroai-digital-tire-gauge}}"
+    },
+    {
+      "heading": "What should your tire pressure be in winter?",
+      "content": "<p>Your winter tire pressure should be the same cold pressure printed on the driver's door-jamb sticker or in the owner's manual. Do not fill to the maximum pressure printed on the tire sidewall; that number is the tire's limit, not the vehicle's setting. Winter tires use the same door-jamb pressure unless the vehicle or tire maker lists a separate winter value.</p><p>The catch is where you fill. Pressure set in a heated garage drops when the car rolls out into the cold. Tires filled to 35 psi in a 60°F garage read about 31 psi at 20°F outside, almost 4 psi low. Either check and fill outdoors after the tires have cooled, or add the temperature difference in the garage (about 1 psi per 10°F) and recheck outside. Never go above the sidewall maximum.</p><div class=\"scroll\"><table><thead><tr><th>Where you fill</th><th>Garage temp</th><th>Outside temp</th><th>Reading outside (35 psi set)</th></tr></thead><tbody><tr><td>Heated garage</td><td>60°F</td><td>20°F</td><td>About 31.2 psi</td></tr><tr><td>Unheated garage</td><td>40°F</td><td>20°F</td><td>About 33.1 psi</td></tr><tr><td>Outdoors, tires cold</td><td>n/a</td><td>20°F</td><td>35.0 psi</td></tr></tbody></table></div><p class=\"note\">Our gas-law arithmetic.</p>{{product:portable-tire-inflator}}"
+    },
+    {
+      "heading": "Does low tire pressure in winter hurt gas mileage?",
+      "content": "<p>Yes. Underinflated tires lower gas mileage by about 0.2% for every 1 psi drop in the average pressure of all four tires, according to fueleconomy.gov. Keeping tires at the correct pressure improves mileage by 0.6% on average and by up to 3% in some cases. A car that lost 4 psi across all tires to a cold snap gives up about 0.8% of its MPG until the tires are refilled.</p><p>Low pressure is one of several winter losses. Fueleconomy.gov puts a gasoline car's fuel economy about 15% lower at 20°F than at 77°F, and up to 24% lower on short trips of 3 to 4 miles. Hybrids drop about 30% to 34% in the same conditions. Electric cars lose range for related reasons, covered in <a href=\"/how-much-does-cold-weather-reduce-ev-range/\">how much cold weather reduces EV range</a>.</p><p>Low tires also change how the car drives. Underinflated tires flex more, run hotter and wear the outer edges of the tread faster. For the MPG side in detail, see <a href=\"/how-much-does-tire-pressure-affect-mpg/\">how much tire pressure affects MPG</a>.</p>"
+    },
+    {
+      "heading": "Cold tire pressure vs hot tire pressure: which reading is right?",
+      "content": "<p>The cold reading is the right one. The door-jamb pressure is a cold-tire figure, so check tires before driving or at least three hours after driving, as Michelin advises. Driving heats the tires, which raises the pressure, so a reading taken after a highway run looks higher than the true setting.</p><p>Do not let air out of hot tires to bring them down to the door-jamb number. Once they cool, they will be underinflated. In winter the gap between hot and cold readings is larger, because the tires start colder and warm up more on the road.</p>"
+    },
+    {
+      "heading": "How do you check and fill tires on a cold morning?",
+      "content": "<ol><li><b>Read the door-jamb sticker.</b> Note the front and rear cold pressures; they can differ.</li><li><b>Check before you drive.</b> Measure each tire cold with a gauge, including a full-size spare if your car monitors it.</li><li><b>Fill outdoors.</b> Add air at the temperature you will drive in, using a 12V inflator or a station air pump.</li><li><b>Recheck the gauge.</b> Station and inflator gauges can be off, so confirm with your own gauge.</li><li><b>Repeat after each cold snap.</b> Every 10°F drop takes about 1 psi, and tires can lose up to 1 psi a month on their own.</li></ol><p>Cold mornings are also hard on 12-volt batteries, so a winter kit often includes a jump starter alongside the gauge and inflator.</p>{{product:noco-boost-plus-gb40}}"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/does-cold-weather-reduce-tire-pressure-infographic.webp",
+    "width": 1200,
+    "height": 3542,
+    "alt": "Infographic: cold weather and tire pressure. About 1 psi lost per 10°F; a 35 psi tire set at 70°F reads 33.1 psi at 50°F, 31.3 at 30°F, 29.4 at 10°F and 27.5 at -10°F; the TPMS light comes on 25% below the door-jamb pressure; tires lose up to 1 psi a month; 0.2% MPG lost per psi; 4-step winter fix.",
+    "caption": "Cold weather and tire pressure, in one image."
+  },
+  "faqs": [
+    {
+      "question": "Is it normal for tire pressure to drop in cold weather?",
+      "answer": "Yes. Tire pressure drops about 1 psi for every 10°F the temperature falls, because the air in the tire contracts as it cools. A tire set to 35 psi at 70°F reads about 31 psi at 30°F with no leak at all."
+    },
+    {
+      "question": "Should I put more air in my tires in the winter?",
+      "answer": "Add air until the tires match the door-jamb pressure when they are cold, at the outdoor temperature. If you fill in a heated garage, add about 1 psi for every 10°F the garage is warmer than outside, then recheck outdoors. Never exceed the maximum on the sidewall."
+    },
+    {
+      "question": "What is a good tire pressure for winter?",
+      "answer": "The same cold pressure listed on the driver's door-jamb sticker, which is usually between 30 and 38 psi for passenger cars. Winter tires use that same number unless the vehicle or tire maker lists a different winter value."
+    },
+    {
+      "question": "Why does my tire pressure light go off after driving?",
+      "answer": "Driving warms the tires and raises the pressure back above the warning point, which is 25% below the door-jamb pressure. The tire is still low when cold, so refill it the next morning before driving."
+    },
+    {
+      "question": "Does nitrogen stop tires from losing pressure in the cold?",
+      "answer": "No. Nitrogen follows the same gas law as air, so nitrogen-filled tires lose about the same pressure per 10°F. Nitrogen only slows the gradual seepage through the rubber."
+    }
+  ],
+  "sources": [
+    {
+      "name": "FMVSS No. 138, Tire pressure monitoring systems (49 CFR 571.138)",
+      "url": "https://www.law.cornell.edu/cfr/text/49/571.138"
+    },
+    {
+      "name": "fueleconomy.gov: Keeping Your Vehicle in Shape",
+      "url": "https://www.fueleconomy.gov/feg/maintain.jsp"
+    },
+    {
+      "name": "fueleconomy.gov: Fuel Economy in Cold Weather",
+      "url": "https://www.fueleconomy.gov/feg/coldweather.shtml"
+    },
+    {
+      "name": "Michelin: Tire pressure",
+      "url": "https://www.michelinman.com/auto/auto-tips-and-advice/tire-maintenance/tire-pressure"
+    },
+    {
+      "name": "Pressure-temperature figures: Get Eco Driver arithmetic from the ideal gas law",
+      "note": "14.7 psi atmosphere, temperatures in Rankine"
+    }
+  ]
+}

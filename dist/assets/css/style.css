@@ -1460,3 +1460,57 @@ a, a:visited, a:hover, a:active, a:focus,
   text-decoration: none !important;
   text-decoration-line: none !important;
 }
+
+/* ===== Amazon roundup components + topical links (2026-12-06) ===== */
+.disclosure-inline{font-size:.9375rem;color:var(--muted);margin:-10px 0 20px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+@media (min-width:1200px){.disclosure-inline{display:none}}
+.score-note{font-size:.9375rem;color:var(--muted);margin:10px 0 0}
+.glance{scroll-margin-top:16px}
+.g-row .g-name{font-weight:700;color:var(--ink);line-height:1.35}
+.g-row .g-name:hover{color:var(--primary)}
+.g-card .g-name a:hover{color:var(--primary)}
+.pbox .ap-kicker{margin:0}
+.pbox-name{margin:2px 0 0;font-weight:700;line-height:1.35}
+.pbox-name a{color:var(--ink)}
+.pbox-name a:hover{color:var(--primary)}
+.pbox-score{font-weight:600;font-size:.9375rem;color:var(--muted);white-space:nowrap}
+.pbox-score b{color:var(--primary)}
+@container (max-width:479px){.pbox{grid-template-columns:72px minmax(0,1fr)}.pbox img{width:72px;height:72px}.pbox .btn{width:100%}}
+.g-card,.pbox,.product,.answer-pick{transition:border-color .15s ease,box-shadow .15s ease}
+.g-card:hover,.pbox:hover,.product:hover{border-color:var(--primary);box-shadow:0 6px 18px rgba(var(--shadow-rgb),.08)}
+.btn:hover{transform:translateY(-1px)}
+.faq-item{margin:1.2rem 0;padding:1.1rem 1.2rem;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius)}
+.faq-item h3{margin:0;font-size:1.15rem;color:var(--primary)}
+.faq-item p{margin:.5rem 0 0;font-size:1.05rem;line-height:1.6}
+figure.diagram,figure.infographic{margin:1.6em 0;padding:0}
+figure.diagram img,figure.infographic img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+figure.infographic img{max-width:800px;margin:0 auto}
+figure.diagram figcaption,figure.infographic figcaption{font-size:.9375rem;color:var(--muted);margin-top:8px;line-height:1.5}
+.embed{margin-top:8px}
+.embed summary{cursor:pointer;font-weight:700;color:var(--primary);min-height:44px;display:inline-flex;align-items:center}
+.embed textarea{width:100%;font:13px/1.4 ui-monospace,Consolas,monospace;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.topic-links{margin:2.4em 0 1em;padding:18px 20px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg)}
+.topic-links h2{margin:0 0 .6em;font-size:1.375rem}
+.topic-links ul{margin:0;padding-left:1.2em}
+.topic-links li{margin:0 0 8px}
+.topic-links a{font-weight:700}
+.topic-tag{display:inline-block;margin-right:8px;font-size:.8125rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--accent-ink);background:var(--accent-soft);border-radius:6px;padding:2px 8px}
+.topic-hub{margin:12px 0 0;font-size:1rem;color:var(--muted)}
+.sources{margin:2em 0 0;font-size:1rem;color:var(--muted)}
+.sources h2{font-size:1.25rem;margin:0 0 .5em}
+.sources ol{padding-left:1.4em;margin:0}
+.sources li{margin:0 0 6px}
+.hub-nav{margin:8px 0 28px}
+.hub-cluster{margin:2.2rem 0}
+.hub-count{font-weight:450;color:var(--muted);font-size:.8em}
+.card-lead{border:2px solid var(--accent)!important}
+.card-lead .tag{color:var(--accent-ink);background:var(--accent-soft);padding:2px 8px;border-radius:6px;align-self:flex-start}
+.prose table td,.prose table th{font-size:1rem}
+/* Sticky side columns: the grid items must stretch to the row height so their sticky children can stick. */
+@media (min-width:960px){
+  .layout.has-toc > .toc-col, .layout.has-toc > .rail-col{align-self:stretch!important}
+  .rail{position:sticky;top:20px}
+}
+@media (min-width:1200px){ .toc-stick{position:sticky;top:20px} }
+/* overflow-x:hidden on html/body turns body into a scroll container and breaks position:sticky; clip does not. */
+html,body{overflow-x:clip!important;overflow-y:visible!important}

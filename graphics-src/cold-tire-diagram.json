@@ -1,0 +1,27 @@
+{
+  "file": "../assets/images/cold-weather-tire-pressure-drop-chart.webp",
+  "slug": "does-cold-weather-reduce-tire-pressure",
+  "brand_name": "Get Eco Driver", "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Cold weather tire pressure",
+  "title": "A 35 psi tire loses about 1 psi for every 10°F of cold",
+  "subtitle": "Tire set to 35 psi at 70°F. Gauge pressure at lower outdoor temperatures, from the gas law.",
+  "blocks": [
+    {"row": [
+      {"title": "Gauge pressure at the outside temperature", "type": "bars", "unit": " psi", "max": 36, "items": [
+        {"label": "70°F (set in a warm garage)", "value": 35.0, "tone": "ok", "text": "35.0 psi"},
+        {"label": "50°F", "value": 33.1, "tone": "teal", "text": "33.1 psi"},
+        {"label": "30°F", "value": 31.3, "tone": "teal", "text": "31.3 psi"},
+        {"label": "10°F", "value": 29.4, "tone": "warn", "text": "29.4 psi"},
+        {"label": "-10°F", "value": 27.5, "tone": "bad", "text": "27.5 psi"}
+      ]},
+      {"title": "What the numbers mean", "type": "stats", "items": [
+        {"value": "0.94 psi", "label": "lost per 10°F drop (our arithmetic)", "tone": "teal"},
+        {"value": "26.3 psi", "label": "TPMS warning for a 35 psi placard (25% low)", "tone": "warn"},
+        {"value": "0.2%", "label": "MPG lost per 1 psi of underinflation", "tone": "bad"}
+      ]}
+    ], "widths": [3, 2]},
+    {"type": "callout", "label": "Fix:", "text": "Check tires cold, outdoors, and fill to the door-jamb number, not the sidewall maximum.", "tone": "gray"}
+  ],
+  "source": "Gay-Lussac gas law (our arithmetic), FMVSS No. 138 S4.2, fueleconomy.gov"
+}

@@ -1,0 +1,30 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-to-reset-tire-pressure-light-infographic.webp",
+  "slug": "how-to-reset-tire-pressure-light",
+  "kicker": "TPMS warning light",
+  "title": "How to reset the tire pressure light",
+  "subtitle": "Most lights clear themselves once the tires are right. Here is what the light is telling you and the order to fix it.",
+  "hero": {"value": "25%", "label": "below the door-jamb pressure is when US law makes the light come on", "note": "FMVSS No. 138 S4.2: or the Table 1 minimum, whichever is higher"},
+  "sections": [
+    {"type": "compare", "title": "Read the light first", "icon": "eye",
+     "left": {"title": "Solid from the start", "icon": "drop", "tone": "amber", "value": "Low air", "caption": "a tire is 25% or more below the placard",
+              "points": ["Inflate all tires cold", "Drive a few minutes so sensors report"]},
+     "right": {"title": "Flashes, then stays on", "icon": "alert", "tone": "red", "value": "60-90 s", "caption": "of flashing means the TPMS has a malfunction",
+               "points": ["Air will not clear it", "Scan sensors, then replace or relearn"]}},
+    {"type": "table", "title": "Where the light trips", "icon": "table",
+     "columns": ["Door-jamb pressure", "Light at or below"],
+     "rows": [["30 psi", "22.5 psi"], ["33 psi", "24.8 psi"], ["35 psi", "26.3 psi"], ["38 psi", "28.5 psi"], ["41 psi", "30.8 psi"]],
+     "note": "75% of the placard pressure (our arithmetic)."},
+    {"type": "steps", "title": "Reset it in this order", "icon": "tool",
+     "items": [
+       {"title": "Check all tires cold", "text": "Include a monitored full-size spare.", "icon": "clock"},
+       {"title": "Fill to the door-jamb number", "text": "Not the sidewall maximum.", "icon": "info"},
+       {"title": "Drive a few minutes", "text": "Sensors report as the wheels turn.", "icon": "car"},
+       {"title": "Use the reset button or menu", "text": "If your manual lists one.", "icon": "check"},
+       {"title": "Still on? Scan the sensors", "text": "A dead sensor needs replacing.", "icon": "alert"}
+     ]},
+    {"type": "fact", "title": "Cold-morning light", "text": "A light that is on at dawn and off by afternoon means a tire is sitting near the warning point. Add air.", "icon": "thermo", "tone": "amber"}
+  ],
+  "sources": ["FMVSS No. 138, 49 CFR 571.138 S4.2 and S4.4", "fueleconomy.gov: Keeping Your Vehicle in Shape", "Michelin: Tire pressure"]
+}

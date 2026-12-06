@@ -40,6 +40,10 @@ const assetsSrc = path.join(ROOT, 'assets');
 if (fs.existsSync(assetsSrc)) {
   copyDir(assetsSrc, path.join(DIST, 'assets'));
 }
+const staticDir = path.join(ROOT, 'static');
+if (fs.existsSync(staticDir)) {
+  for (const f of fs.readdirSync(staticDir)) fs.copyFileSync(path.join(staticDir, f), path.join(DIST, f));
+}
 const rootFav = path.join(ROOT, 'favicon.ico');
 if (fs.existsSync(rootFav)) {
   fs.copyFileSync(rootFav, path.join(DIST, 'favicon.ico'));
@@ -161,9 +165,10 @@ ${prevTag}${nextTag}<link rel="icon" type="image/x-icon" href="/favicon.ico?v=3.
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${desc}">
 <meta property="og:url" content="${canonical}">
-<meta name="twitter:card" content="summary_large_image">
+${page.image ? `<meta property="og:image" content="${SITE.url}${page.image}">
+` : ''}<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1F4D3A">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/style.css?v=4.0">
 ${schemaBlocks}`;
 }
 
@@ -204,141 +209,138 @@ function renderFooter() {
 }
 
 // -------------------------------------------------------------
+// AMAZON PRODUCT REGISTRY + TOPICAL MAP (getecodrivers-20)
+// Products live in src/content/products.json. Articles list product keys in
+// "products" (string or {key, score, bestFor, blurb}) and may place markers in
+// section HTML: {{picks}} glance block, {{pick:key}} numbered product section,
+// {{product:key}} inline product box. Info articles without markers get the
+// boxes inserted automatically, so every page sends readers to Amazon.
 // -------------------------------------------------------------
-// REAL AMAZON PRODUCTS BY CATEGORY (getecodrivers-20)
-// -------------------------------------------------------------
 
-const CATEGORY_PRODUCTS = {
-  'ev-charging-and-range': [
-    {
-      name: "ChargePoint Home Flex Level 2 EV Charger (Up to 50A, J1772, WiFi Enabled)",
-      score: "9.9",
-      img: "/assets/images/products/emporia-charger.webp",
-      asin: "B07WXZDHGV"
-    },
-    {
-      name: "Level 1+2 Portable EV Charger 240V 16A 25ft Cable (NEMA 6-20 with 5-15 Adapter)",
-      score: "9.8",
-      img: "/assets/images/products/lectron-charger.webp",
-      asin: "B0CJCYDTJX"
-    },
-    {
-      name: "Accu-Gage RS60XA Professional Tire Pressure Gauge with Protective Rubber Guard",
-      score: "9.7",
-      img: "/assets/images/products/astroai-gauge.webp",
-      asin: "B00VS0T7IC"
-    },
-    {
-      name: "NOCO Boost Plus GB40 1000A 12V UltraSafe Lithium Portable Jump Starter",
-      score: "9.6",
-      img: "/assets/images/products/noco-booster.webp",
-      asin: "B015TKUPIC"
-    }
-  ],
-  'hybrid-powertrains': [
-    {
-      name: "Veepeak OBDCheck BLE Bluetooth 4.0 OBD2 Diagnostic Scanner (Dr. Prius Compatible)",
-      score: "9.9",
-      img: "/assets/images/products/veepeak-scanner.webp",
-      asin: "B073XKQQQW"
-    },
-    {
-      name: "Autel MaxiCOM MK808S Automotive Diagnostic Scanner (Bidirectional All-System)",
-      score: "9.8",
-      img: "/assets/images/products/autel-scanner.webp",
-      asin: "B0744JBC7W"
-    },
-    {
-      name: "BlueDriver Bluetooth Pro OBDII Diagnostic Scan Tool & Code Reader (iOS & Android)",
-      score: "9.7",
-      img: "/assets/images/products/veepeak-scanner.webp",
-      asin: "B00652G4TS"
-    },
-    {
-      name: "NOCO Boost Plus GB40 1000A 12V UltraSafe Lithium Portable Jump Starter",
-      score: "9.6",
-      img: "/assets/images/products/noco-booster.webp",
-      asin: "B015TKUPIC"
-    }
-  ],
-  'eco-maintenance-and-gear': [
-    {
-      name: "Castrol EDGE 0W-20 Advanced Full Synthetic Motor Oil (5 Quarts)",
-      score: "9.9",
-      img: "/assets/images/products/mobil1-oil.webp",
-      asin: "B00JGQLZJ4"
-    },
-    {
-      name: "Accu-Gage RS60XA Professional Tire Pressure Gauge (Precision Bleeder Valve)",
-      score: "9.8",
-      img: "/assets/images/products/astroai-gauge.webp",
-      asin: "B00VS0T7IC"
-    },
-    {
-      name: "CURT 18153 60 x 24-Inch Folding Hitch Basket Cargo Carrier (500 lbs Capacity)",
-      score: "9.7",
-      img: "/assets/images/products/curt-hitch-carrier.webp",
-      asin: "B00JF5LRN0"
-    },
-    {
-      name: "Thule 859XT Canyon XT Aerodynamic Rooftop Cargo Basket (Low Wind Drag)",
-      score: "9.6",
-      img: "/assets/images/products/thule-roof-box.webp",
-      asin: "B01DWRB4TI"
-    }
-  ],
-  'fuel-economy-and-hypermiling': [
-    {
-      name: "ScanGauge 3 Touch Screen OBD2 Diagnostic Computer & Real-Time MPG Fuel Economy Meter",
-      score: "9.9",
-      img: "/assets/images/products/scangauge-computer.webp",
-      asin: "B0BFBQZZMC"
-    },
-    {
-      name: "Veepeak OBDCheck BLE Bluetooth 4.0 OBD2 Diagnostic Scanner (Real-Time Sensors)",
-      score: "9.8",
-      img: "/assets/images/products/veepeak-scanner.webp",
-      asin: "B073XKQQQW"
-    },
-    {
-      name: "ANCEL AD410 Enhanced OBD2 Vehicle Code Reader & Live Data Diagnostic Tool",
-      score: "9.7",
-      img: "/assets/images/products/autel-scanner.webp",
-      asin: "B071FSNL73"
-    },
-    {
-      name: "Accu-Gage RS60XA Professional Tire Pressure Gauge with Protective Rubber Guard",
-      score: "9.6",
-      img: "/assets/images/products/astroai-gauge.webp",
-      asin: "B00VS0T7IC"
-    }
-  ]
-};
+const PRODUCTS = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'content', 'products.json'), 'utf8'));
+const TMAP = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'content', 'topical-map.json'), 'utf8'));
+const TAG = SITE.affiliate.amazonTag;
+const AMZ_REL = 'rel="nofollow sponsored noopener" target="_blank"';
 
-const DEFAULT_RAIL_PRODUCTS = CATEGORY_PRODUCTS['eco-maintenance-and-gear'];
+const CLUSTER_OF = {};
+TMAP.clusters.forEach(c => {
+  CLUSTER_OF[c.lead] = c;
+  c.support.forEach(s => { CLUSTER_OF[s] = c; });
+});
 
-function renderRail(products = DEFAULT_RAIL_PRODUCTS) {
-  const items = products.map(p => `
-    <li class="rail-row">
-      <img src="${p.img}?v=3.0" alt="${p.name}" width="64" height="64" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-      <div class="rail-body">
-        <a class="rail-name" href="https://www.amazon.com/dp/${p.asin}?tag=${SITE.affiliate.amazonTag}" rel="nofollow" target="_blank">${p.name}</a>
-        <span class="rail-meta">
-          <span class="rail-score"><b>${p.score}</b>/10 our score</span>
-          <a class="rail-go" href="https://www.amazon.com/dp/${p.asin}?tag=${SITE.affiliate.amazonTag}" rel="nofollow" target="_blank">Check it</a>
-        </span>
+const escAttr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+const lcFirst = s => (/^[A-Z][a-z]/.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s);
+const fmtScore = s => Number(s).toFixed(1);
+
+function amzUrl(p) {
+  return p.asin
+    ? `https://www.amazon.com/dp/${p.asin}?tag=${TAG}`
+    : `https://www.amazon.com/s?k=${encodeURIComponent(p.query || p.name)}&tag=${TAG}`;
+}
+
+function productList(art) {
+  const refs = (art.products && art.products.length)
+    ? art.products
+    : (PRODUCTS.categoryDefaults[art.categorySlug] || PRODUCTS.categoryDefaults['eco-maintenance-and-gear']);
+  return refs.map(r => {
+    const ref = typeof r === 'string' ? { key: r } : r;
+    const base = PRODUCTS.items[ref.key];
+    if (!base) throw new Error(`Unknown product key "${ref.key}" in ${art.slug}`);
+    return Object.assign({ key: ref.key }, base, ref);
+  });
+}
+
+function pimg(p, size) {
+  const alt = p.illustration ? `Illustration of the ${p.name}` : p.name;
+  return `<img src="${p.image}" alt="${escAttr(alt)}" width="${size}" height="${size}" loading="lazy" decoding="async">`;
+}
+
+function renderGlance(list, title) {
+  const top = list.slice(0, 3).map((p, i) => `
+    <li class="g-card"><span class="g-rank">${i + 1}</span>
+      <a class="g-img" href="${amzUrl(p)}" ${AMZ_REL} tabindex="-1" aria-hidden="true">${pimg(p, 140)}</a>
+      <div class="g-body">
+        <span class="badge">Best for ${lcFirst(p.bestFor)}</span>
+        <p class="g-name"><a href="${amzUrl(p)}" ${AMZ_REL}>${p.name}</a></p>
+        <p class="g-score"><b>${fmtScore(p.score)}</b>/10 our score</p>
+        <a class="btn" href="${amzUrl(p)}" ${AMZ_REL}>See it on Amazon</a>
       </div>
-    </li>
-  `).join('');
+    </li>`).join('');
+  const rest = list.slice(3).map((p, i) => `
+    <li class="g-row"><span class="g-rank">${i + 4}</span>${pimg(p, 56)}
+      <div><a class="g-name" href="${amzUrl(p)}" ${AMZ_REL}>${p.name}</a><div class="g-badge">Best for ${lcFirst(p.bestFor)}</div></div>
+      <a class="go" href="${amzUrl(p)}" ${AMZ_REL}>Check it</a>
+    </li>`).join('');
+  return `<section class="glance" id="picks" aria-label="${escAttr(title)}">
+  <p class="glance-title">${title}</p>
+  <ol class="g-top">${top}</ol>${rest ? `\n  <ol class="g-rest">${rest}</ol>` : ''}
+  <p class="score-note">Scores compare each listing's published specs with the job in this guide. We do not run lab tests on these units.</p>
+</section>`;
+}
 
-  return `<aside class="rail-col" aria-label="Products on this page">
+function renderPick(p, rank) {
+  const li = a => (a || []).map(x => `<li>${x}</li>`).join('');
+  return `<section class="product" id="pick-${rank}">
+  <div class="product-head"><span class="rank">${rank}</span><h3>${p.name}: Best for ${lcFirst(p.bestFor)}</h3></div>
+  <div class="product-body">
+    <a class="pic" href="${amzUrl(p)}" ${AMZ_REL} tabindex="-1" aria-hidden="true">${pimg(p, 220)}</a>
+    <div class="info">
+      <div class="score"><span class="num">${fmtScore(p.score)}<small>/10</small></span> Our score</div>
+      <ul class="feats">${li(p.specs)}</ul>
+      <div class="summary"><p>${p.blurb}</p></div>
+      <a class="btn" href="${amzUrl(p)}" ${AMZ_REL}>See it on Amazon</a>
+    </div>
+  </div>
+  <div class="pc"><div class="pros"><h4>Pros</h4><ul>${li(p.pros)}</ul></div><div class="cons"><h4>Cons</h4><ul>${li(p.cons)}</ul></div></div>
+</section>`;
+}
+
+function renderPbox(p, kicker = 'Recommended for this step') {
+  return `<aside class="pbox" aria-label="Recommended product">
+  <a href="${amzUrl(p)}" ${AMZ_REL} tabindex="-1" aria-hidden="true">${pimg(p, 96)}</a>
+  <div><p class="ap-kicker">${kicker}</p><p class="pbox-name"><a href="${amzUrl(p)}" ${AMZ_REL}>${p.name}</a> <span class="pbox-score"><b>${fmtScore(p.score)}</b>/10</span></p>
+  <p class="why">${p.blurb}</p>
+  <a class="btn" href="${amzUrl(p)}" ${AMZ_REL}>See it on Amazon</a></div>
+</aside>`;
+}
+
+function renderAnswerPick(p) {
+  return `<div class="answer-pick">
+  <a class="ap-img" href="${amzUrl(p)}" ${AMZ_REL} tabindex="-1" aria-hidden="true">${pimg(p, 72)}</a>
+  <div><p class="ap-kicker">Our top pick for this</p><p class="ap-name"><a href="${amzUrl(p)}" ${AMZ_REL}>${p.name}</a></p><p class="ap-score"><b>${fmtScore(p.score)}</b>/10 our score</p></div>
+  <a class="btn" href="${amzUrl(p)}" ${AMZ_REL}>See it on Amazon</a>
+</div>`;
+}
+
+function renderRail(list, isBest) {
+  const shown = list.slice(0, 7);
+  const items = shown.map((p, i) => `
+    <li class="rail-row"><span class="rail-rank">${i + 1}</span>
+      ${pimg(p, 64)}
+      <div class="rail-body">
+        <a class="rail-name" href="${amzUrl(p)}" ${AMZ_REL}>${p.short || p.name}</a>
+        <span class="rail-meta"><span class="rail-score"><b>${fmtScore(p.score)}</b>/10 our score</span><a class="rail-go" href="${amzUrl(p)}" ${AMZ_REL}>Check it</a></span>
+      </div>
+    </li>`).join('');
+  return `<aside class="rail-col" aria-label="${isBest ? 'Our top picks' : 'Products in this guide'}">
   <div class="rail">
-    <p class="rail-title">Products in this guide</p>
-    <ol class="rail-list">
-      ${items}
+    <p class="rail-title">${isBest ? 'Our top picks' : 'Products in this guide'}</p>
+    <ol class="rail-list">${items}
     </ol>
+    <a class="rail-more" href="#picks">See all ${list.length} picks</a>
   </div>
 </aside>`;
+}
+
+function renderInfographic(ig, art, articleUrl) {
+  const abs = `${SITE.url}${ig.src}`;
+  const embed = `<a href="${SITE.url}${articleUrl}"><img src="${abs}" alt="${escAttr(ig.alt)}" width="${ig.width}" height="${ig.height}" style="max-width:100%;height:auto"></a><br>Infographic by <a href="${SITE.url}/">${SITE.name}</a>`;
+  return `<figure class="infographic" id="infographic">
+  <img src="${ig.src}" alt="${escAttr(ig.alt)}" width="${ig.width}" height="${ig.height}" loading="lazy" decoding="async">
+  <figcaption>${ig.caption || ''} Free to share with a link back to ${SITE.name}.
+    <details class="embed"><summary>Embed this infographic</summary><textarea readonly rows="4" onclick="this.select()">${escAttr(embed)}</textarea></details>
+  </figcaption>
+</figure>`;
 }
 
 // -------------------------------------------------------------
@@ -347,7 +349,7 @@ function renderRail(products = DEFAULT_RAIL_PRODUCTS) {
 
 const allUrls = [];
 
-// 1. Generate Articles (Exact 1:1 Senior Learning Network layout)
+// 1. Generate Articles (seniorlearningnetwork roundup layout + Koray topical links)
 const articlesDir = path.join(ROOT, 'src', 'content', 'articles');
 ensureDir(articlesDir);
 const articleFiles = fs.readdirSync(articlesDir).filter(f => f.endsWith('.json'));
@@ -368,6 +370,9 @@ const articles = allArticles.filter(art => {
   if (!art.datePublished) return true;
   return new Date(art.datePublished) <= now;
 });
+const LIVE = new Set(articles.map(a => a.slug));
+const BY_SLUG = {};
+articles.forEach(a => { BY_SLUG[a.slug] = a; });
 
 console.log(`
 ========================================`);
@@ -378,49 +383,84 @@ console.log(`========================================
 // Sort newest first
 articles.sort((a, b) => new Date(b.datePublished) - new Date(a.datePublished));
 
+function renderTopicLinks(art, cat) {
+  const c = CLUSTER_OF[art.slug];
+  if (!c) return '';
+  const items = [];
+  if (c.lead !== art.slug && LIVE.has(c.lead)) {
+    items.push(`<li class="topic-lead"><span class="topic-tag">Start here</span><a href="/${c.lead}/">${BY_SLUG[c.lead].title}</a></li>`);
+  }
+  const sibs = c.support.filter(s => s !== art.slug && LIVE.has(s)).slice(0, 6);
+  sibs.forEach(s => items.push(`<li><a href="/${s}/">${BY_SLUG[s].title}</a></li>`));
+  if (!items.length) return '';
+  return `<section class="topic-links" aria-labelledby="more-in-topic">
+  <h2 id="more-in-topic">More in ${c.name}</h2>
+  <ul>${items.join('')}</ul>
+  <p class="topic-hub">Part of our <a href="/${cat.slug}/">${cat.name} guides</a>.</p>
+</section>`;
+}
+
 articles.forEach(art => {
   const articleUrl = `/${art.slug}/`;
   allUrls.push({ url: articleUrl, lastmod: art.dateModified || art.datePublished });
 
   const cat = SITE.categories.find(c => c.slug === art.categorySlug) || { name: 'Guides', slug: 'guides' };
+  const isBest = art.type === 'best';
+  const plist = productList(art);
+  const state = { glance: false, boxes: 0 };
 
-  // Helper to extract or assemble sections and TOC
-  let sectionsHtml = '';
-  let tocItems = '';
+  const bust = html => (html || '').replace(/src="(\/assets\/images\/[^"?]+)(?:\?[^"]*)?"/g, 'src="$1?v=3.0"');
+  const applyMarkers = html => html.replace(/\{\{link:([a-z0-9-]+)(?:\|([^}]+))?\}\}/g, (m, key, text) => {
+    const p = plist.find(x => x.key === key) || (PRODUCTS.items[key] && Object.assign({ key }, PRODUCTS.items[key]));
+    if (!p) throw new Error(`Link marker {{link:${key}}} in ${art.slug} has no product`);
+    return `<a class="amz" href="${amzUrl(p)}" ${AMZ_REL}><b>${text || p.name}</b></a>`;
+  }).replace(/(?:<p>\s*)?\{\{(picks|pick|product):?([a-z0-9-]*)\}\}(?:\s*<\/p>)?/g, (m, kind, key) => {
+    if (kind === 'picks') { state.glance = true; return renderGlance(plist, 'Our picks at a glance'); }
+    const idx = plist.findIndex(p => p.key === key);
+    if (idx < 0) throw new Error(`Marker {{${kind}:${key}}} in ${art.slug} is not in its products list`);
+    state.boxes++;
+    return kind === 'pick' ? renderPick(plist[idx], idx + 1) : renderPbox(plist[idx]);
+  });
+
   const headings = [];
+  const sectionBlocks = (art.sections || []).map(sec => {
+    const slugId = sec.heading.toLowerCase().replace(/<[^>]+>/g, '').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+    headings.push({ id: slugId, title: sec.heading.replace(/<[^>]+>/g, '') });
+    return `<h2 id="${slugId}">${sec.heading}</h2>\n${applyMarkers(bust(sec.content))}\n`;
+  });
 
-  if (art.sections && Array.isArray(art.sections)) {
-    art.sections.forEach((sec, idx) => {
-      const slugId = sec.heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
-      headings.push({ id: slugId, title: sec.heading });
-      const contentBusted = (sec.content || '').replace(/src="(\/assets\/images\/[^"?]+)(?:\?[^"]*)?"/g, 'src="$1?v=3.0"');
-      sectionsHtml += `<h2 id="${slugId}">${sec.heading}</h2>\n${contentBusted}\n`;
-    });
-  } else if (art.bodyHtml) {
-    // Parse H2s from bodyHtml and inject IDs
-    const contentBusted = (art.bodyHtml || '').replace(/src="(\/assets\/images\/[^"?]+)(?:\?[^"]*)?"/g, 'src="$1?v=3.0"');
-    sectionsHtml = contentBusted.replace(/<h2>(.*?)<\/h2>/gi, (match, title) => {
-      const slugId = title.toLowerCase().replace(/<[^>]+>/g, '').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
-      headings.push({ id: slugId, title: title.replace(/<[^>]+>/g, '') });
-      return `<h2 id="${slugId}">${title}</h2>`;
-    });
+  // Info articles without markers: product boxes after the 2nd and 4th sections.
+  if (state.boxes === 0 && !isBest) {
+    if (sectionBlocks.length > 1 && plist[1]) sectionBlocks[1] += renderPbox(plist[1]);
+    if (sectionBlocks.length > 3 && plist[2]) sectionBlocks[3] += renderPbox(plist[2]);
   }
+  const sectionsHtml = sectionBlocks.join('');
 
-  // FAQs as H2 or section
+  // Glance block: best pages put {{picks}} in the intro; info pages get a short
+  // "Gear for this job" glance after the takeaways.
+  const glanceHtml = state.glance ? '' : renderGlance(plist.slice(0, isBest ? plist.length : 3), isBest ? 'Our picks at a glance' : 'Gear that helps with this');
+  if (!state.glance) headings.unshift({ id: 'picks', title: isBest ? 'Our picks at a glance' : 'Gear that helps with this' });
+
+  // FAQs
   let faqHtml = '';
   if (art.faqs && art.faqs.length > 0) {
-    const faqId = "frequently-asked-questions";
-    headings.push({ id: faqId, title: "Frequently Asked Questions" });
+    const faqId = 'frequently-asked-questions';
+    headings.push({ id: faqId, title: 'Frequently Asked Questions' });
     const faqItems = art.faqs.map(f => `
-      <div style="margin:1.5rem 0;padding:1.2rem;background:var(--bg);border-radius:var(--radius);border:1px solid var(--line);">
-        <h3 style="margin-top:0;font-size:1.15rem;color:var(--primary);">${f.question}</h3>
-        <p style="margin:0.5rem 0 0;font-size:1.05rem;line-height:1.6;">${f.answer}</p>
-      </div>
-    `).join('');
+      <div class="faq-item">
+        <h3>${f.question}</h3>
+        <p>${f.answer}</p>
+      </div>`).join('');
     faqHtml = `<h2 id="${faqId}">Frequently Asked Questions</h2>\n${faqItems}`;
   }
 
-  tocItems = headings.map(h => `<li><a href="#${h.id}">${h.title}</a></li>`).join('');
+  const infographicHtml = art.infographic ? renderInfographic(art.infographic, art, articleUrl) : '';
+  const topicHtml = renderTopicLinks(art, cat);
+  const sourcesHtml = (art.sources && art.sources.length)
+    ? `<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">Sources</h2><ol>${art.sources.map(s => `<li>${s.url ? `<a href="${s.url}" rel="nofollow noopener" target="_blank">${s.name}</a>` : s.name}${s.note ? ` (${s.note})` : ''}</li>`).join('')}</ol></section>`
+    : '';
+
+  const tocItems = headings.map(h => `<li><a href="#${h.id}">${h.title}</a></li>`).join('');
 
   const formattedDate = new Date(art.dateModified || art.datePublished).toLocaleDateString('en-US', {
     month: 'long',
@@ -440,7 +480,8 @@ ${renderHead({
   categorySlug: cat.slug,
   datePublished: art.datePublished,
   dateModified: art.dateModified,
-  faqs: art.faqs
+  faqs: art.faqs,
+  image: art.infographic ? art.infographic.src : art.featuredImage
 })}
 </head>
 <body class="is-post">
@@ -477,15 +518,13 @@ ${renderHeader(articleUrl)}
     <!-- 2. CENTER MAIN COLUMN: Article Header & Prose -->
     <div>
       <article class="article">
-        <span class="kicker">${cat.name}</span>
+        <span class="kicker">${isBest ? 'Best picks' : cat.name}</span>
         <h1>${art.title}</h1>
-        <p class="meta">Updated on <time datetime="${art.dateModified || art.datePublished}">${formattedDate}</time> · By <a href="/about-us/">${art.author || SITE.author.name}</a> · <span>${art.readTime || '8 min read'}</span></p>
-        ${art.authorCredentials ? `<p class="author-cred">${art.authorCredentials}</p>` : ''}
-
-        <!-- NO HERO IMAGE IN INTRO (Per user exact instruction) -->
+        <p class="meta">Updated on <time datetime="${art.dateModified || art.datePublished}">${formattedDate}</time> · By <a href="/about-us/">${art.author || SITE.author.name}</a>${isBest ? '' : ` · <span>${art.readTime || '8 min read'}</span>`}</p>
+        <p class="disclosure-inline">As an Amazon Associate, we earn from qualifying purchases, at no extra cost to you.</p>
 
         <div class="prose">
-          <!-- Direct Answer Callout Component -->
+          ${art.intro ? applyMarkers(bust(art.intro)) : ''}
           ${art.directAnswer ? `
           <div class="answer">
             <div class="answer-label">
@@ -493,6 +532,7 @@ ${renderHeader(articleUrl)}
               Direct Answer
             </div>
             <p class="answer-text">${art.directAnswer}</p>
+            ${isBest ? '' : renderAnswerPick(plist[0])}
           </div>` : ''}
 
           <!-- Mobile Inline Accordion TOC -->
@@ -503,7 +543,6 @@ ${renderHeader(articleUrl)}
             </ol>
           </details>
 
-          <!-- Key Takeaways Box (carglassfix content pattern) -->
           ${art.keyTakeaways && art.keyTakeaways.length > 0 ? `
           <div class="takeaways-box">
             <h2>Key takeaways</h2>
@@ -512,14 +551,18 @@ ${renderHeader(articleUrl)}
             </ul>
           </div>` : ''}
 
+          ${glanceHtml}
           ${sectionsHtml}
+          ${infographicHtml}
           ${faqHtml}
+          ${topicHtml}
+          ${sourcesHtml}
         </div>
       </article>
     </div>
 
-    <!-- 3. RIGHT STICKY COLUMN: Products in this guide -->
-    ${renderRail(art.railProducts || CATEGORY_PRODUCTS[art.categorySlug] || DEFAULT_RAIL_PRODUCTS)}
+    <!-- 3. RIGHT STICKY COLUMN: Our top picks -->
+    ${renderRail(plist, isBest)}
   </div>
 </main>
 
@@ -616,28 +659,58 @@ ${renderFooter()}
   });
 }
 
-// 3. Generate Category Hubs
-SITE.categories.forEach(cat => {
-  const catUrl = `/${cat.slug}/`;
-  allUrls.push({ url: catUrl, lastmod: new Date().toISOString().split('T')[0] });
-
-  const catArticles = articles.filter(a => a.categorySlug === cat.slug);
-
-  const articleCards = catArticles.length > 0
-    ? `<ul class="cards">
-        ${catArticles.map(a => `
+// 3. Generate Category Hubs (pillar pages). Each hub lists its topic clusters from
+// src/content/topical-map.json: the cluster lead first ("Start here"), then its
+// supporting guides. Only published articles are listed.
+function hubCard(a, cat, isLead) {
+  return `
           <li>
-            <article class="card">
+            <article class="card${isLead ? ' card-lead' : ''}">
               <div class="card-body">
-                <span class="tag">${cat.name}</span>
+                <span class="tag">${isLead ? 'Start here' : cat.name}</span>
                 <h3><a href="/${a.slug}/">${a.title}</a></h3>
                 <p>${a.description}</p>
                 <time datetime="${a.datePublished}">${new Date(a.datePublished).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}</time>
               </div>
             </article>
-          </li>
-        `).join('')}
-       </ul>`
+          </li>`;
+}
+
+SITE.categories.forEach(cat => {
+  const catUrl = `/${cat.slug}/`;
+  allUrls.push({ url: catUrl, lastmod: new Date().toISOString().split('T')[0] });
+
+  const catArticles = articles.filter(a => a.categorySlug === cat.slug);
+  const clusters = TMAP.clusters.filter(c => c.pillar === cat.slug);
+  const listed = new Set();
+
+  const clusterSections = clusters.map(c => {
+    const slugs = [c.lead, ...c.support].filter(s => LIVE.has(s));
+    if (!slugs.length) return '';
+    slugs.forEach(s => listed.add(s));
+    const cards = slugs.map(s => hubCard(BY_SLUG[s], cat, s === c.lead)).join('');
+    return `
+  <section class="hub-cluster" id="${c.id}" aria-labelledby="${c.id}-h">
+    <h2 class="section-title" id="${c.id}-h">${c.name} <span class="hub-count">(${slugs.length})</span></h2>
+    <ul class="cards">${cards}
+    </ul>
+  </section>`;
+  }).join('');
+
+  // Articles of this category that sit in another pillar's cluster still show here.
+  const others = catArticles.filter(a => !listed.has(a.slug));
+  const otherSection = others.length ? `
+  <section class="hub-cluster" aria-labelledby="more-${cat.slug}">
+    <h2 class="section-title" id="more-${cat.slug}">More ${cat.name} guides (${others.length})</h2>
+    <ul class="cards">${others.map(a => hubCard(a, cat, false)).join('')}
+    </ul>
+  </section>` : '';
+
+  const clusterNav = clusters.filter(c => [c.lead, ...c.support].some(s => LIVE.has(s)))
+    .map(c => `<a class="chip" href="#${c.id}">${c.name}</a>`).join('');
+
+  const body = (clusterSections || otherSection)
+    ? `${clusterNav ? `<nav class="chips hub-nav" aria-label="Topics in ${cat.name}">${clusterNav}</nav>` : ''}${clusterSections}${otherSection}`
     : '<p style="color:var(--muted);padding:2rem 0;">Comprehensive technical guides for this cluster are currently being published. Check back shortly.</p>';
 
   const html = `<!doctype html>
@@ -660,11 +733,7 @@ ${renderHeader(catUrl)}
     <h1>${cat.name}</h1>
     <p class="lead">${cat.description}</p>
   </section>
-
-  <section style="margin:2.5rem 0;">
-    <h2 class="section-title" style="margin-bottom:1.5rem;">Available Engineering Guides (${catArticles.length})</h2>
-    ${articleCards}
-  </section>
+${body}
 </main>
 
 ${renderFooter()}
@@ -953,7 +1022,7 @@ const notFoundHtml = `<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page Not Found | ${SITE.name}</title>
 <meta name="robots" content="noindex, follow">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/style.css?v=4.0">
 </head>
 <body>
 
