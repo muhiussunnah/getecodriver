@@ -1,0 +1,60 @@
+{
+  "file": "../assets/images/tpms-light-flashing-sequence.webp",
+  "slug": "tire-pressure-light-flashing",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Flashing tire pressure light",
+  "title": "Flashes first, then stays on: the TPMS has a fault",
+  "subtitle": "What FMVSS No. 138 makes the tire pressure light do when the system malfunctions.",
+  "blocks": [
+    {
+      "title": "Seconds after start-up",
+      "type": "timeline",
+      "start": 0,
+      "end": 120,
+      "format": "{v} s",
+      "items": [
+        {
+          "at": 0,
+          "to": 60,
+          "label": "Flashes, at least 60 s",
+          "tone": "bad"
+        },
+        {
+          "at": 60,
+          "to": 90,
+          "label": "May flash up to 90 s",
+          "tone": "warn"
+        },
+        {
+          "at": 90,
+          "to": 120,
+          "label": "Then stays on",
+          "tone": "gray"
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "type": "callout",
+          "label": "Every start:",
+          "text": "the sequence repeats until the fault is fixed.",
+          "tone": "bad"
+        },
+        {
+          "type": "callout",
+          "label": "Solid from the start?",
+          "text": "a tire is 25% or more below the recommended pressure.",
+          "tone": "warn"
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    }
+  ],
+  "source": "49 CFR 571.138 (FMVSS No. 138) S4.2 and S4.4"
+}

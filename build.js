@@ -168,7 +168,7 @@ ${prevTag}${nextTag}<link rel="icon" type="image/x-icon" href="/favicon.ico?v=3.
 ${page.image ? `<meta property="og:image" content="${SITE.url}${page.image}">
 ` : ''}<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1F4D3A">
-<link rel="stylesheet" href="/assets/css/style.css?v=4.0">
+<link rel="stylesheet" href="/assets/css/style.css?v=4.1">
 ${schemaBlocks}`;
 }
 
@@ -312,6 +312,94 @@ function renderAnswerPick(p) {
 </div>`;
 }
 
+// Calculators: an article with "calculator": "mpg" | "ev-cost" gets a working tool as its centerpiece,
+// right after the intro. Defaults are sourced in the article text (EIA 2025 averages).
+const CALC_TITLES = { 'mpg': 'MPG calculator', 'ev-cost': 'EV charging cost calculator' };
+function calcField(id, label, value, step, unit) {
+  return `<label class="calc-field" for="${id}"><span>${label}</span><span class="calc-input"><input id="${id}" type="number" inputmode="decimal" min="0" step="${step}" value="${value}">${unit ? `<em>${unit}</em>` : ''}</span></label>`;
+}
+function calcOut(id, label) {
+  return `<div class="calc-out"><span class="calc-val" id="${id}">-</span><span class="calc-lab">${label}</span></div>`;
+}
+function renderCalculator(kind) {
+  if (kind === 'mpg') {
+    return `<section class="calc" id="calculator" aria-labelledby="calculator-h">
+  <h2 id="calculator-h">MPG calculator</h2>
+  <p class="calc-help">Fill the tank, reset the trip meter, drive, then fill again. Enter the trip miles and the gallons from the second fill-up.</p>
+  <div class="calc-grid">
+    ${calcField('mpg-miles', 'Miles driven', 300, '1', 'mi')}
+    ${calcField('mpg-gal', 'Gallons to refill', 10, '0.001', 'gal')}
+    ${calcField('mpg-price', 'Price per gallon', 3.10, '0.01', '$')}
+  </div>
+  <div class="calc-results" aria-live="polite">
+    ${calcOut('mpg-out', 'miles per gallon')}
+    ${calcOut('mpg-l100', 'liters per 100 km')}
+    ${calcOut('mpg-cpm', 'fuel cost per mile')}
+    ${calcOut('mpg-c100', 'fuel cost per 100 miles')}
+  </div>
+  <p class="calc-note">Default price: US average for regular gasoline in 2025, $3.10 a gallon (EIA). Liters per 100 km = 235.215 ÷ MPG.</p>
+</section>
+<script>
+(function(){
+  function v(id){var n=parseFloat(document.getElementById(id).value);return isFinite(n)?n:0;}
+  function set(id,t){document.getElementById(id).textContent=t;}
+  function run(){
+    var mi=v('mpg-miles'),g=v('mpg-gal'),p=v('mpg-price');
+    if(mi<=0||g<=0){['mpg-out','mpg-l100','mpg-cpm','mpg-c100'].forEach(function(i){set(i,'-');});return;}
+    var mpg=mi/g;
+    set('mpg-out',mpg.toFixed(1));
+    set('mpg-l100',(235.215/mpg).toFixed(1));
+    set('mpg-cpm','$'+(p/mpg).toFixed(3));
+    set('mpg-c100','$'+(100*p/mpg).toFixed(2));
+  }
+  ['mpg-miles','mpg-gal','mpg-price'].forEach(function(i){document.getElementById(i).addEventListener('input',run);});
+  run();
+})();
+</script>`;
+  }
+  if (kind === 'ev-cost') {
+    return `<section class="calc" id="calculator" aria-labelledby="calculator-h">
+  <h2 id="calculator-h">EV charging cost calculator</h2>
+  <p class="calc-help">Use your car's kWh/100 mi rating from fueleconomy.gov and the price per kWh on your power bill. Set the share of fast charging if you use public DC chargers.</p>
+  <div class="calc-grid">
+    ${calcField('ev-miles', 'Miles per month', 1000, '10', 'mi')}
+    ${calcField('ev-eff', 'Car efficiency', 30, '0.5', 'kWh/100 mi')}
+    ${calcField('ev-home', 'Home electricity', 17.3, '0.1', '¢/kWh')}
+    ${calcField('ev-dc', 'Fast-charger price', 0.48, '0.01', '$/kWh')}
+    ${calcField('ev-share', 'Share fast-charged', 0, '5', '%')}
+    ${calcField('ev-mpg', 'Gas car to compare', 30, '1', 'MPG')}
+    ${calcField('ev-gas', 'Gas price', 3.10, '0.01', '$/gal')}
+  </div>
+  <div class="calc-results" aria-live="polite">
+    ${calcOut('ev-month', 'charging cost per month')}
+    ${calcOut('ev-c100', 'cost per 100 miles')}
+    ${calcOut('ev-full', 'per kWh you pay on average')}
+    ${calcOut('ev-gasm', 'gas cost for the same miles')}
+  </div>
+  <p class="calc-note">Defaults: 17.3¢/kWh is the 2025 US average residential price (EIA); $3.10 is the 2025 average for regular gasoline (EIA); $0.48/kWh is a reported Electrify America non-member rate (prices vary by station). 30 kWh/100 mi is an example; enter your car's rating.</p>
+</section>
+<script>
+(function(){
+  var ids=['ev-miles','ev-eff','ev-home','ev-dc','ev-share','ev-mpg','ev-gas'];
+  function v(id){var n=parseFloat(document.getElementById(id).value);return isFinite(n)?n:0;}
+  function set(id,t){document.getElementById(id).textContent=t;}
+  function money(n){return '$'+(n>=100?n.toFixed(0):n.toFixed(2));}
+  function run(){
+    var mi=v('ev-miles'),eff=v('ev-eff'),home=v('ev-home')/100,dc=v('ev-dc'),sh=Math.min(Math.max(v('ev-share'),0),100)/100,mpg=v('ev-mpg'),gas=v('ev-gas');
+    var kwh=mi*eff/100,price=home*(1-sh)+dc*sh,cost=kwh*price;
+    set('ev-month',money(cost));
+    set('ev-c100',eff>0?money(eff*price):'-');
+    set('ev-full','$'+price.toFixed(3));
+    set('ev-gasm',mpg>0?money(mi/mpg*gas):'-');
+  }
+  ids.forEach(function(i){document.getElementById(i).addEventListener('input',run);});
+  run();
+})();
+</script>`;
+  }
+  throw new Error('Unknown calculator: ' + kind);
+}
+
 function renderRail(list, isBest) {
   const shown = list.slice(0, 7);
   const items = shown.map((p, i) => `
@@ -440,6 +528,8 @@ articles.forEach(art => {
   // "Gear for this job" glance after the takeaways.
   const glanceHtml = state.glance ? '' : renderGlance(plist.slice(0, isBest ? plist.length : 3), isBest ? 'Our picks at a glance' : 'Gear that helps with this');
   if (!state.glance) headings.unshift({ id: 'picks', title: isBest ? 'Our picks at a glance' : 'Gear that helps with this' });
+  const calcHtml = art.calculator ? renderCalculator(art.calculator) : '';
+  if (art.calculator) headings.unshift({ id: 'calculator', title: CALC_TITLES[art.calculator] });
 
   // FAQs
   let faqHtml = '';
@@ -525,6 +615,7 @@ ${renderHeader(articleUrl)}
 
         <div class="prose">
           ${art.intro ? applyMarkers(bust(art.intro)) : ''}
+          ${calcHtml}
           ${art.directAnswer ? `
           <div class="answer">
             <div class="answer-label">
@@ -1022,7 +1113,7 @@ const notFoundHtml = `<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page Not Found | ${SITE.name}</title>
 <meta name="robots" content="noindex, follow">
-<link rel="stylesheet" href="/assets/css/style.css?v=4.0">
+<link rel="stylesheet" href="/assets/css/style.css?v=4.1">
 </head>
 <body>
 

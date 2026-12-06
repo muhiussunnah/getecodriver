@@ -1,0 +1,119 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-often-to-rotate-tires-infographic.webp",
+  "slug": "how-often-to-rotate-tires",
+  "kicker": "Tire care",
+  "title": "How often should you rotate your tires?",
+  "subtitle": "The intervals tire makers publish, the right pattern for your car and the checks after every rotation.",
+  "hero": {
+    "value": "5,000 mi",
+    "label": "a safe default that meets all three tire makers' advice",
+    "note": "Unless your owner's manual says otherwise"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "What the tire makers say",
+      "icon": "info",
+      "columns": [
+        "Source",
+        "Rotate every"
+      ],
+      "rows": [
+        [
+          "Goodyear (via AAA)",
+          "3,000-6,000 miles"
+        ],
+        [
+          "Bridgestone",
+          "5,000 miles"
+        ],
+        [
+          "Michelin",
+          "6,000-8,000 miles"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Pick the pattern",
+      "icon": "car",
+      "columns": [
+        "Car or tire",
+        "Pattern"
+      ],
+      "rows": [
+        [
+          "Front-wheel drive",
+          "Forward cross"
+        ],
+        [
+          "Rear-wheel, 4WD, most AWD",
+          "Rearward cross"
+        ],
+        [
+          "Directional tires",
+          "Front to back, same side"
+        ],
+        [
+          "Different front and rear sizes",
+          "Side to side"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Check after every rotation",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Torque the lug nuts",
+          "text": "Star pattern; recheck after a short drive.",
+          "icon": "tool"
+        },
+        {
+          "title": "Set pressure by axle",
+          "text": "Use the door-jamb numbers.",
+          "icon": "info"
+        },
+        {
+          "title": "Relearn the TPMS",
+          "text": "If your dash shows each wheel.",
+          "icon": "alert"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Why it pays",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "up to 3%",
+          "label": "better MPG with correct tire pressure (fueleconomy.gov)",
+          "icon": "percent",
+          "tone": "green"
+        },
+        {
+          "value": "4 at once",
+          "label": "tires wear out together",
+          "icon": "check",
+          "tone": "blue"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Directional tires",
+      "text": "Never cross-rotate them. Move them front to back on the same side (AAA).",
+      "icon": "alert",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "Bridgestone: Tire rotation",
+    "Michelin: Tire rotation",
+    "AAA Mountain West: When to rotate tires",
+    "fueleconomy.gov: Keeping your vehicle in shape"
+  ]
+}

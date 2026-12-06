@@ -1,0 +1,148 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/mpg-calculator-infographic.webp",
+  "slug": "mpg-calculator",
+  "kicker": "Fuel economy",
+  "title": "How to calculate your real MPG",
+  "subtitle": "The fill-up method, fuel cost by MPG and metric conversions.",
+  "hero": {
+    "value": "25 MPG",
+    "label": "from 250 miles on 10 gallons",
+    "note": "MPG = miles driven / gallons used"
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "The fill-up method",
+      "icon": "drop",
+      "items": [
+        {
+          "title": "Fill the tank",
+          "text": "Stop at the first click.",
+          "icon": "drop"
+        },
+        {
+          "title": "Reset the trip meter",
+          "text": "Or note the odometer.",
+          "icon": "clock"
+        },
+        {
+          "title": "Drive normally",
+          "text": "Until you need fuel.",
+          "icon": "car"
+        },
+        {
+          "title": "Refill and note the gallons",
+          "text": "From the pump or receipt.",
+          "icon": "info"
+        },
+        {
+          "title": "Divide miles by gallons",
+          "text": "Average 3 or more tanks.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Fuel cost per 100 miles at $3.10 a gallon",
+      "icon": "dollar",
+      "unit": "",
+      "max": 16,
+      "items": [
+        {
+          "label": "20 MPG",
+          "value": 15.5,
+          "text": "$15.50",
+          "tone": "red"
+        },
+        {
+          "label": "25 MPG",
+          "value": 12.4,
+          "text": "$12.40",
+          "tone": "amber"
+        },
+        {
+          "label": "30 MPG",
+          "value": 10.33,
+          "text": "$10.33",
+          "tone": "blue"
+        },
+        {
+          "label": "35 MPG",
+          "value": 8.86,
+          "text": "$8.86",
+          "tone": "blue"
+        },
+        {
+          "label": "40 MPG",
+          "value": 7.75,
+          "text": "$7.75",
+          "tone": "green"
+        },
+        {
+          "label": "50 MPG",
+          "value": 6.2,
+          "text": "$6.20",
+          "tone": "green"
+        }
+      ],
+      "note": "Price / MPG x 100 at the 2025 EIA average (our arithmetic)."
+    },
+    {
+      "type": "table",
+      "title": "MPG to metric",
+      "icon": "layers",
+      "columns": [
+        "US MPG",
+        "L/100 km",
+        "km/L"
+      ],
+      "rows": [
+        [
+          "20",
+          "11.8",
+          "8.5"
+        ],
+        [
+          "25",
+          "9.4",
+          "10.6"
+        ],
+        [
+          "30",
+          "7.8",
+          "12.8"
+        ],
+        [
+          "35",
+          "6.7",
+          "14.9"
+        ],
+        [
+          "40",
+          "5.9",
+          "17.0"
+        ],
+        [
+          "50",
+          "4.7",
+          "21.3"
+        ]
+      ],
+      "note": "L/100 km = 235.215 / MPG; km/L = MPG x 0.425 (US gallons)."
+    },
+    {
+      "type": "fact",
+      "title": "Accuracy tip",
+      "text": "Pumps click off at slightly different levels, so one tank can be off. Average at least three fill-ups.",
+      "icon": "info",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "Kelley Blue Book; NAPA Know How: How to calculate MPG",
+    "EIA: US retail gasoline prices in 2025",
+    "Conversions and costs: Get Eco Driver arithmetic"
+  ]
+}

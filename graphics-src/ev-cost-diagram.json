@@ -1,0 +1,51 @@
+{
+  "file": "../assets/images/ev-charging-cost-vs-gas-per-100-miles.webp",
+  "slug": "how-much-does-it-cost-to-charge-an-electric-car",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "EV charging cost",
+  "title": "Home charging costs about half as much as gas per mile",
+  "subtitle": "Cost per 100 miles: an EV using 30 kWh per 100 miles versus gas cars at $3.10 a gallon.",
+  "blocks": [
+    {
+      "title": "Cost per 100 miles",
+      "type": "bars",
+      "unit": "",
+      "max": 16,
+      "items": [
+        {
+          "label": "EV, home at 17.3¢/kWh",
+          "value": 5.19,
+          "text": "$5.19",
+          "tone": "ok"
+        },
+        {
+          "label": "EV, fast at $0.36/kWh",
+          "value": 10.8,
+          "text": "$10.80",
+          "tone": "teal"
+        },
+        {
+          "label": "Gas car, 30 MPG",
+          "value": 10.33,
+          "text": "$10.33",
+          "tone": "warn"
+        },
+        {
+          "label": "Gas car, 25 MPG",
+          "value": 12.4,
+          "text": "$12.40",
+          "tone": "warn"
+        },
+        {
+          "label": "EV, fast at $0.48/kWh",
+          "value": 14.4,
+          "text": "$14.40",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "EIA 2025 averages (17.30¢/kWh home, $3.10/gal); Electrify America rates as reported by InsideEVs; our arithmetic"
+}

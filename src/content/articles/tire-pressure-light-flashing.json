@@ -1,0 +1,114 @@
+{
+  "slug": "tire-pressure-light-flashing",
+  "title": "Tire Pressure Light Flashing? What a Blinking TPMS Light Means and How to Fix It",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "description": "A tire pressure light that flashes for 60 to 90 seconds, then stays on, means a TPMS fault, not a low tire. Causes, what to check first and how to fix it.",
+  "datePublished": "2026-12-08T15:52:00+00:00",
+  "dateModified": "2026-12-08T15:52:00+00:00",
+  "readTime": "8 min read",
+  "products": [
+    {
+      "key": "tpms-relearn-tool",
+      "score": 9.6,
+      "bestFor": "Finding the dead sensor and running a relearn"
+    },
+    {
+      "key": "autel-mx-sensor",
+      "score": 9.3,
+      "bestFor": "Replacing a sensor with a dead battery"
+    },
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 9.2,
+      "bestFor": "Checking pressures while the system is down"
+    }
+  ],
+  "intro": "<p>A flashing tire pressure light is a different warning from a solid one. A solid light means a tire is low; a light that flashes first and then stays on means the tire pressure monitoring system (TPMS) itself has a fault. Until it is fixed, the system is not watching your tires, so check them by hand with a {{link:astroai-digital-tire-gauge|tire pressure gauge}}.</p>",
+  "directAnswer": "A tire pressure light that flashes for about 60 to 90 seconds after you start the car and then stays on means the TPMS has a malfunction. Federal rule FMVSS 138 requires this flash-then-solid pattern for system faults, and it repeats at every start until the fault is fixed. The most common causes are a sensor with a dead battery, a sensor damaged during tire service, a spare or new wheel without a sensor, or a relearn that was never done.",
+  "keyTakeaways": [
+    "<b>Flashing then solid:</b> TPMS fault. The system cannot monitor one or more tires.",
+    "<b>Solid from the start:</b> low tire. A tire is 25% or more below the recommended pressure.",
+    "<b>The rule:</b> FMVSS 138 sets the flash at 60 to 90 seconds, then steady, at every start-up.",
+    "<b>Common cause:</b> a sensor battery at the end of its life; the battery is sealed, so the sensor is replaced.",
+    "<b>Meanwhile:</b> check all four tires with a gauge until the system is repaired."
+  ],
+  "sections": [
+    {
+      "heading": "What does a flashing tire pressure light mean?",
+      "content": "<p>A flashing tire pressure light means the tire pressure monitoring system has detected a fault in itself. It does not tell you whether any tire is low, because a faulty system may not be reading every tire.</p><p>The pattern comes from Federal Motor Vehicle Safety Standard 138. When the system detects a malfunction, the warning light must flash for at least 60 seconds and no more than 90 seconds, then stay on. The same sequence repeats at every start-up until the fault is corrected.</p><div class=\"scroll\"><table><thead><tr><th>What you see</th><th>What it means</th><th>What to do</th></tr></thead><tbody><tr><td>Light flashes 60 to 90 seconds, then stays on</td><td>TPMS malfunction</td><td>Check pressures by hand; get the system diagnosed</td></tr><tr><td>Light comes on solid and stays on</td><td>One or more tires 25% or more below the recommended pressure</td><td>Check and inflate to the door-jamb pressure</td></tr><tr><td>Light comes on in the cold, goes off after driving</td><td>Pressure near the warning threshold</td><td>Inflate to the recommended cold pressure</td></tr></tbody></table></div><p>For the solid light and how to clear it, see <a href=\"/how-to-reset-tire-pressure-light/\">what the tire pressure light means and how to reset it</a>.</p>"
+    },
+    {
+      "heading": "How long does the TPMS light flash before it stays on?",
+      "content": "<p>The TPMS light flashes for 60 to 90 seconds, then stays on for the rest of the drive. Each carmaker picks a time inside that window, so one car may flash for a minute and another for a minute and a half.</p><figure class=\"diagram\"><img src=\"/assets/images/tpms-light-flashing-sequence.webp\" alt=\"Diagram: what a TPMS fault looks like after start-up. The tire pressure light flashes for at least 60 and at most 90 seconds, then stays on steadily for the rest of the drive. The sequence repeats at every start until the fault is fixed. A solid light from the start means a tire is 25% or more below the recommended pressure.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>The flash-then-solid sequence that FMVSS 138 requires for a TPMS fault.</figcaption></figure><p>If you only notice the light after a few minutes of driving, it will look like a normal solid warning. Restart the car and watch the light for the first 90 seconds to tell the two warnings apart.</p>"
+    },
+    {
+      "heading": "What causes a flashing tire pressure light?",
+      "content": "<p>A flashing tire pressure light is caused by anything that stops the system from hearing a sensor or trusting its reading. These are the usual causes, roughly from most to least common:</p><ul><li><b>Dead sensor battery.</b> Each wheel sensor runs on a sealed battery. Schrader says its sensor batteries can last 7 to 10 years depending on driving; once one dies, the sensor stops transmitting.</li><li><b>Sensor damaged during tire service.</b> A sensor or its valve stem can be broken when a tire is mounted or removed.</li><li><b>Relearn not done.</b> After a rotation or new sensors, some cars must relearn which sensor sits at which wheel.</li><li><b>Spare tire on the car.</b> Most spares have no sensor, so the system loses one wheel.</li><li><b>New wheels without sensors.</b> Aftermarket or winter wheels without sensors trigger the same fault.</li><li><b>Receiver, antenna or module fault.</b> Less common, and needs a shop scan.</li></ul><p>A rotation is a frequent trigger, because it is the moment sensors are handled and wheel positions change; see <a href=\"/how-often-to-rotate-tires/\">how often to rotate tires</a>.</p>"
+    },
+    {
+      "heading": "Is it safe to drive with a flashing tire pressure light?",
+      "content": "<p>The car is usually safe to drive, but the warning system is not protecting you. A tire could lose air and the light would not change, because it is already on for the fault.</p><p>Until the system is fixed, do this:</p><ol><li>Check all four tires with a gauge, cold, before driving.</li><li>Inflate each tire to the pressure on the driver's door-jamb sticker.</li><li>Repeat the check every week and before long trips.</li><li>Book a TPMS diagnosis soon rather than driving on it for months.</li></ol>{{product:astroai-digital-tire-gauge}}<p>Cold mornings make pressures drop, so manual checks matter more in winter; see <a href=\"/does-cold-weather-reduce-tire-pressure/\">how cold weather reduces tire pressure</a>.</p>"
+    },
+    {
+      "heading": "How do you fix a flashing tire pressure light?",
+      "content": "<p>You fix a flashing tire pressure light by finding which sensor the system cannot hear and then relearning, repairing or replacing it. Work through these steps in order:</p><ol><li><b>Rule out the easy causes.</b> Is the spare on the car, or were the wheels changed? Put a wheel with a sensor back on, or add a sensor to the new wheel.</li><li><b>Run the relearn.</b> If the tires were just rotated or sensors replaced, follow the relearn in your owner's manual.</li><li><b>Read the sensors.</b> A TPMS tool triggers each sensor and shows which one does not answer, its pressure and often its battery status.</li><li><b>Replace the failed sensor.</b> The battery is sealed inside, so a sensor with a dead battery is replaced as a whole unit and then programmed to the car.</li><li><b>Scan for module faults.</b> If every sensor answers and the light still flashes, a shop scan of the TPMS module and antenna is next.</li></ol>{{product:tpms-relearn-tool}}<p>If the sensors are the same age, the others are likely to fail soon too. Replacing them together during a tire change saves a second dismount.</p>{{product:autel-mx-sensor}}"
+    },
+    {
+      "heading": "Does a broken TPMS cost you fuel?",
+      "content": "<p>A broken TPMS does not burn fuel by itself, but it removes the warning that catches slow leaks. Underinflated tires roll with more resistance, and the US Department of Energy says keeping tires at the correct pressure can improve gas mileage by up to 3%.</p><p>The numbers behind that are in <a href=\"/how-much-does-tire-pressure-affect-mpg/\">how much tire pressure affects MPG</a>. Weekly manual checks keep the fuel cost and the safety risk down until the system is repaired.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/tire-pressure-light-flashing-infographic.webp",
+    "width": 1200,
+    "height": 3394,
+    "alt": "Infographic: flashing tire pressure light. 60 to 90 seconds of flashing, then a steady light, means a TPMS fault (FMVSS 138); a light that is solid from the start means a tire is 25% low. Usual causes are a dead sensor battery, a damaged sensor, a missed relearn and a spare or new wheels without sensors, plus the fix steps in order.",
+    "caption": "Flashing vs solid tire pressure light, causes and fixes, in one image."
+  },
+  "faqs": [
+    {
+      "question": "What is the difference between a flashing and a solid tire pressure light?",
+      "answer": "A light that flashes for 60 to 90 seconds and then stays on means a TPMS fault. A light that is solid from the start means one or more tires are 25% or more below the recommended pressure."
+    },
+    {
+      "question": "Can low tire pressure make the TPMS light flash?",
+      "answer": "No. Low pressure turns the light on solid. A flashing light points to a system fault, such as a dead sensor battery, a missing sensor or a relearn that was not done."
+    },
+    {
+      "question": "Will a flashing TPMS light go away on its own?",
+      "answer": "Usually not. FMVSS 138 requires the flash-then-solid sequence at every start-up until the fault is corrected. A light that clears after a spare is removed or a relearn is done was a missing-sensor or position problem."
+    },
+    {
+      "question": "How long do TPMS sensor batteries last?",
+      "answer": "Schrader says its sensor batteries can last 7 to 10 years depending on driving. The battery is sealed inside the sensor, so the whole sensor is replaced when it dies."
+    },
+    {
+      "question": "Can the spare tire cause a flashing tire pressure light?",
+      "answer": "Yes. Most spares have no sensor, so the system loses contact with one wheel and shows the fault. The light should stop flashing once the original wheel with its sensor is back on."
+    }
+  ],
+  "sources": [
+    {
+      "name": "49 CFR 571.138, FMVSS 138: Tire pressure monitoring systems (Cornell LII)",
+      "url": "https://www.law.cornell.edu/cfr/text/49/571.138"
+    },
+    {
+      "name": "Schrader TPMS FAQ (via CARiD): sensor battery life",
+      "url": "https://www.carid.com/schrader/info/tpms-faq.html"
+    },
+    {
+      "name": "Tire Review: Dead TPMS sensor battery",
+      "url": "https://www.tirereview.com/dead-sensor-battery/"
+    },
+    {
+      "name": "Tire Review: TPMS and the spare tire",
+      "url": "https://www.tirereview.com/spare-tire-tpms/"
+    },
+    {
+      "name": "fueleconomy.gov: Keeping your vehicle in shape",
+      "url": "https://www.fueleconomy.gov/feg/maintain.jsp"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "file": "../assets/images/car-battery-life-by-climate.webp",
+  "slug": "how-long-does-a-car-battery-last",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Car battery life",
+  "title": "Heat, not cold, decides how long a car battery lasts",
+  "subtitle": "Average car battery life by US region, as reported by AAA.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Average battery life by region (AAA)",
+          "type": "bars",
+          "unit": " mo",
+          "max": 72,
+          "items": [
+            {
+              "label": "Far northern US",
+              "value": 58,
+              "text": "58+ months",
+              "tone": "ok"
+            },
+            {
+              "label": "Far southern US",
+              "value": 41,
+              "text": "under 41 months",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "3-5 yrs",
+              "label": "typical car battery life, all US (AAA)",
+              "tone": "teal"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        2,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Also shortens life:",
+      "text": "a loose hold-down, short trips only, weeks parked and a faulty charging system.",
+      "tone": "warn"
+    }
+  ],
+  "source": "AAA: How long do car batteries last?; AAA Central Penn"
+}

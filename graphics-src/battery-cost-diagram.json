@@ -1,0 +1,39 @@
+{
+  "file": "../assets/images/car-battery-replacement-cost-ranges.webp",
+  "slug": "car-battery-replacement-cost",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Car battery replacement cost",
+  "title": "Car batteries cost $170 to $300; AGM up to double",
+  "subtitle": "Car battery prices in Consumer Reports battery ratings.",
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "$170-$187",
+          "label": "average battery price (two CR ratings updates)",
+          "tone": "teal"
+        },
+        {
+          "value": "$200-$300",
+          "label": "top-rated batteries in most sizes",
+          "tone": "ok"
+        },
+        {
+          "value": "+40-100%",
+          "label": "AGM price versus a flooded battery",
+          "tone": "warn"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Size matters:",
+      "text": "groups 48 and 65 cost more; 24/24F and 51R cost less.",
+      "tone": "gray"
+    }
+  ],
+  "source": "Consumer Reports car battery ratings and buying guide"
+}

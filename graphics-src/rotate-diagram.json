@@ -1,0 +1,73 @@
+{
+  "file": "../assets/images/tire-rotation-interval-by-maker.webp",
+  "slug": "how-often-to-rotate-tires",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Tire rotation",
+  "title": "Every 5,000 miles fits every major tire maker's advice",
+  "subtitle": "Rotation intervals published by three tire makers, and the pattern by drivetrain.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Rotation interval, thousand miles",
+          "type": "ranges",
+          "unit": "k",
+          "min": 0,
+          "max": 10,
+          "items": [
+            {
+              "label": "Goodyear (via AAA)",
+              "lo": 3,
+              "hi": 6,
+              "text": "3,000-6,000 mi",
+              "tone": "teal"
+            },
+            {
+              "label": "Bridgestone",
+              "lo": 5,
+              "hi": 5,
+              "text": "5,000 mi",
+              "tone": "ok"
+            },
+            {
+              "label": "Michelin",
+              "lo": 6,
+              "hi": 8,
+              "text": "6,000-8,000 mi",
+              "tone": "teal"
+            }
+          ]
+        },
+        {
+          "title": "Pattern",
+          "type": "table",
+          "columns": [
+            "Car or tire",
+            "Pattern"
+          ],
+          "rows": [
+            [
+              "Front-wheel drive",
+              "Forward cross"
+            ],
+            [
+              "Rear, 4WD, most AWD",
+              "Rearward cross"
+            ],
+            [
+              "Directional tires",
+              "Front to back only"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    }
+  ],
+  "source": "Bridgestone; Michelin; AAA Mountain West (Goodyear interval). Owner's manual comes first."
+}

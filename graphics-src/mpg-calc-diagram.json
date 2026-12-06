@@ -1,0 +1,57 @@
+{
+  "file": "../assets/images/mpg-calculator-fuel-cost-per-year.webp",
+  "slug": "mpg-calculator",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Fuel cost by MPG",
+  "title": "Going from 25 to 30 MPG saves about $248 a year",
+  "subtitle": "Yearly fuel cost for 12,000 miles at $3.10 a gallon, the 2025 US average for regular gasoline.",
+  "blocks": [
+    {
+      "title": "Fuel cost for 12,000 miles",
+      "type": "bars",
+      "unit": "",
+      "max": 2000,
+      "items": [
+        {
+          "label": "20 MPG",
+          "value": 1860,
+          "text": "$1,860",
+          "tone": "bad"
+        },
+        {
+          "label": "25 MPG",
+          "value": 1488,
+          "text": "$1,488",
+          "tone": "warn"
+        },
+        {
+          "label": "30 MPG",
+          "value": 1240,
+          "text": "$1,240",
+          "tone": "teal"
+        },
+        {
+          "label": "35 MPG",
+          "value": 1063,
+          "text": "$1,063",
+          "tone": "teal"
+        },
+        {
+          "label": "40 MPG",
+          "value": 930,
+          "text": "$930",
+          "tone": "ok"
+        },
+        {
+          "label": "50 MPG",
+          "value": 744,
+          "text": "$744",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EIA: 2025 average regular gasoline $3.10/gal. Cost = 12,000 / MPG x $3.10 (our arithmetic)"
+}

@@ -1,0 +1,129 @@
+{
+  "slug": "how-much-does-it-cost-to-charge-an-electric-car",
+  "title": "How Much Does It Cost to Charge an Electric Car? Home vs Fast Charging",
+  "categorySlug": "ev-charging-and-range",
+  "categoryName": "EV Charging & Range",
+  "type": "info",
+  "calculator": "ev-cost",
+  "description": "Cost to charge an electric car: about $5 per 100 miles at home at the 2025 average 17.3 cents/kWh, versus $10 to $14 at fast chargers. Calculator and per-mile tables.",
+  "datePublished": "2026-12-08T12:18:00+00:00",
+  "dateModified": "2026-12-08T12:18:00+00:00",
+  "readTime": "9 min read",
+  "products": [
+    {
+      "key": "emporia-level-2-charger",
+      "score": 9.6,
+      "bestFor": "Cheap, fast home charging on a schedule"
+    },
+    {
+      "key": "emporia-vue-3-energy-monitor",
+      "score": 9.3,
+      "bestFor": "Measuring what your car really draws"
+    },
+    {
+      "key": "lectron-portable-level-2-charger",
+      "score": 9.1
+    },
+    {
+      "key": "schumacher-sc1455-ev-charger",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>Charging an electric car costs the kWh it uses multiplied by the price you pay for each kWh. Home charging is usually the cheapest way to drive any car, and public fast charging can cost more than gas. Enter your own numbers in the calculator below; with a {{link:emporia-level-2-charger|Level 2 home charger}} on an off-peak schedule, most of your miles land at the cheap end.</p>",
+  "directAnswer": "Charging an electric car at home costs about $5 per 100 miles for a typical EV using 30 kWh per 100 miles at the 2025 US average residential price of 17.3 cents per kWh. That is about $52 for 1,000 miles. Public fast charging at $0.36 to $0.48 per kWh costs about $11 to $14 per 100 miles, close to or above a 30 MPG gas car at $3.10 a gallon ($10.33).",
+  "keyTakeaways": [
+    "<b>Formula:</b> cost = kWh used x price per kWh. kWh used = miles x (kWh/100 mi) / 100.",
+    "<b>Home:</b> about $5.19 per 100 miles at 30 kWh/100 mi and 17.3 cents/kWh (EIA 2025 average).",
+    "<b>Fast charging:</b> $10.80 to $14.40 per 100 miles at reported $0.36 to $0.48/kWh rates.",
+    "<b>Gas comparison:</b> a 30 MPG car at $3.10 a gallon costs $10.33 per 100 miles.",
+    "<b>Losses:</b> 10% to 16% of the energy from the wall is lost while charging (DOE)."
+  ],
+  "sections": [
+    {
+      "heading": "How much does it cost to charge an electric car at home?",
+      "content": "<p>Home charging costs your car's kWh per 100 miles multiplied by your electricity price. The US average residential price was 17.3 cents per kWh in 2025, according to the EIA. At that price, an EV rated at 30 kWh per 100 miles costs $5.19 to drive 100 miles.</p><div class=\"scroll\"><table><thead><tr><th>Car efficiency</th><th>Cost per 100 miles</th><th>Cost per 1,000 miles</th></tr></thead><tbody><tr><td>25 kWh/100 mi</td><td>$4.33</td><td>$43.25</td></tr><tr><td>30 kWh/100 mi</td><td>$5.19</td><td>$51.90</td></tr><tr><td>35 kWh/100 mi</td><td>$6.06</td><td>$60.55</td></tr><tr><td>40 kWh/100 mi</td><td>$6.92</td><td>$69.20</td></tr><tr><td>50 kWh/100 mi</td><td>$8.65</td><td>$86.50</td></tr></tbody></table></div><p>Costs use 17.3 cents per kWh (our arithmetic). Your car's rating is on its window sticker and on fueleconomy.gov; for example, the 2025 Audi Q6 e-tron is rated 32 to 34 kWh per 100 miles depending on trim. Your power bill shows your price per kWh, and many utilities charge less at night.</p>{{product:emporia-level-2-charger}}"
+    },
+    {
+      "heading": "Is charging an EV cheaper than buying gas?",
+      "content": "<p>Charging at home is about half the cost of gas per mile for a typical EV, while fast charging is often about the same as gas or more. The comparison below uses the same 30 kWh per 100 miles EV and 2025 average prices.</p><figure class=\"diagram\"><img src=\"/assets/images/ev-charging-cost-vs-gas-per-100-miles.webp\" alt=\"Diagram: cost per 100 miles. EV home charging at 17.3 cents per kWh costs $5.19; EV fast charging at $0.36 per kWh costs $10.80; a 30 MPG gas car at $3.10 a gallon costs $10.33; a 25 MPG gas car costs $12.40; EV fast charging at $0.48 per kWh costs $14.40.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Cost per 100 miles: home charging, fast charging and gas (our arithmetic from EIA and reported prices).</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>How you fuel</th><th>Cost per 100 miles</th></tr></thead><tbody><tr><td>EV, home charging at 17.3&cent;/kWh</td><td>$5.19</td></tr><tr><td>EV, fast charging at $0.36/kWh (member rate)</td><td>$10.80</td></tr><tr><td>Gas car, 30 MPG at $3.10/gal</td><td>$10.33</td></tr><tr><td>Gas car, 25 MPG at $3.10/gal</td><td>$12.40</td></tr><tr><td>EV, fast charging at $0.48/kWh (non-member)</td><td>$14.40</td></tr></tbody></table></div><p>The EV uses 30 kWh per 100 miles as an example (our arithmetic). An EV owner who charges at home for most miles and fast-charges only on road trips gets most of the savings.</p>"
+    },
+    {
+      "heading": "How much does public fast charging cost?",
+      "content": "<p>Public DC fast charging usually costs several times the home rate per kWh. Electrify America says its price depends on the charger location, your plan and the energy delivered, and the price shows on the charger screen before you start. Reported rates include $0.48 per kWh for non-members and $0.36 per kWh on its Pass+ plan.</p><p>In some states fast chargers bill by the minute instead of by the kWh. Per-minute pricing costs more when your car charges slowly, for example in cold weather or above 80% charge. That is one reason to stop fast charging around 80%, as covered in <a href=\"/why-does-ev-charging-slow-down-after-80-percent/\">why EV charging slows down after 80%</a>.</p><p>Membership plans lower the per-kWh price for frequent fast chargers. Check the network app for the price at the station you plan to use.</p>"
+    },
+    {
+      "heading": "How much does a full charge cost?",
+      "content": "<p>A full charge costs the energy that goes into the battery plus the energy lost while charging, multiplied by your price. The Department of Energy puts charging losses at about 10% to 16% of the energy drawn from the wall.</p><p>Example: a car with a 75 kWh battery charged from 10% to 80% takes in 52.5 kWh. With 10% to 16% losses it draws about 58 to 63 kWh from the wall, which costs about $10.09 to $10.81 at 17.3 cents per kWh (our arithmetic).</p><p>Use the EPA kWh per 100 miles rating for trip costs, as the calculator does. Use battery size plus losses only when you want the price of a single charging session.</p>"
+    },
+    {
+      "heading": "How can you lower your EV charging cost?",
+      "content": "<p>You lower EV charging cost by charging at home, off-peak and efficiently. These steps make the biggest difference:</p><ol><li><b>Charge at home for daily miles.</b> Home power is the cheapest kWh most drivers can buy.</li><li><b>Use off-peak hours.</b> Many utilities offer lower night rates; schedule charging in the car or charger app.</li><li><b>Use Level 2 if you can.</b> It wastes less energy than Level 1; see <a href=\"/level-1-vs-level-2-charger/\">Level 1 vs Level 2 charging</a>.</li><li><b>Save fast charging for trips.</b> Stop around 80% when per-minute pricing applies.</li><li><b>Drive efficiently.</b> Every kWh you do not use is free; see <a href=\"/how-to-maximize-ev-range/\">how to maximize EV range</a>.</li></ol><p>Measuring the charger circuit shows the real kWh your car pulls each night, so your cost math uses your numbers instead of estimates.</p>{{product:emporia-vue-3-energy-monitor}}"
+    },
+    {
+      "heading": "How much will an EV add to your electric bill?",
+      "content": "<p>An EV adds the kWh it uses each month multiplied by your rate to the electric bill. Driving 1,000 miles a month at 30 kWh per 100 miles uses 300 kWh, which adds about $51.90 at 17.3 cents per kWh (our arithmetic). Add 10% to 16% if your car's rating does not already include charging losses.</p><p>Winter raises the number, because cold batteries and cabin heating use more energy per mile; see <a href=\"/how-much-does-cold-weather-reduce-ev-range/\">how much cold weather reduces EV range</a>. If you do not have a 240-volt outlet yet, a portable Level 2 unit is a lower-cost start.</p>{{product:lectron-portable-level-2-charger}}"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/how-much-does-it-cost-to-charge-an-electric-car-infographic.webp",
+    "width": 1200,
+    "height": 3233,
+    "alt": "Infographic: cost to charge an electric car. $5.19 per 100 miles at home (30 kWh per 100 miles at 17.3 cents per kWh) versus $10.80 to $14.40 at fast chargers. 1,000 miles a month costs $51.90 at home versus $103.33 for a 30 MPG gas car. Five ways to cut charging cost.",
+    "caption": "EV charging cost at home, at fast chargers and versus gas, in one image."
+  },
+  "faqs": [
+    {
+      "question": "How much does it cost to charge an electric car per month?",
+      "answer": "About $52 for 1,000 miles at home for an EV using 30 kWh per 100 miles at the 2025 average of 17.3 cents per kWh. Your cost scales with miles, your car's efficiency and your electricity rate."
+    },
+    {
+      "question": "Is it cheaper to charge an EV at home or at a charging station?",
+      "answer": "Home is usually cheaper. At 17.3 cents per kWh, home charging costs about $5 per 100 miles; fast charging at reported rates of $0.36 to $0.48 per kWh costs about $11 to $14."
+    },
+    {
+      "question": "How much does it cost to fully charge an electric car?",
+      "answer": "Multiply the energy the battery takes in by your price, then add 10% to 16% for charging losses. Charging a 75 kWh battery from 10% to 80% costs about $10 to $11 at 17.3 cents per kWh."
+    },
+    {
+      "question": "Are some EV charging stations free?",
+      "answer": "Some workplaces, stores and hotels offer free Level 2 charging. Fast chargers on the big networks charge by the kWh or by the minute."
+    },
+    {
+      "question": "Does a Level 2 charger save money compared with Level 1?",
+      "answer": "It wastes less energy during charging and lets you finish inside cheaper off-peak hours. The car uses the same energy to drive; the savings come from lower losses and better timing."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EIA: Electricity explained, prices (2025 residential average 17.30 cents/kWh)",
+      "url": "https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php"
+    },
+    {
+      "name": "EIA: US retail gasoline prices in 2025 (regular averaged $3.10 a gallon)",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=66964"
+    },
+    {
+      "name": "fueleconomy.gov: Where the energy goes, electric cars (charging losses)",
+      "url": "https://www.fueleconomy.gov/feg/atv-ev.shtml"
+    },
+    {
+      "name": "US DOE Fact of the Week #1045: energy used to move an EV",
+      "url": "https://www.energy.gov/cmei/vehicles/articles/fotw-1045-september-3-2018-77-82-energy-put-electric-car-used-move-car-down"
+    },
+    {
+      "name": "Electrify America: Pricing and membership FAQ",
+      "url": "https://www.electrifyamerica.com/pricing/"
+    },
+    {
+      "name": "InsideEVs: Electrify America price increase (reported $0.48 and $0.36 per kWh)",
+      "url": "https://insideevs.com/news/678257/electrify-america-raises-prices/"
+    },
+    {
+      "name": "fueleconomy.gov: 2025 electric vehicles (kWh/100 mi ratings)",
+      "url": "https://www.fueleconomy.gov/feg/byfuel/EV2025.shtml"
+    },
+    {
+      "name": "Cost tables: Get Eco Driver arithmetic (kWh/100 mi x price)"
+    }
+  ]
+}

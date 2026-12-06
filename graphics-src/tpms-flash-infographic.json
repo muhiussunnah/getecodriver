@@ -1,0 +1,131 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/tire-pressure-light-flashing-infographic.webp",
+  "slug": "tire-pressure-light-flashing",
+  "kicker": "TPMS warning light",
+  "title": "Why is the tire pressure light flashing?",
+  "subtitle": "What a blinking TPMS light means, the usual causes and the order to fix it.",
+  "hero": {
+    "value": "60-⁠90",
+    "label": "seconds of flashing, then a steady light, means a TPMS fault",
+    "note": "FMVSS No. 138 S4.4"
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Flashing or solid?",
+      "icon": "eye",
+      "left": {
+        "title": "Solid from the start",
+        "icon": "drop",
+        "tone": "amber",
+        "value": "Low air",
+        "caption": "a tire is 25% or more below the placard",
+        "points": [
+          "Inflate all tires cold",
+          "Drive a few minutes"
+        ]
+      },
+      "right": {
+        "title": "Flashes, then stays on",
+        "icon": "alert",
+        "tone": "red",
+        "value": "Fault",
+        "caption": "the system cannot monitor every tire",
+        "points": [
+          "Air will not clear it",
+          "Find the sensor it cannot hear"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Usual causes",
+      "icon": "tool",
+      "columns": [
+        "Cause",
+        "Fix"
+      ],
+      "rows": [
+        [
+          "Dead sensor battery",
+          "Replace the sensor"
+        ],
+        [
+          "Sensor damaged in tire service",
+          "Replace the sensor"
+        ],
+        [
+          "Rotation or new sensors",
+          "Run the relearn"
+        ],
+        [
+          "Spare or new wheels on the car",
+          "Refit a wheel with a sensor"
+        ],
+        [
+          "Module or antenna fault",
+          "Shop scan"
+        ]
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Sensor batteries",
+      "icon": "clock",
+      "items": [
+        {
+          "value": "7-10 yrs",
+          "label": "sensor battery life (Schrader)",
+          "icon": "clock",
+          "tone": "blue"
+        },
+        {
+          "value": "Sealed",
+          "label": "battery, so the whole sensor is replaced",
+          "icon": "layers",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Fix it in this order",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Rule out the spare and new wheels",
+          "text": "Refit a wheel with a sensor.",
+          "icon": "car"
+        },
+        {
+          "title": "Run the relearn",
+          "text": "After a rotation or new sensors.",
+          "icon": "tool"
+        },
+        {
+          "title": "Read each sensor",
+          "text": "A TPMS tool finds the silent one.",
+          "icon": "eye"
+        },
+        {
+          "title": "Replace the failed sensor",
+          "text": "Then program it to the car.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Until it is fixed",
+      "text": "The light cannot warn you about a leak. Check all four tires with a gauge every week.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "49 CFR 571.138 (FMVSS No. 138) S4.2 and S4.4",
+    "Schrader TPMS FAQ (via CARiD)",
+    "Tire Review: TPMS sensor batteries"
+  ]
+}

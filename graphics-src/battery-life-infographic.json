@@ -1,0 +1,131 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-long-does-a-car-battery-last-infographic.webp",
+  "slug": "how-long-does-a-car-battery-last",
+  "kicker": "12V battery care",
+  "title": "How long does a car battery last?",
+  "subtitle": "Typical life, why heat shortens it and the habits that make a battery last.",
+  "hero": {
+    "value": "3-5 yrs",
+    "label": "typical life of a car battery in the US",
+    "note": "AAA"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Battery life by climate",
+      "icon": "sun",
+      "unit": " mo",
+      "max": 72,
+      "items": [
+        {
+          "label": "Far northern US",
+          "value": 58,
+          "text": "58+ mo",
+          "tone": "green"
+        },
+        {
+          "label": "Far southern US",
+          "value": 41,
+          "text": "<41 mo",
+          "tone": "red"
+        }
+      ],
+      "note": "AAA regional averages. Heat speeds up the wear inside the battery."
+    },
+    {
+      "type": "stats",
+      "title": "Parked cars drain too",
+      "icon": "clock",
+      "items": [
+        {
+          "value": "1-2 mo",
+          "label": "a healthy battery can sit without driving (AAA)",
+          "icon": "clock",
+          "tone": "blue"
+        },
+        {
+          "value": "2 weeks",
+          "label": "longest to leave a car parked without care (Interstate, via CBAC)",
+          "icon": "alert",
+          "tone": "amber"
+        },
+        {
+          "value": "12.6 V",
+          "label": "full charge, engine off",
+          "icon": "spark",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Read the resting voltage",
+      "icon": "eye",
+      "columns": [
+        "Engine off, rested",
+        "What it suggests"
+      ],
+      "rows": [
+        [
+          "12.6 V or higher",
+          "Fully charged"
+        ],
+        [
+          "About 12.4 V",
+          "About 80% charged"
+        ],
+        [
+          "12.2 V or lower",
+          "Low: charge, then load-test"
+        ]
+      ],
+      "note": "Voltage alone cannot prove a battery is healthy; a load test can."
+    },
+    {
+      "type": "steps",
+      "title": "Make it last longer",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Park out of the heat",
+          "text": "Garage or shade in summer.",
+          "icon": "sun"
+        },
+        {
+          "title": "Drive a longer trip weekly",
+          "text": "Short trips never refill it.",
+          "icon": "car"
+        },
+        {
+          "title": "Use a maintainer when parked",
+          "text": "For more than 2 weeks.",
+          "icon": "spark"
+        },
+        {
+          "title": "Check the hold-down",
+          "text": "The battery should not move.",
+          "icon": "tool"
+        },
+        {
+          "title": "Clean the terminals",
+          "text": "Remove white or green corrosion.",
+          "icon": "drop"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Myth check",
+      "text": "Cold mornings expose a weak battery, but summer heat usually did the damage months earlier.",
+      "icon": "thermo",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "AAA: How long do car batteries last?",
+    "AAA Central Penn; AAA Mountain West",
+    "CBAC (Interstate Batteries figures)",
+    "Kwik Fit and Renogy voltage charts"
+  ]
+}

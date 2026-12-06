@@ -1,0 +1,146 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-much-does-it-cost-to-charge-an-electric-car-infographic.webp",
+  "slug": "how-much-does-it-cost-to-charge-an-electric-car",
+  "kicker": "EV charging cost",
+  "title": "How much does it cost to charge an EV?",
+  "subtitle": "Home power, fast chargers and gas, per 100 miles at 2025 US prices.",
+  "hero": {
+    "value": "$5.19",
+    "label": "to drive 100 miles on home power",
+    "note": "30 kWh/100 mi x 17.3¢/kWh, EIA 2025 average (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Cost per 100 miles at home, by car efficiency",
+      "icon": "spark",
+      "unit": "",
+      "max": 10,
+      "items": [
+        {
+          "label": "25 kWh/100 mi",
+          "value": 4.32,
+          "text": "$4.33",
+          "tone": "green"
+        },
+        {
+          "label": "30 kWh/100 mi",
+          "value": 5.19,
+          "text": "$5.19",
+          "tone": "green"
+        },
+        {
+          "label": "35 kWh/100 mi",
+          "value": 6.05,
+          "text": "$6.06",
+          "tone": "blue"
+        },
+        {
+          "label": "40 kWh/100 mi",
+          "value": 6.92,
+          "text": "$6.92",
+          "tone": "blue"
+        },
+        {
+          "label": "50 kWh/100 mi",
+          "value": 8.65,
+          "text": "$8.65",
+          "tone": "amber"
+        }
+      ],
+      "note": "kWh/100 mi x 17.3¢ (our arithmetic). Your rating is on fueleconomy.gov."
+    },
+    {
+      "type": "compare",
+      "title": "Home vs fast charging",
+      "icon": "car",
+      "left": {
+        "title": "Home charging",
+        "icon": "check",
+        "tone": "green",
+        "value": "$5.19",
+        "caption": "per 100 miles at 17.3¢/kWh",
+        "points": [
+          "Cheapest power you can buy",
+          "Off-peak rates cut it further"
+        ]
+      },
+      "right": {
+        "title": "Fast charging",
+        "icon": "alert",
+        "tone": "amber",
+        "value": "$10.80-$14.40",
+        "caption": "per 100 miles at reported $0.36-$0.48/kWh",
+        "points": [
+          "Close to or above gas",
+          "Some chargers bill by the minute"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "1,000 miles a month",
+      "icon": "dollar",
+      "note": "EV at 30 kWh/100 mi and 17.3¢/kWh; gas at $3.10/gal (our arithmetic).",
+      "items": [
+        {
+          "value": "$51.90",
+          "label": "EV charged at home",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "$103.33",
+          "label": "gas car at 30 MPG",
+          "icon": "drop",
+          "tone": "red"
+        },
+        {
+          "value": "10-16%",
+          "label": "of wall energy lost while charging (DOE)",
+          "icon": "percent",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Cut your charging cost",
+      "icon": "dollar",
+      "items": [
+        {
+          "title": "Charge at home",
+          "text": "For daily miles.",
+          "icon": "check"
+        },
+        {
+          "title": "Use off-peak hours",
+          "text": "Schedule it in the app.",
+          "icon": "moon"
+        },
+        {
+          "title": "Use Level 2",
+          "text": "Lower losses than Level 1.",
+          "icon": "spark"
+        },
+        {
+          "title": "Save fast charging for trips",
+          "text": "Stop around 80%.",
+          "icon": "car"
+        },
+        {
+          "title": "Drive efficiently",
+          "text": "Unused kWh are free.",
+          "icon": "eye"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "EIA: Electricity prices (2025 residential 17.30¢/kWh)",
+    "EIA: 2025 regular gasoline $3.10/gal",
+    "US DOE and fueleconomy.gov: charging losses",
+    "Electrify America pricing; InsideEVs reported rates"
+  ]
+}

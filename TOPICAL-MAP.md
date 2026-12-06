@@ -39,9 +39,10 @@ Machine-readable source: `src/content/topical-map.json` (build.js reads it for h
 - `how-much-does-ac-really-reduce-gas-mileage` (scheduled 2026-12-07)
 - `how-much-weight-does-it-take-to-reduce-mpg` (scheduled 2026-12-14)
 
-### Measuring real MPG and fuel trims (pillar: fuel-economy-and-hypermiling, 9 articles)
+### Measuring real MPG and fuel trims (pillar: fuel-economy-and-hypermiling, 10 articles)
 
-- **Lead:** `how-to-calculate-real-mpg-without-trip-computer` (scheduled 2026-12-16)
+- **Lead:** `mpg-calculator` (scheduled 2026-12-08)
+- `how-to-calculate-real-mpg-without-trip-computer` (scheduled 2026-12-16)
 - `best-bluetooth-obd2-adapter-for-real-time-mpg-tracking` (scheduled 2027-01-03)
 - `does-premium-gas-give-better-mileage-in-regular-cars` (scheduled 2026-12-18)
 - `how-cold-weather-affects-gas-car-mpg-compared-to-ev` (scheduled 2026-12-28)
@@ -51,9 +52,10 @@ Machine-readable source: `src/content/topical-map.json` (build.js reads it for h
 - `why-does-my-car-get-better-mileage-in-summer-than-winter` (scheduled 2027-01-04)
 - `why-is-my-gas-mileage-getting-worse-all-of-a-sudden` (scheduled 2026-12-20)
 
-### Home charging: Level 1, Level 2 and circuits (pillar: ev-charging-and-range, 14 articles)
+### Home charging: Level 1, Level 2 and circuits (pillar: ev-charging-and-range, 15 articles)
 
 - **Lead:** `level-1-vs-level-2-charger`
+- `how-much-does-it-cost-to-charge-an-electric-car` (scheduled 2026-12-08)
 - `best-extension-cord-for-level-2-ev-charger` (scheduled 2027-01-02)
 - `best-portable-level-2-ev-charger-for-road-trips` (scheduled 2026-12-11)
 - `can-an-ev-charge-in-the-rain-outside-safely` (scheduled 2026-12-28)
@@ -121,7 +123,7 @@ Machine-readable source: `src/content/topical-map.json` (build.js reads it for h
 - `toyota-hybrid-transmission-fluid-change-interval` (scheduled 2026-12-17)
 - `what-happens-if-hybrid-car-runs-out-of-gas` (scheduled 2026-12-30)
 
-### Tires, pressure and alignment (pillar: eco-maintenance-and-gear, 8 articles)
+### Tires, pressure and alignment (pillar: eco-maintenance-and-gear, 10 articles)
 
 - **Lead:** `how-much-does-tire-pressure-affect-mpg`
 - `best-digital-tire-pressure-gauge-with-bleeder-valve-review` (scheduled 2027-01-02)
@@ -130,7 +132,14 @@ Machine-readable source: `src/content/topical-map.json` (build.js reads it for h
 - `does-wheel-alignment-affect-gas-mileage` (scheduled 2026-12-14)
 - `ev-and-hybrid-wheel-alignment-specifications-differences` (scheduled 2026-12-31)
 - `how-to-reset-tire-pressure-light`
+- `tire-pressure-light-flashing` (scheduled 2026-12-08)
 - `tire-tread-depth-effect-on-gas-mileage` (scheduled 2026-12-25)
+- `how-often-to-rotate-tires` (scheduled 2026-12-07)
+
+### 12V battery: life, testing and replacement (pillar: eco-maintenance-and-gear, 2 articles)
+
+- **Lead:** `how-long-does-a-car-battery-last` (scheduled 2026-12-07)
+- `car-battery-replacement-cost` (scheduled 2026-12-07)
 
 ### Engine, oil, filters and sensors (pillar: eco-maintenance-and-gear, 13 articles)
 
@@ -165,3 +174,5 @@ Machine-readable source: `src/content/topical-map.json` (build.js reads it for h
 - `do-roof-racks-hurt-gas-mileage` and `how-much-mpg-do-you-lose-with-roof-rack` target the same query. Merge the second into the first before it goes live, or retarget it.
 - Scheduled `best-*` pages are short templates. Rewrite them with `type: "best"` and `{{picks}}` / `{{pick:key}}` markers before they publish.
 - `best-extension-cord-for-level-2-ev-charger`: most charger makers say not to use extension cords with Level 2 chargers. Retarget it to a safety-first answer or drop it.
+- `how-to-calculate-real-mpg-without-trip-computer` (Dec 16) now supports `mpg-calculator`. Keep it on the odometer-only angle (cars with no trip computer) and link up to the calculator, so the two do not compete for "how to calculate MPG".
+- `how-much-does-level-2-charger-increase-electric-bill` (Dec 29) sits next to `how-much-does-it-cost-to-charge-an-electric-car`. Keep it on the monthly-bill angle for Level 2 owners and link to the cost page; do not repeat the per-100-mile tables.

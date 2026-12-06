@@ -1,0 +1,133 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/car-battery-replacement-cost-infographic.webp",
+  "slug": "car-battery-replacement-cost",
+  "kicker": "Car battery cost",
+  "title": "What a new car battery costs",
+  "subtitle": "Price ranges from Consumer Reports, the check to do before you buy, and how to pay less.",
+  "hero": {
+    "value": "$170-$187",
+    "label": "average car battery price in Consumer Reports ratings",
+    "note": "Two ratings updates"
+  },
+  "sections": [
+    {
+      "type": "stats",
+      "title": "What sets the price",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "+40-100%",
+          "label": "AGM vs a flooded battery",
+          "icon": "layers",
+          "tone": "amber"
+        },
+        {
+          "value": "$200-$300",
+          "label": "top-rated, most sizes",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "48 / 65",
+          "label": "group sizes that cost more than 24/24F and 51R",
+          "icon": "info",
+          "tone": "blue"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Dead, or just flat?",
+      "icon": "eye",
+      "left": {
+        "title": "Just flat",
+        "icon": "check",
+        "tone": "green",
+        "value": "Passes",
+        "caption": "a load test after a full charge",
+        "points": [
+          "Recharge it",
+          "Use a maintainer when parked"
+        ]
+      },
+      "right": {
+        "title": "Worn out",
+        "icon": "alert",
+        "tone": "red",
+        "value": "Fails",
+        "caption": "a load test at full charge",
+        "points": [
+          "Replace with the same group and type",
+          "Test the alternator too"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "12V battery vs EV drive pack",
+      "icon": "car",
+      "columns": [
+        "Battery",
+        "Replacement cost"
+      ],
+      "rows": [
+        [
+          "12V starting battery",
+          "$170-$187 average (CR)"
+        ],
+        [
+          "EV pack, 20-30 kWh",
+          "$4,000-$9,000 (AAA)"
+        ],
+        [
+          "EV pack, 40-60 kWh",
+          "$7,000-$14,000 (AAA)"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Five ways to pay less",
+      "icon": "dollar",
+      "items": [
+        {
+          "title": "Test before you buy",
+          "text": "Charge, load-test, check the alternator.",
+          "icon": "tool"
+        },
+        {
+          "title": "Match, do not upsize",
+          "text": "Same group size and type.",
+          "icon": "check"
+        },
+        {
+          "title": "Check the old warranty",
+          "text": "Free replacement may apply.",
+          "icon": "shield"
+        },
+        {
+          "title": "Shop big-box and parts stores",
+          "text": "Often cheaper (Consumer Reports).",
+          "icon": "dollar"
+        },
+        {
+          "title": "Return the core",
+          "text": "Get the core charge back.",
+          "icon": "layers"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Hybrid owners",
+      "text": "A hybrid that will not start often has a weak 12-volt battery, not a failing drive pack.",
+      "icon": "info",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "Consumer Reports: car battery ratings and buying guide",
+    "AAA: How much does an EV battery replacement cost?"
+  ]
+}
