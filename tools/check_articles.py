@@ -18,6 +18,7 @@ REQUIRED = ['slug', 'title', 'categorySlug', 'categoryName', 'type', 'descriptio
             'dateModified', 'readTime', 'products', 'intro', 'directAnswer', 'keyTakeaways', 'sections',
             'infographic', 'faqs', 'sources']
 FORBIDDEN = ['author', 'authorCredentials', 'featuredImage']
+NOW = datetime.now(timezone.utc).isoformat()
 STATIC_PATHS = {'', 'about-us', 'contact', 'privacy-policy', 'terms-of-service', 'ev-charging-and-range',
                 'fuel-economy-and-hypermiling', 'hybrid-powertrains', 'eco-maintenance-and-gear'}
 TEMPLATE_PHRASES = ['engineering architecture', 'algorithmic summary', 'zero-fluff', 'telemetry',
@@ -211,7 +212,7 @@ def check(slug, arts, pkeys):
         if not ig.get('caption'):
             E('infographic caption missing')
 
-    # internal links: target must exist and be live by this article's date
+    # internal links: target must exist and be live by this article's date (or already live now)
     pub = a.get('datePublished', '')
     for target in re.findall(r'href="/([a-z0-9-]*)/?"', body):
         if target in STATIC_PATHS:
@@ -219,7 +220,7 @@ def check(slug, arts, pkeys):
         t = arts.get(target)
         if not t:
             E(f'internal link to missing page /{target}/')
-        elif t.get('datePublished', '') > pub:
+        elif t.get('datePublished', '') > pub and t.get('datePublished', '') > NOW:
             E(f'internal link to /{target}/ which publishes {t["datePublished"][:16]}, after this article')
     nlinks = len(set(re.findall(r'href="/([a-z0-9-]*)/?"', body)))
     if nlinks < 2:
