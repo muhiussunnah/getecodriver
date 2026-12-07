@@ -1,0 +1,161 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/can-you-drive-a-hybrid-car-with-a-bad-inverter-infographic.webp",
+  "slug": "can-you-drive-a-hybrid-car-with-a-bad-inverter",
+  "kicker": "Hybrid inverter",
+  "title": "Can you drive a hybrid with a bad inverter?",
+  "subtitle": "What the inverter does, the warning signs, the codes and what Toyota covers.",
+  "hero": {
+    "value": "650 V",
+    "label": "the most the Camry Hybrid inverter boosts its battery voltage to",
+    "note": "Toyota Hybrid Camry Emergency Response Guide"
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "What the inverter does",
+      "icon": "spark",
+      "items": [
+        {
+          "title": "Boosts battery voltage",
+          "text": "From 245 V up to 650 V in the Camry Hybrid.",
+          "icon": "spark"
+        },
+        {
+          "title": "Makes 3-phase AC",
+          "text": "To drive the electric motor and generator.",
+          "icon": "car"
+        },
+        {
+          "title": "Recharges the battery",
+          "text": "Turns generator and braking power back into DC.",
+          "icon": "layers"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "When it fails",
+      "icon": "alert",
+      "left": {
+        "title": "Fail-safe mode",
+        "icon": "alert",
+        "tone": "amber",
+        "value": "Limp",
+        "caption": "Toyota: less power and speed",
+        "points": [
+          "Warning lamps light up",
+          "Go straight to a dealer"
+        ]
+      },
+      "right": {
+        "title": "Shutdown",
+        "icon": "alert",
+        "tone": "red",
+        "value": "Stall",
+        "caption": "Toyota recall 18V-684",
+        "points": [
+          "Motive power is lost",
+          "Steering and brakes work"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Codes that point to the inverter",
+      "icon": "info",
+      "columns": [
+        "Code",
+        "Toyota name"
+      ],
+      "rows": [
+        [
+          "P0A78",
+          "Drive motor A inverter performance"
+        ],
+        [
+          "P0A7A",
+          "Generator inverter performance"
+        ],
+        [
+          "P0A93",
+          "Inverter cooling system"
+        ],
+        [
+          "P0A94",
+          "DC/DC converter performance"
+        ]
+      ],
+      "note": "Toyota warns these lights and codes can also come from faults outside the inverter."
+    },
+    {
+      "type": "table",
+      "title": "Toyota recalls and coverage",
+      "icon": "shield",
+      "columns": [
+        "Program",
+        "Vehicles",
+        "What it does"
+      ],
+      "rows": [
+        [
+          "Recall 18V-684",
+          "2010-14 Prius, 2012-14 Prius V",
+          "Software update"
+        ],
+        [
+          "Recall 20V-369",
+          "2013-15 Prius, 2014-17 Prius V",
+          "Software update"
+        ],
+        [
+          "Program 23TE02",
+          "2010-15 Prius, 2012-17 Prius V",
+          "IPM cover, 20 years"
+        ],
+        [
+          "Hybrid warranty",
+          "Inverter, these models",
+          "8 years or 100,000 mi"
+        ]
+      ],
+      "note": "Check your VIN with a Toyota dealer and on NHTSA's recall site."
+    },
+    {
+      "type": "steps",
+      "title": "What to do",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Get to a safe stop",
+          "text": "Fail-safe power is for that, not for the trip.",
+          "icon": "car"
+        },
+        {
+          "title": "Note the warning lights",
+          "text": "Photograph the dash messages.",
+          "icon": "eye"
+        },
+        {
+          "title": "Tow it to a hybrid technician",
+          "text": "Ask about recalls and Toyota programs.",
+          "icon": "tool"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Never open the inverter",
+      "text": "Orange cables and the inverter carry high voltage that can kill. A capacitor inside holds a charge after shutdown, so this is work for a qualified hybrid technician only.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "NHTSA recalls 18V-684 and 20V-369",
+    "Toyota Hybrid Camry Emergency Response Guide",
+    "Toyota ZF5 and 23TE02 program notices (via NHTSA)",
+    "Toyota 2004 Prius repair manual (DTC P0A94)",
+    "Toyota T-SB-0011-23"
+  ]
+}

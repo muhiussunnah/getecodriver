@@ -1,0 +1,138 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/camry-hybrid-check-hybrid-system-warning-light-reset-infographic.webp",
+  "slug": "camry-hybrid-check-hybrid-system-warning-light-reset",
+  "kicker": "Camry Hybrid warning",
+  "title": "Check Hybrid System on a Camry: reset or repair?",
+  "subtitle": "What the warning means, why a reset only clears the light and what Toyota's warranty covers.",
+  "hero": {
+    "value": "8 yrs",
+    "label": "or 100,000 miles: Toyota Hybrid System Warranty from the in-service date",
+    "note": "Toyota T-SB-0088-13"
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Reset versus repair",
+      "icon": "tool",
+      "left": {
+        "title": "Clear the codes",
+        "icon": "alert",
+        "tone": "amber",
+        "value": "Hides",
+        "caption": "the light goes out for now",
+        "points": [
+          "The fault is still there",
+          "The monitor sets it again"
+        ]
+      },
+      "right": {
+        "title": "Find the cause",
+        "icon": "check",
+        "tone": "green",
+        "value": "Fixes",
+        "caption": "codes point to the part",
+        "points": [
+          "Read and write down codes",
+          "Repair, then clear"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Causes Toyota documents",
+      "icon": "info",
+      "columns": [
+        "Code or check",
+        "What it points to"
+      ],
+      "rows": [
+        [
+          "P0A80",
+          "Replace hybrid battery pack"
+        ],
+        [
+          "P0A7F",
+          "Hybrid battery pack deterioration"
+        ],
+        [
+          "P0A78 / P0A7A",
+          "Inverter, motor or generator side"
+        ],
+        [
+          "Ground fault monitor",
+          "High-voltage leak to the body"
+        ],
+        [
+          "Low 12V voltage",
+          "Several warnings at once"
+        ]
+      ],
+      "note": "On some 2012 Camry Hybrids, dust in the battery cooling fan set P0A80 or P0A7F (T-SB-0088-13)."
+    },
+    {
+      "type": "steps",
+      "title": "When the warning appears",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Stop safely",
+          "text": "Toyota: stop and contact a dealer.",
+          "icon": "car"
+        },
+        {
+          "title": "Note what the dash shows",
+          "text": "Message, lights and how the car drives.",
+          "icon": "eye"
+        },
+        {
+          "title": "Read the hybrid codes",
+          "text": "A scanner that reads hybrid modules.",
+          "icon": "tool"
+        },
+        {
+          "title": "Check the warranty",
+          "text": "Before you pay for a repair.",
+          "icon": "shield"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Toyota hybrid warranty",
+      "icon": "shield",
+      "columns": [
+        "Coverage",
+        "Term"
+      ],
+      "rows": [
+        [
+          "Hybrid system warranty",
+          "8 years or 100,000 miles"
+        ],
+        [
+          "California emission warranty, some states",
+          "10 years or 150,000 miles"
+        ],
+        [
+          "Hybrid battery, many 2020+ hybrids",
+          "10 years or 150,000 miles"
+        ]
+      ],
+      "note": "Whichever comes first, from the in-service date. Check your Warranty and Maintenance Guide."
+    },
+    {
+      "type": "fact",
+      "title": "Safety first",
+      "text": "One cause of this warning is a high-voltage leak to the car body. Never touch orange cables or open the hybrid battery or inverter. Leave high-voltage work to a qualified hybrid technician.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "Toyota T-SB-0088-13 (2012 Camry HV, via NHTSA)",
+    "Toyota Hybrid Camry Emergency Response Guide",
+    "Toyota 2010 Prius owner's manual",
+    "Toyota warranty, via Engadget"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "file": "../assets/images/how-long-can-a-hybrid-sit-without-driving-storage-rules.webp",
+  "slug": "how-long-can-a-hybrid-sit-without-driving",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Parking a hybrid",
+  "title": "Toyota's three numbers for a hybrid that sits",
+  "subtitle": "What Toyota tells owners and dealers to do when a hybrid is not driven.",
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "1 week",
+          "label": "longest gap between 30-minute drives (Toyota UK)",
+          "tone": "ok"
+        },
+        {
+          "value": "30 days",
+          "label": "storage this long: disconnect the 12V negative terminal",
+          "tone": "warn"
+        },
+        {
+          "value": "2 months",
+          "label": "longest gap between 30 minutes in READY",
+          "tone": "teal"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Run READY outdoors only:",
+      "text": "the gas engine can start by itself to recharge the hybrid battery. Never leave the car unattended in READY.",
+      "tone": "bad"
+    }
+  ],
+  "source": "Toyota UK Magazine; Toyota T-SB-0197-17 and T-SB-0025-23 (via NHTSA)"
+}

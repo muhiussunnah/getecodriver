@@ -1,0 +1,135 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-long-can-a-hybrid-sit-without-driving-infographic.webp",
+  "slug": "how-long-can-a-hybrid-sit-without-driving",
+  "kicker": "Hybrid storage",
+  "title": "How long can a hybrid sit without driving?",
+  "subtitle": "Toyota's storage rules, why the 12-volt battery fails first and a checklist for parking a hybrid.",
+  "hero": {
+    "value": "30 min",
+    "label": "in READY every 2 months keeps a stored Toyota hybrid charged",
+    "note": "Toyota T-SB-0025-23"
+  },
+  "sections": [
+    {
+      "type": "stats",
+      "title": "Toyota's numbers",
+      "icon": "clock",
+      "items": [
+        {
+          "value": "1 week",
+          "label": "between 30-minute drives (Toyota UK)",
+          "icon": "car",
+          "tone": "green"
+        },
+        {
+          "value": "30 days",
+          "label": "of storage: disconnect the 12V negative",
+          "icon": "tool",
+          "tone": "amber"
+        },
+        {
+          "value": "2 months",
+          "label": "between READY runs",
+          "icon": "clock",
+          "tone": "blue"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Which battery suffers",
+      "icon": "layers",
+      "left": {
+        "title": "12V battery",
+        "icon": "alert",
+        "tone": "red",
+        "value": "First",
+        "caption": "drained by the car's electronics when off",
+        "points": [
+          "Only charges in READY",
+          "Flat 12V means no start"
+        ]
+      },
+      "right": {
+        "title": "Hybrid battery",
+        "icon": "spark",
+        "tone": "green",
+        "value": "Slowly",
+        "caption": "charge falls gradually in storage (Toyota)",
+        "points": [
+          "READY lets the engine recharge it",
+          "Needs fuel for 30 minutes"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Self-discharge by battery type",
+      "icon": "percent",
+      "columns": [
+        "Chemistry",
+        "Self-discharge"
+      ],
+      "rows": [
+        [
+          "Lead-acid (12V)",
+          "About 3% a month at 68°F"
+        ],
+        [
+          "Lithium-ion",
+          "1-2% a month after day 1, plus up to 3% for the safety circuit"
+        ],
+        [
+          "Nickel-metal hydride",
+          "Among the highest of rechargeables"
+        ]
+      ],
+      "note": "Battery University. Rates roughly double with every 18°F rise in temperature."
+    },
+    {
+      "type": "steps",
+      "title": "Storage checklist",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Charge the 12V battery fully",
+          "text": "Toyota delivers cars at 12.6 V or more.",
+          "icon": "spark"
+        },
+        {
+          "title": "Maintainer or disconnect",
+          "text": "For 30 days or more, per Toyota.",
+          "icon": "tool"
+        },
+        {
+          "title": "Shift to P and chock the wheels",
+          "text": "The shifter stays in P with the 12V off.",
+          "icon": "car"
+        },
+        {
+          "title": "Inflate the tires",
+          "text": "Check again before the first drive.",
+          "icon": "drop"
+        },
+        {
+          "title": "READY 30 minutes every 2 months",
+          "text": "Outdoors, lights off, enough fuel.",
+          "icon": "clock"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Safety first",
+      "text": "In READY the gas engine can start on its own. Do it outdoors, never in a closed garage, and never leave the car unattended. Leave the high-voltage battery and orange cables to a qualified hybrid technician.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "Toyota T-SB-0025-23 and T-SB-0197-17 (via NHTSA)",
+    "Toyota UK Magazine",
+    "Battery University BU-702 and BU-802b"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "file": "../assets/images/can-you-drive-a-hybrid-car-with-a-bad-inverter-failsafe.webp",
+  "slug": "can-you-drive-a-hybrid-car-with-a-bad-inverter",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Bad hybrid inverter",
+  "title": "A failing inverter cuts power or shuts the hybrid down",
+  "subtitle": "What Toyota's bulletins and recall filings say happens, and the codes that point to the inverter.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "compare",
+          "left": {
+            "title": "Fail-safe mode",
+            "tone": "warn",
+            "points": [
+              "Warning lamps light up",
+              "Less power and speed",
+              "Drive only to a safe stop"
+            ]
+          },
+          "right": {
+            "title": "Hybrid shutdown",
+            "tone": "bad",
+            "points": [
+              "Motive power is lost",
+              "Steering and brakes work",
+              "Can happen at speed"
+            ]
+          }
+        },
+        {
+          "title": "Inverter codes (Toyota)",
+          "type": "table",
+          "columns": [
+            "Code",
+            "Toyota name"
+          ],
+          "rows": [
+            [
+              "P0A78",
+              "Drive motor A inverter performance"
+            ],
+            [
+              "P0A7A",
+              "Generator inverter performance"
+            ],
+            [
+              "P0A93",
+              "Inverter cooling system"
+            ],
+            [
+              "P0A94",
+              "DC/DC converter performance"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Do not keep driving:",
+      "text": "stop somewhere safe and have the car towed to a qualified hybrid technician.",
+      "tone": "bad"
+    }
+  ],
+  "source": "Toyota ZF5 and 23TE02 program notices; NHTSA recall 18V-684; Toyota 2004 Prius repair manual"
+}

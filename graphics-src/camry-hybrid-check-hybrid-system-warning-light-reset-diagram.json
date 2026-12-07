@@ -1,0 +1,74 @@
+{
+  "file": "../assets/images/camry-hybrid-check-hybrid-system-warning-light-reset-causes.webp",
+  "slug": "camry-hybrid-check-hybrid-system-warning-light-reset",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Check Hybrid System",
+  "title": "Clearing the code turns off the light, not the fault",
+  "subtitle": "Causes Toyota documents for the hybrid warning, and why a reset only hides them.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "What can set it (Toyota documents)",
+          "type": "table",
+          "columns": [
+            "Code or check",
+            "What it points to"
+          ],
+          "rows": [
+            [
+              "P0A80",
+              "Replace hybrid battery pack"
+            ],
+            [
+              "P0A7F",
+              "Hybrid battery pack deterioration"
+            ],
+            [
+              "P0A78 / P0A7A",
+              "Inverter (motor or generator side)"
+            ],
+            [
+              "Ground fault monitor",
+              "High-voltage leak to the body"
+            ]
+          ]
+        },
+        {
+          "type": "compare",
+          "left": {
+            "title": "Reset",
+            "tone": "warn",
+            "points": [
+              "Erases stored codes",
+              "Light goes out",
+              "Fault still there"
+            ]
+          },
+          "right": {
+            "title": "Repair",
+            "tone": "ok",
+            "points": [
+              "Read the codes",
+              "Fix the cause",
+              "Light stays off"
+            ]
+          }
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Stop safely:",
+      "text": "Toyota manuals list a hybrid system malfunction under \"Stop the vehicle immediately\" and say to contact a dealer.",
+      "tone": "bad"
+    }
+  ],
+  "source": "Toyota T-SB-0088-13 (2012 Camry HV); Toyota Camry Hybrid ERG; Toyota 2010 Prius owner's manual"
+}
