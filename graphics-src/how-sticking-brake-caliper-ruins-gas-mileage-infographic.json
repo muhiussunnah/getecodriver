@@ -1,0 +1,143 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-sticking-brake-caliper-ruins-gas-mileage-infographic.webp",
+  "slug": "how-sticking-brake-caliper-ruins-gas-mileage",
+  "kicker": "Brake drag",
+  "title": "How a sticking brake caliper wastes fuel",
+  "subtitle": "Why brake drag costs energy, the signs, the causes and when to stop.",
+  "hero": {
+    "value": "81 W",
+    "label": "absorbed at 60 mph by each newton-meter of drag at one wheel",
+    "note": "Our arithmetic, 26-inch tire. SAE engineers say a few newton-meters of drag raises energy use."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Power one dragging brake absorbs at 60 mph",
+      "icon": "percent",
+      "unit": " W",
+      "max": 450,
+      "items": [
+        {
+          "label": "1 N·m of drag",
+          "value": 81,
+          "text": "81 W",
+          "tone": "blue"
+        },
+        {
+          "label": "3 N·m of drag",
+          "value": 244,
+          "text": "244 W",
+          "tone": "amber"
+        },
+        {
+          "label": "5 N·m of drag",
+          "value": 406,
+          "text": "406 W",
+          "tone": "red"
+        }
+      ],
+      "note": "Our arithmetic: power = drag torque x wheel speed (about 81 radians a second)."
+    },
+    {
+      "type": "stats",
+      "title": "Four signs of a sticking caliper",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "Pull",
+          "label": "to one side when braking",
+          "icon": "car",
+          "tone": "blue"
+        },
+        {
+          "value": "Heat",
+          "label": "one wheel much hotter",
+          "icon": "thermo",
+          "tone": "red"
+        },
+        {
+          "value": "Smell",
+          "label": "acrid, sometimes smoke",
+          "icon": "alert",
+          "tone": "amber"
+        },
+        {
+          "value": "Wear",
+          "label": "tapered or uneven pads",
+          "icon": "layers",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "What makes a caliper stick",
+      "icon": "tool",
+      "columns": [
+        "Cause",
+        "What happens"
+      ],
+      "rows": [
+        [
+          "Seized slide pins",
+          "Caliper cannot float, pads stay on"
+        ],
+        [
+          "Corroded piston or old seal",
+          "Piston does not pull back"
+        ],
+        [
+          "Hose failing inside",
+          "Pressure stays trapped at the caliper"
+        ],
+        [
+          "Rusty pad bracket",
+          "Pads cannot move freely"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Check for drag safely",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Compare wheel heat",
+          "text": "Left versus right on each axle, without touching.",
+          "icon": "thermo"
+        },
+        {
+          "title": "Let the brakes cool",
+          "text": "Rotors and the exhaust stay hot after you park.",
+          "icon": "clock"
+        },
+        {
+          "title": "Use jack stands",
+          "text": "Block the wheels and never work under a car on a jack.",
+          "icon": "shield"
+        },
+        {
+          "title": "Spin each wheel",
+          "text": "A wheel that will not turn freely needs a brake check.",
+          "icon": "tool"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Stop if a wheel smokes",
+      "text": "Haynes warns a badly binding brake can get hot enough to start a fire, and a dragging caliper can boil the brake fluid.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "SAE 2024-01-3037: Brake-drag optimization on vehicle level",
+    "MOTOR magazine: Uneven braking (January 2015)",
+    "Haynes: Seized brake caliper; Troubleshooting common brake issues",
+    "ADVICS: Caliper troubleshooting",
+    "Louisiana DENR: Disc brakes and fuel economy",
+    "Get Eco Driver arithmetic"
+  ]
+}

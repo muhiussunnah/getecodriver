@@ -1,0 +1,43 @@
+{
+  "file": "../assets/images/oxygen-sensor-life-and-code-map.webp",
+  "slug": "how-oxygen-sensor-failure-causes-poor-gas-mileage",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Oxygen sensors",
+  "title": "Heated O2 sensors last up to about 100,000 miles",
+  "subtitle": "Upper service life from Bosch and MOTOR, and which trouble codes belong to which sensor.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Upper end of service life, thousand miles",
+          "type": "bars",
+          "unit": "k",
+          "max": 110,
+          "items": [
+            {"label": "Unheated, 1-2 wires (Bosch)", "value": 50, "text": "30k-50k", "tone": "bad"},
+            {"label": "Maker interval, where listed (MOTOR)", "value": 90, "text": "80k-90k", "tone": "warn"},
+            {"label": "Heated, 3-5 wires (Bosch)", "value": 100, "text": "up to 100k", "tone": "ok"}
+          ]
+        },
+        {
+          "title": "Trouble codes by sensor",
+          "type": "table",
+          "columns": ["Sensor", "Codes"],
+          "rows": [
+            ["Bank 1, sensor 1 (upstream)", "P0130-P0135"],
+            ["Bank 1, sensor 2 (downstream)", "P0136-P0141"],
+            ["Bank 1, sensor 3", "P0142-P0147"],
+            ["Bank 2, sensor 1 (upstream)", "P0150-P0155"],
+            ["Bank 2, sensor 2 (downstream)", "P0156-P0161"],
+            ["Bank 2, sensor 3", "P0162-P0167"]
+          ]
+        }
+      ],
+      "widths": [1, 1]
+    },
+    {"type": "callout", "label": "Lean or rich codes:", "tone": "teal", "text": "P0171 to P0175 are fuel trim codes. MOTOR says a new O2 sensor usually does not fix P0171."}
+  ],
+  "source": "Bosch oxygen sensor brochure and technical information; MOTOR (Feb 2001, Sept 2006); standard OBD-II code list"
+}

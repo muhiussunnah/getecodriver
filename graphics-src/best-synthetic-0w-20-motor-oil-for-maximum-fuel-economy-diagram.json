@@ -1,0 +1,83 @@
+{
+  "file": "../assets/images/oil-grade-fuel-economy-and-standards.webp",
+  "slug": "best-synthetic-0w-20-motor-oil-for-maximum-fuel-economy",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Motor oil",
+  "title": "The right oil grade is worth 1% to 2% in gas mileage",
+  "subtitle": "What fueleconomy.gov says the grade does to mileage, and the current API and ILSAC standards.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Effect on gas mileage, percent (gain or loss)",
+          "type": "ranges",
+          "unit": "%",
+          "min": 0,
+          "max": 2.5,
+          "items": [
+            {
+              "label": "Recommended grade",
+              "lo": 1,
+              "hi": 2,
+              "text": "+1% to 2%",
+              "tone": "ok"
+            },
+            {
+              "label": "10W-30 in 5W-30 engine",
+              "lo": 1,
+              "hi": 2,
+              "text": "-1% to 2%",
+              "tone": "bad"
+            },
+            {
+              "label": "5W-30 in 5W-20 engine",
+              "lo": 1,
+              "hi": 1.5,
+              "text": "-1% to 1.5%",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "title": "Oil standards (API)",
+          "type": "table",
+          "columns": [
+            "Standard",
+            "Status"
+          ],
+          "rows": [
+            [
+              "ILSAC GF-7A, API SQ",
+              "Introduced March 2025"
+            ],
+            [
+              "ILSAC GF-6A",
+              "Obsolete Oct 1, 2026"
+            ],
+            [
+              "Where GF-6A is listed",
+              "Use GF-7A"
+            ],
+            [
+              "API SP",
+              "For 2025 and older engines"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Grade first:",
+      "tone": "teal",
+      "text": "use 0W-20 only if your owner's manual lists it, in an oil with the API starburst."
+    }
+  ],
+  "source": "fueleconomy.gov: Keeping your vehicle in shape; API Motor Oil Guide (EOLCS, 2025)"
+}

@@ -1,0 +1,78 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-oxygen-sensor-failure-causes-poor-gas-mileage-infographic.webp",
+  "slug": "how-oxygen-sensor-failure-causes-poor-gas-mileage",
+  "kicker": "Oxygen sensors",
+  "title": "How a bad O2 sensor costs you fuel",
+  "subtitle": "What the sensors do, which codes point to them and how to test them first.",
+  "hero": {
+    "value": "10‑15%",
+    "label": "fuel economy drop Bosch gives for slow pre-OBD II sensors",
+    "note": "Newer cars flag a slow sensor sooner. No current figure is published for them."
+  },
+  "sections": [
+    {
+      "type": "stats",
+      "title": "What healthy looks like",
+      "icon": "check",
+      "items": [
+        {"value": "0.1‑0.9 V", "label": "narrowband sensor 1 switching range (Denso)", "icon": "spark", "tone": "green"},
+        {"value": "±5%", "label": "ideal short- and long-term fuel trim (MOTOR)", "icon": "percent", "tone": "blue"},
+        {"value": "4 min", "label": "no switching by then means replace it (Denso)", "icon": "clock", "tone": "amber"}
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Which code is which sensor",
+      "icon": "layers",
+      "columns": ["Sensor", "Codes"],
+      "rows": [
+        ["Bank 1, sensor 1 (upstream)", "P0130-P0135"],
+        ["Bank 1, sensor 2 (downstream)", "P0136-P0141"],
+        ["Bank 1, sensor 3", "P0142-P0147"],
+        ["Bank 2, sensor 1 (upstream)", "P0150-P0155"],
+        ["Bank 2, sensor 2 (downstream)", "P0156-P0161"],
+        ["Bank 2, sensor 3", "P0162-P0167"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Bank 1, sensor 1 codes decoded",
+      "icon": "info",
+      "columns": ["Code", "Meaning"],
+      "rows": [
+        ["P0130", "Circuit malfunction"],
+        ["P0131", "Low voltage"],
+        ["P0132", "High voltage"],
+        ["P0133", "Slow response"],
+        ["P0134", "No activity detected"],
+        ["P0135", "Heater circuit malfunction"]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Test before you buy a sensor",
+      "icon": "tool",
+      "items": [
+        {"title": "Read the codes", "text": "Note the bank and sensor number for each code.", "icon": "info"},
+        {"title": "Warm the engine", "text": "Readings mean little until the sensor is hot.", "icon": "thermo"},
+        {"title": "Watch sensor 1", "text": "A narrowband sensor should keep switching, not sit still.", "icon": "eye"},
+        {"title": "Check fuel trims", "text": "Large positive trims mean the computer is adding fuel.", "icon": "percent"},
+        {"title": "Work cool and safe", "text": "Hot exhaust burns. Use jack stands under the car.", "icon": "shield"}
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "A lean code is usually not the sensor",
+      "text": "MOTOR says the O2 sensor is often replaced first for P0171, but most of the time that does not fix the problem.",
+      "icon": "alert",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "Bosch: Oxygen sensor technical information and brochure",
+    "DENSO: O2 and A/F sensor troubleshooting",
+    "MOTOR: Fuel trim diagnostics, Sept 2006",
+    "Standard OBD-II code list, P0130 to P0167"
+  ]
+}

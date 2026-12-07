@@ -1,0 +1,41 @@
+{
+  "file": "../assets/images/sticking-caliper-signs-and-drag-power.webp",
+  "slug": "how-sticking-brake-caliper-ruins-gas-mileage",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Brake drag",
+  "title": "A few newton-meters of brake drag already costs energy",
+  "subtitle": "Power one dragging brake absorbs at 60 mph (our arithmetic), and the four signs of a sticking caliper.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Power absorbed at 60 mph, watts",
+          "type": "bars",
+          "unit": " W",
+          "max": 450,
+          "items": [
+            {"label": "1 N·m of drag", "value": 81, "text": "about 81 W", "tone": "teal"},
+            {"label": "3 N·m of drag", "value": 244, "text": "about 244 W", "tone": "warn"},
+            {"label": "5 N·m of drag", "value": 406, "text": "about 406 W", "tone": "bad"}
+          ]
+        },
+        {
+          "title": "Signs of a sticking caliper",
+          "type": "table",
+          "columns": ["Sign", "What it means"],
+          "rows": [
+            ["Pull to one side", "One brake grips harder"],
+            ["One hot wheel", "The pad keeps rubbing"],
+            ["Acrid smell, smoke", "Overheating brake"],
+            ["Uneven pad wear", "Piston or pins stuck"]
+          ]
+        }
+      ],
+      "widths": [1, 1]
+    },
+    {"type": "callout", "label": "Stop if a wheel smokes:", "tone": "bad", "text": "Haynes warns a badly binding brake can get hot enough to start a fire. Do not touch hot wheels."}
+  ],
+  "source": "Our arithmetic: 26-inch tire, 60 mph, power = torque x wheel speed. SAE 2024-01-3037; Haynes; MOTOR magazine"
+}

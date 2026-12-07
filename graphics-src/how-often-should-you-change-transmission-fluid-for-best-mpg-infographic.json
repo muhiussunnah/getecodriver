@@ -1,0 +1,142 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-often-should-you-change-transmission-fluid-for-best-mpg-infographic.webp",
+  "slug": "how-often-should-you-change-transmission-fluid-for-best-mpg",
+  "kicker": "Transmission fluid",
+  "title": "How often to change transmission fluid",
+  "subtitle": "Maker schedules, what lifetime fluid means and how fluid ties to fuel use.",
+  "hero": {
+    "value": "60,000 mi",
+    "label": "severe-use fluid change in Hyundai and Nissan schedules",
+    "note": "2026 Sonata and Tucson, 2024 Altima CVT. Normal use may list no change."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Severe-use interval, thousand miles",
+      "icon": "clock",
+      "unit": "k",
+      "max": 70,
+      "items": [
+        {
+          "label": "2026 Hyundai Sonata 2.5",
+          "value": 60,
+          "text": "60k",
+          "tone": "amber"
+        },
+        {
+          "label": "2026 Hyundai Tucson",
+          "value": 60,
+          "text": "60k",
+          "tone": "amber"
+        },
+        {
+          "label": "2024 Nissan Altima CVT",
+          "value": 60,
+          "text": "60k",
+          "tone": "amber"
+        },
+        {
+          "label": "2026 Honda HR-V CVT, slow mountain use",
+          "value": 25,
+          "text": "25k",
+          "tone": "red"
+        }
+      ],
+      "note": "From each maker's owner's manual or maintenance schedule."
+    },
+    {
+      "type": "table",
+      "title": "What counts as severe use (Hyundai)",
+      "icon": "alert",
+      "columns": [
+        "Condition",
+        "Example"
+      ],
+      "rows": [
+        [
+          "Short trips",
+          "Under 5 miles, or under 10 in freezing weather"
+        ],
+        [
+          "Heavy traffic",
+          "Frequent stop-and-go driving"
+        ],
+        [
+          "Hills",
+          "Uphill, downhill or mountain roads"
+        ],
+        [
+          "Loads",
+          "Towing, camping or roof loads"
+        ]
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Torque converter lockup and fuel",
+      "icon": "percent",
+      "items": [
+        {
+          "value": "1.6%",
+          "label": "lower fuel use from earlier lockup in EPA modeling",
+          "icon": "percent",
+          "tone": "green"
+        },
+        {
+          "value": "5 mph",
+          "label": "earliest lockup in Mazda Skyactiv 6-speeds",
+          "icon": "car",
+          "tone": "blue"
+        },
+        {
+          "value": "25-80",
+          "label": "mph: where GM says lockup shudder shows",
+          "icon": "alert",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Keep the transmission efficient",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Pick your schedule",
+          "text": "Use the severe one if your driving matches it.",
+          "icon": "clock"
+        },
+        {
+          "title": "Use the named fluid",
+          "text": "Honda HCF-2, Nissan NS-3 or whatever your manual lists.",
+          "icon": "drop"
+        },
+        {
+          "title": "Read codes first",
+          "text": "A warning light may need a repair, not a fluid change.",
+          "icon": "info"
+        },
+        {
+          "title": "Work safely",
+          "text": "Cool parts, jack stands, and a dealer if the maker says so.",
+          "icon": "shield"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Fresh fluid is not a proven MPG fix",
+      "text": "No published test shows new fluid raises MPG in a healthy transmission. The right fluid on the right schedule protects the lockup clutch.",
+      "icon": "info",
+      "tone": "blue"
+    }
+  ],
+  "sources": [
+    "Hyundai 2026 Sonata and Tucson owner's manuals",
+    "Nissan USA: 2024 Altima maintenance schedule",
+    "Honda 2026 HR-V and 2024 Accord owner's manuals",
+    "EPA, SAE 2016-01-1142",
+    "GM TechLink: bulletin 18-NA-355"
+  ]
+}
