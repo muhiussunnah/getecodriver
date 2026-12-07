@@ -180,9 +180,12 @@ def check(slug, arts, pkeys):
     # diagram
     figs = re.findall(r'<figure class="diagram"><img src="([^"]+)" alt="([^"]*)" width="(\d+)" height="(\d+)"', body)
     if len(figs) != 1:
-        E(f'{len(figs)} diagram figures (want exactly 1, in the 2nd section)')
-    elif len(secs) > 1 and 'class="diagram"' not in secs[1].get('content', ''):
+        E(f'{len(figs)} diagram figures (want exactly 1)')
+    elif not isbest and len(secs) > 1 and 'class="diagram"' not in secs[1].get('content', ''):
         E('diagram must sit in the 2nd section')
+    elif isbest and any('class="diagram"' in secs[i].get('content', '') and '{{pick:' in secs[i].get('content', '')
+                        for i in range(len(secs))):
+        E('best page: put the diagram in a data section after the picks, not in a pick section')
     for src, alt, w, h in figs:
         sz = img_size(src)
         if not sz:

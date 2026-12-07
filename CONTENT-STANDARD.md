@@ -75,7 +75,7 @@ Section rules:
 - **One fact per sentence.** Declarative, short sentences with explicit subjects. Use units and conditions. No filler: no "in today's world", "it's important to note", "comprehensive" or "ultimate".
 - **Table.** At least one real data table with sourced numbers, wrapped like this: `<div class="scroll"><table><thead>…</thead><tbody>…</tbody></table></div>`.
 - **Steps.** Use `<ol>` for procedures and `<ul>` for lists.
-- **Diagram.** The 2nd section holds the one diagram, after its first paragraph. Exact markup:
+- **Diagram.** On info pages the 2nd section holds the one diagram, after its first paragraph. Exact markup:
   `<figure class="diagram"><img src="/assets/images/<file>.webp" alt="Diagram: <what it shows, with the numbers>" width="1600" height="900" loading="lazy" decoding="async"><figcaption>…</figcaption></figure>`
 - **Products.** Place 2-3 `{{product:key}}` boxes, each right after the paragraph where that product helps. Every key must be in `products`.
 - **Internal links.** 2-6 links `<a href="/slug/">descriptive anchor</a>` to related articles that are live on or before this article's `datePublished`; the checker enforces this. Links go in the body, not in the first sentence of a section. The last section is a good place for "related" links.
@@ -88,7 +88,7 @@ Section rules:
 - One section per product, in rank order. Heading = the product's short name and its best-for. Content = `{{pick:key}}` first, then 1-2 `<p>` of sourced detail: specs from the maker and who should skip it. Every product appears exactly once as `{{pick:key}}`.
 - Then 2-3 sections:
   - "How to choose …" with a criteria table
-  - one data or diagram section (the diagram goes in the 2nd section overall)
+  - one data section that holds the diagram (on best pages the diagram goes here, after the picks, never inside a pick section)
   - FAQs
 - No prices, no star ratings, no "we tested". Specs come from maker pages.
 
