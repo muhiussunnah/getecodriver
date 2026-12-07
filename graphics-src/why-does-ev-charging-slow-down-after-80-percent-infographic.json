@@ -1,0 +1,139 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/why-does-ev-charging-slow-down-after-80-percent-infographic.webp",
+  "slug": "why-does-ev-charging-slow-down-after-80-percent",
+  "kicker": "DC fast charging",
+  "title": "Why does EV charging slow down after 80%?",
+  "subtitle": "The two charging phases, real curves, the time cost and what cold does.",
+  "hero": {
+    "value": "102 min",
+    "label": "for a Mustang Mach-E's last 20%, after 47 minutes to reach 80%",
+    "note": "InsideEVs DC fast-charging test from 0%, 2021"
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Two charging phases",
+      "icon": "layers",
+      "items": [
+        {
+          "title": "Constant current",
+          "text": "High, steady current while the cell voltage rises.",
+          "icon": "spark"
+        },
+        {
+          "title": "Constant voltage",
+          "text": "Cells hit their limit (4.20 V per cell), so current tapers.",
+          "icon": "percent"
+        },
+        {
+          "title": "Why it tapers",
+          "text": "Near full, high current can plate lithium on the anode (DOE).",
+          "icon": "shield"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Power near 80% in published data",
+      "icon": "spark",
+      "columns": [
+        "Car",
+        "Peak",
+        "Near 80%"
+      ],
+      "rows": [
+        [
+          "2021 Tesla Model 3 Long Range",
+          "250 kW",
+          "just over 50 kW"
+        ],
+        [
+          "Ford Mustang Mach-E, extended range",
+          "145 kW",
+          "74 kW"
+        ],
+        [
+          "2021 Hyundai Ioniq 5, 77 kWh",
+          "over 225 kW",
+          "about 130 kW"
+        ]
+      ],
+      "note": "InsideEVs tests and Hyundai data, 2021. Each is one session, so treat it as a snapshot."
+    },
+    {
+      "type": "bars",
+      "title": "Charge added per minute",
+      "icon": "clock",
+      "unit": "%",
+      "max": 5,
+      "items": [
+        {
+          "label": "Taycan, first 80%",
+          "value": 4.2,
+          "text": "4.2%",
+          "tone": "green"
+        },
+        {
+          "label": "Taycan, last 20%",
+          "value": 0.6,
+          "text": "0.6%",
+          "tone": "red"
+        },
+        {
+          "label": "Mach-E, first 80%",
+          "value": 1.7,
+          "text": "1.7%",
+          "tone": "green"
+        },
+        {
+          "label": "Mach-E, last 20%",
+          "value": 0.2,
+          "text": "0.2%",
+          "tone": "red"
+        }
+      ],
+      "note": "Our arithmetic from InsideEVs times: Taycan 19 and 34 min, Mach-E 47 and 102 min."
+    },
+    {
+      "type": "fact",
+      "title": "Cold batteries charge slowly",
+      "icon": "thermo",
+      "tone": "blue",
+      "text": "Idaho National Laboratory found DC fast charging roughly three times slower in the coldest conditions. A cold LFP Model 3 drew about 20 kW; warm, it drew 111 kW."
+    },
+    {
+      "type": "steps",
+      "title": "Road-trip habits",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Leave home full",
+          "text": "Ford: set 100% for long trips.",
+          "icon": "moon"
+        },
+        {
+          "title": "Arrive low",
+          "text": "Curves are fastest early.",
+          "icon": "spark"
+        },
+        {
+          "title": "Unplug near 80%",
+          "text": "Ford's DC advice for its EVs.",
+          "icon": "percent"
+        },
+        {
+          "title": "Precondition",
+          "text": "Navigate to the charger.",
+          "icon": "thermo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "InsideEVs charging tests: Mach-E (2021), Model 3 vs Ioniq 5 (2021), Taycan vs Gravity (2025)",
+    "U.S. DOE: Enabling Fast Charging, a technology gap assessment (2017)",
+    "Battery University BU-409; Ford: Healthy battery habits",
+    "Idaho National Laboratory cold-charging study (2018); InsideEVs cold LFP test (2021)"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/phev-battery-degradation-infographic.webp",
+  "slug": "phev-battery-degradation",
+  "kicker": "PHEV battery wear",
+  "title": "How fast do PHEV batteries wear out?",
+  "subtitle": "What 28,500 battery tests show and how to check your own PHEV.",
+  "hero": {
+    "value": "85%",
+    "label": "average battery health at 62,000 miles for the heaviest electric users, vs about 94% for the lightest",
+    "note": "ADAC and Aviloo data on 28,500 PHEV battery tests, via InsideEVs"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "ADAC minimum health for a good pack",
+      "icon": "shield",
+      "unit": "%",
+      "max": 100,
+      "items": [
+        {
+          "label": "31,000 miles",
+          "value": 92,
+          "text": "92%",
+          "tone": "green"
+        },
+        {
+          "label": "62,000 miles",
+          "value": 88,
+          "text": "88%",
+          "tone": "green"
+        },
+        {
+          "label": "93,000 miles",
+          "value": 84,
+          "text": "84%",
+          "tone": "amber"
+        },
+        {
+          "label": "124,000 miles",
+          "value": 80,
+          "text": "80%",
+          "tone": "amber"
+        }
+      ],
+      "note": "ADAC: a result well below these values may point to faster aging or weak cells."
+    },
+    {
+      "type": "stats",
+      "title": "Full cycles per 10,000 electric miles",
+      "icon": "layers",
+      "note": "Our arithmetic: 10,000 miles divided by EPA electric range (fueleconomy.gov).",
+      "items": [
+        {
+          "value": "455",
+          "label": "Wrangler 4xe, 22 mi range",
+          "icon": "alert",
+          "tone": "red"
+        },
+        {
+          "value": "238",
+          "label": "RAV4 Prime, 42 mi range",
+          "icon": "info",
+          "tone": "amber"
+        },
+        {
+          "value": "33",
+          "label": "an EV with 300 mi range",
+          "icon": "check",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Battery warranties",
+      "icon": "law",
+      "columns": [
+        "Maker",
+        "Most states",
+        "TZEV states"
+      ],
+      "rows": [
+        [
+          "Toyota, 2020 on",
+          "10 yr / 150,000 mi",
+          "10 yr / 150,000 mi"
+        ],
+        [
+          "Hyundai",
+          "10 yr / 100,000 mi",
+          "Not stated"
+        ],
+        [
+          "Ford",
+          "8 yr / 100,000 mi",
+          "Not stated"
+        ],
+        [
+          "Jeep 4xe (2025)",
+          "8 yr / 100,000 mi",
+          "10 yr / 150,000 mi"
+        ],
+        [
+          "Mitsubishi (2021)",
+          "10 yr / 100,000 mi",
+          "10 yr / 150,000 mi"
+        ]
+      ],
+      "note": "Ford covers excessive capacity loss; Mitsubishi excludes gradual capacity loss."
+    },
+    {
+      "type": "steps",
+      "title": "How to check your battery",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Track electric range",
+          "text": "Full charges, mild weather, vs the EPA figure.",
+          "icon": "clock"
+        },
+        {
+          "title": "Measure the kWh",
+          "text": "Energy for each full recharge, over months.",
+          "icon": "spark"
+        },
+        {
+          "title": "Read app data",
+          "text": "OBD2 adapter and app, on supported cars.",
+          "icon": "eye"
+        },
+        {
+          "title": "Ask the dealer",
+          "text": "A battery check if loss looks high.",
+          "icon": "tool"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Cost of a worn battery",
+      "icon": "dollar",
+      "tone": "amber",
+      "text": "At 85% health, a RAV4 Prime driven 40 miles a day burns about 41 extra gallons of gasoline a year (our arithmetic from EPA ratings)."
+    }
+  ],
+  "sources": [
+    "ADAC: PHEV battery aging analysis with Aviloo (November 2025); InsideEVs",
+    "fueleconomy.gov electric range for 2024 Wrangler 4xe and RAV4 Prime",
+    "Toyota, Hyundai, Ford, Jeep (FCA) and Mitsubishi warranty documents; CARB"
+  ]
+}

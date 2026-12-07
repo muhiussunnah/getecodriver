@@ -1,0 +1,47 @@
+{
+  "file": "../assets/images/why-does-ev-charging-slow-down-after-80-percent-taper.webp",
+  "slug": "why-does-ev-charging-slow-down-after-80-percent",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "DC fast charging",
+  "title": "The last 20% can take longer than the first 80%",
+  "subtitle": "Minutes on a DC fast charger in InsideEVs tests, starting from 0%.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Minutes to 80% vs from 80% to 100%",
+          "type": "bars",
+          "unit": " min",
+          "max": 130,
+          "items": [
+            {"label": "Mach-E: 0 to 80%", "value": 47, "text": "47 min", "tone": "ok"},
+            {"label": "Mach-E: 80 to 100%", "value": 102, "text": "102 min", "tone": "bad"},
+            {"label": "Taycan: 0 to 80%", "value": 19, "text": "19 min", "tone": "ok"},
+            {"label": "Taycan: 80 to 100%", "value": 34, "text": "34 min", "tone": "bad"},
+            {"label": "Gravity: 0 to 80%", "value": 27, "text": "27 min", "tone": "ok"},
+            {"label": "Gravity: 80 to 100%", "value": 47, "text": "47 min", "tone": "bad"}
+          ]
+        },
+        {
+          "title": "Mach-E charging power",
+          "type": "stats",
+          "items": [
+            {"value": "145 kW", "label": "peak, early in the session", "tone": "ok"},
+            {"value": "74 kW", "label": "at 80% charge", "tone": "warn"},
+            {"value": "12 kW", "label": "at 90% charge", "tone": "bad"}
+          ]
+        }
+      ],
+      "widths": [3, 2]
+    },
+    {
+      "type": "callout",
+      "label": "Why:",
+      "tone": "teal",
+      "text": "Near full, cells reach their voltage limit, so the car holds voltage and tapers current to avoid lithium plating (DOE)."
+    }
+  ],
+  "source": "InsideEVs tests: Mustang Mach-E extended range (2021), 2025 Porsche Taycan and 2026 Lucid Gravity (2025); 80-100% times for Taycan and Gravity are our arithmetic"
+}

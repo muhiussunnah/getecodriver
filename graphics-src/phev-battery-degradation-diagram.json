@@ -1,0 +1,44 @@
+{
+  "file": "../assets/images/phev-battery-degradation-cycles.webp",
+  "slug": "phev-battery-degradation",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "PHEV battery wear",
+  "title": "Small PHEV batteries cycle far more than EV packs",
+  "subtitle": "Full charge cycles per 10,000 electric miles, from EPA electric range (our arithmetic).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Full cycles per 10,000 electric miles",
+          "type": "bars",
+          "unit": "",
+          "max": 600,
+          "items": [
+            {"label": "Jeep Wrangler 4xe (22 mi)", "value": 455, "text": "about 455", "tone": "bad"},
+            {"label": "Toyota RAV4 Prime (42 mi)", "value": 238, "text": "about 238", "tone": "warn"},
+            {"label": "Chevrolet Volt (53 mi)", "value": 189, "text": "about 189", "tone": "warn"},
+            {"label": "EV with 300 mi of range", "value": 33, "text": "about 33", "tone": "ok"}
+          ]
+        },
+        {
+          "title": "Battery health at 62,000 miles",
+          "type": "stats",
+          "items": [
+            {"value": "94%", "label": "lightest electric users", "tone": "ok"},
+            {"value": "85%", "label": "heaviest electric users", "tone": "warn"}
+          ]
+        }
+      ],
+      "widths": [3, 2]
+    },
+    {
+      "type": "callout",
+      "label": "ADAC:",
+      "tone": "teal",
+      "text": "PHEV batteries are smaller, so they are charged more often; a high electric share means more cycles and more aging."
+    }
+  ],
+  "source": "EPA electric range from fueleconomy.gov (2024 Wrangler 4xe and RAV4 Prime, 2019 Volt); ADAC analysis of 28,500 PHEV battery tests (2025), via InsideEVs"
+}
