@@ -1,0 +1,135 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/nickel-metal-hydride-vs-lithium-ion-hybrid-battery-life-infographic.webp",
+  "slug": "nickel-metal-hydride-vs-lithium-ion-hybrid-battery-life",
+  "kicker": "Hybrid battery chemistry",
+  "title": "NiMH vs lithium-ion: how long they last",
+  "subtitle": "Federal fleet tests, Toyota specs and warranties for the two hybrid battery types.",
+  "hero": {
+    "value": "19% vs 22%",
+    "label": "capacity lost by a NiMH Prius pack and a Li-ion Sonata Hybrid pack",
+    "note": "Idaho National Laboratory fleet tests"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Capacity left after about 160,000 miles",
+      "icon": "percent",
+      "unit": "%",
+      "max": 100,
+      "items": [
+        {
+          "label": "2010 Prius, NiMH",
+          "value": 81,
+          "text": "81%",
+          "tone": "green"
+        },
+        {
+          "label": "2011 Sonata Hybrid, Li-ion",
+          "value": 78,
+          "text": "78%",
+          "tone": "blue"
+        }
+      ],
+      "note": "INL capacity: Prius 6.09 to 4.94 Ah, Sonata 5.29 to 4.15 Ah. One car each; percentages are our arithmetic."
+    },
+    {
+      "type": "compare",
+      "title": "The two packs in the 2016 Prius",
+      "icon": "layers",
+      "left": {
+        "title": "Nickel-metal hydride",
+        "icon": "layers",
+        "tone": "amber",
+        "value": "168 cells",
+        "caption": "201.6 V and 6.5 Ah",
+        "points": [
+          "Prius Two grade only",
+          "Toyota: proven and durable"
+        ]
+      },
+      "right": {
+        "title": "Lithium-ion",
+        "icon": "spark",
+        "tone": "green",
+        "value": "56 cells",
+        "caption": "207.2 V and 3.6 Ah",
+        "points": [
+          "All other 2016 grades",
+          "Smaller and lighter"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "What each chemistry does well",
+      "icon": "info",
+      "columns": [
+        "Trait",
+        "NiMH",
+        "Lithium-ion"
+      ],
+      "rows": [
+        [
+          "Energy per pound",
+          "Reasonable",
+          "High"
+        ],
+        [
+          "Self-discharge",
+          "High",
+          "Low"
+        ],
+        [
+          "Hot weather",
+          "Generates heat",
+          "Performs well"
+        ],
+        [
+          "Cold weather",
+          "Toyota's AWD-e pick",
+          "Used in FWD Prius"
+        ]
+      ],
+      "note": "AFDC (U.S. Department of Energy); Toyota 2019 Prius release."
+    },
+    {
+      "type": "stats",
+      "title": "Warranty, weather and recycling",
+      "icon": "shield",
+      "items": [
+        {
+          "value": "10 yr",
+          "label": "or 150,000 miles: Toyota 2020+ hybrid battery",
+          "icon": "clock",
+          "tone": "green"
+        },
+        {
+          "value": "30-34%",
+          "label": "hybrid mpg drop in cold city driving",
+          "icon": "thermo",
+          "tone": "red"
+        },
+        {
+          "value": "98%",
+          "label": "of battery material Toyota diverts from landfill",
+          "icon": "check",
+          "tone": "blue"
+        }
+      ],
+      "note": "Toyota; fueleconomy.gov (20°F vs 77°F); Toyota Canada."
+    },
+    {
+      "type": "fact",
+      "title": "Never open a hybrid pack",
+      "icon": "alert",
+      "tone": "red",
+      "text": "Both 2016 Prius packs run at about 200 volts, and the hybrid system reaches 600 volts. Leave testing and replacement to a qualified hybrid technician."
+    }
+  ],
+  "sources": [
+    "Idaho National Laboratory battery test reports (2010 Prius, 2011 Sonata Hybrid)",
+    "Toyota pressroom and 2016 Prius product information; Toyota Canada",
+    "AFDC, U.S. Department of Energy; fueleconomy.gov"
+  ]
+}

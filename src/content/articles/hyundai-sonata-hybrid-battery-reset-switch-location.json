@@ -1,65 +1,129 @@
 {
   "slug": "hyundai-sonata-hybrid-battery-reset-switch-location",
-  "title": "Hyundai Sonata Hybrid Battery Reset Switch Location: Technical Guide & Diagnostic Benchmarks",
+  "title": "Hyundai Sonata Hybrid 12V Battery Reset Button: Location and Steps",
   "categorySlug": "hybrid-powertrains",
   "categoryName": "Hybrid Powertrains",
-  "description": "Comprehensive guide to hyundai sonata hybrid battery reset switch location. Learn diagnostic protocols, exact engineering specifications, and real-world effic",
+  "type": "info",
+  "description": "On a 2020 and newer Sonata Hybrid, 12V BATT RESET sits left of the steering wheel. Press it, start within 30 seconds, then run 30 minutes.",
   "datePublished": "2027-01-02T17:05:02+00:00",
   "dateModified": "2027-01-02T17:05:02+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
-  "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/veepeak-scanner.webp",
-  "directAnswer": "The 12-volt battery reset switch on Hyundai Sonata Hybrids is located on the lower instrument panel to the left of the steering wheel, reconnecting the integrated lithium auxiliary circuit. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "readTime": "9 min read",
+  "products": [
+    {
+      "key": "noco-boost-plus-gb40",
+      "score": 9.4,
+      "bestFor": "A 12 V source when the reset button no longer works"
+    },
+    {
+      "key": "obdlink-mx-plus",
+      "score": 9.1,
+      "bestFor": "Reading stored codes such as P1BB200 before a dealer visit"
+    },
+    {
+      "key": "autel-maxicom-mk808s",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>A 2020 and newer Hyundai Sonata Hybrid has no ordinary 12-volt battery under the hood. Its 12 V battery is a lithium-ion unit built into the high-voltage hybrid battery, and it has its own rescue switch, the 12V BATT RESET button. If the button stops working, the owner's manual says to jump-start the car, so a {{link:noco-boost-plus-gb40|portable 12 V jump starter}} is worth keeping in the trunk.</p><p>This guide shows where the button is, what it does, the exact steps from Hyundai's owner's manual and when the reset will not help. It also lists other Hyundai and Kia hybrids with the same kind of battery. It gives no steps for opening the battery: the 12 V battery sits inside the high-voltage battery assembly, which is work for a Hyundai dealer or a hybrid technician.</p>",
+  "directAnswer": "On the 2020 and newer Hyundai Sonata Hybrid, the 12V BATT RESET button is on the left side of the steering wheel, according to Hyundai's owner's manual. Press it when the car will not power up, then start the car within 30 seconds. Keep it in READY or drive for 30 minutes in total to recharge the lithium-ion 12 V battery. If the dash stays dark, the manual says to jump-start the car instead.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [12V Battery Reset Button] -> [Integrated Lithium Auxiliary] -> [Driver Dash Panel].",
-    "Primary Indicator: The 12-volt battery reset switch on Hyundai Sonata Hybrids is located on the lower instrument panel to the left of the s...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Location:</b> Hyundai's 2024 and 2027 Sonata Hybrid manuals put the 12V BATT RESET button on the left side of the steering wheel.",
+    "<b>30 seconds:</b> start the car within 30 seconds of pressing the button, or the 12 V battery disconnects again.",
+    "<b>30 minutes:</b> run in READY or drive for 30 minutes in total afterward to recharge the battery fully.",
+    "<b>Lithium, built in:</b> the 12 V battery is a lithium-ion unit integrated into the high-voltage hybrid battery, not a lead-acid box under the hood.",
+    "<b>Known fault:</b> Hyundai bulletin 25-01-010H-1 updates battery software on 2020-2022 Sonata Hybrids that set code P1BB200."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Hyundai Sonata Hybrid Battery Reset Switch Location",
-      "content": "<p>The 12-volt battery reset switch on Hyundai Sonata Hybrids is located on the lower instrument panel to the left of the steering wheel, reconnecting the integrated lithium auxiliary circuit.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>hyundai sonata hybrid battery reset switch location</strong>, the core mechanical interaction centers on <code>[12V Battery Reset Button] -> [Integrated Lithium Auxiliary] -> [Driver Dash Panel]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "Where is the 12V battery reset button on a Hyundai Sonata Hybrid?",
+      "content": "<p>The 12V BATT RESET button is on the left side of the steering wheel on the 2020 and newer Sonata Hybrid. Hyundai's owner's manuals for the 2024 and 2027 model years give that location. The button is labeled \"12V BATT RESET.\"</p><p>The button is there because the car has no regular 12 V battery to jump or swap. Hyundai's manual says the 12 V battery is a lithium-ion type integrated into the hybrid's high-voltage battery. A protection system disconnects it from the car's electrical loads when its charge runs low, so the battery keeps a reserve for starting.</p><p>You can only reach the button from inside the car. If the 12 V battery is flat, the smart key will not unlock the doors. Hyundai's manual says to press the power trunk open button if the doors are locked, and to use the button on the left of the steering wheel once a door is open.</p><p>Hyundai's online manuals for the 2020, 2021 and 2023 Sonata Hybrid were not available when this guide was written. On those cars, check the \"12V battery\" or \"Jump starting\" pages of your printed manual to confirm the location.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Hyundai Sonata Hybrid Battery Reset Switch Location",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>hyundai sonata hybrid battery reset switch location</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "How do you use the 12V BATT RESET button step by step?",
+      "content": "<p>Press 12V BATT RESET, start the car within 30 seconds, then keep it in READY or drive for 30 minutes in total. Those are the steps in Hyundai's Sonata Hybrid owner's manual.</p><figure class=\"diagram\"><img src=\"/assets/images/hyundai-sonata-hybrid-battery-reset-switch-location-steps.webp\" alt=\"Diagram: Sonata Hybrid 12V BATT RESET steps from Hyundai's owner's manual. Open the door (power trunk button if locked), press 12V BATT RESET on the left side of the steering wheel, start within 30 seconds, then run in READY or drive for 30 minutes. An Ioniq Hybrid cuts 12 V power at 10% charge. If nothing lights up, jump-start at the engine compartment jumper terminals.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>The reset sequence from Hyundai's Sonata Hybrid owner's manual. Source: Hyundai owner's manuals (2024, 2027); Hyundai TSB 17-EE-002.</figcaption></figure><ol><li>Open a door. If the doors are locked, Hyundai's manual says to press the power trunk open button first.</li><li>Press the 12V BATT RESET button on the left side of the steering wheel.</li><li>Start the car within 30 seconds. If you wait longer, the 12 V battery disconnects again after a few seconds. Press the button again if that happens.</li><li>Leave the car in READY while parked, drive it, or do both, for 30 minutes in total.</li><li>Reset the items the manual lists after a discharge, such as power windows, the clock and the climate control.</li></ol><p>READY mode is what recharges the battery. Hyundai's manual says the 12 V battery charges while READY is on, whether or not the gasoline engine is running. A short trip after a reset may not put back enough charge.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>hyundai sonata hybrid battery reset switch location</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "Which Sonata Hybrid years have the lithium 12V battery and reset button?",
+      "content": "<p>The 2020 and newer Sonata Hybrid (Hyundai's DN8 generation) has the lithium 12 V battery and the reset button. Hyundai's owner's manuals for the 2024, 2025 and 2027 model years describe both. A Hyundai service bulletin confirms the lithium battery on 2020-2022 cars.</p><p>Hyundai bulletin 25-01-010H-1, issued in July 2025, covers a fault code named \"12V Lithium Battery Cell Voltage High\" (P1BB200). It lists these hybrids, all with a 12 V lithium battery:</p><div class=\"scroll\"><table><thead><tr><th>Model</th><th>Model years</th><th>Production dates in the bulletin</th></tr></thead><tbody><tr><td>Sonata Hybrid (DN8 HEV)</td><td>2020-2022</td><td>Jan 29, 2020 to Mar 8, 2022</td></tr><tr><td>Elantra Hybrid (CN7 HEV)</td><td>2021-2023</td><td>Dec 15, 2020 to Feb 13, 2023</td></tr><tr><td>Tucson Hybrid (NX4 HEV)</td><td>2022-2024</td><td>Jan 20, 2021 to Dec 18, 2023</td></tr></tbody></table></div><p>Sonata Hybrids built before the 2020 model year belong to earlier generations. This guide could not confirm a 12V BATT RESET button on them from Hyundai sources. If your owner's manual has no \"12V BATT RESET\" entry, treat the 12 V battery like a normal one and follow the manual's jump-starting page.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>hyundai sonata hybrid battery reset switch location</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "What does the 12V battery reset button actually do?",
+      "content": "<p>The button reconnects the 12 V battery after the car's protection system has cut it off. It does not charge the battery. It releases the charge held in reserve, so you can start the car and let the hybrid system recharge it.</p><p>Hyundai's Ioniq Hybrid bulletin 17-EE-002 explains the system in detail. The 12 V battery is a 4-cell lithium-ion polymer battery controlled by the battery management system (BMS). When its charge falls to 10%, a 12 V power relay cuts power to the car, so the locks, interior lights and dash stop working. Pressing the reset switch for a second or two closes the relay again.</p><p>Hyundai's Sonata manual describes the same idea for the Sonata Hybrid. The protection system disconnects the battery from loads to prevent a deep discharge. The 30-second window exists because the system disconnects again if the car is not started.</p><p>The 10% cutoff figure comes from the Ioniq bulletin. Hyundai's Sonata manual does not give a percentage.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "When will the reset button not start the car?",
+      "content": "<p>The reset will not help if the 12 V battery is already over-discharged. Hyundai's manual warns that pressing the button again and again without a 30-minute run each time can drain it to that point. Then the car needs a jump-start.</p><p>These are the cases where the button is not the fix:</p><ul><li><b>The dash stays dark after the press.</b> The battery is too low. Hyundai's 2025 Sonata Hybrid manual says the jumper terminals are in the engine compartment, under the fuse box cover. After the assisting vehicle runs for a few minutes, press 12V BATT RESET and start within 30 seconds.</li><li><b>The car needs repeated resets.</b> Something is draining the battery or the drives are too short. Hyundai's manual says a dash cam can make the car shut off power to protect the battery.</li><li><b>A warning light comes on with code P1BB200.</b> That is the 12 V lithium battery fault in bulletin 25-01-010H-1. The bulletin says a warning light and limp mode can occur, and the fix is a BMS software update at a Hyundai dealer.</li></ul><p>Hyundai's manual describes a jump from an assisting vehicle. A portable jump pack is another 12 V source, but check your manual and the pack's instructions before you connect it.</p>{{product:noco-boost-plus-gb40}}<p>Never use your Sonata Hybrid to jump-start another car. Hyundai's 2025 manual says this can damage the 12 V battery. If a warning light is on, read the stored codes before the dealer visit so you can quote them.</p>{{product:obdlink-mx-plus}}"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>hyundai sonata hybrid battery reset switch location</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "Which other Hyundai and Kia hybrids have a 12V battery reset button?",
+      "content": "<p>The Hyundai Ioniq Hybrid and several Kia hybrids use the same kind of lithium 12 V battery and reset button. The timing after the press differs by brand, so read your own manual.</p><div class=\"scroll\"><table><thead><tr><th>Hybrid</th><th>12 V battery</th><th>Reset button and timing</th><th>Source</th></tr></thead><tbody><tr><td>Hyundai Sonata Hybrid, 2020 and newer</td><td>Lithium-ion, built into the HV battery</td><td>Left side of the steering wheel; start within 30 seconds</td><td>Hyundai owner's manual</td></tr><tr><td>Hyundai Ioniq Hybrid, 2017 and newer</td><td>4-cell lithium-ion polymer, under the rear seat</td><td>Under the dash, left of the steering wheel, right of the fuel door switch; press 1-2 seconds</td><td>Hyundai TSB 17-EE-002</td></tr><tr><td>Kia Niro Hybrid, 2017-2018</td><td>12 V lithium</td><td>See the owner's manual</td><td>Kia bulletin SA350</td></tr><tr><td>Kia Niro and Sportage Hybrid, 2023-2024</td><td>12 V lithium</td><td>12V Battery Reset; Kia manuals say start within 15 seconds</td><td>Kia SC335 and Kia owner's manual</td></tr></tbody></table></div><p>Kia's current hybrid owner's manuals say the 12 V battery is a lithium-ion polymer type integrated into the high-voltage battery. They give a 15-second window to start the car after pressing the 12V Battery Reset button. They also call for a 30-minute run afterward.</p><p>Kia campaign SC335 (February 2025) covers about 17,691 Niro and Sportage hybrids from the 2023-2024 model years. Kia says the BMS may overcharge the 12 V lithium battery, which can cut power and show \"Check Hybrid System. Stop Safely.\" The remedy is a BMS software update at a Kia dealer.</p>"
+    },
+    {
+      "heading": "How do you keep a Sonata Hybrid's 12V battery from going flat?",
+      "content": "<p>Drive the car regularly and keep it in READY long enough to recharge the 12 V battery. Hyundai's manual ties recharging to READY time, not to engine time. A 30-minute run is the figure the manual gives after a reset.</p><ul><li>Avoid many short trips in a row after a reset. Each reset uses some of the reserve.</li><li>Check accessories that stay powered when the car is off. Hyundai's manual names dash cams as a cause of power shut-off.</li><li>Ask the dealer whether bulletin 25-01-010H-1 applies to your VIN if a 2020-2022 Sonata Hybrid shows a hybrid warning light.</li><li>For long storage, Hyundai's Ioniq bulletin tells dealer lots to run the car 20 minutes in READY to reach at least 70% charge.</li></ul><p>Do not open the battery assembly or touch orange high-voltage cables. The Ioniq bulletin notes that the high-voltage safety switch does not disconnect the 12 V battery. Leave any battery service to a Hyundai dealer or a qualified hybrid technician.</p><p>For more help, read <a href=\"/signs-of-weak-12v-battery-in-hybrid-car/\">the signs of a weak 12V battery in a hybrid</a> and <a href=\"/how-to-jumpstart-a-hybrid-car-dead-12v-battery/\">how to jump-start a hybrid with a dead 12V battery</a>. If the car will sit for weeks, see <a href=\"/how-long-can-a-hybrid-sit-without-driving/\">how long a hybrid can sit without driving</a>. If you suspect the high-voltage pack itself, start with <a href=\"/signs-hybrid-battery-is-dying/\">the signs a hybrid battery is dying</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/hyundai-sonata-hybrid-battery-reset-switch-location-infographic.webp",
+    "width": 1200,
+    "height": 2862,
+    "alt": "Infographic: Hyundai and Kia 12V battery reset button. Sonata Hybrid 2020+: left side of the steering wheel, start within 30 seconds. Ioniq Hybrid 2017+: under the dash left of the wheel, press 1-2 seconds. Current Kia hybrids: start within 15 seconds. The lithium 12 V battery is part of the hybrid battery; an Ioniq cuts 12 V power at 10% charge; run 30 minutes in READY after a reset. If the dash stays dark, jump-start; code P1BB200 needs a dealer BMS update.",
+    "caption": "Where the 12V BATT RESET button is, what it does and when to call the dealer instead."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding hyundai sonata hybrid battery reset switch location?",
-      "answer": "The most critical factor is the 12-volt battery reset switch on hyundai sonata hybrids is located on the lower instrument panel to the left of the steering wheel, reconnecting the integrated lithium auxiliary circuit. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "How long do you have to start a Sonata Hybrid after pressing 12V BATT RESET?",
+      "answer": "Thirty seconds. Hyundai's Sonata Hybrid owner's manual says to start the car within 30 seconds of pressing the button on the left side of the steering wheel. If you wait longer, the 12 V battery disconnects again and you must press it once more."
     },
     {
-      "question": "Can ignoring issues with hyundai sonata hybrid battery reset switch location cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Does a 2020 or newer Sonata Hybrid have a 12V battery under the hood?",
+      "answer": "No. Hyundai's owner's manual says the 2020 and newer Sonata Hybrid has no regular 12 V battery. Its lithium-ion 12 V battery is integrated into the high-voltage hybrid battery. The engine compartment holds jumper terminals under the fuse box cover instead."
     },
     {
-      "question": "How often should hyundai sonata hybrid battery reset switch location be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Can you jump-start another car with a Sonata Hybrid?",
+      "answer": "No. Hyundai's 2025 Sonata Hybrid owner's manual says not to jump-start another vehicle with your hybrid, because it can damage the 12 V battery. Your Sonata Hybrid can receive a jump at its engine compartment jumper terminals."
     },
     {
-      "question": "Does addressing hyundai sonata hybrid battery reset switch location directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Can a dash cam drain a Sonata Hybrid 12V battery?",
+      "answer": "It can trigger the battery protection. Hyundai's Sonata Hybrid manual says an aftermarket dash cam can make the vehicle shut off power. If you need the 12V BATT RESET button often and use a dash cam, check its parking-mode wiring."
+    },
+    {
+      "question": "What should you reset after the 12V battery went flat?",
+      "answer": "Hyundai's Sonata Hybrid manual lists items to reset after a 12 V discharge, including the automatic up and down windows, the clock and the climate control. Do this after the 30-minute recharge run."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hyundai 2024 Sonata Hybrid owner's manual: 12V battery and 12V BATT RESET",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/DN8HEV/2024/en_US/topic_omn_fhl_tvb.html"
+    },
+    {
+      "name": "Hyundai 2027 Sonata Hybrid owner's manual: 12V battery and 12V BATT RESET",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/DN8HEV/2027/en_US/topic_omn_fhl_tvb.html"
+    },
+    {
+      "name": "Hyundai 2025 Sonata Hybrid owner's manual: jump starting",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/DN8HEV/2025/en_US/topic_ogh_3hl_tvb.html"
+    },
+    {
+      "name": "Hyundai TSB 25-01-010H-1: DTC P1BB200 12V lithium battery cell voltage high, BMS update (NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11020798-0001.pdf"
+    },
+    {
+      "name": "Hyundai TSB 17-EE-002: Ioniq Hybrid 12V lithium battery and 12V BATT RESET switch (NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10110920-9999.pdf"
+    },
+    {
+      "name": "Kia campaign SC335 Q&A: 2023-2024 Sportage and Niro HEV 12V lithium battery BMS update (NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11014551-0001.pdf"
+    },
+    {
+      "name": "Kia TSB SA350: 2017-2018 Niro HEV BMS logic improvement, 12V lithium battery (NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10143269-9999.pdf"
+    },
+    {
+      "name": "Kia hybrid owner's manual: 12V battery reset button",
+      "url": "https://ownersmanual.kia.com/full_webhelp/NQ5KH/2024/en_US/topics/chapter8_4_1.html"
     }
   ]
 }

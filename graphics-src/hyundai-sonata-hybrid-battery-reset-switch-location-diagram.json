@@ -1,0 +1,70 @@
+{
+  "file": "../assets/images/hyundai-sonata-hybrid-battery-reset-switch-location-steps.webp",
+  "slug": "hyundai-sonata-hybrid-battery-reset-switch-location",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Sonata Hybrid 12V BATT RESET",
+  "title": "Press the button, start within 30 seconds, run 30 minutes",
+  "subtitle": "How Hyundai's owner's manual says to revive the 2020 and newer Sonata Hybrid's 12-volt lithium battery.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "steps",
+          "title": "Using the button",
+          "items": [
+            {
+              "title": "Open the door",
+              "text": "If it is locked, the manual says to press the power trunk open button."
+            },
+            {
+              "title": "Press 12V BATT RESET",
+              "text": "The button is on the left side of the steering wheel."
+            },
+            {
+              "title": "Start within 30 seconds",
+              "text": "If not, the 12 V battery disconnects again after a few seconds."
+            },
+            {
+              "title": "Run or drive 30 minutes",
+              "text": "READY mode charges the 12 V battery, engine on or off."
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "title": "The numbers",
+          "items": [
+            {
+              "value": "30 s",
+              "label": "to start after pressing",
+              "tone": "warn"
+            },
+            {
+              "value": "30 min",
+              "label": "in READY to recharge",
+              "tone": "ok"
+            },
+            {
+              "value": "10%",
+              "label": "Ioniq Hybrid power cutoff",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "If nothing lights up:",
+      "text": "the battery is too low for a reset. Jump-start at the engine compartment jumper terminals.",
+      "tone": "warn"
+    }
+  ],
+  "source": "Hyundai Sonata Hybrid owner's manual (2024, 2027); Hyundai TSB 17-EE-002 (Ioniq Hybrid)"
+}

@@ -1,0 +1,151 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/best-obd2-scanner-for-hybrid-battery-health-infographic.webp",
+  "slug": "best-obd2-scanner-for-hybrid-battery-health",
+  "kicker": "Hybrid battery scan tools",
+  "title": "Check a hybrid battery from the OBD2 port",
+  "subtitle": "Which tools reach the battery computer, what they show and which readings look healthy.",
+  "hero": {
+    "value": "14 blocks",
+    "label": "per 2004-2015 Prius pack, each read by Dr. Prius",
+    "note": "Voltage and resistance for each block"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Six ways to read the pack",
+      "icon": "layers",
+      "columns": [
+        "Pick",
+        "Runs with",
+        "Readout"
+      ],
+      "rows": [
+        [
+          "Veepeak BLE+",
+          "Dr. Prius app",
+          "Blocks"
+        ],
+        [
+          "OBDLink MX+",
+          "Dr. Prius app",
+          "Blocks"
+        ],
+        [
+          "Innova 7111",
+          "Its own tablet",
+          "Cells"
+        ],
+        [
+          "OBDeleven 3",
+          "OBDeleven app",
+          "Status"
+        ],
+        [
+          "Vgate iCar Pro 2S",
+          "Dr. Prius app",
+          "Blocks"
+        ],
+        [
+          "PanLong (Android)",
+          "Dr. Prius app",
+          "Blocks"
+        ]
+      ],
+      "note": "Readouts from maker pages and PriusApp.com, the Dr. Prius developer's site."
+    },
+    {
+      "type": "stats",
+      "title": "Healthy readings to look for",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "0.3 V",
+          "label": "max gap between blocks",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "25 mΩ",
+          "label": "max resistance per module",
+          "icon": "layers",
+          "tone": "blue"
+        },
+        {
+          "value": "30 mΩ",
+          "label": "Dr. Prius warning level",
+          "icon": "alert",
+          "tone": "amber"
+        }
+      ],
+      "note": "0.3 V and 25 mΩ: The Hybrid Geek. 30 mΩ: the app's creator, via Torque News."
+    },
+    {
+      "type": "table",
+      "title": "How OBDeleven grades the pack",
+      "icon": "thermo",
+      "columns": [
+        "Grade",
+        "Battery balance",
+        "Temperature"
+      ],
+      "rows": [
+        [
+          "Good",
+          "Up to 10%",
+          "15-40 °C"
+        ],
+        [
+          "Watch",
+          "10-20%",
+          "40-55 °C"
+        ],
+        [
+          "Bad",
+          "Over 20%",
+          "Above 55 °C"
+        ]
+      ],
+      "note": "OBDeleven support page. The feature is in beta."
+    },
+    {
+      "type": "steps",
+      "title": "Pick the right tool",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Check your car is supported",
+          "text": "Dr. Prius lists Toyota and Lexus hybrids by model.",
+          "icon": "car"
+        },
+        {
+          "title": "iPhone? Get a BLE adapter",
+          "text": "Most adapters are Android-only, per PriusApp.com.",
+          "icon": "spark"
+        },
+        {
+          "title": "Skip cheap clones",
+          "text": "Most cannot switch between the car's computers.",
+          "icon": "alert"
+        },
+        {
+          "title": "Want numbers, not a verdict?",
+          "text": "Pick a tool that shows block or cell voltages.",
+          "icon": "eye"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Read the pack, never open it",
+      "icon": "shield",
+      "tone": "red",
+      "text": "These tools read the battery through the OBD2 port under the dash. The pack is high voltage: leave module tests and repairs to a hybrid technician."
+    }
+  ],
+  "sources": [
+    "PriusApp.com adapter guide; Dr. Prius App Store listing",
+    "Innova 7111 help guide; OBDeleven support; Veepeak; OBDLink",
+    "The Hybrid Geek; Torque News"
+  ]
+}

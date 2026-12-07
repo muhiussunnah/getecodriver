@@ -1489,6 +1489,81 @@
         "No Prius fit list by generation",
         "Standard version has a 1-year warranty (MAXX: lifetime)"
       ]
+    },
+    "innova-7111": {
+      "name": "Innova 7111 Bidirectional OBD2 Scan Tool Tablet",
+      "short": "Innova 7111",
+      "image": "/assets/images/products/innova-7111.svg",
+      "illustration": true,
+      "query": "Innova 7111 bidirectional OBD2 scan tool tablet",
+      "bestFor": "A built-in hybrid battery cell-voltage check",
+      "score": 9.2,
+      "specs": [
+        "Diagnostics across all vehicle systems",
+        "EV/HEV/PHEV Battery Health in Workshop Tools",
+        "Bidirectional control, 34 Workshop Tools",
+        "Free updates, no subscription"
+      ],
+      "blurb": "A tablet scan tool whose EV/HEV/PHEV Battery Health function shows each cell's voltage and flags cells that differ in red, according to Innova's help guide.",
+      "pros": [
+        "Hybrid battery check built into the tool",
+        "Reads ABS, SRS, engine and transmission codes",
+        "Updates without a subscription"
+      ],
+      "cons": [
+        "Innova does not list which hybrids the battery check supports",
+        "A bigger outlay than a phone adapter"
+      ]
+    },
+    "obdeleven-3": {
+      "name": "OBDeleven 3 Bluetooth OBD2 Scanner",
+      "short": "OBDeleven 3",
+      "image": "/assets/images/products/obdeleven-3.svg",
+      "illustration": true,
+      "query": "OBDeleven 3 OBD2 scanner",
+      "bestFor": "A plain-language hybrid battery verdict on Toyota and Lexus",
+      "score": 9.0,
+      "specs": [
+        "Bluetooth OBD2 device with a phone app",
+        "Hybrid battery check for Toyota and Lexus (beta)",
+        "Grades battery balance and temperature",
+        "Free plan included; paid PRO and ULTIMATE plans"
+      ],
+      "blurb": "A phone-based scanner whose hybrid battery check grades battery balance and temperature on Toyota and Lexus hybrids, then reports great, warning or critical.",
+      "pros": [
+        "Simple three-level battery status",
+        "Toyota and Lexus advanced diagnostics in the US",
+        "iPhone and Android apps"
+      ],
+      "cons": [
+        "The hybrid battery check is still in beta",
+        "No per-block voltages in the published feature notes"
+      ]
+    },
+    "panlong-bluetooth-obd2": {
+      "name": "PanLong Bluetooth OBD2 Adapter (Android)",
+      "short": "PanLong Bluetooth OBD2",
+      "image": "/assets/images/products/panlong-bluetooth-obd2.svg",
+      "illustration": true,
+      "query": "Panlong Bluetooth OBD2 OBDII car diagnostic scanner Android",
+      "bestFor": "Android phones running the Dr. Prius app",
+      "score": 8.6,
+      "specs": [
+        "Bluetooth OBD2 adapter",
+        "Android phones and tablets",
+        "Works with Dr. Prius and Torque",
+        "Reads check-engine codes"
+      ],
+      "blurb": "A small Android adapter that the Dr. Prius developer lists as recommended and calls a reliable workhorse used for development and testing.",
+      "pros": [
+        "The Dr. Prius developer's own test adapter",
+        "Simple plug-in design",
+        "Works with many Android OBD2 apps"
+      ],
+      "cons": [
+        "Android only; iPhones need a BLE adapter",
+        "Sold under several model numbers, so match the listing"
+      ]
     }
   },
   "categoryDefaults": {

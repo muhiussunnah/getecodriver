@@ -1,0 +1,59 @@
+{
+  "file": "../assets/images/best-obd2-scanner-for-hybrid-battery-health-readouts.webp",
+  "slug": "best-obd2-scanner-for-hybrid-battery-health",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Hybrid battery scan tools",
+  "title": "What each pick reads from a hybrid battery",
+  "subtitle": "From maker pages, the Dr. Prius developer's adapter list and OBDeleven's support notes.",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Pick",
+        "Runs with",
+        "Battery readout"
+      ],
+      "rows": [
+        [
+          "Veepeak OBDCheck BLE+",
+          "Dr. Prius, iPhone or Android",
+          "Block voltages and resistance"
+        ],
+        [
+          "OBDLink MX+",
+          "Dr. Prius, best on Android",
+          "Block voltages and resistance"
+        ],
+        [
+          "Innova 7111",
+          "Its own tablet",
+          "Cell voltages, odd ones in red"
+        ],
+        [
+          "OBDeleven 3",
+          "OBDeleven app",
+          "Balance, temperature, status"
+        ],
+        [
+          "Vgate iCar Pro 2S",
+          "Dr. Prius (user-suggested)",
+          "Block voltages and resistance"
+        ],
+        [
+          "PanLong (Android)",
+          "Dr. Prius on Android",
+          "Block voltages and resistance"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Healthy rules of thumb:",
+      "text": "under 0.3 V between blocks and under 25 milliohms per module (The Hybrid Geek).",
+      "tone": "ok"
+    }
+  ],
+  "source": "PriusApp.com; Innova; OBDeleven; Veepeak; OBDLink; The Hybrid Geek"
+}

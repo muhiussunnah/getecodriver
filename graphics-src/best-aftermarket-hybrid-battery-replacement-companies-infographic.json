@@ -1,0 +1,157 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/best-aftermarket-hybrid-battery-replacement-companies-infographic.webp",
+  "slug": "best-aftermarket-hybrid-battery-replacement-companies",
+  "kicker": "Hybrid battery replacement",
+  "title": "Hybrid battery companies: warranties compared",
+  "subtitle": "Published terms from Toyota, The Hybrid Geek, Greentec Auto and Dorman, and what to ask before you pay.",
+  "hero": {
+    "value": "1‑6 years",
+    "label": "warranty range for aftermarket packs, from reconditioned to genuine OEM",
+    "note": "The Hybrid Geek, Greentec Auto, Dorman"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "The options at a glance",
+      "icon": "car",
+      "columns": [
+        "Company",
+        "Pack type",
+        "Warranty",
+        "Service"
+      ],
+      "rows": [
+        [
+          "Toyota dealer",
+          "Genuine Toyota",
+          "36 mo, any mileage",
+          "Dealer installs"
+        ],
+        [
+          "The Hybrid Geek",
+          "Reconditioned to OEM",
+          "1-6 years",
+          "Mobile install"
+        ],
+        [
+          "Greentec Auto",
+          "Reman or new cells",
+          "12-48 months",
+          "Shops, mobile"
+        ],
+        [
+          "Dorman",
+          "Re-engineered",
+          "12 months",
+          "Your shop installs"
+        ]
+      ],
+      "note": "Toyota parts warranty; company pages; Dorman brochure. Terms change: confirm before you buy."
+    },
+    {
+      "type": "bars",
+      "title": "The Hybrid Geek's four warranty tiers",
+      "icon": "clock",
+      "unit": " yr",
+      "max": 6,
+      "items": [
+        {
+          "label": "Reconditioned, 12,000 mi",
+          "value": 1,
+          "text": "1 yr",
+          "tone": "amber"
+        },
+        {
+          "label": "NexGen, 36,000 mi",
+          "value": 3,
+          "text": "3 yr",
+          "tone": "blue"
+        },
+        {
+          "label": "Sodium-ion, 60,000 mi",
+          "value": 5,
+          "text": "5 yr",
+          "tone": "green"
+        },
+        {
+          "label": "Genuine OEM, 72,000 mi",
+          "value": 6,
+          "text": "6 yr",
+          "tone": "green"
+        }
+      ],
+      "note": "The Hybrid Geek warranty page. Whichever limit comes first."
+    },
+    {
+      "type": "steps",
+      "title": "Ask before you pay",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Is it really the battery?",
+          "text": "Ask for the codes and block voltages.",
+          "icon": "eye"
+        },
+        {
+          "title": "New, remanufactured or reconditioned?",
+          "text": "The cell source sets the warranty.",
+          "icon": "layers"
+        },
+        {
+          "title": "How many years and miles?",
+          "text": "And does it start at purchase or install?",
+          "icon": "clock"
+        },
+        {
+          "title": "Who installs, and who pays labor on a claim?",
+          "text": "Mobile, shop or dealer.",
+          "icon": "tool"
+        },
+        {
+          "title": "Does the warranty transfer?",
+          "text": "Matters if you sell the car.",
+          "icon": "law"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Numbers to know",
+      "icon": "info",
+      "items": [
+        {
+          "value": "30 days",
+          "label": "to transfer a Hybrid Geek warranty in a private sale",
+          "icon": "law",
+          "tone": "blue"
+        },
+        {
+          "value": "10 yr",
+          "label": "or 150,000 mi: Toyota 2020+ original coverage",
+          "icon": "shield",
+          "tone": "green"
+        },
+        {
+          "value": "12 mo",
+          "label": "Toyota parts warranty if a dealer did not install",
+          "icon": "alert",
+          "tone": "red"
+        }
+      ],
+      "note": "The Hybrid Geek; Toyota."
+    },
+    {
+      "type": "fact",
+      "title": "Leave the pack to a pro",
+      "icon": "alert",
+      "tone": "red",
+      "text": "Hybrid packs run at about 200 volts or more. Choose a company that installs the pack, or a qualified hybrid shop. Never open one yourself."
+    }
+  ],
+  "sources": [
+    "Toyota Genuine Parts warranty; Toyota pressroom",
+    "The Hybrid Geek warranty and replacement pages; Greentec Auto product listings",
+    "Dorman hybrid battery brochure; AFDC/MotorWeek (2021)"
+  ]
+}

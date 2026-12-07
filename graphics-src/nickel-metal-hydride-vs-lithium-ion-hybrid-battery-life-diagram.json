@@ -1,0 +1,82 @@
+{
+  "file": "../assets/images/nickel-metal-hydride-vs-lithium-ion-hybrid-battery-life-toyota-models.webp",
+  "slug": "nickel-metal-hydride-vs-lithium-ion-hybrid-battery-life",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Toyota hybrid batteries",
+  "title": "Toyota uses both chemistries, by model and trim",
+  "subtitle": "Battery type as Toyota's own releases describe it, and the two packs offered in the 2016 Prius.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "table",
+          "title": "Battery type by model",
+          "columns": [
+            "Model",
+            "Battery"
+          ],
+          "rows": [
+            [
+              "2016 Prius Two",
+              "Nickel-metal hydride"
+            ],
+            [
+              "2016 Prius, other grades",
+              "Lithium-ion"
+            ],
+            [
+              "2018 Camry Hybrid",
+              "LE Li-ion; SE, XLE NiMH"
+            ],
+            [
+              "2019+ Prius AWD-e",
+              "Nickel-metal hydride"
+            ],
+            [
+              "2023 Prius",
+              "Lithium-ion"
+            ],
+            [
+              "2025 Camry",
+              "Lithium-ion"
+            ]
+          ]
+        },
+        {
+          "type": "compare",
+          "left": {
+            "title": "NiMH, 2016 Prius",
+            "tone": "warn",
+            "points": [
+              "168 cells of 1.2 V",
+              "201.6 V, 6.5 Ah",
+              "Prius Two only"
+            ]
+          },
+          "right": {
+            "title": "Li-ion, 2016 Prius",
+            "tone": "ok",
+            "points": [
+              "56 cells",
+              "207.2 V, 3.6 Ah",
+              "All other grades"
+            ]
+          }
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Check your own car:",
+      "text": "Toyota's 2020 Corolla Hybrid launch release describes a NiMH pack; its 2022 release describes lithium-ion.",
+      "tone": "warn"
+    }
+  ],
+  "source": "Toyota pressroom releases (2015-2024); Toyota 2016 Prius product information"
+}

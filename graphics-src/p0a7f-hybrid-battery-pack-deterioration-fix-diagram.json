@@ -1,0 +1,89 @@
+{
+  "file": "../assets/images/p0a7f-hybrid-battery-pack-deterioration-fix-bulletin-models.webp",
+  "slug": "p0a7f-hybrid-battery-pack-deterioration-fix",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Code P0A7F on Toyota hybrids",
+  "title": "Toyota's P0A7F bulletin covers hybrids from 2003 to 2020",
+  "subtitle": "Model years in Toyota T-SB-0074-20, which ties P0A7F and P0A80 to dust or debris in the HV battery fan or filter.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "ranges",
+          "title": "Model years covered",
+          "min": 2001,
+          "max": 2026,
+          "items": [
+            {
+              "label": "Prius, Prius c, Prius v",
+              "lo": 2003,
+              "hi": 2021,
+              "text": "2003-2020",
+              "tone": "teal"
+            },
+            {
+              "label": "Highlander Hybrid",
+              "lo": 2006,
+              "hi": 2020,
+              "text": "2006-2019",
+              "tone": "teal"
+            },
+            {
+              "label": "Camry Hybrid",
+              "lo": 2007,
+              "hi": 2021,
+              "text": "2007-2020",
+              "tone": "teal"
+            },
+            {
+              "label": "Avalon Hybrid",
+              "lo": 2013,
+              "hi": 2021,
+              "text": "2013-2020",
+              "tone": "teal"
+            },
+            {
+              "label": "RAV4 Hybrid, Mirai",
+              "lo": 2016,
+              "hi": 2021,
+              "text": "2016-2020",
+              "tone": "teal"
+            },
+            {
+              "label": "Corolla Hybrid",
+              "lo": 2020,
+              "hi": 2021,
+              "text": "2020",
+              "tone": "teal"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Toyota's fix once the code is stored",
+          "items": [
+            {
+              "title": "Clean the fan and filter",
+              "text": "Get dust and lint out of the fan and intake."
+            },
+            {
+              "title": "Replace the HV battery",
+              "text": "Required once P0A7F or P0A80 is stored."
+            },
+            {
+              "title": "Reprogram where listed",
+              "text": "Some models get a power ECU update too."
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "Toyota T-SB-0074-20 (August 5, 2020), filed with NHTSA"
+}

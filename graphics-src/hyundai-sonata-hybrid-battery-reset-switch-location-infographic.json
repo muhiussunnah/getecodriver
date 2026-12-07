@@ -1,0 +1,109 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/hyundai-sonata-hybrid-battery-reset-switch-location-infographic.webp",
+  "slug": "hyundai-sonata-hybrid-battery-reset-switch-location",
+  "kicker": "Hyundai and Kia hybrids",
+  "title": "The 12V battery reset button, explained",
+  "subtitle": "Where it is on the Sonata Hybrid, what it does, when it will not help and which other hybrids have one.",
+  "hero": {
+    "value": "30 seconds",
+    "label": "to start after pressing 12V BATT RESET",
+    "note": "Sonata Hybrid owner's manual"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Where to find the button",
+      "icon": "car",
+      "columns": [
+        "Hybrid",
+        "Button location",
+        "After pressing"
+      ],
+      "rows": [
+        [
+          "Sonata Hybrid, 2020+",
+          "Left side of steering wheel",
+          "Start within 30 s"
+        ],
+        [
+          "Ioniq Hybrid, 2017+",
+          "Under dash, left of wheel",
+          "Dash lights, then start"
+        ],
+        [
+          "Kia hybrids, current",
+          "See the owner's manual",
+          "Start within 15 s"
+        ]
+      ],
+      "note": "Hyundai and Kia owner's manuals; Hyundai TSB 17-EE-002."
+    },
+    {
+      "type": "stats",
+      "title": "How the 12 V lithium battery works",
+      "icon": "spark",
+      "items": [
+        {
+          "value": "Built in",
+          "label": "part of the hybrid battery",
+          "icon": "layers",
+          "tone": "blue"
+        },
+        {
+          "value": "10%",
+          "label": "charge where an Ioniq cuts 12 V power",
+          "icon": "alert",
+          "tone": "red"
+        },
+        {
+          "value": "30 min",
+          "label": "in READY to recharge after a reset",
+          "icon": "clock",
+          "tone": "green"
+        }
+      ],
+      "note": "Hyundai manual; Ioniq figure from Hyundai TSB 17-EE-002."
+    },
+    {
+      "type": "table",
+      "title": "When the button will not help",
+      "icon": "alert",
+      "columns": [
+        "Situation",
+        "What to do"
+      ],
+      "rows": [
+        [
+          "Dash stays dark after the press",
+          "Jump-start at the jumper terminals"
+        ],
+        [
+          "Repeated resets, short drives",
+          "Run 30 minutes before shutting off"
+        ],
+        [
+          "Warning light with code P1BB200",
+          "Dealer BMS software update"
+        ],
+        [
+          "Another car needs a jump",
+          "Do not use your hybrid for it"
+        ]
+      ],
+      "note": "Hyundai manual; Hyundai TSB 25-01-010H-1 (2020-2022 Sonata Hybrid)."
+    },
+    {
+      "type": "fact",
+      "title": "No pack work, ever",
+      "icon": "shield",
+      "tone": "red",
+      "text": "The 12 V battery sits inside the high-voltage hybrid battery assembly. Never open it: leave any battery service to a Hyundai or Kia dealer or a hybrid technician."
+    }
+  ],
+  "sources": [
+    "Hyundai Sonata Hybrid owner's manual (2024, 2025, 2027)",
+    "Hyundai TSBs 17-EE-002 and 25-01-010H-1",
+    "Kia hybrid owner's manual; Kia SC335 and SA350"
+  ]
+}

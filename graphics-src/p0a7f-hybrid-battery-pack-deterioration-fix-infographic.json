@@ -1,0 +1,142 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/p0a7f-hybrid-battery-pack-deterioration-fix-infographic.webp",
+  "slug": "p0a7f-hybrid-battery-pack-deterioration-fix",
+  "kicker": "Hybrid code P0A7F",
+  "title": "P0A7F: a worn hybrid battery, not a glitch",
+  "subtitle": "What the code means, how shops confirm it, why clearing it fails and what the real fixes cost in warranty terms.",
+  "hero": {
+    "value": "2 tests",
+    "label": "can set P0A7F: high pack resistance, or a capacity gap between modules",
+    "note": "Toyota 2004 Prius repair manual, DTC P0A7F"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "P0A7F vs P0A80",
+      "icon": "info",
+      "columns": [
+        "Code",
+        "What the battery ECU detects",
+        "Trips to set"
+      ],
+      "rows": [
+        [
+          "P0A7F",
+          "Pack resistance above standard",
+          "1 trip"
+        ],
+        [
+          "P0A7F",
+          "Capacity gap between modules too large",
+          "2 trips"
+        ],
+        [
+          "P0A80",
+          "Voltage gap between battery blocks too large",
+          "2 trips"
+        ]
+      ],
+      "note": "Toyota 2004 Prius repair manual. Toyota keeps the exact limits private."
+    },
+    {
+      "type": "stats",
+      "title": "Healthy readings to look for",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "0.3 V",
+          "label": "max gap between blocks",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "25 mΩ",
+          "label": "max resistance per module",
+          "icon": "layers",
+          "tone": "blue"
+        },
+        {
+          "value": "60-70%",
+          "label": "state of health or more",
+          "icon": "percent",
+          "tone": "amber"
+        }
+      ],
+      "note": "Rules of thumb from The Hybrid Geek, not Toyota limits."
+    },
+    {
+      "type": "steps",
+      "title": "Diagnose before you pay for a pack",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Read every code first",
+          "text": "Write down P0A7F, P0A80 and any detail code like P1A8000.",
+          "icon": "check"
+        },
+        {
+          "title": "Compare the battery blocks",
+          "text": "A 2004-2015 Prius has 14 blocks to read in an app.",
+          "icon": "eye"
+        },
+        {
+          "title": "Check the cooling fan and filter",
+          "text": "Toyota ties P0A7F to dust in the battery fan.",
+          "icon": "thermo"
+        },
+        {
+          "title": "Get a professional pack test",
+          "text": "The pack runs at about 200 volts. Leave it sealed.",
+          "icon": "shield"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Warranty by type of fix",
+      "icon": "clock",
+      "unit": " yr",
+      "max": 11,
+      "items": [
+        {
+          "label": "Reconditioned pack, 12,000 mi",
+          "value": 1,
+          "text": "1 yr",
+          "tone": "red"
+        },
+        {
+          "label": "New-cell pack, 36,000 mi",
+          "value": 3,
+          "text": "3 yr",
+          "tone": "amber"
+        },
+        {
+          "label": "Genuine OEM pack, 72,000 mi",
+          "value": 6,
+          "text": "6 yr",
+          "tone": "blue"
+        },
+        {
+          "label": "Toyota 2020+ cars, 150,000 mi",
+          "value": 10,
+          "text": "10 yr",
+          "tone": "green"
+        }
+      ],
+      "note": "Pack terms from The Hybrid Geek; factory term from Toyota (2019)."
+    },
+    {
+      "type": "fact",
+      "title": "Clearing the code is not a fix",
+      "icon": "alert",
+      "tone": "red",
+      "text": "The battery ECU checks the pack continuously, so P0A7F returns once its test runs again. California's BAR says permanent codes on 2010 and newer cars cannot be erased with a scan tool."
+    }
+  ],
+  "sources": [
+    "Toyota 2004 Prius repair manual (DTC P0A7F, P0A80)",
+    "Toyota T-SB-0074-20 (2020); Toyota press release (2019)",
+    "The Hybrid Geek; California Bureau of Automotive Repair"
+  ]
+}
