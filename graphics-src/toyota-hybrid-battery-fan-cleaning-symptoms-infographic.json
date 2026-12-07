@@ -1,0 +1,137 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/toyota-hybrid-battery-fan-cleaning-symptoms-infographic.webp",
+  "slug": "toyota-hybrid-battery-fan-cleaning-symptoms",
+  "kicker": "Hybrid battery cooling",
+  "title": "Toyota hybrid battery fan cleaning symptoms",
+  "subtitle": "Warnings, codes, Toyota's intervals and the job an owner may do.",
+  "hero": {
+    "value": "5,000 mi",
+    "label": "Toyota's interval for inspecting the hybrid battery intake filter",
+    "note": "Toyota T-SB-0062-20"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Messages Toyota uses",
+      "icon": "alert",
+      "columns": [
+        "Message on the display",
+        "Source"
+      ],
+      "rows": [
+        [
+          "Maintenance required for traction battery cooling parts",
+          "C-HR owner's manual"
+        ],
+        [
+          "Maintenance Required for Hybrid Battery Cooling Parts at Your Dealer",
+          "Tech tip T-TT-0432-17"
+        ],
+        [
+          "Cooling performance of the hybrid battery is low",
+          "Tech tip T-TT-0432-17"
+        ]
+      ],
+      "note": "Toyota says the message can appear when debris on the filter or an object blocks the air inlet."
+    },
+    {
+      "type": "table",
+      "title": "Codes linked to the cooling system",
+      "icon": "info",
+      "columns": [
+        "Code",
+        "Toyota name",
+        "Link to cooling"
+      ],
+      "rows": [
+        [
+          "P0A80",
+          "Replace hybrid battery pack",
+          "Dust in fan or filter (T-SB-0074-20)"
+        ],
+        [
+          "P0A7F",
+          "Hybrid battery pack deterioration",
+          "Dust in fan or filter (T-SB-0074-20)"
+        ],
+        [
+          "P0A84 / P0A85",
+          "Cooling fan 1 control circuit low / high",
+          "Fuse, relay, blower or wiring"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "The owner's-manual cleaning",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Turn the power switch off",
+          "text": "Shift to P and stop the hybrid system.",
+          "icon": "car"
+        },
+        {
+          "title": "Vacuum the intake vent",
+          "text": "A vacuum only, not compressed air.",
+          "icon": "tool"
+        },
+        {
+          "title": "Remove the cover and filter",
+          "text": "Only as your manual shows.",
+          "icon": "layers"
+        },
+        {
+          "title": "Refit the filter and cover",
+          "text": "Never drive without the filter.",
+          "icon": "check"
+        },
+        {
+          "title": "Start and check the message",
+          "text": "Up to about 20 minutes of driving to clear.",
+          "icon": "clock"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Who does what",
+      "icon": "shield",
+      "left": {
+        "title": "Owner",
+        "icon": "check",
+        "tone": "green",
+        "value": "Vent",
+        "caption": "and the intake filter",
+        "points": [
+          "Vacuum with the car off",
+          "No water or liquids"
+        ]
+      },
+      "right": {
+        "title": "Technician",
+        "icon": "tool",
+        "tone": "red",
+        "value": "Fan",
+        "caption": "and everything high-voltage",
+        "points": [
+          "Fan is cleaned off the car",
+          "Battery and orange cables"
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Pet hair and seat covers",
+      "text": "Toyota says not to block the vent with a seat cover, plastic cover or luggage, and to keep towels and paper away from the inlet. Dog hair can clog the vents and filters, so check them more often if pets ride in back.",
+      "icon": "eye",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "Toyota T-SB-0062-20, T-SB-0074-20 and T-TT-0432-17 (via NHTSA)",
+    "Toyota 2023 Prius and C-HR owner's manuals",
+    "Toyota 2005 Prius repair manual; The Autopian"
+  ]
+}

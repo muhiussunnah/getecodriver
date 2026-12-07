@@ -1,0 +1,71 @@
+{
+  "file": "../assets/images/can-a-hybrid-car-run-on-gas-only-start-sequence.webp",
+  "slug": "can-a-hybrid-car-run-on-gas-only",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Hybrid on gas alone?",
+  "title": "Why a Toyota hybrid needs its battery to start",
+  "subtitle": "The start-up chain in a Toyota full hybrid, and how two other hybrid types differ.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "steps",
+          "title": "Toyota start-up chain",
+          "items": [
+            {
+              "title": "12 V battery",
+              "text": "runs the relays that connect the HV battery"
+            },
+            {
+              "title": "HV battery",
+              "text": "245 V feeds the motor, generator and inverter"
+            },
+            {
+              "title": "READY light",
+              "text": "only now can the car be driven"
+            },
+            {
+              "title": "MG1 generator",
+              "text": "spins up the engine: no separate starter"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Engine alone, by hybrid type",
+          "columns": [
+            "Hybrid type",
+            "Battery failed or empty"
+          ],
+          "rows": [
+            [
+              "Toyota full hybrid",
+              "No start: MG1 is the starter"
+            ],
+            [
+              "Honda Insight (IMA)",
+              "12 V starter cranks the engine"
+            ],
+            [
+              "Toyota RAV4 Prime",
+              "Plug-in charge used: runs as a hybrid"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "No bypass fixes it:",
+      "text": "the starter, drive motor and 12 V charging all depend on the hybrid battery. Orange cables carry high voltage: leave it to a hybrid technician.",
+      "tone": "bad"
+    }
+  ],
+  "source": "Toyota Camry Hybrid ERG; Silicon Chip; Honda Insight owner's manual; Toyota RAV4 Prime press release"
+}

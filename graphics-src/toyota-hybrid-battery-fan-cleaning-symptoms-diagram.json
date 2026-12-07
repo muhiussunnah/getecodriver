@@ -1,0 +1,69 @@
+{
+  "file": "../assets/images/toyota-hybrid-battery-fan-cleaning-symptoms-warning-signs.webp",
+  "slug": "toyota-hybrid-battery-fan-cleaning-symptoms",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Hybrid battery cooling",
+  "title": "Signs of a clogged Toyota hybrid battery intake",
+  "subtitle": "What Toyota's manuals and bulletins link to dust, lint and hair in the battery cooling system.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "table",
+          "title": "Warning signs (Toyota)",
+          "columns": [
+            "Sign",
+            "Toyota source"
+          ],
+          "rows": [
+            [
+              "Cooling-parts maintenance message",
+              "Owner's manual, T-TT-0432-17"
+            ],
+            [
+              "Less battery output and mpg",
+              "2023 Prius owner's manual"
+            ],
+            [
+              "P0A80 or P0A7F with the MIL on",
+              "T-SB-0074-20"
+            ],
+            [
+              "P0A84 or P0A85 fan circuit code",
+              "Prius repair manual"
+            ]
+          ]
+        },
+        {
+          "type": "stats",
+          "title": "Toyota's intervals",
+          "items": [
+            {
+              "value": "5,000 mi",
+              "label": "inspect the battery intake filter",
+              "tone": "teal"
+            },
+            {
+              "value": "20,000 mi",
+              "label": "cleaning of the filter or the fan",
+              "tone": "ok"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Owner job:",
+      "text": "vacuum the intake vent and filter with the car off. The fan, the battery and orange cables are technician work.",
+      "tone": "bad"
+    }
+  ],
+  "source": "Toyota T-SB-0062-20, T-SB-0074-20 and T-TT-0432-17 (via NHTSA); Toyota owner's and repair manuals"
+}

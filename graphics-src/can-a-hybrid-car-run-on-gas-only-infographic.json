@@ -1,0 +1,143 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/can-a-hybrid-car-run-on-gas-only-infographic.webp",
+  "slug": "can-a-hybrid-car-run-on-gas-only",
+  "kicker": "Hybrid powertrains",
+  "title": "Can a hybrid run on its gas engine alone?",
+  "subtitle": "What each hybrid type does when its battery is weak, failed or empty.",
+  "hero": {
+    "value": "245 V",
+    "label": "Camry Hybrid battery that powers the generator used as the engine's starter",
+    "note": "Toyota Camry Hybrid emergency response guide"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "What the hybrid battery powers",
+      "icon": "layers",
+      "columns": [
+        "Part (Camry Hybrid)",
+        "Its job"
+      ],
+      "rows": [
+        [
+          "Electric generator (MG1)",
+          "Spins up the engine; there is no separate starter"
+        ],
+        [
+          "Electric motor",
+          "Drives the wheels"
+        ],
+        [
+          "Inverter/converter",
+          "Boosts 245 V to as much as 650 V"
+        ],
+        [
+          "DC-DC converter",
+          "Keeps the 12 V battery charged"
+        ],
+        [
+          "A/C compressor",
+          "Cools the cabin"
+        ]
+      ],
+      "note": "Toyota's guide lists all five parts as powered by the hybrid battery."
+    },
+    {
+      "type": "compare",
+      "title": "Two ways to start an engine",
+      "icon": "car",
+      "left": {
+        "title": "Toyota full hybrid",
+        "icon": "alert",
+        "tone": "red",
+        "value": "MG1",
+        "caption": "is the only starter",
+        "points": [
+          "Needs the hybrid battery",
+          "No READY light, no driving"
+        ]
+      },
+      "right": {
+        "title": "Honda Insight (IMA)",
+        "icon": "check",
+        "tone": "green",
+        "value": "12 V",
+        "caption": "backup starter",
+        "points": [
+          "Used when the battery charge is too low",
+          "Or when the IMA system fails"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "Plug-in example: Toyota RAV4 Prime",
+      "icon": "spark",
+      "items": [
+        {
+          "value": "42 mi",
+          "label": "EV-only range, maker estimate",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "18.1 kWh",
+          "label": "lithium-ion battery pack",
+          "icon": "layers",
+          "tone": "blue"
+        },
+        {
+          "value": "38 mpg",
+          "label": "combined in hybrid mode, maker estimate",
+          "icon": "drop",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "If a Toyota hybrid won't show READY",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Brake pedal down, press the power button",
+          "text": "The READY light must come on.",
+          "icon": "car"
+        },
+        {
+          "title": "Check the 12 V battery",
+          "text": "Its relays connect the hybrid battery.",
+          "icon": "tool"
+        },
+        {
+          "title": "Read the codes",
+          "text": "P0A80 or P0A7F point to the hybrid battery.",
+          "icon": "info"
+        },
+        {
+          "title": "Check the battery intake vent",
+          "text": "Car off; vacuum only as the manual shows.",
+          "icon": "eye"
+        },
+        {
+          "title": "Call a hybrid technician",
+          "text": "Nothing behind the high-voltage covers.",
+          "icon": "shield"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Why bypass hacks fail",
+      "text": "A bypass leaves the fault in place. A cleared P0A80 can set again after about 10 minutes of driving, and EPA inspection guidance fails a car whose check engine light is commanded on. Toyota warns the high-voltage system can stay powered for up to 10 minutes after shut-off.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "Toyota Camry Hybrid emergency response guide; Silicon Chip",
+    "Honda Insight owner's manual; Toyota RAV4 Prime press release",
+    "Toyota P0A80 repair manual page; EPA OBD inspection guidance"
+  ]
+}
