@@ -1289,6 +1289,56 @@
         "Check that your sensor takes a 22 mm socket",
         "Tight spots may need an offset sensor wrench"
       ]
+    },
+    "chargepoint-home-flex": {
+      "name": "ChargePoint Home Flex Level 2 EV Charger (16-50 A, NEMA 14-50, 6-50 or hardwired)",
+      "short": "ChargePoint Home Flex",
+      "image": "/assets/images/products/chargepoint-home-flex.svg",
+      "illustration": true,
+      "query": "ChargePoint Home Flex level 2 EV charger",
+      "bestFor": "Matching the charger's amps to your circuit",
+      "score": 9.2,
+      "specs": [
+        "Output set to 16, 24, 32, 40, 48 or 50 A (12 kW max at 240 V)",
+        "NEMA 14-50, NEMA 6-50 or hardwired versions",
+        "23 ft cable, J1772 or NACS",
+        "UL listed, Type 3R enclosure, ENERGY STAR"
+      ],
+      "blurb": "ChargePoint's datasheet lists six output settings from 16 to 50 amps, so the installer can match the charger to the circuit; the plug-in versions are limited to 32 or 40 amps.",
+      "pros": [
+        "Six amp settings to match the breaker",
+        "Built-in 20 mA ground-fault detection (CCID)",
+        "Plug-in and hardwired versions"
+      ],
+      "cons": [
+        "Plug-in versions top out at 40 A",
+        "Setup runs through the ChargePoint app"
+      ]
+    },
+    "grizzl-e-classic-40a": {
+      "name": "Grizzl-E Classic 40A Level 2 EV Charger (NEMA 14-50 or NEMA 6-50 plug)",
+      "short": "Grizzl-E Classic 40A",
+      "image": "/assets/images/products/grizzl-e-classic-40a.svg",
+      "illustration": true,
+      "query": "Grizzl-E Classic 40A level 2 EV charger NEMA 14-50",
+      "bestFor": "A 40-amp plug-in charger for either 50-amp outlet",
+      "score": 9.1,
+      "specs": [
+        "40 A maximum, with 32, 24 and 16 A settings",
+        "NEMA 14-50 or NEMA 6-50 plug",
+        "25 ft J1772 cable",
+        "Aluminum case, UL Type 4 indoor/outdoor, ENERGY STAR"
+      ],
+      "blurb": "United Chargers lists the Grizzl-E Classic with either a NEMA 14-50 or a NEMA 6-50 plug, so the same 40-amp charger fits whichever 50-amp outlet you have.",
+      "pros": [
+        "Choice of 14-50 or 6-50 plug",
+        "Aluminum UL Type 4 indoor/outdoor enclosure",
+        "Lower current settings for smaller circuits"
+      ],
+      "cons": [
+        "No hardwired version listed for this model",
+        "J1772 only; no NACS version listed"
+      ]
     }
   },
   "categoryDefaults": {

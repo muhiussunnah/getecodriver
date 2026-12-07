@@ -1,0 +1,189 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/why-is-my-ev-charging-slower-at-home-infographic.webp",
+  "slug": "why-is-my-ev-charging-slower-at-home",
+  "kicker": "Slow home charging",
+  "title": "Why is my EV charging slower at home?",
+  "subtitle": "The usual causes, the limits that set your speed and what to check first.",
+  "hero": {
+    "value": "25 mi",
+    "label": "of range per hour on a typical Level 2 charger, versus about 5 on Level 1",
+    "note": "AFDC: Level 2 at 7.2 kW (30 A); Level 1 at 1.9 kW"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "The breaker sets the ceiling",
+      "icon": "law",
+      "columns": [
+        "Breaker",
+        "Charger max (80%)",
+        "kW at 240 V",
+        "kW at 208 V"
+      ],
+      "rows": [
+        [
+          "20 A",
+          "16 A",
+          "3.84",
+          "3.33"
+        ],
+        [
+          "30 A",
+          "24 A",
+          "5.76",
+          "4.99"
+        ],
+        [
+          "40 A",
+          "32 A",
+          "7.68",
+          "6.66"
+        ],
+        [
+          "50 A",
+          "40 A",
+          "9.60",
+          "8.32"
+        ],
+        [
+          "60 A",
+          "48 A",
+          "11.52",
+          "9.98"
+        ]
+      ],
+      "note": "EV charging is a continuous load under the NEC. Power = amps x volts (our arithmetic)."
+    },
+    {
+      "type": "compare",
+      "title": "Same 32 amps, different voltage",
+      "icon": "spark",
+      "left": {
+        "title": "240 volts",
+        "icon": "check",
+        "tone": "green",
+        "value": "7.68 kW",
+        "caption": "typical home supply (AFDC)",
+        "points": [
+          "Full rated power",
+          "Most single-family homes"
+        ]
+      },
+      "right": {
+        "title": "208 volts",
+        "icon": "alert",
+        "tone": "amber",
+        "value": "6.66 kW",
+        "caption": "typical commercial supply (AFDC)",
+        "points": [
+          "13.3% less power",
+          "Normal, not a fault"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "The car's own limit",
+      "icon": "car",
+      "items": [
+        {
+          "value": "7.7 kW",
+          "label": "Tesla Model 3 Rear-Wheel Drive, 32 A (Tesla)",
+          "icon": "spark",
+          "tone": "amber"
+        },
+        {
+          "value": "10.9 kW",
+          "label": "Kia EV6 onboard charger (Kia owner's manual)",
+          "icon": "spark",
+          "tone": "blue"
+        },
+        {
+          "value": "11.5 kW",
+          "label": "Tesla Model 3 Long Range, 48 A (Tesla)",
+          "icon": "spark",
+          "tone": "green"
+        }
+      ],
+      "note": "A bigger charger cannot push a car past its onboard charger rating."
+    },
+    {
+      "type": "table",
+      "title": "Symptom and likely cause",
+      "icon": "eye",
+      "columns": [
+        "What you see",
+        "Likely cause"
+      ],
+      "rows": [
+        [
+          "About 5 miles per hour",
+          "Level 1 (120 V)"
+        ],
+        [
+          "Power stuck below charger rating",
+          "Car's onboard charger"
+        ],
+        [
+          "Low amps at home only",
+          "Car's saved current setting"
+        ],
+        [
+          "Starts late or pauses",
+          "A schedule in car, charger or utility app"
+        ],
+        [
+          "Rate rises and falls",
+          "Load management"
+        ],
+        [
+          "Slow start on cold mornings",
+          "Battery heating"
+        ],
+        [
+          "Current drops, plug warm",
+          "Loose or worn outlet: stop"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Check in this order",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Read the kW at mid-charge",
+          "text": "On the car or the charger app.",
+          "icon": "eye"
+        },
+        {
+          "title": "Compare with the car's maximum",
+          "text": "If they match, the car is the limit.",
+          "icon": "car"
+        },
+        {
+          "title": "Check car settings",
+          "text": "Current, charge limit and schedules.",
+          "icon": "clock"
+        },
+        {
+          "title": "Check the charger app",
+          "text": "Amps, voltage, load management.",
+          "icon": "spark"
+        },
+        {
+          "title": "Call a licensed electrician",
+          "text": "For any outlet, wiring or breaker change.",
+          "icon": "law"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "AFDC: Electric vehicle charging stations; Charging at home",
+    "Emporia and ChargePoint Home Flex specifications",
+    "Tesla, Kia and fueleconomy.gov onboard charger specs",
+    "Toyota Tech Tip T-TT-0709-22; Tesla Mobile Connector manual"
+  ]
+}

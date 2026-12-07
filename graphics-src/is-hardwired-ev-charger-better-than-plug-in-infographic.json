@@ -1,0 +1,201 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/is-hardwired-ev-charger-better-than-plug-in-infographic.webp",
+  "slug": "is-hardwired-ev-charger-better-than-plug-in",
+  "kicker": "Hardwired vs plug-in",
+  "title": "Is a hardwired EV charger better?",
+  "subtitle": "Speed, outlet wear, GFCI and portability, side by side.",
+  "hero": {
+    "value": "48 A",
+    "label": "what hardwiring allows on a 60 A circuit",
+    "note": "Plug-in on a 50 A outlet: 40 A (Emporia)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Side by side",
+      "icon": "layers",
+      "columns": [
+        "",
+        "Plug-in",
+        "Hardwired"
+      ],
+      "rows": [
+        [
+          "Circuit breaker",
+          "50 A",
+          "60 A"
+        ],
+        [
+          "Charger current",
+          "40 A",
+          "48 A"
+        ],
+        [
+          "Power at 240 V",
+          "9.6 kW",
+          "11.52 kW"
+        ],
+        [
+          "10% to 80%, 80 kWh battery",
+          "About 6.5 h",
+          "About 5.4 h"
+        ],
+        [
+          "GFCI breaker",
+          "Required for the outlet",
+          "Usually not"
+        ],
+        [
+          "Moves with you",
+          "Yes, unplug it",
+          "Needs an electrician"
+        ]
+      ],
+      "note": "Power and times are our arithmetic (amps x 240 V; 10% charging loss). 48 A needs a car that accepts 11.52 kW."
+    },
+    {
+      "type": "bars",
+      "title": "What a car takes from 48 A hardwired",
+      "icon": "car",
+      "unit": " kW",
+      "max": 12,
+      "items": [
+        {
+          "label": "Plug-in ceiling, 40 A",
+          "value": 9.6,
+          "text": "9.6 kW",
+          "tone": "blue"
+        },
+        {
+          "label": "Tesla Model 3 RWD",
+          "value": 7.7,
+          "text": "7.7 kW",
+          "tone": "amber"
+        },
+        {
+          "label": "Kia EV6 (2022)",
+          "value": 10.9,
+          "text": "10.9 kW",
+          "tone": "green"
+        },
+        {
+          "label": "Tesla Model 3 Long Range",
+          "value": 11.5,
+          "text": "11.5 kW",
+          "tone": "green"
+        }
+      ],
+      "note": "Onboard charger limits from Tesla and the Kia EV6 owner's manual. A car never charges faster than its own limit."
+    },
+    {
+      "type": "compare",
+      "title": "Why the outlet is the weak point",
+      "icon": "thermo",
+      "left": {
+        "title": "EV-rated outlet",
+        "icon": "check",
+        "tone": "green",
+        "value": "75 °C",
+        "caption": "typical continuous rating",
+        "points": [
+          "Built for long charging sessions",
+          "Still has contacts that can wear"
+        ]
+      },
+      "right": {
+        "title": "Standard outlet",
+        "icon": "alert",
+        "tone": "red",
+        "value": "60 °C",
+        "caption": "often the rating",
+        "points": [
+          "Made for dryers and ranges",
+          "Contacts oxidize and heat up"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Warning signs on a plug-in setup",
+      "icon": "eye",
+      "items": [
+        {
+          "title": "Outlet face",
+          "text": "Discoloration, browning or warping.",
+          "icon": "eye"
+        },
+        {
+          "title": "Plug fit",
+          "text": "A plug that wiggles or feels loose.",
+          "icon": "tool"
+        },
+        {
+          "title": "During charging",
+          "text": "Burning smell or a tripping breaker.",
+          "icon": "alert"
+        }
+      ],
+      "note": "Signs listed by Emporia. Stop charging and call a licensed electrician."
+    },
+    {
+      "type": "stats",
+      "title": "GFCI and code",
+      "icon": "shield",
+      "items": [
+        {
+          "value": "2017",
+          "label": "year the NEC added GFCI for EV charging outlets",
+          "icon": "law",
+          "tone": "blue"
+        },
+        {
+          "value": "125%",
+          "label": "plug rating vs the charger's maximum (NEC 625.44)",
+          "icon": "percent",
+          "tone": "green"
+        },
+        {
+          "value": "20 mA",
+          "label": "built-in ground-fault protection, ChargePoint Home Flex",
+          "icon": "shield",
+          "tone": "amber"
+        }
+      ],
+      "note": "Built-in protection can clash with a GFCI breaker, so makers suggest hardwiring where code requires one."
+    },
+    {
+      "type": "steps",
+      "title": "Which should you choose?",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Own the home, charger stays",
+          "text": "Hardwire it.",
+          "icon": "tool"
+        },
+        {
+          "title": "Car takes more than 9.6 kW",
+          "text": "Hardwire it for 48 A.",
+          "icon": "spark"
+        },
+        {
+          "title": "Renting or moving soon",
+          "text": "Plug-in, on an EV-rated outlet.",
+          "icon": "car"
+        },
+        {
+          "title": "Either way",
+          "text": "Licensed electrician, permit, no extension cords.",
+          "icon": "law"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Emporia: NEMA 14-50 outlet safety (2026), help center and Pro sell sheet",
+    "ChargePoint Home Flex datasheet",
+    "NFPA TIA 1881 (NEC 625.44) and TIA 1892 (NEC 625.54)",
+    "Tesla onboard charger page; Kia EV6 (2022) owner's manual; fueleconomy.gov"
+  ]
+}

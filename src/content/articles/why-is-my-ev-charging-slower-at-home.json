@@ -1,65 +1,156 @@
 {
   "slug": "why-is-my-ev-charging-slower-at-home",
-  "title": "Why Is My EV Charging Slower at Home: Technical Guide & Diagnostic Benchmarks",
+  "title": "Why Is My EV Charging Slower at Home? 9 Causes and How to Fix Them",
   "categorySlug": "ev-charging-and-range",
   "categoryName": "EV Charging & Range",
-  "description": "Comprehensive guide to why is my ev charging slower at home. Learn diagnostic protocols, exact engineering specifications, and real-world efficiency optimizat",
+  "type": "info",
+  "description": "Slow home EV charging usually means Level 1, a low amp setting or the car's onboard charger limit. Level 2 adds about 25 miles of range an hour (AFDC).",
   "datePublished": "2026-12-17T23:39:06+00:00",
   "dateModified": "2026-12-17T23:39:06+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
-  "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/emporia-charger.webp",
-  "directAnswer": "Slower-than-normal home EV charging occurs due to household grid voltage drop during peak hours, thermal throttling inside the EVSE handle, or onboard charger reduction to 16 amps. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "readTime": "10 min read",
+  "products": [
+    {
+      "key": "emporia-level-2-charger",
+      "score": 9.6,
+      "bestFor": "Moving from Level 1 to full-speed Level 2"
+    },
+    {
+      "key": "chargepoint-home-flex",
+      "score": 9.2,
+      "bestFor": "Matching the charger's amps to your circuit"
+    },
+    {
+      "key": "emporia-vue-3-energy-monitor",
+      "score": 9.1
+    },
+    {
+      "key": "lectron-portable-level-2-charger",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>Slow home charging almost always has a simple cause: the car is on a 120-volt outlet, something is set to fewer amps than the circuit allows, or the car cannot accept more power. If you still charge on the cord that came with the car, a {{link:emporia-level-2-charger|Level 2 home charger}} on a 240-volt circuit is the biggest single speed-up.</p><p>This page covers nine causes in the order to check them, with a troubleshooting table at the end. Anything that involves the breaker panel, the outlet or the wiring is a job for a licensed electrician.</p>",
+  "directAnswer": "Home EV charging is usually slow for one of three reasons: the car is on Level 1 (120 volts), the charger or car is set to fewer amps than the circuit allows, or the car's onboard charger caps the power. The Alternative Fuels Data Center puts Level 1 at about 5 miles of range per hour and Level 2 at about 25. Cold batteries, 208-volt power, schedules and load management slow it further.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Onboard Charger Throttling] -> [High Ambient Temp] -> [Voltage Sag under load].",
-    "Primary Indicator: Slower-than-normal home EV charging occurs due to household grid voltage drop during peak hours, thermal throttling insi...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Level 1 vs Level 2:</b> about 5 miles of range per hour at 1.9 kW versus about 25 at 7.2 kW (AFDC).",
+    "<b>Lowest limit wins:</b> the circuit, the charger setting or the car's onboard charger caps the power; a Tesla Model 3 Rear-Wheel Drive accepts 7.7 kW (32 A) at most.",
+    "<b>80% rule:</b> a charger may draw 80% of its circuit, so 40 amps on a 50-amp circuit and 48 amps on a 60-amp circuit (Emporia, ChargePoint).",
+    "<b>208 volts:</b> 32 amps gives 6.66 kW at 208 volts versus 7.68 kW at 240 volts, 13.3% less (our arithmetic).",
+    "<b>Heat and cold:</b> Toyota lists very hot or cold weather, battery heating and a hot, loose plug among causes of longer charging."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Why Is My EV Charging Slower at Home",
-      "content": "<p>Slower-than-normal home EV charging occurs due to household grid voltage drop during peak hours, thermal throttling inside the EVSE handle, or onboard charger reduction to 16 amps.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>why is my ev charging slower at home</strong>, the core mechanical interaction centers on <code>[Onboard Charger Throttling] -> [High Ambient Temp] -> [Voltage Sag under load]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "How fast should an EV charge at home?",
+      "content": "<p>An EV on Level 1 adds about 5 miles of range per hour, and one on a typical Level 2 charger adds about 25 miles per hour, according to the Alternative Fuels Data Center (AFDC). If your car gains about 5 miles an hour, it is charging at Level 1 speed and nothing is broken.</p><div class=\"scroll\"><table><thead><tr><th>Charging setup</th><th>Voltage</th><th>Power</th><th>Range added per hour</th><th>Source</th></tr></thead><tbody><tr><td>Level 1, AFDC example</td><td>120 V</td><td>1.9 kW</td><td>About 5 miles</td><td>AFDC</td></tr><tr><td>Level 1, 12 A on a household NEMA 5-15 outlet</td><td>120 V</td><td>1.3 kW</td><td>Not listed</td><td>Tesla Mobile Connector manual</td></tr><tr><td>Level 2, typical home unit at 30 A</td><td>240 V</td><td>7.2 kW</td><td>About 25 miles</td><td>AFDC</td></tr><tr><td>Level 2, all units</td><td>208 or 240 V</td><td>2.9 to 19.2 kW</td><td>Varies by unit and car</td><td>AFDC</td></tr></tbody></table></div><p>AFDC says 8 hours on 120 volts adds about 40 miles of range to a mid-size EV. A full Level 1 charge can take 20 hours or more. Level 2 can charge a typical EV battery overnight.</p><p>Miles per hour also depend on how efficient your car is. A heavy truck or SUV uses more energy per mile, so it gains fewer miles from the same power. Judge speed in kilowatts (kW), which most cars and charger apps show during a session.</p><p>If you are still on the 120-volt cord that came with the car, moving to Level 2 is the biggest single speed-up. For the full comparison, see <a href=\"/level-1-vs-level-2-charger/\">Level 1 vs Level 2 charging</a>.</p>{{product:emporia-level-2-charger}}"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Why Is My EV Charging Slower at Home",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>why is my ev charging slower at home</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "What limits how fast my EV charges at home?",
+      "content": "<p>Home charging runs at the lowest of three limits: what the circuit allows, what the charger is set to deliver, and what the car's onboard charger can accept. Raising one limit does nothing while another one is lower.</p><figure class=\"diagram\"><img src=\"/assets/images/why-is-my-ev-charging-slower-at-home-three-limits.webp\" alt=\"Diagram: home charging runs at the lowest of three limits. Charging power by setup: Level 1 at 12 amps and 120 volts 1.3 kW; 32 amps at 208 volts 6.66 kW; 32 amps at 240 volts 7.68 kW; 40 amps at 240 volts 9.6 kW; 48 amps at 240 volts 11.52 kW. Onboard charger maximums: Tesla Model 3 Rear-Wheel Drive 7.7 kW, Kia EV6 10.9 kW, Chevrolet Equinox EV AWD with the 11 kW charger 11 kW, Tesla Model 3 Long Range 11.5 kW.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>The circuit, the charger setting and the car each cap charging power; the lowest one sets your speed (power is our arithmetic, amps x volts; car limits from Tesla, Kia and fueleconomy.gov).</figcaption></figure><p>The onboard charger is the part of the car that turns AC power from the wall into DC power for the battery. AFDC notes that charging time depends on the vehicle's internal charger capacity. Each model has its own maximum.</p><div class=\"scroll\"><table><thead><tr><th>Car</th><th>Onboard charger maximum</th><th>Power from a 48 A charger at 240 V (11.52 kW)</th></tr></thead><tbody><tr><td>Tesla Model 3 Rear-Wheel Drive</td><td>7.7 kW, 32 A (Tesla)</td><td>7.7 kW</td></tr><tr><td>Kia EV6 (2022)</td><td>10.9 kW (Kia owner's manual)</td><td>10.9 kW</td></tr><tr><td>Chevrolet Equinox EV AWD, 11 kW charger version (2025)</td><td>11 kW (fueleconomy.gov)</td><td>11 kW</td></tr><tr><td>Tesla Model 3 Long Range and Performance</td><td>11.5 kW, 48 A (Tesla)</td><td>11.5 kW</td></tr><tr><td>Chevrolet Equinox EV AWD, 19 kW charger version (2025)</td><td>19 kW (fueleconomy.gov)</td><td>11.52 kW (the charger is the limit)</td></tr></tbody></table></div><p>Delivered power is the lower of the charger's output and the car's maximum (our arithmetic). A Tesla Model 3 Rear-Wheel Drive accepts 32 amps, or 7.7 kW, so it gains nothing from a charger set above 32 amps. fueleconomy.gov lists the 2025 Chevrolet Equinox EV AWD with either an 11 kW or a 19 kW charger, so one model can differ by version.</p><p>Your car's maximum AC charging rate is in the owner's manual or on the maker's spec sheet. If the charger shows the car drawing that number, the car is charging as fast as it can.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>why is my ev charging slower at home</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "Is my charger set to fewer amps than my circuit allows?",
+      "content": "<p>It may be, and usually on purpose. A Level 2 charger may draw only 80% of its circuit's rating, because the National Electrical Code (NEC) treats EV charging as a continuous load. A 40-amp circuit allows 32 amps, a 50-amp circuit 40 amps and a 60-amp circuit 48 amps.</p><p>Emporia says a NEMA 14-50 circuit is rated for 50 amps but must be derated to 80% for continuous loads, which limits charging to 40 amps. Its hardwired charger reaches 48 amps on a 60-amp breaker. ChargePoint's Home Flex datasheet calls for a breaker rated at 125% of the maximum load, for example a 50-amp breaker for 40 amps of output.</p><div class=\"scroll\"><table><thead><tr><th>Circuit breaker</th><th>Maximum charger current (80%)</th><th>Power at 240 V</th><th>Power at 208 V</th></tr></thead><tbody><tr><td>20 A</td><td>16 A</td><td>3.84 kW</td><td>3.33 kW</td></tr><tr><td>30 A</td><td>24 A</td><td>5.76 kW</td><td>4.99 kW</td></tr><tr><td>40 A</td><td>32 A</td><td>7.68 kW</td><td>6.66 kW</td></tr><tr><td>50 A</td><td>40 A</td><td>9.60 kW</td><td>8.32 kW</td></tr><tr><td>60 A</td><td>48 A</td><td>11.52 kW</td><td>9.98 kW</td></tr></tbody></table></div><p>Power is amps multiplied by volts (our arithmetic). The installer sets the charger's maximum to match the breaker. The ChargePoint Home Flex offers settings of 16, 24, 32, 40, 48 and 50 amps. Emporia's hardwired charger can be set from 6 to 48 amps in 1-amp steps.</p><p>If your charger is set below what its circuit allows, ask the electrician who installed it why. Never raise the setting yourself. A higher setting needs the right breaker, wire size and panel capacity, checked by a licensed electrician under a local permit. AFDC notes that permits may be required and that an electrician can tell you whether your home has enough electrical capacity. For sizing, see <a href=\"/how-many-amps-do-i-need-for-level-2-home-charger/\">how many amps a Level 2 home charger needs</a>.</p>{{product:chargepoint-home-flex}}"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>why is my ev charging slower at home</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "Does 208-volt power or load management slow charging?",
+      "content": "<p>Yes. At 208 volts a charger delivers 13.3% less power than at 240 volts for the same amps. Load management can also cut the current while the house or the grid is busy.</p><p>AFDC says residential Level 2 chargers typically run on 240 volts and commercial installations typically on 208 volts. A charger in a shared or commercial garage may therefore see 208 volts. At 32 amps, that gives 6.66 kW instead of 7.68 kW (our arithmetic: 208 divided by 240 is 0.867).</p><p>Voltage can also sag on a long or undersized wire run. Emporia says its charger needs at least 200 to 205 volts and advises keeping the voltage at the charger above 200 volts on long runs. Toyota lists a drop in the voltage of the external power source among the causes of longer charging times.</p><p>Load management slows charging by design. Emporia says its PowerSmart feature automatically adjusts the charging rate to prevent an electrical panel overload. Utility programs can do the same from outside the house: AFDC says managed charging lets a utility remotely increase, decrease or turn off EV charging.</p><ul><li><b>Check the voltage</b> in the charger app or on the car's charging screen.</li><li><b>Check load-management settings</b> in the charger app; the rate can drop while large appliances run.</li><li><b>Check utility programs</b> you joined; a managed-charging event can pause or slow a session.</li></ul>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "Can settings in my car slow down home charging?",
+      "content": "<p>Yes. Most EVs let you lower the charging current, set a charge limit and schedule charging, and each one can make home charging look slow. Toyota lists a lowered limit in the car's charging-current setting among the causes of longer charging.</p><p>Some cars remember a lower current for each location. Tesla's Model 3 manual says the car remembers the location when you change the current. It also says that when the car reduces current on its own, it saves the reduced current at that charging location. Tesla recommends charging at the lower current until the underlying problem is fixed.</p><p>Schedules are the other common surprise. Ford's Preferred Charge Times let you choose the hours your EV charges, and each window is tied to a saved charging location. With a midnight window, a car plugged in at 6 p.m. waits until midnight to start.</p><ol><li><b>Open the car's charging screen</b> while plugged in at home and check the current setting.</li><li><b>Check the charge limit.</b> Emporia notes that the vehicle's own charge limit can end a session early.</li><li><b>Check every schedule:</b> the car, the charger app and any utility app. Keep one schedule in one place, because a car with two schedules charges only when both windows are open.</li><li><b>Look for a saved low-current location</b> after an automatic cut, and find the cause before you raise it.</li></ol>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>why is my ev charging slower at home</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "Why does my EV charge slower in the cold and near 100%?",
+      "content": "<p>A cold battery has to be warmed before or during charging, and a lithium-ion battery takes less current as it nears full. Both are normal and protect the battery.</p><p>Tesla's Mobile Connector manual says charge time depends on the outside temperature and the battery temperature. If the battery is outside its best range, the car heats or cools it before or during charging. Toyota's bZ4X charging bulletin lists very hot or very cold temperatures and battery-heater operation among the causes of longer charging.</p><p>Heat at the plug matters too. Tesla's Mobile Connector cuts the charging current when it detects high temperature in the wall plug, the controller or the vehicle connector. Toyota lists a plug that heats up because of a loose outlet connection. A hot plug is a warning sign: stop using that outlet and have a licensed electrician inspect it.</p><p>Near full, the charger holds the battery voltage at its limit and the current falls. Battery University says a lithium-ion cell is full when the charging current drops to 3% to 5% of its rated capacity. Judge your charging speed in the middle of a session, not in the last few percent.</p><p>Cold also cuts driving range; see <a href=\"/how-much-does-cold-weather-reduce-ev-range/\">how much cold weather reduces EV range</a>. The slowdown near full is far stronger on DC fast chargers; see <a href=\"/why-does-ev-charging-slow-down-after-80-percent/\">why EV charging slows down after 80%</a>.</p>"
+    },
+    {
+      "heading": "How do I troubleshoot slow EV charging at home?",
+      "content": "<p>Read the charging power in kW halfway through a session, then compare it with the three limits: circuit, charger setting and car. The table matches common symptoms with the usual cause.</p><div class=\"scroll\"><table><thead><tr><th>Symptom</th><th>Likely cause</th><th>What to check</th><th>Fix</th></tr></thead><tbody><tr><td>About 5 miles of range per hour</td><td>Level 1 (120 V)</td><td>Is the cord in a household outlet?</td><td>Have a licensed electrician add a 240 V circuit</td></tr><tr><td>Power stuck well below the charger rating</td><td>Car's onboard charger limit</td><td>Maximum AC rate in the owner's manual</td><td>Nothing; the car is at its limit</td></tr><tr><td>Same low amps every session, everywhere</td><td>Charger amp setting</td><td>Charger app setting versus the breaker</td><td>Ask the installer; never raise it yourself</td></tr><tr><td>Low amps at home only</td><td>Car's saved current for that location</td><td>Car's charging screen while plugged in</td><td>Fix the cause, then raise the setting</td></tr><tr><td>Power about 13% below rating</td><td>208 V supply</td><td>Voltage in the charger app</td><td>Normal at 208 V</td></tr><tr><td>Starts late or pauses</td><td>Schedule in the car, charger or utility app</td><td>All three apps</td><td>Keep one schedule</td></tr><tr><td>Rate rises and falls during the evening</td><td>Load management</td><td>Charger load-management setting</td><td>Expected; shift big loads</td></tr><tr><td>Slow start on cold mornings</td><td>Battery heating</td><td>Outside temperature</td><td>Plug in whenever parked</td></tr><tr><td>Slows in the last few percent</td><td>Normal end-of-charge taper</td><td>State of charge when it slows</td><td>Nothing to fix</td></tr><tr><td>Current drops, plug feels warm</td><td>Loose or worn outlet</td><td>Stop charging</td><td>Licensed electrician replaces the outlet</td></tr></tbody></table></div><ol><li><b>Note the power in kW</b> at mid-charge on the car or the charger app.</li><li><b>Compare it with your car's maximum</b> AC rate. If they match, the car is the limit.</li><li><b>Check the car's current setting, charge limit and schedules.</b></li><li><b>Check the charger app</b> for its maximum current, voltage and load management.</li><li><b>Look at the outlet and plug</b> for discoloration or melting. If you see either, stop and call a licensed electrician.</li></ol><p>Do not open the charger, the outlet or the panel yourself. Do not use an extension cord or adapter to reach the car: Tesla's manual warns against extension cords, multi-outlet adapters and power strips, and against damaged, loose or worn outlets. A panel energy monitor on the charger circuit shows the real power the car draws each night.</p>{{product:emporia-vue-3-energy-monitor}}<p>Faster Level 2 charging also wastes less energy than Level 1; see <a href=\"/level-1-vs-level-2-charger-energy-efficiency-comparison/\">Level 1 vs Level 2 charging efficiency</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/why-is-my-ev-charging-slower-at-home-infographic.webp",
+    "width": 1200,
+    "height": 4021,
+    "alt": "Infographic: why home EV charging is slow. Level 2 adds about 25 miles of range per hour versus about 5 on Level 1 (AFDC). A charger may draw 80% of its breaker: 32 A on 40 A (7.68 kW at 240 V, 6.66 kW at 208 V), 40 A on 50 A (9.6 kW), 48 A on 60 A (11.52 kW). 208 volts gives 13.3% less power. Onboard charger limits: Tesla Model 3 Rear-Wheel Drive 7.7 kW, Kia EV6 10.9 kW, Model 3 Long Range 11.5 kW. Symptoms with likely causes and five checks in order.",
+    "caption": "The nine causes of slow home charging, the limits that set your speed and what to check first, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding why is my ev charging slower at home?",
-      "answer": "The most critical factor is slower-than-normal home ev charging occurs due to household grid voltage drop during peak hours, thermal throttling inside the evse handle, or onboard charger reduction to 16 amps. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Why is my Level 2 charger only charging at 16 amps?",
+      "answer": "Something in the chain is set to 16 amps: the charger, the car's current setting or a load-management system. A 20-amp circuit also allows only 16 amps under the 80% continuous-load rule. Check the charger app and the car's charging screen first."
     },
     {
-      "question": "Can ignoring issues with why is my ev charging slower at home cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "How many miles of range per hour should a Level 2 charger add?",
+      "answer": "About 25 miles of range per hour for a typical 7.2 kW home unit, according to the Alternative Fuels Data Center, versus about 5 miles per hour on Level 1. A bigger charger adds more only if your car's onboard charger accepts the extra power."
     },
     {
-      "question": "How often should why is my ev charging slower at home be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Will a bigger home charger make my EV charge faster?",
+      "answer": "Only if the car and the circuit can use it. A Tesla Model 3 Rear-Wheel Drive accepts 32 amps (7.7 kW) at most, so a 48-amp charger charges it no faster than a 32-amp one. Check your car's maximum AC charging rate before you upgrade."
     },
     {
-      "question": "Does addressing why is my ev charging slower at home directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Can a worn outlet make EV charging slower?",
+      "answer": "Yes. Tesla's Mobile Connector reduces charging current when it detects high temperature at the wall plug, and Toyota lists a plug heating up from a loose outlet. A hot or discolored outlet is a fire warning: stop using it and call a licensed electrician."
+    },
+    {
+      "question": "Does charging at 208 volts harm my EV?",
+      "answer": "No. AFDC says commercial Level 2 installations typically run on 208 volts, and chargers such as the ChargePoint Home Flex are rated for 208 or 240 volts. You get 13.3% less power at the same amps, so charging simply takes longer."
+    }
+  ],
+  "sources": [
+    {
+      "name": "AFDC: Electric vehicle charging stations (Level 1 about 5 miles per hour at 1.9 kW; Level 2 about 25 miles per hour, 7.2 kW at 30 A; 208 V vs 240 V)",
+      "url": "https://afdc.energy.gov/fuels/electricity-stations"
+    },
+    {
+      "name": "AFDC: Charging electric vehicles at home (NEC continuous load, permits, electricians)",
+      "url": "https://afdc.energy.gov/fuels/electricity-charging-home"
+    },
+    {
+      "name": "AFDC: Developing infrastructure to charge electric vehicles (managed charging)",
+      "url": "https://afdc.energy.gov/fuels/electricity-infrastructure-development"
+    },
+    {
+      "name": "Emporia: How the Emporia EV chargers work (40 A on NEMA 14-50, 48 A on a 60 A breaker, 6-48 A settings, 200 V minimum, PowerSmart)",
+      "url": "https://help.emporiaenergy.com/en/articles/9084243-how-the-emporia-ev-chargers-work"
+    },
+    {
+      "name": "ChargePoint Home Flex specifications and ordering information (April 2025 datasheet)",
+      "url": "https://docs.chargepoint.com/ref-docs-sec/content/pdfs/home/cph50/cph50-ds.pdf"
+    },
+    {
+      "name": "Tesla Gen 2 Mobile Connector owner's manual (adapter power, temperature, current cuts, extension-cord warning)",
+      "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/gen-2-mobile-connector-owners-manual.pdf"
+    },
+    {
+      "name": "Tesla Model 3 owner's manual: Charging instructions (charge current saved per location)",
+      "url": "https://www.tesla.com/ownersmanual/model3/en_ca/GUID-BEE08D47-0CE0-4BDD-83F2-9854FB3D578F.html"
+    },
+    {
+      "name": "Tesla: Onboard charger (Model 3 Rear-Wheel Drive 32 A, 7.7 kW; Long Range and Performance 48 A, 11.5 kW)",
+      "url": "https://www.tesla.com/support/charging/onboard-charger"
+    },
+    {
+      "name": "Toyota Tech Tip T-TT-0709-22: EV battery charging performance, bZ4X (via NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11005146-0001.pdf"
+    },
+    {
+      "name": "fueleconomy.gov: 2025 electric vehicles (Chevrolet Equinox EV AWD with 11 kW or 19 kW charger)",
+      "url": "https://www.fueleconomy.gov/feg/byfuel/EV2025.shtml"
+    },
+    {
+      "name": "Kia EV6 (2022) owner's manual: Electric vehicle specifications (10.9 kW onboard charger)",
+      "url": "https://ownersmanual.kia.com/full_webhelp/CV1/2022/en_US/topics/chapter9_2.html"
+    },
+    {
+      "name": "Ford: What are Preferred Charge Times for my Ford electric vehicle?",
+      "url": "https://www.ford.com/support/how-tos/electric-vehicles/charging-management/what-are-preferred-charge-times-for-my-ford-electric-vehicle/"
+    },
+    {
+      "name": "Battery University BU-409: Charging lithium-ion (current falls near full)",
+      "url": "https://batteryuniversity.com/article/bu-409-charging-lithium-ion"
+    },
+    {
+      "name": "Power by breaker and voltage, delivered power: Get Eco Driver arithmetic (amps x volts)"
     }
   ]
 }

@@ -1,0 +1,80 @@
+{
+  "file": "../assets/images/nema-14-50-vs-6-50-for-ev-charging-differences-same-power.webp",
+  "slug": "nema-14-50-vs-6-50-for-ev-charging-differences",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "NEMA 14-50 vs 6-50",
+  "title": "Same 50-amp outlet, same 40-amp limit for an EV",
+  "subtitle": "Only the wiring differs: the 14-50 adds a neutral that EV chargers do not use.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "The two outlets",
+          "type": "compare",
+          "left": {
+            "title": "NEMA 14-50",
+            "tone": "ok",
+            "points": [
+              "125/250 V, 3-pole, 4-wire",
+              "2 hots + neutral + ground",
+              "EV plug-in limit: 40 A, 9.6 kW",
+              "Matches RV park pedestals"
+            ]
+          },
+          "right": {
+            "title": "NEMA 6-50",
+            "tone": "teal",
+            "points": [
+              "250 V, 2-pole, 3-wire",
+              "2 hots + ground, no neutral",
+              "EV plug-in limit: 40 A, 9.6 kW",
+              "240-volt loads only"
+            ]
+          }
+        },
+        {
+          "title": "EV charging power (kW)",
+          "type": "bars",
+          "unit": " kW",
+          "max": 12,
+          "items": [
+            {
+              "label": "Tesla cord, 32 A",
+              "value": 7.6,
+              "text": "7.6 kW",
+              "tone": "teal",
+              "note": "either outlet"
+            },
+            {
+              "label": "Plug-in, 40 A",
+              "value": 9.6,
+              "text": "9.6 kW",
+              "tone": "ok",
+              "note": "either outlet"
+            },
+            {
+              "label": "Hardwired, 48 A",
+              "value": 11.52,
+              "text": "11.52 kW",
+              "tone": "gray",
+              "note": "60 A circuit, no plug"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Both need GFCI:",
+      "text": "the NEC has required GFCI protection on receptacles installed for EV charging since 2017.",
+      "tone": "warn"
+    }
+  ],
+  "source": "Leviton 1450R and 5374 specs; Tesla Mobile Connector manual; Emporia and ChargePoint specs; kW = amps x 240 V (our arithmetic)"
+}

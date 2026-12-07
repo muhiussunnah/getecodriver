@@ -1,0 +1,113 @@
+{
+  "file": "../assets/images/how-long-does-a-40-amp-level-2-charger-take-to-charge-miles-per-hour.webp",
+  "slug": "how-long-does-a-40-amp-level-2-charger-take-to-charge",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "40-amp Level 2 charging",
+  "title": "Miles of range added per hour, 40 A vs 32 A",
+  "subtitle": "Charger kW divided by the car's EPA kWh per 100 miles rating, times 100.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "40 A charger, 9.6 kW (miles per hour)",
+          "type": "bars",
+          "unit": " mi",
+          "max": 40,
+          "items": [
+            {
+              "label": "Model 3 LR AWD",
+              "value": 36.9,
+              "text": "36.9",
+              "tone": "ok",
+              "note": "26 kWh/100 mi"
+            },
+            {
+              "label": "EV6 LR RWD",
+              "value": 32.0,
+              "text": "32.0",
+              "tone": "ok",
+              "note": "30 kWh/100 mi"
+            },
+            {
+              "label": "Equinox EV AWD",
+              "value": 29.1,
+              "text": "29.1",
+              "tone": "ok",
+              "note": "33 kWh/100 mi"
+            },
+            {
+              "label": "EV6 GT",
+              "value": 24.0,
+              "text": "24.0",
+              "tone": "ok",
+              "note": "40 kWh/100 mi"
+            },
+            {
+              "label": "Silverado EV",
+              "value": 19.2,
+              "text": "19.2",
+              "tone": "ok",
+              "note": "50 kWh/100 mi"
+            }
+          ]
+        },
+        {
+          "title": "32 A charger, 7.68 kW (miles per hour)",
+          "type": "bars",
+          "unit": " mi",
+          "max": 40,
+          "items": [
+            {
+              "label": "Model 3 LR AWD",
+              "value": 29.5,
+              "text": "29.5",
+              "tone": "teal",
+              "note": "26 kWh/100 mi"
+            },
+            {
+              "label": "EV6 LR RWD",
+              "value": 25.6,
+              "text": "25.6",
+              "tone": "teal",
+              "note": "30 kWh/100 mi"
+            },
+            {
+              "label": "Equinox EV AWD",
+              "value": 23.3,
+              "text": "23.3",
+              "tone": "teal",
+              "note": "33 kWh/100 mi"
+            },
+            {
+              "label": "EV6 GT",
+              "value": 19.2,
+              "text": "19.2",
+              "tone": "teal",
+              "note": "40 kWh/100 mi"
+            },
+            {
+              "label": "Silverado EV",
+              "value": 15.4,
+              "text": "15.4",
+              "tone": "teal",
+              "note": "50 kWh/100 mi"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Car limit:",
+      "text": "a Model 3 Rear-Wheel Drive takes 7.7 kW at most, so 40 A cannot speed it up.",
+      "tone": "warn"
+    }
+  ],
+  "source": "2025 EPA ratings from fueleconomy.gov; Tesla onboard charger page; miles per hour = kW / kWh per 100 mi x 100 (our arithmetic)"
+}

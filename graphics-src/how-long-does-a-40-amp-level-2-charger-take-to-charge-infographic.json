@@ -1,0 +1,179 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-long-does-a-40-amp-level-2-charger-take-to-charge-infographic.webp",
+  "slug": "how-long-does-a-40-amp-level-2-charger-take-to-charge",
+  "kicker": "40-amp Level 2 charging",
+  "title": "How long does a 40-amp charger take?",
+  "subtitle": "Charging times, range per hour and the limits that slow it down.",
+  "hero": {
+    "value": "9.6 kW",
+    "label": "what a 40-amp Level 2 charger delivers at 240 volts",
+    "note": "40 A x 240 V (our arithmetic); 8.32 kW at 208 V"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Empty to full at 40 A, by battery size",
+      "icon": "clock",
+      "unit": " h",
+      "max": 16,
+      "items": [
+        {
+          "label": "40 kWh",
+          "value": 4.6,
+          "text": "4.6 h",
+          "tone": "green"
+        },
+        {
+          "label": "58 kWh (EV6 Standard)",
+          "value": 6.7,
+          "text": "6.7 h",
+          "tone": "green"
+        },
+        {
+          "label": "77.4 kWh (EV6 Long Range)",
+          "value": 9.0,
+          "text": "9.0 h",
+          "tone": "blue"
+        },
+        {
+          "label": "100 kWh",
+          "value": 11.6,
+          "text": "11.6 h",
+          "tone": "blue"
+        },
+        {
+          "label": "130 kWh",
+          "value": 15.0,
+          "text": "15.0 h",
+          "tone": "amber"
+        }
+      ],
+      "note": "Our arithmetic: battery kWh / 8.64 kW, which is 9.6 kW less a 10% charging loss (fueleconomy.gov)."
+    },
+    {
+      "type": "table",
+      "title": "32 A, 40 A or 48 A?",
+      "icon": "layers",
+      "columns": [
+        "",
+        "32 A",
+        "40 A",
+        "48 A"
+      ],
+      "rows": [
+        [
+          "Circuit breaker",
+          "40 A",
+          "50 A",
+          "60 A"
+        ],
+        [
+          "Power at 240 V",
+          "7.68 kW",
+          "9.6 kW",
+          "11.52 kW"
+        ],
+        [
+          "77.4 kWh, empty to full",
+          "11.2 h",
+          "9.0 h",
+          "7.5 h"
+        ],
+        [
+          "Miles per hour at 30 kWh/100 mi",
+          "25.6",
+          "32.0",
+          "38.4"
+        ]
+      ],
+      "note": "48 A needs a hardwired charger and a car that accepts 11.52 kW. Our arithmetic, 10% loss."
+    },
+    {
+      "type": "stats",
+      "title": "The car sets the ceiling",
+      "icon": "car",
+      "items": [
+        {
+          "value": "7.7 kW",
+          "label": "Tesla Model 3 Rear-Wheel Drive: below 9.6 kW",
+          "icon": "alert",
+          "tone": "amber"
+        },
+        {
+          "value": "10.9 kW",
+          "label": "Kia EV6 (2022): uses the full 9.6 kW",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "11.5 kW",
+          "label": "Tesla Model 3 Long Range: uses the full 9.6 kW",
+          "icon": "check",
+          "tone": "green"
+        }
+      ],
+      "note": "Onboard charger maximums from Tesla and the Kia EV6 owner's manual."
+    },
+    {
+      "type": "compare",
+      "title": "Voltage changes the answer",
+      "icon": "spark",
+      "left": {
+        "title": "240 volts",
+        "icon": "check",
+        "tone": "green",
+        "value": "9.6 kW",
+        "caption": "typical home supply",
+        "points": [
+          "77.4 kWh in about 9.0 h",
+          "32 mi per hour at 30 kWh/100 mi"
+        ]
+      },
+      "right": {
+        "title": "208 volts",
+        "icon": "alert",
+        "tone": "amber",
+        "value": "8.32 kW",
+        "caption": "common in commercial buildings",
+        "points": [
+          "77.4 kWh in about 10.3 h",
+          "28 mi per hour at 30 kWh/100 mi"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Estimate your own time",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Energy to add",
+          "text": "Battery kWh times the share you add.",
+          "icon": "layers"
+        },
+        {
+          "title": "Charging power",
+          "text": "The lower of 9.6 kW and your car's limit.",
+          "icon": "spark"
+        },
+        {
+          "title": "Allow for losses",
+          "text": "Multiply the power by 0.9.",
+          "icon": "percent"
+        },
+        {
+          "title": "Divide",
+          "text": "kWh divided by kW gives the hours.",
+          "icon": "clock"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Emporia Pro sell sheet and help center; ChargePoint Home Flex datasheet",
+    "fueleconomy.gov: charging losses and 2025 EV ratings; EPA MPGe testing",
+    "Tesla onboard charger page; Kia EV6 (2022) owner's manual",
+    "AFDC: EV charging stations"
+  ]
+}

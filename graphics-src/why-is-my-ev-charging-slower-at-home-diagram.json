@@ -1,0 +1,97 @@
+{
+  "file": "../assets/images/why-is-my-ev-charging-slower-at-home-three-limits.webp",
+  "slug": "why-is-my-ev-charging-slower-at-home",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Slow home charging",
+  "title": "Your EV charges at the lowest of three limits",
+  "subtitle": "The circuit and charger setting set what the wall can give; the onboard charger sets what the car can take.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Power from the wall, by setup (kW)",
+          "type": "bars",
+          "unit": " kW",
+          "max": 12,
+          "items": [
+            {
+              "label": "Level 1: 12 A at 120 V",
+              "value": 1.3,
+              "text": "1.3 kW",
+              "tone": "bad"
+            },
+            {
+              "label": "32 A at 208 V",
+              "value": 6.66,
+              "text": "6.66 kW",
+              "tone": "warn"
+            },
+            {
+              "label": "32 A at 240 V",
+              "value": 7.68,
+              "text": "7.68 kW",
+              "tone": "teal"
+            },
+            {
+              "label": "40 A at 240 V",
+              "value": 9.6,
+              "text": "9.6 kW",
+              "tone": "teal"
+            },
+            {
+              "label": "48 A at 240 V",
+              "value": 11.52,
+              "text": "11.52 kW",
+              "tone": "ok"
+            }
+          ]
+        },
+        {
+          "title": "Most power the car accepts (kW)",
+          "type": "bars",
+          "unit": " kW",
+          "max": 12,
+          "items": [
+            {
+              "label": "Tesla Model 3 RWD",
+              "value": 7.7,
+              "text": "7.7 kW",
+              "tone": "warn"
+            },
+            {
+              "label": "Kia EV6 (2022)",
+              "value": 10.9,
+              "text": "10.9 kW",
+              "tone": "teal"
+            },
+            {
+              "label": "Equinox EV AWD, 11 kW",
+              "value": 11,
+              "text": "11 kW",
+              "tone": "teal"
+            },
+            {
+              "label": "Model 3 Long Range",
+              "value": 11.5,
+              "text": "11.5 kW",
+              "tone": "ok"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Example:",
+      "text": "A Model 3 RWD on a 48 A charger still charges at 7.7 kW, because the car is the lowest limit.",
+      "tone": "warn"
+    }
+  ],
+  "source": "Tesla Mobile Connector manual (1.3 kW); Tesla, Kia and fueleconomy.gov specs; power = amps x volts (our arithmetic)"
+}

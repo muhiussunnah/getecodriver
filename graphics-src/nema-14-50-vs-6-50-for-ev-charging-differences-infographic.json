@@ -1,0 +1,92 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/nema-14-50-vs-6-50-for-ev-charging-differences-infographic.webp",
+  "slug": "nema-14-50-vs-6-50-for-ev-charging-differences",
+  "kicker": "NEMA 14-50 vs 6-50",
+  "title": "NEMA 14-50 vs 6-50: which EV outlet?",
+  "subtitle": "Same power for your EV. Different wiring, RV fit and receptacle choices.",
+  "hero": {
+    "value": "40 A",
+    "label": "the most a plug-in EV charger may draw from either outlet",
+    "note": "80% of the 50 A rating; 9.6 kW at 240 V (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Side by side",
+      "icon": "layers",
+      "columns": ["", "NEMA 14-50", "NEMA 6-50"],
+      "rows": [
+        ["Voltage rating", "125/250 V", "250 V"],
+        ["Wires", "4: 2 hots, neutral, ground", "3: 2 hots, ground"],
+        ["Amp rating", "50 A", "50 A"],
+        ["EV charger limit", "40 A, 9.6 kW", "40 A, 9.6 kW"],
+        ["RV park pedestals", "Yes", "No"]
+      ],
+      "note": "Leviton 1450R and 5374 spec pages; 80% continuous-load rule (Emporia)."
+    },
+    {
+      "type": "bars",
+      "title": "Charging power by charger setting, either outlet",
+      "icon": "spark",
+      "unit": " kW",
+      "max": 10,
+      "items": [
+        {"label": "16 A", "value": 3.84, "text": "3.84 kW", "tone": "amber"},
+        {"label": "24 A", "value": 5.76, "text": "5.76 kW", "tone": "blue"},
+        {"label": "32 A", "value": 7.68, "text": "7.68 kW", "tone": "blue"},
+        {"label": "40 A (outlet maximum)", "value": 9.6, "text": "9.6 kW", "tone": "green"}
+      ],
+      "note": "Amps x 240 V (our arithmetic). Tesla's Mobile Connector lists 32 A, 7.6 kW on both outlets."
+    },
+    {
+      "type": "compare",
+      "title": "Not every 14-50 is made for EVs",
+      "icon": "alert",
+      "left": {
+        "title": "Leviton 1450R",
+        "icon": "check",
+        "tone": "green",
+        "value": "EV grade",
+        "caption": "heavy-duty/EV 14-50R",
+        "points": ["Designed for plug-in EV charging", "Built for frequent insertions"]
+      },
+      "right": {
+        "title": "Leviton 1279-S50",
+        "icon": "alert",
+        "tone": "red",
+        "value": "Not for EVs",
+        "caption": "industrial 14-50R",
+        "points": ["Maker: not for EV charging", "Ask for an EV-rated receptacle"]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "GFCI and hardwiring",
+      "icon": "shield",
+      "items": [
+        {"value": "2017", "label": "year GFCI became an NEC rule for EV outlets", "icon": "law", "tone": "blue"},
+        {"value": "48 A", "label": "hardwired on a 60 A circuit, no receptacle (Emporia)", "icon": "spark", "tone": "green"},
+        {"value": "20 mA", "label": "built-in ground-fault detection in the ChargePoint Home Flex", "icon": "shield", "tone": "amber"}
+      ],
+      "note": "Built-in protection can clash with a GFCI breaker; Emporia suggests hardwiring if code requires one."
+    },
+    {
+      "type": "steps",
+      "title": "Pick your outlet",
+      "icon": "check",
+      "items": [
+        {"title": "Permanent wall charger", "text": "Hardwire it for up to 48 A.", "icon": "tool"},
+        {"title": "RV or portable chargers", "text": "Choose a 14-50.", "icon": "car"},
+        {"title": "Charger ships with a 6-50", "text": "A 6-50 gives the same 40 A.", "icon": "spark"},
+        {"title": "Use a licensed electrician", "text": "EV-rated receptacle, permit, GFCI per local code.", "icon": "law"}
+      ]
+    }
+  ],
+  "sources": [
+    "Leviton 1450R, 1279-S50 and 5374 spec pages; Leviton RV pedestals",
+    "ChargePoint Home Flex datasheet; Emporia Pro sell sheet",
+    "Tesla Gen 2 Mobile Connector manual",
+    "NFPA TIA 1892 (NEC 625.54 history)"
+  ]
+}

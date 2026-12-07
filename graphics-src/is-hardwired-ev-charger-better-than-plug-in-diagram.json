@@ -1,0 +1,59 @@
+{
+  "file": "../assets/images/is-hardwired-ev-charger-better-than-plug-in-48-vs-40-amps.webp",
+  "slug": "is-hardwired-ev-charger-better-than-plug-in",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Hardwired vs plug-in",
+  "title": "Hardwiring adds 8 amps and removes the outlet",
+  "subtitle": "The extra power only helps cars whose onboard charger accepts more than 9.6 kW.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "The two setups",
+          "type": "compare",
+          "left": {
+            "title": "Plug-in (14-50 or 6-50)",
+            "tone": "teal",
+            "points": [
+              "50 A circuit: 40 A, 9.6 kW",
+              "Outlet can wear and heat up",
+              "GFCI required on the outlet",
+              "Unplug it and take it with you"
+            ]
+          },
+          "right": {
+            "title": "Hardwired",
+            "tone": "ok",
+            "points": [
+              "60 A circuit: 48 A, 11.52 kW",
+              "No outlet to wear out",
+              "No outlet GFCI conflict",
+              "Stays with the house"
+            ]
+          }
+        },
+        {
+          "title": "What a car takes from 48 A hardwired (kW)",
+          "type": "bars",
+          "unit": " kW",
+          "max": 12,
+          "items": [
+            {"label": "Model 3 RWD", "value": 7.7, "text": "7.7 kW", "tone": "gray", "note": "same as plug-in"},
+            {"label": "Kia EV6 (2022)", "value": 10.9, "text": "10.9 kW", "tone": "teal", "note": "+1.3 kW over plug-in"},
+            {"label": "Model 3 Long Range", "value": 11.5, "text": "11.5 kW", "tone": "ok", "note": "+1.9 kW over plug-in"}
+          ]
+        }
+      ],
+      "widths": [1, 1]
+    },
+    {
+      "type": "callout",
+      "label": "Either way:",
+      "text": "a licensed electrician, a dedicated circuit, a permit, and never an extension cord.",
+      "tone": "warn"
+    }
+  ],
+  "source": "Emporia and ChargePoint specs; Tesla onboard charger page; Kia EV6 (2022) manual; NFPA TIA 1892; kW = amps x 240 V (our arithmetic)"
+}
