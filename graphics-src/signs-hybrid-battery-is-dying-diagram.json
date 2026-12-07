@@ -1,0 +1,74 @@
+{
+  "file": "../assets/images/signs-hybrid-battery-is-dying-pack-life.webp",
+  "slug": "signs-hybrid-battery-is-dying",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Hybrid battery life",
+  "title": "Two 2010 Prius packs lost 19% and 20% of capacity in 160,000 miles",
+  "subtitle": "INL measured each pack new and after fleet driving. Toyota rates the pack at 6.5 Ah.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Measured capacity, amp-hours",
+          "unit": " Ah",
+          "max": 7,
+          "items": [
+            {
+              "label": "Car 1, new",
+              "value": 6.09,
+              "text": "6.09 Ah",
+              "tone": "teal"
+            },
+            {
+              "label": "Car 1, 160,098 mi",
+              "value": 4.94,
+              "text": "4.94 Ah",
+              "tone": "warn"
+            },
+            {
+              "label": "Car 2, new",
+              "value": 6.24,
+              "text": "6.24 Ah",
+              "tone": "teal"
+            },
+            {
+              "label": "Car 2, 160,144 mi",
+              "value": 4.99,
+              "text": "4.99 Ah",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "19-20%",
+              "label": "capacity lost by the 160,000-mile mark",
+              "tone": "warn"
+            },
+            {
+              "value": "14 months",
+              "label": "of steady MPG at the end of testing",
+              "tone": "ok"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Capacity loss is gradual:",
+      "text": "both packs still worked. Toyota now covers 2020 and newer hybrid batteries for 10 years or 150,000 miles.",
+      "tone": "gray"
+    }
+  ],
+  "source": "INL/EXT-13-28025 and INL/EXT-13-28026 (January 2013); Toyota (2019)"
+}

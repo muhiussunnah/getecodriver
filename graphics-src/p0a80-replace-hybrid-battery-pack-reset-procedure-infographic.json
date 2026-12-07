@@ -1,0 +1,143 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/p0a80-replace-hybrid-battery-pack-reset-procedure-infographic.webp",
+  "slug": "p0a80-replace-hybrid-battery-pack-reset-procedure",
+  "kicker": "Hybrid code P0A80",
+  "title": "P0A80: the reset that works is a repaired pack",
+  "subtitle": "What the code means, why clearing it fails, what Toyota's bulletin does after a new pack and which pack options carry the longest warranty.",
+  "hero": {
+    "value": "14",
+    "label": "battery blocks the computer compares; P0A80 sets when their voltage gap exceeds Toyota's standard on 2 trips",
+    "note": "Toyota 2004 Prius repair manual, DTC P0A80"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "P0A80 in Toyota documents",
+      "icon": "info",
+      "columns": [
+        "Code as shown",
+        "Where it appears"
+      ],
+      "rows": [
+        [
+          "P0A80 Replace Hybrid Battery Pack",
+          "2004 Prius repair manual"
+        ],
+        [
+          "P0A80-123",
+          "Repair manual page for battery smart unit systems"
+        ],
+        [
+          "P0A80/P1AC000",
+          "Toyota bulletin T-SB-0074-20 (2020)"
+        ],
+        [
+          "P3011 to P3024 with it",
+          "A named block is weak, e.g. P3021 is block 11"
+        ]
+      ],
+      "note": "Toyota keeps the exact voltage limit private."
+    },
+    {
+      "type": "steps",
+      "title": "What Toyota's bulletin has the dealer do",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Clean the battery fan and filter",
+          "text": "Dust in the cooling fan is the cause the bulletin names.",
+          "icon": "wiper"
+        },
+        {
+          "title": "Replace the HV battery",
+          "text": "Required once P0A80 or P0A7F is stored.",
+          "icon": "layers"
+        },
+        {
+          "title": "Reprogram where listed",
+          "text": "Power management ECU, with Techstream or a J2534 tool.",
+          "icon": "spark"
+        },
+        {
+          "title": "Clear codes and test-drive",
+          "text": "Confirm proper operation before the car goes back.",
+          "icon": "check"
+        }
+      ],
+      "note": "Toyota T-SB-0074-20, August 5, 2020. Done by a trained technician."
+    },
+    {
+      "type": "bars",
+      "title": "Warranty by type of replacement",
+      "icon": "shield",
+      "unit": " yr",
+      "max": 11,
+      "items": [
+        {
+          "label": "Reconditioned pack, 12,000 mi",
+          "value": 1,
+          "text": "1 yr",
+          "tone": "red"
+        },
+        {
+          "label": "New-cell pack, 36,000 mi",
+          "value": 3,
+          "text": "3 yr",
+          "tone": "amber"
+        },
+        {
+          "label": "Genuine OEM pack, 72,000 mi",
+          "value": 6,
+          "text": "6 yr",
+          "tone": "blue"
+        },
+        {
+          "label": "Toyota 2020+ cars, 150,000 mi",
+          "value": 10,
+          "text": "10 yr",
+          "tone": "green"
+        }
+      ],
+      "note": "Pack terms from The Hybrid Geek; factory term from Toyota (2019)."
+    },
+    {
+      "type": "stats",
+      "title": "Before an emissions inspection",
+      "icon": "clock",
+      "items": [
+        {
+          "value": "1",
+          "label": "monitor may be not ready on a 2001+ car",
+          "icon": "eye",
+          "tone": "amber"
+        },
+        {
+          "value": "15",
+          "label": "warm-up cycles before a permanent code is ignored",
+          "icon": "thermo",
+          "tone": "blue"
+        },
+        {
+          "value": "200 mi",
+          "label": "of driving also needed since codes were cleared",
+          "icon": "car",
+          "tone": "green"
+        }
+      ],
+      "note": "New York DMV (readiness); California BAR (permanent codes on 2010+ cars)."
+    },
+    {
+      "type": "fact",
+      "title": "Never open the pack",
+      "icon": "alert",
+      "tone": "red",
+      "text": "A 2010 Prius pack runs at 201.6 volts DC and can stay powered for 10 minutes after shut-off. Leave pack replacement to a trained hybrid technician with insulated gear."
+    }
+  ],
+  "sources": [
+    "Toyota 2004 Prius repair manual; Toyota T-SB-0074-20 (2020)",
+    "TOYOTAtech (May 2022); The Hybrid Geek; Toyota press release (2019)",
+    "New York DMV; California BAR; Toyota 2010 Prius ERG"
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-to-test-prius-hybrid-battery-with-multimeter-infographic.webp",
+  "slug": "how-to-test-prius-hybrid-battery-with-multimeter",
+  "kicker": "Prius battery testing",
+  "title": "Testing a Prius hybrid battery, the safe way",
+  "subtitle": "Why a multimeter on the high-voltage pack is technician work, and the checks an owner can do safely.",
+  "hero": {
+    "value": "201.6 V",
+    "label": "DC in a 2004-2015 Prius hybrid pack, a voltage Toyota leaves to trained technicians",
+    "note": "Toyota 2004 Prius repair manual; 2010 Prius emergency response guide"
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Who checks what",
+      "icon": "shield",
+      "left": {
+        "title": "Owner: safe checks",
+        "icon": "check",
+        "value": "OBD2",
+        "points": [
+          "Read the 14 block voltages with an app",
+          "Read and record trouble codes",
+          "Test the 12-volt battery with a multimeter",
+          "Keep the battery cooling vent clear"
+        ]
+      },
+      "right": {
+        "title": "Technician only",
+        "icon": "alert",
+        "value": "200+ V",
+        "points": [
+          "Opening the battery cover",
+          "Probing modules with a meter",
+          "Load and capacity tests on modules",
+          "Fitting a replacement pack"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "What block readings mean",
+      "icon": "eye",
+      "columns": [
+        "App reading",
+        "What it points to"
+      ],
+      "rows": [
+        [
+          "Highest and lowest blocks within 0.3–0.4 V",
+          "Normal for a good pack"
+        ],
+        [
+          "One block about 1.4 V below the rest",
+          "A shorted cell in that block"
+        ],
+        [
+          "A staggered high-low pattern",
+          "The battery control unit, not the cells"
+        ]
+      ],
+      "note": "TOYOTAtech (May 2022). Shop guidance, not Toyota limits."
+    },
+    {
+      "type": "steps",
+      "title": "The safe multimeter test: 12-volt battery",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Remove the surface charge",
+          "text": "Power switch off, headlights on for 20 to 30 seconds.",
+          "icon": "clock"
+        },
+        {
+          "title": "Set the meter to DC volts",
+          "text": "Red probe on (+), black probe on (−). Touch nothing orange.",
+          "icon": "spark"
+        },
+        {
+          "title": "Compare with Toyota's spec",
+          "text": "12.5 to 12.9 V at 68°F. Lower means charge the battery.",
+          "icon": "check"
+        }
+      ],
+      "note": "Toyota 2010 Prius repair manual, auxiliary battery inspection."
+    },
+    {
+      "type": "stats",
+      "title": "Why the pack is not owner work",
+      "icon": "alert",
+      "items": [
+        {
+          "value": "650 V",
+          "label": "maximum AC voltage in a 2010 Prius",
+          "icon": "spark",
+          "tone": "red"
+        },
+        {
+          "value": "10 min",
+          "label": "the system may stay powered after shut-off",
+          "icon": "clock",
+          "tone": "amber"
+        },
+        {
+          "value": "Training",
+          "label": "Toyota requires it for high-voltage work",
+          "icon": "shield",
+          "tone": "blue"
+        }
+      ],
+      "note": "Toyota 2010 Prius ERG; Toyota Safety Recall J0T technical instructions."
+    },
+    {
+      "type": "fact",
+      "title": "Never open the pack",
+      "icon": "alert",
+      "tone": "red",
+      "text": "Toyota's 2026 Prius rescue sheet says never to breach or remove the battery assembly cover, because it can cause serious injury or death. Send module tests to a qualified hybrid technician."
+    }
+  ],
+  "sources": [
+    "Toyota 2004 Prius repair manual; Toyota 2010 Prius ERG and repair manual",
+    "Toyota Safety Recall J0T instructions; Toyota 2026 Prius rescue sheet",
+    "TOYOTAtech (May 2022)"
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/signs-hybrid-battery-is-dying-infographic.webp",
+  "slug": "signs-hybrid-battery-is-dying",
+  "kicker": "Hybrid battery health",
+  "title": "Signs your hybrid battery is dying",
+  "subtitle": "The five signs owners notice, the codes behind them and the OBD2 readings that confirm a weak pack.",
+  "hero": {
+    "value": "1.4 V",
+    "label": "how far below the other blocks a Prius battery block sits when it has a shorted cell",
+    "note": "TOYOTAtech (May 2022)"
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Five signs to watch for",
+      "icon": "eye",
+      "items": [
+        {
+          "title": "Lower MPG on the same routes",
+          "text": "Rule out tire pressure and maintenance first.",
+          "icon": "drop"
+        },
+        {
+          "title": "A gauge that drops and refills fast",
+          "text": "Watch it on a long climb or while passing.",
+          "icon": "spark"
+        },
+        {
+          "title": "The engine runs more often",
+          "text": "Toyota starts it to recharge a low HV battery.",
+          "icon": "clock"
+        },
+        {
+          "title": "A warning light with a code",
+          "text": "P0A80, P0A7F or a weak-block code P3011 to P3024.",
+          "icon": "alert"
+        },
+        {
+          "title": "A cooling fan that runs hard",
+          "text": "A hot pack or blocked vent limits battery output.",
+          "icon": "thermo"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Codes that point at the pack",
+      "icon": "info",
+      "columns": [
+        "Code",
+        "What the battery computer found"
+      ],
+      "rows": [
+        [
+          "P0A80",
+          "Voltage gap between battery blocks too large (2 trips)"
+        ],
+        [
+          "P0A7F",
+          "High pack resistance, or a capacity gap between modules"
+        ],
+        [
+          "P3011 to P3024",
+          "One of the 14 battery blocks is weak"
+        ]
+      ],
+      "note": "Toyota 2004 Prius repair manual; The Hybrid Geek."
+    },
+    {
+      "type": "stats",
+      "title": "Readings that confirm it",
+      "icon": "check",
+      "items": [
+        {
+          "value": "0.3–0.4 V",
+          "label": "normal gap between blocks on a good pack",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "14",
+          "label": "battery blocks an app reads on a 2004-2015 Prius",
+          "icon": "layers",
+          "tone": "blue"
+        },
+        {
+          "value": "25 mΩ",
+          "label": "max resistance per module, as a guide",
+          "icon": "check",
+          "tone": "amber"
+        }
+      ],
+      "note": "TOYOTAtech (gap); Toyota repair manual (14 blocks); The Hybrid Geek (resistance). Shop guides, not Toyota limits."
+    },
+    {
+      "type": "bars",
+      "title": "Toyota hybrid battery warranty",
+      "icon": "shield",
+      "unit": " yr",
+      "max": 11,
+      "items": [
+        {
+          "label": "Most pre-2020 hybrids, 100,000 mi",
+          "value": 8,
+          "text": "8 yr",
+          "tone": "amber"
+        },
+        {
+          "label": "California-spec 2004-17 Prius, 150,000 mi",
+          "value": 10,
+          "text": "10 yr",
+          "tone": "blue"
+        },
+        {
+          "label": "2020 and newer hybrids, 150,000 mi",
+          "value": 10,
+          "text": "10 yr",
+          "tone": "green"
+        }
+      ],
+      "note": "Toyota T-SB-0074-20 (2020); Toyota press release (2019)."
+    },
+    {
+      "type": "fact",
+      "title": "Never open the pack",
+      "icon": "alert",
+      "tone": "red",
+      "text": "A 2010 Prius pack runs at 201.6 volts DC and can stay powered for up to 10 minutes after shut-off. Read it over OBD2 and leave module tests to a qualified hybrid technician."
+    }
+  ],
+  "sources": [
+    "TOYOTAtech (May 2022); Toyota 2004 Prius repair manual",
+    "Toyota T-SB-0074-20, T-SB-0197-17; Toyota press release (2019)",
+    "The Hybrid Geek; Torque News; Toyota 2010 Prius ERG"
+  ]
+}

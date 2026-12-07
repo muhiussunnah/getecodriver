@@ -1,0 +1,64 @@
+{
+  "file": "../assets/images/p0a80-replace-hybrid-battery-pack-reset-procedure-clearing.webp",
+  "slug": "p0a80-replace-hybrid-battery-pack-reset-procedure",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Code P0A80",
+  "title": "Clearing P0A80 turns off the light, not the fault",
+  "subtitle": "What happens after a scan tool clears P0A80 on a car that still has a weak hybrid battery block.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "steps",
+          "title": "After the code is cleared",
+          "items": [
+            {
+              "title": "Monitors read not ready",
+              "text": "An emissions test can fail on readiness alone."
+            },
+            {
+              "title": "The battery check runs again",
+              "text": "Toyota: about 10 minutes of driving for P0A80-123."
+            },
+            {
+              "title": "The fault repeats on 2 trips",
+              "text": "The block voltage gap is still above standard."
+            },
+            {
+              "title": "The warning light returns",
+              "text": "Only a repaired pack keeps it off."
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "2 trips",
+              "label": "of the same fault relight P0A80",
+              "tone": "bad"
+            },
+            {
+              "value": "1 monitor",
+              "label": "may be not ready on a 2001+ car at inspection",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "2010 and newer cars:",
+      "text": "permanent codes cannot be erased with a scan tool or by disconnecting the battery (California BAR).",
+      "tone": "gray"
+    }
+  ],
+  "source": "Toyota 2004 Prius repair manual; Toyota P0A80-123 repair manual page; New York DMV; California BAR"
+}

@@ -1,0 +1,86 @@
+{
+  "file": "../assets/images/how-to-test-prius-hybrid-battery-with-multimeter-pack-voltage.webp",
+  "slug": "how-to-test-prius-hybrid-battery-with-multimeter",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Prius high-voltage battery",
+  "title": "Prius hybrid packs run at 201.6 to 274 volts DC, not 12",
+  "subtitle": "Nominal pack voltage in Toyota's own documents, next to the 12-volt battery owners can test.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Nominal voltage, volts DC",
+          "unit": " V",
+          "max": 300,
+          "items": [
+            {
+              "label": "First-gen Prius, NiMH",
+              "value": 274,
+              "text": "274 V",
+              "tone": "bad"
+            },
+            {
+              "label": "2004 Prius, NiMH",
+              "value": 201.6,
+              "text": "201.6 V",
+              "tone": "bad"
+            },
+            {
+              "label": "2010 Prius, NiMH",
+              "value": 201.6,
+              "text": "201.6 V",
+              "tone": "bad"
+            },
+            {
+              "label": "2016 Prius, Li-ion",
+              "value": 207.2,
+              "text": "207.2 V",
+              "tone": "bad"
+            },
+            {
+              "label": "2023 Prius, Li-ion",
+              "value": 222,
+              "text": "222 V",
+              "tone": "bad"
+            },
+            {
+              "label": "12-volt battery",
+              "value": 12,
+              "text": "12 V",
+              "tone": "ok"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "650 V",
+              "label": "maximum AC voltage in a 2010 Prius",
+              "tone": "bad"
+            },
+            {
+              "value": "10 min",
+              "label": "the system may stay powered after shut-off",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Owner rule:",
+      "text": "read the pack over OBD2 and put a multimeter only on the 12-volt battery. Module tests belong to a trained hybrid technician.",
+      "tone": "bad"
+    }
+  ],
+  "source": "Toyota Prius ERGs (first generation, 2010); 2004 Prius repair manual; 2016 and 2023 Prius product information"
+}
