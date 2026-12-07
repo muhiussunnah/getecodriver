@@ -1,0 +1,161 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/do-roof-racks-hurt-gas-mileage-infographic.webp",
+  "slug": "do-roof-racks-hurt-gas-mileage",
+  "kicker": "Roof racks",
+  "title": "Do roof racks hurt gas mileage?",
+  "subtitle": "What empty bars, loaded racks and speed cost, and how to cut the drag.",
+  "hero": {
+    "value": "2⁠-⁠11%",
+    "label": "lower MPG at 65 mph from empty roof crossbars in Consumer Reports tests",
+    "note": "2019 Toyota RAV4: 2%. 2019 Nissan Altima: 11%."
+  },
+  "sections": [
+    {
+      "type": "stats",
+      "title": "Loaded racks cost much more",
+      "icon": "percent",
+      "items": [
+        {
+          "value": "13⁠-⁠28%",
+          "label": "cargo carrier or two bikes on the roof at 65 mph (Consumer Reports)",
+          "icon": "car",
+          "tone": "red"
+        },
+        {
+          "value": "6⁠-⁠17%",
+          "label": "roof cargo box on the highway (fueleconomy.gov)",
+          "icon": "layers",
+          "tone": "amber"
+        },
+        {
+          "value": "1⁠-⁠5%",
+          "label": "rear box or tray on the highway (fueleconomy.gov)",
+          "icon": "check",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Roof or hitch bike rack?",
+      "icon": "car",
+      "note": "Consumer Reports, 2019 Nissan Altima and Toyota RAV4 at 65 mph",
+      "left": {
+        "title": "Hitch rack",
+        "icon": "check",
+        "tone": "green",
+        "value": "2⁠-⁠3%",
+        "caption": "lower MPG, empty",
+        "points": [
+          "Two bikes: 12% to 25%",
+          "Smallest loss when empty"
+        ]
+      },
+      "right": {
+        "title": "Roof rack",
+        "icon": "alert",
+        "tone": "red",
+        "value": "5⁠-⁠11%",
+        "caption": "lower MPG, empty",
+        "points": [
+          "Two bikes: 19% to 28%",
+          "Bikes add drag wherever they ride"
+        ]
+      }
+    },
+    {
+      "type": "bars",
+      "title": "Speed multiplies drag",
+      "icon": "clock",
+      "note": "Air drag relative to 55 mph; drag rises with speed squared (our arithmetic)",
+      "unit": "x",
+      "max": 2,
+      "items": [
+        {
+          "label": "55 mph",
+          "value": 1.0,
+          "text": "1.0x",
+          "tone": "green"
+        },
+        {
+          "label": "65 mph",
+          "value": 1.4,
+          "text": "1.4x",
+          "tone": "amber"
+        },
+        {
+          "label": "75 mph",
+          "value": 1.86,
+          "text": "1.9x",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "A roof box at highway speed",
+      "text": "fueleconomy.gov puts a roof cargo box at 2% to 8% in city driving but 10% to 25% at 65 to 75 mph.",
+      "icon": "alert",
+      "tone": "amber"
+    },
+    {
+      "type": "stats",
+      "title": "Empty racks add up",
+      "icon": "drop",
+      "note": "Chen and Meier (2016). Last figure is our arithmetic: 30 mpg car, 12,000 highway miles, 2% to 11% penalty",
+      "items": [
+        {
+          "value": "4⁠-⁠8×",
+          "label": "more miles driven with empty racks than with loaded ones",
+          "icon": "car",
+          "tone": "amber"
+        },
+        {
+          "value": "100M gal",
+          "label": "gasoline burned by US roof racks in 2015",
+          "icon": "drop",
+          "tone": "red"
+        },
+        {
+          "value": "8⁠-⁠49 gal",
+          "label": "extra fuel a year for empty bars on one car",
+          "icon": "dollar",
+          "tone": "blue"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Carry gear with the least drag",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Pack inside",
+          "text": "Weight costs little: about 1% per 100 extra pounds.",
+          "icon": "layers"
+        },
+        {
+          "title": "Use the hitch",
+          "text": "A rear box or tray costs 1% to 5% on the highway.",
+          "icon": "car"
+        },
+        {
+          "title": "Slow down",
+          "text": "A loaded roof costs most at 65 to 75 mph.",
+          "icon": "clock"
+        },
+        {
+          "title": "Take it off",
+          "text": "Remove bars and boxes between trips.",
+          "icon": "tool"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Consumer Reports rooftop carrier and bike rack tests at 65 mph",
+    "fueleconomy.gov: Driving more efficiently",
+    "Chen and Meier, Energy Policy 92 (2016)"
+  ]
+}

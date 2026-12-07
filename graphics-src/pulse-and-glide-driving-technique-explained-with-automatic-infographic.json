@@ -1,0 +1,143 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/pulse-and-glide-driving-technique-explained-with-automatic-infographic.webp",
+  "slug": "pulse-and-glide-driving-technique-explained-with-automatic",
+  "kicker": "Driving technique",
+  "title": "Pulse and glide with an automatic",
+  "subtitle": "How to do it in an automatic, a CVT or a hybrid, and what to watch.",
+  "hero": {
+    "value": "0 gal/h",
+    "label": "fuel used while you glide in D with your foot fully off",
+    "note": "Fuel cut-off works even in an automatic (Haynes)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "One method, three transmissions",
+      "icon": "tool",
+      "columns": [
+        "Car",
+        "Pulse",
+        "Glide",
+        "Sign it works"
+      ],
+      "rows": [
+        [
+          "Automatic",
+          "Moderate pedal",
+          "Foot off, D",
+          "Instant MPG maxed"
+        ],
+        [
+          "CVT",
+          "Steady, moderate",
+          "Foot off, D",
+          "Instant MPG maxed"
+        ],
+        [
+          "Hybrid",
+          "Needle in Eco",
+          "Light pedal, D",
+          "EV light on"
+        ]
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Numbers behind the glide",
+      "icon": "info",
+      "items": [
+        {
+          "value": "800 rpm",
+          "label": "fuel cut-off kept running in Nissan's lock-up tests, down from 950",
+          "icon": "tool",
+          "tone": "blue"
+        },
+        {
+          "value": "0.25-0.5",
+          "label": "gallons per hour an engine idles on in N",
+          "icon": "drop",
+          "tone": "red"
+        },
+        {
+          "value": "11%",
+          "label": "best hybrid glide saving, 2004 Prius at 30-40 mph",
+          "icon": "spark",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Toyota Hybrid System Indicator",
+      "icon": "spark",
+      "columns": [
+        "Zone",
+        "What it shows",
+        "When to use it"
+      ],
+      "rows": [
+        [
+          "Power",
+          "Above the Eco limit",
+          "Avoid"
+        ],
+        [
+          "Eco",
+          "Eco-friendly driving",
+          "During the pulse"
+        ],
+        [
+          "Hybrid Eco",
+          "Engine rarely used",
+          "During the glide"
+        ],
+        [
+          "Charge",
+          "Regeneration",
+          "When slowing down"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "When not to pulse and glide",
+      "icon": "alert",
+      "items": [
+        {
+          "title": "Dense traffic",
+          "text": "Repeated speed changes waste fuel (Toyota).",
+          "icon": "car"
+        },
+        {
+          "title": "Slippery roads",
+          "text": "Sudden engine braking can cause a skid (Toyota).",
+          "icon": "drop"
+        },
+        {
+          "title": "Steep downhill",
+          "text": "Use a lower gear or B for engine braking.",
+          "icon": "shield"
+        },
+        {
+          "title": "A tailgater behind",
+          "text": "Hold a steady speed until the gap opens.",
+          "icon": "eye"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Leave it in D",
+      "text": "Mazda's CX-9 manual says shifting into N while driving is dangerous, because engine braking is lost. It can also damage the transaxle.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "Haynes: Coast in gear or neutral for better MPG",
+    "fueleconomy.gov: Driving more efficiently",
+    "Nissan, SAE 2008-01-0001; Lee, Virginia Tech dissertation 2009",
+    "Toyota Prius c, Mazda CX-9 and Kia owner's manuals"
+  ]
+}

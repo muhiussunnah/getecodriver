@@ -1,0 +1,47 @@
+{
+  "file": "../assets/images/pulse-and-glide-driving-savings.webp",
+  "slug": "pulse-and-glide-driving",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Pulse and glide",
+  "title": "Pulse and glide: 13-33% in models, 1-11% in a real car",
+  "subtitle": "Simulated savings by glide method (Xu et al., 2015) and a 2004 Prius tested on an Argonne dynamometer (Lee, 2009).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Simulated saving vs steady 43 mph",
+          "type": "bars",
+          "unit": "%",
+          "max": 35,
+          "items": [
+            {"label": "Engine off, neutral", "value": 32.6, "text": "32.6% (unsafe)", "tone": "bad"},
+            {"label": "Idling in neutral", "value": 24.1, "text": "24.1%", "tone": "warn"},
+            {"label": "In gear, upshift", "value": 19.8, "text": "19.8%", "tone": "ok"},
+            {"label": "In gear, same gear", "value": 13.1, "text": "13.1%", "tone": "ok"}
+          ]
+        },
+        {
+          "title": "Real 2004 Prius, best glide",
+          "type": "bars",
+          "unit": "%",
+          "max": 35,
+          "items": [
+            {"label": "20-30 mph", "value": 9.5, "text": "up to 9.5%", "tone": "teal"},
+            {"label": "30-40 mph", "value": 11, "text": "up to 11%", "tone": "teal"},
+            {"label": "40-50 mph", "value": 0, "text": "no gain", "tone": "gray"}
+          ]
+        }
+      ],
+      "widths": [3, 2]
+    },
+    {
+      "type": "callout",
+      "tone": "bad",
+      "label": "Never glide engine-off:",
+      "text": "steering and brake assist are lost. Coasting downhill in neutral is illegal in CA, AZ and NY. Glide in gear."
+    }
+  ],
+  "source": "Xu, Li, Zhang, Cheng and Peng, IEEE T-ITS 2015; Lee, Virginia Tech dissertation 2009 (Argonne tests); Toyota and Kia manuals; state codes."
+}

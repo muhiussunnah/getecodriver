@@ -1,0 +1,100 @@
+{
+  "file": "../assets/images/do-roof-racks-hurt-gas-mileage-mpg-loss.webp",
+  "slug": "do-roof-racks-hurt-gas-mileage",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Roof racks",
+  "title": "How much gas mileage roof racks cost",
+  "subtitle": "Consumer Reports tests at 65 mph, and fueleconomy.gov ranges for a roof cargo box.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "2019 Nissan Altima at 65 mph",
+          "type": "bars",
+          "unit": "%",
+          "max": 30,
+          "items": [
+            {
+              "label": "Empty bars",
+              "value": 11,
+              "text": "11%",
+              "tone": "warn"
+            },
+            {
+              "label": "Cargo carrier",
+              "value": 19,
+              "text": "19%",
+              "tone": "bad"
+            },
+            {
+              "label": "Two bikes",
+              "value": 28,
+              "text": "28%",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "2019 Toyota RAV4 at 65 mph",
+          "type": "bars",
+          "unit": "%",
+          "max": 30,
+          "items": [
+            {
+              "label": "Empty bars",
+              "value": 2,
+              "text": "2%",
+              "tone": "ok"
+            },
+            {
+              "label": "Cargo carrier",
+              "value": 13,
+              "text": "13%",
+              "tone": "warn"
+            },
+            {
+              "label": "Two bikes",
+              "value": 19,
+              "text": "19%",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "title": "Roof cargo box by driving type (fueleconomy.gov)",
+      "type": "ranges",
+      "unit": "%",
+      "min": 0,
+      "max": 25,
+      "items": [
+        {
+          "label": "City",
+          "lo": 2,
+          "hi": 8,
+          "tone": "teal"
+        },
+        {
+          "label": "Highway",
+          "lo": 6,
+          "hi": 17,
+          "tone": "teal"
+        },
+        {
+          "label": "65-75 mph",
+          "lo": 10,
+          "hi": 25,
+          "tone": "teal"
+        }
+      ]
+    }
+  ],
+  "source": "Consumer Reports rooftop carrier and bike rack tests at 65 mph; fueleconomy.gov, Driving more efficiently."
+}

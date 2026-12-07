@@ -1,0 +1,143 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/pulse-and-glide-driving-infographic.webp",
+  "slug": "pulse-and-glide-driving",
+  "kicker": "Driving habits",
+  "title": "Pulse and glide: what it really saves",
+  "subtitle": "What simulations and a real-car test found, and the safe in-gear method.",
+  "hero": {
+    "value": "1⁠-⁠11%",
+    "label": "fuel saved by a real 2004 Prius on an Argonne dynamometer at 20-40 mph",
+    "note": "No gain at 40-50 mph (Lee, Virginia Tech, 2009)"
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Glide in gear or engine off?",
+      "icon": "shield",
+      "left": {
+        "title": "In gear",
+        "icon": "check",
+        "tone": "green",
+        "value": "13.1%",
+        "caption": "simulated saving, engine running",
+        "points": [
+          "Fuel cut-off: no fuel used",
+          "Steering and brake assist work"
+        ]
+      },
+      "right": {
+        "title": "Engine off, neutral",
+        "icon": "alert",
+        "tone": "red",
+        "value": "32.6%",
+        "caption": "simulated saving, unsafe",
+        "points": [
+          "Power assist is lost (Toyota)",
+          "Illegal downhill in CA, AZ, NY"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Pulse and glide the safe way",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Pulse",
+          "text": "Accelerate smoothly to about 5 mph above your target.",
+          "icon": "spark"
+        },
+        {
+          "title": "Glide in gear",
+          "text": "Lift off fully and stay in D; fuel cut-off does the rest.",
+          "icon": "drop"
+        },
+        {
+          "title": "Watch traffic",
+          "text": "Let speed fall about 5 mph below target, keep a safe gap.",
+          "icon": "eye"
+        },
+        {
+          "title": "Never switch off",
+          "text": "No engine-off or neutral glides, ever.",
+          "icon": "alert"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Where pulse and glide helps",
+      "icon": "clock",
+      "columns": [
+        "Average speed",
+        "Finding",
+        "Source"
+      ],
+      "rows": [
+        [
+          "Below 11 mph",
+          "Gain is insignificant",
+          "Li and Peng"
+        ],
+        [
+          "20-30 mph",
+          "Largest gains",
+          "Lee"
+        ],
+        [
+          "29-34 mph",
+          "Models peak",
+          "Xu; Li and Peng"
+        ],
+        [
+          "40-50 mph",
+          "No gain in the real Prius",
+          "Lee"
+        ],
+        [
+          "Above 75-78 mph",
+          "No gain in models",
+          "Xu; Li and Peng"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "How the 2004 Prius glided",
+      "icon": "spark",
+      "columns": [
+        "Glide method",
+        "Versus steady speed"
+      ],
+      "rows": [
+        [
+          "Shift to N, foot off",
+          "Much worse: engine idled"
+        ],
+        [
+          "D, foot fully off",
+          "Worse: regen slowed the car"
+        ],
+        [
+          "D, a little pedal held",
+          "Up to 9.5-11% better"
+        ]
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Why it barely helps in traffic",
+      "text": "fueleconomy.gov says rapid acceleration and braking can cut gas mileage 10% to 40% in stop-and-go traffic. In traffic, lift off early in gear instead.",
+      "icon": "alert",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "Lee, Virginia Tech dissertation 2009; Lee, Nelson and Lohse-Busch, SAE 2009-01-1322",
+    "Xu, Li, Zhang, Cheng and Peng, IEEE, 2015",
+    "Li and Peng, 2011 American Control Conference",
+    "fueleconomy.gov: Driving more efficiently",
+    "Toyota Prius c and Kia Niro owner's manuals; CA, AZ and NY statutes"
+  ]
+}

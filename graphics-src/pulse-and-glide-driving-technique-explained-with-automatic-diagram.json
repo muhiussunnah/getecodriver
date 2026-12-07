@@ -1,0 +1,56 @@
+{
+  "file": "../assets/images/pulse-and-glide-automatic-glide-in-d.webp",
+  "slug": "pulse-and-glide-driving-technique-explained-with-automatic",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Automatic transmission",
+  "title": "Pulse and glide in an automatic: glide in D, never in N",
+  "subtitle": "The four steps, and what the engine does when you glide in D versus N.",
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Pulse",
+          "text": "Moderate pedal, 5 mph over target"
+        },
+        {
+          "title": "Glide",
+          "text": "Foot fully off, lever stays in D"
+        },
+        {
+          "title": "Check",
+          "text": "Instant MPG pegged at the maximum"
+        },
+        {
+          "title": "Repeat",
+          "text": "Pulse again 5 mph under target"
+        }
+      ]
+    },
+    {
+      "title": "Gliding with your foot off",
+      "type": "compare",
+      "left": {
+        "title": "In D: 0 gal/h",
+        "tone": "ok",
+        "points": [
+          "Fuel cut-off shuts the injectors",
+          "Engine braking and full control",
+          "Fuel returns near idle speed"
+        ]
+      },
+      "right": {
+        "title": "In N: 0.25-0.5 gal/h",
+        "tone": "bad",
+        "points": [
+          "Engine must idle on fuel",
+          "No engine braking (Mazda, Kia)",
+          "Illegal downhill in CA, AZ, NY"
+        ]
+      }
+    }
+  ],
+  "source": "Haynes; fueleconomy.gov; Mazda CX-9 and Kia owner's manuals; CA VC 21710, AZ ARS 28-895, NY VTL 1216."
+}
