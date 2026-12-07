@@ -1,0 +1,72 @@
+{
+  "file": "../assets/images/driving-with-tailgate-down-gas-mileage-mythbusters-evidence.webp",
+  "slug": "driving-with-tailgate-down-gas-mileage-mythbusters",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Tailgate up or down",
+  "title": "Lowering the tailgate does not save gas",
+  "subtitle": "What wind-tunnel and road tests found when a pickup's tailgate was lowered.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Tailgate down versus up",
+          "type": "table",
+          "columns": [
+            "Test",
+            "Result with the tailgate down"
+          ],
+          "rows": [
+            [
+              "Ford F-150, Ford wind tunnel",
+              "8% more drag"
+            ],
+            [
+              "NRC Canada, six-foot box",
+              "5% more drag"
+            ],
+            [
+              "NRC Canada, eight-foot box",
+              "Under 1% less drag"
+            ],
+            [
+              "Consumer Reports, Ram V8, 65 mph",
+              "22.3 to 21.5 mpg"
+            ],
+            [
+              "MythBusters, two F-150s",
+              "Ran dry about 30 miles sooner"
+            ]
+          ],
+          "highlight": [
+            0,
+            3
+          ]
+        },
+        {
+          "title": "Road test",
+          "type": "stats",
+          "items": [
+            {
+              "value": "~4%",
+              "label": "lower MPG with the tailgate down (Consumer Reports)",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Bottom line:",
+      "text": "Leave the factory tailgate up. With it closed, a bubble of air forms in the bed and the passing air flows over it.",
+      "tone": "ok"
+    }
+  ],
+  "source": "Ford via SlashGear (Autoblog 2014); NRC Canada (K. Cooper, SAE 2004-01-1146) via The Engineer; Consumer Reports 2013; MythBusters 2005"
+}

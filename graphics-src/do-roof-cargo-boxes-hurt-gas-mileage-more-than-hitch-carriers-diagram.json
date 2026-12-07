@@ -1,0 +1,44 @@
+{
+  "file": "../assets/images/do-roof-cargo-boxes-hurt-gas-mileage-more-than-hitch-carriers-roof-vs-hitch.webp",
+  "slug": "do-roof-cargo-boxes-hurt-gas-mileage-more-than-hitch-carriers",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Roof box vs hitch carrier",
+  "title": "Roof boxes cost far more MPG than hitch carriers",
+  "subtitle": "Fuel economy lost with each carrier: government ranges and lab tests at 65 mph.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "MPG lost, fueleconomy.gov ranges",
+          "type": "ranges",
+          "unit": "%",
+          "min": 0,
+          "max": 25,
+          "items": [
+            {"label": "Roof box, city", "lo": 2, "hi": 8, "text": "2-8%", "tone": "warn"},
+            {"label": "Roof box, highway", "lo": 6, "hi": 17, "text": "6-17%", "tone": "bad"},
+            {"label": "Roof box, 65-75 mph", "lo": 10, "hi": 25, "text": "10-25%", "tone": "bad"},
+            {"label": "Rear carrier, city", "lo": 1, "hi": 2, "text": "1-2%", "tone": "ok"},
+            {"label": "Rear carrier, highway", "lo": 1, "hi": 5, "text": "1-5%", "tone": "ok"}
+          ]
+        },
+        {
+          "title": "ORNL tests at 65 mph, MPG lost",
+          "type": "bars",
+          "unit": "%",
+          "max": 25,
+          "items": [
+            {"label": "Corolla, roof box", "value": 25, "text": "25%", "tone": "bad"},
+            {"label": "Corolla, hitch tray", "value": 1, "text": "1%", "tone": "ok"},
+            {"label": "Explorer, roof box", "value": 10, "text": "10%", "tone": "warn"},
+            {"label": "Explorer, hitch tray", "value": 1, "text": "1%", "tone": "ok"}
+          ]
+        }
+      ],
+      "widths": [1, 1]
+    }
+  ],
+  "source": "fueleconomy.gov: Driving More Efficiently; ORNL (SAE 2014-01-1614) via US DOE Fact #981. 2009 Toyota Corolla and Ford Explorer."
+}

@@ -514,6 +514,81 @@
         "Pick the frequency your car uses",
         "Fitting means dismounting the tire"
       ]
+    },
+    "weathertech-techshade-sun-shade": {
+      "name": "WeatherTech TechShade Windshield Sun Shade",
+      "short": "WeatherTech TechShade",
+      "image": "/assets/images/products/weathertech-techshade-sun-shade.svg",
+      "illustration": true,
+      "query": "WeatherTech TechShade windshield sun shade",
+      "bestFor": "Keeping a parked car cooler so the AC works less",
+      "score": 9.4,
+      "specs": [
+        "Cut for your year, make and model",
+        "Edge-to-edge windshield coverage",
+        "Foam core holds its shape",
+        "Reflective side for summer"
+      ],
+      "blurb": "fueleconomy.gov advises parking in the shade or using a sunshade so the cabin does not get as hot; a fitted shade leaves less heat for the AC to remove when you drive off.",
+      "pros": [
+        "Custom fit leaves few gaps at the edges",
+        "Press-fits without suction cups or fasteners",
+        "Rolls up with a strap for storage"
+      ],
+      "cons": [
+        "Must be ordered for your exact vehicle",
+        "Bulkier to store than a folding shade"
+      ]
+    },
+    "curt-18210-cargo-bag": {
+      "name": "CURT 18210 Weather-Resistant Vinyl Cargo Bag (56 x 18 x 21 in)",
+      "short": "CURT 18210 Cargo Bag",
+      "image": "/assets/images/products/curt-18210-cargo-bag.svg",
+      "illustration": true,
+      "query": "CURT 18210 weather resistant vinyl cargo bag",
+      "bestFor": "Keeping gear dry in an open hitch basket",
+      "score": 8.9,
+      "specs": [
+        "56 x 18 x 21 inches",
+        "12.25 cubic feet of storage",
+        "500 x 500-denier UV-resistant vinyl",
+        "6 tie-down straps"
+      ],
+      "blurb": "A zip-top vinyl bag that straps into an open hitch or roof basket. CURT says it fits most CURT cargo carriers, including the 60 x 24 inch 18153.",
+      "pros": [
+        "Welded seams for weather resistance",
+        "Zippers accept a padlock",
+        "Folds flat for storage"
+      ],
+      "cons": [
+        "Weather-resistant, not rated fully waterproof",
+        "Soft sides are less secure than a hard box"
+      ]
+    },
+    "astroai-dm6000ar-multimeter": {
+      "name": "AstroAI DM6000AR Digital Multimeter (6000 Counts)",
+      "short": "AstroAI DM6000AR Multimeter",
+      "image": "/assets/images/products/astroai-dm6000ar-multimeter.svg",
+      "illustration": true,
+      "query": "AstroAI DM6000AR digital multimeter 6000 counts",
+      "bestFor": "Reading 12V battery voltage at rest",
+      "score": 9.3,
+      "specs": [
+        "6000-count digital display",
+        "Measures AC and DC voltage and current",
+        "Resistance, continuity and diode tests",
+        "Capacitance, temperature and duty-cycle modes"
+      ],
+      "blurb": "A digital multimeter reads a 12-volt battery's resting voltage closely enough to compare it with the carmaker's spec, which is the first test when a hybrid will not go READY.",
+      "pros": [
+        "Reads resting voltage to two decimal places",
+        "Also checks fuses and terminal connections",
+        "Useful for any 12-volt job around the car"
+      ],
+      "cons": [
+        "Voltage alone cannot prove a battery is healthy",
+        "Not for hybrid or EV high-voltage circuits"
+      ]
     }
   },
   "categoryDefaults": {

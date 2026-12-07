@@ -1,0 +1,136 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/signs-of-weak-12v-battery-in-hybrid-car-infographic.webp",
+  "slug": "signs-of-weak-12v-battery-in-hybrid-car",
+  "kicker": "Hybrid 12V battery",
+  "title": "Signs of a weak 12V battery in a hybrid",
+  "subtitle": "Why a hybrid needs a 12-volt battery, the signs of a weak one and how to test it at home.",
+  "hero": {
+    "value": "12.5-⁠12.9 V",
+    "label": "healthy resting voltage of the 12V battery in a hybrid, at 68°F",
+    "note": "Toyota 2010 Prius repair manual"
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Warning signs",
+      "icon": "alert",
+      "items": [
+        {
+          "title": "No READY light",
+          "text": "Dash lights up, system will not start.",
+          "icon": "car"
+        },
+        {
+          "title": "Dim lights or weak horn",
+          "text": "Listed in Toyota owner's manuals.",
+          "icon": "eye"
+        },
+        {
+          "title": "Smart key will not unlock",
+          "text": "Use the mechanical key in the fob.",
+          "icon": "shield"
+        },
+        {
+          "title": "Several warning lights",
+          "text": "Low voltage can store fault codes.",
+          "icon": "info"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Two batteries, two jobs",
+      "icon": "layers",
+      "left": {
+        "title": "12V battery",
+        "icon": "spark",
+        "tone": "green",
+        "value": "12 V",
+        "caption": "lead-acid; in the trunk on many Toyotas",
+        "points": [
+          "Wakes the computers",
+          "Closes the high-voltage relays",
+          "Can be jump-started"
+        ]
+      },
+      "right": {
+        "title": "Hybrid battery",
+        "icon": "alert",
+        "tone": "red",
+        "value": "~245 V",
+        "caption": "NiMH, 2010-generation Camry Hybrid",
+        "points": [
+          "Drives the electric motor",
+          "Cannot be jump-started",
+          "Hybrid technician only"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Read the resting voltage",
+      "icon": "eye",
+      "columns": [
+        "Car off, surface charge removed",
+        "What Toyota does"
+      ],
+      "rows": [
+        [
+          "12.5 to 12.9 V at 68°F",
+          "Within standard voltage"
+        ],
+        [
+          "Below 12.6 V",
+          "Test, then charge"
+        ],
+        [
+          "12.8 V",
+          "Target after charging in READY"
+        ]
+      ],
+      "note": "Turn the high beams on for 20 to 30 seconds first, or wait 20 minutes after driving."
+    },
+    {
+      "type": "steps",
+      "title": "When it will not go READY",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Brake pedal, then power button",
+          "text": "Key inside the car.",
+          "icon": "car"
+        },
+        {
+          "title": "Jump the 12V battery only",
+          "text": "At the terminal your manual shows.",
+          "icon": "spark"
+        },
+        {
+          "title": "Open and close a door",
+          "text": "Then restart, per Toyota's bulletin.",
+          "icon": "tool"
+        },
+        {
+          "title": "Test the battery afterward",
+          "text": "Charge it fully, then load-test.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Safety first",
+      "text": "Orange cables and the inverter carry high voltage that can kill. Toyota warns it can stay live up to 10 minutes after shutdown. Leave them to a qualified hybrid technician.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "Toyota 2010 Prius repair manual (auxiliary battery)",
+    "Toyota 2010 Prius owner's manual",
+    "Toyota T-SB-0197-17 (via NHTSA)",
+    "Toyota Hybrid Camry Emergency Response Guide",
+    "Toyota UK Magazine"
+  ]
+}

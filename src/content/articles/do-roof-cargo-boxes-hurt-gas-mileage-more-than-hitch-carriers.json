@@ -1,65 +1,136 @@
 {
   "slug": "do-roof-cargo-boxes-hurt-gas-mileage-more-than-hitch-carriers",
-  "title": "Do Roof Cargo Boxes Hurt Gas Mileage More Than Hitch Carriers: Technical Guide & Diagnostic Benchmarks",
+  "title": "Roof Cargo Box vs Hitch Carrier MPG: Up to 25% Loss vs 1-5%",
   "categorySlug": "eco-maintenance-and-gear",
   "categoryName": "Eco-Maintenance & Gear",
-  "description": "Comprehensive guide to do roof cargo boxes hurt gas mileage more than hitch carriers. Learn diagnostic protocols, exact engineering specifications, and real-w",
+  "type": "info",
+  "description": "Roof cargo boxes cut gas mileage 6-17% on the highway and up to 25% at 65-75 mph. Rear hitch carriers cost 1-5%, per fueleconomy.gov and ORNL tests.",
   "datePublished": "2026-12-07T20:43:31+00:00",
   "dateModified": "2026-12-07T20:43:31+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
-  "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/astroai-gauge.webp",
-  "directAnswer": "Hitch-mounted cargo carriers are significantly more aerodynamic than rooftop cargo boxes, reducing highway fuel economy by only 2% to 5% compared to the 15% to 25% penalty caused by roof boxes. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "readTime": "9 min read",
+  "products": [
+    {
+      "key": "curt-18153-hitch-cargo-carrier",
+      "score": 9.4,
+      "bestFor": "Carrying bulky gear with the least drag"
+    },
+    {
+      "key": "thule-rooftop-cargo-box",
+      "score": 9.0,
+      "bestFor": "Cars without a hitch, or long gear like skis"
+    },
+    {
+      "key": "curt-18210-cargo-bag",
+      "score": 8.9
+    },
+    {
+      "key": "scangauge-ii",
+      "score": 8.7
+    }
+  ],
+  "intro": "<p>A roof cargo box hurts gas mileage much more than a rear hitch carrier. US government figures put the roof box at up to 25% lower MPG at Interstate speeds, against 1% to 5% for a rear carrier on the highway. If your car has a receiver, a {{link:curt-18153-hitch-cargo-carrier|folding hitch cargo carrier}} is the low-drag way to carry bulky gear.</p><p>This guide compares both with published data from fueleconomy.gov, Oak Ridge National Laboratory, Consumer Reports, Car and Driver and a Lawrence Berkeley National Laboratory study. It also covers when a roof box is still the right pick, and the weight and safety limits of a hitch carrier.</p>",
+  "directAnswer": "Yes. A roof cargo box hurts gas mileage several times more than a rear hitch carrier. fueleconomy.gov says a roof-top cargo box cuts fuel economy 6% to 17% on the highway and 10% to 25% at 65 to 75 mph. A rear-mounted box or tray costs 1% to 5% on the highway. In Oak Ridge National Laboratory tests at 65 mph, a roof box cost a Corolla 25% and a hitch tray cost it 1%.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Frontal Area Aerodynamics] -> [Vehicle Wake Cavity] -> [Hitch 2-5% vs Roof 15-25%].",
-    "Primary Indicator: Hitch-mounted cargo carriers are significantly more aerodynamic than rooftop cargo boxes, reducing highway fuel economy ...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Roof box penalty:</b> 6% to 17% lower MPG on the highway and 10% to 25% at 65 to 75 mph (fueleconomy.gov).",
+    "<b>Hitch carrier penalty:</b> 1% to 2% in the city and 1% to 5% on the highway (fueleconomy.gov).",
+    "<b>Lab test:</b> at 65 mph a roof box cost a 2009 Corolla 25% and a 2009 Explorer 10%; a hitch tray cost each 1% (ORNL).",
+    "<b>Empty racks still cost:</b> bare crossbars cut a 2019 Altima's mileage about 11% at 65 mph (Consumer Reports).",
+    "<b>Hitch limits:</b> the CURT 18153 is rated for 500 lb; a Class 1 hitch is rated for 200 lb tongue weight (CURT)."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Do Roof Cargo Boxes Hurt Gas Mileage More Than Hitch Carriers",
-      "content": "<p>Hitch-mounted cargo carriers are significantly more aerodynamic than rooftop cargo boxes, reducing highway fuel economy by only 2% to 5% compared to the 15% to 25% penalty caused by roof boxes.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>do roof cargo boxes hurt gas mileage more than hitch carriers</strong>, the core mechanical interaction centers on <code>[Frontal Area Aerodynamics] -> [Vehicle Wake Cavity] -> [Hitch 2-5% vs Roof 15-25%]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "How much more gas does a roof box use than a hitch carrier?",
+      "content": "<p>A roof cargo box costs several times more gas mileage than a rear hitch carrier. fueleconomy.gov puts the roof box at 6% to 17% on the highway and a rear-mounted box or tray at 1% to 5%.</p><div class=\"scroll\"><table><thead><tr><th>Driving</th><th>Roof-top cargo box</th><th>Rear-mount box or tray</th></tr></thead><tbody><tr><td>City</td><td>2% to 8% lower MPG</td><td>1% to 2% lower MPG</td></tr><tr><td>Highway</td><td>6% to 17% lower MPG</td><td>1% to 5% lower MPG</td></tr><tr><td>Interstate, 65 to 75 mph</td><td>10% to 25% lower MPG</td><td>Not listed</td></tr></tbody></table></div><p>The roof-box figures come from Oak Ridge National Laboratory (ORNL) tests of a small sedan and a standard SUV, published by SAE in 2014. The roof-box penalty grows with speed in these figures. It starts at 2% to 8% in the city and reaches 10% to 25% at 65 to 75 mph.</p><p>Here is what that means on a road trip (our arithmetic). A car that gets 30 mpg on the highway burns 33.3 gallons over 1,000 highway miles. With a roof box at a 6% to 17% loss, it burns 35.5 to 40.2 gallons. With a rear carrier at a 1% to 5% loss, it burns 33.7 to 35.1 gallons. The roof box adds 2.1 to 6.8 gallons; the hitch carrier adds 0.3 to 1.8.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Do Roof Cargo Boxes Hurt Gas Mileage More Than Hitch Carriers",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>do roof cargo boxes hurt gas mileage more than hitch carriers</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "Why does a roof box hurt mileage more than a rear carrier?",
+      "content": "<p>A roof box hurts mileage more because it sits up in the airstream above the car. fueleconomy.gov says hauling cargo on the roof increases aerodynamic drag and lowers fuel economy. REI notes that a hitch box sits behind the car, which may give better mileage than a roof box.</p><figure class=\"diagram\"><img src=\"/assets/images/do-roof-cargo-boxes-hurt-gas-mileage-more-than-hitch-carriers-roof-vs-hitch.webp\" alt=\"Diagram: roof cargo box vs rear hitch carrier fuel economy loss. fueleconomy.gov ranges: roof box 2% to 8% in the city, 6% to 17% on the highway and 10% to 25% at 65 to 75 mph; rear box or tray 1% to 2% in the city and 1% to 5% on the highway. ORNL tests at 65 mph: roof box cost a 2009 Corolla 25% and a 2009 Explorer 10%; a hitch tray cost each 1%.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Roof box vs rear carrier: fueleconomy.gov ranges and ORNL test results at 65 mph.</figcaption></figure><p>ORNL measured both setups on the same two cars, each carrying a similar load. At 65 mph, the roof box cut the fuel economy of a 2009 Toyota Corolla by 25% and of a 2009 Ford Explorer by 10%. The hitch-mounted cargo tray cut each car's fuel economy by 1%, according to the US Department of Energy's summary of the study.</p><p>The sedan lost a bigger share than the SUV. The same pattern shows up in Consumer Reports' tests below, where a 2019 Nissan Altima lost 19% and a 2019 Toyota RAV4 lost 13% with a rack and roof carrier.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>do roof cargo boxes hurt gas mileage more than hitch carriers</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "What do road tests of roof boxes and hitch carriers show?",
+      "content": "<p>Every published test points the same way: the roof box costs more fuel than the rear carrier. The size of the gap depends on the car, the box and the speed.</p><div class=\"scroll\"><table><thead><tr><th>Test</th><th>Vehicle</th><th>Roof box</th><th>Rear carrier</th></tr></thead><tbody><tr><td>ORNL via DOE, 65 mph</td><td>2009 Toyota Corolla</td><td>25% lower MPG</td><td>1% lower MPG (tray)</td></tr><tr><td>ORNL via DOE, 65 mph</td><td>2009 Ford Explorer</td><td>10% lower MPG</td><td>1% lower MPG (tray)</td></tr><tr><td>ORNL, 60 mph</td><td>2009 Toyota Corolla</td><td>42.5 to 33 mpg (22% lower)</td><td>No change</td></tr><tr><td>ORNL, 60 mph</td><td>2009 Ford Explorer</td><td>24.9 to 22.9 mpg (9% lower)</td><td>24.9 to 24.7 mpg</td></tr><tr><td>Consumer Reports, 65 mph</td><td>2019 Nissan Altima</td><td>19% lower (rack and carrier), 9 mpg</td><td>Not tested</td></tr><tr><td>Consumer Reports, 65 mph</td><td>2019 Toyota RAV4</td><td>41 to 35 mpg (13% lower)</td><td>Not tested</td></tr><tr><td>Car and Driver, highway</td><td>2024 Toyota Grand Highlander Hybrid</td><td>21 mpg</td><td>25 mpg</td></tr></tbody></table></div><p>Car and Driver ran back-to-back highway tests on its long-term Grand Highlander Hybrid. It used a Thule roof box on crossbars and a Yakima EXO hitch carrier with a GearLocker box. The car returned 21 mpg with the roof box and 25 mpg with the hitch carrier. That is 16% less with the roof box (our arithmetic: 4 divided by 25).</p><p>Researchers Yuche Chen of NREL and Alan Meier of Lawrence Berkeley National Laboratory studied roof racks across the US fleet in the journal Energy Policy in 2016. They put the fuel penalty at 0 to 25 percent on passenger cars, depending on the rack configuration. Their study covered roof racks only. The rear-carrier numbers on this page come from ORNL, fueleconomy.gov and Car and Driver.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>do roof cargo boxes hurt gas mileage more than hitch carriers</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "Does an empty roof box or rack still cost gas mileage?",
+      "content": "<p>Yes. An empty roof box or bare crossbars still disturb the airflow, so they cost gas mileage on every trip. fueleconomy.gov advises removing an external cargo container when you are not using it.</p><p>Consumer Reports measured the bars alone at a steady 65 mph. A roof rack without a carrier cut a 2019 Nissan Altima's mileage by about 11%, or 5 mpg, from a baseline of nearly 48 mpg. On a 2019 Toyota RAV4, the empty rack cost nearly 2%.</p><p>Empty racks add up across the country. Chen and Meier estimated that roof racks used about 100 million gallons of gasoline in the US in 2015. They also found that miles driven with unloaded racks were 4 to 8 times the miles driven with loaded racks. Their conclusion was that cutting driving with empty racks could save more fuel nationally than better rack aerodynamics.</p><p>A hitch carrier is easier to put away when it is empty. CURT says the folding shank on its 18153 carrier lets the basket tilt up against the back of the car when not in use.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "When does a roof box make more sense than a hitch carrier?",
+      "content": "<p>A roof box makes more sense when the car has no hitch receiver, when you carry long items such as skis, or when you need easy access to the rear hatch. A hard box also keeps gear locked and dry.</p><ul><li><b>No hitch.</b> A roof box needs only a base roof rack. REI notes that the base rack is an added cost.</li><li><b>Long gear.</b> REI says a roof box is needed to haul longer gear such as skis.</li><li><b>Rear access.</b> REI notes that a hitch box may limit access to your trunk.</li><li><b>Mostly city driving.</b> The roof-box penalty in fueleconomy.gov's figures is smallest in the city, at 2% to 8%.</li></ul><p>Two checks come before buying. Measure the height of the car with the box on, so you know whether it still clears your garage. Then check the roof load limit in the owner's manual, and count the rack, the box and the cargo against it.</p>{{product:thule-rooftop-cargo-box}}<p>If the box must go on, take it off after the trip. That avoids the empty-rack penalty described above.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>do roof cargo boxes hurt gas mileage more than hitch carriers</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "When is a hitch cargo carrier the better choice?",
+      "content": "<p>A hitch cargo carrier is the better choice for highway trips when your car has a hitch receiver rated for the load. It costs 1% to 5% on the highway, against 6% to 17% for a roof box, according to fueleconomy.gov.</p><ul><li><b>Easy loading.</b> REI notes that you load a hitch box at waist height instead of lifting gear overhead.</li><li><b>Heavy, bulky gear.</b> The CURT 18153 basket measures 60 by 24 inches and is rated for 500 lb in a 2-inch receiver.</li><li><b>Lower MPG cost.</b> In ORNL's tests, a hitch tray cost 1% at 65 mph, where a roof box cost 10% to 25%.</li></ul>{{product:curt-18153-hitch-cargo-carrier}}<p>The trade-offs are real. REI says a hitch box extends the length of the car, may limit trunk access and rules out a rear bike rack. An open basket also needs a cover to keep gear dry.</p>{{product:curt-18210-cargo-bag}}<p>Weight limits come first. CURT rates Class 1 hitches at up to 200 lb tongue weight and Class 2 at up to 350 lb; both use a 1-1/4-inch receiver. Class 3 uses a 2-inch receiver and is rated up to 800 lb. CURT says capacity is always limited to the lowest-rated towing component, so the carrier plus its load must stay within the hitch and the vehicle ratings.</p><p>CURT's instructions for the 18153 also list safety rules. Never exceed the vehicle maker's towing capacity. Do not block brake lights or turn signals. Do not carry flammable items, and do not let exhaust fumes blow directly on the cargo, because that is a fire hazard.</p>"
+    },
+    {
+      "heading": "How can you cut the fuel cost of carrying extra cargo?",
+      "content": "<p>Pack as much as you can inside the car, put the rest on a rear carrier and slow down on the highway. Each step cuts drag, which is the main reason external cargo costs fuel.</p><ol><li><b>Pack inside first.</b> Cargo in the trunk adds weight but nothing to the airflow. fueleconomy.gov says an extra 100 lb cuts MPG by about 1%, based on a 3,200 lb vehicle.</li><li><b>Use a hitch carrier for bulky gear.</b> It costs 1% to 5% on the highway instead of 6% to 17%.</li><li><b>Slow down with a roof box.</b> Its penalty rises to 10% to 25% at 65 to 75 mph.</li><li><b>Remove it after the trip.</b> Empty boxes and bare crossbars still cost mileage.</li><li><b>Watch live MPG.</b> A real-time gauge shows what your own setup costs at each speed.</li></ol>{{product:scangauge-ii}}<p>For more on speed, see <a href=\"/most-fuel-efficient-highway-speed/\">the most fuel-efficient highway speed</a>. For bare crossbars and bike racks, read <a href=\"/do-roof-racks-hurt-gas-mileage/\">whether roof racks hurt gas mileage</a>. The full list of habits is in <a href=\"/how-to-get-better-gas-mileage/\">how to get better gas mileage</a>, and EV drivers can find range tips in <a href=\"/how-to-maximize-ev-range/\">how to maximize EV range</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/do-roof-cargo-boxes-hurt-gas-mileage-more-than-hitch-carriers-infographic.webp",
+    "width": 1200,
+    "height": 3550,
+    "alt": "Infographic: roof cargo box vs hitch carrier gas mileage. A roof box cuts MPG 2% to 8% in the city, 6% to 17% on the highway and 10% to 25% at 65 to 75 mph; a rear box or tray cuts it 1% to 2% in the city and 1% to 5% on the highway (fueleconomy.gov). Road tests from ORNL, Consumer Reports and Car and Driver, plus how to cut the cost.",
+    "caption": "Roof cargo box vs hitch carrier: the MPG cost of each, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding do roof cargo boxes hurt gas mileage more than hitch carriers?",
-      "answer": "The most critical factor is hitch-mounted cargo carriers are significantly more aerodynamic than rooftop cargo boxes, reducing highway fuel economy by only 2% to 5% compared to the 15% to 25% penalty caused by roof boxes. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Is a hitch cargo carrier worth it for the fuel savings?",
+      "answer": "On highway trips, yes, if your car already has a rated receiver. fueleconomy.gov puts a rear carrier at 1% to 5% lower MPG on the highway, against 6% to 17% for a roof box. In a 30 mpg car over 1,000 miles, that is 0.3 to 1.8 extra gallons instead of 2.1 to 6.8 (our arithmetic)."
     },
     {
-      "question": "Can ignoring issues with do roof cargo boxes hurt gas mileage more than hitch carriers cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Do aerodynamic roof boxes avoid the mileage penalty?",
+      "answer": "No. Shaped boxes still add drag. Consumer Reports measured a 13% loss on a 2019 Toyota RAV4 with a rack and roof carrier at 65 mph. Chen and Meier note that better rack aerodynamics helps, but they found that removing empty racks could save more fuel nationally."
     },
     {
-      "question": "How often should do roof cargo boxes hurt gas mileage more than hitch carriers be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Can a small car use a hitch cargo carrier?",
+      "answer": "Only within its hitch and vehicle ratings. CURT rates Class 1 hitches at up to 200 lb tongue weight with a 1-1/4-inch receiver. The CURT 18153 needs a 2-inch receiver. Count the carrier and its load against the lowest rating, including the one in the owner's manual."
     },
     {
-      "question": "Does addressing do roof cargo boxes hurt gas mileage more than hitch carriers directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "How much fuel do roof racks waste in the US?",
+      "answer": "Chen and Meier estimated that roof racks used about 100 million gallons of gasoline in the US in 2015. Miles driven with empty racks were 4 to 8 times the miles driven with loaded racks, so removing racks between trips matters most."
+    },
+    {
+      "question": "Does a heavy load on a hitch carrier hurt mileage too?",
+      "answer": "Yes, a little. fueleconomy.gov estimates about 1% lower MPG for every extra 100 lb, based on a 3,200 lb vehicle. A full 500 lb load could cost around 5% from weight alone (our arithmetic), on top of the carrier's small drag penalty."
+    }
+  ],
+  "sources": [
+    {
+      "name": "fueleconomy.gov: Driving More Efficiently (roof and rear cargo, extra weight)",
+      "url": "https://www.fueleconomy.gov/feg/driveHabits.jsp"
+    },
+    {
+      "name": "US DOE: Fact #981, Using a cargo box on top of a vehicle can reduce fuel economy by 25%",
+      "url": "https://www.energy.gov/cmei/vehicles/fact-981-june-12-2017-using-cargo-box-top-vehicle-can-reduce-fuel-economy-25"
+    },
+    {
+      "name": "Oak Ridge National Laboratory: ORNL study pegs fuel economy costs of common practices (SAE 2014-01-1614)",
+      "url": "https://www.ornl.gov/news/ornl-study-pegs-fuel-economy-costs-common-practices/"
+    },
+    {
+      "name": "Chen and Meier, Fuel consumption impacts of auto roof racks, Energy Policy 92 (2016), Berkeley Lab",
+      "url": "https://eta-publications.lbl.gov/publications/fuel-consumption-impacts-auto-roof"
+    },
+    {
+      "name": "Consumer Reports: How rooftop carriers affect fuel economy",
+      "url": "https://www.consumerreports.org/fuel-economy-efficiency/how-rooftop-carriers-affect-fuel-economy"
+    },
+    {
+      "name": "Car and Driver: How a rooftop box and hitch carrier affected our Toyota Grand Highlander's fuel economy (via AOL)",
+      "url": "https://www.aol.com/rooftop-box-hitch-carrier-affected-130000660.html"
+    },
+    {
+      "name": "CURT: Trailer hitch classes and 18153 cargo carrier installation manual",
+      "url": "https://www.curtmfg.com/types-trailer-hitches"
+    },
+    {
+      "name": "REI: How to choose the right size cargo box",
+      "url": "https://www.rei.com/learn/expert-advice/how-to-choose-the-right-size-cargo-box.html"
+    },
+    {
+      "name": "Get Eco Driver arithmetic (road-trip gallons from the fueleconomy.gov ranges)"
     }
   ]
 }

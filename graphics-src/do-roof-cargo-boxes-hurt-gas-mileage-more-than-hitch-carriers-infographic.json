@@ -1,0 +1,140 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/do-roof-cargo-boxes-hurt-gas-mileage-more-than-hitch-carriers-infographic.webp",
+  "slug": "do-roof-cargo-boxes-hurt-gas-mileage-more-than-hitch-carriers",
+  "kicker": "Cargo and MPG",
+  "title": "Roof box or hitch carrier: which costs more gas?",
+  "subtitle": "What each way of carrying cargo does to fuel economy, from US government figures and published road tests.",
+  "hero": {
+    "value": "25%",
+    "label": "of MPG lost to a roof cargo box at 65 to 75 mph, at the top of the range",
+    "note": "A rear box or tray costs 1% to 5% on the highway (fueleconomy.gov)"
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Roof box vs rear carrier on the highway",
+      "icon": "car",
+      "left": {
+        "title": "Roof cargo box",
+        "icon": "alert",
+        "tone": "red",
+        "value": "6-17%",
+        "caption": "MPG lost on the highway",
+        "points": [
+          "2% to 8% in the city",
+          "10% to 25% at 65 to 75 mph"
+        ]
+      },
+      "right": {
+        "title": "Rear hitch carrier",
+        "icon": "check",
+        "tone": "green",
+        "value": "1-5%",
+        "caption": "MPG lost on the highway",
+        "points": [
+          "1% to 2% in the city",
+          "Load at waist height"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "What road tests found",
+      "icon": "info",
+      "columns": [
+        "Test and car",
+        "Roof box",
+        "Rear carrier"
+      ],
+      "rows": [
+        [
+          "ORNL, 2009 Corolla, 65 mph",
+          "25% lower",
+          "1% lower"
+        ],
+        [
+          "ORNL, 2009 Explorer, 65 mph",
+          "10% lower",
+          "1% lower"
+        ],
+        [
+          "Car and Driver, Grand Highlander Hybrid",
+          "21 mpg",
+          "25 mpg"
+        ],
+        [
+          "Consumer Reports, 2019 RAV4, 65 mph",
+          "13% lower",
+          "Not tested"
+        ]
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Empty racks still cost fuel",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "11%",
+          "label": "MPG lost to bare crossbars on a 2019 Altima at 65 mph (Consumer Reports)",
+          "icon": "percent",
+          "tone": "amber"
+        },
+        {
+          "value": "100M gal",
+          "label": "of gasoline burned by US roof racks in 2015, per a Berkeley Lab study",
+          "icon": "drop",
+          "tone": "red"
+        },
+        {
+          "value": "4-8x",
+          "label": "as many miles on empty racks as on loaded ones",
+          "icon": "car",
+          "tone": "blue"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Cut the fuel cost of extra cargo",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Pack inside first",
+          "text": "About 1% MPG per extra 100 lb, with no added drag.",
+          "icon": "layers"
+        },
+        {
+          "title": "Use a hitch carrier",
+          "text": "1% to 5% on the highway instead of 6% to 17%.",
+          "icon": "car"
+        },
+        {
+          "title": "Slow down with a roof box",
+          "text": "Its penalty reaches 10% to 25% at 65 to 75 mph.",
+          "icon": "clock"
+        },
+        {
+          "title": "Remove it after the trip",
+          "text": "Empty boxes and crossbars still add drag.",
+          "icon": "tool"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Hitch carrier safety",
+      "text": "Stay within the hitch and vehicle tongue-weight ratings, and never block brake lights or turn signals (CURT).",
+      "icon": "alert",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "fueleconomy.gov: Driving More Efficiently",
+    "US DOE Fact #981 and ORNL (SAE 2014-01-1614)",
+    "Consumer Reports: How rooftop carriers affect fuel economy",
+    "Car and Driver: Grand Highlander roof box and hitch carrier",
+    "Chen and Meier, Energy Policy (2016); CURT 18153 manual"
+  ]
+}

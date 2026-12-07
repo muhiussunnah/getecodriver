@@ -1,65 +1,136 @@
 {
   "slug": "level-1-vs-level-2-charger-energy-efficiency-comparison",
-  "title": "Level 1 vs Level 2 Charger Energy Efficiency Comparison: Real-World Efficiency & Engineering Comparison",
+  "title": "Level 1 vs Level 2 Charger Efficiency: How Much Energy Each Loses",
   "categorySlug": "ev-charging-and-range",
   "categoryName": "EV Charging & Range",
-  "description": "Comprehensive guide to level 1 vs level 2 charger energy efficiency comparison. Learn diagnostic protocols, exact engineering specifications, and real-world e",
+  "type": "info",
+  "description": "Level 2 charging wastes less power: 89.4% vs 83.8% wall-to-battery efficiency in a Vermont study, and ADAC measured 5-7% losses vs 13-24% at a socket.",
   "datePublished": "2026-12-08T17:59:32+00:00",
   "dateModified": "2026-12-08T17:59:32+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
   "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/emporia-charger.webp",
-  "directAnswer": "Level 2 charging is 8% to 12% more energy-efficient than Level 1 charging because the onboard computer and cooling pumps operate for significantly fewer hours during the AC-to-DC conversion cycle. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "products": [
+    {
+      "key": "emporia-level-2-charger",
+      "score": 9.6,
+      "bestFor": "Cutting losses with full-power Level 2 charging"
+    },
+    {
+      "key": "emporia-vue-3-energy-monitor",
+      "score": 9.3,
+      "bestFor": "Measuring your own wall-to-battery loss"
+    },
+    {
+      "key": "lectron-portable-level-2-charger",
+      "score": 9.1
+    },
+    {
+      "key": "schumacher-sc1455-ev-charger",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>Level 2 charging puts more of the electricity you pay for into the battery than Level 1 does. The gap is real but modest: a few percent of your charging bill for most drivers, and more in cold weather. If you charge every night on a 120-volt outlet, a {{link:emporia-level-2-charger|Level 2 home charger}} on a 240-volt circuit cuts the waste.</p><p>This page covers only energy loss: how much of the wall energy reaches the battery on each level, why slow charging loses more, and what the losses cost per year. For speed, outlets and charge times, see the general guide to <a href=\"/level-1-vs-level-2-charger/\">Level 1 vs Level 2 charging</a>.</p>",
+  "directAnswer": "Level 2 charging is more efficient than Level 1. A Vermont field study of Nissan Leafs and Chevrolet Volts measured 89.4% wall-to-battery efficiency on Level 2 and 83.8% on Level 1. ADAC's 2026 tests of five new EVs found 5.1% to 7.0% losses at an 11 kW wall box, versus 12.7% to 24.2% at a 2.3 kW household socket. Slow charging loses more because the car's control electronics draw 100 to 300 watts for the whole session.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [AC-to-DC Inverter Overhead] -> [Conversion Losses] -> [83% L1 vs 91% L2].",
-    "Primary Indicator: Level 2 charging is 8% to 12% more energy-efficient than Level 1 charging because the onboard computer and cooling pumps...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Measured gap:</b> 89.4% efficiency on Level 2 versus 83.8% on Level 1 across 115 home charges in Vermont.",
+    "<b>Newer cars, same pattern:</b> ADAC measured 12.7% to 24.2% lost at a 2.3 kW socket and 5.1% to 7.0% at an 11 kW wall box.",
+    "<b>Why:</b> control electronics draw 100 to 300 W while the car charges (ADAC), and Level 1 sessions run several times longer.",
+    "<b>Not the charger box:</b> Idaho National Laboratory measured the charging units themselves at about 98% to 99% efficient.",
+    "<b>Cost:</b> about $39 a year extra on Level 1 for 3,000 kWh into the battery at 17.3 cents per kWh (our arithmetic)."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Level 1 vs Level 2 Charger Energy Efficiency Comparison",
-      "content": "<p>Level 2 charging is 8% to 12% more energy-efficient than Level 1 charging because the onboard computer and cooling pumps operate for significantly fewer hours during the AC-to-DC conversion cycle.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>level 1 vs level 2 charger energy efficiency comparison</strong>, the core mechanical interaction centers on <code>[AC-to-DC Inverter Overhead] -> [Conversion Losses] -> [83% L1 vs 91% L2]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "Is Level 2 charging more efficient than Level 1?",
+      "content": "<p>Yes. Level 2 charging delivers a larger share of the wall energy to the battery. A Vermont field study measured 89.4% wall-to-battery efficiency on Level 2 and 83.8% on Level 1.</p><div class=\"scroll\"><table><thead><tr><th>Source</th><th>What was measured</th><th>Level 1 or slow AC</th><th>Level 2 or wall box</th></tr></thead><tbody><tr><td>Vermont Energy Investment Corp. (Sears et al., 2014)</td><td>115 home charges, two Nissan Leafs and two Chevrolet Volts, wall to battery</td><td>83.8% efficient</td><td>89.4% efficient</td></tr><tr><td>Same study, small charges</td><td>Charges where the battery took in under 4 kWh</td><td>74.2% efficient</td><td>87.2% efficient</td></tr><tr><td>ADAC, Germany (2026)</td><td>Five current EVs, share of wall energy lost</td><td>12.7% to 24.2% lost at a 2.3 kW socket</td><td>5.1% to 7.0% lost at an 11 kW wall box</td></tr><tr><td>Idaho National Laboratory (2012)</td><td>Chevrolet Volt, wall through the onboard charger only</td><td>88.8% efficient</td><td>90.8% efficient</td></tr><tr><td>Car and Driver</td><td>Staff cars at home</td><td>85% at best on 120 volts</td><td>95% for a long-term Tesla Model 3 on a Tesla wall connector</td></tr></tbody></table></div><p>The studies measure different things, so the exact numbers differ. INL stopped at the output of the Volt's onboard charger, so its figures leave out battery and cooling losses. The Vermont study and ADAC measured from the wall to the battery. Every source points the same way: slow charging wastes a larger share of the energy.</p><p>The EPA window-sticker rating assumes Level 2. The EPA says its MPGe values assume Level 2 AC charging and include losses from the charging cable and the onboard charger. A car charged mostly on Level 1 can therefore draw more kWh from the wall per mile than its label suggests.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Level 1 vs Level 2 Charger Energy Efficiency Comparison",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>level 1 vs level 2 charger energy efficiency comparison</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "Why does Level 1 charging waste more energy?",
+      "content": "<p>Level 1 wastes more because the car's own electronics run for the whole charging session, and a Level 1 session lasts several times longer. ADAC says the components that control charging alone need 100 to 300 watts.</p><figure class=\"diagram\"><img src=\"/assets/images/level-1-vs-level-2-charger-energy-efficiency-comparison-loss-by-power.webp\" alt=\"Diagram: share of charging power used by 100 to 300 watts of control electronics. At 120 volts and 12 amps (1.3 kW) it is 7.7% to 23.1%; at 120 volts and 16 amps (1.7 kW) 5.9% to 17.6%; at 240 volts and 32 amps (7.6 kW) 1.3% to 3.9%. Measured losses: Vermont study Level 1 16.2%, Level 2 10.6%; ADAC five-car average 16.0% at a 2.3 kW socket and 6.4% at an 11 kW wall box.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>A fixed 100-300 W load is a big share of slow charging and a small share of Level 2 (our arithmetic from ADAC and Tesla figures).</figcaption></figure><p>That fixed load is a large share of a slow charge and a small share of a fast one. Tesla's Mobile Connector manual lists 1.3 kW on a 12-amp 120-volt outlet, 1.7 kW at 16 amps and 7.6 kW on a 32-amp 240-volt outlet.</p><div class=\"scroll\"><table><thead><tr><th>Charging power</th><th>100-300 W as a share of power</th><th>Hours to draw 30 kWh</th><th>Energy used by 100-300 W in that time</th></tr></thead><tbody><tr><td>120 V, 12 A (1.3 kW)</td><td>7.7% to 23.1%</td><td>23.1 h</td><td>2.3 to 6.9 kWh</td></tr><tr><td>120 V, 16 A (1.7 kW)</td><td>5.9% to 17.6%</td><td>17.6 h</td><td>1.8 to 5.3 kWh</td></tr><tr><td>240 V, 32 A (7.6 kW)</td><td>1.3% to 3.9%</td><td>3.9 h</td><td>0.4 to 1.2 kWh</td></tr></tbody></table></div><p>Shares and hours are our arithmetic: watts divided by charging power, and 30 kWh divided by power. The charging unit itself loses very little. Idaho National Laboratory reported most Level 2 units above 99% efficient near full power and a Level 1 unit at 98%.</p><p>The rest of the loss sits in the car. The onboard charger turns AC into DC, the battery has its own internal losses, and pumps, fans and computers run. INL found the Volt's onboard charger 90.6% efficient on 120 volts and 91.7% on 208 volts, so conversion alone explains only a small part of the gap.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>level 1 vs level 2 charger energy efficiency comparison</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "How much do charging losses cost per year?",
+      "content": "<p>For most drivers, the extra loss on Level 1 costs tens of dollars a year, not hundreds. At 3,000 kWh into the battery a year and 17.3 cents per kWh, Level 1 costs $38.79 more than Level 2 at the Vermont study's efficiencies (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>Scenario</th><th>Slow AC: kWh from the wall</th><th>Level 2: kWh from the wall</th><th>Extra cost per year</th></tr></thead><tbody><tr><td>Vermont study: 83.8% vs 89.4% efficient</td><td>3,580</td><td>3,356</td><td>$38.79</td></tr><tr><td>ADAC five-car average: 16.0% vs 6.4% lost</td><td>3,572</td><td>3,205</td><td>$63.51</td></tr><tr><td>ADAC Tesla Model Y: 12.7% vs 6.1% lost</td><td>3,436</td><td>3,195</td><td>$41.78</td></tr><tr><td>ADAC Mercedes CLA: 24.2% vs 6.9% lost</td><td>3,958</td><td>3,222</td><td>$127.23</td></tr></tbody></table></div><p>Inputs: 3,000 kWh delivered to the battery in a year, and the EIA's 2025 US average residential price of 17.30 cents per kWh. Wall energy equals battery energy divided by efficiency (our arithmetic). The ADAC averages are our arithmetic from its five cars. Double your kWh or your price and the cost doubles.</p><p>ADAC's socket is a German 230-volt outlet charging at 2.3 kW. A US Level 1 cord at 1.3 to 1.7 kW charges even more slowly, so the same fixed loads run longer.</p><p>The yearly saving alone rarely pays for a new 240-volt circuit. Speed is usually the bigger reason to switch. For the full price of a charge, see <a href=\"/how-much-does-it-cost-to-charge-an-electric-car/\">how much it costs to charge an electric car</a>.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>level 1 vs level 2 charger energy efficiency comparison</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "Does cold weather make Level 1 charging less efficient?",
+      "content": "<p>Yes. A cold car may heat its battery while it charges, and on Level 1 that heat comes out of a small power supply. Car and Driver staff measured 120-volt home charging at 85% efficiency at best and as low as 60% in very cold weather.</p><p>Tesla's Mobile Connector manual says the car heats or cools the battery before or during charging when it is outside its best temperature range. The Vermont study found that Level 2's advantage over Level 1 grew below 50°F and above 70°F.</p><p>Ways to keep winter charging losses down:</p><ul><li><b>Park in a garage</b> when you can, so the battery starts warmer.</li><li><b>Charge on Level 2</b> in winter, so heating is a smaller share of the power.</li><li><b>Precondition while plugged in</b>, so cabin and battery heat come from the wall, not the battery.</li></ul><p>Cold also cuts range on the road; see <a href=\"/how-much-does-cold-weather-reduce-ev-range/\">how much cold weather reduces EV range</a>.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "Does charging at lower amps on Level 2 waste energy?",
+      "content": "<p>Yes, a little. ADAC measured losses of 8.0% to 12.8% when it limited a wall box to 4.2 kW, against 5.1% to 7.0% at 11 kW. The same fixed loads explain it: lower power means a longer session.</p><div class=\"scroll\"><table><thead><tr><th>Car (ADAC 2026)</th><th>2.3 kW socket</th><th>4.2 kW wall box</th><th>11 kW wall box</th></tr></thead><tbody><tr><td>Mercedes CLA</td><td>24.2%</td><td>12.8%</td><td>6.9%</td></tr><tr><td>Volkswagen ID.7</td><td>15.3%</td><td>10.6%</td><td>6.9%</td></tr><tr><td>Volvo EX30</td><td>14.2%</td><td>9.1%</td><td>7.0%</td></tr><tr><td>Renault 5</td><td>13.7%</td><td>8.0%</td><td>5.1%</td></tr><tr><td>Tesla Model Y</td><td>12.7%</td><td>9.4%</td><td>6.1%</td></tr></tbody></table></div><p>Figures are the share of wall energy lost. The Volvo EX30 also charged at 22 kW, with 6.7% lost. ADAC traced the CLA's poor socket result to its onboard charger drawing only 8 amps from the socket instead of 10.</p><p>Run your Level 2 charger at the full current its circuit is rated for. Use the charger's or car's schedule to pick cheap hours, rather than turning the current down to stretch the session.</p>{{product:emporia-level-2-charger}}"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>level 1 vs level 2 charger energy efficiency comparison</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "Is DC fast charging more efficient than Level 2?",
+      "content": "<p>DC fast charging can lose less energy inside the car, but the total depends on battery temperature. ADAC puts overall DC losses at 5% to 15%, including about 3% in the station's own converter.</p><p>A DC station does the AC-to-DC conversion itself, so the car's onboard charger sits idle. ADAC measured in-car losses of 1% to 4% with a preconditioned battery at 23°C (73°F), and 6% to 10% at 0°C (32°F) without preconditioning. Heating the battery at the station added 2% to 8%.</p><p>Lower losses do not make fast charging cheaper. What you pay depends on the network's price per kWh or per minute, so compare it with your home rate. Sessions also slow near full; see <a href=\"/why-does-ev-charging-slow-down-after-80-percent/\">why EV charging slows down after 80%</a>.</p>"
+    },
+    {
+      "heading": "How can you reduce charging losses at home?",
+      "content": "<p>Charge on Level 2 at full rated power, in fewer and larger sessions, with a warm battery. These steps follow from the measurements above.</p><ol><li><b>Use Level 2 for daily charging.</b> ADAC calls the household socket an emergency option, not a daily charger.</li><li><b>Have a licensed electrician add the 240-volt circuit.</b> The National Electrical Code treats EV charging as a continuous load, and AFDC notes that local permits may be required.</li><li><b>Never use a household extension cord.</b> Tesla's manual warns against extension cords, multi-outlet adapters and power strips, and against damaged, loose or worn outlets.</li><li><b>Run at the highest rated current.</b> ADAC measured 5.1% to 7.0% lost at 11 kW against 8.0% to 12.8% at 4.2 kW.</li><li><b>Avoid many small Level 1 top-ups.</b> The Vermont study measured only 74.2% efficiency on Level 1 for charges under 4 kWh.</li><li><b>Measure your own losses.</b> Compare the kWh your charger or a panel monitor records with the kWh the car reports adding.</li></ol>{{product:emporia-vue-3-energy-monitor}}<p>Efficient driving saves more energy than efficient charging; see <a href=\"/how-to-maximize-ev-range/\">how to maximize EV range</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/level-1-vs-level-2-charger-energy-efficiency-comparison-infographic.webp",
+    "width": 1200,
+    "height": 3912,
+    "alt": "Infographic: Level 1 vs Level 2 charging efficiency. A Vermont study measured 89.4% wall-to-battery efficiency on Level 2 and 83.8% on Level 1 (87.2% vs 74.2% for charges under 4 kWh). ADAC 2026 measured 12.7% to 24.2% lost at a 2.3 kW socket and 5.1% to 7.0% at an 11 kW wall box. Control electronics draw 100 to 300 W while charging. Extra yearly cost of slow charging: $38.79 to $127.23 (our arithmetic). Five ways to cut losses.",
+    "caption": "Level 1 and Level 2 charging losses, why they differ and what they cost, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding level 1 vs level 2 charger energy efficiency comparison?",
-      "answer": "The most critical factor is level 2 charging is 8% to 12% more energy-efficient than level 1 charging because the onboard computer and cooling pumps operate for significantly fewer hours during the ac-to-dc conversion cycle. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "What percentage of energy is lost when charging an EV?",
+      "answer": "Most measurements fall between about 5% and 25%, depending on charging power and temperature. A Vermont study measured 10.6% lost on Level 2 and 16.2% on Level 1. ADAC measured 5.1% to 7.0% at an 11 kW wall box and up to 24.2% at a household socket."
     },
     {
-      "question": "Can ignoring issues with level 1 vs level 2 charger energy efficiency comparison cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Is it bad to charge an EV on Level 1 every day?",
+      "answer": "It is safe on a sound, dedicated outlet, but it wastes more energy. Level 1 reached 83.8% efficiency against 89.4% on Level 2 in the Vermont study, which costs roughly $39 a year for 3,000 kWh at 17.3 cents (our arithmetic)."
     },
     {
-      "question": "How often should level 1 vs level 2 charger energy efficiency comparison be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Does charging at low amps lose more energy than charging at full power?",
+      "answer": "Yes. ADAC measured 8.0% to 12.8% losses at 4.2 kW and 5.1% to 7.0% at 11 kW. Any lower charging power stretches the session, so the car's 100 to 300 W control load runs longer."
     },
     {
-      "question": "Does addressing level 1 vs level 2 charger energy efficiency comparison directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Does the EPA range rating include charging losses?",
+      "answer": "Yes. The EPA says its MPGe values assume Level 2 AC charging and include losses from the charging cable and the onboard charger. Charging mostly on Level 1 can use more wall energy than the label suggests."
+    },
+    {
+      "question": "How do I measure my own EV charging losses?",
+      "answer": "Divide the kWh the car reports adding by the kWh measured at the wall by your charger app or a panel energy monitor. The result is your efficiency; one minus it is your loss."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Sears, Roberts and Glitman (2014): A comparison of electric vehicle Level 1 and Level 2 charging efficiency, IEEE SusTech",
+      "url": "https://ieeexplore.ieee.org/document/7046253"
+    },
+    {
+      "name": "ADAC (2026): Ladeverluste beim Elektroauto, five-car socket and wall box test",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/ladeverluste-elektroauto-studie/"
+    },
+    {
+      "name": "Idaho National Laboratory (2012): Benchmark testing of the Chevrolet Volt onboard charger",
+      "url": "https://inldigitallibrary.inl.gov/sites/sti/sti/5436981.pdf"
+    },
+    {
+      "name": "Car and Driver: EVs Explained, Charging Losses (syndicated on Yahoo Autos)",
+      "url": "https://autos.yahoo.com/evs-explained-charging-losses-160100480.html"
+    },
+    {
+      "name": "EPA: Fuel economy and EV range testing (MPGe assumes Level 2 AC charging)",
+      "url": "https://www.epa.gov/greenvehicles/fuel-economy-and-ev-range-testing"
+    },
+    {
+      "name": "Tesla Gen 2 Mobile Connector owner's manual (adapter power, warnings)",
+      "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/gen-2-mobile-connector-owners-manual.pdf"
+    },
+    {
+      "name": "AFDC: Charging electric vehicles at home (NEC continuous load, permits)",
+      "url": "https://afdc.energy.gov/fuels/electricity-charging-home"
+    },
+    {
+      "name": "EIA: Electricity prices (2025 residential average 17.30 cents/kWh)",
+      "url": "https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php"
+    },
+    {
+      "name": "Overhead shares, hours and yearly costs: Get Eco Driver arithmetic"
     }
   ]
 }

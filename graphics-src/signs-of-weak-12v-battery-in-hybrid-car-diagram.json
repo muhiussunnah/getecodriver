@@ -1,0 +1,64 @@
+{
+  "file": "../assets/images/signs-of-weak-12v-battery-in-hybrid-car-signs.webp",
+  "slug": "signs-of-weak-12v-battery-in-hybrid-car",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Hybrid 12V battery",
+  "title": "No READY light? Test the 12-volt battery first",
+  "subtitle": "Warning signs from Toyota manuals and the resting voltage Toyota specifies.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Signs listed by Toyota",
+          "type": "steps",
+          "items": [
+            {
+              "title": "No READY light",
+              "text": "The dash lights up but the hybrid system will not start."
+            },
+            {
+              "title": "Dim lights",
+              "text": "Interior lights and headlights dim; horn weak or silent."
+            },
+            {
+              "title": "Smart key fails",
+              "text": "Smart entry may not unlock the doors."
+            },
+            {
+              "title": "Warning lights",
+              "text": "Low voltage can store codes such as C1241."
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "12.5-12.9 V",
+              "label": "healthy at rest, 68°F (2010 Prius repair manual)",
+              "tone": "ok"
+            },
+            {
+              "value": "Below 12.6 V",
+              "label": "Toyota dealers test and charge it",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        2,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Never touch:",
+      "text": "orange cables or the inverter. Toyota warns high voltage can stay live up to 10 minutes after shutdown.",
+      "tone": "bad"
+    }
+  ],
+  "source": "Toyota 2010 Prius owner's and repair manuals; Toyota T-SB-0197-17; Toyota Camry Hybrid ERG"
+}

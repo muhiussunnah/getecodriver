@@ -1,0 +1,69 @@
+{
+  "file": "../assets/images/how-much-does-ac-really-reduce-gas-mileage-ac-vs-windows.webp",
+  "slug": "how-much-does-ac-really-reduce-gas-mileage",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "AC or open windows",
+  "title": "Open windows usually win below highway speed",
+  "subtitle": "Oak Ridge National Laboratory tests on a 2009 Toyota Corolla and a 2009 Ford Explorer.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "When the AC used more fuel than open windows",
+          "type": "table",
+          "columns": [
+            "Car and AC setting",
+            "AC used more fuel"
+          ],
+          "rows": [
+            [
+              "Corolla, AC at max",
+              "40 to 70 mph; tie at 75 mph"
+            ],
+            [
+              "Corolla, AC at 50%",
+              "Up to about 60 mph"
+            ],
+            [
+              "Explorer, AC at max",
+              "At every speed tested"
+            ],
+            [
+              "Explorer, AC at 50%",
+              "Until nearly 80 mph"
+            ]
+          ]
+        },
+        {
+          "title": "Cost of open windows",
+          "type": "stats",
+          "items": [
+            {
+              "value": "4-8.5%",
+              "label": "MPG lost, Corolla sedan",
+              "tone": "warn"
+            },
+            {
+              "value": "1-4%",
+              "label": "MPG lost, Explorer SUV",
+              "tone": "teal"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "fueleconomy.gov rule:",
+      "text": "Roll the windows down at lower speeds; use the AC at highway speeds.",
+      "tone": "ok"
+    }
+  ],
+  "source": "ORNL / SAE 2013-01-0551 (Huff, West, Thomas); DOE Fact #990; ORNL 2014 study news release"
+}

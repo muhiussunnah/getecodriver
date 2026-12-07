@@ -1,0 +1,119 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/driving-with-tailgate-down-gas-mileage-mythbusters-infographic.webp",
+  "slug": "driving-with-tailgate-down-gas-mileage-mythbusters",
+  "kicker": "Pickup MPG",
+  "title": "Tailgate up or down: which saves gas?",
+  "subtitle": "What MythBusters, Consumer Reports, Ford, GM and Canada's National Research Council found.",
+  "hero": {
+    "value": "8%",
+    "label": "more drag on a Ford F-150 with the tailgate down",
+    "note": "Ford wind-tunnel testing. Keep the tailgate up."
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Tailgate up versus down",
+      "icon": "car",
+      "left": {
+        "title": "Tailgate up",
+        "icon": "check",
+        "tone": "green",
+        "value": "22.3 mpg",
+        "caption": "Ram V8 at 65 mph",
+        "points": [
+          "A bubble of air forms in the bed",
+          "Passing air flows over it"
+        ]
+      },
+      "right": {
+        "title": "Tailgate down",
+        "icon": "alert",
+        "tone": "red",
+        "value": "21.5 mpg",
+        "caption": "same truck, same speed",
+        "points": [
+          "About 4% worse",
+          "Ford: 8% more drag on an F-150"
+        ]
+      },
+      "note": "Consumer Reports 2013 highway test."
+    },
+    {
+      "type": "table",
+      "title": "What each source tested",
+      "icon": "layers",
+      "columns": [
+        "Source",
+        "What they found"
+      ],
+      "rows": [
+        [
+          "MythBusters, 2005",
+          "Tailgate-up F-150 went about 30 miles farther"
+        ],
+        [
+          "MythBusters, 2006",
+          "Re-busted with a fuel flow gauge"
+        ],
+        [
+          "Consumer Reports, 2013",
+          "About 4% lower MPG with the tailgate down"
+        ],
+        [
+          "Ford, 2014",
+          "8% more drag with the tailgate down"
+        ],
+        [
+          "GM, 2013",
+          "Tailgate up is more aerodynamic"
+        ],
+        [
+          "NRC Canada, 2004",
+          "Up to 60% more lift with it down or off"
+        ]
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Bed length changes the result",
+      "icon": "percent",
+      "items": [
+        {
+          "value": "+5%",
+          "label": "drag with the tailgate down, six-foot box",
+          "icon": "alert",
+          "tone": "red"
+        },
+        {
+          "value": "<1%",
+          "label": "drag change, eight-foot box (slightly lower)",
+          "icon": "info",
+          "tone": "blue"
+        }
+      ],
+      "note": "NRC Canada wind-tunnel work, as reported by The Engineer."
+    },
+    {
+      "type": "fact",
+      "title": "Mesh tailgates: the sources disagree",
+      "text": "MythBusters found a mesh tailgate the most efficient setup. GM's aero engineer says a net is worse than no tailgate at all.",
+      "icon": "alert",
+      "tone": "amber"
+    },
+    {
+      "type": "fact",
+      "title": "Tonneau covers can cut drag",
+      "text": "A Texas Tech wind-tunnel study measured 5% to 6% less drag with a rear bed cover. GM found soft covers help more than hard lids.",
+      "icon": "info",
+      "tone": "green"
+    }
+  ],
+  "sources": [
+    "MythBusters 2005 and 2006 (Wikipedia episode lists; SlashGear)",
+    "Consumer Reports 2013 tailgate test",
+    "Ford via SlashGear; GMC via Automotive World",
+    "K. Cooper, NRC Canada, SAE 2004-01-1146; The Engineer",
+    "Maxwell et al., Texas Tech, SAE 881874"
+  ]
+}

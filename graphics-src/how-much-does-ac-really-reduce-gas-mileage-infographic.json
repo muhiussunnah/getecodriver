@@ -1,0 +1,147 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-much-does-ac-really-reduce-gas-mileage-infographic.webp",
+  "slug": "how-much-does-ac-really-reduce-gas-mileage",
+  "kicker": "Hot-weather MPG",
+  "title": "How much does AC really reduce gas mileage?",
+  "subtitle": "What US government labs, AAA and Consumer Reports measured, and how to keep the cost down.",
+  "hero": {
+    "value": "25%+",
+    "label": "of a gas car's MPG can go to the AC in very hot weather",
+    "note": "fueleconomy.gov: mostly on short trips"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "What heat and AC cost, by source",
+      "icon": "thermo",
+      "unit": "%",
+      "max": 30,
+      "items": [
+        {
+          "label": "Gas car, very hot, short trips",
+          "value": 25,
+          "text": "25%+",
+          "tone": "red"
+        },
+        {
+          "label": "Hybrid MPG at 95°F (AAA)",
+          "value": 12.0,
+          "text": "12.0%",
+          "tone": "amber"
+        },
+        {
+          "label": "EV efficiency at 95°F (AAA)",
+          "value": 10.4,
+          "text": "10.4%",
+          "tone": "blue"
+        },
+        {
+          "label": "EV range at 95°F (AAA)",
+          "value": 8.5,
+          "text": "8.5%",
+          "tone": "blue"
+        }
+      ],
+      "note": "fueleconomy.gov for gas cars. AAA 2026 lab tests: 95°F vs 75°F outside, climate control set to 72°F."
+    },
+    {
+      "type": "compare",
+      "title": "AC or open windows?",
+      "icon": "car",
+      "left": {
+        "title": "Windows down",
+        "icon": "sun",
+        "tone": "green",
+        "value": "City",
+        "caption": "lower speeds",
+        "points": [
+          "Little drag at low speed",
+          "Corolla: AC used more up to about 60 mph at 50% AC"
+        ]
+      },
+      "right": {
+        "title": "AC on",
+        "icon": "thermo",
+        "tone": "blue",
+        "value": "Highway",
+        "caption": "higher speeds",
+        "points": [
+          "Open windows add drag",
+          "Windows cost the Corolla 4-8.5% MPG"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "AC fuel use across the US",
+      "icon": "drop",
+      "items": [
+        {
+          "value": "7.6B gal",
+          "label": "a year for US vehicle AC",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "6.1%",
+          "label": "of US light-duty fuel use",
+          "icon": "percent",
+          "tone": "blue"
+        },
+        {
+          "value": "~30 gal",
+          "label": "per vehicle per year",
+          "icon": "car",
+          "tone": "green"
+        }
+      ],
+      "note": "NREL estimate for the US light-duty fleet."
+    },
+    {
+      "type": "steps",
+      "title": "Use the AC and still save gas",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Park in the shade",
+          "text": "Or use a sunshade so the cabin stays cooler.",
+          "icon": "sun"
+        },
+        {
+          "title": "Vent first",
+          "text": "Drive with the windows open briefly, then switch on the AC.",
+          "icon": "car"
+        },
+        {
+          "title": "Don't idle with the AC on",
+          "text": "Start driving instead of cooling the car at rest.",
+          "icon": "clock"
+        },
+        {
+          "title": "Not colder than needed",
+          "text": "fueleconomy.gov: don't set it lower than you need.",
+          "icon": "thermo"
+        },
+        {
+          "title": "EVs: pre-cool on the plug",
+          "text": "Pre-cooling while plugged in can extend range.",
+          "icon": "spark"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Your window sticker already counts AC",
+      "text": "Since 2008 models, EPA's city and highway estimates include an AC test at 95°F (fueleconomy.gov).",
+      "icon": "info",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "fueleconomy.gov: Fuel Economy in Hot Weather; Detailed Test Information",
+    "ORNL / SAE 2013-01-0551; ORNL 2014 study; DOE Fact #990",
+    "AAA 2026 EV and hybrid temperature study",
+    "NREL: U.S. light-duty vehicle AC fuel use"
+  ]
+}

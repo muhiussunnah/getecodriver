@@ -1,0 +1,183 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/level-1-vs-level-2-charger-energy-efficiency-comparison-infographic.webp",
+  "slug": "level-1-vs-level-2-charger-energy-efficiency-comparison",
+  "kicker": "Charging efficiency",
+  "title": "How much energy do Level 1 and Level 2 waste?",
+  "subtitle": "Wall-to-battery efficiency from field and lab tests, why slow charging loses more, and what it costs.",
+  "hero": {
+    "value": "89.4%",
+    "label": "wall-to-battery efficiency on Level 2, versus 83.8% on Level 1",
+    "note": "Vermont field study of 115 home charges, Nissan Leaf and Chevrolet Volt (Sears et al., 2014)"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Measured efficiency, Vermont study",
+      "icon": "percent",
+      "unit": "%",
+      "max": 100,
+      "items": [
+        {
+          "label": "Level 2, all charges",
+          "value": 89.4,
+          "text": "89.4%",
+          "tone": "green"
+        },
+        {
+          "label": "Level 1, all charges",
+          "value": 83.8,
+          "text": "83.8%",
+          "tone": "amber"
+        },
+        {
+          "label": "Level 2, charges under 4 kWh",
+          "value": 87.2,
+          "text": "87.2%",
+          "tone": "green"
+        },
+        {
+          "label": "Level 1, charges under 4 kWh",
+          "value": 74.2,
+          "text": "74.2%",
+          "tone": "red"
+        }
+      ],
+      "note": "Share of the electricity drawn from the wall that reached the battery."
+    },
+    {
+      "type": "table",
+      "title": "ADAC 2026: share of wall energy lost",
+      "icon": "car",
+      "columns": [
+        "Car",
+        "2.3 kW socket",
+        "4.2 kW",
+        "11 kW wall box"
+      ],
+      "rows": [
+        [
+          "Mercedes CLA",
+          "24.2%",
+          "12.8%",
+          "6.9%"
+        ],
+        [
+          "Volkswagen ID.7",
+          "15.3%",
+          "10.6%",
+          "6.9%"
+        ],
+        [
+          "Volvo EX30",
+          "14.2%",
+          "9.1%",
+          "7.0%"
+        ],
+        [
+          "Renault 5",
+          "13.7%",
+          "8.0%",
+          "5.1%"
+        ],
+        [
+          "Tesla Model Y",
+          "12.7%",
+          "9.4%",
+          "6.1%"
+        ]
+      ],
+      "note": "German 230 V household socket. A US Level 1 cord charges at 1.3 to 1.7 kW, slower still."
+    },
+    {
+      "type": "stats",
+      "title": "Why slow charging wastes more",
+      "icon": "spark",
+      "items": [
+        {
+          "value": "100-300 W",
+          "label": "drawn by charging control electronics the whole session (ADAC)",
+          "icon": "clock",
+          "tone": "amber"
+        },
+        {
+          "value": "23.1 h",
+          "label": "to draw 30 kWh at 1.3 kW, versus 3.9 h at 7.6 kW",
+          "icon": "moon",
+          "tone": "blue"
+        },
+        {
+          "value": "60%",
+          "label": "120 V efficiency in very cold weather (Car and Driver)",
+          "icon": "thermo",
+          "tone": "red"
+        }
+      ],
+      "note": "Charge times: 30 kWh divided by power, Tesla adapter ratings (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "Extra cost of slow charging per year",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "$38.79",
+          "label": "Level 1 vs Level 2 in the Vermont study",
+          "icon": "dollar",
+          "tone": "green"
+        },
+        {
+          "value": "$63.51",
+          "label": "ADAC five-car average: 16.0% vs 6.4% lost",
+          "icon": "dollar",
+          "tone": "amber"
+        },
+        {
+          "value": "$127.23",
+          "label": "Mercedes CLA, ADAC's worst socket result",
+          "icon": "alert",
+          "tone": "red"
+        }
+      ],
+      "note": "3,000 kWh into the battery a year at 17.3¢/kWh, EIA 2025 average (our arithmetic)."
+    },
+    {
+      "type": "steps",
+      "title": "Cut charging losses at home",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Charge on Level 2",
+          "text": "ADAC calls the socket an emergency option.",
+          "icon": "spark"
+        },
+        {
+          "title": "Use the full rated current",
+          "text": "11 kW lost 5.1-7.0%, 4.2 kW lost 8.0-12.8%.",
+          "icon": "percent"
+        },
+        {
+          "title": "Hire a licensed electrician",
+          "text": "New 240 V circuits follow the NEC and local permits.",
+          "icon": "law"
+        },
+        {
+          "title": "No extension cords",
+          "text": "Plug straight into a sound, rated outlet.",
+          "icon": "alert"
+        },
+        {
+          "title": "Measure your own loss",
+          "text": "Compare wall kWh with what the car adds.",
+          "icon": "eye"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Sears, Roberts, Glitman (2014): Level 1 and Level 2 charging efficiency, IEEE",
+    "ADAC (2026): Ladeverluste beim Elektroauto",
+    "Car and Driver: EVs Explained, Charging Losses",
+    "Tesla Gen 2 Mobile Connector manual; EIA 2025 electricity prices"
+  ]
+}
