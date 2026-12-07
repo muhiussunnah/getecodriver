@@ -1,0 +1,147 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/is-it-worth-replacing-cells-in-a-hybrid-battery-infographic.webp",
+  "slug": "is-it-worth-replacing-cells-in-a-hybrid-battery",
+  "kicker": "Hybrid battery repair options",
+  "title": "Replace a few modules, or the whole pack?",
+  "subtitle": "Warranties, seller lifespan estimates and why mixed-age packs fail sooner.",
+  "hero": {
+    "value": "1 year",
+    "label": "warranty on a reconditioned pack, vs 3 years for new cells",
+    "note": "The Hybrid Geek terms: 12,000 vs 36,000 miles"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Four ways to fix a weak pack",
+      "icon": "layers",
+      "columns": [
+        "Option",
+        "What goes in",
+        "Warranty"
+      ],
+      "rows": [
+        [
+          "Module swap",
+          "Matched modules for weak ones",
+          "Ask the shop"
+        ],
+        [
+          "Reconditioned pack",
+          "Restored original cells",
+          "1 yr / 12,000 mi"
+        ],
+        [
+          "New-cell pack",
+          "100% new modules",
+          "3 yr / 36,000 mi"
+        ],
+        [
+          "Genuine OEM pack",
+          "Factory-original pack",
+          "6 yr / 72,000 mi"
+        ]
+      ],
+      "note": "Pack warranties from The Hybrid Geek's published terms."
+    },
+    {
+      "type": "bars",
+      "title": "How long the seller expects each to last",
+      "icon": "clock",
+      "unit": " yr",
+      "max": 17,
+      "items": [
+        {
+          "label": "Reconditioned pack",
+          "value": 3,
+          "text": "1-3 yrs",
+          "tone": "red"
+        },
+        {
+          "label": "New-cell pack",
+          "value": 5,
+          "text": "3-5 yrs",
+          "tone": "amber"
+        },
+        {
+          "label": "Sodium-ion pack",
+          "value": 10,
+          "text": "8-10 yrs",
+          "tone": "blue"
+        },
+        {
+          "label": "Genuine OEM pack",
+          "value": 14,
+          "text": "10-14 yrs",
+          "tone": "green"
+        }
+      ],
+      "note": "Bars show the top of each range. Seller estimates, not independent data."
+    },
+    {
+      "type": "stats",
+      "title": "Why mixed packs fail sooner",
+      "icon": "alert",
+      "items": [
+        {
+          "value": "Half",
+          "label": "the EV range with one weak blade (Waikato field test)",
+          "icon": "car",
+          "tone": "red"
+        },
+        {
+          "value": "30%",
+          "label": "of 120 used modules failed, one PriusChat owner said",
+          "icon": "percent",
+          "tone": "amber"
+        },
+        {
+          "value": "3 checks",
+          "label": "capacity, internal resistance and voltage must all match",
+          "icon": "check",
+          "tone": "green"
+        }
+      ],
+      "note": "Sources: University of Waikato; PriusChat; Torque News."
+    },
+    {
+      "type": "steps",
+      "title": "Pick the right fix",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Check the factory warranty first",
+          "text": "Toyota 2020+ hybrids: 10 years or 150,000 miles.",
+          "icon": "shield"
+        },
+        {
+          "title": "Get a professional pack test",
+          "text": "An app reading is a screen, not a verdict.",
+          "icon": "eye"
+        },
+        {
+          "title": "One weak block, short horizon",
+          "text": "A matched module swap by a hybrid shop.",
+          "icon": "tool"
+        },
+        {
+          "title": "Several weak blocks, or keeping the car",
+          "text": "A rebuilt, new-cell or OEM pack.",
+          "icon": "layers"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "High voltage: a shop job only",
+      "text": "A 2010 Prius pack runs at 201.6 volts DC and can stay live up to 10 minutes after shutoff, per Toyota. LKQ says hybrid batteries should be removed and replaced by a licensed repair shop only.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "The Hybrid Geek battery options and warranty pages",
+    "Toyota press release (2019); Toyota 2010 Prius ERG",
+    "University of Waikato; Torque News; PriusChat; LKQ"
+  ]
+}

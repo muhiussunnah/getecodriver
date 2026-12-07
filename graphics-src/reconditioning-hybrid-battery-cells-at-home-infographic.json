@@ -1,0 +1,156 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/reconditioning-hybrid-battery-cells-at-home-infographic.webp",
+  "slug": "reconditioning-hybrid-battery-cells-at-home",
+  "kicker": "Hybrid battery reconditioning",
+  "title": "Reconditioning a hybrid battery at home",
+  "subtitle": "What grid charging and cycling can do, how thin the evidence is, and why the pack is a shop job.",
+  "hero": {
+    "value": "201.6 V",
+    "label": "Prius hybrid pack voltage, per Toyota",
+    "note": "The system can stay live up to 10 minutes after shutoff"
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Two kinds of reconditioning",
+      "icon": "layers",
+      "left": {
+        "title": "Grid charge and cycle",
+        "icon": "spark",
+        "tone": "blue",
+        "value": "Rebalance",
+        "caption": "slow charge and deep discharge of the whole pack",
+        "points": [
+          "Can recover some capacity",
+          "Vendor schedule: twice a year"
+        ]
+      },
+      "right": {
+        "title": "Module rebuild",
+        "icon": "tool",
+        "tone": "green",
+        "value": "Replace",
+        "caption": "test every module, swap the weak ones",
+        "points": [
+          "Matched modules",
+          "Done by a hybrid shop"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "What the claims say",
+      "icon": "percent",
+      "items": [
+        {
+          "value": "88-95%",
+          "label": "of new capacity after cycling (trade claim)",
+          "icon": "percent",
+          "tone": "green"
+        },
+        {
+          "value": "2-4 cycles",
+          "label": "to recover a module, per one trade article",
+          "icon": "clock",
+          "tone": "blue"
+        },
+        {
+          "value": "Unknown",
+          "label": "how long the gains last; no independent study",
+          "icon": "alert",
+          "tone": "amber"
+        }
+      ],
+      "note": "Claims from a VehicleServicePros trade article. We found no independent controlled study."
+    },
+    {
+      "type": "bars",
+      "title": "One weak blade, half the EV range",
+      "icon": "car",
+      "unit": " km",
+      "max": 3.5,
+      "items": [
+        {
+          "label": "All blades healthy",
+          "value": 2.6,
+          "text": "2.6 km",
+          "tone": "green"
+        },
+        {
+          "label": "One blade at half capacity",
+          "value": 1.3,
+          "text": "1.3 km",
+          "tone": "red"
+        }
+      ],
+      "note": "University of Waikato field test on a first-generation Prius. No fault code was set."
+    },
+    {
+      "type": "steps",
+      "title": "How a pro rebuild works",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Load-test each module",
+          "text": "One at a time, off the car.",
+          "icon": "eye"
+        },
+        {
+          "title": "Grade by capacity",
+          "text": "Keep only well-matched modules.",
+          "icon": "layers"
+        },
+        {
+          "title": "Cycle the assembled pack",
+          "text": "Charge, discharge, recharge.",
+          "icon": "clock"
+        },
+        {
+          "title": "Fit new bus bars and rebalance",
+          "text": "Per LKQ's remanufacturing process.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Why it is not a driveway job",
+      "icon": "alert",
+      "columns": [
+        "Risk",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Pack voltage",
+          "201.6 V DC in a 2010 Prius"
+        ],
+        [
+          "Stored energy",
+          "Live up to 10 minutes after shutoff"
+        ],
+        [
+          "Gloves needed",
+          "Rubber insulating gloves, retested every 6 months"
+        ],
+        [
+          "Deep discharge",
+          "Can reverse-charge weak cells"
+        ]
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Market note",
+      "text": "Hybrid Automotive, maker of the Prolong reconditioning kit, said it would end operations on June 30, 2026.",
+      "icon": "info",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "Toyota 2010 Prius Emergency Response Guide; OSHA 1910.137",
+    "Leijen and Kularatna, University of Waikato; LKQ",
+    "VehicleServicePros; Torque News; Hybrid Automotive; PriusChat"
+  ]
+}

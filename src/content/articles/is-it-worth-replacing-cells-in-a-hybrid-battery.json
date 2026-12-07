@@ -1,65 +1,133 @@
 {
   "slug": "is-it-worth-replacing-cells-in-a-hybrid-battery",
-  "title": "Is It Worth Replacing Cells in A Hybrid Battery: Technical Guide & Diagnostic Benchmarks",
+  "title": "Is It Worth Replacing Cells in a Hybrid Battery? Only for a Short Fix",
   "categorySlug": "hybrid-powertrains",
   "categoryName": "Hybrid Powertrains",
-  "description": "Comprehensive guide to is it worth replacing cells in a hybrid battery. Learn diagnostic protocols, exact engineering specifications, and real-world efficienc",
+  "type": "info",
+  "description": "Replacing a few hybrid battery modules is a short-term fix: mixed-age packs fail sooner. One shop warrants reconditioned packs 1 year, new-cell packs 3.",
   "datePublished": "2026-12-20T15:19:13+00:00",
   "dateModified": "2026-12-20T15:19:13+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
-  "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/veepeak-scanner.webp",
-  "directAnswer": "Replacing individual failed hybrid cells offers a cost-effective temporary fix costing under $200, but cell capacity mismatch causes subsequent adjacent module failures within 6 to 12 months. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "readTime": "9 min read",
+  "products": [
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 9.5,
+      "bestFor": "Screening block voltages with the Dr. Prius app"
+    },
+    {
+      "key": "autel-maxicom-mk808s",
+      "score": 9.2,
+      "bestFor": "Checking a shop's hybrid fault-code diagnosis"
+    },
+    {
+      "key": "scangauge-ii",
+      "score": 8.9
+    }
+  ],
+  "intro": "<p>Replacing only the weak cells in a hybrid battery can clear a battery fault for less money up front, but it is a short-term fix. In a Toyota Prius the replaceable part is a 7.2-volt module, and a pack is only as strong as its weakest module. Before any shop opens the pack, read the block voltages with a {{link:veepeak-obdcheck-ble-plus|Bluetooth OBD2 adapter}} and an app such as Dr. Prius, so you know how many blocks are weak.</p><p>This guide compares a module swap, a reconditioned pack, a new-cell pack and a genuine OEM pack on warranty, cost and expected life. It explains why mixing old and new modules fails sooner and gives a decision table. It does not explain how to open a pack: a hybrid battery is a high-voltage part and belongs with a hybrid technician.</p>",
+  "directAnswer": "Replacing individual hybrid battery modules is worth it only as a short-term fix on an older car, done by a shop that matches new modules to old ones. Torque News warns a mismatched pack will only survive for a while. The Hybrid Geek warrants a reconditioned pack for 1 year or 12,000 miles and a new-cell pack for 3 years or 36,000 miles. Check Toyota coverage first: 10 years or 150,000 miles on 2020 and newer hybrids.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Individual Cell Replacement] -> [Capacity Mismatch] -> [3-12 mo lifespan].",
-    "Primary Indicator: Replacing individual failed hybrid cells offers a cost-effective temporary fix costing under $200, but cell capacity mis...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Short-term only:</b> a module swap fixes one weak block, but Torque News says a mismatched pack will only survive for a while.",
+    "<b>Warranty gap:</b> The Hybrid Geek gives 1 year or 12,000 miles on a reconditioned pack and 3 years or 36,000 miles on a new-cell pack.",
+    "<b>Typical cost:</b> The Hybrid Geek says most pack replacements cost $1,500 to $3,500 installed.",
+    "<b>Weakest link:</b> one blade at half capacity halved a first-generation Prius's EV range, from 2.6 km to 1.3 km, in a University of Waikato test.",
+    "<b>Check first:</b> Toyota covers the hybrid battery on 2020 and newer hybrids for 10 years or 150,000 miles."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Is It Worth Replacing Cells in A Hybrid Battery",
-      "content": "<p>Replacing individual failed hybrid cells offers a cost-effective temporary fix costing under $200, but cell capacity mismatch causes subsequent adjacent module failures within 6 to 12 months.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>is it worth replacing cells in a hybrid battery</strong>, the core mechanical interaction centers on <code>[Individual Cell Replacement] -> [Capacity Mismatch] -> [3-12 mo lifespan]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "Is it worth replacing individual cells in a hybrid battery?",
+      "content": "<p>Usually not. It is worth it only when the car is old, a single block is weak and you need the car for a limited time. Shops replace whole modules, not single cells, and a pack of new and old modules is only as strong as its weakest module.</p><p>Hybrid packs are built from modules wired in series. Toyota's emergency response guide lists the 2010 Prius pack at 201.6 volts, made of 28 modules of 7.2 volts each. Researchers at the University of Waikato describe the first-generation Prius pack as 38 blades of 6 NiMH cells. A single cell cannot be swapped on its own, so replacing cells in practice means replacing modules.</p><div class=\"scroll\"><table><thead><tr><th>Option</th><th>What goes in</th><th>Warranty (The Hybrid Geek)</th><th>Seller's expected life</th></tr></thead><tbody><tr><td>Module swap</td><td>Matched modules replace the weak ones; the rest stay</td><td>Not listed; ask the shop</td><td>Not published</td></tr><tr><td>Reconditioned pack</td><td>Restored original cells, tested and balanced</td><td>1 year / 12,000 miles</td><td>1 to 3 years</td></tr><tr><td>New-cell (NexGen) pack</td><td>100% new modules</td><td>3 years / 36,000 miles</td><td>3 to 5 years</td></tr><tr><td>Sodium-ion pack</td><td>Newer chemistry, sold for performance and extreme climates</td><td>5 years / 60,000 miles</td><td>8 to 10 years</td></tr><tr><td>Genuine OEM pack</td><td>Factory-original pack</td><td>6 years / 72,000 miles</td><td>10 to 14 years</td></tr></tbody></table></div><p>The warranties are one shop's published terms, not an industry standard. The life figures are the seller's own estimates, not independent data. They still show a clear pattern: the more new cells in the pack, the longer the warranty.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Is It Worth Replacing Cells in A Hybrid Battery",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>is it worth replacing cells in a hybrid battery</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "How long does each hybrid battery repair option last?",
+      "content": "<p>A full pack with new cells lasts longest, and a module swap has the least published backing. The Hybrid Geek's warranties rise from 1 year on a reconditioned pack to 6 years on a genuine OEM pack.</p><figure class=\"diagram\"><img src=\"/assets/images/is-it-worth-replacing-cells-in-a-hybrid-battery-warranty.webp\" alt=\"Diagram: hybrid battery repair warranties at one shop. A reconditioned pack carries 1 year or 12,000 miles, a new-cell pack 3 years or 36,000 miles, a sodium-ion pack 5 years or 60,000 miles and a genuine OEM pack 6 years or 72,000 miles. Toyota factory coverage on 2020 and newer hybrids is 10 years or 150,000 miles. Mixed-age packs will only survive for a while, per Torque News.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Warranty by repair option at The Hybrid Geek, with Toyota's factory coverage for comparison.</figcaption></figure><p>A module swap has no standard warranty figure in any of the sources for this guide. Torque News writer Peter Neilson estimates that a careful repair with matched modules can extend pack life by 2 to 3 years or more. He also warns that a pack built from mismatched modules will only survive for a while before the work has to be repeated.</p><p>Toyota's own coverage is longer than any aftermarket option. Toyota extended its hybrid battery warranty to 10 years from first use or 150,000 miles for 2020 model-year hybrids, up from 8 years or 100,000 miles. The coverage passes to later owners. A car inside that window belongs at a Toyota dealer, not a rebuilder.</p><p>The Hybrid Geek includes cooling fan cleaning with every pack it sells. If your battery fan has never been cleaned, read <a href=\"/toyota-hybrid-battery-fan-cleaning-symptoms/\">Toyota hybrid battery fan cleaning symptoms</a> before or after any repair.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>is it worth replacing cells in a hybrid battery</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "Why can mixing old and new modules make a pack fail sooner?",
+      "content": "<p>A series pack is limited by its weakest module, so new modules cannot lift worn ones. Torque News puts it plainly: older, worn modules cannot compete with younger ones, and a mismatched pack will only survive for a while.</p><p>The University of Waikato team measured what one weak module costs. On a first-generation Prius, the car drove 2.6 km in EV mode with all blades healthy and 1.3 km with one blade at half capacity. The researchers report that fuel efficiency was halved, yet the car set no fault code. A falling MPG reading can be the only early sign.</p>{{product:scangauge-ii}}<p>Matching is what makes a module repair last. Torque News says replacement modules should closely match the remaining modules in capacity, internal resistance and voltage. Voltage alone is not enough. One PriusChat member reported that 36 of 120 salvaged modules failed, a 30% failure rate, and warned buyers not to trust voltage readings on modules bought on eBay.</p><p>Professional rebuilders publish what a proper matching process includes:</p><ul><li>Every module tested for capacity and internal resistance (The Hybrid Geek).</li><li>Modules load-tested and capacity-graded, keeping only the best (LKQ).</li><li>The assembled pack cycled through charge and discharge, then rebalanced (LKQ).</li><li>New nickel-plated bus bars between modules (LKQ).</li></ul>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>is it worth replacing cells in a hybrid battery</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "How much does each hybrid battery option cost?",
+      "content": "<p>A replacement pack from an independent hybrid shop usually costs $1,500 to $3,500 installed, according to The Hybrid Geek. A module swap can cost less up front, but none of the shops in this guide publishes a standard price for one.</p><p>The table shows one shop's listed sale prices for a 2010-2015 Prius in December 2026, with the cost per year of warranty.</p><div class=\"scroll\"><table><thead><tr><th>Pack (2010-2015 Prius)</th><th>Listed sale price</th><th>Warranty</th><th>Price per warranty year (our arithmetic)</th></tr></thead><tbody><tr><td>Reconditioned</td><td>$1,599</td><td>1 year / 12,000 miles</td><td>$1,599</td></tr><tr><td>New-cell (NexGen)</td><td>$1,949</td><td>3 years / 36,000 miles</td><td>$650</td></tr><tr><td>Sodium-ion</td><td>$2,795</td><td>5 years / 60,000 miles</td><td>$559</td></tr></tbody></table></div><p>The shop says all its options include mobile installation, cooling fan cleaning, recycling of the old battery and system testing. Prices are sale prices for one model range and change often, so get a quote for your car.</p><p>Moving from reconditioned to new cells costs $350 more on this listing and adds 2 years and 24,000 miles of warranty (our arithmetic: $1,949 minus $1,599). A dealer pack costs more. One Prius owner's review on the shop's page says Toyota quoted $5,700, against $3,500 from the shop; that is one customer's account, not a price list.</p><p>The Waikato researchers describe a full pack replacement as costing several thousands of dollars, which is why module repair exists at all. A module swap still means taking the pack out of the car, so labor does not disappear.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "When does a single-module replacement make sense?",
+      "content": "<p>A module swap makes sense when one block is weak, the car is out of warranty and you need it to run for a limited time. In most other cases a full pack is the better buy, because it comes with a longer warranty.</p><div class=\"scroll\"><table><thead><tr><th>Your situation</th><th>Best option</th><th>Why</th></tr></thead><tbody><tr><td>Battery still under factory warranty</td><td>Dealer warranty claim</td><td>Toyota covers 2020 and newer hybrids for 10 years or 150,000 miles; earlier models had 8 years or 100,000 miles</td></tr><tr><td>One weak block, older car, short horizon</td><td>Matched module swap by a hybrid shop</td><td>Lowest outlay; Torque News expects 2 to 3 years or more from a careful repair</td></tr><tr><td>Several weak blocks, or a battery code that came back</td><td>Reconditioned or new-cell pack</td><td>Each weak module would need replacing and matching</td></tr><tr><td>Keeping the car for years</td><td>New-cell, sodium-ion or OEM pack</td><td>Warranties of 3 to 6 years at The Hybrid Geek</td></tr><tr><td>Not sure how many blocks are weak</td><td>Professional pack test first</td><td>An app reading is a screen, not a full load test</td></tr></tbody></table></div><p>Screen the pack before paying anyone. The Dr. Prius app reads block voltages through a Bluetooth OBD2 adapter and runs a life test; the <a href=\"/dr-prius-app-battery-health-test-accuracy/\">Dr. Prius accuracy guide</a> explains what it can and cannot tell you.</p>{{product:veepeak-obdcheck-ble-plus}}<p>If the car already shows a battery code, read about <a href=\"/p0a80-replace-hybrid-battery-pack-reset-procedure/\">the P0A80 code and reset procedure</a> before you choose a repair.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>is it worth replacing cells in a hybrid battery</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "Why should a hybrid shop, not you, replace the modules?",
+      "content": "<p>Because the hybrid pack is a high-voltage part that can kill. Replacing modules means opening the pack, and that is work for a trained hybrid technician with insulated tools and rated gloves.</p><p>Toyota lists the 2010 Prius pack at 201.6 volts DC. Toyota also warns that the high-voltage system may stay powered for up to 10 minutes after the car is shut off. LKQ, which remanufactures hybrid batteries, says they should be removed and replaced by a licensed repair shop only.</p><p>Weak modules carry their own risk. Torque News warns that high internal resistance in a nickel module can lead to complete failure and even an explosion. A shop with load-testing equipment finds those modules before they go back into the car.</p><p>This guide gives no steps for opening a pack or replacing modules. If you were planning to grid-charge or cycle the pack yourself, read <a href=\"/reconditioning-hybrid-battery-cells-at-home/\">reconditioning hybrid battery cells at home</a> first. Honda owners weighing a cheaper workaround can read <a href=\"/honda-civic-hybrid-ima-battery-bypass-switch/\">what an IMA bypass switch costs you</a>.</p>"
+    },
+    {
+      "heading": "What should you ask a shop before paying for a hybrid battery repair?",
+      "content": "<p>Ask what is wrong, how the shop matches modules and what the warranty covers in years and miles. Get the answers in writing before work starts.</p><ol><li><b>Which codes are stored, and how many blocks read weak?</b> A scan tool that reads hybrid codes lets you check the diagnosis.</li><li><b>How are replacement modules tested?</b> Look for capacity, internal resistance and voltage, not voltage alone.</li><li><b>Are the replacements new or used?</b> Ask where used modules come from.</li><li><b>Are the bus bars replaced?</b> LKQ fits new nickel-plated bus bars in its remanufactured packs.</li><li><b>Is the cooling fan cleaned?</b> The Hybrid Geek includes fan cleaning with every pack.</li><li><b>What does the warranty cover?</b> Get years, miles and whether it covers the whole pack. The Hybrid Geek requires a diagnostic scan before a warranty claim.</li><li><b>Is the old battery recycled?</b> The Hybrid Geek and LKQ both recycle the old battery after installation.</li></ol>{{product:autel-maxicom-mk808s}}<p>If you are not yet sure the pack is the problem, start with <a href=\"/signs-hybrid-battery-is-dying/\">signs a hybrid battery is dying</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/is-it-worth-replacing-cells-in-a-hybrid-battery-infographic.webp",
+    "width": 1200,
+    "height": 3506,
+    "alt": "Infographic: is it worth replacing cells in a hybrid battery. The Hybrid Geek warrants a reconditioned pack for 1 year or 12,000 miles, a new-cell pack for 3 years or 36,000 miles and a genuine OEM pack for 6 years or 72,000 miles. One weak blade halved EV range in a Waikato test, and 30% of 120 salvaged modules failed for one owner. Toyota 2020 and newer hybrids: 10 years or 150,000 miles. High voltage makes it a shop job.",
+    "caption": "Module swap or full pack: warranties, expected life and risks in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding is it worth replacing cells in a hybrid battery?",
-      "answer": "The most critical factor is replacing individual failed hybrid cells offers a cost-effective temporary fix costing under $200, but cell capacity mismatch causes subsequent adjacent module failures within 6 to 12 months. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Can you replace just one cell in a Prius battery?",
+      "answer": "Not on its own. The replaceable unit is a module of several cells; Toyota lists the 2010 Prius pack as 28 modules of 7.2 volts. A hybrid shop can replace a weak module with a matched one, but it is a short-term fix because the other modules are just as old."
     },
     {
-      "question": "Can ignoring issues with is it worth replacing cells in a hybrid battery cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "How long will a hybrid battery last after replacing one module?",
+      "answer": "No study gives a firm number. Torque News estimates a careful repair with matched modules can add 2 to 3 years or more, but warns that a mismatched pack will only survive for a while. For comparison, The Hybrid Geek warrants a reconditioned pack for 1 year or 12,000 miles."
     },
     {
-      "question": "How often should is it worth replacing cells in a hybrid battery be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Is a reconditioned hybrid battery worth it?",
+      "answer": "It is the cheapest full pack with the shortest cover. The Hybrid Geek warrants reconditioned packs for 1 year or 12,000 miles and new-cell packs for 3 years or 36,000 miles. On its December 2026 listing for a 2010-2015 Prius, the new-cell pack cost $350 more."
     },
     {
-      "question": "Does addressing is it worth replacing cells in a hybrid battery directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Are used hybrid battery modules from eBay safe to use?",
+      "answer": "They are a gamble, and only a professional should install them. One PriusChat member reported that 36 of 120 salvaged modules, or 30%, failed, and warned that voltage readings alone do not prove a module is good. A shop should load-test and match every module."
+    },
+    {
+      "question": "Does Toyota still cover my hybrid battery?",
+      "answer": "Check before paying for any repair. Toyota covers the hybrid battery on 2020 and newer models for 10 years from first use or 150,000 miles, and the coverage transfers to later owners. Earlier Toyota hybrids had 8 years or 100,000 miles."
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Hybrid Geek: Hybrid battery replacement options, prices and expected life",
+      "url": "https://thehybridgeek.com/hybrid-battery-replacement/"
+    },
+    {
+      "name": "The Hybrid Geek: Hybrid battery warranty terms",
+      "url": "https://thehybridgeek.com/hybrid-battery-warranty/"
+    },
+    {
+      "name": "The Hybrid Geek: Battery types and rebuild process (module testing)",
+      "url": "https://thehybridgeek.com/"
+    },
+    {
+      "name": "Toyota: Battery warranty extended to 10 years/150,000 miles for model-year 2020 hybrids (2019)",
+      "url": "https://pressroom.toyota.com/toyota-extends-battery-warranty-for-model-year-2020-hybrid-plug-in-and-fuel-cell-electric-vehicles/"
+    },
+    {
+      "name": "Leijen and Kularatna (AECS Ltd. and University of Waikato): Developing a monitoring system for Toyota Prius battery-packs",
+      "url": "https://researchcommons.waikato.ac.nz/server/api/core/bitstreams/e41ff450-9ba2-4716-b251-57e30fbd50ec/content"
+    },
+    {
+      "name": "Torque News: Repair your Toyota NiMH hybrid battery (module matching and safety, 2023)",
+      "url": "https://torquenews.com/8113/repair-your-toyota-nimh-hybrid-battery-better-chris-fix"
+    },
+    {
+      "name": "PriusChat: Gen II Prius individual battery module replacement thread",
+      "url": "https://www.priuschat.com/goto/post?id=2209376"
+    },
+    {
+      "name": "LKQ: Remanufactured hybrid batteries (process and shop-only warning)",
+      "url": "https://lkqcorp.com/lkq-remanufacturing-batteries/"
+    },
+    {
+      "name": "Toyota: 2010 Prius Emergency Response Guide (201.6 V pack, 10-minute warning)",
+      "url": "https://www.colletonfire.com/10PriusERG_092109.pdf"
     }
   ]
 }

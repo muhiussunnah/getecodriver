@@ -1,0 +1,67 @@
+{
+  "file": "../assets/images/dr-prius-app-battery-health-test-accuracy-life-test.webp",
+  "slug": "dr-prius-app-battery-health-test-accuracy",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Dr. Prius life test",
+  "title": "Developer claims ±5%; re-tests differed by nearly 7 points",
+  "subtitle": "How the paid Life Expectancy test works, from the developer's own forum notes.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "80% to 40%",
+              "label": "state of charge the test discharges through",
+              "tone": "teal"
+            },
+            {
+              "value": "±5%",
+              "label": "developer's stated error on the result",
+              "tone": "ok"
+            },
+            {
+              "value": "1-2%",
+              "label": "result shift per 10°F of pack temperature",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "title": "Same car, two runs weeks apart (owner report)",
+          "type": "bars",
+          "unit": "%",
+          "max": 100,
+          "items": [
+            {
+              "label": "First run",
+              "value": 46,
+              "text": "46%",
+              "tone": "bad"
+            },
+            {
+              "label": "Second run",
+              "value": 52.95,
+              "text": "52.95%",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Screening only:",
+      "text": "confirm a bad result with a professional module capacity or load test before you pay for a pack.",
+      "tone": "gray"
+    }
+  ],
+  "source": "Dr. Prius developer and owner posts on PriusChat (2018-2020)"
+}

@@ -739,6 +739,31 @@
         "At best restores lost economy; no gain on a clean engine",
         "Gasoline only, not for diesel engines"
       ]
+    },
+    "vgate-icar-pro-2s": {
+      "name": "Vgate iCar Pro 2S Bluetooth 5.2 OBD2 Adapter",
+      "short": "Vgate iCar Pro 2S",
+      "image": "/assets/images/products/vgate-icar-pro-2s.svg",
+      "illustration": true,
+      "query": "Vgate iCar Pro 2S Bluetooth 5.2 OBD2 adapter",
+      "bestFor": "iPhone or Android owners who want a fast BLE adapter",
+      "score": 9.2,
+      "specs": [
+        "Bluetooth 5.2 OBD2 adapter",
+        "Works with iOS, Android and Windows",
+        "Auto sleep and wake-up",
+        "Free firmware updates"
+      ],
+      "blurb": "A small Bluetooth 5.2 adapter that plugs into the OBD2 port and feeds live data to phone apps. PriusApp.com lists it as a user-suggested adapter for Dr. Prius.",
+      "pros": [
+        "No pairing step on iPhone, per Vgate",
+        "Sleeps at low current when the car is off",
+        "Over-voltage and over-current protection"
+      ],
+      "cons": [
+        "Listed as user-suggested, not developer-tested, for Dr. Prius",
+        "Hybrid data still depends on the app and the car"
+      ]
     }
   },
   "categoryDefaults": {

@@ -1,0 +1,57 @@
+{
+  "file": "../assets/images/is-it-worth-replacing-cells-in-a-hybrid-battery-warranty.webp",
+  "slug": "is-it-worth-replacing-cells-in-a-hybrid-battery",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Hybrid battery repair options",
+  "title": "Warranties run from 1 year reconditioned to 6 years OEM",
+  "subtitle": "Warranty by repair option at one hybrid battery shop, with Toyota's factory pack coverage for comparison.",
+  "blocks": [
+    {
+      "title": "Warranty length (years)",
+      "type": "bars",
+      "unit": " yr",
+      "max": 13.5,
+      "items": [
+        {
+          "label": "Reconditioned pack",
+          "value": 1,
+          "text": "1 yr / 12,000 mi",
+          "tone": "bad"
+        },
+        {
+          "label": "New-cell pack",
+          "value": 3,
+          "text": "3 yr / 36,000 mi",
+          "tone": "warn"
+        },
+        {
+          "label": "Sodium-ion pack",
+          "value": 5,
+          "text": "5 yr / 60,000 mi",
+          "tone": "teal"
+        },
+        {
+          "label": "Genuine OEM pack",
+          "value": 6,
+          "text": "6 yr / 72,000 mi",
+          "tone": "ok"
+        },
+        {
+          "label": "Toyota factory, 2020+ cars",
+          "value": 10,
+          "text": "10 yr / 150,000 mi",
+          "tone": "gray"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Mixed-age packs:",
+      "text": "worn modules cannot keep up with new ones, so a mismatched pack will only survive for a while (Torque News).",
+      "tone": "warn"
+    }
+  ],
+  "source": "The Hybrid Geek warranty terms; Toyota (2019); Torque News (2023)"
+}

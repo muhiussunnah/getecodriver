@@ -1,0 +1,62 @@
+{
+  "file": "../assets/images/reconditioning-hybrid-battery-cells-at-home-weak-blade.webp",
+  "slug": "reconditioning-hybrid-battery-cells-at-home",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "One weak module",
+  "title": "One half-capacity blade cut a Prius's EV range in half",
+  "subtitle": "University of Waikato field test on a first-generation Prius pack of 38 blades.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Distance in EV mode",
+          "type": "bars",
+          "unit": " km",
+          "max": 3.5,
+          "items": [
+            {
+              "label": "All blades healthy",
+              "value": 2.6,
+              "text": "2.6 km",
+              "tone": "ok"
+            },
+            {
+              "label": "One blade at half capacity",
+              "value": 1.3,
+              "text": "1.3 km",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "No code",
+              "label": "set by the car, though fuel efficiency halved",
+              "tone": "warn"
+            },
+            {
+              "value": "0.3 V",
+              "label": "block difference Toyota repair advice accepts",
+              "tone": "teal"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Why balance matters:",
+      "text": "the pack is only as good as its weakest blade, so modules must be matched and balanced.",
+      "tone": "gray"
+    }
+  ],
+  "source": "Leijen and Kularatna, University of Waikato / AECS Ltd."
+}

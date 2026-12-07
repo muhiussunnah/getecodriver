@@ -1,0 +1,167 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/dr-prius-app-battery-health-test-accuracy-infographic.webp",
+  "slug": "dr-prius-app-battery-health-test-accuracy",
+  "kicker": "Hybrid battery check",
+  "title": "How accurate is the Dr. Prius app?",
+  "subtitle": "What it reads over OBD2, which adapters work, and why a bad result needs a second opinion.",
+  "hero": {
+    "value": "±5%",
+    "label": "life test error claimed by the app's developer",
+    "note": "One owner's re-tests read 46% and 52.95%"
+  },
+  "sections": [
+    {
+      "type": "stats",
+      "title": "What the app reads",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "14 blocks",
+          "label": "voltage and resistance on a 2004-2015 Prius",
+          "icon": "layers",
+          "tone": "blue"
+        },
+        {
+          "value": "30 mΩ",
+          "label": "where the resistance bars turn yellow",
+          "icon": "alert",
+          "tone": "amber"
+        },
+        {
+          "value": "About 40%",
+          "label": "capacity at which P0A80 usually sets (developer)",
+          "icon": "percent",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Adapters, per PriusApp.com",
+      "icon": "spark",
+      "columns": [
+        "Adapter",
+        "Status for Dr. Prius"
+      ],
+      "rows": [
+        [
+          "Veepeak BLE",
+          "Recommended, iPhone and Android"
+        ],
+        [
+          "PanLong",
+          "Recommended for Android"
+        ],
+        [
+          "Vgate iCar Pro 2S",
+          "User-suggested"
+        ],
+        [
+          "BlueDriver",
+          "Does not work"
+        ],
+        [
+          "FIXD",
+          "Not recommended"
+        ],
+        [
+          "Cheap mini clones",
+          "Avoid"
+        ]
+      ],
+      "note": "The developer warns that most cheap ELM327 clones cannot switch between the car's computers."
+    },
+    {
+      "type": "table",
+      "title": "Rough healthy benchmarks",
+      "icon": "check",
+      "columns": [
+        "Reading",
+        "Healthy sign"
+      ],
+      "rows": [
+        [
+          "Block voltage spread",
+          "Under 0.3 V"
+        ],
+        [
+          "Internal resistance",
+          "Under 25 mΩ"
+        ],
+        [
+          "State of health",
+          "Above 60-70%"
+        ]
+      ],
+      "note": "The Hybrid Geek pre-purchase guide. Rules of thumb, not Toyota limits."
+    },
+    {
+      "type": "compare",
+      "title": "Screen or verdict?",
+      "icon": "info",
+      "left": {
+        "title": "Dr. Prius",
+        "icon": "eye",
+        "tone": "blue",
+        "value": "Screen",
+        "caption": "reads the pack through the OBD2 port",
+        "points": [
+          "Pack stays sealed",
+          "Results shift with temperature"
+        ]
+      },
+      "right": {
+        "title": "Rebuilder test",
+        "icon": "tool",
+        "tone": "green",
+        "value": "Verdict",
+        "caption": "each module load-tested and graded",
+        "points": [
+          "Finds the weak module",
+          "Done by a hybrid shop"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "title": "After a bad result",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Re-run it warm",
+          "text": "Mild weather, steady Bluetooth link.",
+          "icon": "thermo"
+        },
+        {
+          "title": "Read the trouble codes",
+          "text": "P0A80 points at the pack.",
+          "icon": "alert"
+        },
+        {
+          "title": "Check the battery fan",
+          "text": "A clogged fan heats the pack.",
+          "icon": "eye"
+        },
+        {
+          "title": "Book a hybrid technician",
+          "text": "Get a module-level test.",
+          "icon": "shield"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "High voltage",
+      "text": "A 2010 Prius pack runs at 201.6 volts DC, per Toyota. Never open it; module tests are a job for a hybrid technician.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "PriusApp.com OBD2 adapter guide; Dr. Prius App Store listing",
+    "Developer and owner posts on PriusChat (2018-2020)",
+    "Torque News; The Hybrid Geek; LKQ",
+    "Toyota 2010 Prius Emergency Response Guide"
+  ]
+}

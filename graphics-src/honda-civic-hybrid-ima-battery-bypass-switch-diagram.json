@@ -1,0 +1,60 @@
+{
+  "file": "../assets/images/honda-civic-hybrid-ima-battery-bypass-switch-what-you-lose.webp",
+  "slug": "honda-civic-hybrid-ima-battery-bypass-switch",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Civic Hybrid IMA bypass",
+  "title": "An IMA bypass switches off assist, auto-stop and regen",
+  "subtitle": "What changes on a 2006-2011 Civic Hybrid when its 158.4-volt IMA battery is cut out.",
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "158.4 V",
+          "label": "IMA battery in a 2006-2011 Civic Hybrid",
+          "tone": "bad"
+        },
+        {
+          "value": "144 V",
+          "label": "IMA battery in a 2003-2005 Civic Hybrid",
+          "tone": "warn"
+        },
+        {
+          "value": "42 mpg",
+          "label": "EPA combined, 2009 Civic Hybrid",
+          "tone": "ok"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "left": {
+        "title": "IMA working",
+        "tone": "ok",
+        "points": [
+          "Electric motor adds power when you accelerate",
+          "Engine stops at rest (auto-stop)",
+          "Braking recharges the IMA battery"
+        ]
+      },
+      "right": {
+        "title": "IMA bypassed",
+        "tone": "bad",
+        "points": [
+          "The 1.3-liter engine works alone",
+          "No auto-stop and no regen charging",
+          "IMA light stays on; inspection at risk"
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "label": "High voltage:",
+      "text": "Honda warns that parts of the IMA battery cannot be shut off. Never wire around it.",
+      "tone": "bad"
+    }
+  ],
+  "source": "AA1Car; fueleconomy.gov; T P Auto Repair; Honda Service Bulletin 12-048"
+}

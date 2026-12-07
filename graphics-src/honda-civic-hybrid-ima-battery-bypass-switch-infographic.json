@@ -1,0 +1,144 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/honda-civic-hybrid-ima-battery-bypass-switch-infographic.webp",
+  "slug": "honda-civic-hybrid-ima-battery-bypass-switch",
+  "kicker": "Honda IMA hybrids",
+  "title": "Should you bypass a Civic Hybrid's IMA battery?",
+  "subtitle": "What a bypass switches off, why it can fail an inspection, and the safer fixes.",
+  "hero": {
+    "value": "158.4 V",
+    "label": "2006-2011 Civic Hybrid IMA battery",
+    "note": "2003-2005 packs run at 144 V (AA1Car)"
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "What a bypass switches off",
+      "icon": "alert",
+      "items": [
+        {
+          "title": "Electric assist",
+          "text": "The 1.3-liter engine works alone.",
+          "icon": "spark"
+        },
+        {
+          "title": "Auto-stop",
+          "text": "The engine keeps idling at lights.",
+          "icon": "clock"
+        },
+        {
+          "title": "Regenerative charging",
+          "text": "Braking no longer recharges the pack.",
+          "icon": "layers"
+        },
+        {
+          "title": "A clean dashboard",
+          "text": "The IMA warning light stays on.",
+          "icon": "eye"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "When Honda cut back assist",
+      "icon": "drop",
+      "unit": " mpg",
+      "max": 50,
+      "items": [
+        {
+          "label": "Before the 2010 update",
+          "value": 45,
+          "text": "45 mpg",
+          "tone": "green"
+        },
+        {
+          "label": "After the 2010 update",
+          "value": 33,
+          "text": "33 mpg",
+          "tone": "red"
+        }
+      ],
+      "note": "One 2006-2008 owner's report, via IEEE Spectrum. No published test measures a fully bypassed car."
+    },
+    {
+      "type": "table",
+      "title": "Smog Check rules in California",
+      "icon": "law",
+      "columns": [
+        "Condition",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Check engine light on, engine running",
+          "Fail"
+        ],
+        [
+          "Incomplete monitors, 2000 and newer",
+          "Only EVAP allowed"
+        ]
+      ],
+      "note": "California Bureau of Automotive Repair. Other states set their own OBD rules."
+    },
+    {
+      "type": "table",
+      "title": "Honda IMA warranty extensions",
+      "icon": "shield",
+      "columns": [
+        "Civic Hybrid",
+        "Extension"
+      ],
+      "rows": [
+        [
+          "2003-08 (some)",
+          "+12 months or 12,000 miles"
+        ],
+        [
+          "2009-11 non-PZEV",
+          "Raised to 10 years or 150,000 miles"
+        ]
+      ],
+      "note": "Honda bulletins 12-077 and 15-006. All have now run out (our arithmetic)."
+    },
+    {
+      "type": "steps",
+      "title": "The safer path",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Read the IMA codes",
+          "text": "At a Honda dealer or hybrid shop.",
+          "icon": "tool"
+        },
+        {
+          "title": "Test the 12-volt battery",
+          "text": "It runs the backup starter.",
+          "icon": "spark"
+        },
+        {
+          "title": "Ask for a VIN check",
+          "text": "Open updates or campaigns.",
+          "icon": "info"
+        },
+        {
+          "title": "Price a rebuilt or new pack",
+          "text": "Installed by a qualified shop.",
+          "icon": "dollar"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "High voltage",
+      "text": "Honda warns that parts of the IMA battery cannot be shut off. Never open, splice or rewire it.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "AA1Car: Honda Civic Hybrid battery failure",
+    "IEEE Spectrum (2010); fueleconomy.gov",
+    "California BAR OBD test reference; T P Auto Repair",
+    "Honda Service Bulletins 12-048, 12-077 and 15-006"
+  ]
+}

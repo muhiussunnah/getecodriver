@@ -1,65 +1,132 @@
 {
   "slug": "dr-prius-app-battery-health-test-accuracy",
-  "title": "Dr Prius App Battery Health Test Accuracy: Technical Guide & Diagnostic Benchmarks",
+  "title": "Dr. Prius App Accuracy: A Good Battery Screen, Not a Final Verdict",
   "categorySlug": "hybrid-powertrains",
   "categoryName": "Hybrid Powertrains",
-  "description": "Comprehensive guide to dr prius app battery health test accuracy. Learn diagnostic protocols, exact engineering specifications, and real-world efficiency opti",
+  "type": "info",
+  "description": "Dr. Prius reads 14 block voltages over OBD2; its developer claims ±5% for the life test, but re-tests vary. When to trust it and when to see a pro.",
   "datePublished": "2026-12-09T17:02:32+00:00",
   "dateModified": "2026-12-09T17:02:32+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
   "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/veepeak-scanner.webp",
-  "directAnswer": "The Dr. Prius application delivers 94% diagnostic accuracy compared to bench testing by analyzing real-time internal resistance and cell block voltage deltas during active discharge cycles. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "products": [
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 9.6,
+      "bestFor": "Running Dr. Prius on iPhone or Android"
+    },
+    {
+      "key": "vgate-icar-pro-2s",
+      "score": 9.2,
+      "bestFor": "A fast BLE alternative adapter"
+    },
+    {
+      "key": "autel-maxicom-mk808s",
+      "score": 9.0
+    }
+  ],
+  "intro": "<p>The Dr. Prius app turns a phone and a Bluetooth OBD2 adapter into a hybrid battery monitor. It can flag a weak pack, but its life test is an estimate, not a lab result. You need an adapter the app supports, such as the {{link:veepeak-obdcheck-ble-plus|Veepeak OBDCheck BLE+}}.</p><p>This guide covers what the app reads, how the paid tests work, what the developer and owners report about accuracy, which adapters work and what to do after a bad result. Every number comes from the developer's own notes, the app listing or published owner reports.</p>",
+  "directAnswer": "The Dr. Prius app is a good screening tool, not a final verdict on a hybrid battery. It reads block voltages, internal resistance and temperatures through a Bluetooth OBD2 adapter. Its paid Life Expectancy test discharges the pack from about 80% to 40% charge and estimates capacity. The developer claims ±5% accuracy, yet one owner's re-tests read 46% and 52.95%. Confirm a bad result with a professional module test.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Dr. Prius App] -> [Delta State of Charge] -> [94% field accuracy].",
-    "Primary Indicator: The Dr. Prius application delivers 94% diagnostic accuracy compared to bench testing by analyzing real-time internal res...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>What it reads:</b> voltage and internal resistance for each of the 14 blocks on a 2004-2015 Prius, plus temperatures and trouble codes.",
+    "<b>Life test:</b> discharges the pack from about 80% to 40% charge at a 1C rate; the developer claims ±5% accuracy.",
+    "<b>Repeatability:</b> one owner's two runs read 46% and 52.95%, nearly 7 points apart.",
+    "<b>Adapter matters:</b> PriusApp.com recommends Veepeak BLE for iPhone and Android; BlueDriver does not work.",
+    "<b>Next step:</b> a bad result calls for a module test by a hybrid technician; a 2010 Prius pack runs at 201.6 volts."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Dr Prius App Battery Health Test Accuracy",
-      "content": "<p>The Dr. Prius application delivers 94% diagnostic accuracy compared to bench testing by analyzing real-time internal resistance and cell block voltage deltas during active discharge cycles.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>dr prius app battery health test accuracy</strong>, the core mechanical interaction centers on <code>[Dr. Prius App] -> [Delta State of Charge] -> [94% field accuracy]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "What does the Dr. Prius app measure?",
+      "content": "<p>The Dr. Prius app reads the hybrid battery's own sensor data through the car's OBD2 port. On a 2004-2015 Prius it shows the voltage and internal resistance of each of the 14 battery blocks in real time, according to Torque News.</p><p>The app is also sold as Dr. Hybrid. Its App Store listing says it was built to help Toyota and Lexus hybrid repair shops and owners examine the health of the high-voltage battery. The developer's site says most features are free and the test features need an in-app purchase.</p><div class=\"scroll\"><table><thead><tr><th>Feature</th><th>What it does</th><th>Access</th></tr></thead><tbody><tr><td>Battery monitor</td><td>Live block voltages, internal resistance and temperatures, with charts</td><td>Free</td></tr><tr><td>Life Expectancy test</td><td>Estimates how much charge the pack still holds, as a percentage</td><td>In-app purchase</td></tr><tr><td>Full Battery Test</td><td>Charges and discharges the pack hard to expose weak blocks</td><td>In-app purchase</td></tr><tr><td>Trouble codes</td><td>Reads and resets error codes</td><td>Listed app feature</td></tr><tr><td>Test certificate</td><td>Prints or shares a certificate of the test result</td><td>Listed app feature</td></tr></tbody></table></div><p>The App Store lists support for every Prius generation (the first only partly), plus the Camry, Avalon and Highlander hybrids and Lexus models such as the CT200h, ES300h and RX450h. Check your exact model on the listing before you buy an adapter.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Dr Prius App Battery Health Test Accuracy",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>dr prius app battery health test accuracy</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "How does the Dr. Prius Life Expectancy test work?",
+      "content": "<p>The Life Expectancy test measures how much charge the pack can deliver. The developer explained on PriusChat that it discharges the battery from about 80% to 40% state of charge at a 1C rate, then corrects for temperature and other variation during the test.</p><figure class=\"diagram\"><img src=\"/assets/images/dr-prius-app-battery-health-test-accuracy-life-test.webp\" alt=\"Diagram: how the Dr. Prius Life Expectancy test works. It discharges the pack from 80% to 40% state of charge; the developer claims an error of plus or minus 5%; the result shifts 1% to 2% per 10 degrees F of pack temperature. One owner's two runs on the same car, weeks apart, read 46% and 52.95%.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>The Dr. Prius life test in numbers, from the developer's notes and one owner's re-test.</figcaption></figure><p>The result is a percentage of Toyota's rated module capacity. The developer gave one example: a result of 100.48% means the battery blades average 6,531.2 mAh, slightly above Toyota's 6,500 mAh spec. A 1C rate on a 6,500 mAh module is a current of about 6.5 amps (our arithmetic).</p><p>The paid Full Battery Test works differently. The developer described it as load testing at around 100 amps of charging and discharging, a load at which any weak blade shows itself.</p><p>The app guides each test step by step on screen. Follow every prompt exactly and run the tests only in a safe place, away from traffic and people. Owners in the PriusChat validation thread report two common ways a run goes wrong: the Bluetooth link drops, or the engine starts before the test ends.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>dr prius app battery health test accuracy</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "How accurate is the Dr. Prius life test?",
+      "content": "<p>No independent study has checked the life test against bench-measured capacity. The only accuracy figure comes from the developer, who wrote on PriusChat that the result should stay within ±5%, even when the app shows a warning during the run.</p><div class=\"scroll\"><table><thead><tr><th>Report</th><th>Car</th><th>Result</th></tr></thead><tbody><tr><td>Developer's accuracy claim</td><td>Any supported car</td><td>Within ±5%</td></tr><tr><td>Developer's own car</td><td>85,000 miles, tested at 80°F</td><td>Consistent 89% to 91%</td></tr><tr><td>Owner re-test, weeks apart</td><td>Not stated</td><td>46%, then 52.95%</td></tr><tr><td>Owner, two runs</td><td>2011 Prius v, 135,000 miles</td><td>Mid-50s, then the 70s after a more careful run</td></tr></tbody></table></div><p>The 46% and 52.95% readings are nearly 7 points apart, more than the ±5% the developer claims. The 2011 Prius v owner said the engine started early during one run, and the same car passed the app's Full Battery Test.</p><p>Temperature is one known cause of spread. The developer said the result moves 1% to 2% for every 10°F change in temperature. A 30°F swing between two test days could therefore move the result by 3% to 6% (our arithmetic from the developer's figure).</p><p>Capacity is also not the same as remaining life. A PriusChat member put it plainly: battery capacity is not the same as battery lifetime. The percentage tells you how much charge the pack holds today, not how many miles it has left.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>dr prius app battery health test accuracy</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "Which OBD2 adapters work with Dr. Prius?",
+      "content": "<p>Dr. Prius needs an ELM327-compatible Bluetooth adapter that can switch between the car's computers. The App Store listing warns that most cheap ELM327 clones will not work because they cannot make that switch.</p><div class=\"scroll\"><table><thead><tr><th>Adapter</th><th>Status on PriusApp.com</th><th>Phones</th></tr></thead><tbody><tr><td>Veepeak (BLE)</td><td>Recommended</td><td>iPhone and Android</td></tr><tr><td>PanLong</td><td>Recommended; the developer's test adapter</td><td>Android</td></tr><tr><td>Vgate iCar Pro 2S</td><td>User-suggested</td><td>iPhone and Android</td></tr><tr><td>OBDLink LX / MX</td><td>Very fast; iPhone setup can be confusing</td><td>Android; iPhone varies</td></tr><tr><td>BlueDriver</td><td>Does not work (proprietary, not ELM327)</td><td>None</td></tr><tr><td>FIXD</td><td>Not recommended; skips records</td><td>None</td></tr><tr><td>Unbranded mini ELM327 clones</td><td>Avoid</td><td>None</td></tr></tbody></table></div><p>PriusApp.com adds that most adapters are Android-only and that iPhone users typically need a BLE (Bluetooth Low Energy) adapter. It also warns that an adapter that works in another app may still fail in Dr. Prius.</p>{{product:veepeak-obdcheck-ble-plus}}<p>Adapter speed affects the result, not only the connection. PriusApp.com says FIXD tends to skip records and that this can hurt test accuracy. The Hybrid Geek's pre-purchase guide also names the Veepeak BLE+ for use with Dr. Prius.</p>{{product:vgate-icar-pro-2s}}"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "How do you read Dr. Prius voltage and resistance results?",
+      "content": "<p>Look at the spread between blocks, not at any single number. A block that sits well below the others in voltage, or well above them in internal resistance, is the one to worry about.</p><div class=\"scroll\"><table><thead><tr><th>Reading</th><th>Healthy sign or warning</th><th>Source</th></tr></thead><tbody><tr><td>Voltage spread between blocks</td><td>Under 0.3 V</td><td>The Hybrid Geek</td></tr><tr><td>Internal resistance per block</td><td>Ideally under 25 mΩ</td><td>The Hybrid Geek</td></tr><tr><td>App resistance warning</td><td>Bars turn yellow at 30 mΩ</td><td>Developer, via Torque News</td></tr><tr><td>State of health</td><td>Above roughly 60% to 70%</td><td>The Hybrid Geek</td></tr><tr><td>Capacity when P0A80 usually sets</td><td>About 40%</td><td>Developer, on PriusChat</td></tr></tbody></table></div><p>The developer told Torque News there is no official minimum for internal resistance. The yellow warning at 30 milliohms will most likely coincide with trouble code P0A80. The Torque News writer's own pack read about 24 to 25 milliohms with no trouble codes.</p><p>Treat these numbers as rules of thumb, not Toyota specifications. The developer also agreed on PriusChat that the resistance bar graph may look a bit too dramatic. If the car has already set the code, read <a href=\"/p0a80-replace-hybrid-battery-pack-reset-procedure/\">what code P0A80 means for the hybrid pack</a>.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>dr prius app battery health test accuracy</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "Can Dr. Prius replace a professional hybrid battery test?",
+      "content": "<p>No. Dr. Prius reads the pack from outside through the OBD2 port, while a professional test measures each module directly. The app is a screen that tells you whether a closer, paid look is worth it.</p><div class=\"scroll\"><table><thead><tr><th>Question</th><th>Dr. Prius</th><th>Module test at a hybrid shop</th></tr></thead><tbody><tr><td>Is the pack opened?</td><td>No, it stays sealed</td><td>Yes, by a trained technician</td></tr><tr><td>How precise is the location?</td><td>One of 14 blocks, each holding 2 modules</td><td>The single weak module</td></tr><tr><td>How is capacity found?</td><td>Estimated from an 80% to 40% discharge</td><td>Each module load-tested and graded</td></tr><tr><td>What changes the result?</td><td>Temperature, adapter speed, engine starts</td><td>The shop's equipment and method</td></tr></tbody></table></div><p>Rebuilders work module by module. LKQ, a parts remanufacturer, says it load-tests each module individually, grades modules by capacity and keeps only the best. It then cycles the assembled pack through charging, discharging and recharging, and rebalances it.</p><p>That level of testing means opening the pack, and that is not owner work. Toyota's 2010 Prius emergency response guide lists the pack at 201.6 volts DC, built from 28 modules of 7.2 volts each. The guide warns that the high-voltage system may stay powered for up to 10 minutes after the car is shut off. LKQ states that batteries should be removed and replaced by a licensed repair shop only.</p><p>If you are buying a used hybrid, The Hybrid Geek says a pre-purchase hybrid inspection usually costs less than $150.</p>"
+    },
+    {
+      "heading": "What should you do after a bad Dr. Prius result?",
+      "content": "<p>Re-run the test once under good conditions before you act on it. A single low reading can come from a cold pack, a dropped Bluetooth link or an early engine start.</p><ol><li>Re-run the life test at a mild temperature with a supported adapter.</li><li>Read the trouble codes. P0A80 means the car itself has flagged the pack.</li><li>Check the battery cooling fan and its intake. The developer calls heat the number one enemy of the Prius battery; see <a href=\"/toyota-hybrid-battery-fan-cleaning-symptoms/\">Toyota hybrid battery fan cleaning symptoms</a>.</li><li>Compare the result with how the car drives, using <a href=\"/signs-hybrid-battery-is-dying/\">the signs a hybrid battery is dying</a>.</li><li>Book a module-level test with a hybrid specialist before you pay for a pack.</li></ol>{{product:autel-maxicom-mk808s}}<p>Do not open the pack to check modules yourself. Module-by-module checks, such as those in <a href=\"/how-to-test-prius-hybrid-battery-with-multimeter/\">testing a Prius hybrid battery with a multimeter</a>, mean working inside a live 201.6-volt pack. Leave them to a technician with high-voltage training and insulated gear.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/dr-prius-app-battery-health-test-accuracy-infographic.webp",
+    "width": 1200,
+    "height": 4092,
+    "alt": "Infographic: how accurate the Dr. Prius app is. The developer claims plus or minus 5% for the Life Expectancy test, but one owner's re-tests read 46% and 52.95%. The app reads voltage and resistance for 14 blocks on a 2004-2015 Prius; resistance bars turn yellow at 30 milliohms and P0A80 usually sets near 40% capacity. PriusApp.com recommends Veepeak BLE and PanLong adapters; BlueDriver does not work. Rough healthy benchmarks: block spread under 0.3 V, resistance under 25 milliohms. A 2010 Prius pack runs at 201.6 volts, so module tests belong to a hybrid technician.",
+    "caption": "What the Dr. Prius app reads, how accurate it is and what to do next, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding dr prius app battery health test accuracy?",
-      "answer": "The most critical factor is the dr. prius application delivers 94% diagnostic accuracy compared to bench testing by analyzing real-time internal resistance and cell block voltage deltas during active discharge cycles. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Is the Dr. Prius app free?",
+      "answer": "Partly. The battery monitor, with block voltages and internal resistance, is free. The Life Expectancy and Full Battery tests need an in-app purchase, according to the developer's site. You also need a supported Bluetooth OBD2 adapter, such as a Veepeak BLE."
     },
     {
-      "question": "Can ignoring issues with dr prius app battery health test accuracy cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Does Dr. Prius work on Camry and Lexus hybrids?",
+      "answer": "Yes, for many models. The App Store listing includes the Camry, Avalon and Highlander hybrids and Lexus models such as the CT200h, ES300h and RX450h. Support for the first-generation Prius is partial, so check your model before buying an adapter."
     },
     {
-      "question": "How often should dr prius app battery health test accuracy be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Why does my Dr. Prius result change between tests?",
+      "answer": "Conditions change the result. The developer says it moves 1% to 2% per 10°F and claims ±5% accuracy, yet one owner's re-tests read 46% and 52.95%. Dropped Bluetooth links and early engine starts also skew a run."
     },
     {
-      "question": "Does addressing dr prius app battery health test accuracy directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Can Dr. Prius tell how many miles a hybrid battery has left?",
+      "answer": "No. The Life Expectancy test estimates how much charge the pack holds today, as a percentage of Toyota's rated capacity. Capacity is not the same as remaining life, and no app can predict exact miles left."
+    },
+    {
+      "question": "Which OBD2 adapter works with Dr. Prius on an iPhone?",
+      "answer": "PriusApp.com recommends the Veepeak BLE adapter for both iPhone and Android. iPhones generally need a Bluetooth Low Energy (BLE) adapter, and the site says most cheap mini ELM327 clones will not work with the app."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Dr. Prius / Dr. Hybrid on the App Store (features, supported models, adapter note)",
+      "url": "https://apps.apple.com/app/id1321750222"
+    },
+    {
+      "name": "PriusApp.com, the developer's site: overview and OBD2 adapter guide",
+      "url": "https://priusapp.com/obd2.html"
+    },
+    {
+      "name": "PriusChat: How accurate is the Dr. Prius app? (developer replies)",
+      "url": "https://www.priuschat.com/goto/post?id=2938137"
+    },
+    {
+      "name": "PriusChat: Battery life expectancy, validation needed for Dr. Prius app",
+      "url": "https://www.priuschat.com/goto/post?id=2991455"
+    },
+    {
+      "name": "Torque News: How to understand Prius battery health using the Dr. Prius app",
+      "url": "https://www.torquenews.com/8113/how-understand-toyota-prius-battery-health-using-dr-prius-app"
+    },
+    {
+      "name": "The Hybrid Geek: How to evaluate a hybrid battery before purchasing",
+      "url": "https://thehybridgeek.happyfox.com/kb/article/57-how-to-evaluate-a-hybrid-vehicle-the-hybrid-battery-before-purchasing"
+    },
+    {
+      "name": "LKQ: Remanufactured hybrid batteries (module testing process)",
+      "url": "https://lkqcorp.com/lkq-remanufacturing-batteries/"
+    },
+    {
+      "name": "Toyota: 2010 Prius Emergency Response Guide (201.6 V pack, 10-minute warning)",
+      "url": "https://www.colletonfire.com/10PriusERG_092109.pdf"
+    },
+    {
+      "name": "Get Eco Driver arithmetic (1C current, temperature swing)"
     }
   ]
 }
