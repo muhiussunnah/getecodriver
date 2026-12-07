@@ -53,6 +53,9 @@ if (fs.existsSync(rootFav)) {
 // HTML HEAD & SCHEMAS
 // -------------------------------------------------------------
 
+// Ahrefs Web Analytics (project "Getecodriver"), on every page including 404.
+const AHREFS_ANALYTICS = '<script src="https://analytics.ahrefs.com/analytics.js" data-key="gR1AIPBkCw5jpP6T67CjeA" async></script>';
+
 function renderHead(page) {
   const title = page.titleOverride || (page.isHome ? `${SITE.name} | ${SITE.tagline}` : `${page.title} | ${SITE.name}`);
   const desc = page.description || SITE.description;
@@ -148,6 +151,7 @@ function renderHead(page) {
 
   gtag('config', 'G-4NEK6JKTV1');
 </script>
+${AHREFS_ANALYTICS}
 <meta charset="utf-8">
 <meta name="yandex-verification" content="1cd8264b2c81ffaf">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -1110,6 +1114,7 @@ const notFoundHtml = `<!doctype html>
 <html lang="${SITE.language}">
 <head>
 <meta charset="utf-8">
+${AHREFS_ANALYTICS}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page Not Found | ${SITE.name}</title>
 <meta name="robots" content="noindex, follow">
