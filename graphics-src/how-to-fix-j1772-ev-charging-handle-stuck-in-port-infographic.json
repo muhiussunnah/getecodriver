@@ -1,0 +1,151 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-to-fix-j1772-ev-charging-handle-stuck-in-port-infographic.webp",
+  "slug": "how-to-fix-j1772-ev-charging-handle-stuck-in-port",
+  "kicker": "Stuck J1772 handle",
+  "title": "Why a charging handle sticks, and how to free it safely",
+  "subtitle": "The connector lock, the J1772 latch and the release steps in owner manuals.",
+  "hero": {
+    "value": "15 s",
+    "label": "to unplug after unlocking a Kia EV6 in Always mode, or the connector locks again",
+    "note": "Kia EV6 owner's manual, 2026 US edition"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Kia EV6 connector lock modes",
+      "icon": "law",
+      "columns": [
+        "Mode",
+        "Before charging",
+        "While charging",
+        "After charging"
+      ],
+      "rows": [
+        [
+          "Always",
+          "Locked",
+          "Locked",
+          "Locked"
+        ],
+        [
+          "While Charging",
+          "Unlocked",
+          "Locked",
+          "Unlocked"
+        ],
+        [
+          "Do Not Lock",
+          "Unlocked",
+          "Unlocked",
+          "Unlocked"
+        ]
+      ],
+      "note": "Always mode stays locked until you unlock the doors."
+    },
+    {
+      "type": "steps",
+      "title": "Safe release order",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Stop the charge",
+          "text": "In the car, the app or the charger.",
+          "icon": "spark"
+        },
+        {
+          "title": "Unlock the car",
+          "text": "Key fob, phone key or door handle sensor.",
+          "icon": "car"
+        },
+        {
+          "title": "Press the latch, then pull",
+          "text": "Hold the button down and pull by the handle, not the cable.",
+          "icon": "tool"
+        },
+        {
+          "title": "Use the car's release",
+          "text": "Port button or charge setting from the manual.",
+          "icon": "info"
+        },
+        {
+          "title": "Manual release cable",
+          "text": "Only when the car is not charging.",
+          "icon": "alert"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Where the manual release is",
+      "icon": "tool",
+      "columns": [
+        "Car",
+        "Manual release"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3",
+          "Tag in the left trunk wall opening; pull down"
+        ],
+        [
+          "Tesla Model S",
+          "Cable in the rear trunk; pull down"
+        ],
+        [
+          "Kia EV6",
+          "Emergency cable under the hood; pull slightly"
+        ],
+        [
+          "Ford EVs",
+          "See DC Charging - Stop Charging in the manual"
+        ]
+      ],
+      "note": "From Tesla service and DIY pages, the Kia EV6 manual and Ford support."
+    },
+    {
+      "type": "fact",
+      "title": "If the latch is frozen",
+      "icon": "thermo",
+      "tone": "blue",
+      "text": "Tesla's manual says Defrost Car can thaw ice on the charge port latch, and its service menu has an Inlet Heater. ChargePoint says never to force the connector out."
+    },
+    {
+      "type": "stats",
+      "title": "How the latch talks to the charger",
+      "icon": "info",
+      "items": [
+        {
+          "value": "480 Ω",
+          "label": "proximity reading with the J1772 button pressed, up from 150 ohms",
+          "icon": "spark",
+          "tone": "blue"
+        },
+        {
+          "value": "1-2 s",
+          "label": "hold the Tesla fob's trunk button to free a cable",
+          "icon": "car",
+          "tone": "amber"
+        },
+        {
+          "value": "2 s",
+          "label": "hold the Kia charging-door button to stop charging",
+          "icon": "clock",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "When to call for help",
+      "icon": "shield",
+      "tone": "amber",
+      "text": "If the manual release does not free the handle, or the handle or port looks damaged, feels hot or smells burnt, stop and call the car maker's roadside assistance or the charging network."
+    }
+  ],
+  "sources": [
+    "Kia EV6 owner's manual (2026, US); Tesla Model 3 service manual and Model S DIY guide",
+    "Ford support; ChargePoint FAQ",
+    "electrical training ALLIANCE RE13240; Emporia installation guide"
+  ]
+}

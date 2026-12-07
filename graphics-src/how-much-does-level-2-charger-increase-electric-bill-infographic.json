@@ -1,0 +1,199 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-much-does-level-2-charger-increase-electric-bill-infographic.webp",
+  "slug": "how-much-does-level-2-charger-increase-electric-bill",
+  "kicker": "EV charging on your bill",
+  "title": "How much does Level 2 charging add to your bill?",
+  "subtitle": "Monthly cost for average US driving, by miles, by state and by rate plan.",
+  "hero": {
+    "value": "$50.48",
+    "label": "added each month for 925 miles in an EV using 30 kWh per 100 miles",
+    "note": "At the EIA US average of 18.19¢ per kWh (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "The formula",
+      "icon": "dollar",
+      "items": [
+        {
+          "title": "Miles per month",
+          "text": "FHWA: 11,106 miles a year per light-duty vehicle, about 925 a month.",
+          "icon": "car"
+        },
+        {
+          "title": "x kWh per mile",
+          "text": "Use the EPA label: 30 kWh per 100 miles is 0.30 kWh a mile.",
+          "icon": "spark"
+        },
+        {
+          "title": "÷ charging efficiency",
+          "text": "Skip it for EPA figures, which include losses. Use 89.4% for battery-side kWh.",
+          "icon": "percent"
+        },
+        {
+          "title": "x price per kWh",
+          "text": "Take it from your bill. The US average was 18.19¢.",
+          "icon": "dollar"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Monthly cost by miles driven",
+      "icon": "car",
+      "unit": "",
+      "max": 120,
+      "items": [
+        {
+          "label": "500 miles",
+          "value": 27.29,
+          "text": "$27.29",
+          "tone": "green"
+        },
+        {
+          "label": "925 miles (US average)",
+          "value": 50.48,
+          "text": "$50.48",
+          "tone": "blue"
+        },
+        {
+          "label": "1,250 miles",
+          "value": 68.21,
+          "text": "$68.21",
+          "tone": "blue"
+        },
+        {
+          "label": "1,500 miles",
+          "value": 81.86,
+          "text": "$81.86",
+          "tone": "amber"
+        },
+        {
+          "label": "2,000 miles",
+          "value": 109.14,
+          "text": "$109.14",
+          "tone": "red"
+        }
+      ],
+      "note": "30 kWh per 100 miles at 18.19¢ per kWh (our arithmetic)."
+    },
+    {
+      "type": "table",
+      "title": "Same driving, different states",
+      "icon": "layers",
+      "columns": [
+        "State",
+        "Home rate",
+        "Per month",
+        "Per year"
+      ],
+      "rows": [
+        [
+          "North Dakota",
+          "12.62¢",
+          "$35.02",
+          "$420.25"
+        ],
+        [
+          "Texas",
+          "16.01¢",
+          "$44.43",
+          "$533.13"
+        ],
+        [
+          "U.S. average",
+          "18.19¢",
+          "$50.48",
+          "$605.73"
+        ],
+        [
+          "New York",
+          "29.17¢",
+          "$80.95",
+          "$971.36"
+        ],
+        [
+          "California",
+          "32.35¢",
+          "$89.77",
+          "$1,077.26"
+        ],
+        [
+          "Hawaii",
+          "46.64¢",
+          "$129.43",
+          "$1,553.11"
+        ]
+      ],
+      "note": "277.5 kWh a month. Rates: EIA table 5.6.B, Jan-Sep 2026. Costs are our arithmetic."
+    },
+    {
+      "type": "compare",
+      "title": "Time of use: same kWh, different hour",
+      "icon": "clock",
+      "left": {
+        "title": "PG&E EV2-A off-peak",
+        "icon": "moon",
+        "tone": "green",
+        "value": "$63.83",
+        "caption": "277.5 kWh at 23¢, midnight to 3 p.m.",
+        "points": [
+          "Lowest price on the plan",
+          "Set the charger schedule"
+        ]
+      },
+      "right": {
+        "title": "PG&E EV2-A peak",
+        "icon": "sun",
+        "tone": "red",
+        "value": "$149.85",
+        "caption": "277.5 kWh at 54¢, 4 to 9 p.m.",
+        "points": [
+          "Summer price",
+          "Plugging in after work costs most"
+        ]
+      },
+      "note": "PG&E summer prices. Georgia Power's Overnight Advantage base price is 2.1859¢ from 11 p.m. to 7 a.m., before fuel and other charges."
+    },
+    {
+      "type": "stats",
+      "title": "What the charger itself adds",
+      "icon": "spark",
+      "items": [
+        {
+          "value": "2.81 W",
+          "label": "Emporia charger standby, no car plugged in",
+          "icon": "moon",
+          "tone": "green"
+        },
+        {
+          "value": "$0.37",
+          "label": "a month for that standby power at 18.19¢",
+          "icon": "dollar",
+          "tone": "green"
+        },
+        {
+          "value": "89.4%",
+          "label": "Level 2 efficiency; Level 1 measured 83.8%",
+          "icon": "percent",
+          "tone": "blue"
+        }
+      ],
+      "note": "Efficiency from a Vermont field study (Sears et al., 2014). Standby cost is our arithmetic."
+    },
+    {
+      "type": "fact",
+      "title": "Level 2 is not pricier per kWh",
+      "icon": "check",
+      "tone": "green",
+      "text": "Utilities bill each kWh the same, whether a Level 1 cord or a Level 2 charger draws it. Level 2 wastes less, so the same miles cost a bit less."
+    }
+  ],
+  "sources": [
+    "EIA Electric Power Monthly, table 5.6.B (residential prices, Jan-Sep 2026)",
+    "FHWA Highway Statistics 2023, table VM-1",
+    "EPA: Fuel economy and EV range testing; fueleconomy.gov 2026 EV ratings",
+    "PG&E EV rate plans; Georgia Power Overnight Advantage; ENERGY STAR listing for Emporia EMEVSE1; Sears et al. (2014)"
+  ]
+}

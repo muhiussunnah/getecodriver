@@ -1789,6 +1789,56 @@
         "Set them out only when it is safe to walk behind the car",
         "Takes more trunk space than a flare"
       ]
+    },
+    "wallbox-pulsar-plus": {
+      "name": "Wallbox Pulsar Plus Level 2 EV Charger (40 A or 48 A, J1772 or NACS)",
+      "short": "Wallbox Pulsar Plus",
+      "image": "/assets/images/products/wallbox-pulsar-plus.svg",
+      "illustration": true,
+      "query": "Wallbox Pulsar Plus 40A level 2 EV charger",
+      "bestFor": "Solar charging with Wallbox's Power Meter",
+      "score": 9.0,
+      "specs": [
+        "40 A (9.6 kW) plug-in or hardwired, or 48 A (11.5 kW) hardwired",
+        "25 ft cable, SAE J1772 or NACS",
+        "UL 2594 and UL 2231 listed, NEMA Type 4 enclosure",
+        "Current adjustable from 6 A up to the rated amps"
+      ],
+      "blurb": "Wallbox's datasheet lists 40 A and 48 A versions with a 25 ft cable; with the Wallbox Power Meter accessory, its app offers solar modes that charge from surplus panel output.",
+      "pros": [
+        "Full-Green and Eco solar modes with the Power Meter",
+        "Small wall unit with a 25 ft cable",
+        "ENERGY STAR certified"
+      ],
+      "cons": [
+        "Solar charging needs the separate Power Meter",
+        "Solar mode does not work with multi-charger or OCPP setups"
+      ]
+    },
+    "lectron-j1772-holster-dock": {
+      "name": "Lectron EV Charger Nozzle Holster Dock for J1772 Connector",
+      "short": "Lectron J1772 Holster Dock",
+      "image": "/assets/images/products/lectron-j1772-holster-dock.svg",
+      "illustration": true,
+      "query": "Lectron EV charger nozzle holster dock J1772",
+      "bestFor": "Docking the handle so the latch stays clean and undamaged",
+      "score": 9.2,
+      "specs": [
+        "Fits SAE J1772 charging handles",
+        "Wall mount; 4 screws and 4 wall plugs included",
+        "Black plastic dock",
+        "Lectron part J1772DockBKNUSA"
+      ],
+      "blurb": "A wall dock gives the J1772 handle a fixed home off the floor, so the latch and pins are not stepped on, run over or left in the dirt between charges.",
+      "pros": [
+        "Keeps the handle and latch off the ground",
+        "Works with any J1772 handle",
+        "Simple screw-in wall mount"
+      ],
+      "cons": [
+        "J1772 only; NACS handles need a different dock",
+        "Mounting hardware is for walls, not posts"
+      ]
     }
   },
   "categoryDefaults": {

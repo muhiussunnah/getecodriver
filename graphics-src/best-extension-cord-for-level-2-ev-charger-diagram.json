@@ -1,0 +1,41 @@
+{
+  "file": "../assets/images/best-extension-cord-for-level-2-ev-charger-plug-heat.webp",
+  "slug": "best-extension-cord-for-level-2-ev-charger",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Why cords fail on EV loads",
+  "title": "Plug heat grows with the square of the current",
+  "subtitle": "Heat at the same worn contact, compared with a 12-amp Level 1 load (P = I² x R; our arithmetic).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Heat at one contact, times the 12 A level",
+          "type": "bars",
+          "unit": "x",
+          "max": 17,
+          "items": [
+            {"label": "12 A, 120 V outlet", "value": 1.0, "text": "1.0x", "tone": "ok"},
+            {"label": "16 A", "value": 1.8, "text": "1.8x", "tone": "ok"},
+            {"label": "24 A", "value": 4.0, "text": "4.0x", "tone": "teal"},
+            {"label": "32 A, NEMA 14-50", "value": 7.1, "text": "7.1x", "tone": "warn"},
+            {"label": "40 A, plug-in max", "value": 11.1, "text": "11.1x", "tone": "bad"},
+            {"label": "48 A, hardwired", "value": 16.0, "text": "16.0x", "tone": "bad"}
+          ]
+        },
+        {
+          "title": "What the rules say",
+          "type": "steps",
+          "items": [
+            {"title": "Continuous load", "text": "Size the circuit at 125%."},
+            {"title": "6 ft cord limit", "text": "On plug-in Level 2 units."},
+            {"title": "Listed parts only", "text": "Installed per the manual."}
+          ]
+        }
+      ],
+      "widths": [2, 1]
+    }
+  ],
+  "source": "Tesla Gen 2 Mobile Connector manual (12 A and 32 A adapters); electrical training ALLIANCE summary of NEC Article 625; our arithmetic"
+}

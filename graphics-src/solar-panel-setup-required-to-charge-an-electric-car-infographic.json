@@ -1,0 +1,186 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/solar-panel-setup-required-to-charge-an-electric-car-infographic.webp",
+  "slug": "solar-panel-setup-required-to-charge-an-electric-car",
+  "kicker": "Solar for an EV",
+  "title": "How much solar does it take to charge an EV?",
+  "subtitle": "Panels, roof space and timing for one year of average US driving.",
+  "hero": {
+    "value": "5 to 7",
+    "label": "430-watt solar panels cover a year of average EV charging in most US cities",
+    "note": "1.9 to 2.6 kW, from NREL PVWatts (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "The worked arithmetic",
+      "icon": "info",
+      "items": [
+        {
+          "title": "Yearly miles",
+          "text": "FHWA: 11,106 miles per light-duty vehicle in 2023.",
+          "icon": "car"
+        },
+        {
+          "title": "Yearly kWh",
+          "text": "11,106 x 0.30 kWh a mile = 3,332 kWh at the wall.",
+          "icon": "spark"
+        },
+        {
+          "title": "Solar per kW",
+          "text": "PVWatts: 1,301 kWh a year per kW in Boston.",
+          "icon": "sun"
+        },
+        {
+          "title": "Array size",
+          "text": "3,332 ÷ 1,301 = 2.56 kW, or 6 panels of 430 W.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Solar needed by city",
+      "icon": "sun",
+      "columns": [
+        "City",
+        "kWh per kW a year",
+        "kW needed",
+        "430 W panels"
+      ],
+      "rows": [
+        [
+          "Phoenix",
+          "1,754",
+          "1.90",
+          "5"
+        ],
+        [
+          "Los Angeles",
+          "1,676",
+          "1.99",
+          "5"
+        ],
+        [
+          "Miami",
+          "1,550",
+          "2.15",
+          "5"
+        ],
+        [
+          "Dallas",
+          "1,505",
+          "2.21",
+          "6"
+        ],
+        [
+          "Atlanta",
+          "1,400",
+          "2.38",
+          "6"
+        ],
+        [
+          "Boston",
+          "1,301",
+          "2.56",
+          "6"
+        ],
+        [
+          "New York",
+          "1,290",
+          "2.58",
+          "7"
+        ]
+      ],
+      "note": "NREL PVWatts v8: south-facing roof mount, 20° tilt, 14.08% losses. kW and panels are our arithmetic."
+    },
+    {
+      "type": "stats",
+      "title": "Roof space",
+      "icon": "layers",
+      "items": [
+        {
+          "value": "21.0 sq ft",
+          "label": "area of one Qcells Q.TRON 430-watt panel",
+          "icon": "layers",
+          "tone": "blue"
+        },
+        {
+          "value": "105-147",
+          "label": "square feet for 5 to 7 panels, before spacing",
+          "icon": "sun",
+          "tone": "green"
+        },
+        {
+          "value": "15°-40°",
+          "label": "roof slope DOE says works best, facing south",
+          "icon": "check",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Same Boston array, two months",
+      "icon": "thermo",
+      "left": {
+        "title": "December",
+        "icon": "moon",
+        "tone": "blue",
+        "value": "54%",
+        "caption": "of the month's charging",
+        "points": [
+          "150.6 kWh from 2.56 kW",
+          "The grid or credits cover the rest"
+        ]
+      },
+      "right": {
+        "title": "June",
+        "icon": "sun",
+        "tone": "green",
+        "value": "118%",
+        "caption": "of the month's charging",
+        "points": [
+          "327.6 kWh from 2.56 kW",
+          "The surplus exports or charges a battery"
+        ]
+      },
+      "note": "Against 277.65 kWh a month of charging. PVWatts monthly output; our arithmetic."
+    },
+    {
+      "type": "steps",
+      "title": "Ways to match solar to the car",
+      "icon": "clock",
+      "items": [
+        {
+          "title": "Net metering",
+          "text": "Export by day, draw at night; rules vary by state and utility.",
+          "icon": "law"
+        },
+        {
+          "title": "Solar-following charger",
+          "text": "Emporia starts at 1.5 kW of surplus; Wallbox needs its Power Meter.",
+          "icon": "spark"
+        },
+        {
+          "title": "Home battery",
+          "text": "Powerwall 3 stores 13.5 kWh; average driving uses 9.1 kWh a day.",
+          "icon": "layers"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Use certified pros",
+      "icon": "shield",
+      "tone": "amber",
+      "text": "DOE points to NABCEP certification for solar installers. The array, any battery and the 240-volt charger circuit all need permits and licensed work that meets code."
+    }
+  ],
+  "sources": [
+    "NREL PVWatts v8 API (NSRDB TMY data), run for each city",
+    "FHWA Highway Statistics 2023, table VM-1; EPA ratings on fueleconomy.gov",
+    "Qcells Q.TRON BLK M-G2+ datasheet; DOE Homeowner's Guide to Going Solar",
+    "Emporia help center; Wallbox Pulsar Plus datasheet; Tesla Powerwall 3 specifications; CPUC"
+  ]
+}

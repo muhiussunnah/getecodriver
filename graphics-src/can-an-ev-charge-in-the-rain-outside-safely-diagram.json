@@ -1,0 +1,60 @@
+{
+  "file": "../assets/images/can-an-ev-charge-in-the-rain-outside-safely-handshake.webp",
+  "slug": "can-an-ev-charge-in-the-rain-outside-safely",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Charging in the rain",
+  "title": "A J1772 plug carries no power until the car says so",
+  "subtitle": "The handshake keeps the pins dead until the car asks for power; outdoor ratings keep rain out of the charger.",
+  "blocks": [
+    {
+      "title": "The J1772 handshake",
+      "type": "steps",
+      "items": [
+        {
+          "title": "Plug in",
+          "text": "The longest pin, ground, connects first."
+        },
+        {
+          "title": "Car detected",
+          "text": "The car shows 2.74 kilohms on the pilot line."
+        },
+        {
+          "title": "Power asked",
+          "text": "The car switches to 882 ohms to request power."
+        },
+        {
+          "title": "Relay closes",
+          "text": "Only now does current reach the power pins."
+        },
+        {
+          "title": "Unplug",
+          "text": "Pilot pins break first, so current stops before the power pins part."
+        }
+      ]
+    },
+    {
+      "title": "Built for rain",
+      "type": "stats",
+      "items": [
+        {
+          "value": "20 mA",
+          "label": "ChargePoint Home Flex ground-fault trip",
+          "tone": "ok"
+        },
+        {
+          "value": "Type 4",
+          "label": "Emporia and Grizzl-E enclosure rating",
+          "tone": "teal"
+        },
+        {
+          "value": "IP67",
+          "label": "Tesla NACS spec, connector unplugged",
+          "tone": "teal"
+        }
+      ]
+    }
+  ],
+  "source": "electrical training ALLIANCE RE13240 (2020); ChargePoint, Emporia and Grizzl-E specs; Tesla NACS spec TS-0023666"
+}

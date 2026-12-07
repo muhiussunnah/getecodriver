@@ -1,0 +1,38 @@
+{
+  "file": "../assets/images/how-to-fix-j1772-ev-charging-handle-stuck-in-port-release-steps.webp",
+  "slug": "how-to-fix-j1772-ev-charging-handle-stuck-in-port",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Stuck J1772 handle",
+  "title": "Release a stuck handle in this order",
+  "subtitle": "The car's lock holds the J1772 latch. Release the lock first, then the latch, then pull by the handle.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Safe release order",
+          "type": "steps",
+          "items": [
+            {"title": "Stop the charge", "text": "In the car, the app or the charger."},
+            {"title": "Unlock the car", "text": "Key fob, phone key or door handle."},
+            {"title": "Press the latch, then pull", "text": "Hold the button down; pull by the handle."},
+            {"title": "Use the car's release", "text": "Port button or charge setting, per the manual."},
+            {"title": "Manual release cable", "text": "Only when not charging; trunk or hood."}
+          ]
+        },
+        {
+          "title": "Never",
+          "type": "steps",
+          "items": [
+            {"title": "Pry or force it", "text": "It can damage the port or cable."},
+            {"title": "Pull by the cable", "text": "Internal wires can break."},
+            {"title": "Release while charging", "text": "Risk of electric shock."}
+          ]
+        }
+      ],
+      "widths": [3, 2]
+    }
+  ],
+  "source": "Kia EV6 owner's manual; Tesla manual release procedures; Ford support; ChargePoint FAQ"
+}

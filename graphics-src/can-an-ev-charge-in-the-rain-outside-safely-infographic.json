@@ -1,0 +1,180 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/can-an-ev-charge-in-the-rain-outside-safely-infographic.webp",
+  "slug": "can-an-ev-charge-in-the-rain-outside-safely",
+  "kicker": "Charging in the rain",
+  "title": "Can an EV charge outside in the rain?",
+  "subtitle": "Yes, with listed, outdoor-rated gear in good shape. Here is what keeps you safe and when to wait.",
+  "hero": {
+    "value": "20 mA",
+    "label": "ground-fault trip level that cuts power on a ChargePoint Home Flex",
+    "note": "Emporia lists 15 to 20 mA for its charger"
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Why the plug is dead until it is in the car",
+      "icon": "shield",
+      "items": [
+        {
+          "title": "Ground first",
+          "text": "The ground pin is the longest: first to connect, last to break.",
+          "icon": "check"
+        },
+        {
+          "title": "Pilot check",
+          "text": "The car and charger confirm the connection on the pilot line.",
+          "icon": "info"
+        },
+        {
+          "title": "Then power",
+          "text": "The relay closes only after the car asks for power.",
+          "icon": "spark"
+        },
+        {
+          "title": "Unplug",
+          "text": "Pilot pins break first, so current stops before the power pins part.",
+          "icon": "check"
+        }
+      ],
+      "note": "electrical training ALLIANCE reference on SAE J1772. Tesla's NACS spec locks the plug before power flows."
+    },
+    {
+      "type": "table",
+      "title": "Outdoor ratings of common chargers",
+      "icon": "layers",
+      "columns": [
+        "Charger",
+        "Enclosure",
+        "Cable"
+      ],
+      "rows": [
+        [
+          "ChargePoint Home Flex",
+          "Type 3R",
+          "23 ft"
+        ],
+        [
+          "Emporia Classic",
+          "Type 4",
+          "25 ft"
+        ],
+        [
+          "Grizzl-E Classic",
+          "UL Type 4",
+          "25 ft"
+        ],
+        [
+          "Tesla Universal Wall Connector",
+          "Type 3R, IP54",
+          "24 ft"
+        ],
+        [
+          "Tesla Gen 2 Mobile Connector",
+          "Type 4X",
+          "20 ft"
+        ]
+      ],
+      "note": "From each maker's datasheet or manual. Tesla tells owners not to use the Mobile Connector in severe rain."
+    },
+    {
+      "type": "compare",
+      "title": "What the NEMA types cover",
+      "icon": "drop",
+      "left": {
+        "title": "Type 3R",
+        "icon": "drop",
+        "tone": "blue",
+        "value": "Rain",
+        "caption": "sleet and snow too",
+        "points": [
+          "Indoor or outdoor",
+          "Undamaged by ice on the case"
+        ]
+      },
+      "right": {
+        "title": "Type 4",
+        "icon": "shield",
+        "tone": "green",
+        "value": "Hose",
+        "caption": "rain plus hose-directed water",
+        "points": [
+          "Also windblown dust",
+          "Not a submersion rating"
+        ]
+      },
+      "note": "NEMA enclosure type definitions. Only Types 6 and 6P cover submersion."
+    },
+    {
+      "type": "stats",
+      "title": "Tesla's NACS spec for water",
+      "icon": "car",
+      "items": [
+        {
+          "value": "IP67",
+          "label": "connector when unplugged",
+          "icon": "drop",
+          "tone": "blue"
+        },
+        {
+          "value": "IP67",
+          "label": "car inlet when unplugged",
+          "icon": "car",
+          "tone": "blue"
+        },
+        {
+          "value": "IP44",
+          "label": "connector and inlet plugged together",
+          "icon": "check",
+          "tone": "green"
+        }
+      ],
+      "note": "North American Charging Standard technical specification TS-0023666 (2022)."
+    },
+    {
+      "type": "steps",
+      "title": "When to wait or stop",
+      "icon": "alert",
+      "items": [
+        {
+          "title": "Lightning",
+          "text": "ChargePoint, Kia and Mazda advise against charging in it.",
+          "icon": "spark"
+        },
+        {
+          "title": "Standing water",
+          "text": "Kia: do not stand in water or snow to plug in.",
+          "icon": "drop"
+        },
+        {
+          "title": "Submerged outlet",
+          "text": "Tesla: turn off the breaker before you unplug.",
+          "icon": "alert"
+        },
+        {
+          "title": "Damaged cable",
+          "text": "Kia: replace a cable with damaged coating.",
+          "icon": "tool"
+        },
+        {
+          "title": "Wet plug",
+          "text": "Mazda: wipe the connector dry with a clean cloth.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Outdoor outlets",
+      "icon": "law",
+      "tone": "amber",
+      "text": "ChargePoint says code requires an outdoor-rated GFCI breaker for an outdoor plug-in charger, plus a weatherproof outlet. Hardwiring avoids the outlet. Use a licensed electrician and a permit."
+    }
+  ],
+  "sources": [
+    "electrical training ALLIANCE: Electric Vehicle Charging Equipment, RE13240 (2020)",
+    "Tesla North American Charging Standard spec TS-0023666; Tesla Gen 2 Mobile Connector manual; Tesla Universal Wall Connector specs",
+    "ChargePoint Home Flex datasheet and weather FAQ; Emporia Classic sell sheet; Grizzl-E Classic page",
+    "NEMA enclosure types; Kia EV6 (2024) and Mazda CX-90 PHEV (2024) owner's manuals"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "file": "../assets/images/solar-panel-setup-required-to-charge-an-electric-car-kw-by-city.webp",
+  "slug": "solar-panel-setup-required-to-charge-an-electric-car",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Solar for an EV",
+  "title": "An average EV needs 1.9 to 2.6 kW of solar panels",
+  "subtitle": "3,332 kWh a year (11,106 miles at 0.30 kWh a mile) divided by what 1 kW of panels makes in each city.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Solar needed for one year of driving",
+          "type": "bars",
+          "unit": " kW",
+          "max": 3,
+          "items": [
+            {"label": "Phoenix", "value": 1.90, "text": "1.90 kW, 5 panels", "tone": "ok"},
+            {"label": "Los Angeles", "value": 1.99, "text": "1.99 kW, 5 panels", "tone": "ok"},
+            {"label": "Denver", "value": 2.09, "text": "2.09 kW, 5 panels", "tone": "ok"},
+            {"label": "Dallas", "value": 2.21, "text": "2.21 kW, 6 panels", "tone": "teal"},
+            {"label": "Atlanta", "value": 2.38, "text": "2.38 kW, 6 panels", "tone": "teal"},
+            {"label": "Chicago", "value": 2.55, "text": "2.55 kW, 6 panels", "tone": "warn"},
+            {"label": "New York", "value": 2.58, "text": "2.58 kW, 7 panels", "tone": "warn"}
+          ]
+        },
+        {
+          "title": "Per 1 kW of panels",
+          "type": "stats",
+          "items": [
+            {"value": "1,754 kWh", "label": "a year in Phoenix", "tone": "ok"},
+            {"value": "1,290 kWh", "label": "a year in New York", "tone": "warn"}
+          ]
+        }
+      ],
+      "widths": [2, 1]
+    }
+  ],
+  "source": "NREL PVWatts v8 (south-facing, 20° tilt, 14.08% losses); FHWA VM-1 2023; EPA ratings; 430 W panels; our arithmetic"
+}

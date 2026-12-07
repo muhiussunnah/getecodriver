@@ -1,0 +1,150 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/best-extension-cord-for-level-2-ev-charger-infographic.webp",
+  "slug": "best-extension-cord-for-level-2-ev-charger",
+  "kicker": "Level 2 extension cords",
+  "title": "Is there a safe extension cord for a Level 2 charger?",
+  "subtitle": "What the manuals, the electrical code and the physics say, and the safe fixes.",
+  "hero": {
+    "value": "6 ft",
+    "label": "is the longest power cord a plug-in Level 2 charger may have under the NEC",
+    "note": "electrical training ALLIANCE summary of NEC 625.44"
+  },
+  "sections": [
+    {
+      "type": "fact",
+      "title": "What the manuals say",
+      "icon": "alert",
+      "tone": "amber",
+      "text": "Tesla's Mobile Connector manual rules out extension cords, multi-outlet adapters, conversion plugs and power strips. ChargePoint ships Home Flex with an 18-inch input cord and puts the outlet right beside the charger."
+    },
+    {
+      "type": "bars",
+      "title": "Heat at one worn contact",
+      "icon": "thermo",
+      "unit": "x",
+      "max": 17,
+      "items": [
+        {
+          "label": "12 A, 120 V outlet",
+          "value": 1.0,
+          "text": "1.0x"
+        },
+        {
+          "label": "24 A",
+          "value": 4.0,
+          "text": "4.0x"
+        },
+        {
+          "label": "32 A, NEMA 14-50",
+          "value": 7.1,
+          "text": "7.1x"
+        },
+        {
+          "label": "40 A, plug-in maximum",
+          "value": 11.1,
+          "text": "11.1x"
+        },
+        {
+          "label": "48 A, hardwired",
+          "value": 16.0,
+          "text": "16.0x"
+        }
+      ],
+      "note": "Heat = current squared x resistance, compared with 12 A at the same contact. Our arithmetic."
+    },
+    {
+      "type": "table",
+      "title": "Cable length from the maker",
+      "icon": "tool",
+      "columns": [
+        "Charger",
+        "Cable"
+      ],
+      "rows": [
+        [
+          "Tesla Gen 2 Mobile Connector",
+          "20 ft"
+        ],
+        [
+          "ChargePoint Home Flex",
+          "23 ft"
+        ],
+        [
+          "Emporia Classic",
+          "25 ft"
+        ],
+        [
+          "Wallbox Pulsar Plus",
+          "25 ft"
+        ]
+      ],
+      "note": "From each maker's manual, datasheet or sell sheet."
+    },
+    {
+      "type": "steps",
+      "title": "Safe fixes when the cable won't reach",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Measure first",
+          "text": "Outlet or wall to charge port, plus slack for the cable.",
+          "icon": "tool"
+        },
+        {
+          "title": "Choose a longer cable",
+          "text": "Level 2 chargers ship with 23 to 25 ft cables.",
+          "icon": "car"
+        },
+        {
+          "title": "Move or add the outlet",
+          "text": "A licensed electrician does it, with a permit.",
+          "icon": "law"
+        },
+        {
+          "title": "Hardwire the charger",
+          "text": "Mount it where you park; hardwiring also allows 48 A.",
+          "icon": "spark"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Numbers to know",
+      "icon": "info",
+      "items": [
+        {
+          "value": "125%",
+          "label": "circuit sizing for continuous EV charging",
+          "icon": "percent",
+          "tone": "blue"
+        },
+        {
+          "value": "18 in",
+          "label": "length of the ChargePoint Home Flex input cord",
+          "icon": "tool",
+          "tone": "green"
+        },
+        {
+          "value": "13 ft",
+          "label": "Tesla's outlet-to-port distance for its 20 ft cable",
+          "icon": "car",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "About J1772 and NACS extension cables",
+      "icon": "shield",
+      "tone": "amber",
+      "text": "Purpose-built extension cables exist, but listing claims vary. UL says a Recognized Component mark is not a certification for a complete product. Ask for the full listing and the charger maker's approval first."
+    }
+  ],
+  "sources": [
+    "Tesla Gen 2 Mobile Connector owner's manual",
+    "ChargePoint Home Flex installation guide and datasheet; Emporia sell sheet and installation guide",
+    "Wallbox Pulsar Plus datasheet; electrical training ALLIANCE NEC Article 625 summary",
+    "UL Solutions; Ford Safety Recall 18S24"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "file": "../assets/images/how-much-does-level-2-charger-increase-electric-bill-by-state.webp",
+  "slug": "how-much-does-level-2-charger-increase-electric-bill",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "EV charging on your bill",
+  "title": "Average driving adds $35 to $129 a month, by state",
+  "subtitle": "925 miles a month at 30 kWh per 100 miles = 277.5 kWh, priced at each state's average home rate.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Added to the monthly bill",
+          "type": "bars",
+          "unit": "",
+          "max": 140,
+          "items": [
+            {"label": "North Dakota, 12.62¢", "value": 35.02, "text": "$35.02", "tone": "ok"},
+            {"label": "Texas, 16.01¢", "value": 44.43, "text": "$44.43", "tone": "ok"},
+            {"label": "U.S. average, 18.19¢", "value": 50.48, "text": "$50.48", "tone": "teal"},
+            {"label": "Michigan, 21.88¢", "value": 60.72, "text": "$60.72", "tone": "teal"},
+            {"label": "New York, 29.17¢", "value": 80.95, "text": "$80.95", "tone": "warn"},
+            {"label": "California, 32.35¢", "value": 89.77, "text": "$89.77", "tone": "warn"},
+            {"label": "Hawaii, 46.64¢", "value": 129.43, "text": "$129.43", "tone": "bad"}
+          ]
+        },
+        {
+          "title": "The formula",
+          "type": "steps",
+          "items": [
+            {"title": "Miles a month", "text": "925 is the FHWA average."},
+            {"title": "x kWh per mile", "text": "0.30 for a 30 kWh/100 mi EV."},
+            {"title": "x price per kWh", "text": "From your bill or EIA."}
+          ]
+        }
+      ],
+      "widths": [2, 1]
+    }
+  ],
+  "source": "EIA Electric Power Monthly table 5.6.B (Jan-Sep 2026); FHWA Highway Statistics VM-1 (2023); our arithmetic"
+}

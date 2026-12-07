@@ -1,65 +1,148 @@
 {
   "slug": "how-much-does-level-2-charger-increase-electric-bill",
-  "title": "How Much Does Level 2 Charger Increase Electric Bill: Technical Guide & Diagnostic Benchmarks",
+  "title": "How Much Does a Level 2 Charger Increase Your Electric Bill? $50/Month",
   "categorySlug": "ev-charging-and-range",
   "categoryName": "EV Charging & Range",
-  "description": "Comprehensive guide to how much does level 2 charger increase electric bill. Learn diagnostic protocols, exact engineering specifications, and real-world effi",
+  "type": "info",
+  "description": "Level 2 charging adds about $50 a month for 925 miles at the 18.19-cent US average: $35 in North Dakota to $129 in Hawaii. Formula, tables and TOU tips.",
   "datePublished": "2026-12-29T22:51:35+00:00",
   "dateModified": "2026-12-29T22:51:35+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
   "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/emporia-charger.webp",
-  "directAnswer": "Driving 1,000 miles per month with a Level 2 home charger adds approximately $35 to $45 to an electric bill based on average US utility rates of $0.15 per kilowatt-hour and 3.3 mi/kWh vehicle efficiency. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "products": [
+    {
+      "key": "emporia-level-2-charger",
+      "score": 9.6,
+      "bestFor": "Off-peak scheduling and a monthly charging report"
+    },
+    {
+      "key": "emporia-vue-3-energy-monitor",
+      "score": 9.3,
+      "bestFor": "Measuring what charging adds to the bill"
+    },
+    {
+      "key": "chargepoint-home-flex",
+      "score": 9.0
+    }
+  ],
+  "intro": "<p>A Level 2 charger raises your electric bill by the energy your car takes in, not by anything the charger does on its own. For average US driving that is about $50 a month, and a {{link:emporia-level-2-charger|smart Level 2 charger with time-of-use scheduling}} can push most of it into the cheapest hours.</p><p>This guide gives the formula, monthly costs by miles driven and by state, time-of-use examples and the charger's own standby use. Prices and mileage come from the EIA, FHWA, EPA, utilities and ENERGY STAR; the monthly costs are our arithmetic.</p>",
+  "directAnswer": "Level 2 charging adds about $50 a month to the average US electric bill. That is 925 miles, the FHWA average, in an EV rated 30 kWh per 100 miles, at the EIA's 2026 average residential price of 18.19 cents per kWh: 277.5 kWh, or $50.48 (our arithmetic). The same driving costs $35.02 in North Dakota and $129.43 in Hawaii. The charger itself adds about $0.37 a month in standby power.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Kilowatt-Hour Cost] -> [Miles Driven per Month] -> [$30 to $50/mo average].",
-    "Primary Indicator: Driving 1,000 miles per month with a Level 2 home charger adds approximately $35 to $45 to an electric bill based on ave...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Average:</b> 925 miles a month at 30 kWh per 100 miles uses 277.5 kWh, which adds $50.48 at 18.19 cents per kWh (our arithmetic).",
+    "<b>By state:</b> the same driving adds $35.02 a month in North Dakota and $129.43 in Hawaii, at EIA prices for January to September 2026.",
+    "<b>Losses:</b> EPA ratings already include charging losses; divide only battery-side kWh by Level 2's 89.4% efficiency.",
+    "<b>Time of use:</b> on PG&E's EV2-A plan, 277.5 kWh costs $63.83 off-peak against $149.85 at the summer peak (our arithmetic).",
+    "<b>The charger:</b> Emporia's ENERGY STAR listing shows 2.81 W with no car connected, about $0.37 a month."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of How Much Does Level 2 Charger Increase Electric Bill",
-      "content": "<p>Driving 1,000 miles per month with a Level 2 home charger adds approximately $35 to $45 to an electric bill based on average US utility rates of $0.15 per kilowatt-hour and 3.3 mi/kWh vehicle efficiency.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>how much does level 2 charger increase electric bill</strong>, the core mechanical interaction centers on <code>[Kilowatt-Hour Cost] -> [Miles Driven per Month] -> [$30 to $50/mo average]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "How much does a Level 2 charger add to your electric bill?",
+      "content": "<p>For average driving, about $50 a month. An EV rated 30 kWh per 100 miles that covers 925 miles uses 277.5 kWh, which costs $50.48 at the EIA's US average residential price of 18.19 cents per kWh for January to September 2026 (our arithmetic).</p><p>The charger is not what costs money; the energy the car takes in is. The bill grows with three things: the miles you drive, how efficient your car is and the price you pay per kWh.</p><div class=\"scroll\"><table><thead><tr><th>Miles per month</th><th>25 kWh/100 mi</th><th>30 kWh/100 mi</th><th>35 kWh/100 mi</th><th>48 kWh/100 mi</th></tr></thead><tbody><tr><td>500</td><td>$22.74</td><td>$27.29</td><td>$31.83</td><td>$43.66</td></tr><tr><td>925 (US average)</td><td>$42.06</td><td>$50.48</td><td>$58.89</td><td>$80.76</td></tr><tr><td>1,250</td><td>$56.84</td><td>$68.21</td><td>$79.58</td><td>$109.14</td></tr><tr><td>1,500</td><td>$68.21</td><td>$81.86</td><td>$95.50</td><td>$130.97</td></tr><tr><td>2,000</td><td>$90.95</td><td>$109.14</td><td>$127.33</td><td>$174.62</td></tr></tbody></table></div><p>Monthly costs at 18.19 cents per kWh (our arithmetic). The columns match 2026 EPA ratings on fueleconomy.gov: Tesla Model Y Long Range RWD 25 kWh per 100 miles, Hyundai Ioniq 5 RWD 30, Chevrolet Equinox EV AWD with the 19 kW charger 35, and Chevrolet Silverado EV Extended Range WT 48.</p><p>The 925-mile row is the national average: FHWA's Highway Statistics put light-duty vehicles at 11,106 miles each in 2023. For per-mile and per-session costs, including public fast charging, see <a href=\"/how-much-does-it-cost-to-charge-an-electric-car/\">how much it costs to charge an electric car</a>.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for How Much Does Level 2 Charger Increase Electric Bill",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>how much does level 2 charger increase electric bill</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "How much does EV charging add to the bill in your state?",
+      "content": "<p>Your state's electricity price matters more than the charger. The same 277.5 kWh a month adds $35.02 in North Dakota and $129.43 in Hawaii at EIA average residential prices for January to September 2026 (our arithmetic).</p><figure class=\"diagram\"><img src=\"/assets/images/how-much-does-level-2-charger-increase-electric-bill-by-state.webp\" alt=\"Diagram: monthly cost of 277.5 kWh of EV charging, 925 miles at 30 kWh per 100 miles, at each state's average residential price. North Dakota at 12.62 cents: $35.02. Texas at 16.01 cents: $44.43. U.S. average at 18.19 cents: $50.48. Michigan at 21.88 cents: $60.72. New York at 29.17 cents: $80.95. California at 32.35 cents: $89.77. Hawaii at 46.64 cents: $129.43. Formula: miles a month times kWh per mile times price per kWh.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>The same 925 miles a month costs nearly four times as much in Hawaii as in North Dakota (EIA prices for January to September 2026; our arithmetic).</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>State</th><th>Average home price per kWh</th><th>Added per month</th><th>Added per year</th></tr></thead><tbody><tr><td>North Dakota</td><td>12.62&cent;</td><td>$35.02</td><td>$420.25</td></tr><tr><td>Idaho</td><td>13.14&cent;</td><td>$36.46</td><td>$437.56</td></tr><tr><td>Louisiana</td><td>13.28&cent;</td><td>$36.85</td><td>$442.22</td></tr><tr><td>Florida</td><td>15.25&cent;</td><td>$42.32</td><td>$507.82</td></tr><tr><td>Texas</td><td>16.01&cent;</td><td>$44.43</td><td>$533.13</td></tr><tr><td>U.S. average</td><td>18.19&cent;</td><td>$50.48</td><td>$605.73</td></tr><tr><td>Illinois</td><td>19.22&cent;</td><td>$53.34</td><td>$640.03</td></tr><tr><td>Michigan</td><td>21.88&cent;</td><td>$60.72</td><td>$728.60</td></tr><tr><td>New Jersey</td><td>24.14&cent;</td><td>$66.99</td><td>$803.86</td></tr><tr><td>New York</td><td>29.17&cent;</td><td>$80.95</td><td>$971.36</td></tr><tr><td>Massachusetts</td><td>30.27&cent;</td><td>$84.00</td><td>$1,007.99</td></tr><tr><td>California</td><td>32.35&cent;</td><td>$89.77</td><td>$1,077.26</td></tr><tr><td>Hawaii</td><td>46.64&cent;</td><td>$129.43</td><td>$1,553.11</td></tr></tbody></table></div><p>Prices are EIA year-to-date averages from Electric Power Monthly table 5.6.B, and your utility's price can differ. Costs assume 925 miles a month at 30 kWh per 100 miles (our arithmetic). To use your own numbers, multiply your monthly kWh by the price on your bill.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>how much does level 2 charger increase electric bill</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "How do you calculate your own monthly increase?",
+      "content": "<p>Multiply miles per month by kWh per mile, divide by charging efficiency and multiply by your price per kWh. Skip the efficiency step when you use the EPA rating, because EPA says its figures already include charging losses.</p><ol><li><b>Miles per month:</b> read your odometer a month apart. FHWA's average of 11,106 miles a year works out to about 925 a month.</li><li><b>kWh per mile:</b> divide the EPA kWh per 100 miles on fueleconomy.gov by 100. A car rated 30 kWh per 100 miles uses 0.30 kWh a mile.</li><li><b>Charging efficiency:</b> EPA says its MPGe values include charging losses and assume Level 2 AC charging, so use 100% with EPA numbers. If you start from the energy the battery received, divide by about 89.4%, the Level 2 wall-to-battery efficiency measured in a Vermont field study.</li><li><b>Price per kWh:</b> divide your bill's energy charges by the kWh billed, or use your plan's off-peak price if you charge at night.</li></ol><p>Example with battery-side data: if the car's app shows 250 kWh added in a month, the wall supplied about 279.6 kWh at 89.4% efficiency. At 18.19 cents per kWh, that adds $50.87 (our arithmetic).</p><p>EPA's 33.7 kWh-per-gallon equivalence ties the two label numbers together: a car rated 100 MPGe uses 33.7 kWh per 100 miles. Expect a higher figure in winter; see <a href=\"/how-much-does-cold-weather-reduce-ev-range/\">how much cold weather reduces EV range</a>.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>how much does level 2 charger increase electric bill</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "Does a Level 2 charger cost more to run than Level 1?",
+      "content": "<p>No. Your utility charges the same price for a kWh whichever charger draws it, and Level 2 wastes less energy getting it into the battery. A Vermont field study of 115 home charges measured 89.4% wall-to-battery efficiency on Level 2 and 83.8% on Level 1.</p><div class=\"scroll\"><table><thead><tr><th>Charging level</th><th>Wall-to-battery efficiency</th><th>Wall kWh for 3,000 kWh into the battery</th><th>Cost per year at 18.19&cent;</th></tr></thead><tbody><tr><td>Level 1 (120 V)</td><td>83.8%</td><td>3,580</td><td>$651.19</td></tr><tr><td>Level 2 (240 V)</td><td>89.4%</td><td>3,356</td><td>$610.40</td></tr></tbody></table></div><p>The gap is 224 kWh, or $40.79 a year, in Level 2's favor (our arithmetic from Sears and colleagues, 2014). The measurements and the reasons behind them are in <a href=\"/level-1-vs-level-2-charger-energy-efficiency-comparison/\">Level 1 vs Level 2 charging efficiency</a>.</p><p>The real extra cost of Level 2 is the installation, which is a one-time expense rather than a monthly one. Speed also helps the bill indirectly, because a full charge fits inside a shorter off-peak window; see <a href=\"/how-long-does-a-40-amp-level-2-charger-take-to-charge/\">how long a 40-amp Level 2 charger takes</a>.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "How much can a time-of-use rate lower the bill?",
+      "content": "<p>A lot, if your utility offers one and you charge in the cheap hours. On PG&E's EV2-A plan, 277.5 kWh costs $63.83 at the 23-cent summer off-peak price and $149.85 at the 54-cent peak price (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>Plan and period</th><th>Hours</th><th>Price per kWh</th><th>277.5 kWh a month</th></tr></thead><tbody><tr><td>PG&E EV2-A, summer off-peak</td><td>Midnight to 3 p.m.</td><td>23&cent;</td><td>$63.83</td></tr><tr><td>PG&E EV2-A, summer partial-peak</td><td>3 to 4 p.m. and 9 p.m. to midnight</td><td>43&cent;</td><td>$119.33</td></tr><tr><td>PG&E EV2-A, summer peak</td><td>4 to 9 p.m.</td><td>54&cent;</td><td>$149.85</td></tr><tr><td>Georgia Power Overnight Advantage, super off-peak</td><td>11 p.m. to 7 a.m., every day</td><td>2.1859&cent; base price</td><td>Fuel, taxes and fees extra</td></tr><tr><td>Georgia Power Overnight Advantage, on-peak</td><td>2 to 7 p.m., weekdays June to September</td><td>29.7868&cent; base price</td><td>Fuel, taxes and fees extra</td></tr></tbody></table></div><p>PG&E prices are from its EV rate page; monthly costs are our arithmetic. Georgia Power says its listed prices leave out fuel costs and other taxes and fees, and the plan carries a 12-month commitment.</p><p>AFDC notes that some utilities offer residential time-of-use rates or other rate incentives for charging owners. Check whether a plan covers the whole home or only the charger, and compare a year of your usage before you switch.</p><p>Then set the schedule in the car or the charger app so charging starts after the cheap window opens. Emporia lists custom charging schedules, time-of-use scheduling and a monthly charging report for its charger.</p>{{product:emporia-level-2-charger}}"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>how much does level 2 charger increase electric bill</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "How much electricity does the charger itself use?",
+      "content": "<p>Very little. Emporia's ENERGY STAR listing shows 2.81 watts with no car connected. Drawing 2.81 watts all month uses about 2.05 kWh, which costs $0.37 at 18.19 cents per kWh (our arithmetic).</p><ul><li><b>No vehicle mode:</b> 2.81 W measured, against a 3.6 W ENERGY STAR allowance for this model.</li><li><b>Idle mode:</b> 5.03 W measured, against a 22.8 W allowance.</li><li><b>Charging at full current:</b> 136.72 W of total loss, about 1.2% of the charger's 11.52 kW maximum output (our arithmetic).</li></ul><p>These figures come from ENERGY STAR's certified listing for the Emporia EMEVSE1. They are already inside your meter reading, so they need no separate line in your budget. The car's own energy use while parked is a separate topic, covered in <a href=\"/phantom-drain-in-electric-cars-causes-and-prevention/\">phantom drain in electric cars</a>.</p>{{product:emporia-vue-3-energy-monitor}}"
+    },
+    {
+      "heading": "How can you see what EV charging adds to your bill?",
+      "content": "<p>Measure it. A smart charger or a circuit-level energy monitor records the kWh going to the car, so you can multiply real kWh by your rate instead of estimating.</p><ul><li><b>Charger app:</b> Emporia lists a monthly charging report and a real-time charging rate. ChargePoint lists power measurement accurate to plus or minus 2% for the Home Flex, with readings stored every 15 minutes.</li><li><b>Panel monitor:</b> a clamp on the charger circuit records its kWh separately from the rest of the house.</li><li><b>Bill comparison:</b> compare the kWh billed with the same month a year earlier, before the EV, and allow for weather.</li></ul><p>For scale, the EIA says the average US residential customer bought 10,791 kWh in 2022, about 899 kWh a month. Average EV driving at 277.5 kWh adds about 31% to that (our arithmetic).</p><p>Adding a Level 2 circuit also needs a panel that can carry it. AFDC notes that some homes may lack the capacity, recommends a qualified electrician and says permits may be required. Sizing is covered in <a href=\"/how-many-amps-do-i-need-for-level-2-home-charger/\">how many amps a Level 2 home charger needs</a>.</p>{{product:chargepoint-home-flex}}"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/how-much-does-level-2-charger-increase-electric-bill-infographic.webp",
+    "alt": "Infographic: how much Level 2 charging adds to an electric bill. $50.48 a month for 925 miles, the FHWA average, in an EV using 30 kWh per 100 miles, at the EIA US average of 18.19 cents per kWh (our arithmetic). Formula: miles per month times kWh per mile, divided by charging efficiency only for battery-side kWh, times price per kWh. By miles: 500 miles $27.29, 925 miles $50.48, 1,250 miles $68.21, 1,500 miles $81.86, 2,000 miles $109.14. By state: North Dakota $35.02, Texas $44.43, U.S. average $50.48, New York $80.95, California $89.77, Hawaii $129.43 a month. PG&E EV2-A: $63.83 at the 23-cent off-peak price versus $149.85 at the 54-cent summer peak. The Emporia charger draws 2.81 W with no car connected, about $0.37 a month; Level 2 is 89.4% efficient versus 83.8% for Level 1.",
+    "caption": "What Level 2 charging adds to a monthly electric bill, by miles, by state and by rate plan, in one image.",
+    "width": 1200,
+    "height": 4288
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding how much does level 2 charger increase electric bill?",
-      "answer": "The most critical factor is driving 1,000 miles per month with a level 2 home charger adds approximately $35 to $45 to an electric bill based on average us utility rates of $0.15 per kilowatt-hour and 3.3 mi/kwh vehicle efficiency. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Does a Level 2 charger use electricity when it is not charging?",
+      "answer": "A little. Emporia's ENERGY STAR listing shows 2.81 watts with no car connected, about 2.05 kWh a month. That costs about $0.37 at the 18.19-cent US average price (our arithmetic), far less than the roughly $50 a month that average charging adds."
     },
     {
-      "question": "Can ignoring issues with how much does level 2 charger increase electric bill cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Is it cheaper to charge an EV at night?",
+      "answer": "Only if your utility prices power by time of day. On PG&E's EV2-A plan, summer off-peak power from midnight to 3 p.m. costs 23 cents per kWh, against 54 cents from 4 to 9 p.m. On a flat rate, every hour costs the same."
     },
     {
-      "question": "How often should how much does level 2 charger increase electric bill be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "How many kWh does an EV add to a monthly bill?",
+      "answer": "About 277.5 kWh for average driving: 925 miles a month at 30 kWh per 100 miles (our arithmetic). A Tesla Model Y Long Range RWD, rated 25 kWh per 100 miles, would use about 231 kWh; a Chevrolet Silverado EV Extended Range WT, rated 48, would use 444 kWh."
     },
     {
-      "question": "Does addressing how much does level 2 charger increase electric bill directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Will an EV double my electric bill?",
+      "answer": "Usually not. The EIA says the average US home bought about 899 kWh a month in 2022. Average EV driving adds about 277.5 kWh, roughly 31% more (our arithmetic). High-mileage drivers and homes that use little power will see a bigger share."
+    },
+    {
+      "question": "Does charging at 48 amps cost more than at 32 amps?",
+      "answer": "No. You pay per kWh, and the car needs the same kWh at 32 or 48 amps. Higher current only shortens the session, which helps a full charge fit inside a short off-peak window. Use the charger's schedule to pick the cheap hours."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EIA Electric Power Monthly, table 5.6.B: Average price of electricity by state, year to date through September 2026",
+      "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b"
+    },
+    {
+      "name": "FHWA Highway Statistics 2023, table VM-1 (11,106 miles per light-duty vehicle)",
+      "url": "https://www.fhwa.dot.gov/policyinformation/statistics/2023/pdf/vm1.pdf"
+    },
+    {
+      "name": "EPA: Fuel economy and EV range testing (MPGe includes charging losses; 33.7 kWh per gallon)",
+      "url": "https://www.epa.gov/greenvehicles/fuel-economy-and-ev-range-testing"
+    },
+    {
+      "name": "fueleconomy.gov: 2026 electric vehicle ratings (kWh per 100 miles)",
+      "url": "https://www.fueleconomy.gov/feg/byfuel/EV2026.shtml"
+    },
+    {
+      "name": "Sears, Roberts and Glitman (2014): A comparison of electric vehicle Level 1 and Level 2 charging efficiency, IEEE",
+      "url": "https://ieeexplore.ieee.org/document/7046253"
+    },
+    {
+      "name": "PG&E: Electric vehicle rate plans (EV2-A prices and hours)",
+      "url": "https://www.pge.com/en/account/rate-plans/find-your-best-rate-plan/electric-vehicles.html"
+    },
+    {
+      "name": "Georgia Power: Overnight Advantage rate plan",
+      "url": "https://georgiapower.com/residential/rate-plans/overnight-advantage.html"
+    },
+    {
+      "name": "ENERGY STAR certified EV charger listing: Emporia EMEVSE1 (standby, idle and operating losses)",
+      "url": "https://www.energystar.gov/productfinder/product/certified-evse-ac-output/details/2397026"
+    },
+    {
+      "name": "Emporia Classic Smart EV Charger sell sheet (scheduling and charging reports)",
+      "url": "https://cdn.emporiaenergy.com/products/c1/classic-ev-charger-sell-sheet.pdf"
+    },
+    {
+      "name": "ChargePoint Home Flex specifications (power measurement accuracy)",
+      "url": "https://docs.chargepoint.com/ref-docs-sec/content/pdfs/home/cph50/cph50-ds.pdf"
+    },
+    {
+      "name": "EIA FAQ: How much electricity does an American home use?",
+      "url": "https://www.eia.gov/tools/faqs/faq.php?id=97&t=3"
+    },
+    {
+      "name": "AFDC: Charging electric vehicles at home (time-of-use rates, capacity, permits)",
+      "url": "https://afdc.energy.gov/fuels/electricity-charging-home"
+    },
+    {
+      "name": "Monthly and yearly costs, kWh and shares: Get Eco Driver arithmetic"
     }
   ]
 }
