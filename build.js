@@ -172,7 +172,7 @@ ${prevTag}${nextTag}<link rel="icon" type="image/x-icon" href="/favicon.ico?v=3.
 ${page.image ? `<meta property="og:image" content="${SITE.url}${page.image}">
 ` : ''}<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1F4D3A">
-<link rel="stylesheet" href="/assets/css/style.css?v=4.1">
+<link rel="stylesheet" href="/assets/css/style.css?v=4.2">
 ${schemaBlocks}`;
 }
 
@@ -921,6 +921,48 @@ const homeCatCards = SITE.categories.map(c => {
   `;
 }).join('');
 
+// Homepage hero slider. Each slide points at a live article; its title and text
+// come from that article's JSON so the slider can never link to a missing page.
+// If a slug is not live, the newest live article in the same category is used.
+const HERO_SLIDES = [
+  { slug: 'how-much-does-cold-weather-reduce-ev-range', category: 'ev-charging-and-range',
+    img: 'slide-1-ev-charging.webp', alt: 'Electric vehicle charging at modern rapid station',
+    badge: '⚡ EV Charging & Range', btn: 'Read the EV range guide' },
+  { slug: 'most-fuel-efficient-highway-speed', category: 'fuel-economy-and-hypermiling',
+    img: 'slide-2-aerodynamic-hypermiling.webp', alt: 'Aerodynamic hybrid vehicle cruising along coastal highway',
+    badge: '🌱 Fuel Economy & Hypermiling', btn: 'Read the highway speed guide' },
+  { slug: 'signs-hybrid-battery-is-dying', category: 'hybrid-powertrains',
+    img: 'slide-3-hybrid-telemetry.webp', alt: 'Driver cockpit view showing hybrid regenerative telemetry',
+    badge: '🔋 Hybrid Powertrains', btn: 'Read the hybrid battery guide' },
+];
+const heroSlides = HERO_SLIDES.map(s => {
+  const art = BY_SLUG[s.slug] || articles.find(a => a.categorySlug === s.category);
+  if (!art) { console.warn(`⚠️ Hero slide skipped: no live article for ${s.slug}`); return null; }
+  if (art.slug !== s.slug) console.warn(`⚠️ Hero slide ${s.slug} is not live; using ${art.slug}`);
+  return { ...s, art };
+}).filter(Boolean);
+const heroSliderHtml = heroSlides.length === 0 ? '' : `
+  <section class="hero-slider" aria-label="Featured Efficiency Highlights">
+    <div class="slider-track">
+${heroSlides.map((s, i) => `      <div class="slide${i === 0 ? ' active' : ''}">
+        <img src="/assets/images/${s.img}?v=3.0" alt="${escAttr(s.alt)}" class="slide-img" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'}>
+        <div class="slide-overlay">
+          <div class="slide-content">
+            <span class="slide-badge">${s.badge}</span>
+            <h2 class="slide-title">${escAttr(s.art.title).replace(/ ([^ ]+)$/, '&nbsp;$1')}</h2>
+            <p class="slide-desc">${escAttr(s.art.description)}</p>
+            <a href="/${s.art.slug}/" class="slide-btn">${s.btn} &rarr;</a>
+          </div>
+        </div>
+      </div>`).join('\n')}
+    </div>
+    <button class="slider-arrow prev" aria-label="Previous slide" onclick="moveSlide(-1)">&#10094;</button>
+    <button class="slider-arrow next" aria-label="Next slide" onclick="moveSlide(1)">&#10095;</button>
+    <div class="slider-dots">
+${heroSlides.map((s, i) => `      <button class="dot${i === 0 ? ' active' : ''}" onclick="setSlide(${i})" aria-label="Go to Slide ${i + 1}"></button>`).join('\n')}
+    </div>
+  </section>`;
+
 for (let pageNum = 1; pageNum <= totalHomePages; pageNum++) {
   const isFirstPage = pageNum === 1;
   const pageArticles = articles.slice((pageNum - 1) * POSTS_PER_PAGE, pageNum * POSTS_PER_PAGE);
@@ -955,60 +997,7 @@ ${renderHead({
 ${renderHeader(pagePath)}
 
 <main id="main" class="wrap">
-  <!-- Hero Featured Slider with 3 WebP Images -->
-  <section class="hero-slider" aria-label="Featured Efficiency Highlights">
-    <div class="slider-track">
-      <!-- Slide 1: EV Charging & Range -->
-      <div class="slide active">
-        <img src="/assets/images/slide-1-ev-charging.webp?v=3.0" alt="Electric vehicle charging at modern rapid station" class="slide-img" fetchpriority="high">
-        <div class="slide-overlay">
-          <div class="slide-content">
-            <span class="slide-badge">⚡ EV Charging & Range</span>
-            <h2 class="slide-title">Why Does EV Range Drop in Winter? The Cold Penalty Solved</h2>
-            <p class="slide-desc">Explore the exact electrochemistry behind cold-weather lithium-ion resistance, cabin heat pumps vs resistive heaters, and battery preconditioning.</p>
-            <a href="/why-does-ev-range-drop-in-winter/" class="slide-btn">Read EV Range Guide &rarr;</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Slide 2: Hypermiling & Aerodynamics -->
-      <div class="slide">
-        <img src="/assets/images/slide-2-aerodynamic-hypermiling.webp?v=3.0" alt="Aerodynamic hybrid vehicle cruising along coastal highway" class="slide-img" loading="lazy">
-        <div class="slide-overlay">
-          <div class="slide-content">
-            <span class="slide-badge">🌱 Hypermiling & Aerodynamics</span>
-            <h2 class="slide-title">Does AC Use More Gas Than Windows Down? The 45 MPH Rule</h2>
-            <p class="slide-desc">SAE wind tunnel testing proves exactly when aerodynamic drag overtakes AC compressor load. Master your highway hypermiling strategy.</p>
-            <a href="/does-ac-use-more-gas-than-windows-down/" class="slide-btn">Read Aerodynamics Guide &rarr;</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Slide 3: Hybrid Powertrain Energy Recovery -->
-      <div class="slide">
-        <img src="/assets/images/slide-3-hybrid-telemetry.webp?v=3.0" alt="Driver cockpit view showing hybrid regenerative telemetry" class="slide-img" loading="lazy">
-        <div class="slide-overlay">
-          <div class="slide-content">
-            <span class="slide-badge">🔋 Hybrid Powertrains</span>
-            <h2 class="slide-title">How Does Hybrid Regenerative Braking Work? Recapturing 70% Energy</h2>
-            <p class="slide-desc">Understand how permanent magnet motor-generators reverse torque into battery charge, brake-by-wire hydraulic blending, and real MPG gains.</p>
-            <a href="/how-does-hybrid-regenerative-braking-work/" class="slide-btn">Read Powertrain Guide &rarr;</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Controls -->
-    <button class="slider-arrow prev" aria-label="Previous slide" onclick="moveSlide(-1)">&#10094;</button>
-    <button class="slider-arrow next" aria-label="Next slide" onclick="moveSlide(1)">&#10095;</button>
-
-    <!-- Dots -->
-    <div class="slider-dots">
-      <button class="dot active" onclick="setSlide(0)" aria-label="Go to Slide 1"></button>
-      <button class="dot" onclick="setSlide(1)" aria-label="Go to Slide 2"></button>
-      <button class="dot" onclick="setSlide(2)" aria-label="Go to Slide 3"></button>
-    </div>
-  </section>
+  <!-- Hero Featured Slider (built from HERO_SLIDES) -->${heroSliderHtml}
 
   <!-- Custom Core Categories Grid -->
   <section style="margin: 2rem 0;">
@@ -1118,7 +1107,7 @@ ${AHREFS_ANALYTICS}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page Not Found | ${SITE.name}</title>
 <meta name="robots" content="noindex, follow">
-<link rel="stylesheet" href="/assets/css/style.css?v=4.1">
+<link rel="stylesheet" href="/assets/css/style.css?v=4.2">
 </head>
 <body>
 
