@@ -614,6 +614,56 @@
         "Not for double-walled receiver tubes",
         "Locks the shank only, not the cargo"
       ]
+    },
+    "scangauge-3": {
+      "name": "ScanGauge 3 Touch-Screen OBD2 Vehicle Monitor",
+      "short": "ScanGauge 3",
+      "image": "/assets/images/products/scangauge-3.svg",
+      "illustration": true,
+      "query": "ScanGauge 3 touch screen OBD2 gauge",
+      "bestFor": "Up to 9 live gauges, including instant MPG",
+      "score": 9.6,
+      "specs": [
+        "4.3-inch color touch screen",
+        "Up to 9 gauges at once",
+        "Stores up to 50 custom X-Gauges",
+        "Wi-Fi firmware updates"
+      ],
+      "blurb": "The newer ScanGauge puts instant MPG, average MPG and up to seven more live readings on one touch screen, with no phone or app needed.",
+      "pros": [
+        "No phone, app or subscription needed",
+        "Auto scan finds vehicle-specific X-Gauges",
+        "Reads and clears check-engine codes"
+      ],
+      "cons": [
+        "Wi-Fi updates need a 2.4 GHz network",
+        "Not for big-rig J1939 or J1708 diesels"
+      ]
+    },
+    "obdlink-mx-plus": {
+      "name": "OBDLink MX+ Bluetooth OBD2 Scanner",
+      "short": "OBDLink MX+",
+      "image": "/assets/images/products/obdlink-mx-plus.svg",
+      "illustration": true,
+      "query": "OBDLink MX+ Bluetooth OBD2 scanner",
+      "bestFor": "Low-drain adapter you can leave plugged in",
+      "score": 9.4,
+      "specs": [
+        "Bluetooth 3.0 adapter",
+        "Works with iOS, Android and Windows",
+        "Reads Ford MS-CAN and GM SW-CAN",
+        "BatterySaver mode draws 2 mA"
+      ],
+      "blurb": "A Bluetooth OBD2 adapter with automatic sleep, so it can stay in the port and feed instant MPG, speed and airflow to a phone app.",
+      "pros": [
+        "Automatic sleep and wake-up",
+        "Free OBDLink app estimates fuel economy",
+        "3-year warranty"
+      ],
+      "cons": [
+        "Pairing needs a press of its Connect button",
+        "Extra features depend on the app you use"
+      ]
     }
   },
   "categoryDefaults": {

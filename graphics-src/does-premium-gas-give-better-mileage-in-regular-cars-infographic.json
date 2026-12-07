@@ -1,0 +1,101 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/does-premium-gas-give-better-mileage-in-regular-cars-infographic.webp",
+  "slug": "does-premium-gas-give-better-mileage-in-regular-cars",
+  "kicker": "Fuel grades",
+  "title": "Does premium gas give better mileage in a regular car?",
+  "subtitle": "What AAA, fueleconomy.gov and the EIA say about octane, and when premium is worth it.",
+  "hero": {
+    "value": "$2.1 billion",
+    "label": "wasted on higher-octane gas in cars that did not need it (AAA)",
+    "note": "AAA: no benefit from premium in cars designed for regular"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Octane at the pump",
+      "icon": "drop",
+      "columns": [
+        "Grade",
+        "Octane rating"
+      ],
+      "rows": [
+        [
+          "Regular",
+          "87"
+        ],
+        [
+          "Midgrade",
+          "88-90 (EIA: 89-90)"
+        ],
+        [
+          "Premium",
+          "91-94"
+        ],
+        [
+          "High-altitude regular",
+          "85"
+        ]
+      ],
+      "note": "Octane rating = (research + motor octane) / 2, per the FTC rule."
+    },
+    {
+      "type": "compare",
+      "title": "Which car are you driving?",
+      "icon": "car",
+      "left": {
+        "title": "Built for regular",
+        "icon": "check",
+        "value": "Buy 87",
+        "points": [
+          "Little to no MPG benefit from premium",
+          "Extra cost usually beats fuel savings",
+          "AAA found no benefit"
+        ]
+      },
+      "right": {
+        "title": "Premium recommended",
+        "icon": "info",
+        "value": "+2.7%",
+        "points": [
+          "Average MPG gain in AAA's 2017 tests",
+          "Range: -1% to +7.1%",
+          "Towing, cargo, hard acceleration"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "Do the cost math",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "20-25%",
+          "label": "premium price gap over regular (AAA, 2017)",
+          "icon": "dollar",
+          "tone": "amber"
+        },
+        {
+          "value": "+17%",
+          "label": "higher cost per mile with a 20% gap",
+          "icon": "percent",
+          "tone": "red"
+        }
+      ],
+      "note": "Cost per mile with 2.7% better MPG: 1.20 / 1.027 = 1.17 (our arithmetic)."
+    },
+    {
+      "type": "fact",
+      "title": "Premium required?",
+      "text": "Then always use it. fueleconomy.gov says lower octane than required can damage the engine and emissions system over time.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "fueleconomy.gov: Gasoline octane",
+    "AAA Newsroom: Don't get fueled by premium (December 2017)",
+    "EIA: Octane in depth; FTC automotive fuel ratings rule (16 CFR 306)",
+    "Cost per mile: Get Eco Driver arithmetic"
+  ]
+}

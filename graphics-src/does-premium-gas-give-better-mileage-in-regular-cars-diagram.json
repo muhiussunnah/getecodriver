@@ -1,0 +1,86 @@
+{
+  "file": "../assets/images/does-premium-gas-give-better-mileage-in-regular-cars-octane-grades.webp",
+  "slug": "does-premium-gas-give-better-mileage-in-regular-cars",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Octane explained",
+  "title": "Octane measures knock resistance, not extra MPG",
+  "subtitle": "US pump grades by octane rating, and which one your car needs.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Pump octane rating by grade",
+          "type": "ranges",
+          "unit": "",
+          "min": 84,
+          "max": 95,
+          "items": [
+            {
+              "label": "85, high altitude",
+              "lo": 85,
+              "hi": 85,
+              "text": "85",
+              "tone": "gray"
+            },
+            {
+              "label": "Regular",
+              "lo": 87,
+              "hi": 87,
+              "text": "87",
+              "tone": "ok"
+            },
+            {
+              "label": "Midgrade",
+              "lo": 88,
+              "hi": 90,
+              "text": "88-90",
+              "tone": "teal"
+            },
+            {
+              "label": "Premium",
+              "lo": 91,
+              "hi": 94,
+              "text": "91-94",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "title": "What to buy",
+          "type": "table",
+          "columns": [
+            "Owner's manual says",
+            "Buy"
+          ],
+          "rows": [
+            [
+              "Regular (87)",
+              "Regular"
+            ],
+            [
+              "Premium recommended",
+              "Your choice"
+            ],
+            [
+              "Premium required",
+              "Premium, always"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "fueleconomy.gov:",
+      "text": "For most cars, premium gives little to no benefit under normal driving.",
+      "tone": "ok"
+    }
+  ],
+  "source": "fueleconomy.gov: Gasoline octane (grades, required vs recommended); EIA lists midgrade as 89-90"
+}

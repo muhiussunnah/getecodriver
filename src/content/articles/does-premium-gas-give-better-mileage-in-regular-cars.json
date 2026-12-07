@@ -1,65 +1,132 @@
 {
   "slug": "does-premium-gas-give-better-mileage-in-regular-cars",
-  "title": "Does Premium Gas Give Better Mileage in Regular Cars: Technical Guide & Diagnostic Benchmarks",
+  "title": "Does Premium Gas Give Better Mileage in Regular Cars? Usually Not",
   "categorySlug": "fuel-economy-and-hypermiling",
   "categoryName": "Fuel Economy & Hypermiling",
-  "description": "Comprehensive guide to does premium gas give better mileage in regular cars. Learn diagnostic protocols, exact engineering specifications, and real-world effi",
+  "type": "info",
+  "description": "Premium gas gives little to no MPG gain in cars built for regular 87 octane, says fueleconomy.gov. AAA found no benefit and $2.1 billion wasted.",
   "datePublished": "2026-12-18T14:22:56+00:00",
   "dateModified": "2026-12-18T14:22:56+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
-  "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/scangauge-computer.webp",
-  "directAnswer": "Filling a car designed for 87-octane regular fuel with 91-or-93 premium gasoline yields zero increase in fuel economy because higher octane only resists premature pre-ignition, without adding more thermal energy. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "readTime": "7 min read",
+  "products": [
+    {
+      "key": "scangauge-ii",
+      "score": 9.5,
+      "bestFor": "Watching MPG and ignition timing on each grade"
+    },
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 9.3,
+      "bestFor": "Logging MPG in a phone app"
+    },
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 9.2
+    }
+  ],
+  "intro": "<p>Premium gas does not give better mileage in a car built for regular. Octane measures how well fuel resists knock, not how far a gallon takes you, so an engine designed for 87 octane has little to gain from 91 or 93.</p><p>This guide sums up what fueleconomy.gov, AAA, the EIA and the FTC say: what octane means, when premium is required or only recommended, what happens if you use the wrong grade, and how to check your own car with a {{link:scangauge-ii|plug-in MPG gauge}} and a few tanks of fuel.</p>",
+  "directAnswer": "No. In a car designed for regular 87-octane gas, premium gives little to no gain in gas mileage. fueleconomy.gov says higher octane may help slightly only under severe duty, such as towing in hot weather, and that the extra cost is typically higher than the fuel savings. AAA research found no benefit and estimated that drivers wasted nearly $2.1 billion on higher-octane gas their cars did not need.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Octane Rating] -> [Knock Resistance] -> [Zero MPG improvement].",
-    "Primary Indicator: Filling a car designed for 87-octane regular fuel with 91-or-93 premium gasoline yields zero increase in fuel economy be...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Regular cars:</b> premium brings little to no MPG benefit in normal driving, says fueleconomy.gov.",
+    "<b>Money wasted:</b> AAA estimated drivers spent nearly $2.1 billion on higher-octane gas their cars did not need.",
+    "<b>Premium recommended:</b> in AAA's 2017 tests, MPG rose 2.7% on average (from -1% to +7.1%) under towing, cargo and hard acceleration.",
+    "<b>Premium required:</b> always use it; fueleconomy.gov says lower octane can damage the engine and emissions system over time.",
+    "<b>Octane grades:</b> regular 87, midgrade 88-90 and premium 91-94; the pump number is the average of research and motor octane."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Does Premium Gas Give Better Mileage in Regular Cars",
-      "content": "<p>Filling a car designed for 87-octane regular fuel with 91-or-93 premium gasoline yields zero increase in fuel economy because higher octane only resists premature pre-ignition, without adding more thermal energy.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>does premium gas give better mileage in regular cars</strong>, the core mechanical interaction centers on <code>[Octane Rating] -> [Knock Resistance] -> [Zero MPG improvement]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "Does premium gas improve gas mileage in a car that takes regular?",
+      "content": "<p>No, not in any way worth paying for. fueleconomy.gov says that under normal driving conditions higher octane fuel gives little to no benefit, and that its extra cost is typically higher than the fuel savings. AAA says its past research showed no benefit from premium in a vehicle designed for regular.</p><p>The evidence points the same way from several directions:</p><div class=\"scroll\"><table><thead><tr><th>Source</th><th>Finding</th></tr></thead><tbody><tr><td>fueleconomy.gov (DOE/EPA)</td><td>Under normal driving, higher octane gives little to no benefit; the extra cost is typically higher than the fuel savings</td></tr><tr><td>AAA (2017 release)</td><td>Past AAA research showed no benefit from premium in a vehicle designed for regular fuel</td></tr><tr><td>AAA (2016 study)</td><td>Drivers wasted nearly $2.1 billion on higher-octane gas in vehicles that do not recommend or require premium</td></tr><tr><td>ORNL (2015 report)</td><td>On light-load test cycles, four flex-fuel vehicles' fuel economy tracked each fuel's energy content, within roughly 1-2%, not its octane (E10 at 88 octane vs E30 at 94)</td></tr></tbody></table></div><p>The cost adds up. AAA's 2016 study estimated that drivers wasted nearly $2.1 billion fueling vehicles that do not recommend or require premium with higher-octane gas. That money bought no extra miles.</p><p>fueleconomy.gov notes one narrow exception. Higher octane may slightly improve performance and gas mileage during severe duty, such as towing a trailer or carrying heavy loads, especially in hot weather.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Does Premium Gas Give Better Mileage in Regular Cars",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>does premium gas give better mileage in regular cars</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "What does octane actually mean?",
+      "content": "<p>Octane is a measure of how well gasoline resists knock, the uncontrolled burning that makes an engine ping. fueleconomy.gov and the EIA both define it this way. A higher number does not mean more energy in the gallon.</p><figure class=\"diagram\"><img src=\"/assets/images/does-premium-gas-give-better-mileage-in-regular-cars-octane-grades.webp\" alt=\"Diagram: US pump octane grades. Regular is 87, midgrade 88 to 90, premium 91 to 94, and some high-altitude areas sell 85. If the owner's manual says regular, buy regular; if premium is recommended, it is your choice; if premium is required, always use it. fueleconomy.gov says premium gives little to no benefit for most cars under normal driving.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Octane grades at the pump, and which one your car needs.</figcaption></figure><p>The EIA describes knock as unburned fuel igniting on its own when rising temperature and pressure from the main combustion reach it. fueleconomy.gov says engines with a higher compression ratio, or with a supercharger or turbocharger that forces more air in, often require or recommend higher octane.</p><p>The number on the pump follows a federal rule. The FTC's automotive fuel ratings rule defines the octane rating as the research octane number plus the motor octane number, divided by 2. That is the (R+M)/2 figure on the pump label, according to the EIA.</p><div class=\"scroll\"><table><thead><tr><th>Grade</th><th>Octane rating</th><th>Who it is for</th></tr></thead><tbody><tr><td>Regular</td><td>87</td><td>Cars whose manual lists 87; the lowest grade, per the EIA</td></tr><tr><td>Midgrade</td><td>88-90 (fueleconomy.gov); 89-90 (EIA)</td><td>Cars whose manual lists it</td></tr><tr><td>Premium</td><td>91-94</td><td>Cars whose manual requires or recommends it</td></tr><tr><td>High-altitude regular</td><td>85</td><td>Older carbureted engines; fueleconomy.gov says modern engines should use the recommended grade</td></tr></tbody></table></div><p>fueleconomy.gov explains that 85 octane was first allowed in high-elevation areas because it was cheaper. It says that reasoning does not hold for modern engines, so unless your car has a carburetor, use the grade your manufacturer recommends even where 85 is sold.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>does premium gas give better mileage in regular cars</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "When is premium gas required or recommended?",
+      "content": "<p>Your owner's manual decides. fueleconomy.gov says to use the octane rating your manufacturer requires, and that if premium is only recommended, the choice is up to you. AAA says drivers of cars that require premium should always use it.</p><div class=\"scroll\"><table><thead><tr><th>Owner's manual says</th><th>What to buy</th><th>Why</th></tr></thead><tbody><tr><td>Regular, 87 octane</td><td>Regular</td><td>Little to no benefit from premium in normal driving</td></tr><tr><td>Premium recommended</td><td>Your choice</td><td>fueleconomy.gov calls it up to you; AAA measured 2.7% better MPG on average in hard use</td></tr><tr><td>Premium required</td><td>Premium, every time</td><td>Lower octane can damage the engine and emissions system over time</td></tr></tbody></table></div><p>\"Recommended\" is common. AAA counted nearly 1.5 million new vehicles sold in the US in 2016 that recommend, but do not require, premium.</p><p>AAA tested some of those cars in 2017, using lab and on-road tests built around extreme driving: towing, hauling cargo and aggressive acceleration. Fuel economy rose 2.7% on average with premium, from a 1% drop in a 2016 Audi A3 to a 7.1% gain in a 2016 Cadillac Escalade. Horsepower rose 1.4% on average.</p><p>Those are best-case conditions. Everyday gains are likely smaller, since fueleconomy.gov says normal driving brings little to no benefit. Even the 7.1% figure does not cover the price gap described below.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>does premium gas give better mileage in regular cars</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "What happens if you put regular in a car that needs premium?",
+      "content": "<p>A car that requires premium can run poorly on regular, and over time lower octane can damage the engine and emissions control system, according to fueleconomy.gov. In older cars you may hear knocking or pinging.</p><p>Newer engines protect themselves. fueleconomy.gov says many adjust spark timing to reduce knock, but power and fuel economy still suffer. The EIA explains the mechanism: when the knock sensor detects knock, the engine computer delays the spark, which can make the engine run less efficiently.</p><p>So regular in a premium-required car is a false saving. You lose some of the mileage you were trying to protect, and you risk repairs.</p><p>AAA adds one rule for every car: if the engine pings or knocks on the grade the manual specifies, have it checked by a repair shop.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "Is premium gas worth it when you count cost per mile?",
+      "content": "<p>Almost never in a regular car, and rarely in a premium-recommended one. Premium has to raise MPG by as much as it raises the price per gallon just to break even, and the measured gains are far smaller (our arithmetic).</p><p>AAA put the price gap between regular and premium at about 20 to 25 percent in 2017. At a 20% gap:</p><ul><li><b>Regular car, no MPG gain:</b> fuel cost per mile rises 20%.</li><li><b>Premium-recommended car, AAA's 2.7% average gain:</b> cost per mile still rises about 17% (1.20 / 1.027).</li><li><b>AAA's best case, 7.1%:</b> cost per mile still rises about 12% (1.20 / 1.071).</li></ul><p>All three figures are our arithmetic. To run the numbers with today's prices and your own MPG, use the <a href=\"/mpg-calculator/\">MPG calculator</a> and compare cost per mile on each grade.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>does premium gas give better mileage in regular cars</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "How can you test whether premium changes your car's MPG?",
+      "content": "<p>Log at least three full tanks on each grade with the pump-and-odometer method, then compare miles per gallon and cost per mile. One tank is too noisy, because the pump never clicks off at exactly the same level.</p><ol><li>Fill up with regular at the same pump, stopping at the first click.</li><li>Drive your normal mix of roads for three or more tanks and log miles and gallons.</li><li>Switch to premium and repeat over the same kind of driving and similar weather.</li><li>Divide total miles by total gallons for each grade, then compare cost per mile.</li></ol><p>The method is in <a href=\"/how-to-calculate-real-mpg-without-trip-computer/\">how to calculate real MPG without a trip computer</a>. Keep tire pressure and route the same, or they will swamp the result.</p><p>A plug-in gauge adds a second view. The ScanGauge II manual says its ignition timing gauge shows how much spark advance the engine runs. A lower than normal amount for similar temperature and speed could mean the fuel's octane is too low.</p>{{product:scangauge-ii}}<p>A Bluetooth OBD2 adapter with an app such as OBD Fusion shows estimated fuel economy on a phone, which Veepeak lists as one of that app's features.</p>{{product:veepeak-obdcheck-ble-plus}}"
+    },
+    {
+      "heading": "What saves more fuel than premium gas?",
+      "content": "<p>Driving habits and basic maintenance save far more than any fuel grade. fueleconomy.gov says aggressive driving can lower gas mileage by roughly 15% to 30% at highway speeds and 10% to 40% in stop-and-go traffic.</p><p>Maintenance counts too. fueleconomy.gov says correct tire pressure improves gas mileage by 0.6% on average and up to 3% in some cases. Using the manufacturer's recommended grade of motor oil can improve it by 1% to 2%.</p>{{product:astroai-digital-tire-gauge}}<p>Start with <a href=\"/how-to-get-better-gas-mileage/\">how to get better gas mileage</a>, then check <a href=\"/how-much-does-tire-pressure-affect-mpg/\">how much tire pressure affects MPG</a> and <a href=\"/does-synthetic-oil-improve-gas-mileage/\">whether synthetic oil improves gas mileage</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/does-premium-gas-give-better-mileage-in-regular-cars-infographic.webp",
+    "width": 1200,
+    "height": 2966,
+    "alt": "Infographic: does premium gas give better mileage in a regular car? AAA estimated $2.1 billion wasted on higher-octane gas in cars that did not need it, and found no benefit from premium in cars designed for regular. Octane grades: regular 87, midgrade 88-90 (EIA: 89-90), premium 91-94, high-altitude 85. In premium-recommended cars, AAA's 2017 tests showed a 2.7% average MPG gain, from -1% to +7.1%, under towing, cargo and hard acceleration. At a 20% price gap, cost per mile still rises about 17%. If premium is required, always use it.",
+    "caption": "Premium versus regular gas, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding does premium gas give better mileage in regular cars?",
-      "answer": "The most critical factor is filling a car designed for 87-octane regular fuel with 91-or-93 premium gasoline yields zero increase in fuel economy because higher octane only resists premature pre-ignition, without adding more thermal energy. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Will premium gas hurt a car that takes regular?",
+      "answer": "The sources treat it as wasted money, not a risk. fueleconomy.gov says the benefit is little to none in normal driving and the extra cost is typically higher than the savings. Its damage warning is about using lower octane than required."
     },
     {
-      "question": "Can ignoring issues with does premium gas give better mileage in regular cars cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Is midgrade gas worth it in a car that takes regular?",
+      "answer": "Usually not. Midgrade is 88 to 90 octane, still more than an 87-octane engine is designed for, and fueleconomy.gov says higher octane gives little to no benefit in normal driving. Buy it only if your owner's manual lists it."
     },
     {
-      "question": "How often should does premium gas give better mileage in regular cars be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Does premium gas give more horsepower?",
+      "answer": "Only in engines designed to use it. AAA's 2017 tests of premium-recommended cars found horsepower 1.4% higher on average with premium, from a 0.3% drop to a 3.2% gain, under extreme driving."
     },
     {
-      "question": "Does addressing does premium gas give better mileage in regular cars directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "How much money do drivers waste on premium gas?",
+      "answer": "AAA estimated that drivers wasted nearly $2.1 billion fueling vehicles that do not recommend or require premium with higher-octane gasoline. Its research found no benefit from premium in cars designed for regular fuel."
+    },
+    {
+      "question": "What does 87, 89 and 93 mean at the pump?",
+      "answer": "They are octane ratings: the average of the research and motor octane numbers, as the FTC rule defines it. Regular is 87, midgrade is 88 to 90 and premium is 91 to 94, per fueleconomy.gov."
+    }
+  ],
+  "sources": [
+    {
+      "name": "fueleconomy.gov: Gasoline octane (required vs recommended, severe duty, 85 octane)",
+      "url": "https://www.fueleconomy.gov/feg/octane.shtml"
+    },
+    {
+      "name": "AAA Newsroom: Don't get fueled by premium (December 2017, including the 2016 $2.1 billion finding)",
+      "url": "https://newsroom.aaa.com/2017/12/dont-fueled-premium-not-always-worth-price/"
+    },
+    {
+      "name": "EIA: Octane in depth (grades, knock, (R+M)/2)",
+      "url": "https://www.eia.gov/energyexplained/gasoline/octane-in-depth.php"
+    },
+    {
+      "name": "FTC automotive fuel ratings rule, 16 CFR 306.0 (octane rating definition)",
+      "url": "https://www.law.cornell.edu/cfr/text/16/306.0"
+    },
+    {
+      "name": "ORNL TM-2015/116: Effects of high-octane ethanol blends on four legacy flex-fuel vehicles",
+      "url": "https://www.fueleconomy.gov/feg/pdfs/ORNL_High_Octane_Legacy_Vehicles_Report(final).pdf"
+    },
+    {
+      "name": "Linear Logic: ScanGauge II user manual (ignition timing gauge)",
+      "url": "https://www.scangauge.com/support/pdfs/SGIIManual.pdf"
+    },
+    {
+      "name": "fueleconomy.gov: Keeping your vehicle in shape",
+      "url": "https://www.fueleconomy.gov/feg/maintain.jsp"
+    },
+    {
+      "name": "fueleconomy.gov: Driving more efficiently",
+      "url": "https://www.fueleconomy.gov/feg/driveHabits.jsp"
+    },
+    {
+      "name": "Cost-per-mile comparisons: Get Eco Driver arithmetic"
     }
   ]
 }

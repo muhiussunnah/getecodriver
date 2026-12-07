@@ -1,0 +1,132 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-to-read-instant-fuel-economy-on-obd2-scanner-infographic.webp",
+  "slug": "how-to-read-instant-fuel-economy-on-obd2-scanner",
+  "kicker": "OBD2 and MPG",
+  "title": "How an OBD2 scanner shows instant MPG",
+  "subtitle": "The two PIDs it reads, the math behind the number and why it differs from pump MPG.",
+  "hero": {
+    "value": "34.3 MPG",
+    "label": "at 60 mph with 20 grams per second of airflow",
+    "note": "Our arithmetic: 11.43 x mph / MAF"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "The PIDs behind the number",
+      "icon": "layers",
+      "columns": [
+        "PID",
+        "Reading",
+        "Unit"
+      ],
+      "rows": [
+        [
+          "0D",
+          "Vehicle speed",
+          "km/h"
+        ],
+        [
+          "10",
+          "Mass airflow (MAF)",
+          "g/s"
+        ],
+        [
+          "5E",
+          "Engine fuel rate",
+          "L/h"
+        ]
+      ],
+      "note": "Standard SAE J1979 mode 01 PIDs. Apps use PID 5E when a car reports it."
+    },
+    {
+      "type": "steps",
+      "title": "From airflow to MPG",
+      "icon": "drop",
+      "items": [
+        {
+          "title": "Divide air by 14.7",
+          "text": "20 g/s of air means 1.36 g/s of fuel.",
+          "icon": "drop"
+        },
+        {
+          "title": "Turn grams into gallons",
+          "text": "About 2,799 g per gallon: 1.75 gal/h.",
+          "icon": "layers"
+        },
+        {
+          "title": "Divide speed by fuel flow",
+          "text": "60 mph / 1.75 gal/h = 34.3 MPG.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Instant MPG at 60 mph",
+      "icon": "car",
+      "unit": "",
+      "max": 75,
+      "items": [
+        {
+          "label": "10 g/s airflow",
+          "value": 68.6,
+          "text": "68.6",
+          "tone": "green"
+        },
+        {
+          "label": "20 g/s airflow",
+          "value": 34.3,
+          "text": "34.3",
+          "tone": "blue"
+        },
+        {
+          "label": "30 g/s airflow",
+          "value": 22.9,
+          "text": "22.9",
+          "tone": "amber"
+        },
+        {
+          "label": "40 g/s airflow",
+          "value": 17.1,
+          "text": "17.1",
+          "tone": "red"
+        }
+      ],
+      "note": "Our arithmetic, at 14.7:1 and 6.17 lb per gallon."
+    },
+    {
+      "type": "stats",
+      "title": "How far off can a display be?",
+      "icon": "alert",
+      "items": [
+        {
+          "value": "2.3%",
+          "label": "average error of in-dash MPG displays",
+          "icon": "percent",
+          "tone": "blue"
+        },
+        {
+          "value": "6.4%",
+          "label": "worst display, which read high",
+          "icon": "alert",
+          "tone": "red"
+        }
+      ],
+      "note": "AAA dynamometer tests of 2018-2020 model-year cars, July 2021."
+    },
+    {
+      "type": "fact",
+      "title": "Read it right",
+      "text": "0 MPG at a stop is normal. Very high readings while coasting mean the injectors are off. Judge your MPG over a full tank.",
+      "icon": "info",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "CSS Electronics: OBD2 PID table (SAE J1979)",
+    "DOE Alternative Fuels Data Center: Properties of fuels",
+    "AAA: Accuracy of in-dash fuel economy displays (2021)",
+    "Get Eco Driver arithmetic"
+  ]
+}

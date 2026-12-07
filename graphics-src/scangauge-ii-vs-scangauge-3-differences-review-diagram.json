@@ -1,0 +1,48 @@
+{
+  "file": "../assets/images/scangauge-ii-vs-scangauge-3-differences-review-specs.webp",
+  "slug": "scangauge-ii-vs-scangauge-3-differences-review",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "ScanGauge II vs 3",
+  "title": "The ScanGauge 3 shows 9 gauges at once; the II shows 4",
+  "subtitle": "Maker specs from scangauge.com and the two user manuals. Both read the same OBD2 data.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Gauges on screen at once",
+          "type": "bars",
+          "unit": "",
+          "max": 10,
+          "items": [
+            {"label": "ScanGauge II", "value": 4, "text": "4", "tone": "gray"},
+            {"label": "ScanGauge 3", "value": 9, "text": "up to 9", "tone": "ok"}
+          ]
+        },
+        {
+          "title": "Custom gauges stored",
+          "type": "bars",
+          "unit": "",
+          "max": 55,
+          "items": [
+            {"label": "ScanGauge II", "value": 25, "text": "up to 25", "tone": "gray"},
+            {"label": "ScanGauge 3", "value": 50, "text": "up to 50", "tone": "ok"}
+          ]
+        }
+      ],
+      "widths": [1, 1]
+    },
+    {
+      "title": "What else changed",
+      "type": "table",
+      "columns": ["Feature", "ScanGauge II", "ScanGauge 3"],
+      "rows": [
+        ["Screen and controls", "Backlit LCD, 5 buttons", "4.3-inch color touch screen"],
+        ["Firmware updates", "No Wi-Fi", "Over 2.4 GHz Wi-Fi"],
+        ["Mount", "Velcro strips", "Magnetic window mount"]
+      ]
+    }
+  ],
+  "source": "scangauge.com product pages; ScanGauge II and ScanGauge 3 user manuals (Linear Logic)"
+}

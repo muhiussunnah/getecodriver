@@ -1,0 +1,42 @@
+{
+  "file": "../assets/images/how-to-read-instant-fuel-economy-on-obd2-scanner-maf-formula.webp",
+  "slug": "how-to-read-instant-fuel-economy-on-obd2-scanner",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Instant MPG math",
+  "title": "60 mph with 20 g/s of airflow works out to about 34.3 MPG",
+  "subtitle": "How an OBD2 app turns mass airflow (PID 10) and speed (PID 0D) into instant MPG.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "The four steps",
+          "type": "steps",
+          "items": [
+            {"title": "Fuel flow", "text": "20 g/s air / 14.7 = 1.36 g/s fuel"},
+            {"title": "Per hour", "text": "1.36 g/s x 3,600 = 4,898 g/h"},
+            {"title": "Gallons per hour", "text": "4,898 / 2,799 g per gallon = 1.75"},
+            {"title": "MPG", "text": "60 mph / 1.75 gal/h = 34.3 MPG"}
+          ]
+        },
+        {
+          "title": "Instant MPG at 60 mph by airflow",
+          "type": "bars",
+          "unit": "",
+          "max": 75,
+          "items": [
+            {"label": "10 g/s", "value": 68.6, "text": "68.6 MPG", "tone": "ok"},
+            {"label": "15 g/s", "value": 45.7, "text": "45.7 MPG", "tone": "ok"},
+            {"label": "20 g/s", "value": 34.3, "text": "34.3 MPG", "tone": "teal"},
+            {"label": "25 g/s", "value": 27.4, "text": "27.4 MPG", "tone": "teal"},
+            {"label": "30 g/s", "value": 22.9, "text": "22.9 MPG", "tone": "warn"},
+            {"label": "40 g/s", "value": 17.1, "text": "17.1 MPG", "tone": "bad"}
+          ]
+        }
+      ],
+      "widths": [1, 1]
+    }
+  ],
+  "source": "Get Eco Driver arithmetic: 14.7:1 air-fuel ratio and 6.17 lb/gal gasoline (DOE fuel properties: 6.0-6.5 lb/gal); PIDs per SAE J1979"
+}

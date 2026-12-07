@@ -1,0 +1,127 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/scangauge-ii-vs-scangauge-3-differences-review-infographic.webp",
+  "slug": "scangauge-ii-vs-scangauge-3-differences-review",
+  "kicker": "MPG gauges",
+  "title": "Is there a ScanGauge 3? Yes. Here is what changed",
+  "subtitle": "The maker's specs for the ScanGauge II and the newer ScanGauge 3, and which one fits your vehicle.",
+  "hero": {
+    "value": "9 vs 4",
+    "label": "gauges on screen at once: ScanGauge 3 versus ScanGauge II",
+    "note": "Both fit 1996 and newer OBD2 cars, trucks and hybrids"
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Side by side",
+      "icon": "layers",
+      "left": {
+        "title": "ScanGauge II",
+        "icon": "tool",
+        "value": "4 gauges",
+        "points": [
+          "Backlit LCD with 5 buttons",
+          "Stores up to 25 custom gauges",
+          "Velcro strips mount",
+          "0-60 and braking timer"
+        ]
+      },
+      "right": {
+        "title": "ScanGauge 3",
+        "icon": "spark",
+        "value": "Up to 9",
+        "points": [
+          "4.3-inch color touch screen",
+          "Stores up to 50 custom gauges",
+          "Magnetic window mount",
+          "Wi-Fi updates and X-Gauge auto scan"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "What stayed the same",
+      "icon": "check",
+      "items": [
+        {
+          "value": "6 ft",
+          "label": "cable on both",
+          "icon": "tool",
+          "tone": "blue"
+        },
+        {
+          "value": "3 years",
+          "label": "warranty on both",
+          "icon": "shield",
+          "tone": "green"
+        },
+        {
+          "value": "1996+",
+          "label": "OBD2 vehicles",
+          "icon": "car",
+          "tone": "cyan"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The ScanGauge lineup",
+      "icon": "info",
+      "columns": [
+        "Model",
+        "Built for"
+      ],
+      "rows": [
+        [
+          "ScanGauge 3",
+          "OBD2 cars, trucks and hybrids"
+        ],
+        [
+          "ScanGauge II",
+          "OBD2 cars, trucks and hybrids"
+        ],
+        [
+          "ScanGauge D",
+          "Big diesel trucks and motorhomes"
+        ],
+        [
+          "ScanGauge KR",
+          "Professional truck drivers"
+        ]
+      ],
+      "note": "D and KR use the J1939 or J1708 port of 1987 and newer large diesels."
+    },
+    {
+      "type": "fact",
+      "title": "Hybrid owners",
+      "text": "Set the fuel type to HYBRID, or the gauge goes to sleep when the engine shuts off at a stop.",
+      "icon": "alert",
+      "tone": "amber"
+    },
+    {
+      "type": "stats",
+      "title": "Why live MPG helps",
+      "icon": "percent",
+      "items": [
+        {
+          "value": "about 10%",
+          "label": "better MPG for drivers who use feedback to save fuel",
+          "icon": "percent",
+          "tone": "green"
+        },
+        {
+          "value": "about 3%",
+          "label": "average gain for drivers in general",
+          "icon": "car",
+          "tone": "blue"
+        }
+      ],
+      "note": "Study cited by fueleconomy.gov (DOE/EPA)."
+    }
+  ],
+  "sources": [
+    "scangauge.com: ScanGauge 3, ScanGauge II, D and KR pages",
+    "Linear Logic: ScanGauge II and ScanGauge 3 user manuals",
+    "fueleconomy.gov: Driving more efficiently"
+  ]
+}

@@ -1,65 +1,136 @@
 {
   "slug": "how-to-read-instant-fuel-economy-on-obd2-scanner",
-  "title": "How to Read Instant Fuel Economy on OBD2 Scanner: Step-by-Step Mechanical Guide",
+  "title": "How to Read Instant Fuel Economy on an OBD2 Scanner, With the Math",
   "categorySlug": "fuel-economy-and-hypermiling",
   "categoryName": "Fuel Economy & Hypermiling",
-  "description": "Comprehensive guide to how to read instant fuel economy on obd2 scanner. Learn diagnostic protocols, exact engineering specifications, and real-world efficien",
+  "type": "info",
+  "description": "Instant MPG on an OBD2 scanner is speed divided by fuel flow from the MAF sensor. At 60 mph and 20 g/s of airflow, that works out to about 34.3 MPG.",
   "datePublished": "2026-12-11T19:02:39+00:00",
   "dateModified": "2026-12-11T19:02:39+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
   "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/scangauge-computer.webp",
-  "directAnswer": "Reading instant fuel economy via OBD2 requires monitoring the Mass Air Flow (MAF) sensor PID and calculating instant consumption against vehicle speed using the 14.7:1 gasoline stoichiometric ratio. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "products": [
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 9.6,
+      "bestFor": "Instant MPG in a phone app"
+    },
+    {
+      "key": "obdlink-mx-plus",
+      "score": 9.4,
+      "bestFor": "An adapter that can stay plugged in"
+    },
+    {
+      "key": "scangauge-ii",
+      "score": 9.3
+    },
+    {
+      "key": "scangauge-3",
+      "score": 9.2
+    }
+  ],
+  "intro": "<p>Instant fuel economy on an OBD2 scanner is your speed divided by the fuel the engine burns at that moment. Most apps and gauges work it out from two standard readings: mass airflow and vehicle speed. A {{link:veepeak-obdcheck-ble-plus|Bluetooth OBD2 adapter}} and a phone app are enough to see it live.</p><p>This guide shows which readings the number comes from, the formula with a worked example, how to set up an app, and why the result never quite matches the MPG you work out at the pump.</p>",
+  "directAnswer": "An OBD2 scanner shows instant fuel economy by reading two standard PIDs: vehicle speed (PID 0D) and mass airflow (PID 10, in grams per second). It divides the airflow by the 14.7:1 air-fuel ratio of gasoline to get fuel flow, converts grams to gallons, then divides speed by gallons per hour. At 60 mph and 20 g/s of airflow, that is about 34.3 MPG (our arithmetic).",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [PID Mass Air Flow] -> [Fuel-Air Stoichiometry] -> [14.7:1 calculation].",
-    "Primary Indicator: Reading instant fuel economy via OBD2 requires monitoring the Mass Air Flow (MAF) sensor PID and calculating instant con...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Formula:</b> instant MPG = 11.43 x mph / MAF in g/s, or 7.10 x km/h / MAF (our arithmetic, at 14.7:1 and 6.17 lb per gallon).",
+    "<b>Example:</b> 60 mph with 20 g/s of airflow burns 1.75 gallons an hour, which is about 34.3 MPG.",
+    "<b>Two PIDs:</b> speed (0D, km/h) and mass airflow (10, g/s) are standard SAE J1979 readings.",
+    "<b>Accuracy:</b> AAA found in-dash MPG displays off by 2.3% on average, and one read 6.4% high.",
+    "<b>Best use:</b> watch instant MPG to change habits, and judge your real MPG over a full tank."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of How to Read Instant Fuel Economy on OBD2 Scanner",
-      "content": "<p>Reading instant fuel economy via OBD2 requires monitoring the Mass Air Flow (MAF) sensor PID and calculating instant consumption against vehicle speed using the 14.7:1 gasoline stoichiometric ratio.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>how to read instant fuel economy on obd2 scanner</strong>, the core mechanical interaction centers on <code>[PID Mass Air Flow] -> [Fuel-Air Stoichiometry] -> [14.7:1 calculation]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "How does an OBD2 scanner calculate instant MPG?",
+      "content": "<p>An OBD2 scanner calculates instant MPG from vehicle speed and mass airflow. It assumes the engine burns gasoline at the 14.7:1 air-fuel ratio, so the airflow tells it how much fuel is going in. Speed divided by that fuel flow is instant MPG.</p><p>The car does not send MPG over the standard OBD2 link. It sends raw sensor readings, called PIDs, and the app does the math. These are the standard mode 01 PIDs that matter, as listed in the SAE J1979 table published by CSS Electronics:</p><div class=\"scroll\"><table><thead><tr><th>PID (mode 01)</th><th>Reading</th><th>Unit</th><th>Scaling</th></tr></thead><tbody><tr><td>0D</td><td>Vehicle speed</td><td>km/h</td><td>Raw value, 0 to 255</td></tr><tr><td>10</td><td>Mass airflow (MAF)</td><td>g/s</td><td>0.01 x raw value</td></tr><tr><td>5E</td><td>Engine fuel rate</td><td>L/h</td><td>0.05 x raw value</td></tr><tr><td>06 and 07</td><td>Short- and long-term fuel trim, bank 1</td><td>%</td><td>-100 + raw / 1.28</td></tr></tbody></table></div><p>The 14.7 comes from chemistry. The Department of Energy's fuel properties table lists the stoichiometric air-fuel ratio of gasoline as 14.7 by weight. That is the mix that burns all the fuel with all the oxygen. The SAE study cited below found that airflow data closely matched measured fuel use while engines ran at this ratio.</p><p>The standard also defines PID 5E, engine fuel rate in liters per hour. When a car reports it, an app can read fuel flow directly and skip the airflow step.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for How to Read Instant Fuel Economy on OBD2 Scanner",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>how to read instant fuel economy on obd2 scanner</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "What is the formula for instant MPG from MAF and speed?",
+      "content": "<p>The formula is instant MPG = 11.43 x speed in mph / MAF in grams per second. With speed in km/h, as the PID reports it, the constant is 7.10 (our arithmetic). Both come from the 14.7:1 air-fuel ratio and a gasoline weight of 6.17 lb per gallon.</p><figure class=\"diagram\"><img src=\"/assets/images/how-to-read-instant-fuel-economy-on-obd2-scanner-maf-formula.webp\" alt=\"Diagram: how an OBD2 app turns airflow into instant MPG. 20 grams per second of air divided by 14.7 is 1.36 grams of fuel per second, 4,898 grams per hour, or 1.75 gallons per hour at 2,799 grams per gallon. 60 mph divided by 1.75 gallons per hour is 34.3 MPG. At 60 mph, 10 g/s gives 68.6 MPG, 15 g/s 45.7, 20 g/s 34.3, 25 g/s 27.4, 30 g/s 22.9 and 40 g/s 17.1 MPG.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>From mass airflow and speed to instant MPG, step by step (our arithmetic).</figcaption></figure><p>Here is the worked example, step by step (our arithmetic):</p><ol><li><b>Fuel flow:</b> 20 g/s of air divided by 14.7 is 1.36 g of fuel per second.</li><li><b>Per hour:</b> 1.36 g/s x 3,600 seconds is 4,898 g of fuel per hour.</li><li><b>Gallons per hour:</b> one gallon at 6.17 lb weighs about 2,799 g (6.17 x 453.6). 4,898 divided by 2,799 is 1.75 gallons per hour.</li><li><b>MPG:</b> 60 mph divided by 1.75 gallons per hour is 34.3 MPG.</li></ol><p>The same math at 60 mph with other airflow readings gives this table (our arithmetic):</p><div class=\"scroll\"><table><thead><tr><th>Airflow (MAF)</th><th>Fuel burned</th><th>Instant MPG at 60 mph</th></tr></thead><tbody><tr><td>10 g/s</td><td>0.88 gal/h</td><td>68.6 MPG</td></tr><tr><td>15 g/s</td><td>1.31 gal/h</td><td>45.7 MPG</td></tr><tr><td>20 g/s</td><td>1.75 gal/h</td><td>34.3 MPG</td></tr><tr><td>25 g/s</td><td>2.19 gal/h</td><td>27.4 MPG</td></tr><tr><td>30 g/s</td><td>2.63 gal/h</td><td>22.9 MPG</td></tr><tr><td>40 g/s</td><td>3.50 gal/h</td><td>17.1 MPG</td></tr></tbody></table></div><p>The gasoline weight is an assumption. The DOE table gives a range of 6.0 to 6.5 lb per gallon. At 6.0 lb the example drops to 33.3 MPG, and at 6.5 lb it rises to 36.1 MPG (our arithmetic). That spread alone is about -3% to +5%.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>how to read instant fuel economy on obd2 scanner</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "How do you read instant fuel economy in an OBD2 app?",
+      "content": "<p>Plug a Bluetooth OBD2 adapter into the port under the dashboard, connect it inside an app, and add an instant MPG gauge to a dashboard. Do the setup while parked. The steps are the same in most apps.</p><ol><li>Find the OBD2 port under the dashboard. Cars and light trucks made for the US since 1996 have one, according to Veepeak.</li><li>Plug in the adapter and switch the ignition on.</li><li>Connect from the app. Veepeak says iPhones use Bluetooth LE and connect inside the app, not from the phone's Bluetooth menu.</li><li>Fill in the vehicle profile: fuel type and engine size in liters. Torque's wiki says to enter a 1.6-liter engine as 1.6, not 1600.</li><li>Add gauges for instant MPG, average MPG and gallons per hour.</li><li>Reset the trip or average at a fill-up, so the average covers a whole tank.</li></ol><div class=\"scroll\"><table><thead><tr><th>App</th><th>Phones</th><th>Notes</th></tr></thead><tbody><tr><td>Car Scanner ELM OBD2</td><td>iOS and Android</td><td>Mostly free; trip computer and live data</td></tr><tr><td>OBD Fusion</td><td>iOS and Android</td><td>Paid; custom dashboards and fuel economy estimates</td></tr><tr><td>Torque Lite and Torque Pro</td><td>Android only</td><td>Pro is paid; MPG settings in the vehicle profile</td></tr><tr><td>OBDLink app</td><td>iPhone, iPad and Android</td><td>Estimates fuel economy; maps trips in real time</td></tr></tbody></table></div><p>Veepeak lists Car Scanner, OBD Fusion and Torque as compatible with its adapter. Veepeak also advises unplugging the adapter if the car will sit for more than a week.</p>{{product:veepeak-obdcheck-ble-plus}}<p>An adapter that sleeps on its own is easier to leave in place. OBDLink says the MX+ has automatic sleep and wake-up and a BatterySaver mode that draws 2 mA.</p>{{product:obdlink-mx-plus}}"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>how to read instant fuel economy on obd2 scanner</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "Which OBD2 gauges show instant MPG without a phone?",
+      "content": "<p>Dash-mounted gauges such as the ScanGauge II and ScanGauge 3 show instant MPG on their own screen, with no phone or app. They read the same OBD2 data and do the same airflow math.</p><p>The ScanGauge II manual says its instant fuel economy updates about every 2 seconds at the normal rate. Both models also show average MPG, gallons per hour and cost per mile, and both let you correct the fuel calculation with the gallons from each fill-up.</p>{{product:scangauge-ii}}<p>The ScanGauge 3 shows up to 9 gauges at once on a touch screen, against 4 on the ScanGauge II. See <a href=\"/scangauge-ii-vs-scangauge-3-differences-review/\">ScanGauge II vs ScanGauge 3</a> for the full spec comparison.</p><p>Mount any screen where it does not block your view or sit over an airbag. The ScanGauge manuals say settings should only be changed when it is safe, and the same goes for a phone app.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "Why does instant MPG differ from the MPG you calculate at the pump?",
+      "content": "<p>Instant MPG is an estimate built on fixed assumptions, while pump MPG measures fuel you actually bought. AAA tested in-dash displays on 2018-2020 model-year cars in 2021 and found an average error of 2.3% (0.7 MPG); one display read 6.4% (2.2 MPG) high.</p><p>AAA also found that errors varied a lot over short distances, even when a display was accurate over the full test. OBD2 apps face the same limits, plus a few of their own:</p><ul><li><b>The engine is not always at 14.7:1.</b> The SAE study below needed extra corrections for cold starts and for fuel cut-off while slowing down.</li><li><b>Ethanol changes the math.</b> The DOE table lists ethanol's stoichiometric ratio as 9:1, so blended gasoline needs slightly less air per pound of fuel.</li><li><b>Fuel weight varies.</b> The 6.0 to 6.5 lb per gallon range alone moves the result by several percent.</li><li><b>Everything rests on the MAF reading.</b> Keep the sensor clean; see <a href=\"/how-to-clean-mass-air-flow-sensor-to-improve-mpg/\">how to clean a MAF sensor</a>.</li><li><b>Speed can be off.</b> The ScanGauge manuals let you correct speed for tire size and tire wear, because both change the speed the car reports.</li></ul><p>Research backs this up. A 2014 SAE paper by Eastern Research Group and the ICCT found that standard PIDs gave cumulative fuel use about 3% and 13% lower than injector-based data on two vehicles. Adding corrections for cold starts and fuel cut-off brought OBD estimates within 3% of dynamometer results.</p><p>The fix is to check the gauge against the pump. Fill up, drive a full tank, and divide miles by gallons in the <a href=\"/mpg-calculator/\">MPG calculator</a>.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>how to read instant fuel economy on obd2 scanner</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "What do 0 MPG and 9999 MPG mean on an OBD2 gauge?",
+      "content": "<p>0 MPG at a stop is normal, because the car burns fuel while covering no distance. A huge reading such as 9999 MPG usually means the injectors are off while you coast, so almost no fuel is flowing.</p><p>At a standstill, gallons per hour is the more useful number. fueleconomy.gov says idling can use a quarter to half a gallon per hour, depending on engine size and air conditioner use.</p><p>The ScanGauge manuals explain the coasting case. Many cars turn off the injectors during fuel cut-off. The gauge tries to detect it from the closed-loop status and throttle position, and a wrong guess shows as 9999 MPG.</p><p>Cars without a MAF sensor need another route. Apps then estimate airflow from other sensors plus your engine size and a volumetric efficiency setting. Torque's wiki says modern vehicles are typically around 85% volumetric efficiency, and suggests adjusting that figure first if MPG looks wrong.</p>"
+    },
+    {
+      "heading": "How can instant MPG help you use less fuel?",
+      "content": "<p>Instant MPG helps when you act on it. fueleconomy.gov cites a study in which drivers who used feedback devices to save fuel improved gas mileage by about 10%, while drivers in general gained about 3%.</p><p>The live number makes waste visible. fueleconomy.gov says aggressive driving can lower gas mileage by roughly 15% to 30% at highway speeds and 10% to 40% in stop-and-go traffic.</p><ul><li>Accelerate gently and watch how far instant MPG falls on a hard launch.</li><li>Lift early for red lights; on cars that cut fuel while coasting, the reading jumps.</li><li>Compare cruising speeds on the same road; mileage usually drops quickly above 50 mph.</li></ul><p>For the speed side, see <a href=\"/most-fuel-efficient-highway-speed/\">the most fuel-efficient highway speed</a>. For every other fix, start with <a href=\"/how-to-get-better-gas-mileage/\">how to get better gas mileage</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/how-to-read-instant-fuel-economy-on-obd2-scanner-infographic.webp",
+    "width": 1200,
+    "height": 3304,
+    "alt": "Infographic: how an OBD2 scanner shows instant MPG. 60 mph with 20 grams per second of airflow is about 34.3 MPG (our arithmetic: 11.43 x mph / MAF). The PIDs: 0D vehicle speed in km/h, 10 mass airflow in g/s, 5E engine fuel rate in L/h. Steps: divide air by 14.7, convert grams to gallons at about 2,799 g per gallon, divide speed by fuel flow. At 60 mph, 10 g/s is 68.6 MPG, 20 g/s 34.3, 30 g/s 22.9 and 40 g/s 17.1. AAA found in-dash displays off by 2.3% on average and up to 6.4%.",
+    "caption": "Instant MPG from OBD2 data, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding how to read instant fuel economy on obd2 scanner?",
-      "answer": "The most critical factor is reading instant fuel economy via obd2 requires monitoring the mass air flow (maf) sensor pid and calculating instant consumption against vehicle speed using the 14.7:1 gasoline stoichiometric ratio. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "What is the MAF to MPG formula?",
+      "answer": "MPG = 11.43 x mph / MAF in grams per second, or 7.10 x km/h / MAF (our arithmetic). It assumes a 14.7:1 air-fuel ratio and 6.17 lb per gallon. At 60 mph and 20 g/s, the result is about 34.3 MPG."
     },
     {
-      "question": "Can ignoring issues with how to read instant fuel economy on obd2 scanner cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Can any OBD2 scanner show MPG?",
+      "answer": "Only tools that read live data and calculate fuel economy show MPG. Examples are a Bluetooth adapter with Car Scanner, OBD Fusion or Torque, or a dash gauge such as the ScanGauge II or ScanGauge 3."
     },
     {
-      "question": "How often should how to read instant fuel economy on obd2 scanner be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Is instant MPG or average MPG more useful?",
+      "answer": "Use instant MPG to see the cost of each habit, such as a hard launch, and average MPG to judge the car. Average MPG over a full tank is the number to compare with pump math and the EPA rating."
     },
     {
-      "question": "Does addressing how to read instant fuel economy on obd2 scanner directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Does an OBD2 MPG reading work on a diesel?",
+      "answer": "Apps handle diesel through the fuel-type setting in the vehicle profile; Torque's wiki says its MPG math depends on that setting. The 14.7:1 airflow method described here is for gasoline engines, so set the fuel type correctly before trusting the number."
+    },
+    {
+      "question": "Can I leave an OBD2 adapter plugged in?",
+      "answer": "For a few days, usually yes. Veepeak says its adapter can stay in if the battery is healthy or the car is driven often, but should be removed if the car sits for more than a week."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CSS Electronics: OBD2 PID table (SAE J1979 mode 01)",
+      "url": "https://www.csselectronics.com/pages/obd2-pid-table-on-board-diagnostics-j1979"
+    },
+    {
+      "name": "US DOE Alternative Fuels Data Center: Properties of fuels (stoichiometric ratio, density)",
+      "url": "https://webarchive.library.unt.edu/web/20120915084148/http://www.eere.energy.gov/afdc/pdfs/fueltable.pdf"
+    },
+    {
+      "name": "AAA: Accuracy of in-dash fuel economy displays, fact sheet (July 2021)",
+      "url": "https://newsroom.aaa.com/wp-content/uploads/2021/07/Accuracy-of-In-Dash-Fuel-Economy-Displays-Fact-Sheet-FINAL-7-12-21.pdf"
+    },
+    {
+      "name": "SAE 2014-01-1623: In-use fuel economy and CO2 measurement using OBD data (ERG and ICCT)",
+      "url": "https://saemobilus.sae.org/content/2014-01-1623"
+    },
+    {
+      "name": "Veepeak: OBDCheck BLE+ user instructions",
+      "url": "https://cdn.shopify.com/s/files/1/0596/9123/7423/files/OBDCheck_BLE_Plus_User_Instructions-English.pdf"
+    },
+    {
+      "name": "Torque wiki: MPG settings",
+      "url": "https://wiki.torque-bhp.com/view/MPG"
+    },
+    {
+      "name": "Linear Logic: ScanGauge II user manual",
+      "url": "https://www.scangauge.com/support/pdfs/SGIIManual.pdf"
+    },
+    {
+      "name": "fueleconomy.gov: Driving more efficiently",
+      "url": "https://www.fueleconomy.gov/feg/driveHabits.jsp"
+    },
+    {
+      "name": "Formula constants, worked example and MPG table: Get Eco Driver arithmetic"
     }
   ]
 }

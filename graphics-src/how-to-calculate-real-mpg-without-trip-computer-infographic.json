@@ -1,0 +1,114 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-to-calculate-real-mpg-without-trip-computer-infographic.webp",
+  "slug": "how-to-calculate-real-mpg-without-trip-computer",
+  "kicker": "Real MPG",
+  "title": "Real MPG with just the pump and the odometer",
+  "subtitle": "The fill-up method fueleconomy.gov describes, and how to keep the result honest.",
+  "hero": {
+    "value": "30.1 MPG",
+    "label": "915 miles on 30.435 gallons over three tanks",
+    "note": "Example log; total miles / total gallons"
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "The odometer method",
+      "icon": "drop",
+      "items": [
+        {
+          "title": "Fill the tank completely",
+          "text": "Stop at the pump's automatic click.",
+          "icon": "drop"
+        },
+        {
+          "title": "Write down the odometer",
+          "text": "Or reset the trip meter if you have one.",
+          "icon": "clock"
+        },
+        {
+          "title": "Drive normally",
+          "text": "Until you need fuel again.",
+          "icon": "car"
+        },
+        {
+          "title": "Fill completely again",
+          "text": "Note the gallons and the new odometer.",
+          "icon": "info"
+        },
+        {
+          "title": "Divide miles by gallons",
+          "text": "Then add up three or more tanks.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Why three tanks beat one",
+      "icon": "percent",
+      "unit": "%",
+      "max": 3.5,
+      "items": [
+        {
+          "label": "1 tank",
+          "value": 3.1,
+          "text": "3.1%",
+          "tone": "red"
+        },
+        {
+          "label": "3 tanks",
+          "value": 1.0,
+          "text": "1.0%",
+          "tone": "blue"
+        },
+        {
+          "label": "5 tanks",
+          "value": 0.6,
+          "text": "0.6%",
+          "tone": "green"
+        }
+      ],
+      "note": "Largest error from a 0.3-gallon fill difference at 300 miles per 10-gallon tank (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "Real changes between tanks",
+      "icon": "thermo",
+      "items": [
+        {
+          "value": "3-4%",
+          "label": "lower MPG on E10",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "15%",
+          "label": "city MPG drop at 20°F",
+          "icon": "thermo",
+          "tone": "blue"
+        },
+        {
+          "value": "0.2%",
+          "label": "lost per 1 psi too low",
+          "icon": "percent",
+          "tone": "green"
+        }
+      ],
+      "note": "fueleconomy.gov (DOE/EPA). Cold figure compares 20°F with 77°F."
+    },
+    {
+      "type": "fact",
+      "title": "Tire size matters",
+      "text": "Tires 3% larger than stock make the odometer read about 3% low, so your MPG also reads about 3% low.",
+      "icon": "alert",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "fueleconomy.gov: How to calculate your MPG; My MPG help",
+    "fueleconomy.gov: Ethanol; Cold weather; Keeping your vehicle in shape",
+    "Linear Logic: ScanGauge II user manual (fill-up tips)",
+    "Example log and error figures: Get Eco Driver arithmetic"
+  ]
+}
