@@ -1,65 +1,156 @@
 {
   "slug": "does-wheel-alignment-affect-gas-mileage",
-  "title": "Does Wheel Alignment Affect Gas Mileage: Technical Guide & Diagnostic Benchmarks",
+  "title": "Does Wheel Alignment Affect Gas Mileage? Yes, but 10% Is Unproven",
   "categorySlug": "eco-maintenance-and-gear",
   "categoryName": "Eco-Maintenance & Gear",
-  "description": "Comprehensive guide to does wheel alignment affect gas mileage. Learn diagnostic protocols, exact engineering specifications, and real-world efficiency optimi",
+  "type": "info",
+  "description": "Bad alignment raises rolling resistance and costs MPG, but the \"up to 10%\" claim cites no test. NHTSA: a 10% rolling resistance change moves MPG 1-2%.",
   "datePublished": "2026-12-14T19:15:40+00:00",
   "dateModified": "2026-12-14T19:15:40+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
   "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/astroai-gauge.webp",
-  "directAnswer": "A misaligned vehicle with severe toe-in or toe-out angles reduces fuel economy by up to 10% because the tires scrub sideways against the pavement rather than rolling freely forward. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "products": [
+    {
+      "key": "digital-tread-depth-gauge",
+      "score": 9.4,
+      "bestFor": "Spotting one-edge wear that signals misalignment"
+    },
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 9.3,
+      "bestFor": "Ruling out low pressure before an alignment"
+    },
+    {
+      "key": "portable-tire-inflator",
+      "score": 9.0
+    }
+  ],
+  "intro": "<p>Bad wheel alignment does cost fuel, but nobody has shown it costs the 10% that many shop websites quote. The surer cost is tire wear: a wheel that points slightly off-line scrubs its tread away, sometimes in a few hundred miles.</p><p>This guide sets out what fueleconomy.gov, NHTSA, the National Academies and the tire makers actually say, where the 10% claim comes from, the signs of misalignment and when to have it checked. A {{link:digital-tread-depth-gauge|digital tread depth gauge}} shows one-edge wear early, before it ruins a tire.</p>",
+  "directAnswer": "Yes. Misaligned wheels scrub sideways instead of rolling straight, which raises rolling resistance and fuel use. The common \"up to 10%\" figure comes from tire maker Continental, which cites no test. NHTSA says a 10% change in rolling resistance moves fuel economy by 1-2%, so misalignment would have to raise rolling resistance by roughly 50% to 100% to cost 10% (our arithmetic). The surer cost is faster tire wear.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Toe-in Scrub Angle] -> [Tire Drag Scrubbing] -> [Up to 10% fuel penalty].",
-    "Primary Indicator: A misaligned vehicle with severe toe-in or toe-out angles reduces fuel economy by up to 10% because the tires scrub side...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>The fuel effect is real:</b> misalignment raises rolling resistance, and NHTSA says each 10% change in rolling resistance moves fuel economy by 1-2%.",
+    "<b>The 10% claim is weak:</b> Continental says poor alignment can mean up to 10% more fuel use but cites no test; fueleconomy.gov gives no alignment figure.",
+    "<b>Extreme toe is costly:</b> a 2024 study measured 128.86% more rolling resistance at 4.20° of front toe-in.",
+    "<b>Tire wear costs more:</b> in that study, projected tire life fell from 92,250 km to 1,537.5 km.",
+    "<b>When to check:</b> every 10,000 miles or once a year (New Jersey Division of Consumer Affairs), and after a pothole or curb hit."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Does Wheel Alignment Affect Gas Mileage",
-      "content": "<p>A misaligned vehicle with severe toe-in or toe-out angles reduces fuel economy by up to 10% because the tires scrub sideways against the pavement rather than rolling freely forward.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>does wheel alignment affect gas mileage</strong>, the core mechanical interaction centers on <code>[Toe-in Scrub Angle] -> [Tire Drag Scrubbing] -> [Up to 10% fuel penalty]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "Does wheel alignment affect gas mileage?",
+      "content": "<p>Yes. Wheels that point slightly off the direction of travel drag their tires sideways as they roll. That raises rolling resistance, and the engine burns more fuel to overcome it. How much depends on how far out of spec the wheels are.</p><div class=\"scroll\"><table><thead><tr><th>Source</th><th>What it says about alignment and fuel</th></tr></thead><tbody><tr><td>fueleconomy.gov (DOE and EPA)</td><td>No alignment figure. Correct tire pressure improves gas mileage by 0.6% on average and up to 3%.</td></tr><tr><td>Continental Tire</td><td>Poor alignment can lead to up to 10% more fuel consumption. No test is cited.</td></tr><tr><td>NHTSA</td><td>A 10% reduction in rolling resistance improves fuel economy by 1-2%.</td></tr><tr><td>National Academies (TRB Special Report 286)</td><td>For most passenger vehicles, a 10% cut in rolling resistance improves fuel economy by about 1 to 2 percent.</td></tr><tr><td>Das et al., Journal of Engineering (2024)</td><td>Rolling resistance rose about 128.86% as front total toe-in went from 0.00° to 4.20° on a light-duty vehicle.</td></tr><tr><td>Hunter Engineering (2014, heavy trucks)</td><td>Its heavy-duty marketing manager said he was not aware of definitive research proving alignment's effect on fuel efficiency.</td></tr></tbody></table></div><p>The direction of the effect is not in doubt. Its size is. fueleconomy.gov, the US government's fuel economy site, lists percentages for tire pressure, engine repairs and motor oil, but none for alignment.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Does Wheel Alignment Affect Gas Mileage",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>does wheel alignment affect gas mileage</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "How does bad alignment waste fuel?",
+      "content": "<p>Bad alignment wastes fuel by making a tire roll at a small angle to the way the car is moving. The tread scuffs sideways on every turn of the wheel, and that scrubbing adds rolling resistance.</p><figure class=\"diagram\"><img src=\"/assets/images/does-wheel-alignment-affect-gas-mileage-rolling-resistance.webp\" alt=\"Diagram: how much gas mileage a rise in tire rolling resistance costs, using NHTSA's rule that a 10% change in rolling resistance moves fuel economy by 1-2%. Plus 10% costs 1-2% MPG, plus 25% costs 2.5-5%, plus 50% costs 5-10% and plus 100% costs 10-20% (our arithmetic). Continental claims up to 10% more fuel with no test cited, fueleconomy.gov gives no alignment figure, and Das et al. 2024 measured 128.86% more rolling resistance at 4.20 degrees of front toe-in.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>How much MPG a rise in rolling resistance costs, and what each source says about alignment.</figcaption></figure><p>An alignment sets three angles, and each one affects the tires differently.</p><ul><li><b>Toe</b> is whether the fronts of the tires point in or out, seen from above. Pirelli says a major misalignment, especially in toe, can wear through tire tread in just a few hundred miles.</li><li><b>Camber</b> is how far the wheel tilts in or out from vertical. Pirelli says the wrong camber causes uneven wear on one edge of the tire.</li><li><b>Caster</b> is the forward or backward tilt of the steering axis. Pirelli says caster problems can make the steering loose or less responsive.</li></ul><p>Rolling resistance is only one part of the energy a car uses. The National Academies report found that rolling resistance directly consumes about 4 to 7 percent of the total energy a vehicle uses. That is why NHTSA's rule of thumb is modest: a 10% change in rolling resistance moves fuel economy by 1-2%.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>does wheel alignment affect gas mileage</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "Where does the \"up to 10%\" alignment claim come from?",
+      "content": "<p>The \"up to 10%\" figure appears on Continental Tire's fuel-efficiency page, which says poor alignment can lead to up to 10% more fuel consumption. The page names no test, vehicle or amount of misalignment behind the number.</p><p>The claim is weakly sourced for three reasons.</p><ul><li><b>No government figure.</b> fueleconomy.gov publishes fuel-saving percentages for tire pressure (0.6% on average, up to 3%) but none for alignment.</li><li><b>No definitive research.</b> In a 2014 Trucking Info article, Justin Gonzalez, heavy-duty marketing manager at alignment-equipment maker Hunter Engineering, said he was not aware of definitive research proving alignment's effect on fuel efficiency.</li><li><b>The physics sets a high bar.</b> With NHTSA's 1-2% per 10% rule, misalignment would have to raise rolling resistance by roughly 50% to 100% to cost 10% of your gas mileage (our arithmetic: 10% ÷ 2% × 10% = 50%, and 10% ÷ 1% × 10% = 100%).</li></ul><div class=\"scroll\"><table><thead><tr><th>Rise in rolling resistance</th><th>Gas mileage lost (NHTSA rule, scaled)</th></tr></thead><tbody><tr><td>+10%</td><td>1-2%</td></tr><tr><td>+25%</td><td>2.5-5%</td></tr><tr><td>+50%</td><td>5-10%</td></tr><tr><td>+100%</td><td>10-20%</td></tr></tbody></table></div><p>The rows past +10% extend NHTSA's ratio in a straight line (our arithmetic), so treat them as rough. A rise that large does happen at extreme settings. In the 2024 Das et al. study, rolling resistance rose 128.86% and CO2 emissions rose 36.67% at 4.20° of front total toe-in. CO2 from the tailpipe tracks the fuel burned, so that points to a large fuel penalty at that setting. A car that has drifted only slightly out of spec is a far milder case.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>does wheel alignment affect gas mileage</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "What are the signs your wheels are out of alignment?",
+      "content": "<p>The main signs are a steady pull to one side, a steering wheel that sits off-center on a straight road, and tread that wears faster on one edge. The New Jersey Division of Consumer Affairs lists four signs.</p><ul><li>Uneven tire tread wear.</li><li>The car pulls or drifts to one side.</li><li>The steering wheel does not return easily after a turn.</li><li>The steering wheel stays at an angle when you drive in a straight line.</li></ul><p>Pirelli adds tires that squeal where they normally would not. Michelin reads the tread: wear on one edge only points to an alignment problem, wear on both outer edges means underinflation, and wear in the center means overinflation.</p>{{product:digital-tread-depth-gauge}}<p>Check tire pressure before you book an alignment. Michelin says a consistent pull after the pressures have been equalized points to alignment, which means a low tire can cause a pull on its own. NHTSA advises checking pressure once a month, with the tires cold.</p>{{product:astroai-digital-tire-gauge}}"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "How often should you get a wheel alignment check?",
+      "content": "<p>Get the alignment checked about once a year or every 10,000 miles, and soon after a hard pothole or curb hit. That is the general rule from the New Jersey Division of Consumer Affairs, unless your carmaker recommends otherwise.</p><div class=\"scroll\"><table><thead><tr><th>Source</th><th>When to check alignment</th></tr></thead><tbody><tr><td>New Jersey Division of Consumer Affairs</td><td>Every 10,000 miles or at least once a year, or as the vehicle maker recommends</td></tr><tr><td>Continental Tire</td><td>At least once a year, after every pothole or curb strike, and when installing new tires</td></tr><tr><td>Michelin</td><td>An annual check as a baseline, after any significant impact, and when putting on new tires</td></tr><tr><td>Les Schwab</td><td>At least once a year; twice a year is ideal</td></tr><tr><td>Tesla</td><td>When tires wear on one side or the car pulls with the wheel held straight, and after a new set of tires</td></tr></tbody></table></div><p>Most carmakers do not set a fixed alignment interval. Tesla's guidance is typical: it recommends an alignment as needed, based on wear and handling.</p><p>Ask the shop for printouts of the alignment readings before and after the work. The New Jersey Division of Consumer Affairs recommends this, and it also says to check your owner's manual for whether your car takes a two-wheel or four-wheel alignment.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>does wheel alignment affect gas mileage</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "How much does bad alignment cost in tire wear?",
+      "content": "<p>Tire wear is the larger and better-measured cost of bad alignment. Continental says uncorrected misalignment may shorten tire life by thousands of miles, and Pirelli says a major toe misalignment can wear through the tread in a few hundred miles.</p><div class=\"scroll\"><table><thead><tr><th>Front total toe-in</th><th>Groove wear measured</th><th>Projected tire travel life</th></tr></thead><tbody><tr><td>0.00° (aligned)</td><td>0.04 mm after 500 km</td><td>92,250 km (about 57,300 miles)</td></tr><tr><td>4.20° (misaligned)</td><td>2.40 mm after 3,500 km</td><td>1,537.5 km (about 955 miles)</td></tr></tbody></table></div><p>These figures come from the 2024 Das et al. study of one light-duty vehicle. The authors projected travel life from the measured wear rate and report a loss of up to 98.33% at 4.20° of toe-in. The miles are converted from kilometers (our arithmetic).</p><p>Misalignment wear can also cost you the tread warranty. Bridgestone's limited warranty lists wheel misalignment as insufficient or improper maintenance. Its mileage warranty applies when a tire wears evenly across the tread down to the 2/32-inch treadwear indicators.</p><p>Rotation does not fix alignment. It moves wheels between positions to even out normal wear, but it does not change the angles. See <a href=\"/how-often-to-rotate-tires/\">how often to rotate your tires</a> for the intervals and patterns.</p>"
+    },
+    {
+      "heading": "Is tire pressure a bigger MPG factor than alignment?",
+      "content": "<p>Tire pressure is the better-documented fuel factor. fueleconomy.gov says correct pressure improves gas mileage by 0.6% on average and up to 3%, and that mileage drops about 0.2% for every 1 psi drop in the average pressure of all tires.</p><p>Pressure also changes far more often than alignment. The National Academies report says each 1-psi drop raises rolling resistance by about 1.4% for typical passenger tires. Temperature swings move pressure too, as covered in <a href=\"/does-cold-weather-reduce-tire-pressure/\">how cold weather lowers tire pressure</a>.</p>{{product:portable-tire-inflator}}<p>A sensible order is to check pressure monthly, rotate on schedule and have the alignment checked yearly or when a sign appears. For the full numbers on inflation, read <a href=\"/how-much-does-tire-pressure-affect-mpg/\">how much tire pressure affects MPG</a>. When the tires wear out, <a href=\"/best-low-rolling-resistance-tires-for-highway-mpg/\">low rolling resistance tires</a> are the tire choice that cuts fuel use. Other habits that matter more than alignment are in <a href=\"/how-to-get-better-gas-mileage/\">how to get better gas mileage</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/does-wheel-alignment-affect-gas-mileage-infographic.webp",
+    "width": 1200,
+    "height": 3567,
+    "alt": "Infographic: does wheel alignment affect gas mileage. NHTSA says each 10% change in rolling resistance moves MPG by 1-2%. Continental claims up to 10% more fuel with no test cited, and fueleconomy.gov gives no alignment figure. At 4.20 degrees of front toe-in, one study measured 128.86% more rolling resistance, 36.67% more CO2 and a 98.33% loss of projected tire life. Signs: pulling, off-center steering wheel, one-edge wear, squeal. Check yearly or every 10,000 miles. Correct tire pressure is worth 0.6% on average, up to 3%.",
+    "caption": "Wheel alignment and gas mileage: the numbers, the signs and when to check, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding does wheel alignment affect gas mileage?",
-      "answer": "The most critical factor is a misaligned vehicle with severe toe-in or toe-out angles reduces fuel economy by up to 10% because the tires scrub sideways against the pavement rather than rolling freely forward. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Can a wheel alignment really improve gas mileage by 10%?",
+      "answer": "That figure is unproven. Continental Tire says poor alignment can cause up to 10% more fuel use, but it cites no test. NHTSA says a 10% change in rolling resistance moves fuel economy by 1-2%, so misalignment would have to raise rolling resistance by roughly 50% to 100% to cost 10%."
     },
     {
-      "question": "Can ignoring issues with does wheel alignment affect gas mileage cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Will I notice better MPG right after an alignment?",
+      "answer": "Only if the wheels were far out of spec. A small correction changes rolling resistance a little, and NHTSA's rule is 1-2% better fuel economy per 10% less rolling resistance. Compare several full tanks on the same routes before and after to see a real difference."
     },
     {
-      "question": "How often should does wheel alignment affect gas mileage be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Do you need an alignment when you buy new tires?",
+      "answer": "It is a good time to check it. Continental says to always have alignment checked when installing new tires, Michelin lists new tires as a reason to check, and Tesla recommends an alignment after a new set. A bad setting would start wearing the new tread right away."
     },
     {
-      "question": "Does addressing does wheel alignment affect gas mileage directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Can hitting a pothole knock your wheels out of alignment?",
+      "answer": "Yes. Michelin says to have the alignment checked after any significant impact, such as a pothole, a curb strike or a collision. Continental says to check after every pothole or curb strike. A new pull or an off-center steering wheel after a hit is the usual sign."
+    },
+    {
+      "question": "What is the difference between a two-wheel and a four-wheel alignment?",
+      "answer": "A two-wheel alignment adjusts the front wheels only; a four-wheel alignment also sets the rear, which many cars now allow. The New Jersey Division of Consumer Affairs says to check your owner's manual for which one your car takes, and to ask for before-and-after printouts."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Continental Tire: Fuel efficiency (\"up to 10% more fuel consumption\")",
+      "url": "https://www.continental-tires.com/tire-knowledge/fuel-efficiency/"
+    },
+    {
+      "name": "Continental Tire: Proper tire alignment (when to check)",
+      "url": "https://continentaltire.com/learn/tony-stewart-talks-proper-tire-alignment"
+    },
+    {
+      "name": "fueleconomy.gov: Keeping your vehicle in shape",
+      "url": "https://www.fueleconomy.gov/feg/maintain.jsp"
+    },
+    {
+      "name": "NHTSA: Tire safety ratings and awareness (10% rolling resistance = 1-2% fuel economy)",
+      "url": "https://www.nhtsa.gov/vehicle-safety/tires"
+    },
+    {
+      "name": "National Academies: Tires and Passenger Vehicle Fuel Economy, TRB Special Report 286",
+      "url": "https://www.nationalacademies.org/read/11620/chapter/5"
+    },
+    {
+      "name": "Das et al., Effects of Front Total Toe-In Angle on Tire Wear and Emissions for a Light-Duty Vehicle, Journal of Engineering (2024)",
+      "url": "https://doaj.org/article/1289c45533394e14ae558b55b469a090"
+    },
+    {
+      "name": "Trucking Info: Don't scrub away tire savings (Hunter Engineering quote, 2014)",
+      "url": "https://www.truckinginfo.com/articles/dont-scrub-away-tire-savings"
+    },
+    {
+      "name": "New Jersey Division of Consumer Affairs: Keep your wheels aligned",
+      "url": "https://dca.njoag.gov/News/Consumer%20Briefs/keep-your-wheels-aligned.pdf"
+    },
+    {
+      "name": "Michelin: Wheel alignment and balancing; Tire inspector tool",
+      "url": "https://www.michelinman.com/auto/auto-tips-and-advice/tire-maintenance/wheel-alignment-wheel-balancing"
+    },
+    {
+      "name": "Pirelli: Wheel alignment",
+      "url": "https://www.pirelli.com/tires/en-us/car/driving-and-tire-tips/maintenance/wheel-alignment"
+    },
+    {
+      "name": "Les Schwab: How often to get your alignment checked",
+      "url": "https://www.lesschwab.com/article/when-to-get-your-car-alignment-checked.html"
+    },
+    {
+      "name": "Tesla: Vehicle maintenance (alignment as needed)",
+      "url": "https://www.tesla.com/support/vehicle-maintenance"
+    },
+    {
+      "name": "Bridgestone limited warranty (wheel misalignment exclusion)",
+      "url": "https://www.tirerack.com/images/pdf/warranty/BS0124.pdf"
+    },
+    {
+      "name": "NHTSA: June is Tire Safety Month (check pressure monthly)",
+      "url": "https://www.nhtsa.gov/press-releases/june-tire-safety-month"
+    },
+    {
+      "name": "Get Eco Driver arithmetic: rolling resistance rise needed for a 10% MPG loss; km to miles"
     }
   ]
 }

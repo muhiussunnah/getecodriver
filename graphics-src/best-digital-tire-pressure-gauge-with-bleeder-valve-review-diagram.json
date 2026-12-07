@@ -1,0 +1,93 @@
+{
+  "file": "../assets/images/best-digital-tire-pressure-gauge-with-bleeder-valve-review-accuracy-vs-mpg.webp",
+  "slug": "best-digital-tire-pressure-gauge-with-bleeder-valve-review",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Tire gauge accuracy and MPG",
+  "title": "A 0.5 psi gauge error costs about 0.1% in gas mileage",
+  "subtitle": "fueleconomy.gov: each 1 psi of underinflation costs about 0.2% MPG. Shortfalls priced at that rate (our arithmetic).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "MPG lost by pressure shortfall",
+          "type": "bars",
+          "unit": "%",
+          "max": 2,
+          "items": [
+            {
+              "label": "0.5 psi (JACO rating)",
+              "value": 0.1,
+              "tone": "ok",
+              "text": "0.1%"
+            },
+            {
+              "label": "1 psi (10°F colder)",
+              "value": 0.2,
+              "tone": "teal",
+              "text": "0.2%"
+            },
+            {
+              "label": "1.25 psi (250 psi scale)",
+              "value": 0.25,
+              "tone": "teal",
+              "text": "0.25%"
+            },
+            {
+              "label": "8.75 psi (TPMS light)",
+              "value": 1.75,
+              "tone": "bad",
+              "text": "1.75%"
+            }
+          ]
+        },
+        {
+          "title": "Rated accuracy of the six picks",
+          "type": "table",
+          "columns": [
+            "Gauge",
+            "Maker rating"
+          ],
+          "rows": [
+            [
+              "Intercomp 360049",
+              "0.1%"
+            ],
+            [
+              "Longacre Pro Digital",
+              "0.3% (catalog)"
+            ],
+            [
+              "AstroAI Pro",
+              "Grade 2A, ±0.4-0.5%"
+            ],
+            [
+              "JACO ElitePro 100",
+              "Grade 2A, ±0.5 psi"
+            ],
+            [
+              "Milton MIL507KIT",
+              "±1.0 psi or ±1%"
+            ],
+            [
+              "Rhino USA 250",
+              "ANSI B40.7, no figure"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Range matters:",
+      "text": "Grade 2A is ±0.5% of full scale: 0.5 psi on a 100 psi gauge, 1.25 psi on a 250 psi gauge.",
+      "tone": "gray"
+    }
+  ],
+  "source": "fueleconomy.gov; FMVSS No. 138 S4.2; ASME B40.7 grades (Instrumart); maker pages: JACO, AstroAI, Longacre, Intercomp, Milton, Rhino USA"
+}

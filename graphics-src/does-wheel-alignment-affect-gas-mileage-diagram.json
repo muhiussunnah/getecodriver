@@ -1,0 +1,47 @@
+{
+  "file": "../assets/images/does-wheel-alignment-affect-gas-mileage-rolling-resistance.webp",
+  "slug": "does-wheel-alignment-affect-gas-mileage",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Wheel alignment and MPG",
+  "title": "A 10% MPG loss needs 50% to 100% more rolling resistance",
+  "subtitle": "NHTSA: 10% more rolling resistance costs 1-2% MPG; larger rises scaled (our arithmetic).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Rise in rolling resistance vs MPG lost",
+          "type": "ranges",
+          "unit": "%",
+          "min": 0,
+          "max": 20,
+          "items": [
+            {"label": "+10%", "lo": 1, "hi": 2, "text": "1-2%", "tone": "teal"},
+            {"label": "+25%", "lo": 2.5, "hi": 5, "text": "2.5-5%", "tone": "teal"},
+            {"label": "+50%", "lo": 5, "hi": 10, "text": "5-10%", "tone": "warn"},
+            {"label": "+100%", "lo": 10, "hi": 20, "text": "10-20%", "tone": "bad"}
+          ]
+        },
+        {
+          "title": "Who says what",
+          "type": "table",
+          "columns": ["Source", "Alignment and fuel"],
+          "rows": [
+            ["Continental", "Up to 10% more fuel; no test cited"],
+            ["fueleconomy.gov", "No alignment figure"],
+            ["Das et al. 2024", "+128.86% rolling resistance at 4.20° toe-in"]
+          ]
+        }
+      ],
+      "widths": [1, 1]
+    },
+    {
+      "type": "callout",
+      "label": "The bigger cost is tire wear:",
+      "text": "at 4.20° of front toe-in, projected tire life fell from 92,250 km to 1,537.5 km (Das et al. 2024).",
+      "tone": "warn"
+    }
+  ],
+  "source": "NHTSA tire safety page; TRB Special Report 286; Continental Tire; fueleconomy.gov; Das et al., Journal of Engineering (2024)"
+}

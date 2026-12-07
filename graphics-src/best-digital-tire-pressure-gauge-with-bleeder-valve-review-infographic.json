@@ -1,0 +1,160 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/best-digital-tire-pressure-gauge-with-bleeder-valve-review-infographic.webp",
+  "slug": "best-digital-tire-pressure-gauge-with-bleeder-valve-review",
+  "kicker": "Digital tire gauges",
+  "title": "Digital tire gauges with a bleeder valve",
+  "subtitle": "Six gauges compared on maker specs, what accuracy is worth in fuel, and how to use the bleeder.",
+  "hero": {
+    "value": "±0.5 psi",
+    "label": "rated accuracy of the top pick, the JACO ElitePro Digital",
+    "note": "JACO: ASME B40.7 Grade 2A, 0.1 psi resolution"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "The six picks",
+      "icon": "check",
+      "columns": [
+        "Gauge",
+        "Range",
+        "Best for"
+      ],
+      "rows": [
+        [
+          "JACO ElitePro Digital",
+          "5-100 psi",
+          "Cars and SUVs"
+        ],
+        [
+          "AstroAI Pro Digital",
+          "3-250 psi",
+          "Car to RV tires"
+        ],
+        [
+          "Longacre Pro Digital",
+          "0-60 psi",
+          "Track days"
+        ],
+        [
+          "Rhino USA 250",
+          "To 250 psi",
+          "Trucks, rough use"
+        ],
+        [
+          "Milton MIL507KIT",
+          "0-250 psi",
+          "Home compressor"
+        ],
+        [
+          "Intercomp 360049",
+          "To 150 psi",
+          "Race teams"
+        ]
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Same Grade 2A rating, different error",
+      "icon": "percent",
+      "left": {
+        "title": "100 psi gauge",
+        "icon": "check",
+        "tone": "green",
+        "value": "±0.5 psi",
+        "caption": "possible error at car pressures",
+        "points": [
+          "Best for car-only owners",
+          "JACO ElitePro 100"
+        ]
+      },
+      "right": {
+        "title": "250 psi gauge",
+        "icon": "alert",
+        "tone": "amber",
+        "value": "±1.25 psi",
+        "caption": "possible error at car pressures",
+        "points": [
+          "Covers truck and RV tires",
+          "AstroAI Pro, 3-250 psi"
+        ]
+      },
+      "note": "Grade 2A = ±0.5% of full scale (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "MPG lost by pressure shortfall",
+      "icon": "drop",
+      "unit": "%",
+      "max": 2,
+      "items": [
+        {
+          "label": "0.5 psi",
+          "value": 0.1,
+          "text": "0.1%",
+          "tone": "green"
+        },
+        {
+          "label": "1 psi",
+          "value": 0.2,
+          "text": "0.2%",
+          "tone": "cyan"
+        },
+        {
+          "label": "3 psi",
+          "value": 0.6,
+          "text": "0.6%",
+          "tone": "amber"
+        },
+        {
+          "label": "8.75 psi",
+          "value": 1.75,
+          "text": "1.75%",
+          "tone": "red"
+        }
+      ],
+      "note": "fueleconomy.gov: about 0.2% MPG per 1 psi drop in average pressure (our arithmetic)."
+    },
+    {
+      "type": "steps",
+      "title": "How to use the bleeder valve",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Check cold",
+          "text": "Car parked 3 hours or more (NHTSA).",
+          "icon": "clock"
+        },
+        {
+          "title": "Find the placard",
+          "text": "Driver's door jamb, not the sidewall.",
+          "icon": "eye"
+        },
+        {
+          "title": "Seal the chuck",
+          "text": "Press it straight onto the valve stem.",
+          "icon": "check"
+        },
+        {
+          "title": "Bleed in short presses",
+          "text": "Stop at the placard number.",
+          "icon": "drop"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "The TPMS light comes on late",
+      "text": "FMVSS 138 requires the warning only at 25% below the placard pressure: about 26.3 psi on a 35 psi tire, 8.75 psi low.",
+      "icon": "alert",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "Maker pages: JACO, AstroAI, Longacre, Rhino USA, Milton, Intercomp",
+    "fueleconomy.gov: Keeping your vehicle in shape",
+    "FMVSS No. 138 (49 CFR 571.138)",
+    "NHTSA: Tire safety",
+    "ASME B40.7 accuracy grades (Instrumart)"
+  ]
+}

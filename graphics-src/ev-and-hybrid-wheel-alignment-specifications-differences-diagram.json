@@ -1,0 +1,78 @@
+{
+  "file": "../assets/images/ev-and-hybrid-wheel-alignment-specifications-differences-weight-tires.webp",
+  "slug": "ev-and-hybrid-wheel-alignment-specifications-differences",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "EV and hybrid alignment",
+  "title": "EVs wear tires faster and feel tire swaps in their range",
+  "subtitle": "Weight, tire wear and load ratings, plus ORNL estimates of EV range change (RR = rolling resistance).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "stats",
+          "title": "Weight and wear",
+          "items": [
+            {
+              "value": "25-50%",
+              "label": "heavier than gas counterparts (AAA)",
+              "tone": "warn"
+            },
+            {
+              "value": "~20%",
+              "label": "faster tire wear on EVs (Michelin)",
+              "tone": "bad"
+            },
+            {
+              "value": "+10%",
+              "label": "HL vs XL tire load capacity (Continental)",
+              "tone": "teal"
+            }
+          ]
+        },
+        {
+          "title": "EV range change at steady speed (ORNL, 2024)",
+          "type": "ranges",
+          "unit": "%",
+          "min": 0,
+          "max": 25,
+          "items": [
+            {
+              "label": "Original tires wear",
+              "lo": 4,
+              "hi": 15,
+              "text": "+4-15%",
+              "tone": "ok"
+            },
+            {
+              "label": "Replaced, same RR",
+              "lo": 2,
+              "hi": 14,
+              "text": "-2-14%",
+              "tone": "warn"
+            },
+            {
+              "label": "Replaced, higher RR",
+              "lo": 5,
+              "hi": 25,
+              "text": "-5-25%",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Alignment check:",
+      "text": "Michelin recommends one at every tire rotation for EVs, or at least once a year.",
+      "tone": "ok"
+    }
+  ],
+  "source": "AAA; Michelin; Continental (HL load index, 2021); Oak Ridge National Laboratory ORNL/TM-2024/3368"
+}

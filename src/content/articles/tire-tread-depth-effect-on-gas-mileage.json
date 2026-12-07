@@ -1,65 +1,148 @@
 {
   "slug": "tire-tread-depth-effect-on-gas-mileage",
-  "title": "Tire Tread Depth Effect on Gas Mileage: Technical Guide & Diagnostic Benchmarks",
+  "title": "Tire Tread Depth and Gas Mileage: Worn Tires Gain 2-4%, Lose Grip",
   "categorySlug": "eco-maintenance-and-gear",
   "categoryName": "Eco-Maintenance & Gear",
-  "description": "Comprehensive guide to tire tread depth effect on gas mileage. Learn diagnostic protocols, exact engineering specifications, and real-world efficiency optimiz",
+  "type": "info",
+  "description": "Worn tires have 20%+ less rolling resistance, so MPG runs 2-4% better than new tires. But at 4/32 inch, wet stops are 43% longer (AAA). Never keep bald tires.",
   "datePublished": "2026-12-25T15:31:47+00:00",
   "dateModified": "2026-12-25T15:31:47+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
   "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/astroai-gauge.webp",
-  "directAnswer": "Brand-new tires with deep tread blocks actually achieve 1% to 2% lower fuel economy than half-worn tires because tall rubber tread blocks flex and squirm more under load, generating more thermal resistance. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "products": [
+    {
+      "key": "digital-tread-depth-gauge",
+      "score": 9.5,
+      "bestFor": "Measuring tread to the 1/32 inch"
+    },
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 9.3,
+      "bestFor": "Keeping new tires at the right pressure"
+    },
+    {
+      "key": "portable-tire-inflator",
+      "score": 9.0
+    }
+  ],
+  "intro": "<p>Tire tread depth does change gas mileage, but in the direction most drivers do not expect: worn tires roll more easily, so MPG rises slightly as the tread wears. The catch is that wet-road grip falls much faster than the fuel bill does.</p><p>This guide sets out what the National Academies, Tire Rack, NHTSA, AAA and Michelin say about worn tires, fuel use and safety, plus the legal and safe tread limits. A {{link:digital-tread-depth-gauge|digital tread depth gauge}} tells you exactly where your tires stand in 32nds of an inch.</p>",
+  "directAnswer": "Yes, a little. Tread rubber causes much of a tire's rolling resistance, so as it wears away, rolling resistance falls by more than 20% over the tire's life (National Academies). Tire Rack puts the fuel effect at a 2-4% drop in MPG when worn tires are replaced with new ones. The gain is not worth the risk: AAA found tires worn to 4/32 inch took 43% longer to stop on wet roads.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Tread Block Squirm] -> [Hysteresis Heat] -> [New tires burn 1-2% more].",
-    "Primary Indicator: Brand-new tires with deep tread blocks actually achieve 1% to 2% lower fuel economy than half-worn tires because tall ru...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Worn tires roll easier:</b> rolling resistance falls by more than 20% over a tire's life (National Academies).",
+    "<b>Fuel effect:</b> about 2-4% better MPG on fully worn tires than on new ones (Tire Rack).",
+    "<b>Legal limit:</b> 2/32 inch in most states, where built-in wear bars show; the penny test checks it.",
+    "<b>Safe limit for rain:</b> AAA says replace at 4/32 inch, after finding 43% longer wet stopping distances.",
+    "<b>Crash data:</b> NHTSA found tires at 0-2/32 inch three times as likely as 3-4/32 inch to be on vehicles with tire trouble before a crash."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Tire Tread Depth Effect on Gas Mileage",
-      "content": "<p>Brand-new tires with deep tread blocks actually achieve 1% to 2% lower fuel economy than half-worn tires because tall rubber tread blocks flex and squirm more under load, generating more thermal resistance.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>tire tread depth effect on gas mileage</strong>, the core mechanical interaction centers on <code>[Tread Block Squirm] -> [Hysteresis Heat] -> [New tires burn 1-2% more]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "Does tire tread depth affect gas mileage?",
+      "content": "<p>Yes, slightly. Worn tires have less rolling resistance than new ones, so a car gets a little better gas mileage as its tread wears down. The gain is a few percent at most.</p><div class=\"scroll\"><table><thead><tr><th>Source</th><th>Finding</th></tr></thead><tbody><tr><td>National Academies (TRB Special Report 286)</td><td>The rolling resistance of a properly inflated tire typically declines by more than 20 percent over its service life.</td></tr><tr><td>Oak Ridge National Laboratory (2024)</td><td>A 22% decrease in tread depth cut the rolling resistance coefficient by about 10% in an analysis of new tires.</td></tr><tr><td>National Academies and NHTSA</td><td>A 10% change in rolling resistance moves fuel economy by about 1-2%.</td></tr><tr><td>Tire Rack</td><td>New tires have about 20% more rolling resistance than worn ones; expect a 2% to 4% drop in MPG after fitting them.</td></tr><tr><td>Tire Rack</td><td>Worn tires make the odometer overstate miles by about 1.5%, which inflates a fill-up MPG calculation.</td></tr></tbody></table></div><p>The numbers agree with each other. A 20% drop in rolling resistance, at 1-2% of fuel economy per 10%, works out to about 2-4% better MPG (our arithmetic), which matches Tire Rack's estimate.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Tire Tread Depth Effect on Gas Mileage",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>tire tread depth effect on gas mileage</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "Why do worn tires have lower rolling resistance?",
+      "content": "<p>Worn tires roll more easily because they have less tread rubber to bend and heat up. The National Academies report explains that the tread holds much of a tire's flexible rubber, and that losing tread material through wear causes rolling resistance to decline.</p><figure class=\"diagram\"><img src=\"/assets/images/tire-tread-depth-effect-on-gas-mileage-mpg-vs-grip.webp\" alt=\"Diagram: tread wear and fuel versus safety. Rolling resistance drops more than 20% over a tire's life (TRB Special Report 286), and MPG falls 2-4% when worn tires are replaced (Tire Rack). NHTSA crash data: 26.2% of tires at 0-2/32 inch were on vehicles with tire trouble before a crash, versus 8% at 3-4/32, 4% at 5-6/32 and 2.4% above 7/32. On wet roads, tires worn to 4/32 inch took 43% longer to stop than new tires, about 87 feet more for a car (AAA).\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>The small fuel gain from worn tread, next to NHTSA crash data and AAA wet-braking results.</figcaption></figure><p>Every time a section of tire meets the road, the rubber squashes and springs back. Part of that energy turns into heat instead of motion, and the engine supplies it. A thinner tread flexes less, so less energy is lost on each turn of the wheel.</p><p>A new passenger tire most commonly starts with 10/32 inch of tread, according to Pirelli. Most states let you drive it down to 2/32 inch, so about 8/32 inch of rubber wears away over its life (our arithmetic).</p><p>Inflation matters more than tread from day to day. The same report says each 1-psi drop in pressure raises rolling resistance by about 1.4% on typical passenger tires.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>tire tread depth effect on gas mileage</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "How much fuel do worn tires actually save?",
+      "content": "<p>A fully worn set saves at most about 2-4% of fuel compared with a new set. For a car driven 12,000 miles a year at 25 MPG, that is about 9 to 18 gallons a year (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>Case</th><th>MPG</th><th>Gallons a year at 12,000 miles</th></tr></thead><tbody><tr><td>New tires</td><td>25.0</td><td>480</td></tr><tr><td>Fully worn tires, 2% better</td><td>25.5</td><td>471</td></tr><tr><td>Fully worn tires, 4% better</td><td>26.0</td><td>462</td></tr></tbody></table></div><p>The inputs are 12,000 miles divided by each MPG figure (our arithmetic). Real savings are smaller for most of a tire's life, because the gap grows gradually as the tread wears.</p><p>Electric cars show the same effect in range. A 2024 Oak Ridge National Laboratory study for fueleconomy.gov estimated that gradual wear of the original tires likely raises a battery EV's steady highway range by 4-15%, and that fitting new tires with the same rolling resistance likely cuts range by 2-14%, depending on the model and speed.</p><p>Two things shrink the gain further.</p><ul><li><b>The odometer error.</b> Tire Rack says worn tires make the odometer overstate miles by about 1.5%, because a smaller tire turns more times per mile. Part of the higher MPG you calculate at the pump is not real.</li><li><b>The last few 32nds are worth little.</b> Running from 4/32 to 2/32 inch uses one quarter of the usable 8/32 inch of tread (our arithmetic). If rolling resistance fell evenly with tread depth, an assumption the sources do not test, that last stretch would be worth only about 0.5-1% MPG.</li></ul>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>tire tread depth effect on gas mileage</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "What is the legal minimum tire tread depth?",
+      "content": "<p>The legal minimum tread depth in most US states is 2/32 inch. There is no national law for passenger cars, according to Pirelli, but most state laws set 2/32 inch and federal rules build a 2/32-inch marker into every tire.</p><div class=\"scroll\"><table><thead><tr><th>Rule</th><th>Tread depth</th><th>What it covers</th></tr></thead><tbody><tr><td>Most state laws</td><td>2/32 inch</td><td>Passenger cars and light trucks on the road</td></tr><tr><td>FMVSS No. 139, S5.4</td><td>1/16 inch (2/32)</td><td>New radial tires must carry at least six treadwear indicators that show this depth</td></tr><tr><td>49 CFR 393.75(b)</td><td>4/32 inch</td><td>Front tires of buses, trucks and truck tractors (commercial vehicles)</td></tr><tr><td>49 CFR 393.75(c)</td><td>2/32 inch</td><td>Other tires on commercial vehicles</td></tr><tr><td>NHTSA recommendation</td><td>2/32 inch</td><td>Replace tires at this depth</td></tr></tbody></table></div><p>The treadwear indicators are thin rubber bars across the grooves. AAA describes them as visible bald strips that appear when the tread reaches 2/32 inch. Pirelli says to replace a tire once it is worn flush with any indicator bar, even if the tread is deeper elsewhere.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "How do you check tread depth with a penny or a quarter?",
+      "content": "<p>Put a coin upside down into a tread groove and look at how much of the head you can see. A penny checks the 2/32-inch legal limit, and a quarter checks 4/32 inch. AAA recommends the quarter test, because a tire that fails the penny test is already unsafe.</p><ol><li><b>Quarter test.</b> Insert a quarter with the top of Washington's head facing down. If the top of his head is not visible, the tire has at least 4/32 inch of tread (AAA).</li><li><b>Penny test.</b> Insert a penny the same way. If you can see above the top of Lincoln's head, the tread is under 2/32 inch and the tire needs replacing now (AAA).</li><li><b>Repeat across the tire.</b> Check several grooves and several spots around each tire, as Pirelli advises. Use the lowest reading.</li><li><b>Compare all four.</b> Different depths front to rear mean the tires are due for rotation.</li></ol><p>A tread depth gauge gives a number in 32nds or millimeters instead of a pass or fail. It makes uneven wear easy to spot, and wear on one edge only points to an alignment problem.</p>{{product:digital-tread-depth-gauge}}"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>tire tread depth effect on gas mileage</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "Why do safety groups say to replace tires at 4/32 inch?",
+      "content": "<p>Because wet-road grip falls well before the legal limit. AAA tested tires worn to 4/32 inch and found that on wet pavement at highway speeds they took 43% longer to stop than new tires, an extra 87 feet for a passenger car and 86 feet for a light truck.</p><ul><li><b>Still moving.</b> From 60 mph, AAA says a car on worn tires would still be traveling at 40 mph when the same car on new tires had stopped.</li><li><b>Handling.</b> Handling ability fell 33% for the passenger car and 28% for the light truck.</li><li><b>Advice.</b> AAA says to replace tires once tread depth reaches 4/32 inch, not 2/32 inch.</li></ul><p>NHTSA's crash data points the same way. Its 2012 study of crashes found that tires at 0-2/32 inch were three times as likely as tires at 3-4/32 inch to be on a vehicle with tire problems before the crash.</p><div class=\"scroll\"><table><thead><tr><th>Tread depth</th><th>Share of tires on vehicles with tire problems before the crash</th></tr></thead><tbody><tr><td>0-2/32 inch</td><td>26.2%</td></tr><tr><td>3-4/32 inch</td><td>8%</td></tr><tr><td>5-6/32 inch</td><td>4%</td></tr><tr><td>Above 7/32 inch</td><td>2.4%</td></tr></tbody></table></div><p>Michelin disagrees with a fixed 4/32 rule. It says worn tires vary widely in braking, and that some tires worn to the 2/32-inch indicator stop about as well as, or better than, other new tires. It cites EY research that removing tires early costs drivers more than $25 billion a year worldwide, including extra fuel. Both sides agree on one thing: below 2/32 inch, a tire must come off.</p><p>The safe rule for fuel savers is simple. Never keep bald tires to gain MPG. The few percent of fuel is small next to 87 extra feet of stopping distance in the rain.</p>"
+    },
+    {
+      "heading": "How can you keep gas mileage up after fitting new tires?",
+      "content": "<p>Keep the new tires at the right pressure, choose a low rolling resistance model, and keep them rotated and aligned. Each step cuts fuel use without giving up the tread you need in the rain.</p><ul><li><b>Pressure.</b> fueleconomy.gov says correct pressure improves gas mileage by 0.6% on average and up to 3%, and that mileage drops about 0.2% for each 1 psi drop in the average pressure of all tires. See <a href=\"/how-much-does-tire-pressure-affect-mpg/\">how much tire pressure affects MPG</a>.</li><li><b>Tire choice.</b> NHTSA says a 10% cut in rolling resistance improves fuel economy by 1-2%. Compare models in <a href=\"/best-low-rolling-resistance-tires-for-highway-mpg/\">the best low rolling resistance tires for highway MPG</a>.</li><li><b>Even wear.</b> Rotate on schedule, as covered in <a href=\"/how-often-to-rotate-tires/\">how often to rotate tires</a>, and check the alignment if one edge wears fast. The fuel side of that is in <a href=\"/does-wheel-alignment-affect-gas-mileage/\">does wheel alignment affect gas mileage</a>.</li></ul>{{product:astroai-digital-tire-gauge}}<p>Expect the trip computer to read a little lower at first, partly because the odometer is accurate again. If MPG keeps falling well past that, look at the other causes in <a href=\"/why-is-my-gas-mileage-getting-worse-all-of-a-sudden/\">why gas mileage suddenly gets worse</a>.</p>{{product:portable-tire-inflator}}"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/tire-tread-depth-effect-on-gas-mileage-infographic.webp",
+    "width": 1200,
+    "height": 3231,
+    "alt": "Infographic: does tread depth affect gas mileage. MPG drops 2-4% when worn tires are replaced, because rolling resistance falls more than 20% over a tire's life. Never keep bald tires for MPG. Tires worn to 4/32 inch took 43% longer to stop on wet roads, 87 feet more for a car, with 33% less handling (AAA). NHTSA: 26.2% of tires at 0-2/32 inch were on vehicles with tire trouble before a crash, versus 8%, 4% and 2.4% for deeper tread. Limits: 10/32 new, 6/32 good, 4/32 replace, 2/32 legal minimum. Quarter and penny tests.",
+    "caption": "Tread depth, gas mileage and safety limits, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding tire tread depth effect on gas mileage?",
-      "answer": "The most critical factor is brand-new tires with deep tread blocks actually achieve 1% to 2% lower fuel economy than half-worn tires because tall rubber tread blocks flex and squirm more under load, generating more thermal resistance. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Do new tires lower gas mileage?",
+      "answer": "Slightly. Tire Rack says new tires have about 20% more rolling resistance than worn ones and expects a 2-4% drop in MPG after fitting them. Part of the drop you see is the odometer: worn tires make it overstate miles by about 1.5%."
     },
     {
-      "question": "Can ignoring issues with tire tread depth effect on gas mileage cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Is it worth keeping worn tires to save gas?",
+      "answer": "No. The most a fully worn set saves is about 2-4% of fuel, roughly 9 to 18 gallons a year for a 25 MPG car driven 12,000 miles. AAA found tires worn to 4/32 inch took 43% longer to stop on wet roads."
     },
     {
-      "question": "How often should tire tread depth effect on gas mileage be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "How deep is the tread on a new tire?",
+      "answer": "Pirelli says 10/32 inch is the most common tread depth for a new passenger tire. Most states allow driving down to 2/32 inch, and AAA recommends replacing tires at 4/32 inch, so the safe usable tread is about 6/32 inch."
     },
     {
-      "question": "Does addressing tire tread depth effect on gas mileage directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Do tires with low tread hydroplane more easily?",
+      "answer": "Yes. Tread grooves channel water out from under the tire, as Pirelli explains, so shallower grooves move less water. AAA's test of tires worn to 4/32 inch measured 43% longer stopping distances on wet pavement at highway speeds."
+    },
+    {
+      "question": "What is the minimum tread depth for trucks and buses?",
+      "answer": "Federal rule 49 CFR 393.75 requires at least 4/32 inch of tread on the front tires of buses, trucks and truck tractors, and at least 2/32 inch on their other tires. Passenger cars follow state laws, which mostly set 2/32 inch."
+    }
+  ],
+  "sources": [
+    {
+      "name": "National Academies: Tires and Passenger Vehicle Fuel Economy, TRB Special Report 286 (2006)",
+      "url": "https://www.nationalacademies.org/read/11620/chapter/6"
+    },
+    {
+      "name": "Tire Rack: Rolling resistance changes when switching from worn-out to new tires",
+      "url": "https://www.tirerack.com/upgrade-garage/what-is-tire-rolling-resistance-changes-to-expect-when-switching-from-worn-out-to-new-tires"
+    },
+    {
+      "name": "AAA Newsroom: Tread lightly, worn tires put drivers at risk (2018)",
+      "url": "https://newsroom.aaa.com/2018/06/tread-lightly-worn-tires-drivers-risk/"
+    },
+    {
+      "name": "AAA: When to replace tires, check your tread",
+      "url": "https://www.aaa.com/autorepair/articles/when-to-replace-tires-check-your-tread"
+    },
+    {
+      "name": "NHTSA: Tire-Related Factors in the Pre-Crash Phase, DOT HS 811 617 (2012)",
+      "url": "https://crashstats.nhtsa.dot.gov/Api/Public/Publication/811617"
+    },
+    {
+      "name": "NHTSA: Tire safety ratings and awareness",
+      "url": "https://www.nhtsa.gov/vehicle-safety/tires"
+    },
+    {
+      "name": "Pirelli: Tire tread depth",
+      "url": "https://www.pirelli.com/tires/en-us/car/driving-and-tire-tips/safety/tire-tread-depth"
+    },
+    {
+      "name": "49 CFR 571.139 (FMVSS No. 139), S5.4 treadwear indicators",
+      "url": "https://www.law.cornell.edu/cfr/text/49/571.139"
+    },
+    {
+      "name": "49 CFR 393.75: Tires (commercial vehicle tread depth)",
+      "url": "https://www.law.cornell.edu/cfr/text/49/393.75"
+    },
+    {
+      "name": "Michelin: Michelin discusses impacts of worn tires (2018)",
+      "url": "https://michelinmedia.com/pages/blog/detail/article/c/a697"
+    },
+    {
+      "name": "fueleconomy.gov: Keeping your vehicle in shape",
+      "url": "https://www.fueleconomy.gov/feg/maintain.jsp"
+    },
+    {
+      "name": "Oak Ridge National Laboratory: Study of Electric Vehicle Range Loss Associated with Replacement Tires, ORNL/TM-2024/3368",
+      "url": "https://info.ornl.gov/sites/publications/Files/Pub212813.pdf"
+    },
+    {
+      "name": "Get Eco Driver arithmetic: gallons a year at 12,000 miles; share of usable tread"
     }
   ]
 }

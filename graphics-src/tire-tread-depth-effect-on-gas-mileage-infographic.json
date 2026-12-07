@@ -1,0 +1,137 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/tire-tread-depth-effect-on-gas-mileage-infographic.webp",
+  "slug": "tire-tread-depth-effect-on-gas-mileage",
+  "kicker": "Tread depth",
+  "title": "Does tread depth affect gas mileage?",
+  "subtitle": "Worn tires roll more easily, so MPG rises a little. Wet grip falls much faster. Here are the numbers and the limits.",
+  "hero": {
+    "value": "2-⁠4%",
+    "label": "MPG lost when worn tires are replaced",
+    "note": "Tire Rack; rolling resistance drops 20%+ over a tire's life (TRB)"
+  },
+  "sections": [
+    {
+      "type": "fact",
+      "title": "Never keep bald tires for MPG",
+      "text": "The fuel gain from worn tread is a few percent at most. The loss in wet stopping and tire trouble is far larger.",
+      "icon": "alert",
+      "tone": "red"
+    },
+    {
+      "type": "stats",
+      "title": "Tires worn to 4/32 inch, wet road (AAA)",
+      "icon": "drop",
+      "items": [
+        {
+          "value": "+43%",
+          "label": "average stopping distance vs new tires",
+          "icon": "alert",
+          "tone": "red"
+        },
+        {
+          "value": "+87 ft",
+          "label": "extra stopping distance, passenger car",
+          "icon": "car",
+          "tone": "amber"
+        },
+        {
+          "value": "-33%",
+          "label": "car handling ability",
+          "icon": "eye",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Tire trouble before a crash, by tread depth",
+      "icon": "alert",
+      "note": "Share of tires on vehicles with tire problems in the pre-crash phase (NHTSA, 2012)",
+      "unit": "%",
+      "max": 30,
+      "items": [
+        {
+          "label": "0-2/32 inch",
+          "value": 26.2,
+          "text": "26.2%",
+          "tone": "red"
+        },
+        {
+          "label": "3-4/32 inch",
+          "value": 8,
+          "text": "8%",
+          "tone": "amber"
+        },
+        {
+          "label": "5-6/32 inch",
+          "value": 4,
+          "text": "4%",
+          "tone": "blue"
+        },
+        {
+          "label": "Above 7/32 inch",
+          "value": 2.4,
+          "text": "2.4%",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Tread depth limits",
+      "icon": "law",
+      "columns": [
+        "Tread depth",
+        "What it means"
+      ],
+      "rows": [
+        [
+          "10/32 inch",
+          "Most common new-tire depth (Pirelli)"
+        ],
+        [
+          "6/32 inch or more",
+          "Good (AAA)"
+        ],
+        [
+          "4/32 inch",
+          "AAA says replace at this depth"
+        ],
+        [
+          "2/32 inch",
+          "Legal minimum in most states; wear bars show"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Check your tread in a minute",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Quarter test",
+          "text": "Washington's head down. Head visible: under 4/32.",
+          "icon": "eye"
+        },
+        {
+          "title": "Penny test",
+          "text": "Lincoln's head down. Above his head visible: under 2/32.",
+          "icon": "alert"
+        },
+        {
+          "title": "Use a gauge",
+          "text": "Read several grooves on every tire.",
+          "icon": "tool"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "TRB Special Report 286 (National Academies)",
+    "Tire Rack: Rolling resistance, worn vs new tires",
+    "AAA: Tread lightly, worn tires (2018)",
+    "NHTSA: Tire-related factors in the pre-crash phase (2012)",
+    "AAA: When to replace tires; Pirelli: Tire tread depth"
+  ]
+}

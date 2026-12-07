@@ -1,65 +1,164 @@
 {
   "slug": "ev-and-hybrid-wheel-alignment-specifications-differences",
-  "title": "EV and Hybrid Wheel Alignment Specifications Differences: Technical Guide & Diagnostic Benchmarks",
+  "title": "EV and Hybrid Wheel Alignment Specs: What Differs From Gas Cars",
   "categorySlug": "eco-maintenance-and-gear",
   "categoryName": "Eco-Maintenance & Gear",
-  "description": "Comprehensive guide to ev and hybrid wheel alignment specifications differences. Learn diagnostic protocols, exact engineering specifications, and real-world ",
+  "type": "info",
+  "description": "EVs use the same alignment angles but weigh 25-50% more and wear tires ~20% faster. Specs, Tesla's 150 lb ballast rule and ADAS calibration after alignment.",
   "datePublished": "2026-12-31T21:08:34+00:00",
   "dateModified": "2026-12-31T21:08:34+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
   "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/astroai-gauge.webp",
-  "directAnswer": "Wheel alignments for EVs and hybrids require tighter toe tolerances (within 0.05 degrees) to prevent the heavy curb weight of high-voltage battery packs from accelerating asymmetric tire scrub drag. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "products": [
+    {
+      "key": "digital-tread-depth-gauge",
+      "score": 9.5,
+      "bestFor": "Catching one-edge wear on heavy EVs early"
+    },
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 9.3,
+      "bestFor": "Setting door-jamb pressure before and after an alignment"
+    },
+    {
+      "key": "portable-tire-inflator",
+      "score": 9.0
+    }
+  ],
+  "intro": "<p>EVs and hybrids are aligned with the same three angles as gas cars, but the specs, the setup and the follow-up differ. EVs are heavier and wear tires faster, and many newer cars need a sensor calibration after the alignment.</p><p>This guide compares real factory specs from Tesla and Toyota, explains what weight and tire choice do to wear and range, and lists the steps a shop should follow. A {{link:digital-tread-depth-gauge|digital tread depth gauge}} shows uneven wear before it costs you a tire.</p>",
+  "directAnswer": "EVs and hybrids use the same alignment angles as gas cars (camber, caster and toe), but the setup and stakes differ. EVs are generally 25-50% heavier (AAA) and wear tires about 20% faster (Michelin). Tesla's Model 3 spec assumes 150 lb of ballast on each front seat, and many carmakers require ADAS sensor calibration after an alignment. Michelin advises an EV alignment check at every tire rotation.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Battery Curb Weight] -> [Camber & Toe Settings] -> [Low-drag tolerance].",
-    "Primary Indicator: Wheel alignments for EVs and hybrids require tighter toe tolerances (within 0.05 degrees) to prevent the heavy curb weig...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Same angles, different setup:</b> Tesla's Model 3 spec assumes 68 kg (150 lb) ballast bags on each front seat; Toyota measures the 2010 Prius unloaded.",
+    "<b>Weight:</b> EVs are generally 25-50% heavier than gas counterparts (AAA), and HL tires carry 10% more load than XL (Continental).",
+    "<b>Wear:</b> EVs wear tires about 20% faster (Michelin), so Michelin advises an alignment check at every rotation or at least yearly.",
+    "<b>Calibration:</b> numerous carmakers require ADAS calibration after an alignment (I-CAR); Subaru EyeSight needs it after any alignment.",
+    "<b>Range:</b> ORNL estimates new replacement tires with the same rolling resistance cut steady-speed EV range by 2-14%."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of EV and Hybrid Wheel Alignment Specifications Differences",
-      "content": "<p>Wheel alignments for EVs and hybrids require tighter toe tolerances (within 0.05 degrees) to prevent the heavy curb weight of high-voltage battery packs from accelerating asymmetric tire scrub drag.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>ev and hybrid wheel alignment specifications differences</strong>, the core mechanical interaction centers on <code>[Battery Curb Weight] -> [Camber & Toe Settings] -> [Low-drag tolerance]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "How are EV and hybrid wheel alignment specs different?",
+      "content": "<p>EVs and hybrids use the same three alignment angles as any car: camber, caster and toe. What differs is the target values for each model and the conditions the car must be in when it is measured, such as seat ballast, ride height and tire size.</p><div class=\"scroll\"><table><thead><tr><th>Front wheel spec</th><th>Tesla Model 3 (2017-2023, coil, with ballast)</th><th>Tesla Model 3 (without ballast)</th><th>Toyota Prius (2010, 195/65R15, unloaded)</th></tr></thead><tbody><tr><td>Camber</td><td>-0.50° ± 0.45°</td><td>-0.30° ± 0.45°</td><td>-0.22° ± 0.75°</td></tr><tr><td>Caster</td><td>5.70° ± 1.0°</td><td>5.70° ± 1.0°</td><td>5.88° ± 0.75°</td></tr><tr><td>Toe</td><td>0.05° out ± 0.15°, each wheel</td><td>0.06° in ± 0.05°, each wheel</td><td>0.20° in ± 0.20°, both wheels combined</td></tr><tr><td>Load during measurement</td><td>68 kg (150 lb) ballast on each front seat</td><td>No ballast</td><td>Unloaded vehicle</td></tr></tbody></table></div><p>The Tesla figures come from the Model 3 service manual and the Prius figures from Toyota's 2010 Prius repair manual. Tesla lists toe for each wheel, while Toyota lists toe for both front wheels together, so the toe rows are not a direct comparison.</p><p>Some EV specs leave little room for error. The Model 3 toe target without ballast allows only ± 0.05° per wheel. Tesla also notes that the Model 3 and Model Y have no dedicated camber or caster adjustment points; those angles are set by working the play in the suspension mounts.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for EV and Hybrid Wheel Alignment Specifications Differences",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>ev and hybrid wheel alignment specifications differences</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "Why does extra weight matter for EV alignment and tire wear?",
+      "content": "<p>Extra weight presses each tire harder into the road, so any alignment error scrubs more rubber away. AAA says EVs are generally 25 to 50 percent heavier than their gas counterparts because of the battery pack.</p><figure class=\"diagram\"><img src=\"/assets/images/ev-and-hybrid-wheel-alignment-specifications-differences-weight-tires.webp\" alt=\"Diagram: why EVs are harder on tires. EVs are generally 25-50% heavier than gas counterparts (AAA), wear tires about 20% faster (Michelin), and HL tires carry 10% more load than XL tires (Continental). Oak Ridge National Laboratory estimates that EV range at steady speed rises 4-15% as the original tires wear, falls 2-14% when they are replaced with new tires of the same rolling resistance, and falls 5-25% with higher rolling resistance replacements. Michelin recommends an EV alignment check at every tire rotation, or at least once a year.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>EV weight, tire wear and load ratings, and how tire changes move EV range (ORNL).</figcaption></figure><p>Michelin says EVs wear tires about 20% faster than comparable gas vehicles. It names two causes: the heavier weight increases the downward force on each tire, and instant maximum torque increases shear force during acceleration. AAA gives the same 20% figure. J.D. Power's 2024 original-equipment tire study found that EV owners expect the same tire life as gas-car owners, even though EV tires wear faster.</p><p>Heavier cars also need tires that carry more load. Continental introduced the HL (high load) code in 2021. Its example HL 245/40 R19 tire carries 825 kg (load index 101), 10% more than the 750 kg (load index 98) of the XL version at the same pressure. Michelin says a car that came with HL tires should get HL tires again.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>ev and hybrid wheel alignment specifications differences</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "Why do alignment and tires matter more for EV range?",
+      "content": "<p>Alignment and tires matter for EV range because tire rolling resistance is a large share of an EV's energy use, especially at lower speeds. Continental says misalignment increases rolling resistance, so a misaligned EV uses more battery energy per mile.</p><p>A 2024 Oak Ridge National Laboratory study for fueleconomy.gov shows how sensitive EV range is to tire changes.</p><div class=\"scroll\"><table><thead><tr><th>Tire change on a battery EV</th><th>Estimated range change at steady speed (ORNL)</th></tr></thead><tbody><tr><td>Original tires wear down gradually</td><td>Range rises 4-15%</td></tr><tr><td>Worn tires replaced with new tires of the same rolling resistance</td><td>Range falls 2-14%</td></tr><tr><td>Worn tires replaced with new tires of higher rolling resistance</td><td>Range falls 5-25%</td></tr></tbody></table></div><p>ORNL says the effect depends on the vehicle model, the tires and the speed, and that tire friction is a smaller share of losses at highway speed. Trade magazine Brake & Front End notes that EVs often have tighter alignment tolerances than gas models, and that a small alignment error can reduce battery range and speed up tire wear.</p><p>The fuel side of misalignment, and why the often-quoted 10% figure is weak, is covered in <a href=\"/does-wheel-alignment-affect-gas-mileage/\">does wheel alignment affect gas mileage</a>. For other range losses, see <a href=\"/how-to-maximize-ev-range/\">how to maximize EV range</a>.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>ev and hybrid wheel alignment specifications differences</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "Do EVs and hybrids need ADAS calibration after an alignment?",
+      "content": "<p>Often, yes. I-CAR, the collision-repair training group, says numerous carmakers require the driver-assistance (ADAS) sensors to be calibrated when a wheel alignment is performed, and some require the car to sit on an alignment rack during calibration.</p><p>The reason is the steering angle. I-CAR explains that if the steering angle sensor is adjusted during an alignment, the forward-facing camera that runs lane departure warning may think the steering wheel is turned.</p><div class=\"scroll\"><table><thead><tr><th>Vehicle</th><th>Step after alignment</th><th>Source</th></tr></thead><tbody><tr><td>Subaru with EyeSight (includes hybrid models)</td><td>EyeSight camera calibration if a wheel alignment is performed</td><td>I-CAR Subaru EyeSight overview</td></tr><tr><td>2010 Toyota Prius</td><td>Zero-point calibration of the yaw rate and acceleration sensor after alignment adjustment and suspension or underbody work</td><td>Toyota 2010 Prius repair manual</td></tr><tr><td>Tesla Model 3 (2017-2023)</td><td>Center the steering wheel, then finish in Service Mode under Chassis &gt; Alignment &amp; Tires</td><td>Tesla Model 3 service manual</td></tr><tr><td>Any other model</td><td>Check the carmaker's repair information</td><td>I-CAR</td></tr></tbody></table></div><p>Ask the shop before the work whether your car needs a calibration or a sensor reset after the alignment, and whether it has the equipment to do it. I-CAR says to always consult the carmaker's repair information, because requirements differ by brand and model.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "How should a shop lift and align an EV or hybrid safely?",
+      "content": "<p>A shop should lift an EV only at the carmaker's body lift points, never under the battery, and follow the spec's tire pressure and load conditions. Tesla's Model 3 owner's manual says not to lift from under the battery or side rails, and that damage from incorrect lifting is not covered by the warranty.</p><ol><li>Set every tire to the pressure on the door-jamb sticker. Tesla's procedure starts with this step.</li><li>Load the car as the spec says. Tesla specifies 68 kg (150 lb) ballast bags on each front seat; Toyota measures the 2010 Prius unloaded.</li><li>Lift only at the designated body lift points. Tesla says never to raise a Model 3 with the charge cable connected, even if it is not charging.</li><li>Center the steering wheel and set toe last; Toyota says to inspect toe-in after camber is adjusted.</li><li>Run any calibration or sensor reset the carmaker requires, then road-test the car.</li></ol><p>An alignment does not involve the high-voltage system. Massachusetts' high-voltage safety guidance says high-voltage cables are usually orange, and blue on some models, and that workers should avoid contact with them unless the high-voltage battery has been disconnected. Leave any work near those cables to a technician trained on hybrid and EV systems.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>ev and hybrid wheel alignment specifications differences</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "How often should you check alignment on an EV or hybrid?",
+      "content": "<p>Check an EV's alignment at every tire rotation, or at least once a year. That is Michelin's advice for EVs, because they wear tires faster than gas cars.</p><div class=\"scroll\"><table><thead><tr><th>Source</th><th>Rotation</th><th>Alignment check</th></tr></thead><tbody><tr><td>Michelin (EVs)</td><td>Every 8,000-10,000 km (about 5,000-6,200 miles) or at least every 6 months</td><td>At every tire rotation, or at minimum once a year</td></tr><tr><td>Tesla</td><td>Every 6,250 miles, or when tread depth differs by 2/32 inch or more</td><td>As needed: wear on one side of a tire, a pull, or a new set of tires</td></tr></tbody></table></div><p>The mile figures for Michelin are converted from kilometers (our arithmetic). Hybrids weigh less than most EVs, so the general advice for gas cars applies to them, as covered in <a href=\"/how-often-to-rotate-tires/\">how often to rotate tires</a>.</p><p>Measure the tread across each tire before the visit. Wear on one edge only points to an alignment problem, and a front-to-rear difference of 2/32 inch is Tesla's trigger for a rotation. The safe tread limits are in <a href=\"/tire-tread-depth-effect-on-gas-mileage/\">how tread depth affects gas mileage</a>.</p>{{product:digital-tread-depth-gauge}}"
+    },
+    {
+      "heading": "How do you keep an EV or hybrid efficient after an alignment?",
+      "content": "<p>Keep the tires at the door-jamb pressure and replace them with the same type and load rating the car came with. Low pressure raises rolling resistance, and Michelin says underinflation also speeds up shoulder wear.</p>{{product:astroai-digital-tire-gauge}}<p>EV tire pressure drops in cold weather like any tire, which costs range; see <a href=\"/ev-tire-pressure-for-maximum-range-in-winter/\">EV tire pressure for maximum range in winter</a>. A small inflator at home makes monthly top-ups easy.</p>{{product:portable-tire-inflator}}<p>When the tires wear out, ORNL's numbers show why the replacement choice matters: a tire with higher rolling resistance than the original can cut steady-speed range by up to 25%. Ask for the original model or one with equal or lower rolling resistance and the same HL or XL load rating.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/ev-and-hybrid-wheel-alignment-specifications-differences-infographic.webp",
+    "width": 1200,
+    "height": 3300,
+    "alt": "Infographic: how EV and hybrid wheel alignment differs. Tesla's Model 3 alignment spec uses a 150 lb ballast bag on each front seat. Front specs: Model 3 camber -0.50 ± 0.45 degrees, caster 5.70 ± 1.0, toe 0.05 out ± 0.15 per wheel; 2010 Prius camber -0.22 ± 0.75, caster 5.88 ± 0.75, toe 0.20 in ± 0.20 total. EVs are 25-50% heavier (AAA), wear tires about 20% faster (Michelin) and lose 2-14% range with new same-type tires (ORNL). Steps: set pressure, load per spec, lift at body points, calibrate sensors. Check alignment at every rotation. Orange cables are high voltage.",
+    "caption": "EV and hybrid alignment specs, setup and checks, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding ev and hybrid wheel alignment specifications differences?",
-      "answer": "The most critical factor is wheel alignments for evs and hybrids require tighter toe tolerances (within 0.05 degrees) to prevent the heavy curb weight of high-voltage battery packs from accelerating asymmetric tire scrub drag. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Can any tire shop align an EV?",
+      "answer": "Only a shop with the carmaker's specs, the right lift points and the tools for any required calibration. Tesla's Model 3 spec needs 150 lb of ballast on each front seat, and I-CAR says numerous carmakers require ADAS calibration after an alignment. Ask about both before booking."
     },
     {
-      "question": "Can ignoring issues with ev and hybrid wheel alignment specifications differences cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Do hybrids need a special wheel alignment?",
+      "answer": "They use the same angles as gas cars, but the follow-up can differ. Toyota's 2010 Prius repair manual calls for a zero-point calibration of the yaw rate and acceleration sensor after alignment adjustment, and specifies front toe of 0.20° ± 0.20° with the car unloaded."
     },
     {
-      "question": "How often should ev and hybrid wheel alignment specifications differences be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "How much faster do EVs wear out tires?",
+      "answer": "About 20% faster than comparable gas vehicles, according to Michelin and AAA. Michelin blames the heavier weight and instant torque. That is why Michelin recommends an alignment check at every tire rotation for EVs, or at least once a year."
     },
     {
-      "question": "Does addressing ev and hybrid wheel alignment specifications differences directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Will an alignment improve my EV's range?",
+      "answer": "Only if the wheels were out of spec. Continental says misalignment raises rolling resistance, and rolling resistance is a large share of an EV's energy use at lower speeds. Tire choice moves range more: ORNL estimates 2-14% less range after new same-type tires."
+    },
+    {
+      "question": "Should I replace HL tires with HL tires?",
+      "answer": "Yes. Michelin says every replacement must be HL-rated if the car came with HL tires, because a standard or XL tire there runs beyond its safe load capacity. Continental's example HL tire carries 825 kg, 10% more than the 750 kg XL version at the same pressure."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tesla Model 3 Service Manual (2017-2023): Wheel alignment specifications",
+      "url": "https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-F4CC6A2F-D7BE-4F76-ADED-F678050FC618.html"
+    },
+    {
+      "name": "Tesla Model 3 Service Manual: Four wheel alignment check and adjust",
+      "url": "https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-13BE03F3-57D9-41B2-817E-C17E7545DE3A.html"
+    },
+    {
+      "name": "Toyota 2010 Prius Repair Manual: Front wheel alignment (copy hosted on PriusChat)",
+      "url": "https://attachments.priuschat.com/attachment-files/2019/09/173865_2010_Toyota_Prius_Repair_Manual_-_Alignment.pdf"
+    },
+    {
+      "name": "AAA: EV tires, is there a difference?",
+      "url": "https://ev.aaa.com/articles/ev-tires-is-there-a-difference"
+    },
+    {
+      "name": "Michelin: EV tires for the long run (wear, rotation and alignment)",
+      "url": "https://www.michelin.ca/en/auto/learn/electric-mobility-guide/how-to-reduce-tire-wear"
+    },
+    {
+      "name": "Continental: New HL load index code (2021)",
+      "url": "https://www.continental.com/en/press/press-releases/2021-01-21-load-index-code/"
+    },
+    {
+      "name": "Michelin: Tires rated for high load capacity",
+      "url": "https://www.michelinman.com/auto/auto-tips-and-advice/electric-mobility-guide/how-to-optimize-ev-for-higher-load-capacity"
+    },
+    {
+      "name": "Oak Ridge National Laboratory: Study of Electric Vehicle Range Loss Associated with Replacement Tires (2024)",
+      "url": "https://info.ornl.gov/sites/publications/Files/Pub212813.pdf"
+    },
+    {
+      "name": "I-CAR: The effects of wheel alignment on ADAS",
+      "url": "https://rts.i-car.com/collision-repair-news/crn-927.html"
+    },
+    {
+      "name": "I-CAR: Subaru EyeSight overview",
+      "url": "https://rts.i-car.com/collision-repair-news/subaru-eyesight-overview.html"
+    },
+    {
+      "name": "J.D. Power: 2024 U.S. Original Equipment Tire Customer Satisfaction Study",
+      "url": "https://www.jdpower.com/business/press-releases/2024-us-original-equipment-tire-customer-satisfaction-study"
+    },
+    {
+      "name": "Brake & Front End: EV alignment tips",
+      "url": "https://www.brakeandfrontend.com/?p=196433"
+    },
+    {
+      "name": "Tesla Model 3 Owner's Manual: Jacking and lifting",
+      "url": "https://www.tesla.com/ownersmanual/model3/en_ie/GUID-9E6DD5CB-40BA-4A29-B20D-457303555037.html"
+    },
+    {
+      "name": "Tesla: Vehicle maintenance (rotation and alignment)",
+      "url": "https://www.tesla.com/support/vehicle-maintenance"
+    },
+    {
+      "name": "Continental Tire: Wheel alignment (rolling resistance)",
+      "url": "https://www.continental-tires.com/products/b2c/tire-knowledge/wheel-alignment/"
+    },
+    {
+      "name": "Massachusetts: High voltage safety with hybrids and electric vehicles",
+      "url": "https://www.mass.gov/info-details/high-voltage-safety-with-hybrids-and-electric-vehicles"
+    },
+    {
+      "name": "Get Eco Driver arithmetic: Michelin rotation interval converted from km to miles"
     }
   ]
 }

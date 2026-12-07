@@ -1,0 +1,116 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ev-and-hybrid-wheel-alignment-specifications-differences-infographic.webp",
+  "slug": "ev-and-hybrid-wheel-alignment-specifications-differences",
+  "kicker": "EV and hybrid alignment",
+  "title": "How EV and hybrid wheel alignment differs",
+  "subtitle": "The same three angles, set under different conditions, with more weight on the tires and sensors to calibrate after.",
+  "hero": {
+    "value": "150 lb",
+    "label": "ballast bag on each front seat for a Tesla Model 3 alignment",
+    "note": "Tesla service manual: 68 kg bags simulate a driver and passenger"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Factory spec examples, front wheels",
+      "icon": "tool",
+      "note": "Model 3: 2017-2023, coil suspension, with ballast. Prius: 2010, 195/65R15 tires, unloaded.",
+      "columns": [
+        "Angle",
+        "Tesla Model 3",
+        "Toyota Prius"
+      ],
+      "rows": [
+        [
+          "Camber",
+          "-0.50° ±0.45°",
+          "-0.22° ±0.75°"
+        ],
+        [
+          "Caster",
+          "5.70° ±1.0°",
+          "5.88° ±0.75°"
+        ],
+        [
+          "Toe",
+          "0.05° out ±0.15°, each wheel",
+          "0.20° in ±0.20°, total"
+        ]
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Why EVs are harder on tires",
+      "icon": "car",
+      "items": [
+        {
+          "value": "25-50%",
+          "label": "heavier than gas counterparts (AAA)",
+          "icon": "layers",
+          "tone": "amber"
+        },
+        {
+          "value": "~20%",
+          "label": "faster tire wear (Michelin)",
+          "icon": "alert",
+          "tone": "red"
+        },
+        {
+          "value": "2-14%",
+          "label": "range lost with new same-type tires (ORNL)",
+          "icon": "spark",
+          "tone": "blue"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Before and after the alignment",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Set tire pressure",
+          "text": "To the door-jamb sticker before measuring.",
+          "icon": "drop"
+        },
+        {
+          "title": "Load the car as the spec says",
+          "text": "Tesla uses seat ballast; the 2010 Prius is unloaded.",
+          "icon": "layers"
+        },
+        {
+          "title": "Lift at body lift points only",
+          "text": "Never under the battery; unplug the charge cable.",
+          "icon": "alert"
+        },
+        {
+          "title": "Calibrate the sensors",
+          "text": "Subaru EyeSight after any alignment; Prius yaw-rate sensor.",
+          "icon": "eye"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "How often to check",
+      "text": "Michelin recommends an alignment check at every tire rotation for EVs, or at least once a year.",
+      "icon": "clock",
+      "tone": "green"
+    },
+    {
+      "type": "fact",
+      "title": "High voltage",
+      "text": "Orange cables (blue on some models) carry high voltage. An alignment does not touch them; leave any high-voltage work to a trained technician.",
+      "icon": "spark",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "Tesla Model 3 Service Manual: Wheel alignment; Four wheel alignment",
+    "Toyota 2010 Prius Repair Manual: Front wheel alignment",
+    "AAA: EV tires; Michelin: EV tire wear",
+    "Oak Ridge National Laboratory (2024)",
+    "I-CAR: Subaru EyeSight; Massachusetts: High voltage safety"
+  ]
+}

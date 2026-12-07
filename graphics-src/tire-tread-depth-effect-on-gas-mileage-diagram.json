@@ -1,0 +1,44 @@
+{
+  "file": "../assets/images/tire-tread-depth-effect-on-gas-mileage-mpg-vs-grip.webp",
+  "slug": "tire-tread-depth-effect-on-gas-mileage",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Tread depth and MPG",
+  "title": "Worn tires gain a little MPG and lose a lot of grip",
+  "subtitle": "What tread wear does to rolling resistance and fuel use, and to tire trouble and wet stopping.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "stats",
+          "title": "Fuel side",
+          "items": [
+            {"value": "20%+", "label": "drop in rolling resistance over a tire's life (TRB)", "tone": "ok"},
+            {"value": "2-4%", "label": "MPG lost when worn tires are replaced (Tire Rack)", "tone": "teal"}
+          ]
+        },
+        {
+          "title": "Tires on vehicles with tire trouble before a crash (NHTSA)",
+          "type": "bars",
+          "unit": "%",
+          "max": 30,
+          "items": [
+            {"label": "0-2/32 in", "value": 26.2, "text": "26.2%", "tone": "bad"},
+            {"label": "3-4/32 in", "value": 8, "text": "8%", "tone": "warn"},
+            {"label": "5-6/32 in", "value": 4, "text": "4%", "tone": "teal"},
+            {"label": "Above 7/32 in", "value": 2.4, "text": "2.4%", "tone": "ok"}
+          ]
+        }
+      ],
+      "widths": [1, 1]
+    },
+    {
+      "type": "callout",
+      "label": "Wet roads:",
+      "text": "tires worn to 4/32 in took 43% longer to stop than new tires, about 87 feet more for a car (AAA, 2018).",
+      "tone": "bad"
+    }
+  ],
+  "source": "TRB Special Report 286; Tire Rack; NHTSA DOT HS 811 617 (2012); AAA tire study (2018)"
+}

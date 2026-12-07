@@ -1,0 +1,137 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/does-wheel-alignment-affect-gas-mileage-infographic.webp",
+  "slug": "does-wheel-alignment-affect-gas-mileage",
+  "kicker": "Wheel alignment",
+  "title": "Does wheel alignment affect gas mileage?",
+  "subtitle": "Yes, through rolling resistance. Here is how big the effect is, where the 10% claim comes from and when to check.",
+  "hero": {
+    "value": "1-⁠2%",
+    "label": "MPG per 10% change in rolling resistance",
+    "note": "NHTSA; TRB Special Report 286"
+  },
+  "sections": [
+    {
+      "type": "fact",
+      "title": "The \"up to 10%\" claim",
+      "text": "Continental Tire says poor alignment can cause up to 10% more fuel use, but cites no test. fueleconomy.gov gives no alignment figure at all.",
+      "icon": "info",
+      "tone": "amber"
+    },
+    {
+      "type": "stats",
+      "title": "One extreme case: 4.20° of front toe-in",
+      "icon": "alert",
+      "note": "Das et al., Journal of Engineering (2024), one light-duty vehicle",
+      "items": [
+        {
+          "value": "+128.86%",
+          "label": "rolling resistance",
+          "icon": "percent",
+          "tone": "red"
+        },
+        {
+          "value": "+36.67%",
+          "label": "CO2 emissions",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "98.33%",
+          "label": "loss of projected tire life",
+          "icon": "clock",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Signs your wheels are out of line",
+      "icon": "eye",
+      "items": [
+        {
+          "title": "The car pulls or drifts",
+          "text": "Set all four pressures first, then test again.",
+          "icon": "car"
+        },
+        {
+          "title": "Steering wheel off-center",
+          "text": "It sits at an angle on a straight road.",
+          "icon": "eye"
+        },
+        {
+          "title": "One tread edge wears fast",
+          "text": "Michelin: one-edge wear points to alignment.",
+          "icon": "tool"
+        },
+        {
+          "title": "Tires squeal",
+          "text": "Where they normally would not (Pirelli).",
+          "icon": "alert"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "When to get it checked",
+      "icon": "clock",
+      "columns": [
+        "Source",
+        "Advice"
+      ],
+      "rows": [
+        [
+          "NJ Consumer Affairs",
+          "Every 10,000 miles or once a year"
+        ],
+        [
+          "Continental",
+          "Yearly, after potholes and curbs, with new tires"
+        ],
+        [
+          "Michelin",
+          "Yearly, and after any hard impact"
+        ],
+        [
+          "Tesla",
+          "One-sided wear, a pull, or new tires"
+        ]
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Pressure vs alignment",
+      "icon": "drop",
+      "left": {
+        "title": "Tire pressure",
+        "icon": "drop",
+        "tone": "green",
+        "value": "0.6%",
+        "caption": "average MPG gain, up to 3% (fueleconomy.gov)",
+        "points": [
+          "0.2% MPG lost per 1 psi low",
+          "Check monthly (NHTSA)"
+        ]
+      },
+      "right": {
+        "title": "Alignment",
+        "icon": "tool",
+        "tone": "amber",
+        "value": "No figure",
+        "caption": "for alignment on fueleconomy.gov",
+        "points": [
+          "Check once a year",
+          "And after a hard hit"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    "NHTSA: Tire safety ratings and awareness",
+    "TRB Special Report 286 (National Academies)",
+    "Continental Tire: Fuel efficiency; Wheel alignment",
+    "fueleconomy.gov: Keeping your vehicle in shape",
+    "Das et al., Journal of Engineering (2024)",
+    "NJ Division of Consumer Affairs; Michelin; Pirelli; Tesla"
+  ]
+}
