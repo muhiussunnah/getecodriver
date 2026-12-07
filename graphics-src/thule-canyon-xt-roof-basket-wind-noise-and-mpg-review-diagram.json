@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/thule-canyon-xt-roof-basket-wind-noise-and-mpg-review-roof-cargo-mpg.webp",
+  "slug": "thule-canyon-xt-roof-basket-wind-noise-and-mpg-review",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Roof basket MPG",
+  "title": "Roof cargo costs 6% to 17% of highway MPG",
+  "subtitle": "No test of the Thule Canyon XT exists. These are the closest published figures.",
+  "blocks": [
+    {
+      "title": "Highway MPG lost, published ranges",
+      "type": "ranges",
+      "unit": "%",
+      "min": 0,
+      "max": 25,
+      "items": [
+        {
+          "label": "Bare crossbars, 65 mph",
+          "lo": 2,
+          "hi": 11,
+          "text": "2-11%",
+          "tone": "warn"
+        },
+        {
+          "label": "Rack + roof carrier, 65 mph",
+          "lo": 13,
+          "hi": 19,
+          "text": "13-19%",
+          "tone": "bad"
+        },
+        {
+          "label": "Roof box, highway",
+          "lo": 6,
+          "hi": 17,
+          "text": "6-17%",
+          "tone": "bad"
+        },
+        {
+          "label": "Roof box, 65-75 mph",
+          "lo": 10,
+          "hi": 25,
+          "text": "10-25%",
+          "tone": "bad"
+        },
+        {
+          "label": "Rear box or tray, highway",
+          "lo": 1,
+          "hi": 5,
+          "text": "1-5%",
+          "tone": "ok"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warn",
+      "label": "Empty still costs:",
+      "text": "Bare bars alone cost a 2019 RAV4 about 2% and a 2019 Altima almost 11% at 65 mph. Remove the basket between trips."
+    }
+  ],
+  "source": "Consumer Reports (2019 Altima and RAV4, 65 mph); fueleconomy.gov: Driving More Efficiently. Ranges, not Canyon XT test results."
+}

@@ -1,0 +1,85 @@
+{
+  "file": "../assets/images/how-much-mpg-do-you-lose-with-roof-rack-bare-crossbars.webp",
+  "slug": "how-much-mpg-do-you-lose-with-roof-rack",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Empty roof rack",
+  "title": "Bare crossbars cost 2% to 11% of highway MPG",
+  "subtitle": "MPG lost with empty bars in published road tests, and how air drag grows with speed.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "MPG lost with bare crossbars",
+          "type": "bars",
+          "unit": "%",
+          "max": 12,
+          "items": [
+            {
+              "label": "2019 Altima, 65 mph",
+              "value": 10.6,
+              "text": "11% (5 mpg)",
+              "tone": "bad"
+            },
+            {
+              "label": "Kia Carnival, 75 mph",
+              "value": 10.7,
+              "text": "11% (3 mpg)",
+              "tone": "bad"
+            },
+            {
+              "label": "2019 RAV4, 65 mph",
+              "value": 2.4,
+              "text": "2% (1 mpg)",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "title": "Air drag compared with 55 mph",
+          "type": "bars",
+          "unit": "x",
+          "max": 2,
+          "items": [
+            {
+              "label": "45 mph",
+              "value": 0.67,
+              "text": "0.67x",
+              "tone": "ok"
+            },
+            {
+              "label": "55 mph",
+              "value": 1.0,
+              "text": "1.0x",
+              "tone": "teal"
+            },
+            {
+              "label": "65 mph",
+              "value": 1.4,
+              "text": "1.4x",
+              "tone": "warn"
+            },
+            {
+              "label": "75 mph",
+              "value": 1.86,
+              "text": "1.9x",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warn",
+      "label": "Biggest fix:",
+      "text": "Take the bars off between trips. US cars drive 4 to 8 times more miles with empty racks than loaded ones (Chen and Meier)."
+    }
+  ],
+  "source": "Consumer Reports (2019 Altima and RAV4, 65 mph); Car and Driver (Kia Carnival, factory bars, 75 mph). Drag ratios: our arithmetic, (speed / 55) squared."
+}

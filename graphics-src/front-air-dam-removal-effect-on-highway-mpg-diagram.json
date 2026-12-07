@@ -1,0 +1,67 @@
+{
+  "file": "../assets/images/front-air-dam-removal-effect-on-highway-mpg-maker-data.webp",
+  "slug": "front-air-dam-removal-effect-on-highway-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Front air dams",
+  "title": "An air dam is worth a few percent of highway drag",
+  "subtitle": "What truck makers claim, and what a drag cut saves on each EPA test cycle.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Drag cut claimed by makers",
+          "type": "bars",
+          "unit": "%",
+          "max": 8,
+          "items": [
+            {
+              "label": "Ford F-150 active dam",
+              "value": 4,
+              "text": "up to 4%",
+              "tone": "teal"
+            },
+            {
+              "label": "Ram dam + shutters",
+              "value": 7,
+              "text": "7% (~1 mpg)",
+              "tone": "ok"
+            }
+          ]
+        },
+        {
+          "title": "Fuel saved by a 10% drag cut",
+          "type": "bars",
+          "unit": "%",
+          "max": 2.5,
+          "items": [
+            {
+              "label": "Highway cycle",
+              "value": 2.15,
+              "text": "2.15%",
+              "tone": "ok"
+            },
+            {
+              "label": "City cycle",
+              "value": 0.25,
+              "text": "0.25%",
+              "tone": "gray"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warn",
+      "label": "Clearance trade:",
+      "text": "Cars.com measured the F-150 dam 5 inches above the road when lowered and 9 inches when retracted."
+    }
+  ],
+  "source": "Ford via Cars.com; Magna (2019 Ram 1500); Argonne estimate via the National Academies (2015)."
+}

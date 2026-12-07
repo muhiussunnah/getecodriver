@@ -1,0 +1,156 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/front-air-dam-removal-effect-on-highway-mpg-infographic.webp",
+  "slug": "front-air-dam-removal-effect-on-highway-mpg",
+  "kicker": "Front air dams",
+  "title": "Front air dam removal and highway MPG",
+  "subtitle": "What pickup makers say an air dam is worth, why it matters only at speed, and how to remove one safely.",
+  "hero": {
+    "value": "1 mpg",
+    "label": "highway gain Magna estimates from the Ram 1500 active air dam and grille shutters",
+    "note": "Ford says its F-150 active dam improves aero up to 4%."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "What truck makers say",
+      "icon": "car",
+      "columns": [
+        "Truck",
+        "Air dam",
+        "Maker figure"
+      ],
+      "rows": [
+        [
+          "Ford F-150, 2021 on",
+          "Active, above about 40 mph",
+          "Up to 4% better aero"
+        ],
+        [
+          "Ram 1500, 2019",
+          "Active, 2.5 in near 35 mph",
+          "7% less drag with shutters"
+        ],
+        [
+          "Silverado and Sierra, 2014",
+          "Fixed, always down",
+          "No figure published"
+        ]
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Fuel saved by a 10% drag cut",
+      "icon": "drop",
+      "unit": "%",
+      "max": 2.5,
+      "note": "Argonne National Laboratory, via the National Academies",
+      "items": [
+        {
+          "label": "EPA highway cycle",
+          "value": 2.15,
+          "text": "2.15%",
+          "tone": "green"
+        },
+        {
+          "label": "EPA city cycle",
+          "value": 0.25,
+          "text": "0.25%",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Fixed or active air dam",
+      "icon": "layers",
+      "left": {
+        "title": "Fixed",
+        "icon": "shield",
+        "tone": "blue",
+        "value": "Always",
+        "caption": "down, at every speed",
+        "points": [
+          "Lower drag at all speeds",
+          "Remove for trails, then refit"
+        ]
+      },
+      "right": {
+        "title": "Active",
+        "icon": "spark",
+        "tone": "green",
+        "value": "35-40 mph",
+        "caption": "deploy speed, Ram and Ford",
+        "points": [
+          "Tucks up for clearance",
+          "Can be hit by road debris"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "The ground clearance trade",
+      "icon": "tool",
+      "items": [
+        {
+          "value": "5 in",
+          "label": "F-150 dam edge above the road when lowered",
+          "icon": "alert",
+          "tone": "amber"
+        },
+        {
+          "value": "9 in",
+          "label": "F-150 dam edge above the road when retracted",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "2.5 in",
+          "label": "how far the Ram 1500 dam drops near 35 mph",
+          "icon": "info",
+          "tone": "blue"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Removing a fixed dam for off-road",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Park and support safely",
+          "text": "Level ground, parking brake on, jack stands if raised.",
+          "icon": "shield"
+        },
+        {
+          "title": "Remove the two outboard bolts",
+          "text": "GM's Silverado dam uses two bolts and 10 snaps.",
+          "icon": "tool"
+        },
+        {
+          "title": "Release the snaps, push forward",
+          "text": "Use a flat-blade tool, then slide the dam free.",
+          "icon": "layers"
+        },
+        {
+          "title": "Refit it after the trip",
+          "text": "Align the snaps, push rearward, refit the bolts.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Why refitting matters",
+      "text": "GM warns that long periods without the lower air dam can cause improper airflow to the engine.",
+      "icon": "alert",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "Cars.com long-term 2021 Ford F-150 reports",
+    "Magna: active air dam on the 2019 Ram pickup",
+    "Chevrolet 2010 Silverado owner's manual",
+    "National Academies (2015), Argonne estimate"
+  ]
+}

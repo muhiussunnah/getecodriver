@@ -1,0 +1,136 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-much-mpg-do-you-lose-with-roof-rack-infographic.webp",
+  "slug": "how-much-mpg-do-you-lose-with-roof-rack",
+  "kicker": "Empty roof rack",
+  "title": "What bare crossbars cost you in gas",
+  "subtitle": "Empty roof bars still add drag on every highway mile. Road tests, the speed effect and the fixes.",
+  "hero": {
+    "value": "5 mpg",
+    "label": "lost to bare crossbars on a 2019 Nissan Altima at 65 mph, almost 11%",
+    "note": "Consumer Reports. A 2019 Toyota RAV4 lost 1 mpg, about 2%."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "MPG lost with empty crossbars",
+      "icon": "car",
+      "unit": "%",
+      "max": 12,
+      "note": "Carnival: 25 mpg with factory bars, 28 mpg without (our arithmetic: 3 / 28 = 11%)",
+      "items": [
+        {
+          "label": "2019 Nissan Altima, 65 mph",
+          "value": 10.6,
+          "text": "11%",
+          "tone": "red"
+        },
+        {
+          "label": "Kia Carnival, 75 mph",
+          "value": 10.7,
+          "text": "11%",
+          "tone": "red"
+        },
+        {
+          "label": "2019 Toyota RAV4, 65 mph",
+          "value": 2.4,
+          "text": "2%",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Air drag grows with speed",
+      "icon": "clock",
+      "note": "Our arithmetic: drag rises with the square of speed",
+      "columns": [
+        "Speed",
+        "Air drag compared with 55 mph"
+      ],
+      "rows": [
+        [
+          "45 mph",
+          "0.67 times"
+        ],
+        [
+          "55 mph",
+          "1.0 times"
+        ],
+        [
+          "65 mph",
+          "1.4 times"
+        ],
+        [
+          "75 mph",
+          "1.9 times"
+        ]
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Empty racks add up across the US",
+      "icon": "drop",
+      "items": [
+        {
+          "value": "100M gal",
+          "label": "of gasoline used by US roof racks in 2015",
+          "icon": "drop",
+          "tone": "red"
+        },
+        {
+          "value": "4-8x",
+          "label": "more miles driven with empty racks than with loaded racks",
+          "icon": "car",
+          "tone": "amber"
+        },
+        {
+          "value": "1/10",
+          "label": "drag of the best of 12 rack designs vs the worst",
+          "icon": "layers",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Cut the cost of bare bars",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Remove them between trips",
+          "text": "No bars is the only zero-drag option.",
+          "icon": "tool"
+        },
+        {
+          "title": "Choose wing-shaped bars",
+          "text": "Bar shape changed drag about tenfold in one wind tunnel test.",
+          "icon": "layers"
+        },
+        {
+          "title": "Add a front fairing",
+          "text": "Makers say it cuts wind noise and some drag.",
+          "icon": "shield"
+        },
+        {
+          "title": "Ease off on the highway",
+          "text": "Drag is 1.9 times higher at 75 mph than at 55 mph.",
+          "icon": "clock"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Side rails are not crossbars",
+      "text": "Chen and Meier treat factory side rails without crossbars as having no significant fuel effect.",
+      "icon": "info",
+      "tone": "green"
+    }
+  ],
+  "sources": [
+    "Consumer Reports: How rooftop carriers affect fuel economy",
+    "Car and Driver: Tested, how much do roof racks affect fuel economy?",
+    "Chen and Meier, Energy Policy (2016)",
+    "fueleconomy.gov: Driving More Efficiently"
+  ]
+}

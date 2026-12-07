@@ -1,65 +1,128 @@
 {
   "slug": "front-air-dam-removal-effect-on-highway-mpg",
-  "title": "Front Air Dam Removal Effect on Highway MPG: Technical Guide & Diagnostic Benchmarks",
+  "title": "Front Air Dam Removal and Highway MPG: What Truck Makers' Data Show",
   "categorySlug": "eco-maintenance-and-gear",
   "categoryName": "Eco-Maintenance & Gear",
-  "description": "Comprehensive guide to front air dam removal effect on highway mpg. Learn diagnostic protocols, exact engineering specifications, and real-world efficiency op",
+  "type": "info",
+  "description": "Removing a front air dam adds highway drag. Ford credits the F-150's active dam with up to 4% better aero; Ram's supplier Magna cites about 1 mpg.",
   "datePublished": "2026-12-30T16:34:11+00:00",
   "dateModified": "2026-12-30T16:34:11+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
   "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/astroai-gauge.webp",
-  "directAnswer": "Removing the factory front plastic air dam reduces highway fuel efficiency by 1 to 1.5 MPG because it forces high-pressure incoming air directly beneath the irregular undercarriage rather than deflecting it around the vehicle. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "products": [
+    {
+      "key": "scangauge-3",
+      "score": 9.4,
+      "bestFor": "Checking your own truck's highway MPG"
+    },
+    {
+      "key": "big-red-jack-stands",
+      "score": 9.1,
+      "bestFor": "Supporting the truck if you work underneath"
+    },
+    {
+      "key": "obdlink-mx-plus",
+      "score": 8.9
+    }
+  ],
+  "intro": "<p>Removing a front air dam for off-road clearance costs a little highway fuel economy, because more air gets under the truck. Makers put the dam's benefit at a few percent of drag, worth about 1 mpg on the highway in Ram's case. To check your own truck, a {{link:scangauge-3|live MPG gauge}} shows the change on the same stretch of road.</p><p>This guide covers what an air dam does, the published figures from Ford, Ram's supplier Magna and GM, why the loss shows up only on the highway, active against fixed dams, and how to remove and refit one safely.</p>",
+  "directAnswer": "Removing a front air dam gives up the drag cut it was designed for, so highway MPG drops a little while city MPG barely changes. Ford says the F-150's active air dam improves aerodynamic efficiency by up to 4%. Magna estimates that Ram's active air dam and grille shutters cut drag 7% and add about 1 mpg on the highway. GM's manuals say to refit a removed dam after off-road driving.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Stagnation Pressure] -> [Underbody Turbulence] -> [1 to 1.5 MPG loss].",
-    "Primary Indicator: Removing the factory front plastic air dam reduces highway fuel efficiency by 1 to 1.5 MPG because it forces high-pressu...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Ford F-150:</b> the active air dam lowers above about 40 mph and improves aerodynamic efficiency by up to 4% (Ford, via Cars.com).",
+    "<b>Ram 1500:</b> the active dam lowers 2.5 inches near 35 mph; with grille shutters it cuts drag 7% and adds about 1 mpg on the highway (Magna).",
+    "<b>Highway only:</b> a 10% drag cut saves 2.15% of fuel on the highway cycle and 0.25% in the city (Argonne).",
+    "<b>Clearance trade:</b> the F-150 dam sits 5 inches above the road when lowered and 9 inches when retracted (Cars.com).",
+    "<b>Refit it:</b> GM says long periods without the lower air dam can cause improper airflow to the engine."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Front Air Dam Removal Effect on Highway MPG",
-      "content": "<p>Removing the factory front plastic air dam reduces highway fuel efficiency by 1 to 1.5 MPG because it forces high-pressure incoming air directly beneath the irregular undercarriage rather than deflecting it around the vehicle.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>front air dam removal effect on highway mpg</strong>, the core mechanical interaction centers on <code>[Stagnation Pressure] -> [Underbody Turbulence] -> [1 to 1.5 MPG loss]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "What does a front air dam do?",
+      "content": "<p>A front air dam, or chin spoiler, is a panel below the front bumper that limits how much air flows under the vehicle. Less air under the truck means less drag from the axles, frame and other underbody parts.</p><p>GM described the job plainly when it launched the 2014 Silverado and Sierra. Their new air dam reduces drag by directing air toward the ground and away from the truck's underbody, GM said.</p><p>Engineers see the same effect in the wind tunnel. A Nissan study of production pickups (SAE 2017-01-1531) found that the front spoiler reduces underfloor drag by shaping the airflow just ahead of the front tires. The truck in that study reached a drag coefficient of 0.37, 12% better than the model before it.</p><p>The air dam also steers air toward the engine. GM's owner's manuals warn that driving for long periods without the lower air dam can cause improper airflow to the engine.</p><div class=\"scroll\"><table><thead><tr><th>Type</th><th>How it works</th><th>Examples</th></tr></thead><tbody><tr><td>Fixed air dam</td><td>Always down; trades some ground clearance for lower drag</td><td>2014 Chevrolet Silverado and GMC Sierra (GM)</td></tr><tr><td>Active air dam</td><td>Lowers at speed and tucks up at low speed</td><td>2019 Ram 1500; 2021 and later Ford F-150</td></tr><tr><td>No low air dam</td><td>Built for approach angle and clearance</td><td>Colorado ZR2, Ford Raptor, Ram Power Wagon (TFLtruck, 2017)</td></tr></tbody></table></div>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Front Air Dam Removal Effect on Highway MPG",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>front air dam removal effect on highway mpg</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "How much highway MPG do you lose without an air dam?",
+      "content": "<p>You lose roughly the gain the dam was built to give, which makers put at a few percent of drag. Ford says the F-150's active air dam improves aerodynamic efficiency by up to 4%. Magna estimates that Ram's active air dam and grille shutters cut drag 7% and add about 1 mpg on the highway.</p><figure class=\"diagram\"><img src=\"/assets/images/front-air-dam-removal-effect-on-highway-mpg-maker-data.webp\" alt=\"Diagram: what front air dams are worth, by maker data. Ford says the 2021 F-150 active air dam improves aerodynamic efficiency by up to 4%. Magna says the 2019 Ram 1500 active air dam and grille shutters cut drag 7% and add about 1 mpg on the highway. Argonne: a 10% drag cut saves 2.15% of fuel on the highway cycle and 0.25% on the city cycle. Cars.com measured the F-150 dam 5 inches above the road when lowered and 9 inches when retracted.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Front air dams: what Ford and Ram's supplier Magna claim, what a drag cut saves on each EPA cycle, and the ground clearance trade.</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>Truck</th><th>Air dam</th><th>When it is down</th><th>Maker figure</th></tr></thead><tbody><tr><td>2021 and later Ford F-150</td><td>Active, standard</td><td>Above about 40 mph, depending on drive mode</td><td>Up to 4% better aerodynamic efficiency (Ford, via Cars.com)</td></tr><tr><td>2019 Ram 1500</td><td>Active, lowers 2.5 in</td><td>As the truck nears 35 mph</td><td>With active grille shutters: 7% less drag, about 1 mpg on the highway (Magna)</td></tr><tr><td>2014 Silverado and Sierra</td><td>Fixed</td><td>Always</td><td>Directs air away from the underbody; no figure published (GM)</td></tr></tbody></table></div><p>A lab ratio turns drag into fuel. Argonne National Laboratory estimated that a 10% cut in aerodynamic drag lowers fuel use 2.15% on the EPA highway cycle and 0.25% on the city cycle, as reported by the National Academies. Scaled to Ford's figure, a 4% drag change is worth about 0.9% of highway fuel (our arithmetic: 0.4 x 2.15%). Scaled to Magna's 7%, it is about 1.5%.</p><p>Real-world readings are harder to see. Cars.com's long-term 2021 F-150 hybrid lost its active air dam to road debris. The team did not observe a large hit to fuel economy per tank, and noted that a 4% aero difference is unlikely to show outside sustained highway driving.</p><p>Here is the scale for a high-mileage truck (our arithmetic). At 20 mpg, 10,000 highway miles burn 500 gallons. A 0.9% to 1.5% rise in fuel use adds about 4.5 to 7.5 gallons over those miles.</p><p>To see what your own truck does, compare live MPG on the same stretch of highway at the same steady speed, with and without the dam.</p>{{product:scangauge-3}}"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>front air dam removal effect on highway mpg</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "Why does an air dam matter on the highway but not in town?",
+      "content": "<p>Air drag rises with the square of speed, so a part that trims drag pays off mainly at highway speed. In town, most fuel goes into getting the truck's mass moving, not into pushing air.</p><p>The Argonne estimate shows the split. The same 10% drag cut saves 2.15% of fuel on the highway cycle but only 0.25% on the city cycle. fueleconomy.gov lists the highway cycle at an average of 48.3 mph and a top speed of 60 mph, and the city cycle at an average of 21.2 mph.</p><div class=\"scroll\"><table><thead><tr><th>Speed</th><th>Air drag compared with 55 mph (our arithmetic)</th></tr></thead><tbody><tr><td>35 mph</td><td>0.4 times</td></tr><tr><td>45 mph</td><td>0.67 times</td></tr><tr><td>55 mph</td><td>1.0 times</td></tr><tr><td>65 mph</td><td>1.4 times</td></tr><tr><td>75 mph</td><td>1.9 times</td></tr></tbody></table></div><p>The highway cycle tops out at 60 mph, so interstate driving at 70 mph or more puts even more weight on drag. That is also why the active dams on the Ram and the F-150 stay up below about 35 to 40 mph. At low speed they save little fuel and the clearance matters more.</p><p>Speed itself is the bigger lever. For the numbers, see <a href=\"/best-driving-speed-for-fuel-economy-in-pickup-trucks/\">the best driving speed for pickup fuel economy</a> and <a href=\"/most-fuel-efficient-highway-speed/\">the most fuel-efficient highway speed</a>.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>front air dam removal effect on highway mpg</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "What is the difference between an active and a fixed air dam?",
+      "content": "<p>A fixed air dam stays down all the time, so it lowers drag at every speed but costs ground clearance everywhere. An active air dam drops only at speed and tucks up for parking lots, curbs and trails.</p><ul><li><b>Clearance.</b> Cars.com measured the F-150's dam edge at 5 inches above the road when lowered and 9 inches when retracted.</li><li><b>Deploy speed.</b> The F-150's dam lowers above about 40 mph, depending on drive mode. The Ram 1500's dam lowers 2.5 inches as the truck nears 35 mph.</li><li><b>Fitment.</b> Repairer Driven News reported that 2019 Ram 1500s with the optional air suspension skip the active dam. A spokesman said that suspension lowers the truck 0.6 inches, so the dam would scrape the ground.</li><li><b>Fragility.</b> Cars.com's F-150 lost its dam to road debris, and the replacement was later damaged too. The team decided to remove it.</li></ul><p>Moving parts can fail. Ford's service bulletin SSM 54705 covers 2021 to 2025 F-150s that show an \"Active Air Dam System Fault See Manual\" warning or have a dam hanging or not retracting. Ford traces it to broken bolts between the actuator and the dam, and says the actuator does not need replacing if only the bolts are damaged.</p><p>A fault warning is worth fixing rather than ignoring. A dam stuck down loses the clearance it was meant to protect, and one stuck up gives away its highway benefit.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "Should you remove a front air dam for off-road clearance?",
+      "content": "<p>Remove a fixed air dam only for the off-road trip, then put it back. GM's owner's manuals describe exactly that, and they warn that long periods without the lower air dam can cause improper airflow to the engine.</p><p>The 2010 Silverado owner's manual shows how simple the job is. The lower air dam is held by two bolts and 10 snaps, reached from underneath.</p><ol><li><b>Park safely.</b> Use level, firm ground, set the parking brake and switch the engine off.</li><li><b>Support the truck if you raise it.</b> Never work under a truck held only by a jack; use jack stands rated for the load.</li><li><b>Remove the two outboard bolts.</b></li><li><b>Release the snaps</b> with a flat-blade tool.</li><li><b>Push the air dam forward</b> until it comes free, and store it with its bolts.</li><li><b>Refit after the trip.</b> Align the snaps, push the dam rearward until they engage, then install the two bolts.</li></ol>{{product:big-red-jack-stands}}<p>An active air dam is a different case. It retracts on its own at low speed, so there is usually no clearance reason to remove it. Removing it gives up the maker's claimed gain: up to 4% better aerodynamics on the F-150.</p><p>Some off-road trims leave the low air dam off from the factory. TFLtruck listed the Colorado ZR2, Ford Raptor and Ram Power Wagon among trucks without one in 2017. If you need trail clearance every weekend, that design choice is the honest trade: more clearance, a little more drag.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>front air dam removal effect on highway mpg</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "What else keeps a pickup's highway MPG up?",
+      "content": "<p>Keep the factory aero parts in place and drive a little slower on the highway. Each part trims a few percent of drag, and speed changes drag far more than any single part.</p><ul><li><b>Tailgate up.</b> Ford measured 8% more drag on an F-150 with the tailgate down; see <a href=\"/driving-with-tailgate-down-gas-mileage-mythbusters/\">driving with the tailgate down</a>.</li><li><b>Underbody panels.</b> They work on the same airflow as the air dam; see <a href=\"/underbody-aerodynamic-panels-do-they-work/\">whether underbody aero panels work</a>.</li><li><b>Empty roof racks off.</b> Bare crossbars cost 1 to 5 mpg in road tests; see <a href=\"/how-much-mpg-do-you-lose-with-roof-rack/\">the empty roof rack MPG loss</a>.</li><li><b>Tire choice.</b> Bigger wheel and mud-terrain options cut rated MPG; see <a href=\"/does-tire-width-affect-gas-mileage/\">whether tire width affects gas mileage</a>.</li></ul><p>A phone-based OBD2 adapter can log MPG trip by trip, which makes before-and-after checks easier than reading the dash.</p>{{product:obdlink-mx-plus}}"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/front-air-dam-removal-effect-on-highway-mpg-infographic.webp",
+    "width": 1200,
+    "height": 3782,
+    "alt": "Infographic: front air dam removal and highway MPG. Ford says the 2021 F-150 active air dam improves aerodynamic efficiency by up to 4%; Magna says the 2019 Ram 1500 active air dam and grille shutters cut drag 7% and add about 1 mpg on the highway. A 10% drag cut saves 2.15% of highway fuel and 0.25% in the city (Argonne). Fixed vs active dams, the 5 vs 9 inch clearance trade and GM's removal steps.",
+    "caption": "Front air dams and highway MPG: maker data, the clearance trade and safe removal, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding front air dam removal effect on highway mpg?",
-      "answer": "The most critical factor is removing the factory front plastic air dam reduces highway fuel efficiency by 1 to 1.5 mpg because it forces high-pressure incoming air directly beneath the irregular undercarriage rather than deflecting it around the vehicle. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Does removing a front air dam increase ground clearance?",
+      "answer": "Yes. GM's owner's manuals say you can remove the lower air dam if you need more ground clearance at the front. On an active dam, Cars.com measured the F-150's edge at 5 inches above the road when lowered and 9 inches when retracted."
     },
     {
-      "question": "Can ignoring issues with front air dam removal effect on highway mpg cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Is it bad to drive without a front air dam?",
+      "answer": "For long periods, yes. GM warns that driving for extended periods without the lower air dam can cause improper airflow to the engine, and tells owners to refit it after off-road driving. You also give up the dam's highway drag benefit."
     },
     {
-      "question": "How often should front air dam removal effect on highway mpg be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "At what speed does an active air dam deploy?",
+      "answer": "It depends on the truck. Cars.com reports the 2021 and later Ford F-150's dam lowers above about 40 mph, depending on drive mode. Ram's 2019 1500 dam lowers 2.5 inches as the truck nears 35 mph."
     },
     {
-      "question": "Does addressing front air dam removal effect on highway mpg directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Can you delete an active air dam?",
+      "answer": "Some owners do, including Cars.com's long-term F-150 team after the dam was damaged twice. You give up Ford's claimed gain of up to 4% better aerodynamics. A failed active dam can also trigger a fault warning, per a Ford service bulletin, so ask a dealer first."
+    },
+    {
+      "question": "Does a front air dam help gas mileage in the city?",
+      "answer": "Very little. Argonne National Laboratory estimated that a 10% cut in aerodynamic drag saves 0.25% of fuel on the EPA city cycle, against 2.15% on the highway cycle. The benefit of an air dam shows up at highway speed."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Cars.com: Our 2021 Ford F-150's active air dam disappeared (Ford's up-to-4% claim, 40 mph deployment)",
+      "url": "https://www.cars.com/articles/our-2021-ford-f-150s-active-air-dam-disappeared-as-did-1110-to-fix-it-444936"
+    },
+    {
+      "name": "Cars.com: Our long-term 2021 Ford F-150's active air dam was damaged again",
+      "url": "https://www.cars.com/articles/our-long-term-2021-ford-f-150s-active-air-dam-was-damaged-again-457744"
+    },
+    {
+      "name": "Magna: Magna debuts active air dam on 2019 Ram pickup (7% drag, 1 mpg highway)",
+      "url": "https://www.newswire.ca/news-releases/magna-debuts-active-air-dam-on-2019-ram-pickup-669711663.html"
+    },
+    {
+      "name": "Repairer Driven News: Standard active air dam and grille shutters in 2019 Ram 1500",
+      "url": "https://www.repairerdrivennews.com/2018/01/22/shops-should-watch-for-standard-active-air-dam-grille-shutters-in-2019-ram-1500/"
+    },
+    {
+      "name": "Chevrolet 2010 Silverado owner's manual: front fascia lower air dam removal",
+      "url": "https://www.manualsdir.com/manuals/662248/chevrolet-2010-silverado.html?page=380"
+    },
+    {
+      "name": "National Academies: Cost, Effectiveness, and Deployment of Fuel Economy Technologies for Light-Duty Vehicles (Argonne drag estimate)",
+      "url": "https://www.nationalacademies.org/read/21744/chapter/8"
+    },
+    {
+      "name": "fueleconomy.gov: Detailed test information (city and highway cycle speeds)",
+      "url": "https://www.fueleconomy.gov/feg/fe_test_schedules.shtml"
+    },
+    {
+      "name": "SAE 2017-01-1531: A study of drag reduction devices for production pick-up trucks",
+      "url": "https://saemobilus.sae.org/content/2017-01-1531"
+    },
+    {
+      "name": "Get Eco Driver arithmetic (drag-to-fuel scaling, gallons, drag by speed)"
     }
   ]
 }

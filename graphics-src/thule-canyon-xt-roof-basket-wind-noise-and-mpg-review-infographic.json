@@ -1,0 +1,163 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/thule-canyon-xt-roof-basket-wind-noise-and-mpg-review-infographic.webp",
+  "slug": "thule-canyon-xt-roof-basket-wind-noise-and-mpg-review",
+  "kicker": "Roof basket review",
+  "title": "Thule Canyon XT: specs, noise and MPG",
+  "subtitle": "What Thule's specs say, what is known about wind noise, and the closest published fuel-economy data.",
+  "hero": {
+    "value": "6‑17%",
+    "label": "lower highway MPG with roof-top cargo, the best published guide for a loaded basket",
+    "note": "fueleconomy.gov. No MPG test of the Canyon XT itself is published."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Thule Canyon XT specs",
+      "icon": "info",
+      "columns": [
+        "Spec",
+        "Thule figure"
+      ],
+      "rows": [
+        [
+          "Model",
+          "859XT"
+        ],
+        [
+          "Outside size",
+          "50.25 x 41 x 6 in"
+        ],
+        [
+          "Weight",
+          "29 lb"
+        ],
+        [
+          "Load capacity",
+          "150 lb"
+        ],
+        [
+          "Bar spread",
+          "20 to 37 in"
+        ],
+        [
+          "Wind fairing",
+          "Included"
+        ],
+        [
+          "Extension XT",
+          "Adds 20 in, 10 lb"
+        ]
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Highway MPG lost in road tests",
+      "icon": "car",
+      "unit": "%",
+      "max": 25,
+      "note": "Consumer Reports and ORNL (via US DOE), all at 65 mph",
+      "items": [
+        {
+          "label": "Roof box, 2009 Corolla",
+          "value": 25,
+          "text": "25%",
+          "tone": "red"
+        },
+        {
+          "label": "Rack + carrier, 2019 Altima",
+          "value": 19,
+          "text": "19%",
+          "tone": "red"
+        },
+        {
+          "label": "Rack + carrier, 2019 RAV4",
+          "value": 13,
+          "text": "13%",
+          "tone": "amber"
+        },
+        {
+          "label": "Bare rack, 2019 Altima",
+          "value": 10.6,
+          "text": "11%",
+          "tone": "amber"
+        },
+        {
+          "label": "Hitch tray, 2009 Corolla",
+          "value": 1,
+          "text": "1%",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Wind noise: claim and evidence",
+      "icon": "info",
+      "left": {
+        "title": "What Thule says",
+        "icon": "shield",
+        "tone": "green",
+        "value": "Fairing",
+        "caption": "included with the basket",
+        "points": [
+          "Guides airflow over the cargo",
+          "Significantly reduces wind noise"
+        ]
+      },
+      "right": {
+        "title": "Independent data",
+        "icon": "eye",
+        "tone": "amber",
+        "value": "None",
+        "caption": "published decibel tests found",
+        "points": [
+          "Bar tone comes from shed vortices (SAE)",
+          "Asymmetric bars cut it in tests"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Cut the basket's fuel cost",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Remove it between trips",
+          "text": "Empty racks cover 4 to 8 times the miles of loaded ones.",
+          "icon": "tool"
+        },
+        {
+          "title": "Pack low, behind the fairing",
+          "text": "Keep the load inside the basket outline.",
+          "icon": "layers"
+        },
+        {
+          "title": "Heavy items go inside",
+          "text": "About 1% MPG per 100 lb, with no added drag.",
+          "icon": "car"
+        },
+        {
+          "title": "Slow down",
+          "text": "Drag is 1.9 times higher at 75 mph than at 55 mph.",
+          "icon": "clock"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Check the roof load limit",
+      "text": "The lower of the car's and the rack's limit applies. With a 165 lb roof limit and 11 lb bars, the 29 lb basket leaves 125 lb for cargo.",
+      "icon": "alert",
+      "tone": "amber",
+      "note": "Our arithmetic, from Thule's roof load rule"
+    }
+  ],
+  "sources": [
+    "Thule: Canyon XT and Canyon Extension XT product pages",
+    "Thule: How to pack safely with a roof box",
+    "fueleconomy.gov: Driving More Efficiently",
+    "Consumer Reports; US DOE Fact #981 (ORNL)",
+    "Chen and Meier, Energy Policy (2016); SAE 2002-01-1275"
+  ]
+}
