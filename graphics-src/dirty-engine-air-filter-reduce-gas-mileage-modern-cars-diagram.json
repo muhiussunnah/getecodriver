@@ -1,0 +1,83 @@
+{
+  "file": "../assets/images/dirty-engine-air-filter-mpg-vs-acceleration.webp",
+  "slug": "dirty-engine-air-filter-reduce-gas-mileage-modern-cars",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Engine air filter",
+  "title": "A clogged air filter costs acceleration, not MPG",
+  "subtitle": "ORNL lab tests: three fuel-injected cars (2003 Camry, 2006 Charger, 2007 Lucerne) and a 1972 carbureted Pontiac.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "MPG gained by fitting a new filter",
+          "type": "ranges",
+          "unit": "%",
+          "min": 0,
+          "max": 16,
+          "items": [
+            {
+              "label": "Fuel-injected cars",
+              "lo": 0,
+              "hi": 0,
+              "text": "No significant change",
+              "tone": "ok"
+            },
+            {
+              "label": "Carbureted, typical",
+              "lo": 2,
+              "hi": 6,
+              "text": "2-6%",
+              "tone": "warn"
+            },
+            {
+              "label": "Carbureted, severe",
+              "lo": 14,
+              "hi": 14,
+              "text": "Up to 14%",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "Slower 20-80 mph with a clogged filter",
+          "type": "bars",
+          "unit": "%",
+          "max": 12,
+          "items": [
+            {
+              "label": "Dodge Charger V8",
+              "value": 6,
+              "text": "+0.61 s (6%)",
+              "tone": "teal"
+            },
+            {
+              "label": "Toyota Camry I4",
+              "value": 7,
+              "text": "+1.26 s (7%)",
+              "tone": "warn"
+            },
+            {
+              "label": "Buick Lucerne V6",
+              "value": 11,
+              "text": "+1.68 s (11%)",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Why:",
+      "tone": "teal",
+      "text": "Closed-loop fuel injection holds the air-fuel ratio on target, so a restricted filter cuts peak power but not fuel economy. Open-loop carbureted engines run rich instead."
+    }
+  ],
+  "source": "ORNL/TM-2009/021, Effect of Intake Air Filter Condition on Vehicle Fuel Economy (2009); fueleconomy.gov"
+}

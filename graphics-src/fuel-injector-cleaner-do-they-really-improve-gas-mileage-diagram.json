@@ -1,0 +1,60 @@
+{
+  "file": "../assets/images/top-tier-gasoline-intake-valve-deposits.webp",
+  "slug": "fuel-injector-cleaner-do-they-really-improve-gas-mileage",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Fuel system deposits",
+  "title": "TOP TIER gasoline left 19 times fewer valve deposits",
+  "subtitle": "AAA engine test (ASTM D6201, about 4,000 miles of driving) and what deposits cost in fuel economy.",
+  "blocks": [
+    {
+      "title": "Intake valve deposits, mg per valve",
+      "type": "bars",
+      "unit": " mg",
+      "max": 700,
+      "items": [
+        {
+          "label": "Non-TOP TIER gasoline",
+          "value": 660.6,
+          "text": "660.6 mg",
+          "tone": "bad"
+        },
+        {
+          "label": "TOP TIER pass limit",
+          "value": 50,
+          "text": "under 50 mg",
+          "tone": "gray"
+        },
+        {
+          "label": "TOP TIER gasoline",
+          "value": 34.1,
+          "text": "34.1 mg",
+          "tone": "ok"
+        }
+      ]
+    },
+    {
+      "title": "What the research says about deposits and MPG",
+      "type": "stats",
+      "items": [
+        {
+          "value": "2-4%",
+          "label": "fuel economy that deposits can cost",
+          "tone": "warn"
+        },
+        {
+          "value": "45-72%",
+          "label": "valve deposits removed in 5,000 miles",
+          "tone": "ok"
+        },
+        {
+          "value": "No gain",
+          "label": "from additives on a clean engine",
+          "tone": "teal"
+        }
+      ]
+    }
+  ],
+  "source": "AAA Fuel Quality Research (2016); fueleconomy.gov: Myths and Misconceptions"
+}

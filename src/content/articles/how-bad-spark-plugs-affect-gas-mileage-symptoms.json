@@ -1,65 +1,145 @@
 {
   "slug": "how-bad-spark-plugs-affect-gas-mileage-symptoms",
-  "title": "How Bad Spark Plugs Affect Gas Mileage Symptoms: Symptoms, Diagnostic Codes & Repair Protocols",
+  "title": "How Bad Spark Plugs Affect Gas Mileage: Symptoms, Codes and Fixes",
   "categorySlug": "eco-maintenance-and-gear",
   "categoryName": "Eco-Maintenance & Gear",
-  "description": "Comprehensive guide to how bad spark plugs affect gas mileage symptoms. Learn diagnostic protocols, exact engineering specifications, and real-world efficienc",
+  "type": "info",
+  "description": "Bad spark plugs waste fuel by misfiring (codes P0300-P0308). Iridium plugs last 80,000-100,000+ miles. Symptoms, gap and torque tips, and when to replace.",
   "datePublished": "2026-12-11T22:28:10+00:00",
   "dateModified": "2026-12-11T22:28:10+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
-  "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/astroai-gauge.webp",
-  "directAnswer": "Worn spark plugs with eroded electrode gaps reduce fuel efficiency by up to 30% because weak ignition sparks cause incomplete fuel combustion, leading to raw fuel escaping into the exhaust. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "readTime": "7 min read",
+  "products": [
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 9.4,
+      "bestFor": "Reading misfire codes P0300 to P0308"
+    },
+    {
+      "key": "autel-maxicom-mk808s",
+      "score": 9.2,
+      "bestFor": "Deeper misfire diagnosis at home"
+    },
+    {
+      "key": "scangauge-ii",
+      "score": 9.0
+    }
+  ],
+  "intro": "<p>Bad spark plugs cost fuel through misfires: a cylinder that does not fire still gets its share of gasoline, and that fuel goes out unburned. A {{link:veepeak-obdcheck-ble-plus|Bluetooth OBD-II code reader}} tells you in minutes whether the engine has logged a misfire and in which cylinder.</p><p>This guide covers what worn plugs do, how long each plug type lasts, the symptoms and the P0300 to P0308 codes, and how to fit new plugs with the right gap and torque. It also explains why no honest source can give you an exact MPG figure for old plugs.</p>",
+  "directAnswer": "Bad spark plugs hurt gas mileage by misfiring. As the electrodes wear, the gap widens, the spark needs more voltage and fuel is left unburned, NGK explains. Misfires set codes P0300 to P0308 and can damage the catalytic converter. No current government test puts a percentage on the loss. Long-life iridium plugs last 80,000 to 100,000+ miles (NGK, Denso); replace them at your owner's manual interval.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Incomplete Combustion] -> [Unburned Hydrocarbons] -> [Up to 30% fuel penalty].",
-    "Primary Indicator: Worn spark plugs with eroded electrode gaps reduce fuel efficiency by up to 30% because weak ignition sparks cause incom...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>MPG effect:</b> a misfire leaves fuel unburned; NGK says new plugs restore power and economy, but no government test gives a percentage.",
+    "<b>Plug life:</b> Denso Double Platinum 60,000+ miles; NGK original-equipment iridium 80,000 to 100,000; Denso Iridium Long Life 100,000+.",
+    "<b>Your manual:</b> the 2026 Elantra manual says every 96,000 miles (2.0) or 48,000 miles (1.6 turbo).",
+    "<b>Codes:</b> P0300 is a random misfire; in P0301 to P0308 the last digit is the cylinder.",
+    "<b>Fitting:</b> check the gap, skip anti-seize on NGK plugs (it can shift torque by up to 20%) and torque to spec."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of How Bad Spark Plugs Affect Gas Mileage Symptoms",
-      "content": "<p>Worn spark plugs with eroded electrode gaps reduce fuel efficiency by up to 30% because weak ignition sparks cause incomplete fuel combustion, leading to raw fuel escaping into the exhaust.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>how bad spark plugs affect gas mileage symptoms</strong>, the core mechanical interaction centers on <code>[Incomplete Combustion] -> [Unburned Hydrocarbons] -> [Up to 30% fuel penalty]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "Do bad spark plugs affect gas mileage?",
+      "content": "<p>Yes. Worn or fouled spark plugs can misfire, and a misfire leaves fuel unburned, so you pay for gas the engine never uses. NGK says replacing worn plugs reduces misfires, restores power, improves economy of operation and cuts emissions.</p><p>The wear is gradual. As the electrodes erode, the gap between them grows, and NGK says the voltage needed to jump it rises in proportion. In time even a strong ignition system may not burn all the fuel.</p><div class=\"scroll\"><table><thead><tr><th>What happens to a worn plug</th><th>Result</th><th>Source</th></tr></thead><tbody><tr><td>Electrodes erode and the gap widens</td><td>The spark needs more voltage</td><td>NGK</td></tr><tr><td>The ignition cannot fully burn the charge</td><td>Fuel is left unburned: a misfire</td><td>NGK</td></tr><tr><td>Carbon builds up on the plug</td><td>Conductive deposits give the spark a path to misfire</td><td>Champion</td></tr><tr><td>Misfires continue</td><td>Unburned fuel can overheat and melt the catalytic converter</td><td>Samarins.com</td></tr></tbody></table></div><p>No current government figure puts a percentage on the loss. fueleconomy.gov's maintenance advice gives no number for spark plugs or tune-ups. It says to have the car inspected when the check engine light comes on, because the fault behind it can hurt mileage, and a misfire is one of those faults.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for How Bad Spark Plugs Affect Gas Mileage Symptoms",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>how bad spark plugs affect gas mileage symptoms</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "How long do spark plugs last?",
+      "content": "<p>Long-life iridium plugs last 80,000 to more than 100,000 miles, and double platinum plugs more than 60,000 miles, by the makers' figures. Your owner's manual sets the interval for your engine.</p><figure class=\"diagram\"><img src=\"/assets/images/spark-plug-life-by-type.webp\" alt=\"Diagram: spark plug service life by type from the plug makers. NGK Iridium IX 40,000 to 50,000 miles, Denso Double Platinum more than 60,000 miles, NGK Laser OE iridium 80,000 to 100,000 miles, Denso Iridium Long Life more than 100,000 miles. Owner's manual examples: Hyundai Elantra 2.0 every 96,000 miles, Hyundai 1.6 turbo every 48,000 miles, Honda HR-V at Maintenance Minder code 4.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Spark plug life by type, from NGK and Denso, next to two owner's manual intervals.</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>Plug type</th><th>Service life the maker states</th><th>Source</th></tr></thead><tbody><tr><td>Standard plug (nickel alloy electrodes, copper core)</td><td>No mileage stated; Denso says its Iridium Long Life lasts up to three times as long as conventional plugs</td><td>NGK, Denso</td></tr><tr><td>NGK Iridium IX (aftermarket upgrade)</td><td>40,000 to 50,000 miles</td><td>NGK</td></tr><tr><td>Denso Double Platinum</td><td>More than 60,000 miles</td><td>Denso</td></tr><tr><td>NGK Laser series (original-equipment iridium)</td><td>80,000 to 100,000 miles</td><td>NGK</td></tr><tr><td>Denso Iridium Long Life</td><td>More than 100,000 miles</td><td>Denso</td></tr></tbody></table></div><p>NGK points out that \"copper\" plugs is a misnomer: their electrodes are a nickel alloy, sometimes with a small copper core that keeps them cooler. NGK calls the carmaker's recommendation the best guide to when plugs need changing.</p><p>Owner's manuals vary even within one model. The 2026 Hyundai Elantra manual says to replace the plugs every 96,000 miles on the 2.0-liter engine and every 48,000 miles on the 1.6-liter turbo. Honda's 2026 HR-V manual leaves it to the Maintenance Minder, where code 4 means replace the spark plugs.</p><p>The plug you fit can change the interval. NGK rates its Iridium IX for 40,000 to 50,000 miles, against 80,000 to 100,000 miles for its Laser series built for original equipment.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>how bad spark plugs affect gas mileage symptoms</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "What are the symptoms of bad spark plugs?",
+      "content": "<p>The main symptoms are a rough-running engine, a check engine light with a misfire code, weaker acceleration and worse fuel economy. All of them come from the same root cause: the spark no longer lights every charge of fuel.</p><ul><li><b>Rough running</b>, worse at idle or at higher rpm depending on the cause (Samarins.com).</li><li><b>Check engine light</b> with a misfire code from P0300 to P0308.</li><li><b>Loss of power</b>, which new plugs restore (NGK).</li><li><b>Lower fuel economy</b>, because fuel is left unburned (NGK).</li><li><b>Fouled plugs</b> when you pull them: carbon, oil or ash deposits (Champion).</li></ul><p>The old plugs tell a story. Champion says carbon fouling points to a rich mixture, weak ignition or a heat range that is too cold. Oil fouling usually signals advanced engine wear. Chalky white, pitted or blistered electrodes point to a plug running too hot, a lean mixture, ignition timing or engine overheating.</p><p>Rough running also has other causes. A dirty air flow sensor can make an engine idle rough and hesitate; see <a href=\"/how-to-clean-mass-air-flow-sensor-to-improve-mpg/\">how to clean a mass air flow sensor</a>.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>how bad spark plugs affect gas mileage symptoms</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "What do misfire codes P0300 to P0308 mean?",
+      "content": "<p>P0300 means a random or multiple-cylinder misfire. P0301 to P0308 each point to one cylinder: the last digit is the cylinder number, so P0304 means cylinder 4.</p><div class=\"scroll\"><table><thead><tr><th>Code</th><th>Meaning</th><th>Causes listed by Samarins.com</th></tr></thead><tbody><tr><td>P0300</td><td>Random or multiple-cylinder misfire</td><td>Vacuum leaks, a bad mass air flow sensor, a stuck-open EGR or purge valve, low fuel pressure, worn valve train parts</td></tr><tr><td>P0301 to P0308</td><td>Misfire, or no combustion, in cylinder 1 to 8</td><td>Worn, cracked or fouled spark plug; failed ignition coil; faulty or clogged fuel injector</td></tr></tbody></table></div><p>Samarins.com calls a failed coil-on-plug ignition coil the most common cause of a single-cylinder misfire code in modern cars. New plugs will not fix a dead coil.</p><p>The swap test separates the suspects. Move the coil from the misfiring cylinder to another cylinder and clear the code. If the misfire moves with the coil, the coil is bad. If it stays, look at the plug or the injector, which can be checked the same way.</p>{{product:veepeak-obdcheck-ble-plus}}"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "How do you replace spark plugs correctly?",
+      "content": "<p>Replace spark plugs with the engine cold, check the gap on every new plug and tighten each one to the specified torque without anti-seize. These steps follow NGK and Champion guidance.</p><ol><li>Switch the engine off and let it cool fully. On a hybrid, switch the car completely off, not just into Park: the gas engine can start by itself while the hybrid system is on. Never touch orange high-voltage cables.</li><li>Buy the plug your owner's manual or the plug maker's catalog lists for your engine.</li><li>Remove the coil or plug wire from one cylinder, then remove the plug with a spark plug socket. Work one cylinder at a time.</li><li>Check the gap of each new plug, even pre-gapped ones. Champion says a pre-gapped plug may not be set for your engine. Use a round wire, pin or feeler gauge on iridium and platinum plugs; Champion says coin-style gauges suit only traditional copper plugs.</li><li>If you must adjust the gap, move only the ground electrode and stay within 0.008 inch of the factory gap (NGK).</li><li>Do not put anti-seize on NGK plugs. NGK says it is unnecessary and can change torque values by up to 20%.</li><li>Thread each plug in by hand, then tighten it to the plug or engine maker's torque specification.</li><li>Refit the coils, clear any stored codes and check that the engine runs smoothly.</li></ol><p>Torque matters both ways. NGK says an under-tightened plug can vibrate and shed heat poorly. An over-tightened plug can suffer thread damage or breakage, leak gas past its internal seals or stretch its shell, which risks pre-ignition.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>how bad spark plugs affect gas mileage symptoms</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "Is it safe to drive with a misfiring engine?",
+      "content": "<p>Not for long. Samarins.com warns that unburned gasoline from a misfiring cylinder can overheat and melt the catalytic converter, an expensive emissions part. Some carmakers advise against driving with a misfire at all, so check your owner's manual.</p><p>A misfire also wastes the fuel sent to that cylinder. Fix it quickly: read the code, find the cylinder and replace the failed plug, coil or injector.</p><p>fueleconomy.gov notes that modern cars can seem to drive normally even when a repair is needed. That is why a steady check engine light still deserves a scan, even if the car feels fine.</p>{{product:autel-maxicom-mk808s}}"
+    },
+    {
+      "heading": "What else causes misfires and poor gas mileage?",
+      "content": "<p>Ignition coils, fuel injectors, vacuum leaks and a dirty mass air flow sensor can all cause misfires. Samarins.com lists each of them among misfire causes.</p><p>If the code is a random P0300, look at what feeds every cylinder: intake air, fuel pressure and the MAF sensor. The engine air filter is a smaller suspect: on fuel-injected cars, <a href=\"/dirty-engine-air-filter-reduce-gas-mileage-modern-cars/\">a clogged air filter costs acceleration, not MPG</a>.</p><p>Confirm any fix with numbers. Track a few tanks with the <a href=\"/mpg-calculator/\">MPG calculator</a> or a live OBD-II gauge, and compare them with your figures from before the repair. For the habits that save the most fuel, see <a href=\"/how-to-get-better-gas-mileage/\">how to get better gas mileage</a>.</p>{{product:scangauge-ii}}"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/how-bad-spark-plugs-affect-gas-mileage-symptoms-infographic.webp",
+    "width": 1200,
+    "height": 3299,
+    "alt": "Infographic: how bad spark plugs waste fuel. Long-life iridium plugs last more than 100,000 miles (Denso), NGK original-equipment iridium 80,000 to 100,000, Denso Double Platinum 60,000+, NGK Iridium IX 40,000 to 50,000. Worn plugs need more voltage and leave fuel unburned. P0300 is a random misfire, P0301 to P0308 name the cylinder. Fit new plugs with the engine cool, the gap checked, no anti-seize on NGK plugs and the right torque.",
+    "caption": "How worn spark plugs waste fuel, and how long each plug type lasts."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding how bad spark plugs affect gas mileage symptoms?",
-      "answer": "The most critical factor is worn spark plugs with eroded electrode gaps reduce fuel efficiency by up to 30% because weak ignition sparks cause incomplete fuel combustion, leading to raw fuel escaping into the exhaust. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "How much gas mileage do bad spark plugs cost?",
+      "answer": "No reliable percentage is published. NGK says a worn plug can leave fuel unburned and that new plugs reduce misfires, restore power and improve economy. fueleconomy.gov gives no tune-up figure; it says to have the check engine light checked."
     },
     {
-      "question": "Can ignoring issues with how bad spark plugs affect gas mileage symptoms cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "How long do iridium spark plugs last?",
+      "answer": "NGK says its Laser series original-equipment iridium plugs are designed to last 80,000 to 100,000 miles, and Denso rates its Iridium Long Life plug for more than 100,000 miles. NGK's Iridium IX upgrade plug is rated for 40,000 to 50,000 miles."
     },
     {
-      "question": "How often should how bad spark plugs affect gas mileage symptoms be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Should you put anti-seize on spark plug threads?",
+      "answer": "Not on NGK plugs. NGK says anti-seize is unnecessary and can be harmful, because it can change torque values by up to 20%. Tighten the plug to the specified torque on clean, dry threads."
     },
     {
-      "question": "Does addressing how bad spark plugs affect gas mileage symptoms directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Do new spark plugs need to be gapped?",
+      "answer": "Check them even if they are pre-gapped. Champion says a pre-gapped plug may not be set for your engine. Use a wire or feeler gauge on iridium plugs, and NGK says to stay within 0.008 inch of the factory gap."
+    },
+    {
+      "question": "Can I drive with a misfire code?",
+      "answer": "Only briefly and gently, if at all. Samarins.com warns that unburned fuel from a misfire can overheat and melt the catalytic converter, and some carmakers advise against driving with a misfire. Read the code and fix the cause."
+    }
+  ],
+  "sources": [
+    {
+      "name": "NGK: How often should I replace my spark plugs?",
+      "url": "https://ngksparkplugs.com/en/resources/how-often-should-i-replace-my-spark-plugs"
+    },
+    {
+      "name": "NGK: 5 things you should know about spark plugs (anti-seize, gap, torque)",
+      "url": "https://ngksparkplugs.com/en/resources/5-things-you-should-know-about-spark-plugs"
+    },
+    {
+      "name": "NGK: Iridium IX vs OE iridium spark plugs",
+      "url": "https://ngksparkplugs.com/en/resources/iridium-ix-vs-oe-iridium-spark-plugs"
+    },
+    {
+      "name": "DENSO: Double Platinum spark plugs",
+      "url": "https://www.densoautoparts.com/spark-plugs-double-platinum/"
+    },
+    {
+      "name": "DENSO: Iridium Long Life spark plugs",
+      "url": "https://www.densoautoparts.com/spark-plugs-iridium-long-life/"
+    },
+    {
+      "name": "Champion: Choosing the right spark plug gap tool",
+      "url": "https://www.championautoparts.com/Technical/Tech-Tips/choosing-the-right-spark-plug-gap-tool.html"
+    },
+    {
+      "name": "Champion: Common spark plug problems",
+      "url": "https://www.championautoparts.com/Technical/Tech-Tips/Common-Spark-Plug-Problems.html"
+    },
+    {
+      "name": "Samarins.com: P0300 random misfire code",
+      "url": "https://www.samarins.com/diagnose/p0300.html"
+    },
+    {
+      "name": "Samarins.com: P0301 cylinder misfire code (P0301 to P0308)",
+      "url": "https://www.samarins.com/diagnose/p0301.html"
+    },
+    {
+      "name": "Hyundai 2026 Elantra owner's manual: Normal maintenance schedule",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/cn7/2026/en_us/id65c760da87c.html"
+    },
+    {
+      "name": "Honda 2026 HR-V owner's manual: Maintenance Minder",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02626IOM/enu/details/131237047-192706.html"
+    },
+    {
+      "name": "fueleconomy.gov: Keeping your vehicle in shape",
+      "url": "https://www.fueleconomy.gov/feg/maintain.jsp"
     }
   ]
 }

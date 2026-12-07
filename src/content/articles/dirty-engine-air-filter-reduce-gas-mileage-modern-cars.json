@@ -1,65 +1,129 @@
 {
   "slug": "dirty-engine-air-filter-reduce-gas-mileage-modern-cars",
-  "title": "Dirty Engine Air Filter Reduce Gas Mileage Modern Cars: Technical Guide & Diagnostic Benchmarks",
+  "title": "Does a Dirty Air Filter Reduce Gas Mileage? Not on Modern Cars",
   "categorySlug": "eco-maintenance-and-gear",
   "categoryName": "Eco-Maintenance & Gear",
-  "description": "Comprehensive guide to dirty engine air filter reduce gas mileage modern cars. Learn diagnostic protocols, exact engineering specifications, and real-world ef",
+  "type": "info",
+  "description": "A dirty air filter does not cut MPG on modern fuel-injected cars, ORNL tests found, but it slowed 20-80 mph acceleration 6% to 11%. When to replace it.",
   "datePublished": "2026-12-09T14:28:32+00:00",
   "dateModified": "2026-12-09T14:28:32+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
   "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/astroai-gauge.webp",
-  "directAnswer": "A dirty engine air filter does not reduce gas mileage on modern fuel-injected vehicles because the computer automatically restricts fuel delivery to maintain proper stoichiometry, reducing peak power instead. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "products": [
+    {
+      "key": "fram-extra-guard-air-filter",
+      "score": 9.3,
+      "bestFor": "Replacing a filter that fails the light test"
+    },
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 9.1,
+      "bestFor": "Finding the real cause of a check engine light"
+    },
+    {
+      "key": "scangauge-ii",
+      "score": 9.0
+    }
+  ],
+  "intro": "<p>A dirty engine air filter does not lower gas mileage on a modern fuel-injected car. It costs acceleration instead. That is the finding of US Department of Energy tests at Oak Ridge National Laboratory, and fueleconomy.gov repeats it. Swapping in a {{link:fram-extra-guard-air-filter|new engine air filter}} is still worth doing when the old one is clogged, but for power, not MPG.</p><p>This guide covers what the lab tests measured, why older carbureted cars are different, how often automakers say to replace the filter and how to check yours in five minutes. If your MPG has dropped, the last section lists the checks that do move fuel economy.</p>",
+  "directAnswer": "No, not on modern fuel-injected cars. Oak Ridge National Laboratory clogged the air filters on three fuel-injected cars and found no significant change in fuel economy, because the engine computer keeps the air-fuel ratio on target. Acceleration from 20 to 80 mph was 6% to 11% slower. fueleconomy.gov agrees. Older carbureted cars do lose MPG: a new filter restored 2% to 6% after a typical clog and up to 14% after a severe one.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [MAF Sensor Feedback] -> [Throttle Plate Compensation] -> [Zero MPG loss on EFI].",
-    "Primary Indicator: A dirty engine air filter does not reduce gas mileage on modern fuel-injected vehicles because the computer automaticall...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Modern cars:</b> ORNL found no significant MPG change from a clogged filter on three fuel-injected cars.",
+    "<b>Acceleration:</b> 20 to 80 mph took 6% to 11% longer (0.6 to 1.7 seconds) with the filter clogged.",
+    "<b>Carbureted cars:</b> a new filter restored 2% to 6% MPG after a typical clog, and up to 14% after a severe one.",
+    "<b>Interval:</b> follow the manual; Ford says 15,000 to 30,000 miles, Honda 15,000 miles on dusty roads.",
+    "<b>Quick check:</b> AAA says a filter that passes light through more than half its area can go back in."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Dirty Engine Air Filter Reduce Gas Mileage Modern Cars",
-      "content": "<p>A dirty engine air filter does not reduce gas mileage on modern fuel-injected vehicles because the computer automatically restricts fuel delivery to maintain proper stoichiometry, reducing peak power instead.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>dirty engine air filter reduce gas mileage modern cars</strong>, the core mechanical interaction centers on <code>[MAF Sensor Feedback] -> [Throttle Plate Compensation] -> [Zero MPG loss on EFI]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "Does a dirty air filter reduce gas mileage on modern cars?",
+      "content": "<p>No. On cars with fuel injection and computer engine control, a clogged air filter does not measurably lower gas mileage. Oak Ridge National Laboratory (ORNL) clogged the filters on three such cars and found no significant change in fuel economy.</p><p>ORNL ran each car through the EPA city (FTP), highway (HFET) and aggressive US06 test cycles at least three times with a new filter and three times with a clogged one. The clogged filter was an identical filter blocked with shop towels. The restriction was enough to push a common filter indicator to the \"change\" position.</p><div class=\"scroll\"><table><thead><tr><th>Car tested by ORNL</th><th>Engine</th><th>Fuel economy, clogged vs new filter</th><th>20-80 mph time, clogged vs new</th></tr></thead><tbody><tr><td>2003 Toyota Camry</td><td>2.4L 4-cylinder</td><td>No significant change</td><td>1.26 s slower (7%)</td></tr><tr><td>2006 Dodge Charger</td><td>5.7L V8 with cylinder deactivation (MDS)</td><td>No significant change</td><td>0.61 s slower (6%)</td></tr><tr><td>2007 Buick Lucerne</td><td>3.8L V6</td><td>No significant change</td><td>1.68 s slower (11%)</td></tr></tbody></table></div><p>Every new-versus-clogged difference stayed within about 1.7%, close to the 1.5% test-to-test repeatability. fueleconomy.gov, run by the US Department of Energy and the EPA, reaches the same verdict. Replacing a clogged filter on fuel-injected, computer-controlled gasoline engines, or on diesels, does not improve fuel economy. It can improve acceleration.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Dirty Engine Air Filter Reduce Gas Mileage Modern Cars",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>dirty engine air filter reduce gas mileage modern cars</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "Why doesn't a clogged air filter hurt MPG on fuel-injected engines?",
+      "content": "<p>A fuel-injected engine meters fuel to the air that actually gets in. When the filter restricts airflow, the engine computer trims fuel to match, so the air-fuel ratio stays on target. ORNL found the engine controls held the desired air-fuel ratio regardless of intake restriction.</p><figure class=\"diagram\"><img src=\"/assets/images/dirty-engine-air-filter-mpg-vs-acceleration.webp\" alt=\"Diagram: what a clogged engine air filter does in Oak Ridge National Laboratory tests. Fuel-injected cars: no significant change in MPG. 1972 carbureted car: 2% to 6% MPG gained with a new filter after a typical clog, up to 14% after a severe clog. Extra time from 20 to 80 mph with a clogged filter: Dodge Charger V8 0.61 s (6%), Toyota Camry I4 1.26 s (7%), Buick Lucerne V6 1.68 s (11%).\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>ORNL lab results: a clogged filter cost the fuel-injected cars acceleration, not fuel economy.</figcaption></figure><p>The cost shows up as power instead. At part throttle the engine already restricts its own intake with the throttle plate. ORNL notes that any extra pumping loss from a dirty filter is offset by the throttle. At full throttle the filter becomes the limit, so peak power drops.</p><p>That is why the clogged filters slowed acceleration. Restriction peaks under heavy acceleration, such as merging onto an interstate or climbing a steep grade. The ORNL driver could feel the restriction in the Camry and the Lucerne. The Charger was 0.6 seconds slower from 20 to 80 mph, but the driver reported no noticeable difference.</p><p>Diesels behave the same way. A later ORNL paper (SAE 2013-01-0311) tested three late-model turbodiesel vehicles and reported low sensitivity of fuel economy to air filter condition.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>dirty engine air filter reduce gas mileage modern cars</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "Does a clogged air filter hurt gas mileage on older carbureted cars?",
+      "content": "<p>Yes, but by less than the old rule of thumb says. A carbureted engine runs open loop: no sensor checks the mixture and corrects it, so a restricted filter makes the engine run rich. ORNL's 1972 Pontiac Grandville, with a 455-cubic-inch V8 and a four-barrel carburetor, lost fuel economy as the filter clogged.</p><div class=\"scroll\"><table><thead><tr><th>1972 Pontiac filter condition</th><th>City (FTP) MPG vs new filter</th><th>Highway (HFET) MPG vs new filter</th></tr></thead><tbody><tr><td>Clogged</td><td>2.1% lower</td><td>2.5% lower</td></tr><tr><td>Severely clogged, step 1</td><td>Not run</td><td>5.2% lower</td></tr><tr><td>Severely clogged, step 2</td><td>About 7.5% lower</td><td>More than 8% lower</td></tr><tr><td>Severely clogged, step 3</td><td>No further drop</td><td>14.4% lower</td></tr></tbody></table></div><p>The worst step needed a filter so blocked that the car would not accelerate past about 70 to 75 mph. The average air-fuel ratio went rich, from a lambda of 1.03 with a new filter to 0.86 with the tightest restriction.</p><p>ORNL concluded that the 10% to 15% losses quoted in older literature need a restriction so severe the car is almost undrivable. Under a more typical clog, a new filter improved fuel economy by 2% to 6%. fueleconomy.gov describes the gain as a few percent under normal replacement conditions.</p><p>fueleconomy.gov describes computer-controlled, fuel-injected gasoline engines as those built from the early 1980s to the present. If your engine has fuel injection, the MPG case for a new filter does not apply.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>dirty engine air filter reduce gas mileage modern cars</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "How often should you replace the engine air filter?",
+      "content": "<p>Replace the engine air filter at the interval in your owner's manual, and sooner if you drive on dirt or dusty roads. The automaker schedules below fall between 15,000 and 30,000 miles.</p><div class=\"scroll\"><table><thead><tr><th>Source</th><th>What it says</th></tr></thead><tbody><tr><td>Ford</td><td>Replace every 15,000 to 30,000 miles, depending on the model; sooner on dirt roads or in dusty conditions</td></tr><tr><td>Hyundai (2026 Elantra owner's manual)</td><td>Inspect at regular services; replace every 24,000 miles or 36 months</td></tr><tr><td>Honda (2026 HR-V owner's manual)</td><td>Replace when the Maintenance Minder shows sub-item 2; every 15,000 miles in dusty conditions</td></tr><tr><td>AAA</td><td>In clean city or suburban driving a filter may last 20,000 miles or more; dusty rural driving shortens it</td></tr></tbody></table></div><p>Honda's Maintenance Minder sets the timing from how the car is driven, not from a fixed mileage. Ford adds that you may want a new filter sooner if you see dirt or debris in it, or notice a rough idle or sluggish acceleration.</p><p>A new filter will not raise MPG on a modern car, so there is no fuel-saving reason to replace a clean filter early. Inspect it at each oil change instead, and replace it when it fails the light test or reaches the manual's interval.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "How do you check an engine air filter?",
+      "content": "<p>You check a pleated paper air filter by taking it out and holding it up to a bright light. AAA says that if light passes easily through more than half of the filter, it can go back in.</p><ol><li>Park on level ground, switch the engine off and let it cool. Open the hood.</li><li>Find the air box, the plastic housing at the start of the intake duct. Release the clips or screws on its cover, as your owner's manual shows.</li><li>Lift the filter out slowly so loose dirt does not fall into the intake. Hyundai's owner's manual says to keep dust and dirt out of the air intake while the filter is out.</li><li>Hold the filter up to a bright light, such as a 100-watt bulb.</li><li>Refit it if light passes easily through more than half of it. Replace it if it is caked with dirt or blocks most of the light.</li><li>Seat the filter squarely in the housing, refit the cover and fasten every clip. Check that the cover is firmly in place.</li></ol><p>Two exceptions apply. AAA notes that some cars use extended-life filters with dense fabric media that do not pass light even when clean. Replace those at the maker's mileage unless they are visibly caked with dirt. Hyundai's manual also says not to wash a paper filter, because water can damage it.</p>{{product:fram-extra-guard-air-filter}}<p>Never drive with the filter removed. Hyundai's owner's manual warns that it may cause excessive engine wear.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>dirty engine air filter reduce gas mileage modern cars</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "What are the signs of a clogged engine air filter?",
+      "content": "<p>The clearest sign is a filter that is dark, caked with dirt or blocks the light. On the road, a clogged filter shows up as slower acceleration, most of all at full throttle.</p><ul><li><b>Visible dirt or debris</b> in the pleats, which Ford lists as a reason to replace the filter sooner.</li><li><b>Sluggish acceleration.</b> ORNL measured 0.6 to 1.7 seconds more from 20 to 80 mph with a clogged filter.</li><li><b>Rough idle</b>, also on Ford's list.</li><li><b>Lower fuel economy</b>, which Ford lists too.</li></ul><p>Sources differ on that last symptom. Ford lists decreased fuel efficiency as a reason to check the filter sooner. ORNL's controlled tests on three fuel-injected cars found no significant change in MPG. A falling MPG figure is worth investigating, but on a modern car the lab data point to other causes first.</p>"
+    },
+    {
+      "heading": "What should you check if your gas mileage has dropped?",
+      "content": "<p>Check tire pressure, the motor oil grade and the check engine light before the air filter. Each has a measured or flagged effect on fuel economy in fueleconomy.gov's maintenance advice.</p><div class=\"scroll\"><table><thead><tr><th>Item</th><th>Effect on gas mileage (fueleconomy.gov)</th></tr></thead><tbody><tr><td>Tire pressure</td><td>0.6% better on average, up to 3%, with correct pressure; about 0.2% lost for every 1 psi drop in average pressure</td></tr><tr><td>Motor oil grade</td><td>1% to 2% better with the maker's recommended grade</td></tr><tr><td>Check engine light</td><td>Can signal a fault that hurts mileage; have the car inspected</td></tr><tr><td>Clogged air filter, fuel-injected engine</td><td>No fuel economy gain from replacing it; acceleration improves</td></tr></tbody></table></div><p>A code reader shows why the check engine light is on before you pay for a diagnosis.</p>{{product:veepeak-obdcheck-ble-plus}}<p>Measure before and after any fix. An OBD-II gauge shows live and average MPG, and the <a href=\"/mpg-calculator/\">MPG calculator</a> works from a fill-up and the odometer.</p>{{product:scangauge-ii}}<p>For the oil side, see <a href=\"/does-synthetic-oil-improve-gas-mileage/\">whether synthetic oil improves gas mileage</a>. Tire pressure is covered in <a href=\"/how-much-does-tire-pressure-affect-mpg/\">how much tire pressure affects MPG</a>, and the full list of habits is in <a href=\"/how-to-get-better-gas-mileage/\">how to get better gas mileage</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/dirty-engine-air-filter-reduce-gas-mileage-modern-cars-infographic.webp",
+    "width": 1200,
+    "height": 3413,
+    "alt": "Infographic: does a dirty air filter hurt gas mileage. In ORNL tests a clogged filter made three fuel-injected cars 6% to 11% slower from 20 to 80 mph (Charger 0.61 s, Camry 1.26 s, Lucerne 1.68 s) with no significant MPG change. A 1972 carbureted car gained 2% to 6% MPG from a new filter, up to 14% after a severe clog. Replacement intervals from Ford (15,000 to 30,000 miles), Hyundai (24,000 miles), Honda (15,000 miles on dusty roads) and AAA, plus the light test.",
+    "caption": "What a clogged air filter does to MPG and acceleration, and when to replace it."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding dirty engine air filter reduce gas mileage modern cars?",
-      "answer": "The most critical factor is a dirty engine air filter does not reduce gas mileage on modern fuel-injected vehicles because the computer automatically restricts fuel delivery to maintain proper stoichiometry, reducing peak power instead. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Does a new air filter increase horsepower?",
+      "answer": "It restores power lost to a clogged filter. In ORNL tests a clogged filter made three fuel-injected cars 6% to 11% slower from 20 to 80 mph, while their fuel economy did not change significantly. A clean filter brought the acceleration back."
     },
     {
-      "question": "Can ignoring issues with dirty engine air filter reduce gas mileage modern cars cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Can you clean and reuse a paper engine air filter?",
+      "answer": "You can refit it if it still passes light. AAA says a filter that lets light through more than half of its area can return to service. Do not wash a paper filter: Hyundai's owner's manual says water can damage it."
     },
     {
-      "question": "How often should dirty engine air filter reduce gas mileage modern cars be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Does a dirty air filter affect diesel fuel economy?",
+      "answer": "Very little on modern diesels. fueleconomy.gov says replacing a clogged filter on diesel engines does not improve fuel economy, and an ORNL study of three late-model turbodiesel vehicles found low sensitivity of fuel economy to filter condition."
     },
     {
-      "question": "Does addressing dirty engine air filter reduce gas mileage modern cars directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Can I drive with the engine air filter removed?",
+      "answer": "No. Hyundai's owner's manual warns that driving without the air filter may cause excessive engine wear. Keep the filter in place, and keep dirt out of the intake while the air box is open."
+    },
+    {
+      "question": "How long does an engine air filter last?",
+      "answer": "In clean city or suburban driving, AAA says a filter may last 20,000 miles or more. Ford recommends replacement every 15,000 to 30,000 miles depending on the model, and Honda says every 15,000 miles in dusty conditions."
+    }
+  ],
+  "sources": [
+    {
+      "name": "fueleconomy.gov: Keeping your vehicle in shape (air filters, tires, motor oil)",
+      "url": "https://www.fueleconomy.gov/feg/maintain.jsp"
+    },
+    {
+      "name": "ORNL/TM-2009/021: Effect of Intake Air Filter Condition on Vehicle Fuel Economy (Norman, Huff, West)",
+      "url": "https://www.fueleconomy.gov/feg/pdfs/Air_Filter_Effects_02_26_2009.pdf"
+    },
+    {
+      "name": "SAE 2013-01-0311: Effect of Air Filter Condition on Diesel Vehicle Fuel Economy (ORNL)",
+      "url": "https://saemobilus.sae.org/content/2013-01-0311"
+    },
+    {
+      "name": "AAA: Changing your car's engine air filter",
+      "url": "https://www.aaa.com/autorepair/articles/changing-your-cars-engine-air-filter"
+    },
+    {
+      "name": "Ford: How often should I change the engine air filter?",
+      "url": "https://www.ford.com/support/how-tos/owner-resources/vehicle-maintenance/how-often-should-i-change-the-engine-air-filter"
+    },
+    {
+      "name": "Honda 2026 HR-V owner's manual: Maintenance Minder",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02626IOM/enu/details/131237047-192706.html"
+    },
+    {
+      "name": "Hyundai 2026 Elantra owner's manual: Normal maintenance schedule",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/cn7/2026/en_us/id65c760da87c.html"
+    },
+    {
+      "name": "Hyundai owner's manual: Air cleaner filter replacement",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/MX5aHEV/2024/en_US/idd517a7f826f.html"
     }
   ]
 }

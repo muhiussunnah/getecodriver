@@ -1,0 +1,127 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-to-clean-mass-air-flow-sensor-to-improve-mpg-infographic.webp",
+  "slug": "how-to-clean-mass-air-flow-sensor-to-improve-mpg",
+  "kicker": "MAF sensor",
+  "title": "How to clean a mass air flow sensor",
+  "subtitle": "The safe steps, the codes that point to the sensor and what cleaning can and cannot do for MPG.",
+  "hero": {
+    "value": "10‑15",
+    "label": "short bursts of MAF-specific cleaner, with nothing touching the sensing element",
+    "note": "CRC: clean it at every air filter change, or at least once a year"
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Clean it in six steps",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Engine off, keys out",
+          "text": "Let it cool. Glasses and gloves on.",
+          "icon": "shield"
+        },
+        {
+          "title": "Unplug the connector",
+          "text": "Press the tab; do not pull the wires.",
+          "icon": "spark"
+        },
+        {
+          "title": "Remove the sensor",
+          "text": "Hold it by the plastic body only.",
+          "icon": "tool"
+        },
+        {
+          "title": "Spray 10-15 short bursts",
+          "text": "From 4-6 inches, over a shop towel.",
+          "icon": "drop"
+        },
+        {
+          "title": "Let it air-dry fully",
+          "text": "Wet parts can short out.",
+          "icon": "clock"
+        },
+        {
+          "title": "Refit and check the light",
+          "text": "Snug screws; clear codes if needed.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Do and do not",
+      "icon": "alert",
+      "left": {
+        "title": "Do",
+        "icon": "check",
+        "tone": "green",
+        "value": "Spray it",
+        "caption": "with MAF-specific cleaner only",
+        "points": [
+          "Work outdoors or with ventilation",
+          "Rotate it to reach every side"
+        ]
+      },
+      "right": {
+        "title": "Do not",
+        "icon": "alert",
+        "tone": "red",
+        "value": "Touch it",
+        "caption": "the sensing wires and plate are delicate",
+        "points": [
+          "No swabs, cloths or compressed air",
+          "No carb or brake cleaner"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Codes that point to the MAF",
+      "icon": "info",
+      "columns": [
+        "Code",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "P0100",
+          "MAF circuit"
+        ],
+        [
+          "P0101",
+          "Range/performance"
+        ],
+        [
+          "P0102",
+          "Circuit low"
+        ],
+        [
+          "P0103",
+          "Circuit high"
+        ],
+        [
+          "P0104",
+          "Circuit intermittent"
+        ],
+        [
+          "P0171 / P0174",
+          "System too lean (Delphi: often a faulty or dirty MAF)"
+        ]
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Will it raise MPG?",
+      "text": "Only if dirt was skewing the airflow reading. No independent test puts a number on the gain, so log MPG over a few tanks before and after.",
+      "icon": "info",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "CRC Industries: How to clean a mass air flow sensor",
+    "CRC Industries: MAF sensor cleaner product data",
+    "Delphi: Making sense of your sensors, MAF sensor",
+    "Kelley Blue Book: OBD-II code P0101"
+  ]
+}

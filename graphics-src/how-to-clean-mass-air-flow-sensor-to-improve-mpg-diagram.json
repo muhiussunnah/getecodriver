@@ -1,0 +1,83 @@
+{
+  "file": "../assets/images/clean-maf-sensor-steps-and-codes.webp",
+  "slug": "how-to-clean-mass-air-flow-sensor-to-improve-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "MAF sensor",
+  "title": "Clean the MAF sensor without touching it",
+  "subtitle": "CRC's cleaning steps, and the trouble codes that point to the mass air flow sensor.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Cleaning steps (engine off and cool)",
+          "type": "steps",
+          "items": [
+            {
+              "title": "Unplug and remove",
+              "text": "Press the tab; lift the sensor by its plastic body."
+            },
+            {
+              "title": "Spray 10-15 short bursts",
+              "text": "MAF cleaner only, from 4-6 inches."
+            },
+            {
+              "title": "Air-dry completely",
+              "text": "No compressed air, no hair dryer."
+            },
+            {
+              "title": "Refit and check",
+              "text": "Snug screws; plug in until it clicks."
+            }
+          ]
+        },
+        {
+          "title": "Codes that point to the MAF",
+          "type": "table",
+          "columns": [
+            "Code",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "P0100",
+              "MAF circuit"
+            ],
+            [
+              "P0101",
+              "Range/performance"
+            ],
+            [
+              "P0102",
+              "Circuit low"
+            ],
+            [
+              "P0103",
+              "Circuit high"
+            ],
+            [
+              "P0104",
+              "Circuit intermittent"
+            ],
+            [
+              "P0171/P0174",
+              "System too lean"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Never:",
+      "tone": "bad",
+      "text": "Touch the sensing wires or plate, or use swabs, compressed air, carburetor cleaner or brake cleaner."
+    }
+  ],
+  "source": "CRC Industries MAF cleaning guide; Kelley Blue Book OBD-II codes; Delphi (P0171/P0174)"
+}

@@ -1,0 +1,137 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/dirty-engine-air-filter-reduce-gas-mileage-modern-cars-infographic.webp",
+  "slug": "dirty-engine-air-filter-reduce-gas-mileage-modern-cars",
+  "kicker": "Engine air filter",
+  "title": "Does a dirty air filter hurt gas mileage?",
+  "subtitle": "Not on modern fuel-injected cars. It slows acceleration instead. Here is what the lab tests show and when to replace it.",
+  "hero": {
+    "value": "6‑11%",
+    "label": "slower from 20 to 80 mph with a clogged filter, with no significant change in MPG",
+    "note": "Oak Ridge National Laboratory tests of three fuel-injected cars (ORNL/TM-2009/021)"
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Modern car or old carbureted car?",
+      "icon": "car",
+      "left": {
+        "title": "Fuel-injected engine",
+        "icon": "check",
+        "tone": "green",
+        "value": "None",
+        "caption": "significant MPG gain from a new filter",
+        "points": [
+          "Computers since the early 1980s hold the air-fuel ratio",
+          "A new filter restores acceleration"
+        ]
+      },
+      "right": {
+        "title": "Older carbureted engine",
+        "icon": "alert",
+        "tone": "amber",
+        "value": "2-6%",
+        "caption": "MPG gain, typical clog",
+        "points": [
+          "Up to 14% with a severe clog",
+          "The engine runs rich as the filter clogs"
+        ]
+      }
+    },
+    {
+      "type": "bars",
+      "title": "Extra 20-80 mph time with a clogged filter",
+      "icon": "clock",
+      "unit": "%",
+      "max": 12,
+      "items": [
+        {
+          "label": "Dodge Charger V8 (+0.61 s)",
+          "value": 6,
+          "text": "6%",
+          "tone": "blue"
+        },
+        {
+          "label": "Toyota Camry I4 (+1.26 s)",
+          "value": 7,
+          "text": "7%",
+          "tone": "amber"
+        },
+        {
+          "label": "Buick Lucerne V6 (+1.68 s)",
+          "value": 11,
+          "text": "11%",
+          "tone": "red"
+        }
+      ],
+      "note": "2006 Charger, 2003 Camry, 2007 Lucerne. Wide-open-throttle runs, averaged over five accelerations (ORNL, 2009)."
+    },
+    {
+      "type": "table",
+      "title": "How often to replace it",
+      "icon": "info",
+      "columns": [
+        "Source",
+        "Interval"
+      ],
+      "rows": [
+        [
+          "Ford",
+          "15,000-30,000 miles, by model"
+        ],
+        [
+          "Hyundai Elantra manual",
+          "24,000 miles or 36 months"
+        ],
+        [
+          "Honda manual, dusty roads",
+          "Every 15,000 miles"
+        ],
+        [
+          "AAA, clean city driving",
+          "20,000 miles or more"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Check it in five minutes",
+      "icon": "eye",
+      "items": [
+        {
+          "title": "Engine off and cool",
+          "text": "Open the air box clips.",
+          "icon": "tool"
+        },
+        {
+          "title": "Lift the filter out",
+          "text": "Keep dirt out of the intake.",
+          "icon": "alert"
+        },
+        {
+          "title": "Hold it to a bright light",
+          "text": "Light through more than half: refit it (AAA).",
+          "icon": "sun"
+        },
+        {
+          "title": "Seat the cover",
+          "text": "Clip it down firmly.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Do not wash a paper filter",
+      "text": "Hyundai warns that water can damage the element. Never drive with the filter removed.",
+      "icon": "drop",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "ORNL/TM-2009/021: Effect of Intake Air Filter Condition on Vehicle Fuel Economy",
+    "fueleconomy.gov: Keeping Your Vehicle in Shape",
+    "AAA: Changing your car's engine air filter",
+    "Ford, Honda and Hyundai owner information"
+  ]
+}

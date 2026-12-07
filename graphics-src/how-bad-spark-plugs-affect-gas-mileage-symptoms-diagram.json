@@ -1,0 +1,42 @@
+{
+  "file": "../assets/images/spark-plug-life-by-type.webp",
+  "slug": "how-bad-spark-plugs-affect-gas-mileage-symptoms",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Spark plugs",
+  "title": "Long-life iridium plugs last 80,000 to 100,000+ miles",
+  "subtitle": "Service life the plug makers publish, and two owner's manual intervals. Your manual comes first.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Plug life by type, thousand miles",
+          "type": "ranges",
+          "unit": "k",
+          "min": 0,
+          "max": 120,
+          "items": [
+            {"label": "NGK Iridium IX", "lo": 40, "hi": 50, "text": "40,000-50,000 mi", "tone": "warn"},
+            {"label": "Denso Double Platinum", "lo": 60, "hi": 60, "text": "60,000+ mi", "tone": "teal"},
+            {"label": "NGK Laser (OE) iridium", "lo": 80, "hi": 100, "text": "80,000-100,000 mi", "tone": "ok"},
+            {"label": "Denso Iridium Long Life", "lo": 100, "hi": 100, "text": "100,000+ mi", "tone": "ok"}
+          ]
+        },
+        {
+          "title": "Owner's manual examples",
+          "type": "table",
+          "columns": ["Engine", "Replace plugs"],
+          "rows": [
+            ["Hyundai Elantra 2.0", "Every 96,000 mi"],
+            ["Hyundai 1.6 turbo", "Every 48,000 mi"],
+            ["Honda HR-V", "Maintenance Minder code 4"]
+          ]
+        }
+      ],
+      "widths": [3, 2]
+    },
+    {"type": "callout", "label": "Worn plugs:", "tone": "warn", "text": "As the gap grows, the spark needs more voltage and fuel can be left unburned (NGK). Misfires set codes P0300 to P0308."}
+  ],
+  "source": "NGK Spark Plugs; DENSO Auto Parts; Hyundai 2026 Elantra and Honda 2026 HR-V owner's manuals"
+}

@@ -1,0 +1,126 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/fuel-injector-cleaner-do-they-really-improve-gas-mileage-infographic.webp",
+  "slug": "fuel-injector-cleaner-do-they-really-improve-gas-mileage",
+  "kicker": "Fuel injector cleaner",
+  "title": "Does fuel injector cleaner improve MPG?",
+  "subtitle": "Only by winning back fuel economy that deposits already took. What AAA and fueleconomy.gov found.",
+  "hero": {
+    "value": "2‑4%",
+    "label": "fuel economy that carbon deposits can cost, which is the most a cleaner can restore",
+    "note": "AAA Fuel Quality Research (2016), from secondary research"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Intake valve deposits, mg per valve",
+      "icon": "layers",
+      "unit": " mg",
+      "max": 700,
+      "items": [
+        {
+          "label": "Non-TOP TIER gasoline",
+          "value": 660.6,
+          "text": "660.6",
+          "tone": "red"
+        },
+        {
+          "label": "TOP TIER gasoline",
+          "value": 34.1,
+          "text": "34.1",
+          "tone": "green"
+        }
+      ],
+      "note": "AAA test on a Ford 2.3L engine, 100 hours (about 4,000 miles). 19 times fewer deposits with TOP TIER."
+    },
+    {
+      "type": "compare",
+      "title": "Will a cleaner help your car?",
+      "icon": "car",
+      "left": {
+        "title": "It can help",
+        "icon": "check",
+        "tone": "green",
+        "value": "Dirty",
+        "caption": "engine with deposits already built up",
+        "points": [
+          "Mostly non-TOP TIER fuel",
+          "Rough idle or hesitation (AAA)"
+        ]
+      },
+      "right": {
+        "title": "It will not help",
+        "icon": "alert",
+        "tone": "red",
+        "value": "Clean",
+        "caption": "engine with nothing left to remove",
+        "points": [
+          "Additives do not raise MPG",
+          "A failed injector needs replacing"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Detergent types (AAA review)",
+      "icon": "drop",
+      "columns": [
+        "Detergent",
+        "Works best on"
+      ],
+      "rows": [
+        [
+          "Polyether amine (PEA)",
+          "Combustion chamber deposits"
+        ],
+        [
+          "PIB-amine, PIB-Mannich",
+          "Intake valve deposits"
+        ],
+        [
+          "PIB-succinimide",
+          "Port injector deposits (moderate)"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Using a bottle of PEA cleaner",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Wait for a nearly empty tank",
+          "text": "Gasoline engines only.",
+          "icon": "info"
+        },
+        {
+          "title": "Pour in the whole bottle",
+          "text": "Then fill up (Regane: up to 21 gallons).",
+          "icon": "drop"
+        },
+        {
+          "title": "Drive the tank down",
+          "text": "Refill when it is nearly empty.",
+          "icon": "car"
+        },
+        {
+          "title": "Repeat on the label interval",
+          "text": "Gumout says every 3,000 miles.",
+          "icon": "clock"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "The cheaper habit",
+      "text": "TOP TIER gasoline cost an average of 3 cents a gallon more than non-TOP TIER brands over 12 months (AAA).",
+      "icon": "dollar",
+      "tone": "green"
+    }
+  ],
+  "sources": [
+    "AAA Fuel Quality Research (2016)",
+    "fueleconomy.gov: Myths and Misconceptions",
+    "Gumout: Regane Complete Fuel System Cleaner and ingredients"
+  ]
+}

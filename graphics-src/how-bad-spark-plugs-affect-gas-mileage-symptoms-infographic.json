@@ -1,0 +1,138 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-bad-spark-plugs-affect-gas-mileage-symptoms-infographic.webp",
+  "slug": "how-bad-spark-plugs-affect-gas-mileage-symptoms",
+  "kicker": "Spark plugs",
+  "title": "How bad spark plugs waste fuel",
+  "subtitle": "What worn plugs do, the codes they set, how long each type lasts and how to fit new ones right.",
+  "hero": {
+    "value": "100k+",
+    "label": "miles from long-life iridium plugs (Denso), but worn plugs of any type waste fuel",
+    "note": "NGK: worn plugs leave fuel unburned. Your owner's manual interval comes first."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "How long plugs last, thousand miles",
+      "icon": "clock",
+      "unit": "k",
+      "max": 100,
+      "items": [
+        {
+          "label": "NGK Iridium IX",
+          "value": 50,
+          "text": "40-50k",
+          "tone": "amber"
+        },
+        {
+          "label": "Denso Double Platinum",
+          "value": 60,
+          "text": "60k+",
+          "tone": "blue"
+        },
+        {
+          "label": "NGK Laser (OE) iridium",
+          "value": 100,
+          "text": "80-100k",
+          "tone": "green"
+        },
+        {
+          "label": "Denso Iridium Long Life",
+          "value": 100,
+          "text": "100k+",
+          "tone": "green"
+        }
+      ],
+      "note": "Maker figures. Your owner's manual interval comes first."
+    },
+    {
+      "type": "stats",
+      "title": "Worn plugs, step by step",
+      "icon": "spark",
+      "items": [
+        {
+          "value": "Wider gap",
+          "label": "as the electrodes wear",
+          "icon": "tool",
+          "tone": "blue"
+        },
+        {
+          "value": "More volts",
+          "label": "needed to jump the gap",
+          "icon": "spark",
+          "tone": "amber"
+        },
+        {
+          "value": "Misfire",
+          "label": "fuel left unburned",
+          "icon": "alert",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Read the misfire code",
+      "icon": "info",
+      "columns": [
+        "Code",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "P0300",
+          "Random or multiple-cylinder misfire"
+        ],
+        [
+          "P0301-P0308",
+          "Misfire in cylinder 1 to 8"
+        ],
+        [
+          "Last digit",
+          "The cylinder number"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Fit new plugs the right way",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Engine off and cool",
+          "text": "Hybrids fully off, not in Ready mode.",
+          "icon": "shield"
+        },
+        {
+          "title": "Check the gap",
+          "text": "Wire or feeler gauge, even on pre-gapped plugs.",
+          "icon": "eye"
+        },
+        {
+          "title": "No anti-seize on NGK plugs",
+          "text": "It can change torque values by up to 20%.",
+          "icon": "alert"
+        },
+        {
+          "title": "Torque to spec",
+          "text": "Use the plug or engine maker's figure.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Do not keep driving on a misfire",
+      "text": "Unburned fuel can overheat and melt the catalytic converter. Read the code and fix the cause.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "NGK: How often should I replace my spark plugs?",
+    "NGK: 5 things you should know about spark plugs",
+    "DENSO: Double Platinum and Iridium Long Life spark plugs",
+    "Champion: Choosing the right spark plug gap tool",
+    "Samarins.com: P0300 and P0301 misfire codes"
+  ]
+}
