@@ -1,0 +1,147 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/aerodynamic-hubcaps-vs-alloy-wheels-ev-range-test-infographic.webp",
+  "slug": "aerodynamic-hubcaps-vs-alloy-wheels-ev-range-test",
+  "kicker": "EV range",
+  "title": "How much EV range do your wheels cost?",
+  "subtitle": "EPA ratings for the same EV on its smaller and larger factory wheels, plus what the data cannot tell you.",
+  "hero": {
+    "value": "51 mi",
+    "label": "less EPA range for the 2025 Ioniq 6 RWD on 20‑inch wheels",
+    "note": "342 miles on 18-inch wheels vs 291 on 20-inch, 15% less (fueleconomy.gov)"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "EPA range lost on the larger wheel",
+      "icon": "percent",
+      "unit": "%",
+      "max": 15,
+      "items": [
+        {
+          "label": "Ioniq 6 RWD, 18 to 20 in",
+          "value": 15,
+          "text": "15%",
+          "tone": "red"
+        },
+        {
+          "label": "Lucid Air Pure, 19 to 20 in",
+          "value": 11,
+          "text": "11%",
+          "tone": "amber"
+        },
+        {
+          "label": "Kia EV6 LR AWD, 19 to 20 in",
+          "value": 8,
+          "text": "8%",
+          "tone": "amber"
+        },
+        {
+          "label": "Ioniq 5 AWD, 19 to 20 in",
+          "value": 7,
+          "text": "7%",
+          "tone": "amber"
+        }
+      ],
+      "note": "2025 models, fueleconomy.gov. Percentages are our arithmetic."
+    },
+    {
+      "type": "table",
+      "title": "Energy use, kWh per 100 miles",
+      "icon": "spark",
+      "columns": [
+        "2025 model",
+        "Smaller wheel",
+        "Larger wheel"
+      ],
+      "rows": [
+        [
+          "Ioniq 6 RWD",
+          "26 (18 in)",
+          "30 (20 in)"
+        ],
+        [
+          "Ioniq 6 AWD",
+          "28 (18 in)",
+          "33 (20 in)"
+        ],
+        [
+          "Lucid Air Pure RWD",
+          "23 (19 in)",
+          "26 (20 in)"
+        ],
+        [
+          "Kia EV6 Long Range AWD",
+          "32 (19 in)",
+          "35 (20 in)"
+        ]
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "What the EPA gap does and does not show",
+      "icon": "info",
+      "left": {
+        "title": "It shows",
+        "icon": "check",
+        "tone": "green",
+        "value": "6-15%",
+        "caption": "range lost on bigger wheels",
+        "points": [
+          "Same model, same battery",
+          "Rated in the same EPA test"
+        ]
+      },
+      "right": {
+        "title": "It does not show",
+        "icon": "alert",
+        "tone": "amber",
+        "value": "Covers",
+        "caption": "on their own: no controlled public test",
+        "points": [
+          "Tire size can change too",
+          "Wheel weight can differ"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Protect range whatever wheels you run",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Check pressure monthly",
+          "text": "Cold, against the door-jamb placard.",
+          "icon": "tool"
+        },
+        {
+          "title": "Pick low rolling resistance tires",
+          "text": "A 5% to 7% cut adds about 1% efficiency.",
+          "icon": "spark"
+        },
+        {
+          "title": "Keep factory aero covers on",
+          "text": "They are part of the wheel package.",
+          "icon": "car"
+        },
+        {
+          "title": "Use factory sizes only",
+          "text": "Compare EPA range per wheel option first.",
+          "icon": "eye"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Trucks use wheel covers too",
+      "text": "EPA SmartWay verifies a FlowBelow combination of under fairing, mud flaps and wheel covers as a 1% fuel saver.",
+      "icon": "info",
+      "tone": "blue"
+    }
+  ],
+  "sources": [
+    "fueleconomy.gov: 2025 EPA ratings (Ioniq 6, Ioniq 5, EV6, Lucid Air)",
+    "fueleconomy.gov: Where the energy goes, electric cars",
+    "US EPA: SmartWay verified aerodynamic devices"
+  ]
+}

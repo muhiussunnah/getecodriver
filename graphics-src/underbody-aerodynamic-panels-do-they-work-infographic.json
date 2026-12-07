@@ -1,0 +1,139 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/underbody-aerodynamic-panels-do-they-work-infographic.webp",
+  "slug": "underbody-aerodynamic-panels-do-they-work",
+  "kicker": "Aerodynamics",
+  "title": "Do underbody aero panels work?",
+  "subtitle": "What EPA's verified truck data and carmakers' low-drag designs show, and where the proof runs out.",
+  "hero": {
+    "value": "5‑8.9%",
+    "label": "fuel savings band for three EPA-verified under-trailer fairings",
+    "note": "SmartWay 5% band; a fourth device sits in the 4% band"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA SmartWay savings bands",
+      "icon": "law",
+      "columns": [
+        "Band",
+        "Fuel savings",
+        "Under-trailer examples"
+      ],
+      "rows": [
+        [
+          "9% Elite",
+          "9% or more",
+          "Skirt-based combinations only"
+        ],
+        [
+          "5%",
+          "5% to 8.9%",
+          "SmartTruck UT-1, UT-6, Airflow Deflector"
+        ],
+        [
+          "4%",
+          "4% to 4.9%",
+          "Ekostinger Under Trailer Arrow"
+        ],
+        [
+          "1%",
+          "1% to 3.9%",
+          "FlowBelow combination with wheel covers"
+        ]
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "What the verified list holds",
+      "icon": "layers",
+      "items": [
+        {
+          "value": "48",
+          "label": "skirts verified on their own in the 5% band",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "11",
+          "label": "Elite combinations at 9% or more, all with a skirt",
+          "icon": "spark",
+          "tone": "blue"
+        },
+        {
+          "value": "Up to 9%",
+          "label": "fuel savings EPA says fleets can reach",
+          "icon": "percent",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Factory covers vs aftermarket add-ons",
+      "icon": "car",
+      "left": {
+        "title": "Factory covers",
+        "icon": "check",
+        "tone": "green",
+        "value": "Cd 0.21",
+        "caption": "Hyundai Ioniq 6 with a full underbody cover",
+        "points": [
+          "Part of the factory design",
+          "Refit a missing panel"
+        ]
+      },
+      "right": {
+        "title": "Aftermarket car pans",
+        "icon": "alert",
+        "tone": "amber",
+        "value": "Unproven",
+        "caption": "no EPA verification or public test",
+        "points": [
+          "Measure MPG before and after",
+          "Keep clearance and service access"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Check a scraped or hanging panel",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Look after any hard scrape",
+          "text": "Front and middle of the car first.",
+          "icon": "eye"
+        },
+        {
+          "title": "Lift at the manual's points",
+          "text": "On an EV, the battery sits under the floor.",
+          "icon": "alert"
+        },
+        {
+          "title": "Support it on jack stands",
+          "text": "Never work under a car on a jack alone.",
+          "icon": "shield"
+        },
+        {
+          "title": "Refit with the right part",
+          "text": "Order by part number; replace broken fasteners.",
+          "icon": "tool"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Bigger, cheaper drag win",
+      "text": "A roof cargo box costs 6% to 17% of highway MPG (fueleconomy.gov). Removing it is a proven saving; car belly pans are not.",
+      "icon": "info",
+      "tone": "blue"
+    }
+  ],
+  "sources": [
+    "US EPA: SmartWay verified list of aerodynamic devices",
+    "US EPA: Learn about SmartWay verified aerodynamic devices",
+    "The Driven: Hyundai Ioniq 6 aero features",
+    "fueleconomy.gov: Driving More Efficiently"
+  ]
+}

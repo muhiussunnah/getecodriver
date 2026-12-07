@@ -1,0 +1,29 @@
+{
+  "file": "../assets/images/aerodynamic-hubcaps-vs-alloy-wheels-ev-range-test-epa-range-by-wheel.webp",
+  "slug": "aerodynamic-hubcaps-vs-alloy-wheels-ev-range-test",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "EV range by wheel size",
+  "title": "The bigger wheel option cuts EPA range 7% to 15%",
+  "subtitle": "EPA-rated range of four 2025 EVs on their smaller and larger factory wheels, in miles.",
+  "blocks": [
+    {
+      "title": "EPA range, miles",
+      "type": "bars",
+      "unit": " mi",
+      "max": 450,
+      "items": [
+        {"label": "Ioniq 6 RWD, 18 in", "value": 342, "text": "342 mi", "tone": "ok"},
+        {"label": "Ioniq 6 RWD, 20 in", "value": 291, "text": "291 mi (-15%)", "tone": "bad"},
+        {"label": "Lucid Air Pure, 19 in", "value": 420, "text": "420 mi", "tone": "ok"},
+        {"label": "Lucid Air Pure, 20 in", "value": 372, "text": "372 mi (-11%)", "tone": "warn"},
+        {"label": "Kia EV6 LR AWD, 19 in", "value": 295, "text": "295 mi", "tone": "ok"},
+        {"label": "Kia EV6 LR AWD, 20 in", "value": 270, "text": "270 mi (-8%)", "tone": "warn"},
+        {"label": "Ioniq 5 AWD, 19 in", "value": 290, "text": "290 mi", "tone": "ok"},
+        {"label": "Ioniq 5 AWD, 20 in", "value": 269, "text": "269 mi (-7%)", "tone": "warn"}
+      ]
+    }
+  ],
+  "source": "fueleconomy.gov EPA ratings, 2025 models. Percent lost is Get Eco Driver arithmetic. Wheel options can also differ in tires."
+}

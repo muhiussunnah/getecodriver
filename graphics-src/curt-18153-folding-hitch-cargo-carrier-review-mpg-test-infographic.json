@@ -1,0 +1,154 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/curt-18153-folding-hitch-cargo-carrier-review-mpg-test-infographic.webp",
+  "slug": "curt-18153-folding-hitch-cargo-carrier-review-mpg-test",
+  "kicker": "Hitch cargo carrier",
+  "title": "CURT 18153: specs, fit and MPG impact",
+  "subtitle": "What CURT's specs and published fuel-economy data say about this folding steel basket.",
+  "hero": {
+    "value": "1‑5%",
+    "label": "highway MPG lost with a rear carrier such as the CURT 18153",
+    "note": "A roof cargo box costs 6% to 17% (fueleconomy.gov)"
+  },
+  "sections": [
+    {
+      "type": "stats",
+      "title": "Maker specs",
+      "icon": "info",
+      "note": "CURT product page and installation manual. Shipping weight; no empty weight is published.",
+      "items": [
+        {
+          "value": "500 lb",
+          "label": "rated load, in a 2-inch receiver tube",
+          "icon": "layers",
+          "tone": "green"
+        },
+        {
+          "value": "60 x 24 in",
+          "label": "basket with 6-inch sides and a mesh floor",
+          "icon": "car",
+          "tone": "blue"
+        },
+        {
+          "value": "70 lb",
+          "label": "shipping weight that also loads the hitch",
+          "icon": "alert",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Tongue-weight limits that can cap the load",
+      "icon": "law",
+      "columns": [
+        "Hitch or vehicle",
+        "Receiver",
+        "Tongue weight up to"
+      ],
+      "rows": [
+        [
+          "CURT Class 1",
+          "1-1/4 in",
+          "200 lb"
+        ],
+        [
+          "CURT Class 2",
+          "1-1/4 in",
+          "350 lb"
+        ],
+        [
+          "CURT Class 3",
+          "2 in",
+          "800 lb"
+        ],
+        [
+          "CURT Class 4",
+          "2 in",
+          "1,000 lb"
+        ],
+        [
+          "2011 Toyota RAV4 2.5-liter",
+          "Vehicle limit",
+          "150 lb"
+        ]
+      ],
+      "note": "The lowest rating in the chain sets the limit (CURT)."
+    },
+    {
+      "type": "bars",
+      "title": "MPG lost at 65 mph in ORNL tests",
+      "icon": "percent",
+      "unit": "%",
+      "max": 25,
+      "items": [
+        {
+          "label": "Corolla, roof box",
+          "value": 25,
+          "text": "25%",
+          "tone": "red"
+        },
+        {
+          "label": "Explorer, roof box",
+          "value": 10,
+          "text": "10%",
+          "tone": "amber"
+        },
+        {
+          "label": "Corolla, hitch tray",
+          "value": 1,
+          "text": "1%",
+          "tone": "green"
+        },
+        {
+          "label": "Explorer, hitch tray",
+          "value": 1,
+          "text": "1%",
+          "tone": "green"
+        }
+      ],
+      "note": "2009 models with a similar load. Source: US DOE Fact #981 (ORNL, SAE 2014-01-1614)."
+    },
+    {
+      "type": "compare",
+      "title": "Buy it or skip it?",
+      "icon": "check",
+      "left": {
+        "title": "Good fit",
+        "icon": "check",
+        "tone": "green",
+        "value": "2-inch",
+        "caption": "receiver rated for the load",
+        "points": [
+          "Bulky gear on highway trips",
+          "Folds up when empty"
+        ]
+      },
+      "right": {
+        "title": "Skip it",
+        "icon": "alert",
+        "tone": "red",
+        "value": "1-1/4-inch",
+        "caption": "receiver or a low tongue limit",
+        "points": [
+          "Rear spare tire blocks folding",
+          "Need a locked, dry box"
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "title": "CURT's loading rules",
+      "text": "Spread the load evenly. Never block brake lights or turn signals, never carry flammable items and never stand on the carrier.",
+      "icon": "alert",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "CURT: 18153 product page and installation manual",
+    "CURT: Types of trailer hitches",
+    "fueleconomy.gov: Driving More Efficiently",
+    "US DOE Fact #981 (ORNL data)",
+    "Toyota 2011 RAV4 owner's manual"
+  ]
+}

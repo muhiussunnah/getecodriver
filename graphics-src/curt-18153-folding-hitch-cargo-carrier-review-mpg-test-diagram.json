@@ -1,0 +1,91 @@
+{
+  "file": "../assets/images/curt-18153-folding-hitch-cargo-carrier-review-mpg-test-specs-limits.webp",
+  "slug": "curt-18153-folding-hitch-cargo-carrier-review-mpg-test",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "CURT 18153",
+  "title": "Rated for 500 lb, but your hitch or car may allow less",
+  "subtitle": "CURT's specs for the 18153, and tongue-weight limits from CURT hitch classes and a 2011 Toyota RAV4.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Maker specs (CURT)",
+          "type": "stats",
+          "items": [
+            {
+              "value": "500 lb",
+              "label": "capacity",
+              "tone": "ok"
+            },
+            {
+              "value": "60 x 24 in",
+              "label": "platform size",
+              "tone": "teal"
+            },
+            {
+              "value": "2 in",
+              "label": "folding shank",
+              "tone": "teal"
+            },
+            {
+              "value": "70 lb",
+              "label": "ship weight",
+              "tone": "gray"
+            }
+          ]
+        },
+        {
+          "title": "Tongue-weight limits, lb",
+          "type": "bars",
+          "unit": " lb",
+          "max": 800,
+          "items": [
+            {
+              "label": "Class 3 hitch",
+              "value": 800,
+              "text": "800 lb",
+              "tone": "teal"
+            },
+            {
+              "label": "CURT 18153 rating",
+              "value": 500,
+              "text": "500 lb",
+              "tone": "ok"
+            },
+            {
+              "label": "Class 2 hitch",
+              "value": 350,
+              "text": "350 lb",
+              "tone": "warn"
+            },
+            {
+              "label": "RAV4 V6, tow pkg",
+              "value": 350,
+              "text": "350 lb",
+              "tone": "warn"
+            },
+            {
+              "label": "Class 1 hitch",
+              "value": 200,
+              "text": "200 lb",
+              "tone": "bad"
+            },
+            {
+              "label": "RAV4 2.5-liter",
+              "value": 150,
+              "text": "150 lb",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1.25,
+        1
+      ]
+    }
+  ],
+  "source": "CURT 18153 product page and manual; CURT hitch classes; Toyota 2011 RAV4 owner's manual. The lowest rating sets the limit."
+}

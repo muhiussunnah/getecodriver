@@ -1,0 +1,79 @@
+{
+  "file": "../assets/images/underbody-aerodynamic-panels-do-they-work-smartway-bands.webp",
+  "slug": "underbody-aerodynamic-panels-do-they-work",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Underbody aero panels",
+  "title": "EPA verifies under-trailer fairings at 4% to 8.9%",
+  "subtitle": "SmartWay fuel savings bands for verified trailer devices, and the drag of two low-drag EVs.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "SmartWay fuel savings band, %",
+          "type": "ranges",
+          "unit": "%",
+          "min": 0,
+          "max": 10,
+          "items": [
+            {
+              "label": "Best skirt + tail combos",
+              "lo": 9,
+              "hi": 10,
+              "text": "9%+",
+              "tone": "ok"
+            },
+            {
+              "label": "Under fairings (UT-1, UT-6)",
+              "lo": 5,
+              "hi": 8.9,
+              "text": "5-8.9%",
+              "tone": "ok"
+            },
+            {
+              "label": "Ekostinger under trailer",
+              "lo": 4,
+              "hi": 4.9,
+              "text": "4-4.9%",
+              "tone": "teal"
+            },
+            {
+              "label": "FlowBelow combination",
+              "lo": 1,
+              "hi": 3.9,
+              "text": "1-3.9%",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "title": "Two low-drag EVs, and car add-ons",
+          "type": "stats",
+          "items": [
+            {
+              "value": "0.21",
+              "label": "Ioniq 6 drag",
+              "tone": "ok"
+            },
+            {
+              "value": "0.219",
+              "label": "Model 3 drag",
+              "tone": "teal"
+            },
+            {
+              "value": "None",
+              "label": "car belly pans on EPA's list",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1.4,
+        1
+      ]
+    }
+  ],
+  "source": "US EPA SmartWay verified list and band definitions; The Driven (Ioniq 6); InsideEVs (Model 3)."
+}

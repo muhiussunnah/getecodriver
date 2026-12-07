@@ -1,65 +1,136 @@
 {
   "slug": "curt-18153-folding-hitch-cargo-carrier-review-mpg-test",
-  "title": "Curt 18153 Folding Hitch Cargo Carrier Review MPG Test: Technical Guide & Diagnostic Benchmarks",
+  "title": "CURT 18153 Folding Hitch Cargo Carrier: Specs, Fit and MPG Impact",
   "categorySlug": "eco-maintenance-and-gear",
   "categoryName": "Eco-Maintenance & Gear",
-  "description": "Comprehensive guide to curt 18153 folding hitch cargo carrier review mpg test. Learn diagnostic protocols, exact engineering specifications, and real-world ef",
+  "type": "info",
+  "description": "CURT 18153 specs: 60 x 24 in steel basket, 500 lb rating, folding 2-inch shank. Rear carriers cost 1-5% highway MPG vs 6-17% for roof boxes.",
   "datePublished": "2026-12-13T15:01:52+00:00",
   "dateModified": "2026-12-13T15:01:52+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
   "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/astroai-gauge.webp",
-  "directAnswer": "Real-world highway testing of the CURT 18153 folding hitch carrier reveals less than a 3% fuel economy impact when loaded below the vehicle's rear roofline, making it 5x more efficient than roof boxes. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "products": [
+    {
+      "key": "curt-18153-hitch-cargo-carrier",
+      "score": 9.5,
+      "bestFor": "Bulky gear on a 2-inch receiver"
+    },
+    {
+      "key": "curt-18210-cargo-bag",
+      "score": 9.2,
+      "bestFor": "Keeping gear dry in the open basket"
+    },
+    {
+      "key": "curt-23518-hitch-lock",
+      "score": 9.0
+    },
+    {
+      "key": "thule-rooftop-cargo-box",
+      "score": 8.4
+    }
+  ],
+  "intro": "<p>The CURT 18153 is a folding steel basket that slides into a 2-inch hitch receiver and carries gear behind the car instead of on the roof. That placement is what keeps the fuel cost low. If you are weighing one up, the {{link:curt-18153-hitch-cargo-carrier|CURT 18153 hitch cargo carrier}} is easy to find on Amazon.</p><p>This page is a spec and data review, not a road test. It sets out what CURT's specs and published fuel-economy data say: size and rating, the hitch and tongue weight it needs, the expected MPG impact, and who should buy or skip it.</p>",
+  "directAnswer": "The CURT 18153 is a 60 x 24 inch steel basket rated for 500 lb, with a folding 2-inch shank, according to CURT. fueleconomy.gov puts rear carriers like it at 1% to 5% lower MPG on the highway, against 6% to 17% for a roof cargo box. Your real load limit is the lowest of the carrier, hitch and vehicle tongue-weight ratings, which can be as low as 150 lb.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Steel Hitch Basket] -> [500 lbs Payload] -> [Under 3% highway drag].",
-    "Primary Indicator: Real-world highway testing of the CURT 18153 folding hitch carrier reveals less than a 3% fuel economy impact when loade...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Maker specs:</b> 60 x 24 x 6 inch basket, 500 lb rating, 2-inch folding shank, 70 lb shipping weight (CURT).",
+    "<b>MPG impact:</b> rear carriers cost 1% to 5% on the highway; roof boxes cost 6% to 17% (fueleconomy.gov).",
+    "<b>Lab result:</b> at 65 mph a hitch tray cost a 2009 Corolla 1% of its MPG; a roof box cost 25% (ORNL).",
+    "<b>Real limit:</b> the lowest of carrier, hitch and vehicle ratings; a 2011 RAV4 2.5-liter allows 150 lb.",
+    "<b>Skip it if:</b> you have a 1-1/4-inch receiver, a low tongue-weight limit or a rear spare tire."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Curt 18153 Folding Hitch Cargo Carrier Review MPG Test",
-      "content": "<p>Real-world highway testing of the CURT 18153 folding hitch carrier reveals less than a 3% fuel economy impact when loaded below the vehicle's rear roofline, making it 5x more efficient than roof boxes.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>curt 18153 folding hitch cargo carrier review mpg test</strong>, the core mechanical interaction centers on <code>[Steel Hitch Basket] -> [500 lbs Payload] -> [Under 3% highway drag]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "How much gas mileage does the CURT 18153 cost?",
+      "content": "<p>Expect a rear hitch carrier like the CURT 18153 to cost about 1% to 5% of your highway MPG, based on fueleconomy.gov. A roof cargo box costs 6% to 17% on the highway by the same source.</p><p>We found no published fuel-economy test of the 18153 itself. The figures below come from government data and named tests of rear carriers in general.</p><div class=\"scroll\"><table><thead><tr><th>Source</th><th>Setup</th><th>Result</th></tr></thead><tbody><tr><td>fueleconomy.gov</td><td>Rear-mount box or tray, city</td><td>1% to 2% lower MPG</td></tr><tr><td>fueleconomy.gov</td><td>Rear-mount box or tray, highway</td><td>1% to 5% lower MPG</td></tr><tr><td>ORNL via US DOE, 65 mph</td><td>2009 Toyota Corolla, hitch tray</td><td>1% lower (roof box: 25% lower)</td></tr><tr><td>ORNL via US DOE, 65 mph</td><td>2009 Ford Explorer, hitch tray</td><td>1% lower (roof box: 10% lower)</td></tr><tr><td>Car and Driver, highway</td><td>2024 Toyota Grand Highlander Hybrid, hitch carrier</td><td>25 mpg (roof box: 21 mpg)</td></tr><tr><td>fueleconomy.gov</td><td>Extra weight in the vehicle</td><td>About 1% lower MPG per 100 lb</td></tr></tbody></table></div><p>Weight adds to the drag penalty. fueleconomy.gov bases its 1% per 100 lb estimate on a 3,200 lb vehicle and says the effect is larger on smaller vehicles. A full 500 lb load plus the carrier's 70 lb shipping weight is 570 lb. By that rule, it could cost a 3,200 lb car about 5.7% from weight alone (our arithmetic).</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Curt 18153 Folding Hitch Cargo Carrier Review MPG Test",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>curt 18153 folding hitch cargo carrier review mpg test</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "What are the CURT 18153's specs?",
+      "content": "<p>The CURT 18153 is a 60 x 24 inch black steel basket rated for 500 lb, with a folding 2-inch shank. All figures in this section come from CURT's product page and installation manual.</p><figure class=\"diagram\"><img src=\"/assets/images/curt-18153-folding-hitch-cargo-carrier-review-mpg-test-specs-limits.webp\" alt=\"Diagram: CURT 18153 specs and the tongue-weight limits that cap its load. The carrier is rated 500 lb, has a 60 by 24 inch platform, fits a 2-inch receiver and has a 70 lb shipping weight. Tongue-weight limits: Class 3 hitch 800 lb, Class 2 hitch 350 lb, Class 1 hitch 200 lb, 2011 Toyota RAV4 V6 with towing package 350 lb, 2011 RAV4 2.5-liter 150 lb.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>CURT 18153 specs, and the hitch and vehicle limits that can cap its 500 lb rating.</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>Spec</th><th>CURT figure</th></tr></thead><tbody><tr><td>Weight capacity</td><td>500 lb, in a 2-inch receiver tube</td></tr><tr><td>Outside dimensions</td><td>60 x 24 x 6 in</td></tr><tr><td>Inside dimensions</td><td>60 x 23-3/4 x 5-1/2 in</td></tr><tr><td>Shank</td><td>2 x 2 in, bent, folding</td></tr><tr><td>Sides and floor</td><td>6 in tall sides, mesh base</td></tr><tr><td>Finish</td><td>Carbide black powder coat over E-coat</td></tr><tr><td>Shipping weight</td><td>70 lb</td></tr><tr><td>Extras</td><td>Built-in reflectors</td></tr><tr><td>Warranty</td><td>Limited lifetime (one-year finish, one-year parts)</td></tr></tbody></table></div><p>CURT says the angled shank lifts the basket for more ground clearance. The folding shank lets the basket tilt up when not in use. CURT also warns that a rear-mounted spare tire may interfere with the folding feature.</p><p>CURT does not publish a separate empty weight. Plan on most of the 70 lb shipping weight counting against your hitch limit.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>curt 18153 folding hitch cargo carrier review mpg test</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "What hitch and tongue weight does the CURT 18153 need?",
+      "content": "<p>The CURT 18153 needs a 2-inch receiver, and its real load limit is the lowest rating in the chain: carrier, hitch or vehicle. CURT says towing capacity is always limited to the lowest-rated towing component.</p><div class=\"scroll\"><table><thead><tr><th>Hitch class (CURT)</th><th>Receiver</th><th>Tongue weight up to</th></tr></thead><tbody><tr><td>Class 1</td><td>1-1/4 in</td><td>200 lb</td></tr><tr><td>Class 2</td><td>1-1/4 in</td><td>350 lb</td></tr><tr><td>Class 3</td><td>2 in</td><td>800 lb</td></tr><tr><td>Class 4</td><td>2 in</td><td>1,000 lb</td></tr></tbody></table></div><p>The vehicle often sets the lowest limit. The 2011 Toyota RAV4 owner's manual caps tongue load at 150 lb with the 2.5-liter engine. The V6 is rated for 200 lb without the towing package and 350 lb with it.</p><p>Here is what that means for the 18153 (our arithmetic). On a vehicle capped at 150 lb, the carrier's 70 lb shipping weight leaves about 80 lb for cargo. The basket's 500 lb rating only applies when the hitch and the vehicle are both rated for at least the carrier plus its load.</p><p>Find your limit in the owner's manual, usually in the trailer towing section. CURT's 18153 manual also says never to exceed the vehicle maker's recommended towing capacity.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>curt 18153 folding hitch cargo carrier review mpg test</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "How do you assemble and fold the CURT 18153?",
+      "content": "<p>CURT rates assembly as easy, with 17 mm, 19 mm and 24 mm wrenches and an adjustable wrench. The basket comes as two halves that bolt to the shank.</p><ol><li>Set the two platform halves on either side of the 2-inch shank and join them with the three M12 bolts. Snug them, but do not fully tighten yet.</li><li>Fit the two connecting plates front and back with the eight M10 carriage bolts.</li><li>Tighten all hardware to CURT's torque specs: 16 ft-lb for M10, 28 ft-lb for M12 and 70 ft-lb for M16.</li><li>Join the folding shank assembly to the 2-inch shank with the M16 bolt, the pin and the clip.</li><li>To fold the carrier, pull the pin and clip, lift the basket to vertical, then put the pin through the lower hole and clip it.</li></ol><p>CURT's manual calls for periodic checks that all hardware stays secure. The parts list includes one 5/8-inch pin and clip for the folding joint. You still need a pin to hold the shank in your receiver, and a keyed one also stops theft of the carrier.</p>{{product:curt-23518-hitch-lock}}"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "Who is the CURT 18153 a good fit for?",
+      "content": "<p>The CURT 18153 suits drivers with a 2-inch receiver who carry bulky gear on highway trips and want a smaller MPG penalty than a roof box. Rear carriers cost 1% to 5% on the highway in fueleconomy.gov's figures, against 6% to 17% for a roof box.</p><ul><li><b>Trucks, vans and SUVs with Class 3 or 4 hitches.</b> CURT rates these hitches at up to 800 and 1,000 lb tongue weight, enough for the full 500 lb basket rating if the vehicle allows it.</li><li><b>Coolers, bins and camp gear.</b> The inside of the basket measures 60 x 23-3/4 inches, with 6 inch sides.</li><li><b>Part-time use.</b> The shank folds up when the basket is empty.</li><li><b>Road trips.</b> A rear carrier cost 1% at 65 mph in ORNL's tests, where a roof box cost 10% to 25%.</li></ul>{{product:curt-18153-hitch-cargo-carrier}}<p>An open basket leaves gear exposed to rain and road spray. CURT's 18210 cargo bag is a 56 x 18 x 21 inch zip-top vinyl bag made to strap into most CURT carriers.</p>{{product:curt-18210-cargo-bag}}"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>curt 18153 folding hitch cargo carrier review mpg test</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "Who should skip the CURT 18153?",
+      "content": "<p>Skip the CURT 18153 if your vehicle has only a 1-1/4-inch receiver, a low tongue-weight limit or a rear-mounted spare tire. It is also a poor fit if you need locked, weatherproof storage without extra parts.</p><ul><li><b>Small hitches.</b> The 18153 is built around a 2-inch shank. CURT's Class 1 and 2 hitches use 1-1/4-inch receivers.</li><li><b>Low tongue-weight cars.</b> With a 150 lb limit, like the 2011 RAV4 2.5-liter, the carrier leaves about 80 lb for cargo (our arithmetic).</li><li><b>Rear spare tires.</b> CURT warns that a rear-mounted spare may interfere with folding.</li><li><b>Frequent hatch use.</b> The 18153 tilts up but has no swing-away arm, so the basket stays behind the rear bumper.</li></ul><p>Cars without a suitable hitch can carry cargo on the roof instead. Expect a larger MPG cost: fueleconomy.gov puts a roof box at 6% to 17% on the highway.</p>{{product:thule-rooftop-cargo-box}}<p>For the full comparison, read <a href=\"/do-roof-cargo-boxes-hurt-gas-mileage-more-than-hitch-carriers/\">whether roof cargo boxes hurt gas mileage more than hitch carriers</a>.</p><p>Check availability before you plan a trip around this model. The hitch retailer etrailer lists the 18153 as discontinued, so some stores may only offer other CURT carriers or leftover stock.</p>"
+    },
+    {
+      "heading": "How do you load a hitch carrier safely and keep MPG loss low?",
+      "content": "<p>Spread the load evenly, keep it inside the basket's outline and never cover the lights. These rules come straight from CURT's 18153 manual.</p><ul><li>Distribute the weight evenly on the platform.</li><li>Do not carry loads taller, wider or deeper than the carrier.</li><li>Do not block brake lights or turn signals.</li><li>Do not carry flammable items, and keep exhaust fumes from blowing directly on the cargo. CURT calls this a fire hazard.</li><li>Use caution in reverse, never use the carrier as a step and never use it to carry people.</li></ul><p>To keep the MPG loss low, fold the carrier up or remove it when it is empty, and leave heavy items at home. Speed also matters on any trip with extra drag; see <a href=\"/most-fuel-efficient-highway-speed/\">the most fuel-efficient highway speed</a>. For bare roof bars, read <a href=\"/do-roof-racks-hurt-gas-mileage/\">whether roof racks hurt gas mileage</a>, and for every other habit see <a href=\"/how-to-get-better-gas-mileage/\">how to get better gas mileage</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/curt-18153-folding-hitch-cargo-carrier-review-mpg-test-infographic.webp",
+    "width": 1200,
+    "height": 3389,
+    "alt": "Infographic: CURT 18153 folding hitch cargo carrier. Rear carriers cost 1% to 5% of highway MPG against 6% to 17% for a roof box (fueleconomy.gov). Specs from CURT: 60 x 24 inch basket, 500 lb rating, 2-inch folding shank, 70 lb shipping weight. Tongue-weight limits by hitch class, a 150 lb RAV4 example, who it suits and CURT's safety rules.",
+    "caption": "CURT 18153 specs, load limits and MPG impact, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding curt 18153 folding hitch cargo carrier review mpg test?",
-      "answer": "The most critical factor is real-world highway testing of the curt 18153 folding hitch carrier reveals less than a 3% fuel economy impact when loaded below the vehicle's rear roofline, making it 5x more efficient than roof boxes. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "How much weight can you put on a CURT 18153?",
+      "answer": "CURT rates the 18153 for 500 lb in a 2-inch receiver. The real limit is the lowest of the carrier, hitch and vehicle ratings. A 2011 Toyota RAV4 with the 2.5-liter engine allows 150 lb of tongue load, which leaves about 80 lb for cargo after the carrier (our arithmetic)."
     },
     {
-      "question": "Can ignoring issues with curt 18153 folding hitch cargo carrier review mpg test cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Does the CURT 18153 fit a 1-1/4-inch hitch?",
+      "answer": "It is built with a 2-inch shank, and CURT gives its 500 lb rating for a 2-inch receiver tube. CURT's Class 1 and Class 2 hitches use 1-1/4-inch receivers rated for 200 and 350 lb of tongue weight."
     },
     {
-      "question": "How often should curt 18153 folding hitch cargo carrier review mpg test be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Does the CURT 18153 come with a cover or a hitch lock?",
+      "answer": "No. The parts list includes the basket, shank, bolts and one 5/8-inch pin and clip for the folding joint. CURT sells the 18210 vinyl cargo bag, 12.25 cubic feet with 6 straps, and keyed 5/8-inch hitch locks for 2-inch receivers."
     },
     {
-      "question": "Does addressing curt 18153 folding hitch cargo carrier review mpg test directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Can you stand on a hitch cargo carrier?",
+      "answer": "No. CURT's manual for the 18153 says never to use the carrier as a step or platform because injury may result. It also says the carrier must not be used to transport people."
+    },
+    {
+      "question": "Will a hitch cargo carrier hurt MPG as much as a roof box?",
+      "answer": "No. fueleconomy.gov puts rear-mount boxes and trays at 1% to 5% lower MPG on the highway and roof boxes at 6% to 17%. In Car and Driver's highway runs, a Grand Highlander Hybrid returned 25 mpg with a hitch carrier and 21 mpg with a roof box."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CURT: 18153 60 x 24 inch black steel basket cargo carrier (product page)",
+      "url": "https://www.curtmfg.com/part/18153"
+    },
+    {
+      "name": "CURT: 18153 installation manual (warnings, torque specs, folding)",
+      "url": "https://assets.curtmfg.com/masterlibrary/18153/installsheet/18153_INS.pdf"
+    },
+    {
+      "name": "CURT: Types of trailer hitches and hitch classes",
+      "url": "https://www.curtmfg.com/types-trailer-hitches"
+    },
+    {
+      "name": "CURT: 18210 weather-resistant vinyl cargo bag",
+      "url": "https://www.curtmfg.com/part/18210"
+    },
+    {
+      "name": "fueleconomy.gov: Driving More Efficiently (rear-mount cargo, extra weight)",
+      "url": "https://www.fueleconomy.gov/feg/driveHabits.jsp"
+    },
+    {
+      "name": "US DOE: Fact #981, roof cargo box vs cargo tray fuel economy (ORNL data)",
+      "url": "https://www.energy.gov/cmei/vehicles/fact-981-june-12-2017-using-cargo-box-top-vehicle-can-reduce-fuel-economy-25"
+    },
+    {
+      "name": "Car and Driver: How a rooftop box and hitch carrier affected our Toyota Grand Highlander's fuel economy (via AOL)",
+      "url": "https://www.aol.com/rooftop-box-hitch-carrier-affected-130000660.html"
+    },
+    {
+      "name": "Toyota 2011 RAV4 owner's manual: trailer towing, tongue load",
+      "url": "https://www.manualsdir.com/manuals/746437/toyota-2011-rav4.html?page=241"
+    },
+    {
+      "name": "Get Eco Driver arithmetic (weight penalty and remaining cargo capacity)"
     }
   ]
 }

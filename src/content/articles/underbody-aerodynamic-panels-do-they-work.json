@@ -1,65 +1,129 @@
 {
   "slug": "underbody-aerodynamic-panels-do-they-work",
-  "title": "Underbody Aerodynamic Panels Do They Work: Technical Guide & Diagnostic Benchmarks",
+  "title": "Underbody Aero Panels: Do They Work? EPA Verifies 4-8.9% on Trucks",
   "categorySlug": "eco-maintenance-and-gear",
   "categoryName": "Eco-Maintenance & Gear",
-  "description": "Comprehensive guide to underbody aerodynamic panels do they work. Learn diagnostic protocols, exact engineering specifications, and real-world efficiency opti",
+  "type": "info",
+  "description": "Underbody aero panels work at highway speed when designed in. EPA SmartWay verifies under-trailer fairings at 4% to 8.9%; car add-ons are unverified.",
   "datePublished": "2026-12-19T21:04:45+00:00",
   "dateModified": "2026-12-19T21:04:45+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
-  "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/astroai-gauge.webp",
-  "directAnswer": "Underbody aerodynamic splash shields and smooth panels measurably increase vehicle highway fuel economy by 1% to 2% by preventing turbulent air from catching on the exhaust, subframe, and fuel tank. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "readTime": "7 min read",
+  "products": [
+    {
+      "key": "scangauge-ii",
+      "score": 9.2,
+      "bestFor": "Measuring MPG before and after any aero change"
+    },
+    {
+      "key": "big-red-jack-stands",
+      "score": 9.0,
+      "bestFor": "Safe access to check or refit underbody panels"
+    },
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>Underbody aerodynamic panels work when they are part of a tested design, and the proof is strongest on big trucks. EPA verifies under-trailer fairings at 4% to 8.9% fuel savings, while car add-ons have no such verification. If you try one anyway, measure the result with a {{link:scangauge-ii|real-time MPG gauge}} before and after.</p><p>This guide covers what underbody panels do, the EPA SmartWay data for trucks, what carmakers say about factory covers, whether aftermarket panels are worth it and what to do about a damaged panel.</p>",
+  "directAnswer": "Yes, at highway speeds, when the panels are designed and tested for the vehicle. EPA's SmartWay program verifies under-trailer fairings for tractor-trailers in its 4% band (4% to 4.9% fuel savings) and 5% band (5% to 8.9%). Low-drag EVs such as the Hyundai Ioniq 6, at a drag coefficient of 0.21, use a full underbody cover. No public test isolates those car panels, and aftermarket car belly pans are not EPA-verified.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Laminar Airflow] -> [Undercarriage Turbulence] -> [1% to 2% efficiency gain].",
-    "Primary Indicator: Underbody aerodynamic splash shields and smooth panels measurably increase vehicle highway fuel economy by 1% to 2% by p...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Trucks:</b> EPA SmartWay verifies three under-trailer fairings at 5% to 8.9% fuel savings and one at 4% to 4.9%.",
+    "<b>Best combinations:</b> 11 skirt-based combinations reach SmartWay's 9% Elite band.",
+    "<b>Cars and EVs:</b> the Hyundai Ioniq 6 uses a full underbody cover and reaches a 0.21 drag coefficient.",
+    "<b>Aftermarket car panels:</b> no EPA verification and no public test; measure MPG before and after.",
+    "<b>Bigger wins:</b> a roof cargo box costs 6% to 17% on the highway (fueleconomy.gov)."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Underbody Aerodynamic Panels Do They Work",
-      "content": "<p>Underbody aerodynamic splash shields and smooth panels measurably increase vehicle highway fuel economy by 1% to 2% by preventing turbulent air from catching on the exhaust, subframe, and fuel tank.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>underbody aerodynamic panels do they work</strong>, the core mechanical interaction centers on <code>[Laminar Airflow] -> [Undercarriage Turbulence] -> [1% to 2% efficiency gain]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "Do underbody aerodynamic panels actually save fuel?",
+      "content": "<p>Yes, on vehicles where they are designed in and tested, and mostly at highway speeds. The clearest proof comes from tractor-trailers: EPA's SmartWay program verifies under-trailer fairings at 4% to 8.9% fuel savings.</p><p>SmartWay sorts verified devices into savings bands. Each band name is the lowest saving in that band.</p><div class=\"scroll\"><table><thead><tr><th>SmartWay band</th><th>Fuel savings</th><th>Under-trailer examples on the verified list</th></tr></thead><tbody><tr><td>9% (Elite)</td><td>9% or more</td><td>None alone; the 9% entries are skirt and tail combinations</td></tr><tr><td>5%</td><td>5% to 8.9%</td><td>SmartTruck UT-1, SmartTruck UT-6, Airflow Deflector</td></tr><tr><td>4%</td><td>4% to 4.9%</td><td>Ekostinger Under Trailer Arrow</td></tr><tr><td>1%</td><td>1% to 3.9%</td><td>FlowBelow AeroSlider Stage 2 (under fairing, mud flaps, wheel covers)</td></tr></tbody></table></div><p>SmartWay's verified list covers trailer devices. We found no comparable verification for passenger-car underbody add-ons. Low-drag EVs use full underbody covers, but our sources give no figure for the panels' share of the result.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Underbody Aerodynamic Panels Do They Work",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>underbody aerodynamic panels do they work</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "What do underbody panels do?",
+      "content": "<p>Underbody panels smooth or redirect the air that flows under a vehicle. The underside of a car or trailer is full of edges, such as axles, exhaust parts and frame rails, and a panel covers or steers air past them.</p><figure class=\"diagram\"><img src=\"/assets/images/underbody-aerodynamic-panels-do-they-work-smartway-bands.webp\" alt=\"Diagram: EPA SmartWay fuel savings bands for verified trailer aerodynamic devices. Under-trailer fairings SmartTruck UT-1, UT-6 and Airflow Deflector are verified in the 5% band (5% to 8.9%); the Ekostinger Under Trailer Arrow in the 4% band (4% to 4.9%); a FlowBelow under fairing, mud flap and wheel cover combination in the 1% band (1% to 3.9%); the best skirt and tail combinations at 9% or more. Car drag coefficients: Hyundai Ioniq 6 0.21, Tesla Model 3 0.219.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>EPA SmartWay savings bands for verified under-trailer devices, and the drag coefficients of two low-drag EVs.</figcaption></figure><p>EPA describes two kinds of under-trailer device. A skirt, also called a side fairing, is fitted to the underside of a trailer to reduce the air flowing under it. An under-trailer device that is not a skirt channels the air instead, and EPA says it cannot be used together with a skirt.</p><p>Cars use the same idea up front. GM explained in 2013 that the air dam under the 2014 GMC Sierra's front bumper reduces drag by directing air toward the ground and away from the underbody.</p><p>Low-drag EVs cover the whole underside. The Driven's report on the Hyundai Ioniq 6 lists a full undercarriage cover, active air flaps and wheel gap reducers among its aero features, for a drag coefficient of 0.21.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>underbody aerodynamic panels do they work</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "How much fuel do truck underbody devices save?",
+      "content": "<p>EPA has verified three under-trailer fairings in its 5% band, which covers savings of 5% to 8.9%. One more device sits in the 4% band, at 4% to 4.9%. EPA says verified trailer devices together can save fleets up to 9% on fuel.</p><div class=\"scroll\"><table><thead><tr><th>Device type on the SmartWay list</th><th>Devices in the 5% band</th></tr></thead><tbody><tr><td>Skirt only</td><td>48</td></tr><tr><td>Under fairing (not a skirt)</td><td>3</td></tr><tr><td>Tail only</td><td>4</td></tr><tr><td>Skirt plus a rear fairing</td><td>4</td></tr><tr><td>Other trailer device</td><td>1</td></tr></tbody></table></div><p>The 9% Elite band holds 11 combinations, and every one includes a skirt. Eight pair a skirt with a tail, one pairs a skirt with a gap reducer and two combine all three. Skirts are the most common under-trailer device on the list.</p><p>The savings depend on how the truck is driven. EPA says track testing is the method most similar to highway driving. It also notes that not every technology suits every trailer type; gap reducers, for example, are not appropriate for refrigerated trailers.</p><p>Cars cannot borrow that saving by driving close behind a truck. That is dangerous, as explained in <a href=\"/does-drafting-a-semi-truck-save-gas-safely/\">whether drafting a semi truck saves gas</a>.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>underbody aerodynamic panels do they work</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "Do factory underbody covers on cars and EVs make a difference?",
+      "content": "<p>Factory covers are part of how today's low-drag cars reach their numbers, but no carmaker in our sources breaks out what the covers alone save. The best evidence is that they appear on the lowest-drag EVs on sale.</p><div class=\"scroll\"><table><thead><tr><th>Vehicle</th><th>Drag coefficient</th><th>Aero features named</th></tr></thead><tbody><tr><td>Hyundai Ioniq 6</td><td>0.21</td><td>Full undercarriage cover, active air flaps, wheel gap reducers (The Driven)</td></tr><tr><td>Tesla Model 3, 2023 update</td><td>0.219</td><td>Tesla quoted up to 12% more WLTP range for the update (InsideEVs)</td></tr></tbody></table></div><p>Drag matters on every car. fueleconomy.gov says smoother shapes have already cut drag a lot, and that further reductions of 20% to 30% are possible.</p><p>Drag matters even more on an EV. fueleconomy.gov says an EV's electric drive loses only 15% to 20% of its energy, against 64% to 75% for a gasoline engine. That leaves drag and rolling resistance as a larger share of what the battery has to supply.</p><p>If your car came with underbody covers, keep them on. A missing or hanging panel undoes part of the design the car was rated with.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "Are aftermarket underbody panels worth adding to a car?",
+      "content": "<p>For most cars, no. No public test or EPA program verifies aftermarket belly pans for passenger cars, so any saving is unproven. SmartWay verification covers trailer devices for tractor-trailers.</p><p>Add-ons can also make drag worse. GM's 2013 aerodynamics explainer said aftermarket parts such as hood bug deflectors, wider tires and aftermarket bumpers can raise the drag coefficient. GM aerodynamic performance engineer Diane Bloch said that adds noise and increases fuel use.</p><p>Check the practical side before fitting anything. A panel must keep your ground clearance, stay clear of the exhaust and leave the drain plugs and service points reachable. It must also be fixed well enough that it cannot come loose at highway speed.</p><p>If you still want to try one, measure the result. Log MPG over the same route at the same steady speed before and after, on several days, with a live fuel-economy gauge.</p>{{product:scangauge-ii}}<p>A phone-based adapter works too. See <a href=\"/how-to-read-instant-fuel-economy-on-obd2-scanner/\">how to read instant fuel economy on an OBD2 scanner</a>.</p>{{product:veepeak-obdcheck-ble-plus}}"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>underbody aerodynamic panels do they work</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "What should you do if a factory underbody panel is missing or damaged?",
+      "content": "<p>Replace or refit it with the correct part for your car. A panel that hangs low can catch the road, tear off or drag, and a missing one leaves the underside exposed.</p><ol><li>Look under the front and middle of the car after any hard scrape, curb strike or deep snow.</li><li>Park on flat, solid ground, set the parking brake and lift at the jacking points in the owner's manual.</li><li>Support the car on jack stands before you reach underneath. Never work under a car held only by a jack.</li><li>Replace broken fasteners with the type the car uses, and order a cracked or missing panel by part number from a dealer.</li><li>On an EV, lift only at the points in the manual, because the battery pack sits under the floor.</li></ol>{{product:big-red-jack-stands}}<p>If you do not have stands and a level place to work, a shop can refit a loose panel quickly on a lift.</p>"
+    },
+    {
+      "heading": "What cuts aerodynamic drag more than underbody panels?",
+      "content": "<p>For most drivers, taking things off the outside of the car and slowing down cut drag far more than any add-on. Start with what is on the roof.</p><ul><li><b>Roof cargo.</b> fueleconomy.gov says a roof-top cargo box cuts fuel economy 6% to 17% on the highway. Compare it with a rear carrier in <a href=\"/do-roof-cargo-boxes-hurt-gas-mileage-more-than-hitch-carriers/\">roof box vs hitch carrier</a>.</li><li><b>Empty racks.</b> Bare crossbars still add drag; see <a href=\"/do-roof-racks-hurt-gas-mileage/\">whether roof racks hurt gas mileage</a>.</li><li><b>Speed.</b> Slowing down on the highway cuts drag from the whole car; see <a href=\"/most-fuel-efficient-highway-speed/\">the most fuel-efficient highway speed</a>.</li><li><b>Wheels on an EV.</b> EPA rates the 2025 Ioniq 6 RWD at 342 miles on 18-inch wheels and 291 on 20-inch wheels; see <a href=\"/aerodynamic-hubcaps-vs-alloy-wheels-ev-range-test/\">aero hubcaps vs alloy wheels</a>.</li></ul><p>For the full list of habits, read <a href=\"/how-to-get-better-gas-mileage/\">how to get better gas mileage</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/underbody-aerodynamic-panels-do-they-work-infographic.webp",
+    "width": 1200,
+    "height": 3428,
+    "alt": "Infographic: do underbody aerodynamic panels work? EPA SmartWay verifies three under-trailer fairings at 5% to 8.9% fuel savings and one at 4% to 4.9%; 11 skirt-based combinations reach 9% or more. The Hyundai Ioniq 6 uses a full underbody cover for a 0.21 drag coefficient. Aftermarket car panels are unverified; how to check a damaged panel.",
+    "caption": "What underbody aero panels save, from EPA SmartWay data, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding underbody aerodynamic panels do they work?",
-      "answer": "The most critical factor is underbody aerodynamic splash shields and smooth panels measurably increase vehicle highway fuel economy by 1% to 2% by preventing turbulent air from catching on the exhaust, subframe, and fuel tank. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Does removing the plastic cover under my car hurt gas mileage?",
+      "answer": "It can, because the cover is part of the car's designed airflow, but no public test gives a figure for a typical car. Low-drag EVs such as the Hyundai Ioniq 6 use a full underbody cover. Refit or replace a missing factory panel rather than driving without it."
     },
     {
-      "question": "Can ignoring issues with underbody aerodynamic panels do they work cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "What is the difference between a trailer skirt and an under-trailer device?",
+      "answer": "EPA describes a skirt as a device on the underside of a trailer that reduces the air flowing under it. A non-skirt under-trailer device channels the air instead. EPA says the two cannot be used together."
     },
     {
-      "question": "How often should underbody aerodynamic panels do they work be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "How much fuel do trailer side skirts save?",
+      "answer": "EPA SmartWay lists 48 skirts on their own in its 5% band, which covers verified fuel savings of 5% to 8.9%. Combinations of a skirt with a tail can reach the 9% Elite band."
     },
     {
-      "question": "Does addressing underbody aerodynamic panels do they work directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Do underbody panels help at city speeds?",
+      "answer": "Less, as a rule. EPA calls track testing the method most similar to highway driving for its trailer results. fueleconomy.gov's roof-box figures show the same pattern for drag: 2% to 8% lower MPG in the city against 6% to 17% on the highway."
+    },
+    {
+      "question": "Will a belly pan improve my EV's range?",
+      "answer": "Only a factory-designed one is proven to be part of a low-drag result. The Hyundai Ioniq 6 uses a full underbody cover to reach a 0.21 drag coefficient. Aftermarket belly pans for EVs have no EPA verification, and the battery pack under the floor limits where you can fit or lift."
+    }
+  ],
+  "sources": [
+    {
+      "name": "US EPA: SmartWay verified list of aerodynamic devices",
+      "url": "https://www.epa.gov/verified-diesel-tech/smartway-verified-list-aerodynamic-devices"
+    },
+    {
+      "name": "US EPA: Learn about SmartWay verified aerodynamic devices (bands, device types, test methods)",
+      "url": "https://www.epa.gov/verified-diesel-tech/learn-about-smartway-verified-aerodynamic-devices"
+    },
+    {
+      "name": "fueleconomy.gov: Where the energy goes, gasoline vehicles",
+      "url": "https://www.fueleconomy.gov/feg/atv.shtml"
+    },
+    {
+      "name": "fueleconomy.gov: Where the energy goes, electric cars",
+      "url": "https://www.fueleconomy.gov/feg/atv-ev.shtml"
+    },
+    {
+      "name": "The Driven: Hyundai lifts veil on Ioniq 6 electric car (Cd 0.21, aero features)",
+      "url": "https://thedriven.io/2022/06/29/electrified-streamliner-hyundai-lifts-veil-on-ioniq-6-electric-car/"
+    },
+    {
+      "name": "InsideEVs: New Model 3 is Tesla's most aerodynamic car ever, Cd 0.219",
+      "url": "https://insideevs.com/news/684644/new-model-3-is-tesla-most-aerodynamic-car-ever-cd-0-219/"
+    },
+    {
+      "name": "GMC via Automotive World: Pickups 101, busting myths of truck aerodynamics (2013)",
+      "url": "https://www.automotiveworld.com/news/gmc-pickups-101-busting-myths-of-truck-aerodynamics/"
+    },
+    {
+      "name": "fueleconomy.gov: Driving More Efficiently (roof cargo boxes)",
+      "url": "https://www.fueleconomy.gov/feg/driveHabits.jsp"
     }
   ]
 }
