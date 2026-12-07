@@ -1,0 +1,128 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/fuel-efficiency-differences-between-eco-mode-and-normal-infographic.webp",
+  "slug": "fuel-efficiency-differences-between-eco-mode-and-normal",
+  "kicker": "Driving habits",
+  "title": "Eco mode vs normal mode",
+  "subtitle": "What the button changes, where it saves fuel, where it does little, and how to test it on your own car.",
+  "hero": {
+    "value": "40%",
+    "label": "of city MPG that aggressive driving can cost, the loss eco mode's softer throttle works on",
+    "note": "fueleconomy.gov: 10-40% in stop-and-go, 15-30% on the highway"
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Normal vs eco, side by side",
+      "icon": "car",
+      "left": {
+        "title": "Normal",
+        "icon": "info",
+        "tone": "amber",
+        "value": "Balanced",
+        "caption": "comfort, performance and efficiency",
+        "points": [
+          "Full throttle response",
+          "Climate runs as set"
+        ]
+      },
+      "right": {
+        "title": "Eco",
+        "icon": "check",
+        "tone": "green",
+        "value": "Relaxed",
+        "caption": "tuned to enhance fuel efficiency",
+        "points": [
+          "Softer throttle response",
+          "Climate and cruise ease off"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Where eco mode helps most",
+      "icon": "percent",
+      "columns": [
+        "Driving",
+        "Eco mode effect"
+      ],
+      "rows": [
+        [
+          "City, stop-and-go",
+          "Most help: tames hard launches"
+        ],
+        [
+          "Hot day, AC on",
+          "Can ease climate load (Honda)"
+        ],
+        [
+          "Steady highway cruise",
+          "Little: speed sets the fuel use"
+        ],
+        [
+          "Merging, passing, towing",
+          "May slow you when you need power"
+        ]
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Numbers that set the limits",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "15-30%",
+          "label": "highway MPG lost to aggressive driving",
+          "icon": "car",
+          "tone": "amber"
+        },
+        {
+          "value": "25%+",
+          "label": "MPG AC can cost in very hot weather",
+          "icon": "sun",
+          "tone": "red"
+        },
+        {
+          "value": "7-14%",
+          "label": "gain from slowing down 5 to 10 mph",
+          "icon": "percent",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Test eco mode on your own car",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Fill the tank and reset the trip",
+          "text": "Drive one full tank in normal mode.",
+          "icon": "drop"
+        },
+        {
+          "title": "Repeat the same routes in eco",
+          "text": "Same season, same tire pressure.",
+          "icon": "clock"
+        },
+        {
+          "title": "Divide miles by gallons",
+          "text": "Compare the two tanks, not the dash estimate.",
+          "icon": "dollar"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Sport mode is the opposite",
+      "text": "Kia says Sport mode holds engine rpm up and delays upshifts, and that fuel efficiency may decrease.",
+      "icon": "alert",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "fueleconomy.gov: Driving more efficiently; Hot weather; Tips for hybrids and EVs",
+    "Honda Info Center: CR-V 3-Mode and Accord 4-Mode Drive System",
+    "Kia owner's manuals: Sportage and Niro drive modes"
+  ]
+}

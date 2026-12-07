@@ -1,0 +1,73 @@
+{
+  "file": "../assets/images/eco-mode-vs-normal-what-changes.webp",
+  "slug": "fuel-efficiency-differences-between-eco-mode-and-normal",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Eco mode vs normal",
+  "title": "Eco mode targets the losses you cause, not road drag",
+  "subtitle": "MPG losses that eco mode's softer throttle and climate settings work on, and what makers say it changes.",
+  "blocks": [
+    {
+      "title": "MPG lost to habits eco mode can soften (fueleconomy.gov)",
+      "type": "ranges",
+      "unit": "%",
+      "min": 0,
+      "max": 40,
+      "items": [
+        {
+          "label": "Aggressive driving, stop-and-go",
+          "lo": 10,
+          "hi": 40,
+          "text": "10-40%",
+          "tone": "bad"
+        },
+        {
+          "label": "Aggressive driving, highway",
+          "lo": 15,
+          "hi": 30,
+          "text": "15-30%",
+          "tone": "warn"
+        },
+        {
+          "label": "AC in very hot weather",
+          "lo": 25,
+          "hi": 25,
+          "text": "more than 25%",
+          "tone": "teal"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "columns": [
+        "System",
+        "What eco mode does, per the maker",
+        "Maker"
+      ],
+      "rows": [
+        [
+          "Throttle response",
+          "Takes a more relaxed route",
+          "Honda"
+        ],
+        [
+          "Climate control",
+          "Takes a more relaxed route",
+          "Honda CR-V"
+        ],
+        [
+          "Adaptive cruise",
+          "Responds more slowly",
+          "Honda, Kia"
+        ],
+        [
+          "Sport mode (opposite)",
+          "Delays upshifts; MPG may drop",
+          "Kia Sportage"
+        ]
+      ]
+    }
+  ],
+  "source": "fueleconomy.gov; Honda Info Center (CR-V, Accord); Kia owner's manuals (Sportage, Niro)"
+}

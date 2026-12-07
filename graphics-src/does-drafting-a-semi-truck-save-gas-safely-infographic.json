@@ -1,0 +1,143 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/does-drafting-a-semi-truck-save-gas-safely-infographic.webp",
+  "slug": "does-drafting-a-semi-truck-save-gas-safely",
+  "kicker": "Driving habits",
+  "title": "Does drafting a semi truck save gas?",
+  "subtitle": "It does, but only at gaps no human driver can react in. Here is the data and the safe way to save the same fuel.",
+  "hero": {
+    "value": "381 ft",
+    "label": "the gap the 4-second rule gives you behind a truck at 65 mph",
+    "note": "Our arithmetic: 65 mph is 95.3 feet per second, times 4 seconds"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Fuel saved by following close, and the gap it took",
+      "icon": "percent",
+      "unit": "%",
+      "max": 40,
+      "items": [
+        {
+          "label": "Car 10 ft behind, TV test",
+          "value": 39,
+          "text": "39%",
+          "tone": "red"
+        },
+        {
+          "label": "Car 100 ft behind, TV test",
+          "value": 11,
+          "text": "11%",
+          "tone": "red"
+        },
+        {
+          "label": "Truck platoon, 20-75 ft",
+          "value": 9.7,
+          "text": "9.7%",
+          "tone": "amber"
+        },
+        {
+          "label": "Car 30 ft behind, simulation",
+          "value": 3.3,
+          "text": "3.3%",
+          "tone": "amber"
+        }
+      ],
+      "note": "MythBusters at 55 mph; NREL truck platoon track tests (best result); GoEngineer simulation at 65 mph."
+    },
+    {
+      "type": "compare",
+      "title": "Same fuel, very different risk",
+      "icon": "car",
+      "left": {
+        "title": "Drafting at 30 ft",
+        "icon": "alert",
+        "tone": "red",
+        "value": "~3.3%",
+        "caption": "simulated MPG gain",
+        "points": [
+          "0.3 seconds behind the truck",
+          "Inside the rear blind spot"
+        ]
+      },
+      "right": {
+        "title": "Slowing down 5-10 mph",
+        "icon": "check",
+        "tone": "green",
+        "value": "7-14%",
+        "caption": "MPG gain (fueleconomy.gov)",
+        "points": [
+          "No added crash risk",
+          "Works on every trip"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "Why close following fails",
+      "icon": "alert",
+      "items": [
+        {
+          "value": "2.5 s",
+          "label": "reaction time assumed in US road design (FHWA)",
+          "icon": "clock",
+          "tone": "amber"
+        },
+        {
+          "value": "~200 ft",
+          "label": "length of a truck's rear blind spot (Utah DOT)",
+          "icon": "eye",
+          "tone": "red"
+        },
+        {
+          "value": "433",
+          "label": "road debris deaths in the US, 2018-2023",
+          "icon": "alert",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Save the fuel the safe way",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Stay 3 to 4 seconds back",
+          "text": "Add more behind trucks and in bad weather.",
+          "icon": "clock"
+        },
+        {
+          "title": "See the driver's mirrors",
+          "text": "If you cannot, the driver cannot see you.",
+          "icon": "eye"
+        },
+        {
+          "title": "Ease off above 50 mph",
+          "text": "Each 5 mph over 50 costs about 7%.",
+          "icon": "car"
+        },
+        {
+          "title": "Check tire pressure monthly",
+          "text": "Correct pressure is worth up to 3%.",
+          "icon": "tool"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Why trucks can platoon",
+      "text": "NREL's platooning trucks used radar, truck-to-truck radio and automatic braking. A human driver has none of that link.",
+      "icon": "info",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "NREL: Effect of platooning on fuel consumption of Class 8 vehicles",
+    "GoEngineer: SOLIDWORKS semi-truck drafting simulation",
+    "MythBusters Big Rig Myths, via NOVA lab report",
+    "Pennsylvania and California driver manuals",
+    "Utah DOT Truck Smart; FHWA; AAA Foundation",
+    "fueleconomy.gov: Driving more efficiently"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "file": "../assets/images/does-drafting-a-semi-truck-save-gas-safely-gap.webp",
+  "slug": "does-drafting-a-semi-truck-save-gas-safely",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Drafting a semi truck",
+  "title": "Drafting only cuts drag far inside a safe following gap",
+  "subtitle": "Distances behind a semi truck, in feet. Safe gaps are at 65 mph (our arithmetic from state manual rules).",
+  "blocks": [
+    {
+      "type": "ranges",
+      "unit": " ft",
+      "min": 0,
+      "max": 400,
+      "items": [
+        {
+          "label": "Drag drops (simulation, 65 mph)",
+          "lo": 0,
+          "hi": 60,
+          "text": "0-60 ft",
+          "tone": "bad"
+        },
+        {
+          "label": "Truck platoon gaps (NREL)",
+          "lo": 20,
+          "hi": 75,
+          "text": "20-75 ft, auto braking",
+          "tone": "gray"
+        },
+        {
+          "label": "Rear blind spot (Utah DOT)",
+          "lo": 0,
+          "hi": 200,
+          "text": "up to ~200 ft",
+          "tone": "warn"
+        },
+        {
+          "label": "3-second rule (California)",
+          "lo": 0,
+          "hi": 286,
+          "text": "286 ft",
+          "tone": "teal"
+        },
+        {
+          "label": "4-second rule (Pennsylvania)",
+          "lo": 0,
+          "hi": 381,
+          "text": "381 ft",
+          "tone": "ok"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "~3.3%",
+          "label": "simulated MPG gain 30 ft behind a truck",
+          "tone": "bad"
+        },
+        {
+          "value": "0.3 s",
+          "label": "time to cover a 30 ft gap at 65 mph",
+          "tone": "warn"
+        },
+        {
+          "value": "7-14%",
+          "label": "MPG gain from slowing down 5-10 mph",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "GoEngineer SOLIDWORKS simulation; NREL; Utah DOT Truck Smart; CA and PA driver manuals; fueleconomy.gov"
+}

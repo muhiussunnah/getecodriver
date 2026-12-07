@@ -1,0 +1,85 @@
+{
+  "file": "../assets/images/coasting-in-neutral-vs-in-gear-fuel-use.webp",
+  "slug": "coasting-in-neutral-vs-in-gear-fuel-consumption",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Coasting: gear or neutral?",
+  "title": "Coasting in gear uses no fuel; neutral burns idle fuel",
+  "subtitle": "Modern fuel-injected gas engines with your foot off the accelerator, and the laws on coasting in neutral.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Foot off the gas",
+          "type": "compare",
+          "left": {
+            "title": "In gear: 0 gal/h",
+            "tone": "ok",
+            "points": [
+              "Fuel cut-off shuts the injectors",
+              "Engine braking helps slow the car",
+              "Fuel returns near idle speed"
+            ]
+          },
+          "right": {
+            "title": "Neutral: 0.25-0.5 gal/h",
+            "tone": "bad",
+            "points": [
+              "Engine must idle on fuel",
+              "No engine braking downhill",
+              "Illegal downhill in some states"
+            ]
+          }
+        },
+        {
+          "title": "Coasting in neutral downhill",
+          "type": "table",
+          "columns": [
+            "State",
+            "Law"
+          ],
+          "rows": [
+            [
+              "California",
+              "Vehicle Code 21710"
+            ],
+            [
+              "Arizona",
+              "ARS 28-895"
+            ],
+            [
+              "New York",
+              "VTL 1216"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "0.5-1 fl oz",
+          "label": "fuel burned per minute coasting in neutral",
+          "tone": "bad"
+        },
+        {
+          "value": "99.9 mpg",
+          "label": "a typical trip display reading while coasting in gear",
+          "tone": "ok"
+        },
+        {
+          "value": "No charge",
+          "label": "hybrid battery in N, per Mazda and Kia",
+          "tone": "warn"
+        }
+      ]
+    }
+  ],
+  "source": "Haynes; fueleconomy.gov; Mazda and Kia owner's manuals; CA, AZ and NY statutes. Per-minute fuel is our arithmetic."
+}

@@ -1,0 +1,129 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-much-does-idling-your-car-waste-gas-infographic.webp",
+  "slug": "how-much-does-idling-your-car-waste-gas",
+  "kicker": "Idling",
+  "title": "How much gas does idling waste?",
+  "subtitle": "Fuel burned per hour, what it costs, when to switch off, and how to warm up a car in winter.",
+  "hero": {
+    "value": "10 s",
+    "label": "of idling burned more fuel than restarting the engine in Argonne's test car",
+    "note": "Argonne National Laboratory: 2011 Ford Fusion, 2.5-liter engine, tested at 21°C"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "What one hour of idling costs",
+      "icon": "dollar",
+      "max": 2,
+      "items": [
+        {
+          "label": "Low end, 0.2 gal/h",
+          "value": 0.7,
+          "text": "$0.70",
+          "tone": "green"
+        },
+        {
+          "label": "Argonne Fusion, 0.27 gal/h",
+          "value": 0.93,
+          "text": "$0.93",
+          "tone": "amber"
+        },
+        {
+          "label": "High end, 0.5 gal/h",
+          "value": 1.75,
+          "text": "$1.75",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Idling across the US",
+      "icon": "car",
+      "items": [
+        {
+          "value": "6 billion+",
+          "label": "gallons a year burned by idling vehicles of all sizes",
+          "icon": "drop",
+          "tone": "red"
+        },
+        {
+          "value": "About half",
+          "label": "of that fuel is idled away by passenger vehicles",
+          "icon": "car",
+          "tone": "amber"
+        },
+        {
+          "value": "$10 billion+",
+          "label": "a year if every car idled just 6 minutes a day",
+          "icon": "dollar",
+          "tone": "navy"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Start-stop system vs switching off yourself",
+      "icon": "clock",
+      "left": {
+        "title": "Start-stop system",
+        "icon": "check",
+        "tone": "green",
+        "value": "Automatic",
+        "caption": "the 10-starts-a-day limit does not apply",
+        "points": [
+          "Shuts off at a stop, restarts as you go",
+          "Honda CR-V waits for a 2-second stop",
+          "Can be switched off with a button"
+        ]
+      },
+      "right": {
+        "title": "Key off by hand",
+        "icon": "info",
+        "tone": "amber",
+        "value": "1+ minute",
+        "caption": "the stop length that saves money",
+        "points": [
+          "Parked or waiting, not in traffic",
+          "About 10 starts a day on average",
+          "Drive 5 miles between starts"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Warm up a car in winter",
+      "icon": "thermo",
+      "items": [
+        {
+          "title": "Start and wait about 30 seconds",
+          "text": "Most makers say to drive off gently after that.",
+          "icon": "clock"
+        },
+        {
+          "title": "Drive gently for the first miles",
+          "text": "The engine warms faster driving than idling.",
+          "icon": "car"
+        },
+        {
+          "title": "Park somewhere warmer if you can",
+          "text": "It raises the engine’s starting temperature.",
+          "icon": "thermo"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Never warm up in an attached garage",
+      "text": "CDC: never run a car or truck inside a garage attached to a house, even with the garage door open.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "Argonne National Laboratory: Which Is Greener: Idle, or Stop and Restart?",
+    "fueleconomy.gov: Driving more efficiently; Cold weather. AFDC: Idle reduction basics",
+    "EIA US regular gasoline, week of Nov 30, 2026 ($3.505). Cost per hour is our arithmetic. CDC: Carbon monoxide"
+  ]
+}

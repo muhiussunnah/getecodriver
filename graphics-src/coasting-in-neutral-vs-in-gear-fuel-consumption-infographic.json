@@ -1,0 +1,133 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/coasting-in-neutral-vs-in-gear-fuel-consumption-infographic.webp",
+  "slug": "coasting-in-neutral-vs-in-gear-fuel-consumption",
+  "kicker": "Driving habits",
+  "title": "Coasting in neutral vs in gear",
+  "subtitle": "Which one burns less fuel in a modern car, what the law says and how hybrids and EVs differ.",
+  "hero": {
+    "value": "0 gal/h",
+    "label": "fuel used by a modern fuel-injected engine coasting in gear",
+    "note": "Fuel cut-off. Idling in neutral: 0.25-0.5 gal/h (fueleconomy.gov)"
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Foot off the accelerator",
+      "icon": "drop",
+      "left": {
+        "title": "In gear",
+        "icon": "check",
+        "tone": "green",
+        "value": "0 gal/h",
+        "caption": "while fuel cut-off is active",
+        "points": [
+          "Injectors shut off",
+          "Engine braking helps you slow"
+        ]
+      },
+      "right": {
+        "title": "Neutral",
+        "icon": "alert",
+        "tone": "red",
+        "value": "0.25-0.5",
+        "caption": "gallons per hour at idle",
+        "points": [
+          "Engine idles on fuel",
+          "No engine braking"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "States that ban coasting in neutral downhill",
+      "icon": "law",
+      "columns": [
+        "State",
+        "Law",
+        "Rule"
+      ],
+      "rows": [
+        [
+          "California",
+          "Vehicle Code 21710",
+          "No coasting in neutral on a downgrade"
+        ],
+        [
+          "Arizona",
+          "ARS 28-895",
+          "Same, plus no clutch-out coasting in trucks"
+        ],
+        [
+          "New York",
+          "VTL 1216",
+          "No neutral and no clutch disengaged"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Hybrids and EVs",
+      "icon": "spark",
+      "columns": [
+        "Shift position",
+        "What happens"
+      ],
+      "rows": [
+        [
+          "Hybrid in D, foot off",
+          "Regenerative braking makes electricity"
+        ],
+        [
+          "Hybrid in N",
+          "Battery does not charge (Mazda, Kia)"
+        ],
+        [
+          "EV, gentle braking",
+          "Regen recovers energy (fueleconomy.gov)"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Coast the efficient, safe way",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Look far ahead",
+          "text": "Spot red lights and slowdowns early.",
+          "icon": "eye"
+        },
+        {
+          "title": "Lift off early, stay in gear",
+          "text": "Let fuel cut-off do the work.",
+          "icon": "drop"
+        },
+        {
+          "title": "Use a lower gear downhill",
+          "text": "Engine braking spares the brakes.",
+          "icon": "shield"
+        },
+        {
+          "title": "Never switch the engine off",
+          "text": "Power steering and brakes need it.",
+          "icon": "alert"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Why neutral is risky",
+      "text": "The UK Highway Code says coasting in neutral removes engine braking, lets speed build quickly downhill and affects steering response.",
+      "icon": "alert",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "Haynes: Coast in gear or neutral for better MPG",
+    "fueleconomy.gov: Driving more efficiently; Hybrid technology; EV tips",
+    "California VC 21710; Arizona ARS 28-895; New York VTL 1216",
+    "Mazda CX-50 and Kia owner's manuals",
+    "UK Highway Code rule 122"
+  ]
+}

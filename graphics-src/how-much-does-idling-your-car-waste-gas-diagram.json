@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/idling-fuel-use-per-hour.webp",
+  "slug": "how-much-does-idling-your-car-waste-gas",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Idling",
+  "title": "An idling car burns 0.2 to 0.5 gallons an hour",
+  "subtitle": "Measured idle fuel use for passenger cars, and what an hour of idling costs at the US average gas price.",
+  "blocks": [
+    {
+      "title": "Idle fuel use, gallons per hour",
+      "type": "ranges",
+      "unit": " gal",
+      "min": 0,
+      "max": 0.6,
+      "items": [
+        {
+          "label": "Passenger cars, all sizes (Argonne)",
+          "lo": 0.2,
+          "hi": 0.5,
+          "text": "0.2-0.5 gal/h",
+          "tone": "warn"
+        },
+        {
+          "label": "By engine size and AC (fueleconomy.gov)",
+          "lo": 0.25,
+          "hi": 0.5,
+          "text": "0.25-0.5 gal/h",
+          "tone": "warn"
+        },
+        {
+          "label": "2.5-liter Ford Fusion (Argonne test)",
+          "lo": 0.265,
+          "hi": 0.265,
+          "text": "about 0.27 gal/h",
+          "tone": "teal"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "10 s",
+          "label": "of idling uses the fuel of one restart",
+          "tone": "bad"
+        },
+        {
+          "value": "$0.70-$1.75",
+          "label": "cost of one hour of idling at $3.505 a gallon",
+          "tone": "warn"
+        },
+        {
+          "value": "30 s",
+          "label": "warm-up before driving off gently in winter",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "Argonne National Laboratory; fueleconomy.gov; EIA price for the week of Nov 30, 2026. Cost per hour is our arithmetic."
+}

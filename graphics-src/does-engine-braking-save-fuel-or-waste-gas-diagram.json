@@ -1,0 +1,78 @@
+{
+  "file": "../assets/images/engine-braking-vs-braking-vs-neutral.webp",
+  "slug": "does-engine-braking-save-fuel-or-waste-gas",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Engine braking",
+  "title": "Lifting off in gear cuts fuel; neutral burns idle fuel",
+  "subtitle": "What each way of slowing down does to fuel use, recovered energy and brake use in a modern car.",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "How you slow down",
+        "Fuel while slowing",
+        "Energy recovered",
+        "Brake pedal use"
+      ],
+      "rows": [
+        [
+          "Lift off in gear (engine braking)",
+          "None: fuel shut off",
+          "None in a gas-only car",
+          "Less"
+        ],
+        [
+          "Coast in neutral or clutch in",
+          "Idle fuel keeps engine running",
+          "None",
+          "More on long hills"
+        ],
+        [
+          "Stay on the gas, brake late",
+          "Fuel until you brake",
+          "None",
+          "Most"
+        ],
+        [
+          "Hybrid or EV: lift off, brake gently",
+          "No fuel in an EV",
+          "Regen charges the battery",
+          "Less"
+        ],
+        [
+          "Hybrid or EV: brake hard",
+          "No fuel in an EV",
+          "Little: friction brakes",
+          "Most"
+        ]
+      ],
+      "highlight": [
+        0,
+        3
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "99.9 mpg",
+          "label": "top instant MPG readout in gear, off the gas",
+          "tone": "ok"
+        },
+        {
+          "value": "0.25-0.5 gal/h",
+          "label": "idle fuel use while coasting in neutral",
+          "tone": "warn"
+        },
+        {
+          "value": "10-40%",
+          "label": "city MPG lost to aggressive driving",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "Haynes; fueleconomy.gov (Driving more efficiently, How hybrids work, Tips for hybrids and EVs); ORNL"
+}

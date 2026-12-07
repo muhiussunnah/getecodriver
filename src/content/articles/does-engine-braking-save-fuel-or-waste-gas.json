@@ -1,65 +1,145 @@
 {
   "slug": "does-engine-braking-save-fuel-or-waste-gas",
-  "title": "Does Engine Braking Save Fuel or Waste Gas: Technical Guide & Diagnostic Benchmarks",
+  "title": "Does Engine Braking Save Fuel? Fuel Cut-Off, Brake Wear and Regen",
   "categorySlug": "fuel-economy-and-hypermiling",
   "categoryName": "Fuel Economy & Hypermiling",
-  "description": "Comprehensive guide to does engine braking save fuel or waste gas. Learn diagnostic protocols, exact engineering specifications, and real-world efficiency opt",
+  "type": "info",
+  "description": "Lift off in gear and a modern gas engine cuts its fuel, so engine braking uses none, while neutral burns 0.25-0.5 gal an hour. How it compares with braking.",
   "datePublished": "2026-12-30T14:42:06+00:00",
   "dateModified": "2026-12-30T14:42:06+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
-  "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/scangauge-computer.webp",
-  "directAnswer": "Engine braking saves fuel compared to idling down hills because modern electronic control units cut fuel injector pulses to zero when engine RPM exceeds 1,200 with the throttle closed. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "readTime": "9 min read",
+  "products": [
+    {
+      "key": "scangauge-3",
+      "score": 9.5,
+      "bestFor": "Watching fuel cut-off on a live MPG gauge"
+    },
+    {
+      "key": "garmin-dash-cam-67w",
+      "score": 9.2,
+      "bestFor": "A gap warning that helps you lift off early"
+    },
+    {
+      "key": "obdlink-mx-plus",
+      "score": 9.0
+    }
+  ],
+  "intro": "<p>Engine braking saves fuel in a modern gas car. When you lift off the accelerator in gear, the engine computer shuts off the fuel, and a {{link:scangauge-3|live MPG gauge}} will likely jump to its top reading.</p><p>This page explains how fuel cut-off works, how engine braking compares with the brake pedal and with coasting, when it can still cost you gas, and how to use it with a manual, an automatic, paddle shifters, or a hybrid or EV with regenerative braking. It also covers brake wear and the safety limits car makers set.</p>",
+  "directAnswer": "Yes. In a modern fuel-injected gas car, lifting off the accelerator in gear lets the engine computer shut off the fuel, so engine braking burns no gas, says Haynes. Shifting to neutral instead keeps the engine idling on fuel. Engine braking costs gas only indirectly: it slows the car sooner, so lifting off too early can mean pressing the gas again to keep pace.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Vacuum Throttling] -> [DFCO Status] -> [Zero fuel consumption].",
-    "Primary Indicator: Engine braking saves fuel compared to idling down hills because modern electronic control units cut fuel injector pulses...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Fuel cut-off:</b> in gear with your foot off the gas, a modern gas engine gets no fuel, and instant MPG will likely read 99.9 mpg (Haynes).",
+    "<b>Neutral costs fuel:</b> the engine idles, and idling uses 0.25 to 0.5 gallons an hour (fueleconomy.gov).",
+    "<b>Braking habits matter more:</b> aggressive driving, including hard braking, costs 10% to 40% of MPG in stop-and-go traffic (fueleconomy.gov).",
+    "<b>Hybrids and EVs:</b> regenerative braking recovers energy; hard braking uses friction brakes, which recover none.",
+    "<b>Safety limit:</b> Mazda says not to use engine braking on slippery roads or at high speeds, because a sudden downshift could make the tires skid."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Does Engine Braking Save Fuel or Waste Gas",
-      "content": "<p>Engine braking saves fuel compared to idling down hills because modern electronic control units cut fuel injector pulses to zero when engine RPM exceeds 1,200 with the throttle closed.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>does engine braking save fuel or waste gas</strong>, the core mechanical interaction centers on <code>[Vacuum Throttling] -> [DFCO Status] -> [Zero fuel consumption]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "Does engine braking use any fuel?",
+      "content": "<p>No, not in a modern fuel-injected gas car. Haynes explains that when you leave the car in gear and take your foot off the gas, gravity and momentum turn the engine, so the fuel injection can shut down entirely while the accessories keep running.</p><p>Haynes adds that your instant MPG reading will likely go to 99.9 mpg, or whatever the gauge's maximum is. Shift into neutral, or hold the clutch in, and Haynes says the reading still goes way up but never quite as high, because the engine needs fuel to keep idling.</p><div class=\"scroll\"><table><thead><tr><th>Situation</th><th>Fuel while slowing</th><th>Source</th></tr></thead><tbody><tr><td>Modern gas car, in gear, foot off the gas</td><td>Fuel shut off; instant MPG likely shows its maximum</td><td>Haynes</td></tr><tr><td>Same car in neutral or with the clutch in</td><td>Enough fuel to idle smoothly: 0.25 to 0.5 gal per hour</td><td>Haynes; fueleconomy.gov</td></tr><tr><td>Fuel-injected car more than about 25 years old</td><td>Most likely cannot shut the injectors off completely</td><td>Haynes (2018)</td></tr><tr><td>Diesel or hybrid</td><td>Depends on how the computer is programmed</td><td>Haynes</td></tr></tbody></table></div><p>The fuel comes back when you press the accelerator, and when the engine slows to idle. Haynes notes that at idle, in neutral or not, the engine computer gives the engine enough fuel to keep it running smoothly.</p>{{product:scangauge-3}}<p>An instant MPG gauge is the easiest way to see fuel cut-off in your own car: lift off in gear and watch the number jump to the top of its scale.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Does Engine Braking Save Fuel or Waste Gas",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>does engine braking save fuel or waste gas</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "How does engine braking compare with braking and coasting?",
+      "content": "<p>Engine braking uses no fuel, the brake pedal uses no fuel, and coasting in neutral burns idle fuel. In a gas-only car none of the three stores your speed for later; the real fuel saving comes from lifting off early instead of staying on the gas and braking late.</p><figure class=\"diagram\"><img src=\"/assets/images/engine-braking-vs-braking-vs-neutral.webp\" alt=\"Diagram: what each way of slowing down does. Lifting off in gear (engine braking) uses no fuel because the fuel is shut off, recovers no energy in a gas-only car and needs less brake pedal. Coasting in neutral or with the clutch in burns idle fuel, recovers nothing and needs more braking on long hills. Staying on the gas and braking late burns fuel until you brake and uses the brakes most. In a hybrid or EV, lifting off or braking gently lets regenerative braking charge the battery; hard braking uses the friction brakes and recovers little. An instant MPG gauge reads its top value, such as 99.9 mpg, in gear off the gas; idling in neutral uses 0.25 to 0.5 gallons an hour; aggressive driving costs 10% to 40% of city MPG.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Fuel, recovered energy and brake use for each way of slowing down. Sources: Haynes, fueleconomy.gov, ORNL.</figcaption></figure><p>Braking itself does not cost fuel, but it throws away the speed you paid for. fueleconomy.gov describes regenerative braking as recapturing energy normally lost during coasting or braking; a car without it simply loses that energy. fueleconomy.gov counts rapid acceleration and braking as aggressive driving, which can lower gas mileage by roughly 15% to 30% at highway speeds and 10% to 40% in stop-and-go traffic.</p><p>Oak Ridge National Laboratory reported the same ranges in 2017 and says the loss can equal about $0.25 to $1 per gallon.</p><p>Coasting in neutral is a different trade. Haynes notes that in gear, engine braking slows you down a bit, limiting how much energy from gravity you can store, while neutral lets the car roll further but keeps the engine idling. Neutral also costs control. The full comparison, including the states that ban coasting downhill in neutral, is in <a href=\"/coasting-in-neutral-vs-in-gear-fuel-consumption/\">coasting in neutral vs in gear</a>.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>does engine braking save fuel or waste gas</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "When can engine braking waste gas?",
+      "content": "<p>Engine braking wastes gas only indirectly, when it takes away speed you then have to buy back. It can also save less in an older car, and in a hybrid such as the Kia Niro, manual mode switches off the paddle control for regenerative braking.</p><div class=\"scroll\"><table><thead><tr><th>Situation</th><th>Why it can cost fuel</th><th>Better move</th></tr></thead><tbody><tr><td>Lifting off far too early on a flat road</td><td>Engine braking slows the car, so you press the gas again to keep up</td><td>Lift off when you can see you will need to slow</td></tr><tr><td>Downshifting hard before a short dip and a climb</td><td>Extra drag scrubs speed the climb then needs</td><td>Stay in a higher gear and let the car carry its speed safely</td></tr><tr><td>Fuel-injected car older than about 25 years</td><td>Injectors most likely do not shut off completely (Haynes)</td><td>Expect a smaller saving</td></tr><tr><td>Kia Niro hybrid in manual or SPORT mode</td><td>The paddle regen control does not operate (Kia)</td><td>Use D with the regen paddles</td></tr></tbody></table></div><p>The first two rows follow from the Haynes point that engine braking limits how much energy from gravity you can store. They are about timing, not about fuel burned while slowing. The habit that saves the most is looking ahead, so the car slows in gear with the fuel off instead of on the brakes at the last moment.</p>{{product:garmin-dash-cam-67w}}<p>A forward collision warning tells you when the gap ahead is getting short. A bigger gap gives you room to lift off early; see <a href=\"/does-drafting-a-semi-truck-save-gas-safely/\">why tailgating trucks is not a safe way to save gas</a>.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>does engine braking save fuel or waste gas</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "How do you engine brake in a manual, an automatic or with paddle shifters?",
+      "content": "<p>In any car, start by lifting your foot off the accelerator while in gear. For more slowing, a manual driver downshifts; in an automatic you choose a lower gear with the shift lever or paddles. Kia's Sorento plug-in hybrid manual says to keep the engine on and downshift to an appropriate gear for engine braking effect.</p><div class=\"scroll\"><table><thead><tr><th>Transmission</th><th>How to add engine braking</th><th>Maker or agency caution</th></tr></thead><tbody><tr><td>Manual</td><td>Downshift to an appropriate gear</td><td>Kia: never turn the engine off to coast down hills</td></tr><tr><td>Automatic</td><td>Shift to a low gear before a steep hill</td><td>California Driver Handbook advises it</td></tr><tr><td>Paddle shifters (Kia Niro manual mode)</td><td>Pull the left (-) paddle to shift down</td><td>Works in D with SPORT mode; returns to automatic below 2 mph</td></tr><tr><td>Any car on slippery roads</td><td>Brake gently instead</td><td>Mazda: no engine braking on slippery roads or at high speeds</td></tr></tbody></table></div><p>Kia's Niro manual adds two cautions for paddle shifting: sudden engine braking and rapid acceleration could cause a malfunction, and drivers should shift appropriately for road conditions and driving speed. The Niro also returns to automatic shifting when you press the accelerator gently for more than 6 seconds.</p><p>Mazda's CX-50 manual explains the skid risk: shifting down on wet, snowy or frozen roads, or at high speeds, causes sudden engine braking, and the sudden change in tire speed could make the tires skid.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "Do hybrids and electric cars use engine braking?",
+      "content": "<p>They mostly use regenerative braking instead. fueleconomy.gov says regenerative braking uses the forward motion of the wheels to turn the motor, which generates electricity and helps slow the vehicle. Unlike engine braking, it stores energy for later.</p><p>The catch is braking force. fueleconomy.gov tells hybrid and EV drivers to anticipate stops and brake gently or moderately, because hard braking uses the conventional friction brakes, which do not recover energy. Oak Ridge National Laboratory found that hybrids are more sensitive to driving style than conventional gas cars, and pointed to their limits in recapturing energy during hard braking.</p><div class=\"scroll\"><table><thead><tr><th>Car and control</th><th>What it does, per the maker</th></tr></thead><tbody><tr><td>Kia Niro: left paddle</td><td>Increases regenerative braking and deceleration; hold it to reach MAX and stop the vehicle</td></tr><tr><td>Kia Niro: right paddle</td><td>Decreases regenerative braking; hold it to switch the Smart Regeneration System on or off</td></tr><tr><td>Kia Niro: Smart Regeneration</td><td>Sets regenerative braking automatically by road gradient and the vehicle in front</td></tr><tr><td>Honda CR-V hybrid: B range</td><td>Increases the deceleration when you lift off, for downhill and stop-and-go driving</td></tr><tr><td>Mazda CX-50 hybrid: N position</td><td>The high-voltage battery does not charge</td></tr></tbody></table></div><p>Kia lists limits too. The Niro's regen level starts at 0 in D in ECO mode, the paddle control does not operate in N, manual mode or SPORT mode, and ABS and ESC deactivate the regenerative system. When the high-voltage battery is full, the car shows a message that regeneration is unavailable. For how drive modes change these settings, see <a href=\"/fuel-efficiency-differences-between-eco-mode-and-normal/\">eco mode vs normal</a>.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>does engine braking save fuel or waste gas</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "Does engine braking reduce brake wear?",
+      "content": "<p>Yes, it takes work off the brakes, though no maker or agency we found publishes a figure for longer pad life. Honda says the CR-V hybrid's B range reduces the need to apply the brakes, and Kia says that keeping a safe distance to avoid unnecessary braking also reduces brake wear.</p><p>Steep hills are where it matters most. The California Driver Handbook says to shift to low gear before going down a steep hill. The UK Highway Code warns that coasting in neutral or with the clutch down eliminates engine braking, lets speed build quickly downhill, and that increased use of the footbrake can reduce its effectiveness.</p><ul><li>Lift off early so the car slows in gear before you reach for the brake.</li><li>Choose a low gear before a steep descent, not halfway down.</li><li>In a hybrid or EV, brake gently so regeneration does more of the work.</li><li>Use the brake pedal whenever you need to slow quickly. Engine braking is an addition to the brakes, not a replacement.</li></ul>{{product:obdlink-mx-plus}}<p>A phone app fed by an OBD2 adapter can show instant MPG as you practice lifting off earlier, so you can see the fuel cut-off happen on your usual roads.</p>"
+    },
+    {
+      "heading": "Is engine braking safe?",
+      "content": "<p>Yes, when it is smooth and suited to the road. Makers recommend it for slowing and for hills, but warn against sudden downshifts on slippery roads or at high speeds, which could make the tires skid.</p><ol><li>Keep the engine running whenever the car moves. Kia says power steering and power brakes will not function properly without the engine running, and never to turn the engine off to coast down hills.</li><li>Stay in gear rather than coasting in neutral, so engine braking stays available (UK Highway Code rule 122).</li><li>Downshift to an appropriate gear for your speed and the road (Kia).</li><li>On wet, snowy or icy roads, or at high speed, slow down with gentle braking instead of a downshift (Mazda).</li><li>Keep a safe following distance; the California Driver Handbook recommends the three-second rule.</li></ol><p>Engine braking fits with the other low-cost habits on <a href=\"/how-to-get-better-gas-mileage/\">how to get better gas mileage</a>. If you are stopped rather than slowing, the fuel question changes: see <a href=\"/how-much-does-idling-your-car-waste-gas/\">how much gas idling wastes</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/does-engine-braking-save-fuel-or-waste-gas-infographic.webp",
+    "width": 1200,
+    "height": 3588,
+    "alt": "Infographic: does engine braking save fuel? An instant MPG gauge will likely show 99.9 mpg when you lift off in gear, because the engine computer shuts off the fuel (Haynes). Engine braking cuts fuel but recovers no energy; regenerative braking in a hybrid or EV recharges the battery, but hard stops use friction brakes. For more slowing: downshift a manual, choose a low gear before a steep hill in an automatic, use the left paddle for more regen in a Kia Niro, or B range in a Honda CR-V hybrid. Aggressive driving costs 10% to 40% of MPG in stop-and-go traffic, 15% to 30% on the highway, or $0.25 to $1 a gallon (ORNL). Do not use engine braking on slippery roads or at high speeds (Mazda).",
+    "caption": "How engine braking saves fuel, how it compares with regen, and when not to use it."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding does engine braking save fuel or waste gas?",
-      "answer": "The most critical factor is engine braking saves fuel compared to idling down hills because modern electronic control units cut fuel injector pulses to zero when engine rpm exceeds 1,200 with the throttle closed. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Is engine braking bad for your engine or transmission?",
+      "answer": "Not when it is smooth. Kia's Sorento manual tells drivers to downshift to an appropriate gear for engine braking, while its Niro manual warns that sudden engine braking and rapid acceleration could cause a malfunction. Shift to suit road conditions and speed, and avoid abrupt downshifts."
     },
     {
-      "question": "Can ignoring issues with does engine braking save fuel or waste gas cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Does downshifting save gas?",
+      "answer": "Downshifting with your foot off the gas keeps a modern gas engine in fuel cut-off, so it burns no fuel while slowing, says Haynes. It also slows the car faster, so downshift when you need to slow, such as before a steep hill, not on a flat road you want to roll along."
     },
     {
-      "question": "How often should does engine braking save fuel or waste gas be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Is it better to coast in neutral or engine brake?",
+      "answer": "Engine braking in gear uses no fuel in a modern gas car, while neutral keeps the engine idling at 0.25 to 0.5 gallons an hour. The UK Highway Code also warns that coasting removes engine braking and reduces control. Stay in gear."
     },
     {
-      "question": "Does addressing does engine braking save fuel or waste gas directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Do electric cars have engine braking?",
+      "answer": "Electric cars have no engine, but regenerative braking does the same job and stores energy. fueleconomy.gov says it uses the wheels' motion to turn the motor and generate electricity. Hard braking still uses the friction brakes, which recover no energy."
+    },
+    {
+      "question": "Why does my MPG display show 99.9 when I lift off the gas?",
+      "answer": "Because the engine is getting no fuel. Haynes explains that a modern fuel-injected gas engine shuts off fuel when you coast in gear with your foot off the accelerator, so the instant MPG reading jumps to 99.9 mpg or the gauge's maximum."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Haynes: Coast in gear or neutral for better MPG?",
+      "url": "https://us.haynes.com/blogs/tips-tutorials/coast-gear-or-neutral-better-mpg"
+    },
+    {
+      "name": "fueleconomy.gov: Driving more efficiently",
+      "url": "https://www.fueleconomy.gov/feg/driveHabits.jsp"
+    },
+    {
+      "name": "fueleconomy.gov: How hybrids work (regenerative braking)",
+      "url": "https://www.fueleconomy.gov/feg/hybridtech.shtml"
+    },
+    {
+      "name": "fueleconomy.gov: Tips for hybrids, plug-in hybrids and electric vehicles",
+      "url": "https://www.fueleconomy.gov/feg/evtips.shtml"
+    },
+    {
+      "name": "Oak Ridge National Laboratory: Sensible driving saves more gas than drivers think (2017)",
+      "url": "https://www.ornl.gov/news/sensible-driving-saves-more-gas-drivers-think"
+    },
+    {
+      "name": "Kia 2024 Niro owner's manual: Manual mode (paddle shifters)",
+      "url": "https://ownersmanual.kia.com/full_webhelp/SG2/2024/en_US/topics/t00388.html"
+    },
+    {
+      "name": "Kia 2024 Niro owner's manual: Regenerative braking mode",
+      "url": "https://ownersmanual.kia.com/full_webhelp/SG2/2024/en_US/topics/t00389.html"
+    },
+    {
+      "name": "Kia 2023 Sorento plug-in hybrid owner's manual: Economical operation",
+      "url": "https://ownersmanual.kia.com/full_webhelp/MQ4KH/2023/en_US/topics/t00603.html"
+    },
+    {
+      "name": "Honda Info Center: CR-V hybrid B range",
+      "url": "https://www.hondainfocenter.com/2027/CR-V/Feature-Guide/Engine-Chassis-Features/B-Range/"
+    },
+    {
+      "name": "Mazda CX-50 owner's manual: Selector lever",
+      "url": "https://www.mazdausa.com/static/manuals/2026/cx-50/contents/65070100.html"
+    },
+    {
+      "name": "California DMV: California Driver Handbook, safe driving",
+      "url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/"
+    },
+    {
+      "name": "UK Highway Code, rule 122 (coasting)",
+      "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
     }
   ]
 }

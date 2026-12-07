@@ -1,65 +1,138 @@
 {
   "slug": "how-much-does-idling-your-car-waste-gas",
-  "title": "How Much Does Idling Your Car Waste Gas: Technical Guide & Diagnostic Benchmarks",
+  "title": "How Much Gas Does Idling Waste? Cost per Hour and When to Switch Off",
   "categorySlug": "fuel-economy-and-hypermiling",
   "categoryName": "Fuel Economy & Hypermiling",
-  "description": "Comprehensive guide to how much does idling your car waste gas. Learn diagnostic protocols, exact engineering specifications, and real-world efficiency optimi",
+  "type": "info",
+  "description": "An idling car burns 0.2 to 0.5 gallons of gas an hour, or $0.70 to $1.75 at $3.505 a gallon. Idling over 10 seconds uses more fuel than a restart.",
   "datePublished": "2026-12-22T14:59:15+00:00",
   "dateModified": "2026-12-22T14:59:15+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
-  "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/scangauge-computer.webp",
-  "directAnswer": "Idling a modern passenger vehicle consumes between 0.2 and 0.5 gallons of gasoline per hour, making it more fuel-efficient to turn the engine off if stopped for longer than 10 seconds. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "readTime": "9 min read",
+  "products": [
+    {
+      "key": "scangauge-ii",
+      "score": 9.6,
+      "bestFor": "Seeing what idling does to your trip MPG"
+    },
+    {
+      "key": "topdon-bt100-battery-tester",
+      "score": 9.2,
+      "bestFor": "Checking the battery if you switch off at stops"
+    },
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 9.0,
+      "bestFor": "Logging idle time and MPG on your phone"
+    }
+  ],
+  "intro": "<p>An idling engine burns fuel and moves you nowhere. A passenger car uses about 0.2 to 0.5 gallons an hour at idle, and every minute of it lowers your trip MPG, which you can watch happen on a {{link:scangauge-ii|live MPG gauge}}.</p><p>This page gives the measured idle fuel use, what it costs per minute, per hour and per year, when switching off beats idling, how start-stop systems help, and how long to warm up a car in winter. Every number links to its source, and our own cost sums are marked.</p>",
+  "directAnswer": "An idling passenger car burns about 0.2 to 0.5 gallons of gas an hour, depending on engine size, idle speed and air conditioning use, according to Argonne National Laboratory and fueleconomy.gov. At the EIA US average of $3.505 a gallon for the week of Nov 30, 2026, that costs $0.70 to $1.75 an hour (our arithmetic). Argonne found that idling for more than 10 seconds uses more fuel than restarting the engine.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Idle Fuel Burn Rate] -> [Engine Displacement] -> [0.2 to 0.5 gal/hr].",
-    "Primary Indicator: Idling a modern passenger vehicle consumes between 0.2 and 0.5 gallons of gasoline per hour, making it more fuel-efficie...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Fuel per hour:</b> 0.2 to 0.5 gallons for passenger cars (Argonne); 0.25 to 0.5 gallons depending on engine size and AC (fueleconomy.gov).",
+    "<b>Cost per hour:</b> $0.70 to $1.75 at $3.505 a gallon, the EIA average for the week of Nov 30, 2026 (our arithmetic).",
+    "<b>Switch-off rule:</b> idling over 10 seconds uses more fuel than a restart; counting starter wear, any shutdown over 1 minute saves money if you stay near 10 starts a day.",
+    "<b>Winter:</b> most makers say to drive off gently after about 30 seconds; idling gets 0 mpg and the engine warms faster when driven.",
+    "<b>Safety:</b> keep the engine running in traffic, and never run a car in an attached garage, even with the door open (CDC)."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of How Much Does Idling Your Car Waste Gas",
-      "content": "<p>Idling a modern passenger vehicle consumes between 0.2 and 0.5 gallons of gasoline per hour, making it more fuel-efficient to turn the engine off if stopped for longer than 10 seconds.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>how much does idling your car waste gas</strong>, the core mechanical interaction centers on <code>[Idle Fuel Burn Rate] -> [Engine Displacement] -> [0.2 to 0.5 gal/hr]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "How much gas does a car burn while idling?",
+      "content": "<p>A passenger car burns about 0.2 to 0.5 gallons of gas an hour at idle. Argonne National Laboratory found that range across passenger vehicles of different sizes, and found that idle fuel use rises with idle speed.</p><div class=\"scroll\"><table><thead><tr><th>Source</th><th>What was measured</th><th>Idle fuel use</th></tr></thead><tbody><tr><td>Argonne National Laboratory</td><td>Passenger vehicles across a range of sizes</td><td>0.2 to 0.5 gal per hour</td></tr><tr><td>fueleconomy.gov (US DOE and EPA)</td><td>Depends on engine size and air conditioner use</td><td>0.25 to 0.5 gal per hour</td></tr><tr><td>Argonne test cell</td><td>2011 Ford Fusion, 2.5-liter 4-cylinder, at 21&deg;C</td><td>0.279 cc per second, about 0.27 gal per hour (our arithmetic)</td></tr></tbody></table></div><p>The Fusion figure converts like this: 0.279 cc a second is about 1,004 cc, or 1.0 liter, an hour, which is about 0.27 US gallons (our arithmetic). Argonne tested that car at 21&deg;C, about 70&deg;F, and notes that its data come from one vehicle at one temperature. Hot and cold weather, and the climate control load that comes with them, are likely to change the results.</p><p>Two things push a car toward the top of the range: a bigger engine and the air conditioner. fueleconomy.gov names both. For how much the AC costs while you drive, see <a href=\"/how-much-does-ac-really-reduce-gas-mileage/\">how much AC really reduces gas mileage</a>.</p>{{product:scangauge-ii}}<p>A live gauge makes idle waste visible: the trip average drops while the car sits still with the engine running, because idling covers no miles.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for How Much Does Idling Your Car Waste Gas",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>how much does idling your car waste gas</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "What does an hour of idling cost?",
+      "content": "<p>At $3.505 a gallon, the EIA US average for regular gas in the week of Nov 30, 2026, one hour of idling costs about $0.70 to $1.75 (our arithmetic). That is about 1 to 3 cents a minute.</p><figure class=\"diagram\"><img src=\"/assets/images/idling-fuel-use-per-hour.webp\" alt=\"Diagram: idle fuel use in gallons per hour. Argonne National Laboratory measured 0.2 to 0.5 gallons an hour for passenger cars of all sizes; fueleconomy.gov gives 0.25 to 0.5 gallons an hour depending on engine size and AC use; Argonne's 2.5-liter Ford Fusion test car used about 0.27 gallons an hour. Idling for 10 seconds uses the fuel of one restart. One hour of idling costs $0.70 to $1.75 at $3.505 a gallon (our arithmetic). In winter, drive off gently after about 30 seconds.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Idle fuel use per hour from Argonne and fueleconomy.gov, and what an hour costs at the EIA average gas price for the week of Nov 30, 2026.</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>Idle fuel use</th><th>Gallons per hour</th><th>Cost per hour at $3.505</th><th>Cost per minute</th></tr></thead><tbody><tr><td>Low end (Argonne)</td><td>0.2</td><td>$0.70</td><td>about $0.01</td></tr><tr><td>Low end (fueleconomy.gov)</td><td>0.25</td><td>$0.88</td><td>about $0.015</td></tr><tr><td>Argonne Ford Fusion</td><td>0.27</td><td>$0.93</td><td>about $0.015</td></tr><tr><td>High end (both sources)</td><td>0.5</td><td>$1.75</td><td>about $0.03</td></tr></tbody></table></div><p>All costs in this table are our arithmetic: gallons per hour times $3.505. fueleconomy.gov gives a similar estimate of what switching off saves: $0.01 to $0.03 a minute with the AC off and $0.02 to $0.04 a minute with it on, at an assumed $3.64 a gallon.</p><p>Small daily habits add up over a year. Using the 0.25 to 0.5 gallon-an-hour range:</p><div class=\"scroll\"><table><thead><tr><th>Idling per day</th><th>Gallons per year</th><th>Cost per year at $3.505</th></tr></thead><tbody><tr><td>5 minutes</td><td>7.6 to 15.2</td><td>$26.65 to $53.31</td></tr><tr><td>10 minutes</td><td>15.2 to 30.4</td><td>$53.31 to $106.61</td></tr><tr><td>15 minutes</td><td>22.8 to 45.6</td><td>$79.96 to $159.92</td></tr></tbody></table></div><p>These yearly figures are our arithmetic and assume the same idle time every day of the year at a steady gas price.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>how much does idling your car waste gas</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "Is it better to idle or turn the engine off?",
+      "content": "<p>Turn the engine off when you are parked or waiting outside traffic for more than about a minute. Keep it running in traffic. Argonne found that idling for more than 10 seconds uses more fuel, and emits more carbon dioxide, than restarting the engine.</p><p>Fuel is only part of the cost. A restart also wears the starter, so fueleconomy.gov folds that in, citing an Argonne study of starting system components:</p><ul><li>It only takes about 10 seconds worth of fuel to restart a vehicle.</li><li>Limit engine starts to about 10 a day on average, unless the vehicle has a start-stop system. Going over now and then should not cause excessive starter wear.</li><li>As long as you stay within about 10 starts a day, any shutdown longer than 1 minute saves money.</li><li>Limit electric accessories while the engine is off, especially during long shutdowns.</li><li>Drive at least 5 miles between start cycles to fully recharge the battery.</li></ul><p>Where to switch off: Argonne says idling in traffic is necessary for safety, but cars can be turned off while waiting for passengers. Kia's Niro owner's manual gives the same advice: if you are waiting and not in traffic, turn off the engine and restart only when you are ready to go. Argonne also notes that parking and walking into a restaurant, instead of idling in a drive-through line, is an option.</p>{{product:topdon-bt100-battery-tester}}<p>Restarts draw on the battery, which is why fueleconomy.gov says to drive at least 5 miles between starts so it can fully recharge. See <a href=\"/how-long-does-a-car-battery-last/\">how long a car battery lasts</a> for the signs of a weak one.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>how much does idling your car waste gas</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "Do start-stop systems save gas at red lights?",
+      "content": "<p>Yes, they cut idle fuel. fueleconomy.gov says automatic stop-start shuts off the engine when the vehicle comes to a stop and restarts it when the accelerator is pressed, which reduces wasted energy from idling. It gives no single percentage; the saving grows with the time you spend stopped with the engine off.</p><p>Start-stop is the safe way to stop idling in traffic: the car decides when to shut off and restarts on its own as you move off. Honda's Idle-Stop on the CR-V LX, EX and EX-L trims is a typical example:</p><ul><li>The engine shuts off after the car brakes to a stop for at least two seconds.</li><li>It starts again by itself when the driver releases the brake pedal.</li><li>A button near the shift lever switches the system off, because Honda notes it may not be desirable in certain traffic conditions.</li></ul><p>Because fueleconomy.gov exempts start-stop cars from its 10-starts-a-day guide, there is no need to switch the engine off by hand at lights in such a car. Leaving the system on is what saves the fuel. The How Hybrids Work page on fueleconomy.gov lists automatic stop-start among hybrid technologies, so most hybrids also avoid idling at stops.</p><p>Eco mode works on a different loss. It softens throttle response while you are moving; see <a href=\"/fuel-efficiency-differences-between-eco-mode-and-normal/\">eco mode vs normal</a> for what it changes.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "How long should you warm up your car in winter?",
+      "content": "<p>About 30 seconds. fueleconomy.gov says most manufacturers recommend driving off gently after about 30 seconds. The engine warms up faster being driven, which lets the heat come on sooner. Idling to warm up gets 0 miles per gallon.</p><p>Argonne's test car showed the same thing: the vehicle warmed up faster when driving than when idling.</p><p>Cold weather costs fuel on its own. In city driving, fueleconomy.gov says a conventional gasoline car's gas mileage is roughly 15% lower at 20&deg;F, and it can drop as much as 24% on short trips of 3 to 4 miles. A long warm-up adds idle fuel on top of that loss.</p><div class=\"scroll\"><table><thead><tr><th>Winter habit</th><th>What the sources say</th></tr></thead><tbody><tr><td>Long idle warm-up</td><td>Gets 0 mpg; minimize it (fueleconomy.gov)</td></tr><tr><td>Drive off gently after about 30 seconds</td><td>Most manufacturers recommend it (fueleconomy.gov)</td></tr><tr><td>Park somewhere warmer, such as a garage</td><td>Raises the starting temperature of the engine and cabin (fueleconomy.gov)</td></tr><tr><td>Run the engine in an attached garage</td><td>Never, even with the door open (CDC)</td></tr></tbody></table></div><p>The garage rule is about carbon monoxide. The CDC says never run your car or truck inside a garage attached to a house, even with the garage door open.</p><p>Electric cars have no engine to idle, but heating still uses battery energy. fueleconomy.gov suggests pre-heating the cabin while the car is plugged in. See <a href=\"/how-much-does-cold-weather-reduce-ev-range/\">how much cold weather reduces EV range</a>.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>how much does idling your car waste gas</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "How much fuel does idling waste across the US?",
+      "content": "<p>More than 6 billion gallons a year. The US Department of Energy's Alternative Fuels Data Center says passenger cars, light-duty trucks and medium- and heavy-duty vehicles burn more than 6 billion gallons of diesel and gasoline a year without moving. Roughly half of that is wasted by people idling their passenger vehicles.</p><p>Argonne puts the personal habit in numbers: if each car in the United States idles just 6 minutes a day, about 3 billion gallons of fuel are wasted a year, costing drivers $10 billion or more.</p><div class=\"scroll\"><table><thead><tr><th>Measure</th><th>Figure</th><th>Source</th></tr></thead><tbody><tr><td>Fuel idled away by all US vehicles</td><td>More than 6 billion gallons a year</td><td>AFDC</td></tr><tr><td>Share from passenger vehicles</td><td>Roughly half</td><td>AFDC</td></tr><tr><td>If every car idled 6 minutes a day</td><td>About 3 billion gallons, $10 billion or more a year</td><td>Argonne</td></tr></tbody></table></div><p>The AFDC adds that idling increases engine wear, and that even small cuts in idling time bring noticeable benefits, including less wear and less pollution.</p>"
+    },
+    {
+      "heading": "How can you cut idling without cutting corners on safety?",
+      "content": "<p>Cut the idling you choose, not the idling traffic forces on you. These steps follow the sources above:</p><ol><li>Switch off when parked or waiting for a passenger for more than about a minute (fueleconomy.gov, Argonne).</li><li>Park and walk in instead of waiting in a long drive-through line (Argonne).</li><li>Keep the engine running in moving or stop-and-go traffic, and let a start-stop system handle red lights (Argonne, Kia).</li><li>In winter, drive off gently after about 30 seconds instead of idling to warm up (fueleconomy.gov).</li><li>Never warm up a car in an attached garage (CDC).</li><li>Use fewer electric accessories while the engine is off, and drive at least 5 miles between starts (fueleconomy.gov).</li></ol>{{product:veepeak-obdcheck-ble-plus}}<p>Coasting in neutral is another hidden idle: the engine keeps burning fuel to stay running, while coasting in gear can cut fuel to the injectors. See <a href=\"/coasting-in-neutral-vs-in-gear-fuel-consumption/\">coasting in neutral vs in gear</a>, and for the full list of habits that save fuel, <a href=\"/how-to-get-better-gas-mileage/\">how to get better gas mileage</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/how-much-does-idling-your-car-waste-gas-infographic.webp",
+    "width": 1200,
+    "height": 3245,
+    "alt": "Infographic: how much gas idling wastes. Argonne found that more than 10 seconds of idling burned more fuel than restarting the engine in its 2011 Ford Fusion test car. One hour of idling costs $0.70 at 0.2 gallons an hour, $0.93 for the Fusion at 0.27, and $1.75 at 0.5, at $3.505 a gallon (our arithmetic). US vehicles idle away more than 6 billion gallons a year, about half from passenger vehicles; 6 minutes a day per car costs $10 billion or more a year. Start-stop systems shut off automatically; by hand, switch off for stops over 1 minute when not in traffic. In winter, drive off gently after about 30 seconds. Never run a car in an attached garage (CDC).",
+    "caption": "Idle fuel use and cost, when to switch off, and how to warm up a car in winter."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding how much does idling your car waste gas?",
-      "answer": "The most critical factor is idling a modern passenger vehicle consumes between 0.2 and 0.5 gallons of gasoline per hour, making it more fuel-efficient to turn the engine off if stopped for longer than 10 seconds. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Is it better to idle or turn off your car?",
+      "answer": "Turn it off for stops of more than about a minute when you are parked or waiting outside traffic. Argonne found that idling past 10 seconds uses more fuel than a restart, and fueleconomy.gov says shutdowns over 1 minute save money once starter wear is counted. Keep the engine running in traffic."
     },
     {
-      "question": "Can ignoring issues with how much does idling your car waste gas cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Does idling damage your engine?",
+      "answer": "The US Department of Energy's Alternative Fuels Data Center says idling wastes fuel and increases engine wear, and that small reductions in idling time bring benefits including less engine wear. It gives no figure for how much wear an hour of idling adds."
     },
     {
-      "question": "How often should how much does idling your car waste gas be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "How much gas does idling for 10 minutes use?",
+      "answer": "About 0.04 to 0.08 gallons, using fueleconomy.gov's range of 0.25 to 0.5 gallons an hour. At $3.505 a gallon, the EIA average for the week of Nov 30, 2026, that costs about $0.15 to $0.29 (our arithmetic)."
     },
     {
-      "question": "Does addressing how much does idling your car waste gas directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Does running the AC while idling use more gas?",
+      "answer": "Yes. fueleconomy.gov says idle fuel use depends on engine size and air conditioner use. Its estimate of what switching off saves is $0.01 to $0.03 a minute with the AC off and $0.02 to $0.04 a minute with the AC on, at $3.64 a gallon."
+    },
+    {
+      "question": "Is it OK to warm up a car for 5 minutes?",
+      "answer": "It is not needed. fueleconomy.gov says most manufacturers recommend driving off gently after about 30 seconds, and the engine warms faster when driven. Five minutes of idling burns about 0.02 to 0.04 gallons at 0.25 to 0.5 gallons an hour (our arithmetic) and gets 0 mpg."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Argonne National Laboratory (Gaines, Rask and Keller): Which Is Greener: Idle, or Stop and Restart?",
+      "url": "https://afdc.energy.gov/uploads/publication/which_is_greener.pdf"
+    },
+    {
+      "name": "fueleconomy.gov: Driving more efficiently (idling and restarts)",
+      "url": "https://www.fueleconomy.gov/feg/driveHabits.jsp"
+    },
+    {
+      "name": "fueleconomy.gov: Fuel economy in cold weather",
+      "url": "https://www.fueleconomy.gov/feg/coldweather.shtml"
+    },
+    {
+      "name": "fueleconomy.gov: How hybrids work (automatic stop-start)",
+      "url": "https://www.fueleconomy.gov/feg/hybridtech.shtml"
+    },
+    {
+      "name": "fueleconomy.gov: Tips for hybrids, plug-in hybrids and electric vehicles",
+      "url": "https://www.fueleconomy.gov/feg/evtips.shtml"
+    },
+    {
+      "name": "Alternative Fuels Data Center (US DOE): Idle reduction basics",
+      "url": "https://afdc.energy.gov/conserve/idle_reduction_basics.html"
+    },
+    {
+      "name": "US Energy Information Administration: Gasoline and diesel fuel update",
+      "url": "https://www.eia.gov/petroleum/gasdiesel/"
+    },
+    {
+      "name": "Honda Info Center: CR-V Idle-Stop system",
+      "url": "https://www.hondainfocenter.com/2027/CR-V/Feature-Guide/Engine-Chassis-Features/Idle-Stop-System/"
+    },
+    {
+      "name": "Kia 2024 Niro owner's manual: Economical operation",
+      "url": "https://ownersmanual.kia.com/full_webhelp/SG2/2024/en_US/topics/t00438.html"
+    },
+    {
+      "name": "CDC: Carbon monoxide poisoning basics",
+      "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
     }
   ]
 }

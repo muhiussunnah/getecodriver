@@ -1,65 +1,152 @@
 {
   "slug": "does-drafting-a-semi-truck-save-gas-safely",
-  "title": "Does Drafting A Semi Truck Save Gas Safely: Technical Guide & Diagnostic Benchmarks",
+  "title": "Does Drafting a Semi Truck Save Gas? Only at Gaps Too Close to Be Safe",
   "categorySlug": "fuel-economy-and-hypermiling",
   "categoryName": "Fuel Economy & Hypermiling",
-  "description": "Comprehensive guide to does drafting a semi truck save gas safely. Learn diagnostic protocols, exact engineering specifications, and real-world efficiency opt",
+  "type": "info",
+  "description": "Drafting a semi saves gas only within about 60 feet, far inside the 3-4 second safe gap (381 ft at 65 mph). Slowing 5-10 mph saves 7-14% safely.",
   "datePublished": "2026-12-12T21:22:54+00:00",
   "dateModified": "2026-12-12T21:22:54+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
   "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/scangauge-computer.webp",
-  "directAnswer": "Drafting behind a semi-truck at an unsafe 10-foot distance reduces fuel consumption by up to 39%, but maintaining a safe 100-foot following distance yields negligible aerodynamic gain while increasing collision risk. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "products": [
+    {
+      "key": "garmin-dash-cam-67w",
+      "score": 9.5,
+      "bestFor": "A warning when the gap ahead gets too short"
+    },
+    {
+      "key": "scangauge-ii",
+      "score": 9.4,
+      "bestFor": "Seeing the safe fuel savings live"
+    },
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 9.2
+    },
+    {
+      "key": "garmin-drivesmart",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>Drafting a semi truck does cut a car's air drag, but only at gaps where no human driver can stop in time. The fuel benefit fades well before you reach a safe following distance. This page gives the published numbers, the risks behind them and safer habits that save as much fuel or more. If you want a car that warns you when the gap ahead shrinks, a {{link:garmin-dash-cam-67w|dash cam with forward collision warning}} does that job.</p><p>The short version: do not draft trucks. Stay three to four seconds back, and get your savings from speed, smooth driving and tire pressure instead, as laid out in <a href=\"/how-to-get-better-gas-mileage/\">how to get better gas mileage</a>.</p>",
+  "directAnswer": "Drafting a semi truck saves gas only at gaps that are unsafe for a human driver. A GoEngineer simulation at 65 mph found no drag benefit beyond about 60 feet and about a 3.3% MPG gain at 30 feet. A safe gap is 3 to 4 seconds, which is 286 to 381 feet at 65 mph. Do not draft. Slowing down 5 to 10 mph saves 7% to 14%, says fueleconomy.gov.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Drafting Slipstream] -> [Following Distance] -> [100ft safe 10% vs 10ft crash].",
-    "Primary Indicator: Drafting behind a semi-truck at an unsafe 10-foot distance reduces fuel consumption by up to 39%, but maintaining a safe...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Where drafting works:</b> within about 60 feet at 65 mph, which is under 1 second behind the truck.",
+    "<b>Safe gap:</b> 3 seconds (California) to 4 seconds (Pennsylvania), or 286 to 381 feet at 65 mph.",
+    "<b>Truck platoons:</b> NREL's trailing truck saved 2.8% to 9.7% at 20 to 75 feet, but used radar, radio links and automatic braking.",
+    "<b>Blind spot:</b> a truck's rear No-Zone reaches nearly 200 feet, says Utah DOT.",
+    "<b>Safer savings:</b> slowing down 5 to 10 mph saves 7% to 14%, per fueleconomy.gov."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Does Drafting A Semi Truck Save Gas Safely",
-      "content": "<p>Drafting behind a semi-truck at an unsafe 10-foot distance reduces fuel consumption by up to 39%, but maintaining a safe 100-foot following distance yields negligible aerodynamic gain while increasing collision risk.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>does drafting a semi truck save gas safely</strong>, the core mechanical interaction centers on <code>[Drafting Slipstream] -> [Following Distance] -> [100ft safe 10% vs 10ft crash]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "Does drafting behind a semi truck really save gas?",
+      "content": "<p>Yes, drafting behind a semi truck reduces a car's air drag and can raise its MPG. The catch is distance: the published results below all come from gaps of 100 feet or less. At 55 to 65 mph, 100 feet is only 1 to 1.2 seconds behind the truck (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>Source</th><th>Vehicle and speed</th><th>Gap</th><th>Result</th></tr></thead><tbody><tr><td>GoEngineer (SOLIDWORKS simulation)</td><td>Car, 65 mph</td><td>Over 60 ft</td><td>Drag about the same as open road</td></tr><tr><td>GoEngineer (SOLIDWORKS simulation)</td><td>Car, 65 mph</td><td>30 ft</td><td>Drag down 6.6%, about 3.3% better MPG</td></tr><tr><td>GoEngineer (SOLIDWORKS simulation)</td><td>Car, 65 mph</td><td>5 ft</td><td>Drag down to about half</td></tr><tr><td>MythBusters, \"Big Rig Myths\"</td><td>Car, 55 mph</td><td>100 ft</td><td>32.0 to 35.5 mpg (11%)</td></tr><tr><td>MythBusters, \"Big Rig Myths\"</td><td>Car, 55 mph</td><td>10 ft</td><td>32.0 to 44.5 mpg (39%)</td></tr><tr><td>NREL track tests</td><td>Semi behind semi, 55 to 70 mph</td><td>20 to 75 ft</td><td>Trailing truck saved 2.8% to 9.7%</td></tr></tbody></table></div><p>The sources do not agree on how far the effect reaches. The TV test measured 11% at 100 feet, while the simulation found almost no effect past 60 feet. Both agree on the shape: the closer you follow, the bigger the gain. The MythBusters team warned viewers not to try it.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Does Drafting A Semi Truck Save Gas Safely",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>does drafting a semi truck save gas safely</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "How close do you have to follow for drafting to work?",
+      "content": "<p>You have to follow within about 60 feet for drafting to matter, according to the GoEngineer simulation at 65 mph. At 65 mph a car covers about 95 feet every second, so 60 feet is about 0.6 seconds and 30 feet is about 0.3 seconds (our arithmetic).</p><figure class=\"diagram\"><img src=\"/assets/images/does-drafting-a-semi-truck-save-gas-safely-gap.webp\" alt=\"Diagram: distances behind a semi truck in feet. A simulation at 65 mph found drag drops only within about 60 feet; NREL truck platoons ran at 20 to 75 feet with automatic braking; the rear blind spot reaches about 200 feet (Utah DOT); the 3-second rule gives 286 feet and the 4-second rule 381 feet at 65 mph. About 3.3% MPG gain at 30 feet versus 7% to 14% from slowing down 5 to 10 mph.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>The drafting zone sits far inside the safe following gap and inside the truck's blind spot.</figcaption></figure><p>Safe following rules are measured in seconds, not feet. California's driver handbook uses a three-second rule. Pennsylvania's driver manual asks for at least four seconds on dry pavement, and more behind a large vehicle that blocks your view. At 65 mph, three seconds is about 286 feet and four seconds is about 381 feet (our arithmetic).</p><p>That means the drafting zone sits at least five times closer than a safe gap. There is no distance that is both safe and fuel-saving.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>does drafting a semi truck save gas safely</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "Why is following a semi truck closely so dangerous?",
+      "content": "<p>Following a semi truck closely is dangerous because you cannot see ahead, the truck driver cannot see you and you have no time to react. Each of these risks gets worse as the gap shrinks.</p><ul><li><b>The blind spot.</b> Utah DOT's Truck Smart program says a truck's rear blind spot extends nearly 200 feet from the back of the truck. A drafting car sits deep inside it.</li><li><b>Reaction time.</b> US road design assumes a perception-reaction time of 2.5 seconds, the FHWA says. At 65 mph a car travels about 238 feet in 2.5 seconds before the brakes even engage (our arithmetic). A 30-foot gap is gone in 0.3 seconds.</li><li><b>Stopping distance.</b> Utah DOT says a 4,000-pound car needs 316 feet to stop from 65 mph, and a loaded 80,000-pound truck needs 525 feet. Those figures assume normal braking. A truck that hits a stalled car or a crash ahead stops much sooner, and your car still needs its full distance plus your reaction time.</li><li><b>No view ahead.</b> A trailer hides brake lights, crashes and debris in front of it. Pennsylvania's manual says to leave extra room behind large vehicles so you can see around them.</li><li><b>Debris and tire pieces.</b> The AAA Foundation for Traffic Safety estimates road debris was a factor in 319,724 crashes, 32,802 injuries and 433 deaths in the US from 2018 to 2023. Its research says crashes where drivers swerved to avoid debris tended to be more severe.</li><li><b>Tire blowouts.</b> When a truck tire fails, pieces of tread can land in the lane behind it. A car 30 feet back has about 0.3 seconds to react at 65 mph (our arithmetic).</li></ul><p>A rear-end crash into a trailer is also worse than one into a car. The FMCSA warns that because trucks sit high off the ground, a car that fails to stop in time can slide under the truck.</p>{{product:garmin-dash-cam-67w}}"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>does drafting a semi truck save gas safely</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "How far back should you stay behind a semi truck?",
+      "content": "<p>Stay at least 3 to 4 seconds behind a semi truck, and more on wet roads or when the truck blocks your view. At 65 mph that is 286 to 381 feet. A simple visual check: you should be able to see the truck driver's face in the truck's side mirror.</p><div class=\"scroll\"><table><thead><tr><th>Speed</th><th>Feet per second</th><th>3-second gap</th><th>4-second gap</th></tr></thead><tbody><tr><td>55 mph</td><td>80.7</td><td>242 ft</td><td>323 ft</td></tr><tr><td>65 mph</td><td>95.3</td><td>286 ft</td><td>381 ft</td></tr><tr><td>75 mph</td><td>110.0</td><td>330 ft</td><td>440 ft</td></tr></tbody></table></div><p>The table is our arithmetic: speed in mph times 5,280 feet, divided by 3,600 seconds, times the gap in seconds. Pennsylvania's manual also asks for a longer gap on wet or slippery roads, when driving downhill and when following a driver with a heavy load or trailer.</p><p>Count the gap like this:</p><ol><li>Pick a fixed point ahead, such as a sign or a road marking.</li><li>When the truck's rear bumper passes it, start counting \"one thousand one, one thousand two\".</li><li>If you reach the point before you count to four, drop back.</li><li>Add a second or more in rain, at night and on downhill grades.</li></ol>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "Why can trucks platoon closely when cars should not draft?",
+      "content": "<p>Trucks in platooning tests follow closely because machines, not people, control the gap. In NREL's track tests the trucks used a Peloton Technology system with radar sensing, truck-to-truck radio (DSRC) and control of braking and engine torque.</p><p>NREL tested two linked Class 8 trucks at 55 to 70 mph, with gaps of 20 to 75 feet and weights of 65,000 and 80,000 pounds. The lead truck saved 2.7% to 5.3%, the trailing truck 2.8% to 9.7% and the pair 3.7% to 6.4% together. The best team result came at 55 mph and a 30-foot gap.</p><p>Close following also has side effects for the rear vehicle. NREL found the trailing truck's savings were highest, 8.4% to 9.7%, in runs where its engine cooling fan did not switch on. Less air reaches the radiator in the wake of the truck ahead. A car with a driver has none of the automated link, so the numbers do not transfer to everyday driving.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>does drafting a semi truck save gas safely</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "How can you save the same fuel without drafting?",
+      "content": "<p>You can save more fuel than drafting by slowing down and driving smoothly. fueleconomy.gov says slowing down 5 to 10 mph improves fuel economy by 7% to 14%. That beats the roughly 3.3% simulated gain from following a truck at 30 feet.</p><div class=\"scroll\"><table><thead><tr><th>Habit</th><th>Fuel economy effect</th><th>Source</th></tr></thead><tbody><tr><td>Slow down 5 to 10 mph on the highway</td><td>7% to 14% better</td><td>fueleconomy.gov</td></tr><tr><td>Stop aggressive driving (highway)</td><td>15% to 30% better</td><td>fueleconomy.gov</td></tr><tr><td>Remove a large roof box (highway)</td><td>Avoids a 6% to 17% loss</td><td>fueleconomy.gov</td></tr><tr><td>Use a driver feedback device</td><td>About 3% better</td><td>fueleconomy.gov</td></tr><tr><td>Drafting a truck at 30 ft</td><td>About 3.3% better, unsafe</td><td>GoEngineer simulation</td></tr></tbody></table></div><p>A live MPG gauge shows these gains as they happen. Watching instant MPG drop as you speed up is a strong nudge to ease off.</p>{{product:scangauge-ii}}<p>Cruise control helps hold a steady speed; fueleconomy.gov says it will save gas in most cases. For how it behaves on hills, read <a href=\"/does-cruise-control-waste-gas/\">whether cruise control wastes gas</a>. To pick your cruising speed, see <a href=\"/most-fuel-efficient-highway-speed/\">the most fuel-efficient highway speed</a>.</p>"
+    },
+    {
+      "heading": "What else should you check before a long highway drive?",
+      "content": "<p>Check tire pressure before a long highway drive, because it affects both fuel use and blowout risk. fueleconomy.gov says keeping tires at the right pressure can improve gas mileage by up to 3%.</p><ul><li><b>Tire pressure.</b> Check it cold, using the door-jamb number, not the number on the tire sidewall.</li><li><b>Roof boxes.</b> Take them off when you do not need them; fueleconomy.gov says a large roof box can cut highway fuel economy by 6% to 17%.</li><li><b>Route and timing.</b> Plan around heavy traffic so you spend less time in stop-and-go driving, where aggressive driving costs 10% to 40%, per fueleconomy.gov.</li></ul>{{product:astroai-digital-tire-gauge}}<p>For the pressure-to-MPG numbers, see <a href=\"/how-much-does-tire-pressure-affect-mpg/\">how much tire pressure affects MPG</a>. Roof racks are covered in <a href=\"/do-roof-racks-hurt-gas-mileage/\">do roof racks hurt gas mileage</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/does-drafting-a-semi-truck-save-gas-safely-infographic.webp",
+    "width": 1200,
+    "height": 3408,
+    "alt": "Infographic: does drafting a semi truck save gas? Only at unsafe gaps. MythBusters measured 39% at 10 feet and 11% at 100 feet at 55 mph; NREL platoon trucks saved up to 9.7% at 20 to 75 feet with automatic braking; a simulation found about 3.3% at 30 feet. The 4-second rule gives 381 feet at 65 mph. Slowing down 5 to 10 mph saves 7% to 14% (fueleconomy.gov). The rear blind spot reaches about 200 feet and road debris caused 433 deaths from 2018 to 2023.",
+    "caption": "Drafting gains, the safe gap and the safe way to save fuel, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding does drafting a semi truck save gas safely?",
-      "answer": "The most critical factor is drafting behind a semi-truck at an unsafe 10-foot distance reduces fuel consumption by up to 39%, but maintaining a safe 100-foot following distance yields negligible aerodynamic gain while increasing collision risk. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "How many feet should you stay behind a semi truck at 65 mph?",
+      "answer": "Stay at least 286 to 381 feet back, which is the 3- to 4-second rule at 65 mph (our arithmetic). Leave more on wet roads, downhill and at night. If you cannot see the driver's face in the truck's mirror, you are too close."
     },
     {
-      "question": "Can ignoring issues with does drafting a semi truck save gas safely cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Does the truck in front also save fuel when a car follows it?",
+      "answer": "In NREL's truck platooning tests, the lead truck saved 2.7% to 5.3% when a second semi followed 20 to 75 feet behind. NREL measured this only with a truck behind. The result does not apply to a car, and that gap is not safe for a human driver."
     },
     {
-      "question": "How often should does drafting a semi truck save gas safely be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Can rocks and tire pieces from a truck damage my car?",
+      "answer": "Yes. Debris is a real crash risk: the AAA Foundation estimates road debris was a factor in 319,724 US crashes and 433 deaths from 2018 to 2023. A longer gap gives you time to see objects and steer around them safely."
     },
     {
-      "question": "Does addressing does drafting a semi truck save gas safely directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Does drafting help electric cars and hybrids more?",
+      "answer": "Drafting lowers air drag the same way for any car, so an EV or hybrid would also use a little less energy. The safety problem is identical. Slowing down 5 to 10 mph is the safer way to stretch range or MPG."
+    },
+    {
+      "question": "Is it illegal to draft a semi truck?",
+      "answer": "Following too closely is a traffic violation. California Vehicle Code section 21703 bans following another vehicle more closely than is reasonable and prudent for the speed, traffic and road. State manuals set 3- to 4-second gaps, or 286 to 381 feet at 65 mph."
+    }
+  ],
+  "sources": [
+    {
+      "name": "NREL via OSTI: Effect of platooning on fuel consumption of Class 8 vehicles (Lammert et al.)",
+      "url": "https://www.osti.gov/biblio/1160183"
+    },
+    {
+      "name": "GoEngineer: SOLIDWORKS Flow Simulation of semi-truck drafting and drag",
+      "url": "https://www.goengineer.com/blog/solidworks-flow-simulation-semi-truck-drafting-drag-impacts"
+    },
+    {
+      "name": "MythBusters \"Big Rig Myths\" drafting results (NOVA lab report)",
+      "url": "https://pressbooks.nvcc.edu/app/uploads/sites/11/2018/05/Drafting-Behind-Big-Rigs-Mythbusters-Report.pdf"
+    },
+    {
+      "name": "Pennsylvania Driver's Manual: Managing space (four-second rule)",
+      "url": "https://www.pa.gov/en/agencies/dmv/driver-services/pennsylvania-drivers-manual/online-drivers-manual/everyday-driving-skills/managing-space.html"
+    },
+    {
+      "name": "California Driver's Handbook: Safe driving (three-second rule)",
+      "url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/"
+    },
+    {
+      "name": "Utah DOT Truck Smart: Know the No-Zones",
+      "url": "https://trucksmart.udot.utah.gov/know-the-no-zones/"
+    },
+    {
+      "name": "Utah DOT Truck Smart: Stopping distances (car and loaded truck at 65 mph)",
+      "url": "https://trucksmart.udot.utah.gov/stopping-distances/"
+    },
+    {
+      "name": "FHWA: Speed Concepts Informational Guide, chapter 4 (2.5-second perception-reaction time)",
+      "url": "https://highways.dot.gov/safety/speed-management/speed-concepts-informational-guide/chapter-4-engineering-and-technical"
+    },
+    {
+      "name": "FMCSA Our Roads, Our Safety: Tips for driving safely around large trucks",
+      "url": "https://www.fmcsa.dot.gov/ourroads/tips-driving-safely-around-large-trucks-or-buses"
+    },
+    {
+      "name": "California Vehicle Code section 21703 (following too closely)",
+      "url": "https://law.justia.com/codes/california/code-veh/division-11/chapter-3/article-2/section-21703/"
+    },
+    {
+      "name": "AAA Foundation for Traffic Safety: The safety impact of road debris (2025)",
+      "url": "https://aaafoundation.org/the-safety-impact-of-road-debris/"
+    },
+    {
+      "name": "fueleconomy.gov: Driving more efficiently",
+      "url": "https://www.fueleconomy.gov/feg/driveHabits.jsp"
+    },
+    {
+      "name": "Get Eco Driver arithmetic: feet per second and following gaps at 55, 65 and 75 mph"
     }
   ]
 }

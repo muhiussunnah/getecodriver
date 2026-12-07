@@ -1,0 +1,135 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/does-engine-braking-save-fuel-or-waste-gas-infographic.webp",
+  "slug": "does-engine-braking-save-fuel-or-waste-gas",
+  "kicker": "Driving habits",
+  "title": "Does engine braking save fuel?",
+  "subtitle": "What happens to fuel when you lift off in gear, how it compares with braking and coasting, and how hybrids recover energy.",
+  "hero": {
+    "value": "99.9 mpg",
+    "label": "is what an instant MPG gauge will likely show when you lift off in gear, because the engine computer shuts off the fuel",
+    "note": "Haynes: modern fuel-injected gas engines cut fuel when coasting in gear"
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Engine braking vs regenerative braking",
+      "icon": "car",
+      "left": {
+        "title": "Engine braking",
+        "icon": "drop",
+        "tone": "green",
+        "value": "Fuel cut",
+        "caption": "gas car in gear, foot off the pedal",
+        "points": [
+          "No fuel used while slowing",
+          "Downshift for more slowing",
+          "Recovers no energy"
+        ]
+      },
+      "right": {
+        "title": "Regenerative braking",
+        "icon": "spark",
+        "tone": "navy",
+        "value": "Recharges",
+        "caption": "hybrid or EV, motor works as a generator",
+        "points": [
+          "Lift off or brake gently",
+          "Paddles or B range add more",
+          "Hard stops use friction brakes"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "More slowing without the brake pedal",
+      "icon": "tool",
+      "columns": [
+        "Car",
+        "What to use"
+      ],
+      "rows": [
+        [
+          "Manual gearbox",
+          "Downshift to an appropriate gear"
+        ],
+        [
+          "Automatic",
+          "Low gear before a steep hill"
+        ],
+        [
+          "Kia Niro hybrid",
+          "Left paddle adds regen, up to MAX"
+        ],
+        [
+          "Honda CR-V hybrid",
+          "B range adds deceleration"
+        ]
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "What hard braking habits cost",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "10-40%",
+          "label": "MPG lost to aggressive driving in stop-and-go",
+          "icon": "car",
+          "tone": "red"
+        },
+        {
+          "value": "15-30%",
+          "label": "MPG lost to aggressive driving at highway speeds",
+          "icon": "clock",
+          "tone": "amber"
+        },
+        {
+          "value": "$0.25-$1",
+          "label": "lost per gallon to aggressive driving (ORNL)",
+          "icon": "dollar",
+          "tone": "navy"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Slow down with less fuel and less brake wear",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Look ahead and lift off early",
+          "text": "The fuel stays off while the car slows in gear.",
+          "icon": "eye"
+        },
+        {
+          "title": "Keep a safe gap to the car ahead",
+          "text": "Kia says it avoids needless braking and brake wear.",
+          "icon": "shield"
+        },
+        {
+          "title": "Pick a low gear before steep hills",
+          "text": "California's driver handbook advises it.",
+          "icon": "tool"
+        },
+        {
+          "title": "Brake gently in a hybrid or EV",
+          "text": "Gentle stops let regen recover energy.",
+          "icon": "spark"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Not on slippery roads or at high speed",
+      "text": "Mazda: do not use engine braking on slippery roads or at high speeds. A sudden downshift could make the tires skid.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "Haynes: Coast in gear or neutral for better MPG?",
+    "fueleconomy.gov: Driving more efficiently; How hybrids work; Tips for hybrids and EVs. ORNL (2017)",
+    "Kia Niro and Sorento owner's manuals; Honda Info Center: CR-V B range; Mazda CX-50 manual; California Driver Handbook"
+  ]
+}

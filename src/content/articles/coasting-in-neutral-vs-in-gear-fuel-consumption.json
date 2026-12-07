@@ -1,65 +1,156 @@
 {
   "slug": "coasting-in-neutral-vs-in-gear-fuel-consumption",
-  "title": "Coasting in Neutral vs in Gear Fuel Consumption: Real-World Efficiency & Engineering Comparison",
+  "title": "Coasting in Neutral vs in Gear: Gear Uses Zero Fuel, Neutral Idles",
   "categorySlug": "fuel-economy-and-hypermiling",
   "categoryName": "Fuel Economy & Hypermiling",
-  "description": "Comprehensive guide to coasting in neutral vs in gear fuel consumption. Learn diagnostic protocols, exact engineering specifications, and real-world efficienc",
+  "type": "info",
+  "description": "Coasting in gear uses no fuel in a modern fuel-injected car; neutral idles on 0.25-0.5 gal/h. Some states ban neutral coasting downhill. Stay in gear.",
   "datePublished": "2026-12-15T16:36:51+00:00",
   "dateModified": "2026-12-15T16:36:51+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
   "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/scangauge-computer.webp",
-  "directAnswer": "Modern fuel-injected vehicles consume zero fuel while coasting downhill in gear because Deceleration Fuel Cut-Off (DFCO) shuts off the fuel injectors, whereas coasting in neutral burns idle fuel. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "products": [
+    {
+      "key": "scangauge-ii",
+      "score": 9.6,
+      "bestFor": "Seeing fuel cut-off on the dash as it happens"
+    },
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 9.3,
+      "bestFor": "Logging instant MPG on your phone"
+    },
+    {
+      "key": "garmin-drivesmart",
+      "score": 8.9
+    },
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>Coasting in neutral feels like it should save gas, because the engine is just idling. In a modern fuel-injected car the opposite is true. Coasting in gear with your foot off the accelerator lets the engine computer shut off the fuel injectors, while neutral keeps them running to hold idle. You can watch this happen on a {{link:scangauge-ii|live MPG gauge}}: instant MPG jumps to its maximum the moment you lift off in gear.</p><p>This page covers the fuel numbers, the state laws that ban coasting in neutral downhill, the safety problems, and how hybrids and electric cars handle coasting. For the advanced version of coasting, see <a href=\"/pulse-and-glide-driving/\">pulse and glide driving</a>.</p>",
+  "directAnswer": "Coasting in gear uses less fuel than coasting in neutral in a modern fuel-injected car. With your foot off the accelerator in gear, fuel cut-off shuts the injectors, so the engine burns no fuel until it slows toward idle. In neutral the engine must idle, which uses 0.25 to 0.5 gallons per hour, says fueleconomy.gov. Neutral also removes engine braking, and some states ban it downhill.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Deceleration Fuel Cut-Off] -> [DFCO Injector Duty] -> [Zero fuel in gear].",
-    "Primary Indicator: Modern fuel-injected vehicles consume zero fuel while coasting downhill in gear because Deceleration Fuel Cut-Off (DFCO)...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>In gear, foot off:</b> 0 gallons per hour while fuel cut-off is active, says Haynes.",
+    "<b>In neutral:</b> the engine idles on 0.25 to 0.5 gallons per hour (fueleconomy.gov).",
+    "<b>The law:</b> California (VC 21710), Arizona (ARS 28-895) and New York (VTL 1216) ban coasting in neutral downhill.",
+    "<b>Hybrids:</b> the battery does not charge in N, so neutral throws away regenerative braking.",
+    "<b>Exceptions:</b> carbureted and older fuel-injected cars, more than about 25 years old, may not cut fuel."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Coasting in Neutral vs in Gear Fuel Consumption",
-      "content": "<p>Modern fuel-injected vehicles consume zero fuel while coasting downhill in gear because Deceleration Fuel Cut-Off (DFCO) shuts off the fuel injectors, whereas coasting in neutral burns idle fuel.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>coasting in neutral vs in gear fuel consumption</strong>, the core mechanical interaction centers on <code>[Deceleration Fuel Cut-Off] -> [DFCO Injector Duty] -> [Zero fuel in gear]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "Does coasting in neutral save gas compared with coasting in gear?",
+      "content": "<p>No, coasting in neutral does not save gas in a modern fuel-injected car. In gear with your foot off the accelerator, the engine computer shuts off fuel completely. In neutral the computer must keep feeding fuel so the engine keeps idling.</p><div class=\"scroll\"><table><thead><tr><th>Situation</th><th>What the engine does</th><th>Fuel use</th></tr></thead><tbody><tr><td>In gear, foot off, above idle speed</td><td>Wheels turn the engine; injectors are shut off</td><td>0 gal/h (Haynes)</td></tr><tr><td>In neutral, rolling</td><td>Engine idles on its own</td><td>0.25 to 0.5 gal/h (fueleconomy.gov)</td></tr><tr><td>Stopped, in Drive or neutral</td><td>Engine idles</td><td>0.25 to 0.5 gal/h (fueleconomy.gov)</td></tr><tr><td>In gear, near idle speed</td><td>Fuel returns so the engine does not stall</td><td>About idle fuel</td></tr></tbody></table></div><p>Haynes, the repair-manual publisher, says modern engine computers are programmed to shut off all fuel when you coast in gear with the throttle closed. It calls the old advice to shift into neutral redundant for these cars. fueleconomy.gov says idling uses a quarter to half a gallon of fuel per hour, depending on engine size and air conditioner use.</p><p>That idle fuel adds up to about 0.5 to 1 fluid ounce for every minute you coast in neutral (our arithmetic: 0.25 to 0.5 gallons per hour divided by 60, times 128 ounces per gallon).</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Coasting in Neutral vs in Gear Fuel Consumption",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>coasting in neutral vs in gear fuel consumption</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "What is deceleration fuel cut-off?",
+      "content": "<p>Deceleration fuel cut-off is the engine computer stopping fuel injection when you lift off the accelerator while the car is in gear. The moving wheels keep the engine turning, so it does not need fuel to keep running.</p><figure class=\"diagram\"><img src=\"/assets/images/coasting-in-neutral-vs-in-gear-fuel-use.webp\" alt=\"Diagram: coasting with your foot off the gas in a modern fuel-injected car. In gear, fuel cut-off shuts the injectors, so fuel use is 0 gallons per hour until the engine nears idle speed. In neutral the engine idles on 0.25 to 0.5 gallons per hour, about 0.5 to 1 fluid ounce per minute. California Vehicle Code 21710, Arizona ARS 28-895 and New York VTL 1216 ban coasting in neutral downhill. A hybrid battery does not charge in N.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Fuel use with your foot off the gas: in gear versus neutral, plus three state laws.</figcaption></figure><p>The cut-off only works while the wheels are connected to the engine. Shift to neutral, or hold the clutch down in a manual car, and the engine is on its own again. It then needs fuel to idle. As the car slows and engine speed drops toward idle, the computer switches the injectors back on so the engine does not stall; Haynes notes that at idle, in neutral or not, the engine gets enough fuel to run smoothly.</p><p>You can see fuel cut-off on a trip computer. Haynes says instant MPG goes to the display maximum, often 99.9 mpg, when you coast in gear. An OBD-II gauge shows the same thing in more detail, as covered in <a href=\"/how-to-read-instant-fuel-economy-on-obd2-scanner/\">how to read instant fuel economy on an OBD2 scanner</a>.</p>{{product:scangauge-ii}}"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>coasting in neutral vs in gear fuel consumption</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "Is it illegal to coast in neutral?",
+      "content": "<p>Coasting in neutral on a downhill grade is illegal in several US states. California, Arizona and New York all have a law against it. All three apply on downgrades, where neutral coasting is most dangerous.</p><div class=\"scroll\"><table><thead><tr><th>State</th><th>Law</th><th>What it bans</th></tr></thead><tbody><tr><td>California</td><td>Vehicle Code section 21710</td><td>Coasting with the gears in neutral when traveling on a downgrade</td></tr><tr><td>Arizona</td><td>ARS 28-895</td><td>Coasting in neutral on a downgrade; commercial vehicles also may not coast with the clutch disengaged</td></tr><tr><td>New York</td><td>Vehicle and Traffic Law 1216</td><td>Coasting on a downgrade in neutral or with the clutch disengaged</td></tr></tbody></table></div><p>Other states may have similar rules, so check your state's vehicle code or driver manual. Outside the US, the UK Highway Code (rule 122) defines coasting as traveling in neutral or with the clutch pressed down and warns that it reduces driver control.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>coasting in neutral vs in gear fuel consumption</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "Why is coasting in neutral unsafe?",
+      "content": "<p>Coasting in neutral is unsafe because it removes engine braking and leaves you without instant power if you need it. Downhill, the car speeds up and the brakes have to do all the work.</p><p>The UK Highway Code lists the problems in rule 122. Coasting:</p><ul><li>eliminates engine braking;</li><li>lets vehicle speed increase quickly downhill;</li><li>increases use of the footbrake, which can reduce its effectiveness;</li><li>affects steering response, particularly on bends and corners;</li><li>can make it harder to select the right gear when you need it.</li></ul><p>Kia's owner's manual for the 2023 Sorento plug-in hybrid gives the safe alternative: keep the engine on and downshift to an appropriate gear for engine braking. It also says never to turn the engine off to coast down hills or while the vehicle is moving.</p><p>Switching the engine off is the most dangerous form of coasting. Kia's 2024 Niro owner's manual warns that the power steering and power brakes will not function properly with the vehicle turned off.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "Do hybrids and electric cars coast differently?",
+      "content": "<p>Yes, hybrids and electric cars recover energy when you lift off the accelerator in Drive, so neutral wastes even more in them. fueleconomy.gov says regenerative braking recaptures energy normally lost during coasting or braking and stores it in the battery.</p><div class=\"scroll\"><table><thead><tr><th>Car and position</th><th>What happens when you lift off</th><th>Source</th></tr></thead><tbody><tr><td>Hybrid in D</td><td>The regenerative brake generates energy as the car decelerates</td><td>Kia owner's manual</td></tr><tr><td>Hybrid in N</td><td>The hybrid system cannot generate electricity, even with the engine running</td><td>Kia owner's manual</td></tr><tr><td>Hybrid left in N</td><td>The high-voltage battery does not charge and its charge can drop</td><td>Mazda CX-50 owner's manual</td></tr><tr><td>EV, gentle braking</td><td>Regenerative braking recovers energy; hard braking uses friction brakes that recover none</td><td>fueleconomy.gov</td></tr></tbody></table></div><p>Mazda's CX-50 manual warns that if the selector stays in N for too long, the hybrid battery charge drops and the vehicle may not be able to be driven. An electric car has no engine to idle, so the fuel question does not apply the same way. The energy question still does: in Drive, lifting off feeds regenerative braking, which neutral switches off.</p><p>fueleconomy.gov advises hybrid and EV drivers to anticipate stops and brake gently or moderately, so the regenerative system does most of the slowing.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>coasting in neutral vs in gear fuel consumption</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "When can coasting in neutral use less fuel?",
+      "content": "<p>Coasting in neutral can use less fuel only in cars without fuel cut-off, or when a car is engineered to coast with its engine shut off. For a typical modern gas car driven by hand, staying in gear is the better choice.</p><ul><li><b>Older cars.</b> Haynes says fuel-injected cars more than about 25 years old most likely cannot shut the injectors off completely, and carbureted engines always draw some fuel.</li><li><b>Long, gentle glides.</b> Engine braking slows the car faster than neutral, so a car in gear covers less distance before you need power again. Haynes notes the difference matters mainly for very heavy or un-aerodynamic vehicles, such as motorhomes.</li><li><b>Factory coasting systems.</b> Some cars decouple the engine automatically. Volkswagen's \"Coasting - Engine off\" function, paired with a DQ200 DSG gearbox, shuts the engine off while coasting at up to 130 km/h; VW claimed it cuts fuel use by up to 0.4 liters per 100 km.</li></ul><p>The factory systems are designed with the brakes, steering and electrical supply in mind. Shifting a regular automatic into neutral by hand is not the same thing, and on a downhill grade it can be illegal.</p>"
+    },
+    {
+      "heading": "How do you coast efficiently and safely?",
+      "content": "<p>Coast efficiently by lifting off the accelerator early and staying in gear. Fuel cut-off then does the work, and the brakes stay cool for when you need them.</p><ol><li>Look far ahead for red lights, slowdowns and hills.</li><li>Lift off the accelerator early and let the car slow in gear.</li><li>Brake gently near the end, so a hybrid or EV recovers energy through regeneration.</li><li>On long downgrades, select a lower gear for engine braking, as Kia's manual advises.</li><li>Never shift to neutral or switch off the engine while moving.</li></ol><p>Anticipating stops is easier when you know the road ahead. A navigator with live traffic shows slowdowns before you reach them.</p>{{product:garmin-drivesmart}}<p>Rolling resistance also decides how far a car coasts. fueleconomy.gov says keeping tires inflated to the right pressure can improve gas mileage by up to 3%.</p><p>Related reading: <a href=\"/pulse-and-glide-driving-technique-explained-with-automatic/\">pulse and glide with an automatic transmission</a>, <a href=\"/does-drafting-a-semi-truck-save-gas-safely/\">why drafting a semi truck is not a safe fuel saver</a> and <a href=\"/how-to-get-better-gas-mileage/\">how to get better gas mileage</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/coasting-in-neutral-vs-in-gear-fuel-consumption-infographic.webp",
+    "width": 1200,
+    "height": 3365,
+    "alt": "Infographic: coasting in neutral vs in gear. In gear with your foot off the gas, a modern fuel-injected engine uses 0 gallons per hour while fuel cut-off is active; in neutral it idles on 0.25 to 0.5 gallons per hour (fueleconomy.gov). California VC 21710, Arizona ARS 28-895 and New York VTL 1216 ban coasting in neutral downhill. Hybrids regenerate in D but the battery does not charge in N. Stay in gear, use a lower gear downhill and never switch the engine off.",
+    "caption": "Coasting in gear versus neutral: fuel, law, hybrids and safe technique."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding coasting in neutral vs in gear fuel consumption?",
-      "answer": "The most critical factor is modern fuel-injected vehicles consume zero fuel while coasting downhill in gear because deceleration fuel cut-off (dfco) shuts off the fuel injectors, whereas coasting in neutral burns idle fuel. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "How much fuel does a car burn idling in neutral?",
+      "answer": "fueleconomy.gov says idling uses a quarter to half a gallon of fuel per hour, depending on engine size and air conditioner use. That is about 0.5 to 1 fluid ounce per minute (our arithmetic). Coasting in gear with fuel cut-off uses none."
     },
     {
-      "question": "Can ignoring issues with coasting in neutral vs in gear fuel consumption cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Does turning the engine off while coasting save gas?",
+      "answer": "Do not do it. Kia's owner's manuals say never to turn the engine off to coast down hills or anytime the vehicle is moving, and warn that power steering and power brakes will not work properly. Coasting in gear already uses no fuel."
     },
     {
-      "question": "How often should coasting in neutral vs in gear fuel consumption be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Do manual transmission cars cut fuel when coasting in gear?",
+      "answer": "Yes, as long as the clutch is engaged and you are off the accelerator. Pressing the clutch disconnects the engine, so it must idle on fuel. New York's VTL 1216 bans coasting downhill with the clutch disengaged as well as in neutral."
     },
     {
-      "question": "Does addressing coasting in neutral vs in gear fuel consumption directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "How can I tell if my car cuts fuel when coasting?",
+      "answer": "Watch instant MPG on the trip computer or an OBD-II gauge while you lift off in gear. Haynes says it jumps to the display maximum, often 99.9 mpg. Shift to neutral and the reading drops back to idle fuel use."
+    },
+    {
+      "question": "Should I shift to neutral at red lights to save gas?",
+      "answer": "It saves little or nothing. Haynes notes that at idle, in neutral or not, the engine computer feeds enough fuel to keep the engine running. A car stopped in Drive or neutral idles on roughly 0.25 to 0.5 gallons per hour (fueleconomy.gov)."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Haynes: Coast in gear or neutral for better MPG?",
+      "url": "https://us.haynes.com/blogs/tips-tutorials/coast-gear-or-neutral-better-mpg"
+    },
+    {
+      "name": "fueleconomy.gov: Driving more efficiently (idling fuel use)",
+      "url": "https://www.fueleconomy.gov/feg/driveHabits.jsp"
+    },
+    {
+      "name": "fueleconomy.gov: How hybrids work (regenerative braking)",
+      "url": "https://www.fueleconomy.gov/feg/hybridtech.shtml"
+    },
+    {
+      "name": "fueleconomy.gov: Tips for hybrids, plug-in hybrids and EVs",
+      "url": "https://www.fueleconomy.gov/feg/evtips.shtml"
+    },
+    {
+      "name": "California Vehicle Code section 21710 (coasting prohibited)",
+      "url": "https://law.justia.com/codes/california/code-veh/division-11/chapter-3/article-2/section-21710/"
+    },
+    {
+      "name": "Arizona Revised Statutes 28-895 (coasting prohibited)",
+      "url": "https://azleg.gov/ars/28/00895.htm"
+    },
+    {
+      "name": "New York Vehicle and Traffic Law 1216 (coasting prohibited)",
+      "url": "https://www.nysenate.gov/legislation/laws/VAT/1216"
+    },
+    {
+      "name": "UK Highway Code, rule 122 (coasting)",
+      "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+    },
+    {
+      "name": "Kia 2023 Sorento plug-in hybrid owner's manual: Economical operation",
+      "url": "https://ownersmanual.kia.com/full_webhelp/MQ4KH/2023/en_US/topics/t00603.html"
+    },
+    {
+      "name": "Kia 2024 Niro owner's manual: Economical and safe operation of the hybrid system",
+      "url": "https://ownersmanual.kia.com/full_webhelp/SG2/2024/en_US/topics/t00029.html"
+    },
+    {
+      "name": "Kia 2024 Niro owner's manual: Economical operation (never turn the vehicle off while moving)",
+      "url": "https://ownersmanual.kia.com/full_webhelp/SG2/2024/en_US/topics/t00438.html"
+    },
+    {
+      "name": "Mazda CX-50 owner's manual: Selector lever warnings (N position)",
+      "url": "https://www.mazdausa.com/static/manuals/2026/cx-50/contents/65070100.html"
+    },
+    {
+      "name": "Motor1: VW details Golf BlueMotion 1.5 TSI with engine-off coasting",
+      "url": "https://www.motor1.com/news/144045/vw-golf-bluemotion-coasting-engine/"
+    },
+    {
+      "name": "Get Eco Driver arithmetic: idle fuel per minute in fluid ounces"
     }
   ]
 }
