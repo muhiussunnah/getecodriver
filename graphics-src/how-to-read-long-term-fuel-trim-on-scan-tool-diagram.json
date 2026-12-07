@@ -1,0 +1,45 @@
+{
+  "file": "../assets/images/long-term-fuel-trim-normal-range.webp",
+  "slug": "how-to-read-long-term-fuel-trim-on-scan-tool",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Reading fuel trim",
+  "title": "Long-term fuel trim is normal within about ±10%",
+  "subtitle": "What a long-term fuel trim (LTFT) reading means, and the standard OBD2 PIDs that report it.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "LTFT reading and what it means",
+          "type": "ranges",
+          "unit": "%",
+          "min": -30,
+          "max": 30,
+          "items": [
+            {"label": "Lean code likely", "lo": 20, "hi": 25, "tone": "bad", "text": "+20 to +25%"},
+            {"label": "Adding fuel: diagnose", "lo": 10, "hi": 20, "tone": "warn", "text": "+10 to +20%"},
+            {"label": "Normal", "lo": -10, "hi": 10, "tone": "ok", "text": "-10 to +10%"},
+            {"label": "Removing fuel: diagnose", "lo": -20, "hi": -10, "tone": "warn", "text": "-10 to -20%"},
+            {"label": "Rich code likely", "lo": -25, "hi": -20, "tone": "bad", "text": "-20 to -25%"}
+          ]
+        },
+        {
+          "title": "Fuel trim PIDs (mode 01)",
+          "type": "table",
+          "columns": ["PID", "Reading"],
+          "rows": [
+            ["06", "Short-term, bank 1"],
+            ["07", "Long-term, bank 1"],
+            ["08", "Short-term, bank 2"],
+            ["09", "Long-term, bank 2"]
+          ],
+          "highlight": [1, 3]
+        }
+      ],
+      "widths": [3, 2]
+    },
+    {"type": "callout", "label": "Read it as:", "text": "plus means the computer adds fuel (engine lean); minus means it removes fuel (engine rich). Add short- and long-term trims for the total.", "tone": "gray"}
+  ],
+  "source": "AA1Car (Larry Carley) on fuel trim ranges and P0171-P0175; CSS Electronics SAE J1979 PID table; Snap-on on total fuel trim"
+}

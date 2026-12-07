@@ -1,0 +1,158 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/why-does-my-car-get-better-mileage-in-summer-than-winter-infographic.webp",
+  "slug": "why-does-my-car-get-better-mileage-in-summer-than-winter",
+  "kicker": "Seasonal MPG",
+  "title": "Why summer MPG beats winter MPG",
+  "subtitle": "Six winter causes, what each one costs, and the fixes that win some of it back.",
+  "hero": {
+    "value": "15%",
+    "label": "lower city gas mileage at 20°F than at 77°F in a typical gas car",
+    "note": "fueleconomy.gov, from an ORNL analysis of EPA tests"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Six winter causes",
+      "icon": "thermo",
+      "columns": [
+        "Cause",
+        "What happens",
+        "Size"
+      ],
+      "rows": [
+        [
+          "Cold engine and oil",
+          "More friction, slower warm-up",
+          "Up to 24% on short trips"
+        ],
+        [
+          "Winter gasoline",
+          "More butane, less energy",
+          "Summer gas: 1.7% more"
+        ],
+        [
+          "Denser air",
+          "More aerodynamic drag",
+          "Air 12% denser at 20°F"
+        ],
+        [
+          "Lower tire pressure",
+          "More rolling resistance",
+          "0.2% MPG per psi"
+        ],
+        [
+          "Idling to defrost",
+          "Fuel burned while parked",
+          "0 MPG"
+        ],
+        [
+          "Winter tires",
+          "More fuel on dry roads",
+          "No figure published"
+        ]
+      ],
+      "note": "fueleconomy.gov, EIA, Government of Quebec; air density is Get Eco Driver arithmetic."
+    },
+    {
+      "type": "compare",
+      "title": "Summer vs winter",
+      "icon": "layers",
+      "left": {
+        "title": "Summer, 77°F",
+        "icon": "car",
+        "value": "Baseline",
+        "points": [
+          "Engine warms up faster",
+          "Summer gas has more energy",
+          "Warm air means less drag",
+          "AC on Max costs 5% to 25%"
+        ]
+      },
+      "right": {
+        "title": "Winter, 20°F",
+        "icon": "thermo",
+        "value": "-15%",
+        "points": [
+          "Thick oil, longer warm-up",
+          "Winter blend, less energy",
+          "Denser air, softer tires",
+          "Idling and defrosters"
+        ]
+      }
+    },
+    {
+      "type": "bars",
+      "title": "MPG of a car that gets 30 MPG in summer",
+      "icon": "car",
+      "unit": "",
+      "max": 30,
+      "items": [
+        {
+          "label": "Summer, 77°F, city",
+          "value": 30,
+          "text": "30",
+          "tone": "green"
+        },
+        {
+          "label": "Winter, 20°F, city",
+          "value": 25.5,
+          "text": "25.5",
+          "tone": "amber"
+        },
+        {
+          "label": "Winter, 3- to 4-mile trips",
+          "value": 22.8,
+          "text": "22.8",
+          "tone": "red"
+        }
+      ],
+      "note": "Get Eco Driver arithmetic from the fueleconomy.gov 15% and 24% figures."
+    },
+    {
+      "type": "steps",
+      "title": "Win back winter MPG",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Drive off after about 30 seconds",
+          "text": "Idling gets 0 MPG; the engine warms faster on the move.",
+          "icon": "clock"
+        },
+        {
+          "title": "Combine errands",
+          "text": "Fewer cold starts means fewer miles driven cold.",
+          "icon": "car"
+        },
+        {
+          "title": "Park in a garage",
+          "text": "A warmer start for the engine and the cabin.",
+          "icon": "moon"
+        },
+        {
+          "title": "Check tire pressure",
+          "text": "Fill to the door-jamb sticker on a cold morning.",
+          "icon": "drop"
+        },
+        {
+          "title": "Use the recommended oil",
+          "text": "The wrong grade can cost 1% to 2% of MPG.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Clear every window first",
+      "text": "Transport Canada says to make sure your view is clear before you drive. Use a brush and scraper, then drive gently while the defroster works.",
+      "icon": "info",
+      "tone": "blue"
+    }
+  ],
+  "sources": [
+    "fueleconomy.gov: Fuel economy in cold weather",
+    "fueleconomy.gov: Hot weather; factors that affect MPG",
+    "EIA: Summer-grade gasoline (2013)",
+    "Government of Quebec; Transport Canada"
+  ]
+}

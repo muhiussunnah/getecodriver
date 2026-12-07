@@ -1,0 +1,86 @@
+{
+  "file": "../assets/images/cold-weather-gas-car-vs-ev-efficiency-loss.webp",
+  "slug": "how-cold-weather-affects-gas-car-mpg-compared-to-ev",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Gas car vs EV in the cold",
+  "title": "At 20°F a gas car loses about 15% of its city MPG; an EV using its heater, about 39%",
+  "subtitle": "Efficiency lost at 20°F compared with mild weather (77°F gas and hybrid tests, 75°F EV tests).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Efficiency lost at 20°F",
+          "type": "bars",
+          "unit": "%",
+          "max": 45,
+          "items": [
+            {
+              "label": "Gas car, city",
+              "value": 15,
+              "text": "15%",
+              "tone": "teal"
+            },
+            {
+              "label": "Gas car, 3- to 4-mile trips",
+              "value": 24,
+              "text": "24%",
+              "tone": "warn"
+            },
+            {
+              "label": "Hybrid, city",
+              "value": 34,
+              "text": "30-34%",
+              "tone": "warn"
+            },
+            {
+              "label": "EV, heater on, mixed driving",
+              "value": 39,
+              "text": "39%",
+              "tone": "bad"
+            },
+            {
+              "label": "EV, heater off",
+              "value": 8,
+              "text": "8%",
+              "tone": "ok"
+            }
+          ]
+        },
+        {
+          "title": "EV range in real-world data",
+          "type": "stats",
+          "items": [
+            {
+              "value": "78%",
+              "label": "of maximum range kept at 32°F",
+              "tone": "teal"
+            },
+            {
+              "value": "69%",
+              "label": "of maximum range kept at 20°F",
+              "tone": "warn"
+            },
+            {
+              "value": "2/3",
+              "label": "of an EV's extra winter energy heats the cabin",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Why the gap:",
+      "text": "a gas engine warms the cabin with its own heat. An EV must make all of its cabin heat from battery electricity.",
+      "tone": "gray"
+    }
+  ],
+  "source": "fueleconomy.gov cold weather page (ORNL analysis of EPA tests; AAA 2019 EV test); Recurrent, 59,000+ US EVs, Nov 2026"
+}

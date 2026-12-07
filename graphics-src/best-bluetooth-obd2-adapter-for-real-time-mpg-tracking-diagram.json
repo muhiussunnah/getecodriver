@@ -1,0 +1,91 @@
+{
+  "file": "../assets/images/bluetooth-obd2-adapter-battery-drain.webp",
+  "slug": "best-bluetooth-obd2-adapter-for-real-time-mpg-tracking",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Parked battery drain",
+  "title": "Asleep they draw 3 mA or less; awake, 34 to 62 mA",
+  "subtitle": "Current draw from the makers' spec sheets. Veepeak publishes no figure for the OBDCheck BLE+.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Asleep (low-power mode)",
+          "type": "bars",
+          "unit": " mA",
+          "max": 4,
+          "items": [
+            {
+              "label": "OBDLink CX",
+              "value": 1,
+              "text": "under 1 mA",
+              "tone": "ok"
+            },
+            {
+              "label": "OBDLink MX+",
+              "value": 2,
+              "text": "2 mA",
+              "tone": "teal"
+            },
+            {
+              "label": "OBDLink LX",
+              "value": 2,
+              "text": "2 mA",
+              "tone": "teal"
+            },
+            {
+              "label": "Vgate iCar Pro 2S",
+              "value": 3,
+              "text": "3 mA",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "title": "Awake (operating)",
+          "type": "bars",
+          "unit": " mA",
+          "max": 70,
+          "items": [
+            {
+              "label": "OBDLink MX+",
+              "value": 62,
+              "text": "62 mA",
+              "tone": "bad"
+            },
+            {
+              "label": "OBDLink LX",
+              "value": 60,
+              "text": "60 mA",
+              "tone": "bad"
+            },
+            {
+              "label": "OBDLink CX",
+              "value": 55,
+              "text": "55 mA",
+              "tone": "warn"
+            },
+            {
+              "label": "Vgate iCar Pro 2S",
+              "value": 34,
+              "text": "34 mA",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Our arithmetic:",
+      "text": "2 mA for 30 days is about 1.4 Ah. An adapter stuck awake at 62 mA uses about 1.5 Ah in a single day.",
+      "tone": "gray"
+    }
+  ],
+  "source": "OBDLink MX+, CX and LX product pages; Vgate iCar Pro 2S product page (vgatemall.com); Get Eco Driver arithmetic"
+}

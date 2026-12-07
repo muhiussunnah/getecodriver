@@ -1339,6 +1339,56 @@
         "No hardwired version listed for this model",
         "J1772 only; no NACS version listed"
       ]
+    },
+    "obdlink-cx": {
+      "name": "OBDLink CX Bluetooth 5.1 BLE OBD2 Adapter",
+      "short": "OBDLink CX",
+      "image": "/assets/images/products/obdlink-cx.svg",
+      "illustration": true,
+      "query": "OBDLink CX Bluetooth OBD2 adapter",
+      "bestFor": "Lowest parked battery drain on iPhone or Android",
+      "score": 9.3,
+      "specs": [
+        "Bluetooth 5.1 BLE",
+        "Works with iOS and Android",
+        "BatterySaver mode draws under 1 mA",
+        "3-year warranty"
+      ],
+      "blurb": "A small Bluetooth LE adapter that pairs inside the app on iPhone and Android, with a low-power mode that draws under 1 mA when the car is parked.",
+      "pros": [
+        "Lowest listed sleep current of the OBDLink range",
+        "Pairs in-app on iPhone and Android",
+        "Made for BimmerCode, per OBDLink"
+      ],
+      "cons": [
+        "OBDLink lists OBD Fusion on iOS for the MX+ only",
+        "Spec table does not list the older SAE J1850 protocols"
+      ]
+    },
+    "obdlink-lx": {
+      "name": "OBDLink LX Bluetooth OBD2 Adapter",
+      "short": "OBDLink LX",
+      "image": "/assets/images/products/obdlink-lx.svg",
+      "illustration": true,
+      "query": "OBDLink LX Bluetooth OBD2 adapter",
+      "bestFor": "Android phones running Torque Pro",
+      "score": 8.8,
+      "specs": [
+        "Bluetooth 3.0 (classic)",
+        "Works with Android and Windows",
+        "BatterySaver mode draws 2 mA",
+        "Automatic sleep and wake-up"
+      ],
+      "blurb": "A classic-Bluetooth adapter for Android and Windows that works with Torque, Car Scanner and OBD Fusion, and sleeps on its own when the car is off.",
+      "pros": [
+        "Automatic sleep and wake-up",
+        "Listed by OBDLink for Torque, Car Scanner and OBD Fusion on Android",
+        "3-year warranty"
+      ],
+      "cons": [
+        "No iPhone support",
+        "No Ford MS-CAN or GM SW-CAN access (MX+ needed)"
+      ]
     }
   },
   "categoryDefaults": {

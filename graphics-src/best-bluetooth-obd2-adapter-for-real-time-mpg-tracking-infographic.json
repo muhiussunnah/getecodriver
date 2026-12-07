@@ -1,0 +1,152 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/best-bluetooth-obd2-adapter-for-real-time-mpg-tracking-infographic.webp",
+  "slug": "best-bluetooth-obd2-adapter-for-real-time-mpg-tracking",
+  "kicker": "OBD2 adapters for MPG",
+  "title": "Picking a Bluetooth OBD2 adapter for live MPG",
+  "subtitle": "Match it to your phone, your app and how long the car sits parked.",
+  "hero": {
+    "value": "<1 mA",
+    "label": "OBDLink CX sleep draw, the lowest listed among these five adapters",
+    "note": "Maker specs: MX+ and LX 2 mA; Vgate 2S about 3 mA"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Which phones each adapter supports",
+      "icon": "layers",
+      "columns": [
+        "Adapter",
+        "Bluetooth",
+        "iPhone",
+        "Android"
+      ],
+      "rows": [
+        [
+          "OBDLink MX+",
+          "3.0",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Veepeak BLE+",
+          "Classic + LE",
+          "Yes (LE)",
+          "Yes"
+        ],
+        [
+          "OBDLink CX",
+          "5.1 LE",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Vgate iCar Pro 2S",
+          "5.2",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "OBDLink LX",
+          "3.0",
+          "No",
+          "Yes"
+        ]
+      ],
+      "note": "From the makers' spec pages and manuals."
+    },
+    {
+      "type": "table",
+      "title": "MPG apps and the adapters listed for them",
+      "icon": "car",
+      "columns": [
+        "App",
+        "Phones",
+        "Listed adapters"
+      ],
+      "rows": [
+        [
+          "Car Scanner",
+          "iOS, Android",
+          "MX+, CX, Veepeak, Vgate; LX on Android"
+        ],
+        [
+          "OBD Fusion",
+          "iOS, Android",
+          "MX+, Veepeak; LX on Android"
+        ],
+        [
+          "Torque Pro",
+          "Android only",
+          "MX+, LX, CX, Veepeak"
+        ]
+      ],
+      "note": "OBDLink compatible-apps page, Veepeak user instructions and Vgate product page."
+    },
+    {
+      "type": "compare",
+      "title": "Bluetooth LE vs classic",
+      "icon": "spark",
+      "left": {
+        "title": "Bluetooth LE",
+        "icon": "spark",
+        "value": "In-app",
+        "points": [
+          "Connect inside the app, not phone settings",
+          "What the Veepeak uses on iPhone",
+          "OBDLink CX: Bluetooth 5.1 LE"
+        ]
+      },
+      "right": {
+        "title": "Classic Bluetooth",
+        "icon": "layers",
+        "value": "Paired",
+        "points": [
+          "Pair in phone settings first",
+          "OBDLink MX+ and LX use Bluetooth 3.0",
+          "LX: Android and Windows only"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "title": "How to choose",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Your phone",
+          "text": "iPhone: pick an adapter listed for iOS. Android: any of the five.",
+          "icon": "spark"
+        },
+        {
+          "title": "Your app",
+          "text": "Torque Pro is Android only. Car Scanner and OBD Fusion run on both.",
+          "icon": "layers"
+        },
+        {
+          "title": "How long the car sits",
+          "text": "Auto-sleep and a low sleep current let the adapter stay plugged in.",
+          "icon": "moon"
+        },
+        {
+          "title": "Your car",
+          "text": "US cars since 2008 use CAN. For Ford MS-CAN or GM SW-CAN, OBDLink says you need the MX+.",
+          "icon": "car"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Closed apps do not mix",
+      "text": "Veepeak lists the BlueDriver and FIXD apps as not compatible with its adapter. If you want Torque, Car Scanner or OBD Fusion, buy an adapter those apps list.",
+      "icon": "info",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "OBDLink: MX+, CX and LX product pages; compatible apps",
+    "Veepeak: OBDCheck BLE+ user instructions",
+    "Vgate: iCar Pro 2S product page",
+    "CSS Electronics: OBD2 explained"
+  ]
+}

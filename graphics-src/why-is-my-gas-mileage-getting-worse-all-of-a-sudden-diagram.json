@@ -1,0 +1,99 @@
+{
+  "file": "../assets/images/why-is-my-gas-mileage-getting-worse-mpg-loss-by-cause.webp",
+  "slug": "why-is-my-gas-mileage-getting-worse-all-of-a-sudden",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Sudden MPG drop",
+  "title": "Cold and driving habits cost more MPG than low tires",
+  "subtitle": "How much gas mileage each common cause can cost, from fueleconomy.gov figures.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "MPG lost, by cause",
+          "type": "ranges",
+          "unit": "%",
+          "min": 0,
+          "max": 35,
+          "items": [
+            {
+              "label": "Tires 5 to 10 psi low",
+              "lo": 1,
+              "hi": 2,
+              "tone": "teal",
+              "text": "1-2%"
+            },
+            {
+              "label": "Heavier oil than specified",
+              "lo": 1,
+              "hi": 2,
+              "tone": "teal",
+              "text": "1-2%"
+            },
+            {
+              "label": "Roof box, highway",
+              "lo": 6,
+              "hi": 17,
+              "tone": "warn",
+              "text": "6-17%"
+            },
+            {
+              "label": "Cold (20°F), city driving",
+              "lo": 10,
+              "hi": 20,
+              "tone": "warn",
+              "text": "10-20%"
+            },
+            {
+              "label": "Cold (20°F), short trips",
+              "lo": 15,
+              "hi": 33,
+              "tone": "bad",
+              "text": "15-33%"
+            },
+            {
+              "label": "Aggressive, highway",
+              "lo": 15,
+              "hi": 30,
+              "tone": "bad",
+              "text": "15-30%"
+            }
+          ]
+        },
+        {
+          "title": "Smaller, steady costs",
+          "type": "stats",
+          "items": [
+            {
+              "value": "0.2%",
+              "label": "MPG lost per 1 psi of underinflation",
+              "tone": "teal"
+            },
+            {
+              "value": "1.7%",
+              "label": "less energy in winter gasoline",
+              "tone": "warn"
+            },
+            {
+              "value": "1%",
+              "label": "MPG lost per extra 100 lb",
+              "tone": "gray"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Varies by car:",
+      "text": "a dragging brake or a check-engine fault has no published MPG figure. Confirm it with a hot-wheel check and a code scan.",
+      "tone": "gray"
+    }
+  ],
+  "source": "fueleconomy.gov (cold weather, maintenance, driving habits, factors pages); tire figures are our arithmetic at 0.2% per psi"
+}

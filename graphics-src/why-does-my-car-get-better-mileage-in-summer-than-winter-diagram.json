@@ -1,0 +1,80 @@
+{
+  "file": "../assets/images/summer-vs-winter-gas-mileage-loss.webp",
+  "slug": "why-does-my-car-get-better-mileage-in-summer-than-winter",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Summer vs winter gas mileage",
+  "title": "At 20°F a gas car gets about 15% less city MPG than at 77°F",
+  "subtitle": "Fuel economy lost in cold weather (short trips are 3 to 4 miles), and the winter factors behind it.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "MPG lost at 20°F compared with 77°F",
+          "type": "bars",
+          "unit": "%",
+          "max": 35,
+          "items": [
+            {
+              "label": "Typical gas car, city",
+              "value": 15,
+              "text": "15%",
+              "tone": "teal"
+            },
+            {
+              "label": "Model range, city",
+              "value": 20,
+              "text": "10-20%",
+              "tone": "warn"
+            },
+            {
+              "label": "Typical car, short trips",
+              "value": 24,
+              "text": "24%",
+              "tone": "warn"
+            },
+            {
+              "label": "Model range, short trips",
+              "value": 33,
+              "text": "15-33%",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "Winter factors in numbers",
+          "type": "stats",
+          "items": [
+            {
+              "value": "+1.7%",
+              "label": "energy in summer gas",
+              "tone": "teal"
+            },
+            {
+              "value": "12%",
+              "label": "denser air, 20°F vs 77°F",
+              "tone": "warn"
+            },
+            {
+              "value": "0 MPG",
+              "label": "while idling to warm up",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Summer has its own catch:",
+      "text": "in very hot weather, AC can cut a gas car's MPG by more than 25%, mostly on short trips.",
+      "tone": "gray"
+    }
+  ],
+  "source": "fueleconomy.gov cold weather, hot weather and factors pages (ORNL analysis of EPA tests); air density: Get Eco Driver arithmetic"
+}

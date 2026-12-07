@@ -1,0 +1,141 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-to-read-long-term-fuel-trim-on-scan-tool-infographic.webp",
+  "slug": "how-to-read-long-term-fuel-trim-on-scan-tool",
+  "kicker": "Scan tool basics",
+  "title": "How to read long-term fuel trim",
+  "subtitle": "What the plus and minus numbers mean, what is normal, and how to tell a vacuum leak from a fuel delivery problem.",
+  "hero": {
+    "value": "±10%",
+    "label": "the usual normal range for long-term fuel trim",
+    "note": "AA1Car (Larry Carley). Around ±20 to 25% usually sets a lean or rich code."
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Plus or minus?",
+      "icon": "layers",
+      "left": {
+        "title": "Positive trim",
+        "icon": "drop",
+        "value": "Lean",
+        "points": [
+          "Computer is adding fuel",
+          "Vacuum or air leaks",
+          "Dirty MAF reading low",
+          "Low fuel pressure or dirty injectors"
+        ]
+      },
+      "right": {
+        "title": "Negative trim",
+        "icon": "drop",
+        "value": "Rich",
+        "points": [
+          "Computer is removing fuel",
+          "Leaky fuel injector",
+          "Fuel pressure too high",
+          "Rich mixture raises fuel use"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "The four fuel trim PIDs",
+      "icon": "layers",
+      "columns": [
+        "PID",
+        "Reading",
+        "Found on"
+      ],
+      "rows": [
+        [
+          "06",
+          "Short-term trim, bank 1",
+          "All engines"
+        ],
+        [
+          "07",
+          "Long-term trim, bank 1",
+          "All engines"
+        ],
+        [
+          "08",
+          "Short-term trim, bank 2",
+          "Two-bank engines"
+        ],
+        [
+          "09",
+          "Long-term trim, bank 2",
+          "Two-bank engines"
+        ]
+      ],
+      "note": "Standard SAE J1979 mode 01 PIDs. Bank 1 holds cylinder number 1; V6 and V8 engines have two banks."
+    },
+    {
+      "type": "steps",
+      "title": "Read it in an app",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Warm the engine fully",
+          "text": "Trims only work in closed loop, after the O2 sensors are hot.",
+          "icon": "thermo"
+        },
+        {
+          "title": "Add four gauges",
+          "text": "Short- and long-term trim for each bank your engine has.",
+          "icon": "layers"
+        },
+        {
+          "title": "Read at idle",
+          "text": "Add short- and long-term trim for the total correction.",
+          "icon": "clock"
+        },
+        {
+          "title": "Hold 1,500 to 2,000 rpm",
+          "text": "About 30 seconds, parked. Watch whether the trim moves.",
+          "icon": "tool"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Numbers to know",
+      "icon": "info",
+      "items": [
+        {
+          "value": "5-8%",
+          "label": "long-term trim that can still be fine, by engine condition",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "25%+",
+          "label": "how far short-term trim can jump either way",
+          "icon": "spark",
+          "tone": "blue"
+        },
+        {
+          "value": "20-25%",
+          "label": "long-term trim that usually sets a code",
+          "icon": "alert",
+          "tone": "red"
+        }
+      ],
+      "note": "AA1Car (Larry Carley)."
+    },
+    {
+      "type": "fact",
+      "title": "Vacuum leak or fuel delivery?",
+      "text": "Lean at idle that moves toward normal at 1,500 to 2,000 rpm points to a vacuum leak. Lean that barely changes points to fuel delivery: a weak pump, a restricted filter or dirty injectors.",
+      "icon": "tool",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "AA1Car: What is fuel trim? (Larry Carley)",
+    "CSS Electronics: OBD2 PID table (SAE J1979)",
+    "Snap-on: Fuel trim adaptation",
+    "Bosch: Oxygen sensor brochure"
+  ]
+}

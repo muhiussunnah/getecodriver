@@ -1,0 +1,169 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/why-is-my-gas-mileage-getting-worse-all-of-a-sudden-infographic.webp",
+  "slug": "why-is-my-gas-mileage-getting-worse-all-of-a-sudden",
+  "kicker": "MPG troubleshooting",
+  "title": "Why your gas mileage suddenly got worse",
+  "subtitle": "Seven causes to check, from the most likely and cheapest to the rarest, with the numbers fueleconomy.gov publishes.",
+  "hero": {
+    "value": "15%",
+    "label": "lower city gas mileage at 20°F than at 77°F",
+    "note": "Up to 24% lower on 3- to 4-mile trips (fueleconomy.gov)"
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Check in this order",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Tire pressure",
+          "text": "Set all four tires cold to the door-jamb number.",
+          "icon": "drop"
+        },
+        {
+          "title": "Cold weather and winter gas",
+          "text": "Short trips and winter-blend fuel both cut MPG.",
+          "icon": "thermo"
+        },
+        {
+          "title": "A dragging brake",
+          "text": "One hot wheel, a burning smell or a pull to one side.",
+          "icon": "alert"
+        },
+        {
+          "title": "A check-engine fault",
+          "text": "Read the codes: O2 sensor, MAF, thermostat, misfire.",
+          "icon": "tool"
+        },
+        {
+          "title": "Weight and roof racks",
+          "text": "Empty the trunk and take off unused carriers.",
+          "icon": "car"
+        },
+        {
+          "title": "Driving pattern",
+          "text": "New commute, more highway miles or more idling.",
+          "icon": "clock"
+        },
+        {
+          "title": "Oil grade",
+          "text": "Match the oil-change receipt to the owner's manual.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "What winter takes",
+      "icon": "thermo",
+      "items": [
+        {
+          "value": "24%",
+          "label": "lower MPG on short trips of 3 to 4 miles",
+          "icon": "clock",
+          "tone": "red"
+        },
+        {
+          "value": "1.7%",
+          "label": "less energy in winter gasoline",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "~1 psi",
+          "label": "lost per 10°F drop in temperature",
+          "icon": "thermo",
+          "tone": "blue"
+        }
+      ],
+      "note": "fueleconomy.gov (trips at 20°F, winter fuel); AAA (tire pressure)."
+    },
+    {
+      "type": "bars",
+      "title": "Worst-case loss from load and habits",
+      "icon": "car",
+      "unit": "%",
+      "max": 45,
+      "items": [
+        {
+          "label": "Aggressive, stop-and-go",
+          "value": 40,
+          "text": "40%",
+          "tone": "red"
+        },
+        {
+          "label": "Roof box at 65-75 mph",
+          "value": 25,
+          "text": "25%",
+          "tone": "amber"
+        },
+        {
+          "label": "Heavier oil than specified",
+          "value": 2,
+          "text": "2%",
+          "tone": "blue"
+        },
+        {
+          "label": "Tires 10 psi low",
+          "value": 2,
+          "text": "2%",
+          "tone": "blue"
+        },
+        {
+          "label": "Extra 100 lb",
+          "value": 1,
+          "text": "1%",
+          "tone": "green"
+        }
+      ],
+      "note": "Upper ends of fueleconomy.gov ranges; tires at 0.2% per psi (our arithmetic)."
+    },
+    {
+      "type": "table",
+      "title": "Check-engine faults that waste fuel",
+      "icon": "tool",
+      "columns": [
+        "Fault",
+        "What it does",
+        "Code to look for"
+      ],
+      "rows": [
+        [
+          "Thermostat stuck open",
+          "Engine warms up slowly",
+          "P0128"
+        ],
+        [
+          "Dirty or failed MAF",
+          "Wrong airflow reading",
+          "P0101"
+        ],
+        [
+          "Misfire",
+          "Fuel left unburned",
+          "P0300"
+        ],
+        [
+          "Worn O2 sensor",
+          "Fuel mix poorly controlled",
+          "O2 sensor codes"
+        ]
+      ],
+      "note": "A Bluetooth OBD2 adapter and a phone app read these codes."
+    },
+    {
+      "type": "fact",
+      "title": "Safety first",
+      "text": "A wheel much hotter than the others, or a burning smell, can mean a dragging brake. Haynes warns that a badly binding brake can get hot enough to start a fire. Have it checked before a long drive.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "fueleconomy.gov: Fuel economy in cold weather",
+    "fueleconomy.gov: Keeping your vehicle in shape; Driving more efficiently",
+    "Haynes; Bosch; Samarins",
+    "Get Eco Driver arithmetic"
+  ]
+}

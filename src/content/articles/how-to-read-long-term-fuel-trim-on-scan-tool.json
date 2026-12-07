@@ -1,65 +1,124 @@
 {
   "slug": "how-to-read-long-term-fuel-trim-on-scan-tool",
-  "title": "How to Read Long Term Fuel Trim on Scan Tool: Step-by-Step Mechanical Guide",
+  "title": "How to Read Long-Term Fuel Trim on a Scan Tool: Normal Is About ±10%",
   "categorySlug": "fuel-economy-and-hypermiling",
   "categoryName": "Fuel Economy & Hypermiling",
-  "description": "Comprehensive guide to how to read long term fuel trim on scan tool. Learn diagnostic protocols, exact engineering specifications, and real-world efficiency o",
+  "type": "info",
+  "description": "Long-term fuel trim (PIDs 07 and 09) shows fuel the computer adds (+) or removes (-). About ±10% is normal; near +20-25% sets a lean code.",
   "datePublished": "2026-12-31T17:16:41+00:00",
   "dateModified": "2026-12-31T17:16:41+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
-  "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/scangauge-computer.webp",
-  "directAnswer": "Long-term fuel trim (LTFT) indicates ECU fuel compensation; a healthy engine stays within ±5%, while values exceeding +10% indicate an unmetered vacuum leak or weak fuel pump. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "readTime": "9 min read",
+  "products": [
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 9.6,
+      "bestFor": "Reading live fuel trims in a phone app"
+    },
+    {
+      "key": "crc-maf-sensor-cleaner",
+      "score": 9.4,
+      "bestFor": "Ruling out a dirty MAF on a lean trim"
+    },
+    {
+      "key": "autel-maxicom-mk808s",
+      "score": 9.2
+    },
+    {
+      "key": "obdlink-mx-plus",
+      "score": 9.1
+    }
+  ],
+  "intro": "<p>Long-term fuel trim tells you how hard the engine computer is working to keep the air-fuel mix right. A {{link:veepeak-obdcheck-ble-plus|Bluetooth OBD2 adapter}} and a free or low-cost app show it live, next to short-term trim.</p><p>This guide explains short-term vs long-term trim, the PIDs 06 to 09, what a normal reading is, what positive and negative numbers mean, and how to read them in an app, with a worked example.</p>",
+  "directAnswer": "Long-term fuel trim (LTFT) is the learned fuel correction the engine computer applies, shown as PID 07 for bank 1 and PID 09 for bank 2. A positive number means it is adding fuel because the engine runs lean; a negative number means it is removing fuel. AA1Car puts normal trims at about -10% to +10%; around ±20% to 25% usually sets a lean or rich code.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [LTFT Diagnostic Range] -> [Closed Loop Tuning] -> [Within +/- 5% spec].",
-    "Primary Indicator: Long-term fuel trim (LTFT) indicates ECU fuel compensation; a healthy engine stays within ±5%, while values exceeding +1...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>PIDs:</b> 06 and 08 are short-term trim, 07 and 09 long-term trim, for banks 1 and 2 (SAE J1979).",
+    "<b>Normal:</b> about -10% to +10% long-term, as close to 0% as possible (AA1Car).",
+    "<b>Codes:</b> long-term trim around +20% to +25% usually sets P0171/P0174; around -20% to -25% sets P0172/P0175.",
+    "<b>Sign:</b> plus means the computer adds fuel (lean: vacuum leak, dirty MAF, low fuel pressure); minus means it removes fuel (rich).",
+    "<b>Test:</b> lean at idle that improves at 1,500 to 2,000 rpm points to a vacuum leak; lean at every rpm points to fuel delivery."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of How to Read Long Term Fuel Trim on Scan Tool",
-      "content": "<p>Long-term fuel trim (LTFT) indicates ECU fuel compensation; a healthy engine stays within ±5%, while values exceeding +10% indicate an unmetered vacuum leak or weak fuel pump.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>how to read long term fuel trim on scan tool</strong>, the core mechanical interaction centers on <code>[LTFT Diagnostic Range] -> [Closed Loop Tuning] -> [Within +/- 5% spec]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "What is long-term fuel trim, and how is it different from short-term?",
+      "content": "<p>Long-term fuel trim (LTFT) is the fuel correction the engine computer has learned over time. Short-term fuel trim (STFT) is the correction it is making right now. Both are shown in percent: plus means the computer adds fuel, minus means it takes fuel away.</p><p>The computer aims for the ideal air-fuel mix. The upstream oxygen sensor tells it whether the exhaust is rich or lean, and it adjusts the injectors to match. Snap-on describes short-term trim as the instant correction from the pre-cat oxygen sensor, which returns to zero when the engine is switched off. Long-term trim is stored in memory and accounts for engine wear and other slow changes.</p><div class=\"scroll\"><table><thead><tr><th>PID (mode 01)</th><th>Reading</th><th>Range</th><th>Formula</th></tr></thead><tbody><tr><td>06</td><td>Short-term fuel trim, bank 1</td><td>-100% to +99%</td><td>-100 + raw / 1.28</td></tr><tr><td>07</td><td>Long-term fuel trim, bank 1</td><td>-100% to +99%</td><td>-100 + raw / 1.28</td></tr><tr><td>08</td><td>Short-term fuel trim, bank 2</td><td>-100% to +99%</td><td>-100 + raw / 1.28</td></tr><tr><td>09</td><td>Long-term fuel trim, bank 2</td><td>-100% to +99%</td><td>-100 + raw / 1.28</td></tr></tbody></table></div><p>These are standard SAE J1979 PIDs, as listed in the CSS Electronics PID table. Any OBD2 app that shows live data can read them on a car that reports them.</p><p>Bank 1 is the side of the engine that holds cylinder number 1, AA1Car explains. A four-cylinder engine has only bank 1. V6 and V8 engines show four trim values, one short-term and one long-term for each bank.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for How to Read Long Term Fuel Trim on Scan Tool",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>how to read long term fuel trim on scan tool</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "What is a normal long-term fuel trim reading?",
+      "content": "<p>A normal long-term fuel trim is between about -10% and +10%, according to AA1Car's Larry Carley. The closer to zero, the better. A long-term trim near +10% or -10% or beyond usually means a problem worth diagnosing.</p><figure class=\"diagram\"><img src=\"/assets/images/long-term-fuel-trim-normal-range.webp\" alt=\"Diagram: what a long-term fuel trim reading means. -10% to +10% is normal. +10% to +20% means the computer is adding fuel and the engine should be diagnosed; +20% to +25% usually sets a lean code. -10% to -20% means it is removing fuel; -20% to -25% usually sets a rich code. Fuel trim PIDs: 06 short-term bank 1, 07 long-term bank 1, 08 short-term bank 2, 09 long-term bank 2.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Long-term fuel trim ranges and the PIDs that report them (AA1Car, SAE J1979).</figcaption></figure><p>Carley gives these limits:</p><div class=\"scroll\"><table><thead><tr><th>Long-term fuel trim</th><th>What it usually means (AA1Car)</th></tr></thead><tbody><tr><td>Close to 0%</td><td>Ideal</td></tr><tr><td>About 5% to 8%</td><td>Can be fine, depending on engine condition</td></tr><tr><td>About +10% or higher</td><td>Engine running lean; diagnose the cause</td></tr><tr><td>About -10% or lower</td><td>Engine running rich; diagnose the cause</td></tr><tr><td>About +20% to +25%</td><td>Usually sets a lean code: P0171 (bank 1) or P0174 (bank 2)</td></tr><tr><td>About -20% to -25%</td><td>Usually sets a rich code: P0172 (bank 1) or P0175 (bank 2)</td></tr></tbody></table></div><p>Short-term trim moves much more. Carley notes it can bounce around and jump 25% or more in either direction. That is normal, because it is chasing the oxygen sensor several times a second.</p><p>Look at the total, not one number. Snap-on explains that short-term plus long-term trim equals the total fuel correction. A short-term trim of +5% with a long-term trim of -10% is a total of -5%.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>how to read long term fuel trim on scan tool</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "What do positive and negative fuel trims mean?",
+      "content": "<p>A positive fuel trim means the engine computer is adding fuel because it sees a lean mixture. A negative fuel trim means it is removing fuel because it sees a rich mixture. The trim is the computer's fix, so the cause is the opposite of the number's sign.</p><div class=\"scroll\"><table><thead><tr><th>Trim</th><th>Mixture the computer sees</th><th>Common causes (AA1Car)</th></tr></thead><tbody><tr><td>Positive (+)</td><td>Lean: too much air or too little fuel</td><td>Air or vacuum leaks at the intake manifold, throttle body or hoses; a dirty MAF sensor that under-reads airflow; low fuel pressure from a weak pump or regulator; dirty or dead injectors</td></tr><tr><td>Negative (-)</td><td>Rich: too much fuel or too little air</td><td>A leaky fuel injector; excessive fuel pressure from a bad regulator or a restricted fuel return line</td></tr></tbody></table></div><p>Positive trims are the more common complaint. A vacuum leak lets in air that the MAF sensor never measured, so the computer must add fuel to match it. A dirty MAF does the same thing from the other side: it reports less air than the engine really takes in.</p><p>A MAF problem is cheap to rule out. AA1Car lists a dirty MAF that under-reads airflow among the lean causes, and cleaning it takes minutes, before you replace any part; see <a href=\"/how-to-clean-mass-air-flow-sensor-to-improve-mpg/\">how to clean a MAF sensor</a>.</p>{{product:crc-maf-sensor-cleaner}}<p>Compare the two banks on a V6 or V8. The MAF sensor and the fuel pump serve both banks, so a problem with either one tends to move both banks together. A trim that is off on one bank only points to something on that side, such as a leak near those intake runners.</p><p>Do not trust the trim alone if an oxygen sensor is failing. The trims depend on the upstream sensor's reading, so a bad sensor makes them wrong too; see <a href=\"/how-oxygen-sensor-failure-causes-poor-gas-mileage/\">how oxygen sensor failure hurts gas mileage</a>.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>how to read long term fuel trim on scan tool</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "How do you read fuel trims in an OBD2 app?",
+      "content": "<p>To read fuel trims in an app, plug a Bluetooth OBD2 adapter into the port under the dashboard, connect it in the app, and add live-data gauges for short- and long-term trim. Read them only after the engine is fully warm. Do all of this while parked.</p><ol><li>Plug the adapter into the OBD2 port and switch the ignition on.</li><li>Connect from inside the app. Veepeak lists Car Scanner, OBD Fusion and Torque among the apps that work with its adapter.</li><li>Add four gauges: short-term trim bank 1, long-term trim bank 1, and the same two for bank 2 if your engine has two banks.</li><li>Start the engine and let it reach full operating temperature.</li><li>Read the trims at a steady idle and write them down.</li><li>Hold the engine at 1,500 to 2,000 rpm for about half a minute and read them again, as AA1Car suggests.</li></ol><p>Warm-up matters. AA1Car explains that a cold engine runs in open loop, with a fixed fuel mixture and no trim corrections. Trims only start working once the oxygen sensors are hot and the computer switches to closed loop.</p>{{product:veepeak-obdcheck-ble-plus}}<p>Never watch a phone while driving. To see trims at cruise, record a data log in the app and read it after you park, or let a passenger watch.</p><p>The same adapter shows instant MPG, which is built on the MAF reading; see <a href=\"/how-to-read-instant-fuel-economy-on-obd2-scanner/\">how to read instant fuel economy on an OBD2 scanner</a>.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "How do you read a lean fuel trim in a worked example?",
+      "content": "<p>Here is a lean example and how to read it. The numbers are an illustration, not data from a real car. Say a four-cylinder engine shows these trims when fully warm:</p><div class=\"scroll\"><table><thead><tr><th>Condition</th><th>STFT bank 1</th><th>LTFT bank 1</th><th>Total (STFT + LTFT)</th></tr></thead><tbody><tr><td>Idle</td><td>+4%</td><td>+16%</td><td>+20%</td></tr><tr><td>1,800 rpm, held 30 seconds</td><td>+1%</td><td>+5%</td><td>+6%</td></tr></tbody></table></div><ol><li><b>Read the sign.</b> Both trims are positive, so the computer is adding fuel. The engine is running lean.</li><li><b>Add them up.</b> +4% and +16% make a total of +20% at idle (our arithmetic). That is well outside the normal band of about ±10%.</li><li><b>Check the code risk.</b> A long-term trim of +16% is close to the +20% to +25% level that AA1Car says usually sets P0171.</li><li><b>Raise the rpm.</b> At 1,800 rpm the total falls to +6%. AA1Car says a trim that drops toward normal at higher rpm points to a vacuum leak, because a leak matters less as airflow rises.</li><li><b>Act.</b> Inspect vacuum hoses, the intake boot after the MAF and the PCV connections for cracks or loose fittings.</li></ol><p>Now change one thing. If the total stays near +20% at 1,800 rpm, the leak theory fails. AA1Car says a lean trim that barely changes with rpm points to fuel delivery instead: a weak pump, a restricted filter, dirty injectors or a leaky regulator.</p><p>A rich example reads the other way. Long-term trims of -15% on both banks mean the computer is pulling fuel everywhere. That points to something shared, such as excess fuel pressure, rather than one leaky injector.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>how to read long term fuel trim on scan tool</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "Do bad fuel trims hurt gas mileage?",
+      "content": "<p>Yes. Fuel trim shows the mixture problem behind many MPG losses. AA1Car notes that a rich mixture increases fuel consumption and emissions. Bosch says a rich mixture results in lower MPG and excess emissions.</p><p>A strongly negative trim is the clearest fuel-wasting sign, because the computer is fighting extra fuel it cannot fully remove. A strongly positive trim works differently; AA1Car notes that a lean mixture reduces fuel consumption. It still needs fixing, because a long-term trim of +20% to +25% usually sets a lean code.</p><p>Fuel trims also explain odd MPG readings. OBD2 apps calculate instant MPG from the MAF reading. A MAF that under-reads airflow makes the app think less fuel is burned, so the displayed MPG can look better than the real figure at the pump.</p><p>The test is a full tank. If the fuel trims are off and your pump-and-odometer MPG has dropped, fix the cause and measure again over the next tank. For the other causes of an MPG drop, see <a href=\"/why-is-my-gas-mileage-getting-worse-all-of-a-sudden/\">why gas mileage gets worse all of a sudden</a>.</p>"
+    },
+    {
+      "heading": "What should you do after a bad fuel trim reading?",
+      "content": "<p>After a bad fuel trim reading, find the cause before you replace anything. Start with the cheap checks: codes, hoses and the MAF sensor. Leave fuel pressure and injector tests to a shop unless you have the gauges and experience.</p><ol><li><b>Read stored and pending codes.</b> P0171 and P0174 confirm lean; P0172 and P0175 confirm rich.</li><li><b>Look and listen for vacuum leaks</b> with the engine idling: cracked hoses, a loose intake boot, a hissing sound.</li><li><b>Clean the MAF sensor</b> with MAF-specific cleaner, then drive normally for a few days so the long-term trim can adapt.</li><li><b>Re-check the trims</b> warm, at idle and at 1,500 to 2,000 rpm.</li><li><b>Have fuel pressure tested</b> if the trim stays lean at every rpm, or rich on both banks.</li></ol><p>Fuel system work carries a fire risk. Do not open fuel lines on a hot engine or near sparks; a technician can relieve fuel pressure safely before testing.</p><p>A tablet scan tool can graph trims against rpm, which makes the idle-versus-cruise pattern easier to see than a list of numbers.</p>{{product:autel-maxicom-mk808s}}<p>If injectors are the suspect, see <a href=\"/fuel-injector-cleaner-do-they-really-improve-gas-mileage/\">whether fuel injector cleaner improves gas mileage</a> before you buy a bottle.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/how-to-read-long-term-fuel-trim-on-scan-tool-infographic.webp",
+    "width": 1200,
+    "height": 3638,
+    "alt": "Infographic: how to read long-term fuel trim. About ±10% is the normal range (AA1Car); around ±20 to 25% usually sets a lean or rich code. Positive trim means lean: the computer adds fuel; causes include vacuum leaks, a dirty MAF reading low, low fuel pressure or dirty injectors. Negative trim means rich: a leaky injector or fuel pressure too high. PIDs 06 and 07 are short- and long-term trim for bank 1, 08 and 09 for bank 2. Read trims with the engine fully warm, at idle and at 1,500 to 2,000 rpm.",
+    "caption": "Long-term fuel trim, explained in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding how to read long term fuel trim on scan tool?",
-      "answer": "The most critical factor is long-term fuel trim (ltft) indicates ecu fuel compensation; a healthy engine stays within ±5%, while values exceeding +10% indicate an unmetered vacuum leak or weak fuel pump. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Is a long-term fuel trim of +10% bad?",
+      "answer": "It is at the edge. AA1Car puts normal long-term fuel trim at about -10% to +10%, and says values near 10% or higher usually signal a problem to diagnose. Check it warm, at idle and at 1,500 to 2,000 rpm, before deciding."
     },
     {
-      "question": "Can ignoring issues with how to read long term fuel trim on scan tool cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "What is bank 1 on a fuel trim reading?",
+      "answer": "Bank 1 is the side of the engine that holds cylinder number 1. Four-cylinder engines have only bank 1, so they show two trims. V6 and V8 engines show four: short- and long-term trim for each bank."
     },
     {
-      "question": "How often should how to read long term fuel trim on scan tool be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Why do my fuel trims read 0% on a cold engine?",
+      "answer": "A cold engine runs in open loop. The computer uses a fixed fuel mixture and makes no trim corrections until the oxygen sensors are hot and it switches to closed loop. Read trims only after full warm-up."
     },
     {
-      "question": "Does addressing how to read long term fuel trim on scan tool directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "What fuel trim sets a P0171 code?",
+      "answer": "AA1Car says long-term fuel trim around +20% to +25% usually sets a lean code: P0171 for bank 1 or P0174 for bank 2. Around -20% to -25% usually sets P0172 or P0175, the rich codes."
+    },
+    {
+      "question": "Do I need a professional scan tool to read fuel trims?",
+      "answer": "No. Fuel trims are standard SAE J1979 PIDs 06 to 09, so a basic Bluetooth OBD2 adapter with an app such as Car Scanner, OBD Fusion or Torque can show them live on cars that report them."
+    }
+  ],
+  "sources": [
+    {
+      "name": "AA1Car (Larry Carley): What is fuel trim?",
+      "url": "https://www.aa1car.com/library/what_is_fuel_trim.htm"
+    },
+    {
+      "name": "CSS Electronics: OBD2 PID table (SAE J1979 mode 01)",
+      "url": "https://www.csselectronics.com/pages/obd2-pid-table-on-board-diagnostics-j1979"
+    },
+    {
+      "name": "Snap-on: Fuel trim adaptation (technical focus)",
+      "url": "https://www.snapon.com/EN/UK/Diagnostics/News-Centre/Technical-Focus-Archive/fuel-trim-adaptation"
+    },
+    {
+      "name": "Bosch Auto Parts: Oxygen sensor consumer brochure",
+      "url": "https://www.boschautoparts.com/documents/647135/1488055/O2%20Consumer%20Brochure.pdf"
+    },
+    {
+      "name": "Veepeak: OBDCheck BLE+ user instructions (compatible apps)",
+      "url": "https://cdn.shopify.com/s/files/1/0596/9123/7423/files/OBDCheck_BLE_Plus_User_Instructions-English.pdf"
+    },
+    {
+      "name": "Worked example and total trim: Get Eco Driver arithmetic (illustrative numbers)"
     }
   ]
 }

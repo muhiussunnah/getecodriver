@@ -1,0 +1,159 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-cold-weather-affects-gas-car-mpg-compared-to-ev-infographic.webp",
+  "slug": "how-cold-weather-affects-gas-car-mpg-compared-to-ev",
+  "kicker": "Winter efficiency",
+  "title": "Cold weather: gas car vs EV",
+  "subtitle": "Both lose efficiency at 20°F, for different reasons. Here is how much, why, and what helps each one.",
+  "hero": {
+    "value": "15% vs 39%",
+    "label": "efficiency lost at 20°F: a gas car in city driving vs an EV using its heater",
+    "note": "fueleconomy.gov: gas cars 20°F vs 77°F, EVs 20°F vs 75°F"
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Why they lose efficiency",
+      "icon": "thermo",
+      "left": {
+        "title": "Gas car",
+        "icon": "car",
+        "value": "15%",
+        "points": [
+          "Cold, thick oil adds friction",
+          "Longer warm-up, worse on short trips",
+          "Denser air and lower tire pressure",
+          "Cabin heat comes from the engine"
+        ]
+      },
+      "right": {
+        "title": "EV",
+        "icon": "spark",
+        "value": "39%",
+        "points": [
+          "All cabin heat comes from the battery",
+          "Heat is about 2/3 of the extra energy",
+          "Battery and regen work less well",
+          "Only 8% lost with the heater off"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Side by side at 20°F",
+      "icon": "layers",
+      "columns": [
+        "At 20°F",
+        "Gas car",
+        "Hybrid",
+        "EV"
+      ],
+      "rows": [
+        [
+          "Typical loss",
+          "15% city",
+          "30-34% city",
+          "39% with heat"
+        ],
+        [
+          "Model spread, city",
+          "10-20%",
+          "20-40%",
+          "Not given"
+        ],
+        [
+          "Short trips",
+          "15-33%",
+          "25-45%",
+          "Not given"
+        ],
+        [
+          "Cabin heat from",
+          "Engine",
+          "Engine",
+          "Battery"
+        ]
+      ],
+      "note": "fueleconomy.gov (ORNL analysis of EPA tests; EV figures from AAA's 2019 test)."
+    },
+    {
+      "type": "bars",
+      "title": "EV range kept in real-world driving",
+      "icon": "spark",
+      "unit": "%",
+      "max": 100,
+      "items": [
+        {
+          "label": "Best model at 32°F",
+          "value": 90,
+          "text": "90%",
+          "tone": "green"
+        },
+        {
+          "label": "Average at 32°F",
+          "value": 78,
+          "text": "78%",
+          "tone": "cyan"
+        },
+        {
+          "label": "Worst model at 32°F",
+          "value": 70,
+          "text": "70%",
+          "tone": "amber"
+        },
+        {
+          "label": "Average at 20°F",
+          "value": 69,
+          "text": "69%",
+          "tone": "red"
+        }
+      ],
+      "note": "Recurrent, data from more than 59,000 US EVs, November 2026."
+    },
+    {
+      "type": "steps",
+      "title": "What helps each one",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Both: park somewhere warmer",
+          "text": "A garage raises the starting temperature of engine, battery and cabin.",
+          "icon": "moon"
+        },
+        {
+          "title": "Gas car: drive off after 30 seconds",
+          "text": "Idling gets 0 MPG; the engine warms faster while driving.",
+          "icon": "clock"
+        },
+        {
+          "title": "EV: precondition while plugged in",
+          "text": "Heat the cabin from the charger, not the battery.",
+          "icon": "spark"
+        },
+        {
+          "title": "EV: use the seat warmers",
+          "text": "Using them instead of the cabin heater saves energy.",
+          "icon": "thermo"
+        },
+        {
+          "title": "Both: check tire pressure",
+          "text": "Cold air lowers it and raises rolling resistance.",
+          "icon": "drop"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Heat pumps help, to a point",
+      "text": "Recurrent found a heat pump extends EV range by up to 8% at 32°F. The benefit shrinks as temperatures fall toward 0°F.",
+      "icon": "info",
+      "tone": "blue"
+    }
+  ],
+  "sources": [
+    "fueleconomy.gov: Fuel economy in cold weather",
+    "AAA: Cold weather reduces EV range (2019)",
+    "Recurrent: Winter EV range loss (2026)",
+    "fueleconomy.gov: Where the energy goes"
+  ]
+}
