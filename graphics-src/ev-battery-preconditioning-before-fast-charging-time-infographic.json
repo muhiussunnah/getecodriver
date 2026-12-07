@@ -1,0 +1,141 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ev-battery-preconditioning-before-fast-charging-time-infographic.webp",
+  "slug": "ev-battery-preconditioning-before-fast-charging-time",
+  "kicker": "Battery preconditioning",
+  "title": "Warm the battery before you fast charge",
+  "subtitle": "How much time preconditioning saves in the cold, and how to start it.",
+  "hero": {
+    "value": "9 min",
+    "label": "saved on a cold Tesla Model Y's 10-80% fast charge: 33 minutes preconditioned vs 42 cold",
+    "note": "Owner test reported by InsideEVs. Tesla says about 10 minutes."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "10% to 80% fast-charge time",
+      "icon": "clock",
+      "unit": " min",
+      "max": 45,
+      "items": [
+        {
+          "label": "Model Y, cold (21°F)",
+          "value": 42,
+          "text": "42 min",
+          "tone": "red"
+        },
+        {
+          "label": "Model Y, warmed (30°F)",
+          "value": 33,
+          "text": "33 min",
+          "tone": "green"
+        },
+        {
+          "label": "Kia EV6 at 41°F, no conditioning",
+          "value": 35,
+          "text": "35 min",
+          "tone": "amber"
+        },
+        {
+          "label": "Kia EV6, ideal conditions",
+          "value": 18,
+          "text": "18 min",
+          "tone": "blue"
+        }
+      ],
+      "note": "Kia's two figures are its own claims, not one side-by-side test."
+    },
+    {
+      "type": "stats",
+      "title": "What a cold battery costs",
+      "icon": "thermo",
+      "items": [
+        {
+          "value": "238 kW",
+          "label": "peak, preconditioned Model Y",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "135 kW",
+          "label": "peak, cold Model Y",
+          "icon": "alert",
+          "tone": "red"
+        },
+        {
+          "value": "+9 min",
+          "label": "average session at 0°F, Recurrent data",
+          "icon": "clock",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "How to start it",
+      "icon": "car",
+      "columns": [
+        "Car",
+        "Trigger"
+      ],
+      "rows": [
+        [
+          "Tesla",
+          "Navigate to a Supercharger in the car"
+        ],
+        [
+          "Ford Mustang Mach-E",
+          "Route to a DC fast charger; starts within 20 miles"
+        ],
+        [
+          "Chevrolet EVs",
+          "Google built-in navigation, or Start about 30 minutes out"
+        ],
+        [
+          "Kia EV6, Hyundai Ioniq 5",
+          "Battery conditioning mode plus a DC charger destination"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "On a cold-weather trip",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Pick the charger in the car's own nav",
+          "text": "Phone mirroring may not trigger it.",
+          "icon": "eye"
+        },
+        {
+          "title": "Give it 20 to 40 minutes",
+          "text": "Longer in deep cold.",
+          "icon": "clock"
+        },
+        {
+          "title": "Go easy on cabin heat",
+          "text": "It leaves more heat for the battery.",
+          "icon": "thermo"
+        },
+        {
+          "title": "Stop around 80%",
+          "text": "Charging slows after that.",
+          "icon": "spark"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Why the car slows charging",
+      "icon": "shield",
+      "tone": "amber",
+      "text": "Recurrent warns that fast charging a battery that is colder than 32°F inside can cause lithium plating, so cars cut charging power while the pack is cold."
+    }
+  ],
+  "sources": [
+    "InsideEVs: Tesla Model Y preconditioned vs cold battery test",
+    "Tesla via Notebookcheck; Kia EV6 press release; Kia UK",
+    "Ford: En-Route Preconditioning; Ford winter EV tips; Chevrolet",
+    "Recurrent: EV charging speeds in cold temperatures"
+  ]
+}

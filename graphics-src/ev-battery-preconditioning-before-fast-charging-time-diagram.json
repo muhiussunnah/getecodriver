@@ -1,0 +1,85 @@
+{
+  "file": "../assets/images/ev-battery-preconditioning-before-fast-charging-time-charge-times.webp",
+  "slug": "ev-battery-preconditioning-before-fast-charging-time",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Battery preconditioning",
+  "title": "Preconditioned: 33 minutes from 10% to 80%. Cold: 42",
+  "subtitle": "Published 10-80% fast-charge times with a cold and a warmed battery, and how to start the warm-up.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "10% to 80% fast charge, minutes",
+          "type": "bars",
+          "unit": " min",
+          "max": 45,
+          "items": [
+            {
+              "label": "Model Y, cold",
+              "value": 42,
+              "text": "42 min",
+              "tone": "bad"
+            },
+            {
+              "label": "Model Y, warmed",
+              "value": 33,
+              "text": "33 min",
+              "tone": "ok"
+            },
+            {
+              "label": "EV6 at 41°F, cold",
+              "value": 35,
+              "text": "35 min",
+              "tone": "warn"
+            },
+            {
+              "label": "EV6, ideal temp",
+              "value": 18,
+              "text": "18 min",
+              "tone": "teal"
+            }
+          ]
+        },
+        {
+          "title": "How to start it",
+          "type": "table",
+          "columns": [
+            "Car",
+            "Trigger"
+          ],
+          "rows": [
+            [
+              "Tesla",
+              "Navigate to a Supercharger"
+            ],
+            [
+              "Ford Mach-E",
+              "Route to a DC fast charger"
+            ],
+            [
+              "Chevrolet",
+              "Google built-in nav, or Start"
+            ],
+            [
+              "Kia, Hyundai",
+              "Battery conditioning + nav"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        5,
+        4
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Peak power:",
+      "tone": "teal",
+      "text": "The preconditioned Model Y peaked at 238 kW; the cold one peaked at 135 kW. Tesla says preconditioning saves about 10 minutes a session."
+    }
+  ],
+  "source": "InsideEVs (owner test, 21°F cold run, 30°F preconditioned run); Kia EV6 press release; Tesla via Notebookcheck; Ford; Chevrolet"
+}

@@ -1,0 +1,75 @@
+{
+  "file": "../assets/images/charging-ev-to-80-vs-100-daily-degradation-difference-soc-data.webp",
+  "slug": "charging-ev-to-80-vs-100-daily-degradation-difference",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "EV battery health",
+  "title": "Mostly near full or empty: 2.0% loss a year vs 1.4%",
+  "subtitle": "Geotab data on 22,700 EVs by share of time below 20% or above 80% charge, and carmaker daily limits.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Capacity lost per year, by time at extreme charge",
+          "type": "bars",
+          "unit": "%",
+          "max": 2.5,
+          "items": [
+            {
+              "label": "Under 50% of the time",
+              "value": 1.4,
+              "text": "1.4%",
+              "tone": "ok"
+            },
+            {
+              "label": "50% to 80% of the time",
+              "value": 1.5,
+              "text": "1.5%",
+              "tone": "teal"
+            },
+            {
+              "label": "Over 80% of the time",
+              "value": 2.0,
+              "text": "2.0%",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "Daily charge limit carmakers give",
+          "type": "table",
+          "columns": [
+            "Battery and maker",
+            "Daily limit"
+          ],
+          "rows": [
+            [
+              "NMC/NCA: Tesla, GM, Hyundai",
+              "About 80%"
+            ],
+            [
+              "NCM: Ford",
+              "90%"
+            ],
+            [
+              "LFP: Tesla, Ford, 2027 Bolt",
+              "100%"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "What counts:",
+      "tone": "teal",
+      "text": "Hours parked below 20% or above 80%, not a single full charge. A medium share of time there (1.5%) was close to low (1.4%)."
+    }
+  ],
+  "source": "Geotab EV battery health analysis; Tesla, Ford, Chevrolet and Hyundai Motor Group owner guidance"
+}

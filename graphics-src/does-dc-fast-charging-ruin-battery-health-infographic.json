@@ -1,0 +1,141 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/does-dc-fast-charging-ruin-battery-health-infographic.webp",
+  "slug": "does-dc-fast-charging-ruin-battery-health",
+  "kicker": "DC fast charging",
+  "title": "Does fast charging ruin your EV battery?",
+  "subtitle": "What fleet data, carmakers and warranties say, and how to fast charge kindly.",
+  "hero": {
+    "value": "1.5% vs 3.0%",
+    "label": "battery capacity lost a year with rare fast charging vs frequent, high-power use",
+    "note": "Geotab analysis of 22,700 EVs across 21 models"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Yearly capacity loss by fast-charging habit",
+      "icon": "spark",
+      "unit": "%",
+      "max": 3.5,
+      "items": [
+        {
+          "label": "Under 12% fast charging",
+          "value": 1.5,
+          "text": "1.5%",
+          "tone": "green"
+        },
+        {
+          "label": "Frequent, low power",
+          "value": 2.2,
+          "text": "2.2%",
+          "tone": "amber"
+        },
+        {
+          "label": "Frequent, high power",
+          "value": 3.0,
+          "text": "3.0%",
+          "tone": "red"
+        }
+      ],
+      "note": "Frequent = over 12% of sessions are fast charges. High power = over 40% of those above 100 kW (Geotab)."
+    },
+    {
+      "type": "stats",
+      "title": "Capacity left after 8 years",
+      "icon": "clock",
+      "note": "88% and 76% are Geotab's projections; 82.4% is our arithmetic (2.2% x 8).",
+      "items": [
+        {
+          "value": "88%",
+          "label": "rare fast charging",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "82.4%",
+          "label": "frequent, low power",
+          "icon": "info",
+          "tone": "amber"
+        },
+        {
+          "value": "76%",
+          "label": "frequent, high power",
+          "icon": "alert",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Tesla owners' data",
+      "icon": "info",
+      "tone": "blue",
+      "text": "Recurrent found no statistically significant range difference between 13,000 Teslas that fast charged over 70% of the time and those under 30%."
+    },
+    {
+      "type": "table",
+      "title": "Battery warranties",
+      "icon": "shield",
+      "columns": [
+        "Maker",
+        "Years / miles",
+        "Capacity floor"
+      ],
+      "rows": [
+        [
+          "Hyundai, Kia, Genesis",
+          "10 / 100,000",
+          "70%"
+        ],
+        [
+          "Tesla Model 3, Model Y",
+          "8 / 100,000-120,000",
+          "70%"
+        ],
+        [
+          "Chevrolet, Nissan, Honda",
+          "8 / 100,000",
+          "75%"
+        ],
+        [
+          "Ford, BMW, VW, Audi",
+          "8 / 100,000",
+          "70%"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Fast charge kindly",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Charge at home day to day",
+          "text": "Level 2 is gentler and cheaper.",
+          "icon": "moon"
+        },
+        {
+          "title": "Stop around 80% on trips",
+          "text": "Ford's advice for its EVs.",
+          "icon": "percent"
+        },
+        {
+          "title": "Precondition in the cold",
+          "text": "Navigate to the charger.",
+          "icon": "thermo"
+        },
+        {
+          "title": "Avoid a very hot pack",
+          "text": "Recurrent's advice.",
+          "icon": "sun"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Geotab: How long do EV batteries last (22,700 EVs)",
+    "Recurrent: How EV fast charging impacts battery health (13,000 Teslas)",
+    "Recurrent: Best warranties for electric cars",
+    "Hyundai owner's manual; Ford; Hyundai Motor Group"
+  ]
+}

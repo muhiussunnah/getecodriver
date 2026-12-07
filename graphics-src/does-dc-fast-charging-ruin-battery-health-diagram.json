@@ -1,0 +1,69 @@
+{
+  "file": "../assets/images/does-dc-fast-charging-ruin-battery-health-dcfc-data.webp",
+  "slug": "does-dc-fast-charging-ruin-battery-health",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "DC fast charging",
+  "title": "Heavy fast charging: 3.0% battery loss a year vs 1.5%",
+  "subtitle": "Geotab data on 22,700 EVs. High power means over 40% of fast-charge sessions above 100 kW.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Battery capacity lost per year",
+          "type": "bars",
+          "unit": "%",
+          "max": 3.5,
+          "items": [
+            {
+              "label": "Under 12% fast charging",
+              "value": 1.5,
+              "text": "1.5%",
+              "tone": "ok"
+            },
+            {
+              "label": "Frequent, low power",
+              "value": 2.2,
+              "text": "2.2%",
+              "tone": "warn"
+            },
+            {
+              "label": "Frequent, high power",
+              "value": 3.0,
+              "text": "3.0%",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "Capacity left after 8 years",
+          "type": "stats",
+          "items": [
+            {
+              "value": "88%",
+              "label": "at 1.5% a year",
+              "tone": "ok"
+            },
+            {
+              "value": "76%",
+              "label": "at 3.0% a year",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Tesla data:",
+      "tone": "teal",
+      "text": "Recurrent found no statistically significant range difference between 13,000 Teslas that fast charged over 70% vs under 30% of the time."
+    }
+  ],
+  "source": "Geotab EV battery health analysis (22,700 EVs, 21 models); Recurrent (13,000 Teslas, 2024)"
+}

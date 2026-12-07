@@ -1,65 +1,132 @@
 {
   "slug": "does-dc-fast-charging-ruin-battery-health",
-  "title": "Does Dc Fast Charging Ruin Battery Health: Technical Guide & Diagnostic Benchmarks",
+  "title": "Does DC Fast Charging Ruin EV Battery Health? What Fleet Data Shows",
   "categorySlug": "ev-charging-and-range",
   "categoryName": "EV Charging & Range",
-  "description": "Comprehensive guide to does dc fast charging ruin battery health. Learn diagnostic protocols, exact engineering specifications, and real-world efficiency opti",
+  "type": "info",
+  "description": "DC fast charging doesn't ruin EV batteries: Geotab saw 1.5% loss a year with rare fast charging vs 3.0% with frequent high-power use. How to charge.",
   "datePublished": "2026-12-15T15:30:41+00:00",
   "dateModified": "2026-12-15T15:30:41+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
-  "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/emporia-charger.webp",
-  "directAnswer": "Frequent DC fast charging accelerates EV battery degradation by only 0.1% to 0.2% more per year than AC charging, provided the vehicle’s active liquid thermal management system functions properly. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "readTime": "7 min read",
+  "products": [
+    {
+      "key": "emporia-level-2-charger",
+      "score": 9.5,
+      "bestFor": "Making home Level 2 the everyday charger"
+    },
+    {
+      "key": "lectron-portable-level-2-charger",
+      "score": 9.2,
+      "bestFor": "Level 2 at any existing 240V outlet"
+    },
+    {
+      "key": "schumacher-sc1455-ev-charger",
+      "score": 8.9
+    },
+    {
+      "key": "emporia-vue-3-energy-monitor",
+      "score": 8.6
+    }
+  ],
+  "intro": "<p>DC fast charging does not ruin an EV battery, but heavy use of high-power chargers does wear it faster than charging at home. The size of the effect depends on how often you fast charge and how much power the car draws.</p><p>This guide covers what Geotab's fleet data and Recurrent's Tesla data show, how Idaho National Laboratory tested the question, what Hyundai and Ford tell owners, and what battery warranties cover. For most drivers, a {{link:emporia-level-2-charger|Level 2 home charger}} keeps fast charging for road trips, where it belongs.</p>",
+  "directAnswer": "No. DC fast charging does not ruin an EV battery, but frequent high-power use speeds up wear. Geotab's data on 22,700 EVs found 1.5% capacity loss a year for cars that fast charged in under 12% of sessions, versus 3.0% for cars that fast charged often with over 40% of sessions above 100 kW. Recurrent found no significant range difference among 13,000 Teslas. Most battery warranties cover 8 years and 100,000 miles.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Dendrite Formation] -> [Thermal Spikes] -> [0.1% higher degradation/yr].",
-    "Primary Indicator: Frequent DC fast charging accelerates EV battery degradation by only 0.1% to 0.2% more per year than AC charging, provid...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Fleet data:</b> 1.5% capacity loss a year with rare fast charging, 2.2% with frequent lower-power use and 3.0% with frequent high-power use (Geotab).",
+    "<b>After 8 years:</b> Geotab projects 88% capacity for rare fast chargers versus 76% for frequent high-power users.",
+    "<b>Tesla data:</b> Recurrent found no statistically significant range difference between 13,000 Teslas that fast charged over 70% versus under 30% of the time.",
+    "<b>Maker advice:</b> Hyundai says constant DC charging may shorten battery life; Ford says stop DC sessions at 80%.",
+    "<b>Warranty:</b> usually 8 years or 100,000 miles with a 70% or 75% capacity floor; 10 years for Hyundai, Kia and Genesis (Recurrent)."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Does Dc Fast Charging Ruin Battery Health",
-      "content": "<p>Frequent DC fast charging accelerates EV battery degradation by only 0.1% to 0.2% more per year than AC charging, provided the vehicle’s active liquid thermal management system functions properly.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>does dc fast charging ruin battery health</strong>, the core mechanical interaction centers on <code>[Dendrite Formation] -> [Thermal Spikes] -> [0.1% higher degradation/yr]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "Does DC fast charging damage an EV battery?",
+      "content": "<p>Frequent high-power DC fast charging speeds up battery wear, but it does not ruin a battery. Geotab's data on 22,700 EVs found 1.5% capacity loss a year for cars that rarely fast charged, versus 3.0% for cars that fast charged often and mostly above 100 kW.</p><div class=\"scroll\"><table><thead><tr><th>Fast-charging habit (Geotab group)</th><th>Capacity loss per year</th><th>Capacity after 8 years</th></tr></thead><tbody><tr><td>Fast charging under 12% of sessions</td><td>1.5%</td><td>88% (Geotab projection)</td></tr><tr><td>Over 12% fast charging, under 40% of those above 100 kW</td><td>2.2%</td><td>82.4% (our arithmetic)</td></tr><tr><td>Over 12% fast charging, over 40% of those above 100 kW</td><td>3.0%</td><td>76% (Geotab projection)</td></tr></tbody></table></div><p>Geotab looked at power level separately from how often cars fast charged. Both mattered. Across all vehicles that fast charged in more than 12% of sessions, the average loss was 2.5% a year, a full point above the low-use group.</p><p>A 76% battery after 8 years still works, but it holds about a quarter less energy than when new. For a car that started with 300 miles of range, that is about 228 miles (our arithmetic: 300 x 0.76). The same car at 88% would keep about 264 miles.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Does Dc Fast Charging Ruin Battery Health",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>does dc fast charging ruin battery health</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "What do the big studies on fast charging show?",
+      "content": "<p>The large real-world studies agree that fast charging is not a battery killer, but they disagree on how much it matters. Geotab sees a clear effect from frequent high-power use. Recurrent's Tesla data shows no significant effect so far.</p><figure class=\"diagram\"><img src=\"/assets/images/does-dc-fast-charging-ruin-battery-health-dcfc-data.webp\" alt=\"Diagram: Geotab data on 22,700 EVs. Yearly battery capacity loss was 1.5% for EVs that fast charged in under 12% of sessions, 2.2% for frequent fast charging at mostly lower power and 3.0% for frequent fast charging with over 40% of sessions above 100 kW. Projected capacity after 8 years: 88% at 1.5% a year and 76% at 3.0% a year. Recurrent found no statistically significant range difference among 13,000 Teslas that fast charged over 70% versus under 30% of the time.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Yearly capacity loss by fast-charging habit (Geotab), with Recurrent's Tesla result.</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>Study</th><th>What it covered</th><th>Finding</th></tr></thead><tbody><tr><td>Geotab (fleet telematics)</td><td>22,700 EVs, 21 models</td><td>1.5% a year with little fast charging; 3.0% with frequent high-power fast charging</td></tr><tr><td>Recurrent (2024)</td><td>13,000 Teslas, model years 2012 to 2023, 160,000+ data points</td><td>No statistically significant range difference between cars fast charging over 70% and under 30% of the time</td></tr><tr><td>Idaho National Laboratory (SAE paper 2015-01-1190)</td><td>Four 2012 Nissan Leafs: two charged only on a 50 kW DC fast charger, two only on Level 2, twice a day for 50,000 miles</td><td>A controlled comparison of capacity, resistance and power, with pack tests every 10,000 miles</td></tr></tbody></table></div><p>INL's test is the most controlled, but it covered only four first-generation Leafs. Recurrent adds a caution to its own result: no difference, at least not yet. In its data, 90% of the cars are from 2018 or later and 57% from 2021 or later, so many packs are still young.</p><p>Fast charging is also getting harder on batteries. Geotab reports that fast charging rose from under 10% to about 25% of all sessions in its customer base, and average session power rose from about 70 kW to over 90 kW.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>does dc fast charging ruin battery health</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "Why does fast charging wear a battery faster?",
+      "content": "<p>Fast charging pushes high current into the cells, and the strain is highest near the top of the charge. Carmakers limit fast charging near full for exactly this reason.</p><p>Hyundai Motor Group explains that once a battery is above a certain charge level, the chemical reaction slows, and excessive current in that state may damage the battery. Fast chargers therefore cap charging at 80% or slow down above it for battery protection. Ford says the same in plainer terms: charging rates slow between 80% and 100%, and this can affect long-term battery health. The taper itself is covered in <a href=\"/why-does-ev-charging-slow-down-after-80-percent/\">why EV charging slows down after 80 percent</a>.</p><p>Cold is the other risk. Recurrent says EV batteries have protections that bring them to the right temperature before accepting high power, to avoid lithium plating. That is why a cold car charges slowly, and why <a href=\"/ev-battery-preconditioning-before-fast-charging-time/\">preconditioning the battery before fast charging</a> saves time without hurting the pack.</p><p>Recurrent advises avoiding fast charging when the battery is very hot, very cold or at an extreme state of charge, such as 5% or 90%.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>does dc fast charging ruin battery health</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "What do carmakers say about frequent fast charging?",
+      "content": "<p>Carmakers support DC fast charging, but they recommend AC charging for everyday use and stopping DC sessions around 80%. None of the guidance below bans fast charging.</p><div class=\"scroll\"><table><thead><tr><th>Source</th><th>What it says</th></tr></thead><tbody><tr><td>Hyundai owner's manual</td><td>Battery performance and life may deteriorate if the DC charger is used constantly; occasionally use AC charging to optimize battery life</td></tr><tr><td>Hyundai Motor Group</td><td>Fast chargers cap charging at 80%, or slow down above it, for battery protection</td></tr><tr><td>Ford</td><td>DC fast charge LFP and NCM batteries to 80% to save time and limit capacity wear</td></tr><tr><td>Geotab (fleet advice)</td><td>Use the lowest charging power that still meets your schedule; save high-power fast charging for when you need it</td></tr></tbody></table></div><p>The pattern is consistent. Fast charging is a tool for road trips and busy days. Home or workplace AC charging is the everyday default, and it is also the cheapest power, as shown in <a href=\"/how-much-does-it-cost-to-charge-an-electric-car/\">how much it costs to charge an electric car</a>.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "What does the EV battery warranty cover?",
+      "content": "<p>Most EV battery warranties last 8 years or 100,000 miles and cover the pack if its capacity falls below 70% or 75% in that time. Hyundai, Kia and Genesis cover 10 years or 100,000 miles, according to Recurrent's comparison.</p><div class=\"scroll\"><table><thead><tr><th>Maker</th><th>Years</th><th>Miles</th><th>Capacity floor</th></tr></thead><tbody><tr><td>Hyundai, Kia, Genesis</td><td>10</td><td>100,000</td><td>70%</td></tr><tr><td>Tesla Model 3, Model Y</td><td>8</td><td>100,000 to 120,000</td><td>70%</td></tr><tr><td>Tesla Model S, Model X, Cybertruck</td><td>8</td><td>150,000</td><td>70%</td></tr><tr><td>Chevrolet, Nissan, Honda, Lexus, Cadillac</td><td>8</td><td>100,000</td><td>75%</td></tr><tr><td>Ford, BMW, Audi, VW, Mercedes EQB</td><td>8</td><td>100,000</td><td>70%</td></tr><tr><td>Rivian</td><td>8</td><td>120,000 to 175,000</td><td>70%</td></tr></tbody></table></div><p>Even the heaviest fast-charging group in Geotab's data projects to 76% after 8 years: 6 points above a 70% floor and 1 point above a 75% floor (our arithmetic). Averages hide the spread between cars. Read your own warranty booklet for the exact terms and exclusions; Tesla's terms vary by model and trim.</p><p>Pack replacements are rare. Recurrent found that across its community of 30,000+ EVs, under 4% have had a battery replaced outside of big recalls, including cars over 10 years old. For EVs from 2022 onward, the replacement rate is 0.3%.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>does dc fast charging ruin battery health</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "How can you fast charge without hurting the battery?",
+      "content": "<p>Charge at home or work for daily driving, and use DC fast charging on trips with a few simple habits. These steps follow the carmaker, Geotab and Recurrent advice above.</p><ol><li>Make AC charging the default. Hyundai recommends occasional AC charging, and Geotab advises the lowest power that meets your schedule.</li><li>On trips, stop fast charging around 80%, as Ford advises, unless you need more range to reach the next charger.</li><li>In cold weather, navigate to the charger in the car's own navigation so the battery preconditions.</li><li>Avoid fast charging when the pack is very hot or very low, if you can wait, as Recurrent advises.</li><li>Do not leave the car parked near full after a fast charge; time near full or empty also adds wear, as covered in <a href=\"/charging-ev-to-80-vs-100-daily-degradation-difference/\">charging an EV to 80% vs 100% daily</a>.</li></ol><p>A Level 2 home charger is the simplest way to keep fast charging rare, because it refills a typical day of driving overnight.</p>{{product:emporia-level-2-charger}}<p>Any new 240V circuit or outlet needs a licensed electrician and a permit under local code. Where a 240V outlet already exists, a portable Level 2 charger is an alternative; see <a href=\"/level-1-vs-level-2-charger/\">Level 1 vs Level 2 chargers</a> for the speed difference.</p>{{product:lectron-portable-level-2-charger}}"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/does-dc-fast-charging-ruin-battery-health-infographic.webp",
+    "width": 1200,
+    "height": 3405,
+    "alt": "Infographic: does DC fast charging ruin EV battery health? Geotab found 1.5% capacity loss a year with fast charging under 12% of sessions, 2.2% with frequent lower-power fast charging and 3.0% with frequent high-power use; 88%, 82.4% and 76% after 8 years. Recurrent found no significant range difference among 13,000 Teslas. Warranties: 8 years or 100,000 miles with a 70% or 75% floor, 10 years for Hyundai, Kia and Genesis.",
+    "caption": "Fast charging and battery health: the data, the warranties and the habits, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding does dc fast charging ruin battery health?",
-      "answer": "The most critical factor is frequent dc fast charging accelerates ev battery degradation by only 0.1% to 0.2% more per year than ac charging, provided the vehicle’s active liquid thermal management system functions properly. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Is Supercharging bad for a Tesla battery?",
+      "answer": "Not measurably so far. Recurrent found no statistically significant range difference among 13,000 Teslas that fast charged over 70% versus under 30% of the time. Across 21 models, Geotab found 1.5% loss a year with rare fast charging versus 3.0% with frequent high-power use."
     },
     {
-      "question": "Can ignoring issues with does dc fast charging ruin battery health cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "How often is it OK to DC fast charge?",
+      "answer": "Geotab's lowest-wear group fast charged in under 12% of sessions, roughly 1 session in 8 (our arithmetic), and lost 1.5% a year. Hyundai's manual says to use AC charging occasionally if you fast charge a lot. Road-trip fast charging fits easily within that."
     },
     {
-      "question": "How often should does dc fast charging ruin battery health be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Is a 350 kW charger worse for the battery than a 150 kW charger?",
+      "answer": "The charger's rating is only a maximum; the power a car actually draws depends on its battery, temperature and charge level. Geotab's data measured the power cars actually drew, and frequent sessions above 100 kW meant 3.0% loss a year versus 2.2% for frequent lower-power fast charging."
     },
     {
-      "question": "Does addressing does dc fast charging ruin battery health directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Does fast charging a cold battery cause damage?",
+      "answer": "Not normally. Recurrent says EV batteries have protections that bring them to the right temperature before accepting high power, to avoid lithium plating. The car charges slowly until it warms, which preconditioning on the way to the charger avoids."
+    },
+    {
+      "question": "Is fast charging to 100% worse than stopping at 80%?",
+      "answer": "Yes. Ford says charging rates slow between 80% and 100% and this can affect long-term battery health, so it advises stopping DC sessions at 80%. Recurrent also advises avoiding fast charging at extreme states of charge, such as 90%."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Geotab: How long do electric car batteries last? (22,700 EVs, fast-charging analysis)",
+      "url": "https://www.geotab.com/blog/ev-battery-health/"
+    },
+    {
+      "name": "Recurrent: How EV fast charging impacts battery health (13,000 Teslas)",
+      "url": "https://www.recurrentauto.com/research/impacts-of-fast-charging"
+    },
+    {
+      "name": "Shirk and Wishart (Idaho National Laboratory), Effects of EV fast charging on battery life and vehicle performance, SAE 2015-01-1190",
+      "url": "https://saemobilus.sae.org/papers/effects-electric-vehicle-fast-charging-battery-life-vehicle-performance-2015-01-1190"
+    },
+    {
+      "name": "Recurrent: Best warranties for electric cars",
+      "url": "https://www.recurrentauto.com/research/best-warranties-for-electric-cars-in-2025"
+    },
+    {
+      "name": "Recurrent: How long do electric car batteries last? (replacement rates)",
+      "url": "https://www.recurrentauto.com/research/how-long-do-ev-batteries-last"
+    },
+    {
+      "name": "Hyundai owner's manual: Checking basic information on charging your electric vehicle",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/NE1a/2025/en_US/id0708eab9269.html"
+    },
+    {
+      "name": "Hyundai Motor Group: How to make your electric vehicle more electric",
+      "url": "https://www.hyundaimotorgroup.com/en/story/CONT0000000000047551"
+    },
+    {
+      "name": "Ford: Healthy battery habits",
+      "url": "https://ford.com/support/how-tos/more-vehicle-topics/batteries/healthy-battery-habits"
+    },
+    {
+      "name": "Get Eco Driver arithmetic: 8-year capacity and range from Geotab's yearly rates"
     }
   ]
 }

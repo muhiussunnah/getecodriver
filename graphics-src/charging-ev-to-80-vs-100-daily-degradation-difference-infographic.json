@@ -1,0 +1,141 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/charging-ev-to-80-vs-100-daily-degradation-difference-infographic.webp",
+  "slug": "charging-ev-to-80-vs-100-daily-degradation-difference",
+  "kicker": "EV battery health",
+  "title": "Charging to 80% or 100% every day?",
+  "subtitle": "What fleet data, lab studies and carmakers say, by battery chemistry.",
+  "hero": {
+    "value": "2.0% vs 1.4%",
+    "label": "battery capacity lost a year by EVs mostly near full or empty, vs under half the time",
+    "note": "Geotab analysis of 22,700 EVs across 21 models"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Yearly capacity loss by time at extreme charge",
+      "icon": "percent",
+      "unit": "%",
+      "max": 2.5,
+      "items": [
+        {
+          "label": "Under 50% of the time",
+          "value": 1.4,
+          "text": "1.4%",
+          "tone": "green"
+        },
+        {
+          "label": "50% to 80% of the time",
+          "value": 1.5,
+          "text": "1.5%",
+          "tone": "blue"
+        },
+        {
+          "label": "Over 80% of the time",
+          "value": 2.0,
+          "text": "2.0%",
+          "tone": "red"
+        }
+      ],
+      "note": "Extreme charge = below 20% or above 80% (Geotab)."
+    },
+    {
+      "type": "compare",
+      "title": "The rule depends on the battery",
+      "icon": "layers",
+      "left": {
+        "title": "NMC or NCA",
+        "icon": "info",
+        "tone": "blue",
+        "value": "80%",
+        "caption": "daily limit from Tesla, GM and Hyundai; Ford says 90%",
+        "points": [
+          "100% only before long trips",
+          "Do not leave it parked full"
+        ]
+      },
+      "right": {
+        "title": "LFP",
+        "icon": "check",
+        "tone": "green",
+        "value": "100%",
+        "caption": "Tesla, Ford and the 2027 Chevy Bolt, to keep the range estimate accurate",
+        "points": [
+          "Tesla: 100% at least weekly",
+          "Ford: 100% at least monthly"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "Capacity left after 8 years",
+      "icon": "clock",
+      "note": "Straight-line from Geotab's yearly rates; 300-mile car (our arithmetic).",
+      "items": [
+        {
+          "value": "88.8%",
+          "label": "at 1.4% a year (266 miles)",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "84.0%",
+          "label": "at 2.0% a year (252 miles)",
+          "icon": "alert",
+          "tone": "amber"
+        },
+        {
+          "value": "14 mi",
+          "label": "range difference",
+          "icon": "car",
+          "tone": "blue"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Set it up once",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Find your chemistry",
+          "text": "Manual or charge screen.",
+          "icon": "eye"
+        },
+        {
+          "title": "Set the daily limit",
+          "text": "80% (Ford: 90%) or 100% for LFP.",
+          "icon": "percent"
+        },
+        {
+          "title": "Raise it for trips",
+          "text": "Finish near departure.",
+          "icon": "clock"
+        },
+        {
+          "title": "Stop fast charging at 80%",
+          "text": "Ford's advice for both types.",
+          "icon": "spark"
+        },
+        {
+          "title": "Park in shade",
+          "text": "Heat speeds up wear.",
+          "icon": "sun"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Heat costs more than you think",
+      "icon": "thermo",
+      "tone": "amber",
+      "text": "Geotab found EVs in hot climates lost 0.4% more capacity a year than EVs in mild climates."
+    }
+  ],
+  "sources": [
+    "Geotab: How long do EV batteries last (22,700 EVs)",
+    "Tesla Owner's Manual; Ford; Chevrolet; Hyundai Motor Group",
+    "Keil et al., J. Electrochem. Soc. 2016 (calendar aging)",
+    "Dahn group LFP study, J. Electrochem. Soc. 2024 (via InsideEVs)"
+  ]
+}
