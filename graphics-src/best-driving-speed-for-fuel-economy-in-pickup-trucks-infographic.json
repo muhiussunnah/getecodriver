@@ -1,0 +1,174 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/best-driving-speed-for-fuel-economy-in-pickup-trucks-infographic.webp",
+  "slug": "best-driving-speed-for-fuel-economy-in-pickup-trucks",
+  "kicker": "Pickup truck MPG",
+  "title": "The best driving speed for fuel economy in a pickup",
+  "subtitle": "What Oak Ridge National Laboratory and fueleconomy.gov found, and what faster driving costs a truck.",
+  "hero": {
+    "value": "40-⁠50",
+    "label": "mph is the best cruising speed for cars and light trucks",
+    "note": "ORNL study of 74 vehicles, via the US Department of Energy"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Estimated MPG at steady speeds",
+      "icon": "car",
+      "columns": [
+        "2025 pickup (EPA hwy)",
+        "60 mph",
+        "70 mph",
+        "80 mph"
+      ],
+      "rows": [
+        [
+          "Ford Maverick AWD (30)",
+          "36.9",
+          "31.9",
+          "26.8"
+        ],
+        [
+          "Toyota Tacoma 4WD (24)",
+          "29.2",
+          "25.4",
+          "21.6"
+        ],
+        [
+          "Ford F-150 2.7L (23)",
+          "28.1",
+          "24.4",
+          "20.7"
+        ],
+        [
+          "Silverado 5.3L V8 (19)",
+          "23.7",
+          "20.5",
+          "17.4"
+        ]
+      ],
+      "note": "Our arithmetic with fueleconomy.gov's ORNL-based speed model. Real highway MPG is usually lower."
+    },
+    {
+      "type": "stats",
+      "title": "How fast the MPG falls",
+      "icon": "percent",
+      "items": [
+        {
+          "value": "7%",
+          "label": "MPG lost per 5 mph over 50 mph (ORNL)",
+          "icon": "percent",
+          "tone": "amber"
+        },
+        {
+          "value": "27%",
+          "label": "lower MPG at 80 mph than at 60 mph (DOE)",
+          "icon": "alert",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "60 to 80 mph: a truck burns more gallons",
+      "icon": "drop",
+      "left": {
+        "title": "2009 Ford Explorer",
+        "icon": "car",
+        "tone": "red",
+        "value": "+1.63 gal",
+        "caption": "extra per 100 miles",
+        "points": [
+          "24.9 mpg at 60 mph",
+          "17.7 mpg at 80 mph"
+        ]
+      },
+      "right": {
+        "title": "2009 Toyota Corolla",
+        "icon": "car",
+        "tone": "blue",
+        "value": "+0.88 gal",
+        "caption": "extra per 100 miles",
+        "points": [
+          "42.5 mpg at 60 mph",
+          "30.9 mpg at 80 mph"
+        ]
+      }
+    },
+    {
+      "type": "bars",
+      "title": "Fuel cost per 100 miles, F-150 2.7L",
+      "icon": "dollar",
+      "unit": "$",
+      "max": 18,
+      "items": [
+        {
+          "label": "55 mph",
+          "value": 11.72,
+          "text": "$11.72",
+          "tone": "green"
+        },
+        {
+          "label": "65 mph",
+          "value": 13.38,
+          "text": "$13.38",
+          "tone": "amber"
+        },
+        {
+          "label": "75 mph",
+          "value": 15.51,
+          "text": "$15.51",
+          "tone": "red"
+        }
+      ],
+      "note": "Our arithmetic: fueleconomy.gov estimates and EIA's $3.505 regular gas (week of Nov 30, 2026)."
+    },
+    {
+      "type": "fact",
+      "title": "Towing makes speed cost more",
+      "icon": "law",
+      "tone": "amber",
+      "text": "A 3,500 lb enclosed trailer cost an SUV 30% in city driving and 50% at 80 mph (ORNL). California limits towing to 55 mph."
+    },
+    {
+      "type": "steps",
+      "title": "Hold an efficient speed",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Cruise at the low end",
+          "text": "Of what is legal and safe in traffic.",
+          "icon": "clock"
+        },
+        {
+          "title": "Use cruise control",
+          "text": "On flat, open highway.",
+          "icon": "check"
+        },
+        {
+          "title": "Keep the tailgate up",
+          "text": "And take roof loads off.",
+          "icon": "car"
+        },
+        {
+          "title": "Check tire pressure",
+          "text": "Cold, to the door-jamb placard.",
+          "icon": "tool"
+        },
+        {
+          "title": "Slow down more when towing",
+          "text": "Stay under the towing limit.",
+          "icon": "shield"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "fueleconomy.gov: Driving More Efficiently and 2025 truck ratings",
+    "ORNL 2014 and 2022",
+    "DOE Fact of the Week #1240",
+    "Haynes",
+    "California Vehicle Code 22406",
+    "US EIA"
+  ]
+}

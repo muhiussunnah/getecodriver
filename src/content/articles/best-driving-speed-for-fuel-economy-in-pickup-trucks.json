@@ -1,65 +1,136 @@
 {
   "slug": "best-driving-speed-for-fuel-economy-in-pickup-trucks",
-  "title": "Best Driving Speed for Fuel Economy in Pickup Trucks: Technical Guide & Diagnostic Benchmarks",
+  "title": "Best Driving Speed for Fuel Economy in Pickup Trucks: 40 to 50 MPH",
   "categorySlug": "fuel-economy-and-hypermiling",
   "categoryName": "Fuel Economy & Hypermiling",
-  "description": "Comprehensive guide to best driving speed for fuel economy in pickup trucks. Learn diagnostic protocols, exact engineering specifications, and real-world effi",
+  "type": "info",
+  "description": "Pickups get their best MPG at 40 to 50 mph (ORNL). Above 50 mph, MPG falls about 7% per 5 mph. Estimates for 2025 trucks, towing and cost per trip.",
   "datePublished": "2026-12-24T20:57:58+00:00",
   "dateModified": "2026-12-24T20:57:58+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
-  "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/scangauge-computer.webp",
-  "directAnswer": "Pickup trucks suffer acute aerodynamic drag penalties above 55 mph due to their large frontal surface area, experiencing up to a 20% fuel economy drop when pushed from 60 mph to 75 mph. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "readTime": "10 min read",
+  "products": [
+    {
+      "key": "scangauge-ii",
+      "score": 9.4,
+      "bestFor": "Finding your own truck's best cruising speed"
+    },
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 9.2,
+      "bestFor": "Checking truck and trailer tires before towing"
+    },
+    {
+      "key": "garmin-drivesmart",
+      "score": 8.9
+    },
+    {
+      "key": "obdlink-mx-plus",
+      "score": 8.7
+    }
+  ],
+  "intro": "<p>Speed is the biggest fuel cost a pickup driver controls on the highway. A tall, boxy truck pays for every extra mph in air drag, and the bill grows faster the quicker you go. A {{link:scangauge-ii|real-time MPG gauge}} shows the drop the moment you speed up.</p><p>This guide gives the published numbers for trucks: Oak Ridge National Laboratory's (ORNL) speed research, fueleconomy.gov's estimates for 2025 pickups, ORNL's towing test and what faster driving costs per trip. For the same question in cars, see <a href=\"/most-fuel-efficient-highway-speed/\">the most fuel-efficient highway speed</a>.</p>",
+  "directAnswer": "Pickup trucks get their best fuel economy at about 40 to 50 mph, the optimum cruising speed for cars and light trucks in an Oak Ridge National Laboratory study of 74 vehicles. Above 50 mph, fuel economy drops about 7% for every 5 mph, and DOE says it is about 27% lower at 80 mph than at 60 mph. On the highway, the best speed is the lowest one that is legal and safe in traffic.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Frontal Area Aerodynamics] -> [Cd Drag Coefficient] -> [50 to 55 mph limit].",
-    "Primary Indicator: Pickup trucks suffer acute aerodynamic drag penalties above 55 mph due to their large frontal surface area, experiencing...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Sweet spot:</b> 40 to 50 mph is the best cruising speed for cars and light trucks, according to ORNL's study of 74 vehicles.",
+    "<b>Cost of speed:</b> about 7% lower MPG for every 5 mph over 50 mph (ORNL), and about 27% lower at 80 mph than at 60 mph (DOE).",
+    "<b>F-150 example:</b> a 2025 F-150 2.7L is estimated at 26.2 mpg at 65 mph and 22.6 mpg at 75 mph (fueleconomy.gov model).",
+    "<b>Trucks burn more gallons:</b> going from 60 to 80 mph cost ORNL's Explorer SUV 1.63 extra gallons per 100 miles, against 0.88 for a Corolla (our arithmetic).",
+    "<b>Towing:</b> a 3,500-pound trailer cost 30% in city driving and 50% at 80 mph (ORNL); California limits towing to 55 mph."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Best Driving Speed for Fuel Economy in Pickup Trucks",
-      "content": "<p>Pickup trucks suffer acute aerodynamic drag penalties above 55 mph due to their large frontal surface area, experiencing up to a 20% fuel economy drop when pushed from 60 mph to 75 mph.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>best driving speed for fuel economy in pickup trucks</strong>, the core mechanical interaction centers on <code>[Frontal Area Aerodynamics] -> [Cd Drag Coefficient] -> [50 to 55 mph limit]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "What is the most fuel-efficient speed for a pickup truck?",
+      "content": "<p>Most pickups get their best fuel economy at about 40 to 50 mph. DOE names 40 to 50 mph as the optimum cruising speed for cars and light trucks, based on an ORNL study of 74 vehicles that included pickups, SUVs and minivans. Above 50 mph, fuel economy falls quickly.</p><p>On most highways, 40 mph is neither practical nor safe. The useful rule is simpler: the slower you cruise within the limit and the flow of traffic, the less fuel the truck burns. DOE adds that the best fuel economy usually comes at the lowest speed at which the vehicle runs in its highest gear.</p><div class=\"scroll\"><table><thead><tr><th>2025 pickup (EPA highway rating)</th><th>50 mph</th><th>60 mph</th><th>70 mph</th><th>80 mph</th></tr></thead><tbody><tr><td>2025 Ford Maverick AWD, 2.0L turbo (30 mpg)</td><td>42.0</td><td>36.9</td><td>31.9</td><td>26.8</td></tr><tr><td>2025 Toyota Tacoma 4WD, 2.4L turbo (24 mpg)</td><td>33.1</td><td>29.2</td><td>25.4</td><td>21.6</td></tr><tr><td>2025 Ford F-150 4WD, 2.7L turbo (23 mpg)</td><td>31.7</td><td>28.1</td><td>24.4</td><td>20.7</td></tr><tr><td>2025 Chevrolet Silverado 4WD, 5.3L V8 (19 mpg)</td><td>26.8</td><td>23.7</td><td>20.5</td><td>17.4</td></tr></tbody></table></div><p>The table shows estimated MPG at steady speeds on flat road. It is our arithmetic with fueleconomy.gov's speed model, which predicts steady-speed MPG from a vehicle's EPA highway rating (ORNL paper SAE 2013-01-1113). The EPA ratings come from fueleconomy.gov's listings for each truck.</p><p>fueleconomy.gov says these estimates are typically higher than both the EPA highway rating and the MPG drivers see on real highways. Read them for the shape of the curve, not as a promise for your truck. The model is also less accurate for engines with cylinder deactivation, and fueleconomy.gov lists that feature on the 2025 Silverado 5.3L V8, so treat its row as rough.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Best Driving Speed for Fuel Economy in Pickup Trucks",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>best driving speed for fuel economy in pickup trucks</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "How much MPG does a pickup lose at higher speeds?",
+      "content": "<p>A pickup loses about 7% of its fuel economy for every 5 mph above 50 mph, according to ORNL researchers. fueleconomy.gov puts the same idea in dollars: each 5 mph over 50 mph is like paying about $0.25 more per gallon at $3.64 gas.</p><figure class=\"diagram\"><img src=\"/assets/images/best-driving-speed-for-fuel-economy-in-pickup-trucks-mpg-by-speed.webp\" alt=\"Diagram: estimated MPG of a 2025 Ford F-150 4WD 2.7L (EPA highway 23 mpg) at steady speeds, from fueleconomy.gov's speed model: 31.7 mpg at 50 mph, 29.9 at 55, 28.1 at 60, 26.2 at 65, 24.4 at 70, 22.6 at 75 and 20.7 at 80 mph, about 35% lower. Side panel: 40 to 50 mph best cruising speed range, 7% MPG lost per 5 mph over 50 mph (ORNL), 27% lower MPG at 80 mph than at 60 mph (DOE).\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Estimated MPG of a 2025 F-150 with the 2.7-liter engine from 50 to 80 mph (fueleconomy.gov speed model).</figcaption></figure><p>Over bigger speed steps the loss adds up. DOE says a light-duty vehicle at 80 mph gets about 27% lower fuel economy than at 60 mph. fueleconomy.gov's estimates for a 2025 F-150 with the 2.7-liter engine fall from 31.7 mpg at 50 mph to 20.7 mpg at 80 mph, a drop of about 35% (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>Steady speed</th><th>Estimated MPG, 2025 F-150 2.7L</th><th>Gallons per 100 miles</th><th>Fuel cost per 100 miles</th></tr></thead><tbody><tr><td>50 mph</td><td>31.7</td><td>3.15</td><td>$11.06</td></tr><tr><td>55 mph</td><td>29.9</td><td>3.34</td><td>$11.72</td></tr><tr><td>60 mph</td><td>28.1</td><td>3.56</td><td>$12.47</td></tr><tr><td>65 mph</td><td>26.2</td><td>3.82</td><td>$13.38</td></tr><tr><td>70 mph</td><td>24.4</td><td>4.10</td><td>$14.36</td></tr><tr><td>75 mph</td><td>22.6</td><td>4.42</td><td>$15.51</td></tr><tr><td>80 mph</td><td>20.7</td><td>4.83</td><td>$16.93</td></tr></tbody></table></div><p>The gallons and costs are our arithmetic. The fuel price is EIA's US average for regular gasoline, $3.505 a gallon in the week of November 30, 2026.</p><p>On a 1,000-mile highway trip, cruising at 75 mph instead of 65 mph would burn about 6.1 more gallons, roughly $21 (our arithmetic: 1,000 divided by 22.6, minus 1,000 divided by 26.2). It would save about 2 hours of driving time, if traffic and the limit let you hold that speed the whole way.</p><p>Your truck's own curve will differ with its engine, gearing, tires and load. A live MPG gauge shows the change on a flat stretch as you add or drop 5 mph.</p>{{product:scangauge-ii}}"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>best driving speed for fuel economy in pickup trucks</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "Why does speed cost a pickup more fuel than a car?",
+      "content": "<p>Speed costs a pickup more fuel because the truck pushes a bigger, blunter shape through the air. Haynes, the repair-manual publisher, says pickups have both a larger frontal area and a poorer drag coefficient than cars: about 0.40 to 0.45, against about 0.30 to 0.35 for regular cars.</p><p>Haynes also notes that aerodynamic drag rises with the square of speed. Going 20% faster means about 44% more drag force (our arithmetic: 1.2 times 1.2). At highway speeds, Haynes says, drag can account for more than half of the fuel a vehicle uses. A truck starts with more drag at every speed, so each extra mph adds more pounds of drag to a pickup than to a sedan.</p><p>In percentage terms, trucks and cars lose a similar share. ORNL measured a 2009 Ford Explorer SUV and a 2009 Toyota Corolla in 2014. Both lost close to 30% of their MPG between 60 and 80 mph. The difference shows up in gallons.</p><div class=\"scroll\"><table><thead><tr><th>Vehicle (ORNL 2014)</th><th>60 mph</th><th>80 mph</th><th>MPG lost</th><th>Extra gallons per 100 miles</th></tr></thead><tbody><tr><td>2009 Ford Explorer SUV</td><td>24.9 mpg</td><td>17.7 mpg</td><td>29%</td><td>1.63</td></tr><tr><td>2009 Toyota Corolla</td><td>42.5 mpg</td><td>30.9 mpg</td><td>27%</td><td>0.88</td></tr></tbody></table></div><p>The MPG figures are ORNL's measurements; the percentages and gallons are our arithmetic. Speeding up from 60 to 80 mph cost the SUV almost twice as many extra gallons per 100 miles as the small car.</p><p>Haynes puts pickups' drag coefficients above those of SUVs, about 0.35 to 0.40, which suggests a full-size pickup pays at least as many extra gallons as that Explorer (our reading). fueleconomy.gov's model shows the same pattern. From 50 to 80 mph it predicts a 35% drop for a 19-mpg truck and a 40% drop for a 40-mpg car, yet the truck burns 2.02 extra gallons per 100 miles against 1.12 for the car (our arithmetic).</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>best driving speed for fuel economy in pickup trucks</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "How does towing a trailer change the best speed?",
+      "content": "<p>Towing makes speed far more expensive, so slow down further when a trailer is hitched. ORNL measured fuel economy penalties from 30% in city driving to 50% at 80 mph when a 2009 Ford Explorer towed a 3,500-pound enclosed cargo trailer.</p><p>The penalty grew with speed in that test. A trailer adds its own frontal area, drag and tires as well as weight. A 50% loss in MPG means the vehicle burns twice as much fuel per mile as it did without the trailer (our arithmetic).</p><p>The law often sets your towing speed. California Vehicle Code section 22406 bars any passenger vehicle or motortruck drawing another vehicle from exceeding 55 mph. Other states set their own rules, so check the states on your route before a trip.</p><p>Safety comes before fuel when you tow:</p><ul><li><b>Stay within the ratings</b> for towing, tongue weight and payload in your owner's manual and on the hitch.</li><li><b>Check tire pressure cold</b> on the truck and the trailer before you leave, using the placard and the trailer maker's numbers.</li><li><b>Read the trailer tires' sidewalls.</b> Trailer tires can carry a lower speed rating than the truck's tires; never exceed it.</li><li><b>Leave a longer gap.</b> A heavier rig needs more distance to stop.</li></ul>{{product:astroai-digital-tire-gauge}}<p>Cargo inside the bed costs far less than a trailer. The numbers for passengers, tools and gear are in <a href=\"/how-much-weight-does-it-take-to-reduce-mpg/\">how much weight it takes to reduce MPG</a>.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "Do V8, diesel and hybrid pickups follow the same speed rule?",
+      "content": "<p>V8, diesel and hybrid pickups follow the same trend, but the published estimates are less certain for them. fueleconomy.gov says its speed estimates work best for well-maintained modern gasoline vehicles and are likely less accurate for diesels, hybrids and vehicles with cylinder deactivation.</p><ul><li><b>V8s with cylinder deactivation:</b> fueleconomy.gov lists this feature on the 2025 Silverado 5.3L V8. Expect that truck's real curve to differ from the model in the first table.</li><li><b>Diesels:</b> the 74 vehicles behind fueleconomy.gov's model included only one diesel, so the model says little about diesel pickups.</li><li><b>Hybrids:</b> the sample had two hybrids and no plug-in hybrids or electric vehicles. fueleconomy.gov calls the estimates' applicability to plug-ins and EVs unknown.</li></ul><p>Aerodynamics applies to every powertrain. A hybrid or electric pickup still pushes a tall, square body through the air, and drag still rises with the square of speed. The safe default for any truck is the same: cruise at the low end of what is legal and safe.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>best driving speed for fuel economy in pickup trucks</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "How can you hold an efficient speed in a pickup?",
+      "content": "<p>Hold a steady speed at the low end of what is legal and safe, and avoid hard acceleration. fueleconomy.gov says aggressive driving can lower gas mileage by 15% to 30% at highway speeds. It also says cruise control on the highway helps hold a constant speed and, in most cases, saves gas.</p><ol><li><b>Choose your lane.</b> On multi-lane highways, cruise in the right lane at or below the limit so you are not holding up faster traffic.</li><li><b>Set cruise control on flat, open highway.</b> On rolling roads it can push hard up each hill; see <a href=\"/does-cruise-control-waste-gas/\">whether cruise control wastes gas</a>.</li><li><b>Let the speed sag a little on climbs</b> rather than flooring it, within what traffic allows.</li><li><b>Do not crawl.</b> Keep up with the flow of traffic in your lane and respect any posted minimum speed.</li><li><b>Leave earlier.</b> At 65 mph instead of 75 mph, a 1,000-mile trip takes about 2 more hours (our arithmetic). Plan for it so you are not tempted to speed.</li></ol><p>fueleconomy.gov also notes that observing the speed limit is safer. A navigator that shows the posted limit makes it easier to cruise at it rather than over it.</p>{{product:garmin-drivesmart}}"
+    },
+    {
+      "heading": "What else improves a pickup truck's highway MPG?",
+      "content": "<p>After speed, the biggest pickup-specific levers are what sits on or behind the truck and how the tires are set. Most of the figures below come from fueleconomy.gov.</p><ul><li><b>Keep the tailgate up.</b> Wind-tunnel and road tests show a lowered tailgate usually costs fuel; the details are in <a href=\"/driving-with-tailgate-down-gas-mileage-mythbusters/\">driving with the tailgate down</a>.</li><li><b>Take roof loads off.</b> fueleconomy.gov says a large roof-top cargo box can cut fuel economy by 6% to 17% on the highway and 10% to 25% at 65 to 75 mph.</li><li><b>Carry only what you need.</b> fueleconomy.gov estimates about 1% lower MPG per extra 100 pounds, less in a heavy truck.</li><li><b>Set tire pressure</b> to the door-jamb placard with the tires cold; see <a href=\"/how-much-does-tire-pressure-affect-mpg/\">how much tire pressure affects MPG</a>.</li><li><b>Plan hilly routes.</b> Climbs cost a heavy truck more fuel than a car; see <a href=\"/how-driving-uphill-and-downhill-affects-mpg/\">how hills affect MPG</a>.</li></ul><p>Of these, speed is the one you can change on every trip at no cost. In the F-150 example above, dropping from 75 mph to 65 mph raises the estimate from 22.6 to 26.2 mpg, about 16% better (our arithmetic).</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/best-driving-speed-for-fuel-economy-in-pickup-trucks-infographic.webp",
+    "width": 1200,
+    "height": 4032,
+    "alt": "Infographic: the best driving speed for fuel economy in pickup trucks. 40 to 50 mph is the best cruising speed for cars and light trucks (ORNL study of 74 vehicles). Fuel economy drops about 7% for every 5 mph over 50 mph. fueleconomy.gov estimates at 60, 70 and 80 mph: 2025 Ford Maverick AWD 36.9, 31.9 and 26.8 mpg; Toyota Tacoma 4WD 29.2, 25.4 and 21.6; Ford F-150 2.7L 28.1, 24.4 and 20.7; Chevrolet Silverado 5.3L 23.7, 20.5 and 17.4. Going from 60 to 80 mph cost a 2009 Ford Explorer 1.63 extra gallons per 100 miles and a Corolla 0.88. Fuel cost per 100 miles for the F-150: $11.72 at 55 mph, $13.38 at 65 mph, $15.51 at 75 mph. Towing a 3,500-pound trailer cost 30% in the city and 50% at 80 mph; California limits towing to 55 mph.",
+    "caption": "Pickup fuel economy by speed, the cost of going faster and towing, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding best driving speed for fuel economy in pickup trucks?",
-      "answer": "The most critical factor is pickup trucks suffer acute aerodynamic drag penalties above 55 mph due to their large frontal surface area, experiencing up to a 20% fuel economy drop when pushed from 60 mph to 75 mph. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Is 55 mph the most fuel-efficient speed for a pickup?",
+      "answer": "Close to it. ORNL's study puts the best cruising speed for cars and light trucks at 40 to 50 mph, and fuel economy falls about 7% for every 5 mph over 50. At 55 mph a pickup gives up roughly 7% against 50 mph, far less than the 27% DOE reports between 60 and 80 mph."
     },
     {
-      "question": "Can ignoring issues with best driving speed for fuel economy in pickup trucks cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "How much more gas does a pickup use at 75 mph than at 65 mph?",
+      "answer": "About 16% more fuel per mile. fueleconomy.gov's estimates for a 2025 F-150 2.7L fall from 26.2 mpg at 65 mph to 22.6 mpg at 75 mph. That is about 0.6 more gallons every 100 miles, or 6.1 gallons on a 1,000-mile trip (our arithmetic)."
     },
     {
-      "question": "How often should best driving speed for fuel economy in pickup trucks be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Do bigger or wider tires change a truck's best speed?",
+      "answer": "They make speed cost more. Haynes says wider tires increase aerodynamic drag, and that drag rises with the square of speed. A truck on wider tires should lose more fuel at 75 mph than the same truck on stock tires (our reading), even if its best speed stays near 40 to 50 mph."
     },
     {
-      "question": "Does addressing best driving speed for fuel economy in pickup trucks directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "What speed should you drive when towing a camper or trailer?",
+      "answer": "Stay at or under the towing speed limit, which is 55 mph in California under Vehicle Code section 22406, and under the trailer tires' speed rating. ORNL found a 3,500-pound enclosed trailer cut an SUV's fuel economy by 30% in town and 50% at 80 mph, so slower is cheaper as well as safer."
+    },
+    {
+      "question": "Does the 40 to 50 mph rule apply to electric pickups?",
+      "answer": "No one has published it for electric trucks. fueleconomy.gov says the ORNL tests behind its speed estimates included no electric vehicles, and their applicability to EVs is unknown. Air drag still rises with the square of speed for every vehicle, so an electric pickup also uses more energy per mile when it goes faster."
+    }
+  ],
+  "sources": [
+    {
+      "name": "fueleconomy.gov: Driving More Efficiently (speed estimates based on ORNL, SAE 2013-01-1113; cost per 5 mph; cruise control; cargo boxes; extra weight)",
+      "url": "https://www.fueleconomy.gov/feg/driveHabits.jsp"
+    },
+    {
+      "name": "fueleconomy.gov: Side-by-side comparison of the 2025 Ford Maverick AWD, Toyota Tacoma 4WD, Ford F-150 4WD 2.7L and Chevrolet Silverado 4WD 5.3L (EPA ratings, cylinder deactivation)",
+      "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=48874&id=48881&id=49143&id=48223"
+    },
+    {
+      "name": "US DOE Vehicle Technologies Office: FOTW #1240, Fuel economy decreases about 27% at 80 mph versus 60 mph (2022)",
+      "url": "https://www.energy.gov/cmei/vehicles/articles/fotw-1240-may-30-2022-slow-down-save-fuel-fuel-economy-decreases-about-27"
+    },
+    {
+      "name": "ORNL: Transportation, fueling up on savings (7% per 5 mph over 50 mph, 2022)",
+      "url": "https://www.ornl.gov/news/transportation-fueling-savings"
+    },
+    {
+      "name": "ORNL: Study pegs fuel economy costs of common practices (Explorer and Corolla by speed, trailer towing, 2014)",
+      "url": "https://www.ornl.gov/news/ornl-study-pegs-fuel-economy-costs-common-practices/"
+    },
+    {
+      "name": "Haynes: How does aerodynamics affect fuel economy? (drag coefficients by vehicle type, drag and speed, wider tires)",
+      "url": "https://us.haynes.com/blogs/tips-tutorials/aerodynamics-and-how-they-affect-fuel-economy"
+    },
+    {
+      "name": "California Vehicle Code section 22406 (55 mph limit when drawing another vehicle)",
+      "url": "https://california.public.law/codes/vehicle_code_section_22406"
+    },
+    {
+      "name": "US EIA: Gasoline and Diesel Fuel Update (regular gasoline $3.505, week of November 30, 2026)",
+      "url": "https://www.eia.gov/petroleum/gasdiesel/"
+    },
+    {
+      "name": "Get Eco Driver arithmetic (MPG table from the fueleconomy.gov model, gallons, costs and trip examples)"
     }
   ]
 }

@@ -1,0 +1,75 @@
+{
+  "file": "../assets/images/does-tire-width-affect-gas-mileage-epa-tire-packages.webp",
+  "slug": "does-tire-width-affect-gas-mileage",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Tire width and MPG",
+  "title": "Bigger or off-road tire packages cut EPA MPG by 5% to 11%",
+  "subtitle": "2025 EPA combined MPG, same model and engine: Prius 195/60R17 vs 195/50R19, Camry Hybrid 205/65R16 vs 235/45R18, trucks on stock vs mud-terrain tires.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Combined MPG lost with the bigger tire package",
+          "type": "bars",
+          "unit": "%",
+          "max": 12,
+          "items": [
+            {
+              "label": "Prius: 17 to 19 in",
+              "value": 8.8,
+              "text": "57 to 52 mpg, 8.8%",
+              "tone": "warn"
+            },
+            {
+              "label": "Camry: 16 to 18 in",
+              "value": 7.8,
+              "text": "51 to 47 mpg, 7.8%",
+              "tone": "warn"
+            },
+            {
+              "label": "Silverado: mud-terrain",
+              "value": 11.1,
+              "text": "18 to 16 mpg, 11.1%",
+              "tone": "bad"
+            },
+            {
+              "label": "Colorado: mud-terrain",
+              "value": 5.3,
+              "text": "19 to 18 mpg, 5.3%",
+              "tone": "teal"
+            }
+          ]
+        },
+        {
+          "title": "What the tests say",
+          "type": "stats",
+          "items": [
+            {
+              "value": "149",
+              "label": "tires tested: no link between width and rolling resistance",
+              "tone": "teal"
+            },
+            {
+              "value": "1%",
+              "label": "better efficiency per 5-7% less rolling resistance",
+              "tone": "ok"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Width is not the whole story:",
+      "text": "The Prius keeps a 195 mm width on both packages and still loses 8.8%.",
+      "tone": "warn"
+    }
+  ],
+  "source": "fueleconomy.gov 2025 EPA ratings; Toyota product information; Smithers MSE for the California Energy Commission (2023); fueleconomy.gov"
+}

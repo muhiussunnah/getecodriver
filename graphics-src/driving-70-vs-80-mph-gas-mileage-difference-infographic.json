@@ -1,0 +1,192 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/driving-70-vs-80-mph-gas-mileage-difference-infographic.webp",
+  "slug": "driving-70-vs-80-mph-gas-mileage-difference",
+  "kicker": "70 vs 80 mph",
+  "title": "Driving 70 vs 80 mph: the gas mileage difference",
+  "subtitle": "What AAA, Consumer Reports and EV range tests found, and what the extra 10 mph costs and saves.",
+  "hero": {
+    "value": "15%",
+    "label": "lower MPG at 80 mph than at 70 mph: the average of 11 vehicles tested by AAA",
+    "note": "AAA Automotive Research Center, 2018 (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "MPG at 70 vs 80 mph (AAA)",
+      "icon": "car",
+      "columns": [
+        "Vehicle",
+        "70 mph",
+        "80 mph",
+        "Change"
+      ],
+      "rows": [
+        [
+          "2017 Toyota Prius",
+          "47.5",
+          "41.9",
+          "-11.8%"
+        ],
+        [
+          "2017 Ford Fusion Hybrid",
+          "37.3",
+          "31.7",
+          "-15.0%"
+        ],
+        [
+          "2018 Hyundai Santa Fe Sport",
+          "30.2",
+          "24.9",
+          "-17.5%"
+        ],
+        [
+          "2016 Cadillac Escalade",
+          "23.2",
+          "19.9",
+          "-14.2%"
+        ],
+        [
+          "2017 Ford F-150",
+          "19.4",
+          "15.4",
+          "-20.6%"
+        ],
+        [
+          "Average of 11 vehicles",
+          "30.7",
+          "26.1",
+          "-15.0%"
+        ]
+      ],
+      "note": "Steady speeds on a dynamometer. Percent changes are our arithmetic."
+    },
+    {
+      "type": "compare",
+      "title": "A 300-mile trip, average test vehicle",
+      "icon": "clock",
+      "left": {
+        "title": "At 70 mph",
+        "icon": "clock",
+        "tone": "blue",
+        "value": "4 h 17 min",
+        "caption": "9.77 gallons, $34.25",
+        "points": [
+          "30.7 mpg average",
+          "Fuel cost per hour lower"
+        ]
+      },
+      "right": {
+        "title": "At 80 mph",
+        "icon": "clock",
+        "tone": "red",
+        "value": "3 h 45 min",
+        "caption": "11.49 gallons, $40.29",
+        "points": [
+          "26.1 mpg average",
+          "32 minutes saved for $6.04"
+        ]
+      }
+    },
+    {
+      "type": "bars",
+      "title": "Consumer Reports: MPG lost from 65 to 75 mph",
+      "icon": "percent",
+      "unit": "%",
+      "max": 20,
+      "items": [
+        {
+          "label": "Fusion Hybrid, 41 to 36 mpg",
+          "value": 12.2,
+          "text": "12.2%",
+          "tone": "amber"
+        },
+        {
+          "label": "Accord LX, 42 to 35 mpg",
+          "value": 16.7,
+          "text": "16.7%",
+          "tone": "amber"
+        },
+        {
+          "label": "Fusion 2.0, 34 to 28 mpg",
+          "value": 17.6,
+          "text": "17.6%",
+          "tone": "red"
+        },
+        {
+          "label": "RAV4, 33 to 27 mpg",
+          "value": 18.2,
+          "text": "18.2%",
+          "tone": "red"
+        }
+      ],
+      "note": "Consumer Reports steady-speed test, 2013. Percent losses are our arithmetic."
+    },
+    {
+      "type": "stats",
+      "title": "EV range at 70 vs 80 mph",
+      "icon": "spark",
+      "items": [
+        {
+          "value": "9.8%",
+          "label": "less range: 2027 Chevy Bolt LT, 243.1 to 219.3 miles",
+          "icon": "spark",
+          "tone": "amber"
+        },
+        {
+          "value": "17%",
+          "label": "less range: Porsche Macan RWD, 343 to 284 miles",
+          "icon": "spark",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Speed limits and safety",
+      "icon": "law",
+      "tone": "red",
+      "text": "IIHS says eight states top out at 80 mph and one Texas road is posted at 85 mph. It found each 5 mph rise in maximum limits raised fatality rates on interstates and freeways by 8%."
+    },
+    {
+      "type": "steps",
+      "title": "Save fuel on a highway trip",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Stay at or below the limit",
+          "text": "And slower when conditions call for it.",
+          "icon": "shield"
+        },
+        {
+          "title": "Use cruise control",
+          "text": "On flat, open highway.",
+          "icon": "check"
+        },
+        {
+          "title": "Accelerate smoothly",
+          "text": "Aggressive driving costs 15% to 30%.",
+          "icon": "drop"
+        },
+        {
+          "title": "Take the roof box off",
+          "text": "It can cost 10% to 25% at 65 to 75 mph.",
+          "icon": "car"
+        },
+        {
+          "title": "Check tire pressure",
+          "text": "Cold, to the door-jamb placard.",
+          "icon": "tool"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "AAA Automotive Research Center (2018)",
+    "Consumer Reports (2013)",
+    "US EIA",
+    "InsideEVs",
+    "fueleconomy.gov",
+    "IIHS"
+  ]
+}

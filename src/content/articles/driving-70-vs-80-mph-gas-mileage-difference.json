@@ -1,65 +1,136 @@
 {
   "slug": "driving-70-vs-80-mph-gas-mileage-difference",
-  "title": "Driving 70 vs 80 Mph Gas Mileage Difference: Real-World Efficiency & Engineering Comparison",
+  "title": "Driving 70 vs 80 MPH Gas Mileage Difference: About 15% Lower MPG",
   "categorySlug": "fuel-economy-and-hypermiling",
   "categoryName": "Fuel Economy & Hypermiling",
-  "description": "Comprehensive guide to driving 70 vs 80 mph gas mileage difference. Learn diagnostic protocols, exact engineering specifications, and real-world efficiency op",
+  "type": "info",
+  "description": "Driving 80 mph instead of 70 cuts gas mileage about 15%: AAA measured 30.7 vs 26.1 mpg across 11 vehicles. See trip cost, time saved and EV range.",
   "datePublished": "2027-01-01T21:04:03+00:00",
   "dateModified": "2027-01-01T21:04:03+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
-  "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/scangauge-computer.webp",
-  "directAnswer": "Increasing highway cruising speed from 70 mph to 80 mph increases fuel consumption by 12% to 15% because aerodynamic resistance increases dramatically with vehicle speed. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "readTime": "9 min read",
+  "products": [
+    {
+      "key": "scangauge-ii",
+      "score": 9.4,
+      "bestFor": "Seeing your own MPG drop as speed rises"
+    },
+    {
+      "key": "garmin-drivesmart",
+      "score": 9.1,
+      "bestFor": "Speed limit display on long highway trips"
+    },
+    {
+      "key": "scangauge-3",
+      "score": 8.8
+    },
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 8.6
+    }
+  ],
+  "intro": "<p>Driving 80 mph instead of 70 mph cuts gas mileage by about 15%. The extra 10 mph buys about half an hour on a 300-mile trip, and it costs more fuel in every vehicle tested. A {{link:scangauge-ii|real-time MPG gauge}} shows the drop in your own car as the speed rises.</p><p>This guide uses measured data: AAA's 11-vehicle dynamometer test at 70 and 80 mph, Consumer Reports' 65 vs 75 mph test, two EV range tests and fueleconomy.gov. It also covers speed limits and crash risk, because 80 mph is legal only on some roads in a minority of states.</p>",
+  "directAnswer": "Driving 80 mph instead of 70 mph cuts gas mileage by about 15%. AAA's Automotive Research Center tested 11 vehicles at steady speeds: they averaged 30.7 mpg at 70 mph and 26.1 mpg at 80 mph (our arithmetic). fueleconomy.gov says slowing down 5 to 10 mph improves fuel economy by 7% to 14%. On a 300-mile trip, 80 mph saves about 32 minutes and costs about $6 more in gas.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Wind Resistance Curve] -> [Velocity Squared Law] -> [12% to 15% penalty].",
-    "Primary Indicator: Increasing highway cruising speed from 70 mph to 80 mph increases fuel consumption by 12% to 15% because aerodynamic res...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>MPG loss:</b> AAA measured an average of 30.7 mpg at 70 mph and 26.1 mpg at 80 mph across 11 vehicles, a 15% drop (our arithmetic).",
+    "<b>By vehicle:</b> The loss from 70 to 80 mph ran from 11.8% for a 2017 Toyota Prius to 20.6% for a 2017 Ford F-150.",
+    "<b>Trip cost:</b> On a 300-mile trip, 80 mph saves about 32 minutes and burns 1.72 more gallons, or $6.04 at $3.505 a gallon (our arithmetic).",
+    "<b>EV range:</b> A Porsche Macan RWD went 343 miles at 70 mph and 284 miles at 80 mph in a State of Charge test, 17% less.",
+    "<b>Safety:</b> IIHS found that each 5 mph rise in maximum speed limits raised interstate and freeway fatality rates by 8%."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Driving 70 vs 80 Mph Gas Mileage Difference",
-      "content": "<p>Increasing highway cruising speed from 70 mph to 80 mph increases fuel consumption by 12% to 15% because aerodynamic resistance increases dramatically with vehicle speed.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>driving 70 vs 80 mph gas mileage difference</strong>, the core mechanical interaction centers on <code>[Wind Resistance Curve] -> [Velocity Squared Law] -> [12% to 15% penalty]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "How much worse is gas mileage at 80 mph than at 70 mph?",
+      "content": "<p>About 15% worse on average. AAA's Automotive Research Center tested 11 vehicles at steady speeds, and they averaged 30.7 mpg at 70 mph and 26.1 mpg at 80 mph (our arithmetic: 4.6 ÷ 30.7). fueleconomy.gov says slowing down 5 to 10 mph improves fuel economy by 7% to 14%.</p><p>AAA published the test in March 2018. Each vehicle ran on a chassis dynamometer at steady speeds from 60 to 85 mph in 5 mph steps, using cruise control. Each test point lasted 4 minutes: 1 minute to stabilize and 3 minutes to measure. The 11 vehicles ranged from a Toyota Prius to a Cadillac Escalade and a Ford F-150.</p><p>fueleconomy.gov gives the same direction from a different study. It says gas mileage usually decreases rapidly above 50 mph. It says each 5 mph over 50 mph is like paying an extra $0.25 per gallon, with gas at $3.64. Those estimates are based on an Oak Ridge National Laboratory (ORNL) study, Predicting Light-Duty Vehicle Fuel Economy as a Function of Highway Speed (SAE 2013-01-1113).</p><p>The pattern is the same as at lower speeds, just steeper. Our guide to the <a href=\"/most-fuel-efficient-highway-speed/\">most fuel-efficient highway speed</a> covers the full curve.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Driving 70 vs 80 Mph Gas Mileage Difference",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>driving 70 vs 80 mph gas mileage difference</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "How much MPG does each vehicle lose from 70 to 80 mph?",
+      "content": "<p>Between 11.8% and 20.6% in AAA's test (our arithmetic). The 2017 Toyota Prius lost the least, from 47.5 to 41.9 mpg. The 2017 Ford F-150 lost the most, from 19.4 to 15.4 mpg.</p><figure class=\"diagram\"><img src=\"/assets/images/driving-70-vs-80-mph-gas-mileage-difference-mpg-loss.webp\" alt=\"Diagram: MPG lost from 70 to 80 mph in AAA's dynamometer test: Toyota Prius 47.5 to 41.9 mpg (11.8%), Ford Fusion Hybrid 37.3 to 31.7 (15.0%), average of 11 vehicles 30.7 to 26.1 (15.0%), Toyota Tacoma 20.8 to 17.6 (15.4%), Hyundai Santa Fe Sport 30.2 to 24.9 (17.5%), Ford F-150 19.4 to 15.4 (20.6%); a 300-mile trip at 80 mph saves 32 minutes and costs $6.04 more fuel\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Every vehicle in AAA's test lost MPG between 70 and 80 mph; the average fell 15%. Sources: AAA Automotive Research Center (2018), US EIA, IIHS; percent losses are our arithmetic.</figcaption></figure><p>AAA's full results at 70 and 80 mph:</p><div class=\"scroll\"><table><thead><tr><th>Vehicle</th><th>Type</th><th>MPG at 70 mph</th><th>MPG at 80 mph</th><th>MPG lost</th><th>Change</th></tr></thead><tbody><tr><td>2017 Toyota Prius</td><td>Hybrid liftback</td><td>47.5</td><td>41.9</td><td>5.6</td><td>-11.8%</td></tr><tr><td>2016 Nissan Versa Note</td><td>Hatchback</td><td>42.8</td><td>35.7</td><td>7.1</td><td>-16.6%</td></tr><tr><td>2017 Ford Fusion Hybrid</td><td>Hybrid sedan</td><td>37.3</td><td>31.7</td><td>5.6</td><td>-15.0%</td></tr><tr><td>2016 Audi A3</td><td>Sedan</td><td>35.8</td><td>30.6</td><td>5.2</td><td>-14.5%</td></tr><tr><td>2018 Hyundai Santa Fe Sport</td><td>Crossover (CUV)</td><td>30.2</td><td>24.9</td><td>5.3</td><td>-17.5%</td></tr><tr><td>2017 Nissan Quest</td><td>Minivan</td><td>29.2</td><td>24.0</td><td>5.2</td><td>-17.8%</td></tr><tr><td>2017 Dodge Durango GT AWD</td><td>SUV</td><td>27.9</td><td>23.9</td><td>4.0</td><td>-14.3%</td></tr><tr><td>2017 Ford Mustang GT</td><td>Muscle car</td><td>25.0</td><td>22.0</td><td>3.0</td><td>-12.0%</td></tr><tr><td>2016 Cadillac Escalade</td><td>Large SUV</td><td>23.2</td><td>19.9</td><td>3.3</td><td>-14.2%</td></tr><tr><td>2015 Toyota Tacoma</td><td>Mid-size pickup</td><td>20.8</td><td>17.6</td><td>3.2</td><td>-15.4%</td></tr><tr><td>2017 Ford F-150</td><td>Full-size pickup</td><td>19.4</td><td>15.4</td><td>4.0</td><td>-20.6%</td></tr><tr><td><b>Average of 11</b></td><td></td><td><b>30.7</b></td><td><b>26.1</b></td><td><b>4.6</b></td><td><b>-15.0%</b></td></tr></tbody></table></div><p>AAA notes that the vehicles with the best fuel economy lost the most miles per gallon at higher speeds. In gallons, the thirsty vehicles pay more. From 70 to 80 mph, the F-150 burns 1.34 more gallons per 100 miles, and the Prius burns 0.28 more (our arithmetic). Our guide to the <a href=\"/best-driving-speed-for-fuel-economy-in-pickup-trucks/\">best driving speed for pickup trucks</a> covers trucks and towing.</p><p>Your own car will differ from these lab numbers. fueleconomy.gov says driver feedback devices help the average driver improve fuel economy by about 3%, and drivers who use them to save fuel improve it by about 10%.</p>{{product:scangauge-ii}}"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>driving 70 vs 80 mph gas mileage difference</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "What did Consumer Reports find at 65 vs 75 mph?",
+      "content": "<p>Consumer Reports' 2013 steady-speed test found that going from 65 to 75 mph cut fuel economy by 12% to 18% in five vehicles (our arithmetic). The Ford Fusion Hybrid lost the least, from 41 to 36 mpg. The Toyota RAV4 lost the most, from 33 to 27 mpg.</p><p>Consumer Reports drove a Honda Accord, a Toyota RAV4 and three versions of the Ford Fusion at a steady 55, 65 and 75 mph. It reported a loss of up to 14 mpg between 55 and 75 mph.</p><div class=\"scroll\"><table><thead><tr><th>Model</th><th>55 mph</th><th>65 mph</th><th>75 mph</th><th>65 to 75 mph change</th></tr></thead><tbody><tr><td>Honda Accord LX 4-cyl.</td><td>49</td><td>42</td><td>35</td><td>-16.7%</td></tr><tr><td>Ford Fusion Hybrid</td><td>49</td><td>41</td><td>36</td><td>-12.2%</td></tr><tr><td>Ford Fusion 1.6 4-cyl.</td><td>41</td><td>36</td><td>30</td><td>-16.7%</td></tr><tr><td>Ford Fusion Titanium 2.0 4-cyl.</td><td>41</td><td>34</td><td>28</td><td>-17.6%</td></tr><tr><td>Toyota RAV4</td><td>37</td><td>33</td><td>27</td><td>-18.2%</td></tr></tbody></table></div><p>The Consumer Reports test is 5 mph lower than the 70 vs 80 question, but it points the same way. In AAA's data, the average fell 15.9% from 65 to 75 mph and 15.0% from 70 to 80 mph. Across both tests, a 10 mph step at highway speed cost the gas and hybrid vehicles roughly 12% to 21%.</p><p>Consumer Reports also cited IIHS: high speeds raise the chance of a crash and lower the odds of surviving one.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>driving 70 vs 80 mph gas mileage difference</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "How much does driving 80 instead of 70 cost on a 300-mile trip?",
+      "content": "<p>About $6 more for AAA's average test vehicle and about $14 more for the F-150, at $3.505 a gallon (our arithmetic). At a steady speed the whole way, 80 mph saves about 32 minutes: 3 hours 45 minutes instead of 4 hours 17 minutes.</p><p>The fuel price is the US average for regular gasoline in the week of November 30, 2026, from the US Energy Information Administration (EIA). Gallons are 300 miles divided by AAA's measured mpg at each speed.</p><div class=\"scroll\"><table><thead><tr><th>Vehicle (AAA test)</th><th>Gallons at 70</th><th>Gallons at 80</th><th>Extra gallons</th><th>Cost at 70</th><th>Cost at 80</th><th>Extra cost</th></tr></thead><tbody><tr><td>2017 Toyota Prius</td><td>6.32</td><td>7.16</td><td>+0.84</td><td>$22.14</td><td>$25.10</td><td>+$2.96</td></tr><tr><td>Average of 11 vehicles</td><td>9.77</td><td>11.49</td><td>+1.72</td><td>$34.25</td><td>$40.29</td><td>+$6.04</td></tr><tr><td>2018 Hyundai Santa Fe Sport</td><td>9.93</td><td>12.05</td><td>+2.11</td><td>$34.82</td><td>$42.23</td><td>+$7.41</td></tr><tr><td>2017 Ford F-150</td><td>15.46</td><td>19.48</td><td>+4.02</td><td>$54.20</td><td>$68.28</td><td>+$14.08</td></tr></tbody></table></div><p>Put another way, the 32 minutes cost about $11.27 an hour in the average vehicle and about $26.28 an hour in the F-150 (our arithmetic). The time saved shrinks on every stretch where traffic, construction, weather or a lower limit holds you below 80 mph.</p><p>The trade only exists where 80 mph is the posted limit. On a 70 mph highway, driving 80 is speeding, and the fuel math does not change that.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "How much EV range do you lose at 80 mph vs 70 mph?",
+      "content": "<p>About 10% to 17% in two published highway tests. In State of Charge tests reported by InsideEVs, a 2027 Chevy Bolt LT went 243.1 miles at 70 mph and 219.3 miles at 80 mph. A Porsche Macan RWD went 343 miles at 70 mph and 284 miles at 80 mph.</p><p>Both tests used one car at two average speeds:</p><ul><li><b>2027 Chevy Bolt LT:</b> 3.6 mi/kWh at 70 mph and 3.2 mi/kWh at 80 mph, over the same route on different days, from 100% to 1% charge. Range fell 9.8% (our arithmetic). The 70 mph result beat the EPA estimate of 232 miles.</li><li><b>Porsche Macan RWD on 20-inch aero wheels:</b> 3.7 mi/kWh at 70 mph and 3.0 mi/kWh at 80 mph on the New Jersey Turnpike. Range fell 59 miles, or 17%.</li></ul><p>These are single-car tests, not EPA ratings. fueleconomy.gov says the applicability of its speed estimates to plug-in hybrids and electric vehicles is unknown. Our guide to <a href=\"/why-does-ev-range-drop-suddenly-on-the-highway/\">why EV range drops on the highway</a> explains the causes.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>driving 70 vs 80 mph gas mileage difference</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "Is it legal and safe to drive 80 mph?",
+      "content": "<p>Only where the posted limit is 80 mph or higher and conditions are good. IIHS says eight states have 80 mph as their highest limit on any road. A 41-mile stretch of Texas State Highway 130 is posted at 85 mph.</p><p>Most states top out lower. IIHS counts 21 states with a 70 mph maximum and 11 with 75 mph on some roads. Speed also raises crash risk and crash severity:</p><ul><li>IIHS found that each 5 mph increase in a state's maximum speed limit was associated with an 8% higher fatality rate on interstates and freeways and 3% higher on other roads (1993 to 2017).</li><li>IIHS estimates 36,760 more deaths over those 25 years than if maximum limits had not changed.</li><li>In 2024, 11,288 deaths, or 29% of all motor vehicle fatalities, happened in speed-related crashes, according to IIHS.</li><li>IIHS says a 50% rise in impact speed, from 40 to 60 mph, raises the crash energy to be managed by 125%.</li><li>Higher speed lengthens the distance needed to stop once the driver brakes, IIHS says.</li></ul><p>fueleconomy.gov notes that observing the speed limit is also safer. Drive at or below the posted limit, and slower in rain, fog or heavy traffic. A GPS with a speed limit display helps on unfamiliar highways.</p>{{product:garmin-drivesmart}}"
+    },
+    {
+      "heading": "How can you save fuel on a long highway trip?",
+      "content": "<p>Pick a steady cruising speed at the lower end of what is legal and safe, and avoid hard acceleration. fueleconomy.gov says aggressive driving can lower gas mileage by roughly 15% to 30% at highway speeds.</p><ol><li>Cruise at or below the posted limit, in a lane where that speed is safe.</li><li>Use cruise control on flat, open highway. fueleconomy.gov says it helps you hold a constant speed and, in most cases, saves gas.</li><li>Accelerate and brake smoothly.</li><li>Take the roof box off when you do not need it. fueleconomy.gov says a large, blunt roof box can cut fuel economy by 10% to 25% at 65 to 75 mph.</li><li>Check tire pressure cold before you leave, and set it to the door-jamb placard.</li></ol><p>Related guides: <a href=\"/does-cruise-control-waste-gas/\">when cruise control saves gas</a>, <a href=\"/do-roof-cargo-boxes-hurt-gas-mileage-more-than-hitch-carriers/\">roof boxes versus hitch carriers</a> and <a href=\"/how-to-calculate-real-mpg-without-trip-computer/\">how to calculate your real MPG</a>.</p>{{product:astroai-digital-tire-gauge}}"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/driving-70-vs-80-mph-gas-mileage-difference-infographic.webp",
+    "width": 1200,
+    "height": 4244,
+    "alt": "Infographic: Driving 70 vs 80 mph gas mileage difference. AAA measured 11 vehicles at an average of 30.7 mpg at 70 mph and 26.1 mpg at 80 mph, 15% lower; Prius 47.5 to 41.9, F-150 19.4 to 15.4. A 300-mile trip takes 4 h 17 min at 70 and 3 h 45 min at 80 and costs $6.04 more. Consumer Reports lost 12.2% to 18.2% from 65 to 75 mph. EV range fell 9.8% (Bolt) and 17% (Macan). IIHS speed limit and safety facts, plus fuel-saving steps.",
+    "caption": "Driving 70 vs 80 mph at a glance. Free to share with credit and a link."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding driving 70 vs 80 mph gas mileage difference?",
-      "answer": "The most critical factor is increasing highway cruising speed from 70 mph to 80 mph increases fuel consumption by 12% to 15% because aerodynamic resistance increases dramatically with vehicle speed. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "How much gas do you save driving 70 instead of 80?",
+      "answer": "About 15% on average. AAA measured 11 vehicles at an average of 30.7 mpg at 70 mph and 26.1 mpg at 80 mph. On a 300-mile trip that is 1.72 gallons less fuel (our arithmetic). fueleconomy.gov says slowing 5 to 10 mph saves 7% to 14%."
     },
     {
-      "question": "Can ignoring issues with driving 70 vs 80 mph gas mileage difference cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Is it worth driving 80 mph to save time?",
+      "answer": "On a 300-mile trip at a steady speed, 80 mph instead of 70 saves about 32 minutes and costs about $6.04 more in gas for AAA's average test vehicle (our arithmetic, $3.505 a gallon). It is legal only where posted, and IIHS links higher limits to more deaths."
     },
     {
-      "question": "How often should driving 70 vs 80 mph gas mileage difference be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "What speed gives the best gas mileage?",
+      "answer": "fueleconomy.gov says each vehicle has its own best speed, but gas mileage usually decreases rapidly above 50 mph. On the highway, the lowest speed that is legal and safe in the traffic flow gives the best mileage. Each 5 mph above 50 is like paying $0.25 more per gallon at $3.64 gas."
     },
     {
-      "question": "Does addressing driving 70 vs 80 mph gas mileage difference directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Do hybrids lose more MPG at high speed?",
+      "answer": "In miles per gallon, often yes; in percent, not necessarily. In AAA's test the Prius lost 5.6 mpg from 70 to 80 mph, but that was 11.8%, the smallest share. The Ford Fusion Hybrid lost 15.0%. Consumer Reports' Fusion Hybrid lost 12.2% from 65 to 75 mph."
+    },
+    {
+      "question": "Do electric cars lose more range at 80 mph than gas cars lose MPG?",
+      "answer": "The published tests are in the same range. A 2027 Chevy Bolt LT lost 9.8% of its range from 70 to 80 mph, and a Porsche Macan RWD lost 17%. AAA's gas and hybrid vehicles lost 11.8% to 20.6% of their mpg over the same step (our arithmetic)."
+    }
+  ],
+  "sources": [
+    {
+      "name": "AAA Automotive Research Center: ARC examines link between driving speeds & fuel economy (2018)",
+      "url": "https://www.ace.aaa.com/content/ace-www/en/automotive/advocacy/relationship-between-speeding-fuel-economy.html"
+    },
+    {
+      "name": "Consumer Reports News: The penalty for speeding: A loss in fuel economy (2013, via Yahoo News)",
+      "url": "https://www.yahoo.com/news/penalty-speeding-loss-fuel-economy-160000931.html"
+    },
+    {
+      "name": "fueleconomy.gov: Driving More Efficiently",
+      "url": "https://www.fueleconomy.gov/feg/driveHabits.jsp"
+    },
+    {
+      "name": "US Energy Information Administration: Gasoline and Diesel Fuel Update",
+      "url": "https://www.eia.gov/petroleum/gasdiesel/"
+    },
+    {
+      "name": "InsideEVs: 2027 Chevy Bolt 70 and 80 mph highway range test (State of Charge)",
+      "url": "https://insideevs.com/news/807884/chevy-bolt-highway-range-test/"
+    },
+    {
+      "name": "InsideEVs: Porsche Macan 70 vs 80 mph range test (State of Charge)",
+      "url": "https://insideevs.com/news/763362/porsche-macan-ev-70-80-mph-range-test/"
+    },
+    {
+      "name": "IIHS: Speed",
+      "url": "https://www.iihs.org/topics/speed"
+    },
+    {
+      "name": "IIHS: Speed limit increases are tied to 37,000 deaths over 25 years (2019)",
+      "url": "https://www.iihs.org/news/detail/speed-limit-increases-are-tied-to-37-000-deaths-over-25-years"
+    },
+    {
+      "name": "Get Eco Driver arithmetic: percent changes, gallons, trip cost and time from the AAA and Consumer Reports data and the EIA price"
     }
   ]
 }

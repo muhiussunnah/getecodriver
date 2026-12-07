@@ -1,0 +1,92 @@
+{
+  "file": "../assets/images/best-driving-speed-for-fuel-economy-in-pickup-trucks-mpg-by-speed.webp",
+  "slug": "best-driving-speed-for-fuel-economy-in-pickup-trucks",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Pickup MPG and speed",
+  "title": "A pickup's MPG falls about 35% from 50 to 80 mph",
+  "subtitle": "fueleconomy.gov estimates for a 2025 Ford F-150 4WD 2.7L (EPA highway 23 mpg) at steady speeds on flat road.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Estimated MPG at each steady speed",
+          "type": "bars",
+          "unit": " mpg",
+          "max": 35,
+          "items": [
+            {
+              "label": "50 mph",
+              "value": 31.7,
+              "text": "31.7 mpg",
+              "tone": "ok"
+            },
+            {
+              "label": "55 mph",
+              "value": 29.9,
+              "text": "29.9 mpg",
+              "tone": "ok"
+            },
+            {
+              "label": "60 mph",
+              "value": 28.1,
+              "text": "28.1 mpg",
+              "tone": "teal"
+            },
+            {
+              "label": "65 mph",
+              "value": 26.2,
+              "text": "26.2 mpg",
+              "tone": "teal"
+            },
+            {
+              "label": "70 mph",
+              "value": 24.4,
+              "text": "24.4 mpg",
+              "tone": "warn"
+            },
+            {
+              "label": "75 mph",
+              "value": 22.6,
+              "text": "22.6 mpg",
+              "tone": "warn"
+            },
+            {
+              "label": "80 mph",
+              "value": 20.7,
+              "text": "20.7 mpg",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "What ORNL and DOE found",
+          "type": "stats",
+          "items": [
+            {
+              "value": "40-50 mph",
+              "label": "best cruising speed range",
+              "tone": "ok"
+            },
+            {
+              "value": "7%",
+              "label": "MPG lost per 5 mph over 50 mph",
+              "tone": "warn"
+            },
+            {
+              "value": "27%",
+              "label": "lower MPG at 80 mph than at 60 mph",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "fueleconomy.gov speed estimates (ORNL model, SAE 2013-01-1113); ORNL 74-vehicle study via DOE FOTW #1240; ORNL 2022"
+}

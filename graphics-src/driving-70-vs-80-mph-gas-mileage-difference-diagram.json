@@ -1,0 +1,87 @@
+{
+  "file": "../assets/images/driving-70-vs-80-mph-gas-mileage-difference-mpg-loss.webp",
+  "slug": "driving-70-vs-80-mph-gas-mileage-difference",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "70 vs 80 mph",
+  "title": "Going from 70 to 80 mph cut MPG by 15% on average",
+  "subtitle": "AAA Automotive Research Center tested 11 vehicles on a dynamometer at steady speeds (2018). The percent losses are our arithmetic.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "MPG lost from 70 to 80 mph",
+          "type": "bars",
+          "unit": "%",
+          "max": 22,
+          "items": [
+            {
+              "label": "Toyota Prius",
+              "value": 11.8,
+              "text": "47.5 to 41.9 mpg, 11.8%",
+              "tone": "teal"
+            },
+            {
+              "label": "Ford Fusion Hybrid",
+              "value": 15.0,
+              "text": "37.3 to 31.7 mpg, 15.0%",
+              "tone": "warn"
+            },
+            {
+              "label": "Average, 11 vehicles",
+              "value": 15.0,
+              "text": "30.7 to 26.1 mpg, 15.0%",
+              "tone": "warn"
+            },
+            {
+              "label": "Toyota Tacoma",
+              "value": 15.4,
+              "text": "20.8 to 17.6 mpg, 15.4%",
+              "tone": "warn"
+            },
+            {
+              "label": "Santa Fe Sport",
+              "value": 17.5,
+              "text": "30.2 to 24.9 mpg, 17.5%",
+              "tone": "bad"
+            },
+            {
+              "label": "Ford F-150",
+              "value": 20.6,
+              "text": "19.4 to 15.4 mpg, 20.6%",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "A 300-mile trip at 80 mph",
+          "type": "stats",
+          "items": [
+            {
+              "value": "32 min",
+              "label": "saved by holding 80 mph instead of 70",
+              "tone": "teal"
+            },
+            {
+              "value": "$6.04",
+              "label": "more fuel for the average test vehicle",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Speed limits apply:",
+      "text": "IIHS found each 5 mph rise in maximum limits raised interstate fatality rates 8%.",
+      "tone": "bad"
+    }
+  ],
+  "source": "AAA Automotive Research Center (2018); US EIA regular gasoline $3.505, week of Nov 30, 2026; IIHS; Get Eco Driver arithmetic"
+}

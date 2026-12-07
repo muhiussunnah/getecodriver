@@ -1,0 +1,146 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/does-tire-width-affect-gas-mileage-infographic.webp",
+  "slug": "does-tire-width-affect-gas-mileage",
+  "kicker": "Tire width and MPG",
+  "title": "Does tire width affect gas mileage?",
+  "subtitle": "What EPA ratings, a 149-tire California study and tire makers say about wider and bigger tires.",
+  "hero": {
+    "value": "5-⁠11%",
+    "label": "lower EPA combined MPG from a bigger wheel or tire package on the same model",
+    "note": "fueleconomy.gov 2025 ratings, four model pairs (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG: stock vs bigger tires",
+      "icon": "car",
+      "columns": [
+        "2025 model",
+        "Stock",
+        "Bigger",
+        "Change"
+      ],
+      "rows": [
+        [
+          "Prius, 17 to 19 in",
+          "57",
+          "52",
+          "-8.8%"
+        ],
+        [
+          "Camry Hybrid, 16 to 18 in",
+          "51",
+          "47",
+          "-7.8%"
+        ],
+        [
+          "Silverado 2.7L, mud-terrain",
+          "18",
+          "16",
+          "-11.1%"
+        ],
+        [
+          "Colorado 2.7L, mud-terrain",
+          "19",
+          "18",
+          "-5.3%"
+        ]
+      ],
+      "note": "Ratings from fueleconomy.gov, tire sizes from Toyota. Percent changes are our arithmetic."
+    },
+    {
+      "type": "stats",
+      "title": "What the tire tests say",
+      "icon": "percent",
+      "items": [
+        {
+          "value": "149",
+          "label": "tires tested for California: width did not track rolling resistance",
+          "icon": "layers",
+          "tone": "blue"
+        },
+        {
+          "value": "1%",
+          "label": "better fuel efficiency per 5-7% less rolling resistance",
+          "icon": "percent",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Going wider: what changes",
+      "icon": "layers",
+      "left": {
+        "title": "Rolling resistance",
+        "icon": "drop",
+        "tone": "blue",
+        "value": "No link",
+        "caption": "with width across 149 tires (Smithers)",
+        "points": [
+          "Tire type mattered more",
+          "EV and fuel-efficient tires lowest"
+        ]
+      },
+      "right": {
+        "title": "Aerodynamic drag",
+        "icon": "car",
+        "tone": "red",
+        "value": "Goes up",
+        "caption": "wider tires add drag (Haynes)",
+        "points": [
+          "Drag rises with the square of speed",
+          "Matters most on the highway"
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Same width, lower MPG",
+      "icon": "info",
+      "tone": "amber",
+      "text": "The 2025 Prius uses a 195 mm tire on both wheel packages. It is rated 57 mpg combined on 17-inch wheels and 52 mpg on 19-inch wheels."
+    },
+    {
+      "type": "steps",
+      "title": "Plus-size the safe way (Bridgestone)",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Follow the vehicle maker",
+          "text": "Use its listed sizes first.",
+          "icon": "check"
+        },
+        {
+          "title": "Keep the load capacity",
+          "text": "Never below the placard tire.",
+          "icon": "shield"
+        },
+        {
+          "title": "Keep the overall diameter",
+          "text": "Within the maker's tolerance, or ±3% if none.",
+          "icon": "tool"
+        },
+        {
+          "title": "Inflate to the placard",
+          "text": "Never below the door-jamb pressure.",
+          "icon": "drop"
+        },
+        {
+          "title": "Check clearance",
+          "text": "A size that fits the rules may still rub.",
+          "icon": "alert"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "fueleconomy.gov 2025 ratings",
+    "Toyota 2025 Camry and Prius product information",
+    "Smithers MSE for the California Energy Commission (2023)",
+    "fueleconomy.gov: Where the Energy Goes",
+    "Haynes",
+    "Bridgestone Replacement Tire Selection Manual"
+  ]
+}
