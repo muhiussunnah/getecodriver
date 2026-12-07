@@ -1,0 +1,140 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/does-changing-fuel-filter-improve-gas-mileage-infographic.webp",
+  "slug": "does-changing-fuel-filter-improve-gas-mileage",
+  "kicker": "Fuel filter",
+  "title": "Will a new fuel filter raise your MPG?",
+  "subtitle": "Usually not. What the owner's manuals say, the signs of a clogged filter and what saves fuel instead.",
+  "hero": {
+    "value": "Lifetime",
+    "label": "fuel filter in the tank of many Ford, Kia and Hyundai gasoline cars",
+    "note": "Ford and Kia manuals: regular maintenance or replacement is not needed."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "What the owner's manual says",
+      "icon": "info",
+      "columns": [
+        "Vehicle",
+        "Fuel filter guidance"
+      ],
+      "rows": [
+        [
+          "Kia gasoline models",
+          "Lifetime filter in the tank"
+        ],
+        [
+          "Ford F-150 (gasoline)",
+          "Lifetime filter in the tank"
+        ],
+        [
+          "Hyundai Sonata (2025)",
+          "Maintenance free"
+        ],
+        [
+          "Ram 2500/3500 diesel",
+          "Both filters every 15,000 mi or 12 months"
+        ]
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Signs of a clogged fuel filter",
+      "icon": "alert",
+      "items": [
+        {
+          "value": "Hard start",
+          "label": "not enough fuel to start",
+          "icon": "clock",
+          "tone": "amber"
+        },
+        {
+          "value": "Stalling",
+          "label": "rough idle or the engine quits",
+          "icon": "car",
+          "tone": "red"
+        },
+        {
+          "value": "Surging",
+          "label": "uneven power at steady speed",
+          "icon": "layers",
+          "tone": "blue"
+        },
+        {
+          "value": "Power loss",
+          "label": "lack of power at high speed",
+          "icon": "drop",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "When a fuel filter change helps",
+      "icon": "check",
+      "left": {
+        "title": "It can help",
+        "icon": "check",
+        "points": [
+          "The schedule lists it (diesels, older cars)",
+          "Starting, stalling or power symptoms",
+          "After a bad tank of fuel"
+        ]
+      },
+      "right": {
+        "title": "It will not help",
+        "icon": "alert",
+        "points": [
+          "The filter still flows enough fuel",
+          "The manual says lifetime filter",
+          "The real cause is tires, plugs or a sensor"
+        ]
+      }
+    },
+    {
+      "type": "bars",
+      "title": "Maintenance gains fueleconomy.gov does publish",
+      "icon": "percent",
+      "unit": "%",
+      "max": 3.5,
+      "items": [
+        {
+          "label": "Correct tire pressure, average",
+          "value": 0.6,
+          "text": "0.6%",
+          "tone": "blue"
+        },
+        {
+          "label": "Recommended oil grade",
+          "value": 2,
+          "text": "1% to 2%",
+          "tone": "green"
+        },
+        {
+          "label": "Correct tire pressure, best case",
+          "value": 3,
+          "text": "up to 3%",
+          "tone": "amber"
+        }
+      ],
+      "note": "fueleconomy.gov gives no figure for fuel filters."
+    },
+    {
+      "type": "fact",
+      "title": "Fuel lines hold pressure",
+      "text": "Fuel injection lines are under pressure, and a fuel leak can start a fire. Filters inside the tank are a shop job: Kia and Hyundai point owners to a dealer.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "Kia owner's manual: Fuel filter",
+    "Ford F-150 owner's manual; Ford support: When should I change the fuel filter?",
+    "Hyundai 2025 Sonata owner's manual: Normal maintenance schedule",
+    "Ram 2022 2500/3500 owner's manual: Diesel engine maintenance plan",
+    "AAA Club Alliance: Bad fuel filter symptoms",
+    "AA1Car (Carley Automotive): Fuel filters",
+    "fueleconomy.gov: Keeping your vehicle in shape"
+  ]
+}

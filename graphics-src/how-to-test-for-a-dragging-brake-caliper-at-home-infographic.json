@@ -1,0 +1,125 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-to-test-for-a-dragging-brake-caliper-at-home-infographic.webp",
+  "slug": "how-to-test-for-a-dragging-brake-caliper-at-home",
+  "kicker": "Brake drag test",
+  "title": "How to test for a dragging brake caliper at home",
+  "subtitle": "Three safe checks: the driving signs, a wheel-temperature comparison and a spin test on jack stands.",
+  "hero": {
+    "value": "3 checks",
+    "label": "driving signs, wheel heat side to side and a spin test",
+    "note": "MOTOR: always compare all four wheels."
+  },
+  "sections": [
+    {
+      "type": "stats",
+      "title": "Signs while you drive",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "Pull",
+          "label": "even with the pedal released",
+          "icon": "car",
+          "tone": "blue"
+        },
+        {
+          "value": "Smell",
+          "label": "acrid, from one wheel",
+          "icon": "alert",
+          "tone": "amber"
+        },
+        {
+          "value": "Held back",
+          "label": "as if the parking brake is on",
+          "icon": "clock",
+          "tone": "green"
+        },
+        {
+          "value": "Heat",
+          "label": "one wheel much hotter",
+          "icon": "thermo",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Reading the wheel temperatures",
+      "icon": "thermo",
+      "columns": [
+        "Pattern",
+        "What it can mean"
+      ],
+      "rows": [
+        [
+          "Even side to side",
+          "Normal balance (MOTOR)"
+        ],
+        [
+          "One wheel much hotter than its partner",
+          "Drag at that corner"
+        ],
+        [
+          "One wheel much cooler than its partner",
+          "That brake does too little"
+        ],
+        [
+          "Both rear wheels hot",
+          "Stuck parking brake cable or rear drag"
+        ],
+        [
+          "All four hot after gentle driving",
+          "Master cylinder problem (Haynes)"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "The spin test",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Let the brakes cool",
+          "text": "Never touch a rotor or caliper after a drive.",
+          "icon": "clock"
+        },
+        {
+          "title": "Block and lift",
+          "text": "Chock the wheels on the ground and set the axle on jack stands.",
+          "icon": "shield"
+        },
+        {
+          "title": "Turn each wheel",
+          "text": "A wheel that turns freely is retracting correctly.",
+          "icon": "check"
+        },
+        {
+          "title": "Press, release, repeat",
+          "text": "Spin again after a helper works the pedal.",
+          "icon": "tool"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Hybrids: switch READY off",
+      "text": "Toyota says a Prius gasoline engine may stop and start at any time while the READY light is on. Turn the car fully off before you lift it.",
+      "icon": "spark",
+      "tone": "amber"
+    },
+    {
+      "type": "fact",
+      "title": "Stop if a wheel smokes",
+      "text": "Haynes warns that a badly binding brake can generate enough heat to start a fire. Stop and have the car towed or inspected.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "MOTOR magazine: Hot-Shot Diagnostics (March 2000)",
+    "MOTOR magazine: Uneven Braking (January 2015)",
+    "Haynes: Seized brake caliper; Troubleshooting common brake issues",
+    "Louisiana DENR: Disc brakes and fuel economy",
+    "Toyota Prius Emergency Response Guide"
+  ]
+}

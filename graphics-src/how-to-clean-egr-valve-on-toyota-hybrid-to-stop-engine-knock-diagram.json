@@ -1,0 +1,67 @@
+{
+  "file": "../assets/images/toyota-2zr-fxe-egr-bulletins.webp",
+  "slug": "how-to-clean-egr-valve-on-toyota-hybrid-to-stop-engine-knock",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Toyota 2ZR-FXE EGR",
+  "title": "Toyota traced the cold-start rattle to a sticking EGR valve",
+  "subtitle": "What Toyota's bulletins for the Prius 2ZR-FXE engine say, and the warranty labor time for each fix.",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Bulletin",
+        "Condition",
+        "Toyota's fix"
+      ],
+      "rows": [
+        [
+          "T-SB-0027-16",
+          "P0401, rattle at cold start",
+          "New EGR valve, ECU update"
+        ],
+        [
+          "T-SB-0116-15",
+          "P030# misfire, EGR on",
+          "New intake manifold"
+        ],
+        [
+          "ZF3 program",
+          "Sticking EGR valve",
+          "Cover: 10 yr / 150,000 mi"
+        ]
+      ],
+      "highlight": [
+        0
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "517,900",
+          "label": "vehicles in the ZF3 EGR valve program",
+          "tone": "teal"
+        },
+        {
+          "value": "2.4 h",
+          "label": "labor for a new valve and ECU update",
+          "tone": "warn"
+        },
+        {
+          "value": "1.5 h",
+          "label": "labor for a new intake manifold",
+          "tone": "gray"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Not every knock is EGR:",
+      "tone": "bad",
+      "text": "A knock, shake and rattle at startup with misfire codes can mean a leaking head gasket (Art's Automotive). Cleaning will not fix that."
+    }
+  ],
+  "source": "Toyota T-SB-0027-16, T-SB-0116-15 and Warranty Enhancement ZF3 (filed with NHTSA); Art's Automotive"
+}

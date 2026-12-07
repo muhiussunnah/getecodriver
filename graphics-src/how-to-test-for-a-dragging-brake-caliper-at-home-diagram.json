@@ -1,0 +1,42 @@
+{
+  "file": "../assets/images/dragging-caliper-wheel-temperature-check.webp",
+  "slug": "how-to-test-for-a-dragging-brake-caliper-at-home",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Brake drag test",
+  "title": "Compare left with right on each axle, not front with rear",
+  "subtitle": "How to run the wheel-temperature check, and what each reading pattern can mean.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "The heat check",
+          "type": "steps",
+          "items": [
+            {"title": "Drive normally", "text": "Gentle braking, then park on level ground."},
+            {"title": "Read right away", "text": "Metal parts even out heat quickly (MOTOR)."},
+            {"title": "Same spot each wheel", "text": "Aim at a matte area; shiny metal reads low."},
+            {"title": "Compare pairs", "text": "Left front with right front, left rear with right rear."}
+          ]
+        },
+        {
+          "title": "What the pattern can mean",
+          "type": "table",
+          "columns": ["Reading", "Possible cause"],
+          "rows": [
+            ["Even side to side", "Normal (MOTOR)"],
+            ["One wheel much hotter", "Drag at that corner"],
+            ["One wheel much cooler", "That brake does too little"],
+            ["Both rears hot", "Parking brake or rear drag"],
+            ["All four hot", "Master cylinder (Haynes)"]
+          ],
+          "highlight": [1]
+        }
+      ],
+      "widths": [1, 1]
+    },
+    {"type": "callout", "label": "Never touch:", "tone": "bad", "text": "Wheels, rotors and calipers can burn skin after a drive. Read them from a distance and let them cool before any hands-on check."}
+  ],
+  "source": "MOTOR magazine (Hot-Shot Diagnostics, March 2000; Uneven Braking, January 2015); Haynes"
+}

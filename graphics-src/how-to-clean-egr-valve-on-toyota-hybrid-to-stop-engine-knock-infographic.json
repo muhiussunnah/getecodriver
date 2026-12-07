@@ -1,0 +1,60 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-to-clean-egr-valve-on-toyota-hybrid-to-stop-engine-knock-infographic.webp",
+  "slug": "how-to-clean-egr-valve-on-toyota-hybrid-to-stop-engine-knock",
+  "kicker": "Toyota hybrid EGR",
+  "title": "Toyota hybrid EGR carbon: the rattle, the codes and the fix",
+  "subtitle": "What Toyota's bulletins say about the Prius 2ZR-FXE engine, and why a head gasket knock is a different problem.",
+  "hero": {
+    "value": "517,900",
+    "label": "Prius, Prius v and Prius Plug-in vehicles in Toyota's EGR valve warranty program",
+    "note": "Warranty Enhancement ZF3, for a sticking EGR valve on certain 2010-2012 models."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Symptoms and codes",
+      "icon": "alert",
+      "columns": ["Sign or code", "What Toyota or the shop says"],
+      "rows": [
+        ["P0401", "EGR flow insufficient; carbon makes the valve stick"],
+        ["Rough idle, tapping at cold start", "Sticking EGR valve (T-SB-0027-16)"],
+        ["P030# misfire on light throttle", "With EGR active; new intake manifold"],
+        ["P0300-P0304 with a startup knock", "Can mean a leaking head gasket (Art's)"],
+        ["P261B, P261C, P261D", "Water pump codes to take seriously (Art's)"]
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "EGR rattle or head gasket knock?",
+      "icon": "eye",
+      "left": {"title": "Sticking EGR valve", "icon": "tool", "points": ["Code P0401", "Rough idle at cold start", "Toyota fix: new valve and ECU update"]},
+      "right": {"title": "Leaking head gasket", "icon": "alert", "points": ["Misfire codes P0300-P0304", "Knock and shake at startup", "Cleaning the EGR will not fix it"]}
+    },
+    {
+      "type": "steps",
+      "title": "What to do",
+      "icon": "check",
+      "items": [
+        {"title": "Read the codes", "text": "Save P0401 and any misfire codes before clearing anything.", "icon": "info"},
+        {"title": "Ask a dealer", "text": "Check bulletins and emission warranty by VIN.", "icon": "law"},
+        {"title": "Use a qualified shop", "text": "The job means coolant and intake work under the cowl.", "icon": "tool"},
+        {"title": "Watch the coolant", "text": "Falling coolant with misfires needs a head gasket check.", "icon": "drop"}
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "READY on means the engine can start",
+      "text": "Toyota says the Prius gasoline engine may stop and start at any time while the READY light is on. Switch the car fully off before any work, and stay clear of orange high-voltage cables.",
+      "icon": "spark",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "Toyota T-SB-0027-16 and T-SB-0116-15 (filed with NHTSA)",
+    "Toyota Warranty Enhancement ZF3",
+    "Art's Automotive: Prius head gasket repair",
+    "Torque News: 2010 Prius engine or head gasket",
+    "Toyota Prius Emergency Response Guide"
+  ]
+}

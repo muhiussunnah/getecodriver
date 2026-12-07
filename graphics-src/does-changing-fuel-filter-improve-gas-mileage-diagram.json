@@ -1,0 +1,43 @@
+{
+  "file": "../assets/images/fuel-filter-maker-intervals.webp",
+  "slug": "does-changing-fuel-filter-improve-gas-mileage",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Fuel filter",
+  "title": "Many gas cars have no fuel filter interval at all",
+  "subtitle": "What four owner's manuals say, and how fine each type of fuel filter is.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "What the owner's manual says",
+          "type": "table",
+          "columns": ["Vehicle", "Fuel filter guidance"],
+          "rows": [
+            ["Kia gasoline models", "Lifetime, in the tank"],
+            ["Ford F-150 (gasoline)", "Lifetime, in the tank"],
+            ["Hyundai Sonata (2025)", "Maintenance free"],
+            ["Ram 2500/3500 diesel", "Every 15,000 mi or 12 mo"]
+          ],
+          "highlight": [3]
+        },
+        {
+          "title": "Smallest particle trapped, microns",
+          "type": "ranges",
+          "unit": " µm",
+          "min": 0,
+          "max": 100,
+          "items": [
+            {"label": "Carburetor filter", "lo": 70, "hi": 100, "tone": "gray", "text": "70-100 µm"},
+            {"label": "Fuel injection filter", "lo": 10, "hi": 40, "tone": "teal", "text": "10-40 µm"},
+            {"label": "Good diesel filter", "lo": 1, "hi": 2, "tone": "ok", "text": "about 1 µm"}
+          ]
+        }
+      ],
+      "widths": [1, 1]
+    },
+    {"type": "callout", "label": "Usually no MPG gain:", "tone": "warn", "text": "A clogged filter mainly causes hard starts, stalling and power loss. No published test puts a number on its fuel cost."}
+  ],
+  "source": "Kia, Ford, Hyundai and Ram owner's manuals; AA1Car (Carley Automotive) on filter ratings"
+}
