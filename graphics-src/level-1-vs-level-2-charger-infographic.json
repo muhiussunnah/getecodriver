@@ -1,0 +1,156 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/level-1-vs-level-2-charger-infographic.webp",
+  "slug": "level-1-vs-level-2-charger",
+  "kicker": "Home EV charging",
+  "title": "Level 1 vs Level 2 charging",
+  "subtitle": "Voltage, speed, what each one needs at home, who can live with a standard outlet, and how much energy each wastes.",
+  "hero": {
+    "value": "5x",
+    "label": "faster on Level 2: about 25 miles of range per hour, versus about 5 on Level 1",
+    "note": "DOE Alternative Fuels Data Center and EPA averages; 25 ÷ 5 is our arithmetic."
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "The two home charging levels",
+      "icon": "spark",
+      "left": {
+        "title": "Level 1",
+        "icon": "clock",
+        "value": "120 V",
+        "points": [
+          "About 5 miles of range per hour",
+          "Standard household outlet",
+          "Cord comes with most EVs"
+        ]
+      },
+      "right": {
+        "title": "Level 2",
+        "icon": "spark",
+        "value": "240 V",
+        "points": [
+          "About 25 miles of range per hour",
+          "Dedicated 240 V circuit",
+          "Units from 2.9 to 19.2 kW"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Hours to add range",
+      "icon": "clock",
+      "columns": [
+        "Miles to add",
+        "Level 1, 5 mi/h",
+        "Level 2, 25 mi/h"
+      ],
+      "rows": [
+        [
+          "40 miles",
+          "8 hours",
+          "1.6 hours"
+        ],
+        [
+          "100 miles",
+          "20 hours",
+          "4 hours"
+        ],
+        [
+          "250 miles",
+          "50 hours",
+          "10 hours"
+        ]
+      ],
+      "note": "Our arithmetic at the AFDC and EPA average rates. Your car's onboard charger and battery size change the result."
+    },
+    {
+      "type": "stats",
+      "title": "Can you live with Level 1?",
+      "icon": "car",
+      "items": [
+        {
+          "value": "40 mi",
+          "label": "EPA: a daily commute many cover on Level 1",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "34 mi",
+          "label": "per EV per day in 2022, from NHTS data",
+          "icon": "car",
+          "tone": "blue"
+        },
+        {
+          "value": "2 mi",
+          "label": "per hour on 120 volts for a Ford F-150 Lightning",
+          "icon": "alert",
+          "tone": "red"
+        }
+      ],
+      "note": "34 miles = 12,400 miles a year ÷ 365 (our arithmetic). The 2 miles per hour is Ford's figure for its 120 V cord."
+    },
+    {
+      "type": "bars",
+      "title": "Energy that reaches the battery",
+      "icon": "percent",
+      "unit": "%",
+      "max": 100,
+      "items": [
+        {
+          "label": "Level 2, 240 V",
+          "value": 89.4,
+          "text": "89.4%",
+          "tone": "green"
+        },
+        {
+          "label": "Level 1, 120 V",
+          "value": 83.8,
+          "text": "83.8%",
+          "tone": "amber"
+        }
+      ],
+      "note": "Vermont field study of Nissan Leafs and Chevrolet Volts, 115 charges (Sears, Roberts and Glitman)."
+    },
+    {
+      "type": "steps",
+      "title": "Before you add Level 2",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Hire a licensed electrician",
+          "text": "They check whether the panel has room for a new circuit.",
+          "icon": "check"
+        },
+        {
+          "title": "Size a dedicated circuit",
+          "text": "A 30 A charger needs a 40 A circuit under NEC Article 625.",
+          "icon": "spark"
+        },
+        {
+          "title": "Get the permit",
+          "text": "Many areas need a site plan approved before work starts.",
+          "icon": "law"
+        },
+        {
+          "title": "Pick certified equipment",
+          "text": "The AFDC recommends safety-certified units, such as ENERGY STAR.",
+          "icon": "shield"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Using a standard outlet",
+      "icon": "alert",
+      "tone": "red",
+      "text": "Plug a Level 1 cord straight into a sound outlet, ideally on a dedicated circuit. Tesla's manual warns against extension cords, power strips and conversion plugs."
+    }
+  ],
+  "sources": [
+    "DOE Alternative Fuels Data Center: charging stations; charging at home",
+    "EPA: plug-in electric vehicle charging basics",
+    "Ford Chargers Comparison Table; Tesla Mobile Connector manual",
+    "Sears, Roberts and Glitman, IEEE (2014); FHWA 2022 NHTS via DOE"
+  ]
+}

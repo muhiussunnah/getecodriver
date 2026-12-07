@@ -1,0 +1,81 @@
+{
+  "file": "../assets/images/how-much-does-cold-weather-reduce-ev-range-by-study.webp",
+  "slug": "how-much-does-cold-weather-reduce-ev-range",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "EV range at 20°F",
+  "title": "At 20°F, EVs lost 12% to 41% of their range",
+  "subtitle": "Range lost at 20°F in lab tests and real-world fleet data. The heater makes most of the difference.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Range lost at 20°F, by study",
+          "type": "bars",
+          "unit": "%",
+          "max": 50,
+          "items": [
+            {
+              "label": "AAA 2019, heater off",
+              "value": 12,
+              "text": "12%",
+              "tone": "ok"
+            },
+            {
+              "label": "Recurrent, real-world fleet",
+              "value": 31,
+              "text": "31%",
+              "tone": "warn"
+            },
+            {
+              "label": "AAA 2026, cabin set to 72°F",
+              "value": 39,
+              "text": "39%",
+              "tone": "bad"
+            },
+            {
+              "label": "AAA 2019, heater on",
+              "value": 41,
+              "text": "41%",
+              "tone": "bad"
+            },
+            {
+              "label": "Argonne lab test (DOE)",
+              "value": 41,
+              "text": "41%",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "Other temperatures",
+          "type": "stats",
+          "items": [
+            {
+              "value": "78%",
+              "label": "of range kept at 32°F, Recurrent average",
+              "tone": "teal"
+            },
+            {
+              "value": "54%",
+              "label": "of rated range at 5°F in Geotab's fleet data",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "0°F:",
+      "tone": "warn",
+      "text": "Argonne measured about a 50% average loss: 39% on the highway and 59% in city driving with idling."
+    }
+  ],
+  "source": "AAA EV range tests (2019, 2026); DOE/Argonne (2024); Recurrent (59,000+ EVs); Geotab (4,200 EVs). Recurrent 31% = 100% minus 69% kept (our arithmetic)."
+}

@@ -1,0 +1,87 @@
+{
+  "file": "../assets/images/level-1-vs-level-2-charger-miles-per-hour.webp",
+  "slug": "level-1-vs-level-2-charger",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Level 1 vs Level 2",
+  "title": "Level 2 adds about 25 miles per hour, Level 1 about 5",
+  "subtitle": "Miles of range added per hour of charging: DOE and EPA averages, and Ford's figures for two 2025 EVs.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Ford's figures, miles added per hour",
+          "type": "bars",
+          "unit": " mi",
+          "max": 32,
+          "items": [
+            {
+              "label": "Mach-E, 120 V cord",
+              "value": 3,
+              "text": "3 mi",
+              "tone": "bad"
+            },
+            {
+              "label": "Mach-E, 240 V cord",
+              "value": 20,
+              "text": "20 mi",
+              "tone": "teal"
+            },
+            {
+              "label": "Mach-E, 48 A wall station",
+              "value": 30,
+              "text": "30 mi",
+              "tone": "ok"
+            },
+            {
+              "label": "Lightning, 120 V cord",
+              "value": 2,
+              "text": "2 mi",
+              "tone": "bad"
+            },
+            {
+              "label": "Lightning, 240 V cord",
+              "value": 13,
+              "text": "13 mi",
+              "tone": "teal"
+            },
+            {
+              "label": "Lightning, 48 A wall station",
+              "value": 19,
+              "text": "19 mi",
+              "tone": "ok"
+            }
+          ]
+        },
+        {
+          "title": "DOE and EPA averages",
+          "type": "stats",
+          "items": [
+            {
+              "value": "5 mi",
+              "label": "per hour on Level 1 (120-volt outlet)",
+              "tone": "bad"
+            },
+            {
+              "value": "25 mi",
+              "label": "per hour on Level 2 (240-volt circuit)",
+              "tone": "ok"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Overnight:",
+      "tone": "teal",
+      "text": "8 hours on a 120 V outlet replenishes about 40 miles of range for a mid-size EV, the AFDC says."
+    }
+  ],
+  "source": "DOE Alternative Fuels Data Center; EPA charging basics; Ford Chargers Comparison Table (2025 Mustang Mach-E and F-150 Lightning)."
+}

@@ -1,0 +1,177 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-to-maximize-ev-range-infographic.webp",
+  "slug": "how-to-maximize-ev-range",
+  "kicker": "EV range tips",
+  "title": "How to get the most range from an EV",
+  "subtitle": "Nine habits that add miles, with the published numbers behind each one from DOE labs, AAA and EPA ratings.",
+  "hero": {
+    "value": "15%",
+    "label": "less range for each 10 mph faster at a steady speed, the median for 2020-2023 EVs",
+    "note": "Oak Ridge National Laboratory, SAE paper 2024-01-2596."
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Nine ways to add range",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Drive a little slower",
+          "text": "Each 10 mph faster costs about 15% of range (ORNL).",
+          "icon": "clock"
+        },
+        {
+          "title": "Precondition while plugged in",
+          "text": "9% to 20% less energy on a short trip at 20°F (DOE).",
+          "icon": "spark"
+        },
+        {
+          "title": "Heat the seats, not the air",
+          "text": "About 50 W per seat versus 2,000 to 4,000 W (DOE).",
+          "icon": "thermo"
+        },
+        {
+          "title": "Keep tires at the door-jamb pressure",
+          "text": "About 0.2% lost per psi low (fueleconomy.gov).",
+          "icon": "drop"
+        },
+        {
+          "title": "Use eco mode in town",
+          "text": "It softens acceleration and can limit climate power.",
+          "icon": "layers"
+        },
+        {
+          "title": "Brake early and gently",
+          "text": "Regen returns 22% of energy in combined driving.",
+          "icon": "check"
+        },
+        {
+          "title": "Take off empty racks",
+          "text": "A roof box costs 6% to 17% on the highway.",
+          "icon": "alert"
+        },
+        {
+          "title": "Carry cargo behind, not on top",
+          "text": "Rear carriers cost 1% to 5% on the highway.",
+          "icon": "car"
+        },
+        {
+          "title": "Choose smaller wheels",
+          "text": "7% to 15% more EPA range in the pairs below.",
+          "icon": "tool"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "EPA range by wheel size",
+      "icon": "car",
+      "unit": " mi",
+      "max": 360,
+      "items": [
+        {
+          "label": "Ioniq 6 RWD, 18-inch",
+          "value": 342,
+          "text": "342 mi",
+          "tone": "green"
+        },
+        {
+          "label": "Ioniq 6 RWD, 20-inch",
+          "value": 291,
+          "text": "291 mi",
+          "tone": "red"
+        },
+        {
+          "label": "EV6 Long Range AWD, 19-inch",
+          "value": 295,
+          "text": "295 mi",
+          "tone": "green"
+        },
+        {
+          "label": "EV6 Long Range AWD, 20-inch",
+          "value": 270,
+          "text": "270 mi",
+          "tone": "red"
+        },
+        {
+          "label": "Ioniq 5 AWD, 19-inch",
+          "value": 290,
+          "text": "290 mi",
+          "tone": "green"
+        },
+        {
+          "label": "Ioniq 5 AWD, 20-inch",
+          "value": 269,
+          "text": "269 mi",
+          "tone": "red"
+        }
+      ],
+      "note": "2025 model-year EPA ratings, fueleconomy.gov. The larger wheel cuts rated range 7% to 15% (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "Where regenerative braking helps",
+      "icon": "spark",
+      "items": [
+        {
+          "value": "32%",
+          "label": "returned in city driving",
+          "icon": "car",
+          "tone": "green"
+        },
+        {
+          "value": "22%",
+          "label": "returned in mixed driving",
+          "icon": "percent",
+          "tone": "blue"
+        },
+        {
+          "value": "6%",
+          "label": "returned on the highway",
+          "icon": "clock",
+          "tone": "amber"
+        }
+      ],
+      "note": "Share of energy regenerative braking returns to the battery, fueleconomy.gov estimates for a typical EV."
+    },
+    {
+      "type": "compare",
+      "title": "Where to carry extra gear",
+      "icon": "layers",
+      "left": {
+        "title": "Rear carrier",
+        "icon": "check",
+        "value": "1-5%",
+        "points": [
+          "Highway fuel economy loss",
+          "1% to 2% in city driving",
+          "Sits behind the car"
+        ]
+      },
+      "right": {
+        "title": "Roof box",
+        "icon": "alert",
+        "value": "6-17%",
+        "points": [
+          "Highway fuel economy loss",
+          "10% to 25% at 65-75 mph",
+          "Adds drag in the airstream"
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Weight counts too",
+      "icon": "alert",
+      "tone": "amber",
+      "text": "AAA loaded a Ford F-150 Lightning with 1,400 lb of sandbags, and its range fell 24.5%, from 278 miles to 210 miles."
+    }
+  ],
+  "sources": [
+    "ORNL: SAE 2024-01-2596 and replacement-tire study (2024)",
+    "DOE and Argonne (2024)",
+    "fueleconomy.gov: driving habits, EV energy flow, tire pressure, EPA ratings",
+    "AAA EV tests (2019, 2023, 2026)"
+  ]
+}

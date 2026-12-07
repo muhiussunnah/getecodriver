@@ -1,0 +1,30 @@
+{
+  "file": "../assets/images/how-to-maximize-ev-range-range-cost-by-habit.webp",
+  "slug": "how-to-maximize-ev-range",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "What costs EV range",
+  "title": "Heat, speed and drag cost an EV the most range",
+  "subtitle": "Share of range lost to each habit or add-on, from DOE, AAA and EPA data. Bars show the published range.",
+  "blocks": [
+    {
+      "title": "Range lost, %",
+      "type": "ranges",
+      "unit": "%",
+      "min": 0,
+      "max": 45,
+      "items": [
+        {"label": "Cabin heat at 20°F (AAA)", "lo": 39, "hi": 41, "text": "39-41%", "tone": "bad"},
+        {"label": "Roof box at 65-75 mph", "lo": 10, "hi": 25, "text": "10-25%", "tone": "bad"},
+        {"label": "1,400 lb in a Lightning (AAA)", "lo": 24, "hi": 25, "text": "24.5%", "tone": "warn"},
+        {"label": "Replacement tires (ORNL)", "lo": 2, "hi": 25, "text": "2-25%", "tone": "warn"},
+        {"label": "A/C at 95°F (AAA)", "lo": 8.5, "hi": 17, "text": "8.5-17%", "tone": "warn"},
+        {"label": "Each 10 mph faster (ORNL)", "lo": 14.5, "hi": 15.5, "text": "about 15%", "tone": "warn"},
+        {"label": "Larger wheels (EPA ratings)", "lo": 7, "hi": 15, "text": "7-15%", "tone": "teal"},
+        {"label": "Rear cargo carrier, highway", "lo": 1, "hi": 5, "text": "1-5%", "tone": "ok"}
+      ]
+    }
+  ],
+  "source": "AAA (2019, 2023, 2026); ORNL (SAE 2024-01-2596; tire study 2024); fueleconomy.gov cargo figures (gas cars); EPA ratings for 2025 Ioniq 5, Ioniq 6 and EV6."
+}

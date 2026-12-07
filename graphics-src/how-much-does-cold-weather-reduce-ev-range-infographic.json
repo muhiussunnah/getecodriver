@@ -1,0 +1,177 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-much-does-cold-weather-reduce-ev-range-infographic.webp",
+  "slug": "how-much-does-cold-weather-reduce-ev-range",
+  "kicker": "EV winter range",
+  "title": "How much range an EV loses in the cold",
+  "subtitle": "Lab tests and real-world fleet data by temperature and model, why the battery drains faster, and how to keep more miles.",
+  "hero": {
+    "value": "41%",
+    "label": "range lost at 20°F with the heater on, versus 75°F, in AAA's lab test of five EVs",
+    "note": "AAA EV range testing (2019). With the heater off, the loss was 12%."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Range by outside temperature",
+      "icon": "thermo",
+      "columns": [
+        "Temperature",
+        "Result",
+        "Source"
+      ],
+      "rows": [
+        [
+          "70°F",
+          "115% of rated range",
+          "Geotab"
+        ],
+        [
+          "32°F",
+          "78% of best range kept",
+          "Recurrent"
+        ],
+        [
+          "20°F",
+          "69% of best range kept",
+          "Recurrent"
+        ],
+        [
+          "20°F, heater on",
+          "41% less range",
+          "AAA lab"
+        ],
+        [
+          "5°F",
+          "54% of rated range",
+          "Geotab"
+        ],
+        [
+          "0°F, cabin at 72°F",
+          "About 50% less range",
+          "DOE/Argonne"
+        ]
+      ],
+      "note": "Baselines differ: rated range (Geotab), best range (Recurrent), 72-75°F lab tests (AAA, Argonne)."
+    },
+    {
+      "type": "bars",
+      "title": "Range kept at 32°F, by model",
+      "icon": "car",
+      "unit": "%",
+      "max": 100,
+      "items": [
+        {
+          "label": "Tesla Model S",
+          "value": 90,
+          "text": "90%",
+          "tone": "green"
+        },
+        {
+          "label": "Polestar 2",
+          "value": 88,
+          "text": "88%",
+          "tone": "green"
+        },
+        {
+          "label": "Tesla Model Y",
+          "value": 84,
+          "text": "84%",
+          "tone": "blue"
+        },
+        {
+          "label": "Hyundai Ioniq 5",
+          "value": 81,
+          "text": "81%",
+          "tone": "blue"
+        },
+        {
+          "label": "Average of 43 models",
+          "value": 78,
+          "text": "78%",
+          "tone": "navy"
+        },
+        {
+          "label": "Ford Mustang Mach-E",
+          "value": 77,
+          "text": "77%",
+          "tone": "amber"
+        },
+        {
+          "label": "Toyota bZ4X",
+          "value": 70,
+          "text": "70%",
+          "tone": "red"
+        }
+      ],
+      "note": "Recurrent data from 59,000+ US EVs, 2026/27 winter study, as tabled by InsideEVs."
+    },
+    {
+      "type": "stats",
+      "title": "Why the cold costs range",
+      "icon": "spark",
+      "items": [
+        {
+          "value": "2-4 kW",
+          "label": "AAA: typical draw of a resistive cabin heater",
+          "icon": "thermo",
+          "tone": "red"
+        },
+        {
+          "value": "2/3",
+          "label": "fueleconomy.gov: share of extra winter energy spent on cabin heat",
+          "icon": "percent",
+          "tone": "amber"
+        },
+        {
+          "value": "50 W",
+          "label": "DOE: power per heated seat, versus 2-4 kW for cabin air",
+          "icon": "check",
+          "tone": "green"
+        }
+      ],
+      "note": "A cold battery also gives up less of its stored energy and takes back less from regenerative braking."
+    },
+    {
+      "type": "steps",
+      "title": "Keep more winter range",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Precondition while plugged in",
+          "text": "Cut energy use 9% to 20% on a short city trip at 20°F (DOE).",
+          "icon": "spark"
+        },
+        {
+          "title": "Use heated seats first",
+          "text": "About 50 W per seat instead of 2,000 to 4,000 W for cabin air.",
+          "icon": "thermo"
+        },
+        {
+          "title": "Park in a garage",
+          "text": "A garage keeps the car warmer before you leave (AAA).",
+          "icon": "car"
+        },
+        {
+          "title": "Check tire pressure",
+          "text": "Cold air lowers it; keep tires at the door-jamb pressure.",
+          "icon": "drop"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Stuck in a winter storm?",
+      "icon": "clock",
+      "tone": "blue",
+      "text": "A fully charged EV with 60 kWh of usable battery could keep a 72°F cabin for about 27 hours at 20°F and about 15 hours at 0°F, the DOE reports."
+    }
+  ],
+  "sources": [
+    "AAA EV range testing (2019) and EV vs hybrid temperature study (2026)",
+    "DOE Vehicle Technologies Office with Argonne National Laboratory (2024)",
+    "Recurrent winter range study (2026), InsideEVs table",
+    "Geotab EV range data",
+    "fueleconomy.gov"
+  ]
+}
