@@ -1,65 +1,128 @@
 {
   "slug": "ford-fusion-hybrid-wrench-light-comes-and-goes",
-  "title": "Ford Fusion Hybrid Wrench Light Comes and Goes: Technical Guide & Diagnostic Benchmarks",
+  "title": "Ford Fusion Hybrid Wrench Light Comes and Goes? Read the Codes First",
   "categorySlug": "hybrid-powertrains",
   "categoryName": "Hybrid Powertrains",
-  "description": "Comprehensive guide to ford fusion hybrid wrench light comes and goes. Learn diagnostic protocols, exact engineering specifications, and real-world efficiency",
+  "type": "info",
+  "description": "A Fusion Hybrid wrench light that comes and goes is a stored powertrain fault. Ford's limp-home mode caps speed at 35 mph. Causes, codes and what to do.",
   "datePublished": "2026-12-25T18:07:38+00:00",
   "dateModified": "2026-12-25T18:07:38+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
-  "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/veepeak-scanner.webp",
-  "directAnswer": "The intermittent wrench icon on a Ford Fusion Hybrid indicates throttle body actuator potentiometer drift, dirty mass airflow sensor elements, or inverter cooling pump failure. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "readTime": "10 min read",
+  "products": [
+    {
+      "key": "autel-maxicom-mk808s",
+      "score": 9.4,
+      "bestFor": "Reading codes from Ford powertrain and hybrid modules"
+    },
+    {
+      "key": "obdlink-mx-plus",
+      "score": 9.1,
+      "bestFor": "Phone scans that reach Ford's MS-CAN modules"
+    },
+    {
+      "key": "topdon-bt100-battery-tester",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>A wrench light that comes and goes on a Ford Fusion Hybrid means the car has detected a powertrain fault, even when it seems to drive normally afterward. Ford's own manual says to contact a dealer if the light stays on or keeps coming back. A {{link:autel-maxicom-mk808s|scan tool that reads Ford powertrain modules}} shows which fault set it.</p><p>This guide covers what Ford says the wrench light means, the causes documented in NHTSA files for the Fusion family, how to read the codes and when to stop driving. The documented causes are a failing electronic throttle body, low 12-volt battery voltage and high-voltage battery faults. Anything on the high-voltage side belongs to a Ford dealer or a qualified hybrid technician.</p>",
+  "directAnswer": "The wrench light on a Ford Fusion Hybrid is the powertrain fault lamp. Ford's 2012 Fusion Hybrid manual says it lights when a powertrain fault is detected, and to contact a dealer if it stays on or continues to come on. A light that comes and goes points to an intermittent fault, such as a failing electronic throttle body. In limp-home mode, Ford's 2015 manual limits the car to 35 mph on a flat surface.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Electronic Throttle Body] -> [Hall Sensor Drift] -> [PCM Limp Mode].",
-    "Primary Indicator: The intermittent wrench icon on a Ford Fusion Hybrid indicates throttle body actuator potentiometer drift, dirty mass ai...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>What it is:</b> the powertrain fault lamp; Ford says to contact a dealer if it stays on or continues to come on.",
+    "<b>Limp home:</b> Ford's 2015 Fusion Hybrid manual caps controlled acceleration at 35 mph on a flat surface.",
+    "<b>Throttle body:</b> NHTSA's PE13-003 counted 59,807 Ford warranty claims for throttle body replacement on 2009-2013 Fusion, Milan, Escape and Mariner models.",
+    "<b>12-volt battery:</b> Ford SSM 46076 says low battery voltage set codes P0137 and U3003 on some 2016 Fusion Hybrids.",
+    "<b>Stop Safely:</b> this red lamp means a fault that will shut the car down, possibly without further warning (Ford 2012 manual)."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Ford Fusion Hybrid Wrench Light Comes and Goes",
-      "content": "<p>The intermittent wrench icon on a Ford Fusion Hybrid indicates throttle body actuator potentiometer drift, dirty mass airflow sensor elements, or inverter cooling pump failure.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>ford fusion hybrid wrench light comes and goes</strong>, the core mechanical interaction centers on <code>[Electronic Throttle Body] -> [Hall Sensor Drift] -> [PCM Limp Mode]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "What does the wrench light mean on a Ford Fusion Hybrid?",
+      "content": "<p>The wrench light is Ford's powertrain fault lamp. Ford's 2015 Fusion Hybrid owner's manual says it lights when the vehicle detects a powertrain fault, and tells you to contact an authorized dealer as soon as possible.</p><p>Older manuals use a longer name. The 2012 Fusion Hybrid manual calls it the throttle control/powertrain malfunction indicator. It adds that if the indicator stays on or continues to come on, you should contact a dealer as soon as possible. A light that comes and goes is therefore still a reason to have the car checked.</p><p>The wrench sits among several warnings that are easy to mix up. Each one points to a different system, so note exactly which lamp lit.</p><div class=\"scroll\"><table><thead><tr><th>Lamp</th><th>What Ford's manual says</th><th>What to do</th></tr></thead><tbody><tr><td>Wrench (powertrain fault)</td><td>A powertrain fault has been detected</td><td>Contact a dealer as soon as possible</td></tr><tr><td>Service engine soon</td><td>Steady for an emissions fault; blinking for a misfire that can damage the catalytic converter</td><td>Have the car serviced; drive gently if it blinks</td></tr><tr><td>Stop Safely (red triangle)</td><td>A component fault or failure that will cause the vehicle to shut down</td><td>Stop in a safe place now</td></tr><tr><td>Charging system</td><td>The 12-volt battery is not charging properly</td><td>Contact a dealer as soon as possible</td></tr><tr><td>High engine or motor electronics coolant temperature</td><td>Engine or motor electronics coolant is too hot</td><td>Stop as soon as safely possible and let it cool</td></tr></tbody></table></div><p>Ford's 2015 manual adds a note under the wrench light. If the car detects certain faults, it will not let you use the accelerator pedal. Pressing and releasing the brake pedal then starts limp-home operation, in which the car accelerates in a controlled way up to a maximum of 35 mph (56 km/h) on a flat surface.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Ford Fusion Hybrid Wrench Light Comes and Goes",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>ford fusion hybrid wrench light comes and goes</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "Why does the Fusion Hybrid wrench light come and go?",
+      "content": "<p>A wrench light that comes and goes usually means an intermittent fault: the problem is present on one drive and absent on the next. NHTSA's throttle body investigation describes this pattern, with worn motor contacts that give intermittent electrical connectivity and light the wrench lamp.</p><figure class=\"diagram\"><img src=\"/assets/images/ford-fusion-hybrid-wrench-light-comes-and-goes-causes.webp\" alt=\"Diagram: documented causes of a Ford Fusion Hybrid wrench light. Electronic throttle body faults set P2111 or P2112, low 12-volt battery voltage set P0137 and U3003, a damaged Fusion Energi battery control module brings a Stop Safely Now message, and other powertrain faults bring the wrench light and limp home. The wrench light means a stored powertrain fault with limp home up to 35 mph; the red Stop Safely lamp means the car may shut down without warning, so pull over and tow.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Causes documented by Ford and NHTSA, and how the wrench light differs from the Stop Safely lamp.</figcaption></figure><p>The trouble codes tell the causes apart. These are the causes that Ford and NHTSA documents name for the Fusion family, with the codes or messages each one sets.</p><div class=\"scroll\"><table><thead><tr><th>Cause</th><th>What the document says</th><th>Codes or message</th><th>Source</th></tr></thead><tbody><tr><td>Electronic throttle body</td><td>Motor contacts lose connection on and off; engine power drops</td><td>P2111, P2112</td><td>NHTSA PE13-003</td></tr><tr><td>Low 12-volt battery voltage</td><td>Warning lamp on some 2016 Fusion Hybrids</td><td>P0137 (engine computer), U3003 (battery module)</td><td>Ford SSM 46076</td></tr><tr><td>Damaged battery energy control module (2019-2020 Fusion Energi)</td><td>Loss of motive power</td><td>Stop Safely Now message</td><td>NHTSA recall 23V-440</td></tr><tr><td>Other powertrain faults</td><td>The car blocks the accelerator; limp home up to 35 mph</td><td>Wrench light</td><td>Ford 2015 Fusion Hybrid manual</td></tr></tbody></table></div><p>A light that goes out does not mean the car has fixed itself. Ford's 2012 manual treats a light that continues to come on the same way as one that stays on: contact a dealer. Read and write down the codes the first time it lights, because they are the evidence a technician needs.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>ford fusion hybrid wrench light comes and goes</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "Is a bad throttle body the most common cause?",
+      "content": "<p>It is the best-documented cause. NHTSA investigation PE13-003 covered about 1.59 million 2009-2013 Ford Escape, Fusion, Mariner and Milan vehicles with 2.5L and 3.0L engines. It found that throttle body faults could suddenly cut engine power and light the malfunction lamp or the wrench light.</p><p>Ford told NHTSA that the internal motor contacts of the electronic throttle body can build up high-resistance material on the commutator. That causes intermittent electrical connectivity and reduced engine power. Ford calls its protective response Failure Mode Effects Management (FMEM) mode.</p><div class=\"scroll\"><table><thead><tr><th>PE13-003 finding</th><th>Figure</th></tr></thead><tbody><tr><td>Vehicles in the investigation</td><td>1,593,452 (estimated)</td></tr><tr><td>Complaints to NHTSA and Ford, duplicates removed</td><td>11,960</td></tr><tr><td>Ford warranty claims for throttle body replacement</td><td>59,807</td></tr><tr><td>Share of those claims with P2111 or P2112</td><td>About 50 percent</td></tr><tr><td>Engine speed in the most severe limp mode</td><td>About 900 rpm</td></tr><tr><td>Speed kept in the milder limp modes</td><td>Above 20 mph</td></tr></tbody></table></div><p>In the most severe mode, the engine is held near high idle, about 900 rpm. NHTSA notes that drivers may describe this as a stall even though the car can still move. Power steering, power brakes, lights and climate control keep working.</p><p>Ford answered with Customer Satisfaction Program 13N03, sent to dealers in January 2014. It extended throttle body coverage to 10 years or 150,000 miles from the warranty start date, and dealers updated the powertrain software. The new software adds a throttle motor cleaning cycle at key-on. For cars from those model years, the 10-year limit has now passed (our arithmetic: even a 2013 car first sold in 2014 reached 10 years in 2024). NHTSA's summary lists Fusion models with 2.5L and 3.0L engines and does not name the Fusion Hybrid separately, so ask a Ford dealer to check your VIN.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>ford fusion hybrid wrench light comes and goes</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "Can a weak 12-volt battery turn on the wrench light?",
+      "content": "<p>A low 12-volt battery can set powertrain codes and warning lamps on a Fusion Hybrid. Ford's Special Service Message 46076 says some 2016 Fusion Hybrids lit the malfunction indicator lamp with codes P0137 and U3003 because of low battery voltage.</p><p>Ford's fix in that message starts with the battery, not the sensor. Technicians run Ford's battery tests, repair the low-voltage problem, clear the codes and check whether they return. Only if P0137 comes back do they move on to the oxygen sensor diagnosis.</p>{{product:topdon-bt100-battery-tester}}<p>The 12-volt battery in a Fusion Hybrid is a conventional lead-acid battery in the trunk, according to Ford's 2018 Fusion/MKZ Hybrid Emergency Response Guide. The 2012 manual has a separate charging system warning that lights when the 12-volt battery is not charging properly. Ford's 2015 manual says to see a dealer for low-voltage battery access, testing or replacement. After the battery is reconnected, the car needs at least 10 miles of driving to relearn its idle and fuel trim.</p><p>For the other symptoms of a tired battery, read <a href=\"/signs-of-weak-12v-battery-in-hybrid-car/\">signs of a weak 12V battery in a hybrid car</a>. If the car will not go to Ready at all, see <a href=\"/how-to-jumpstart-a-hybrid-car-dead-12v-battery/\">how to jump-start a hybrid with a dead 12V battery</a>.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "Which hybrid system faults bring the Stop Safely lamp?",
+      "content": "<p>Serious hybrid faults usually bring the red Stop Safely lamp, not only the wrench. Ford's 2012 Fusion Hybrid manual says it indicates a hybrid component fault or failure that will cause the vehicle to shut down. If the car is still running, it may soon shut down without further warning and should be stopped safely.</p><p>The Fusion Energi plug-in shows how this looks in a recall. NHTSA recall 23V-440 covers 14,452 2019-2020 Fusion cars with the plug-in hybrid drivetrain. Ford's filing says a damaged battery energy control module can cause a loss of motive power, and that drivers may see a Stop Safely Now message first. When Ford filed in June 2023, it knew of 270 warranty claims for lost motive power and seven fires. The recall applies only to the plug-in version.</p><p>The high-voltage side is dangerous. Ford's 2018 Fusion/MKZ Hybrid Emergency Response Guide puts the lithium-ion battery at about 300 volts DC and says all high-voltage wiring is wrapped in orange insulation. It also warns that the battery pack remains live and dangerous even after the service disconnect is removed. Never open the battery, unplug an orange cable or probe any high-voltage part. That work belongs to a Ford dealer or a qualified hybrid technician.</p><p>Cooling faults are a third group. The 2012 manual has a separate lamp for high engine or motor electronics coolant temperature, and says to stop as soon as safely possible, turn the car off and let it cool. Continuing to drive an overheated engine can cause serious engine damage.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>ford fusion hybrid wrench light comes and goes</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "How do you read the wrench light codes on a Fusion Hybrid?",
+      "content": "<p>Plug a scan tool into the OBD2 port under the dashboard and read the codes from every module, not just the engine computer. Ford's SSM 46076 shows why: P0137 was stored in the powertrain control module, while U3003 was stored in the battery energy control module. A basic code reader may show only the first one.</p><ol><li>Park somewhere safe, shift to P and switch the car off.</li><li>Plug the scan tool into the OBD2 port under the dashboard.</li><li>Switch the ignition on, or start the car if the tool asks for it.</li><li>Run a full scan of all modules and write down every code with its module name.</li><li>Note when the light came on: a cold start, a hill, rain or after the car sat.</li><li>Leave the codes stored until a technician has seen them.</li></ol>{{product:autel-maxicom-mk808s}}<p>A Bluetooth adapter and a phone app are the cheaper route. Ford puts some modules on a second network called MS-CAN, and the OBDLink MX+ is one adapter that can read it with a compatible app.</p>{{product:obdlink-mx-plus}}<p>Also check your VIN on NHTSA's recall lookup and ask a Ford dealer about open programs. Program 13N03 was a customer satisfaction program, not a safety recall, so ask about programs like it separately.</p>"
+    },
+    {
+      "heading": "Is it safe to keep driving with the wrench light on?",
+      "content": "<p>If the car drives normally, drive gently to a Ford dealer or repair shop soon. If it is in limp-home mode, has lost power or shows the red Stop Safely lamp, pull over somewhere safe and arrange a tow.</p><div class=\"scroll\"><table><thead><tr><th>What you see</th><th>What it means</th><th>What to do</th></tr></thead><tbody><tr><td>Wrench only; the car drives normally</td><td>A powertrain fault is stored</td><td>Read the codes; contact a dealer as soon as possible</td></tr><tr><td>Wrench comes and goes</td><td>An intermittent fault</td><td>Same: Ford says to act if it continues to come on</td></tr><tr><td>Wrench and no accelerator response</td><td>The car has blocked the accelerator</td><td>Press and release the brake for limp home, up to 35 mph; leave fast roads</td></tr><tr><td>Engine held near 900 rpm</td><td>Severe throttle body limp mode</td><td>Get off the road and arrange a tow</td></tr><tr><td>Red Stop Safely lamp</td><td>A fault that will shut the car down</td><td>Stop in a safe place now and arrange a tow</td></tr></tbody></table></div><p>Treat limp-home speed as a way to reach a safe stop, not to finish a trip. A car limited to 35 mph is a hazard on a highway, so switch on the hazard lights and leave fast roads first. Do not try to clear the fault at the roadside.</p><p>Other hybrid faults follow the same rule. See <a href=\"/can-you-drive-a-hybrid-car-with-a-bad-inverter/\">whether you can drive a hybrid with a bad inverter</a> and <a href=\"/signs-hybrid-battery-is-dying/\">signs a hybrid battery is dying</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/ford-fusion-hybrid-wrench-light-comes-and-goes-infographic.webp",
+    "width": 1200,
+    "height": 3655,
+    "alt": "Infographic: Ford Fusion Hybrid wrench light that comes and goes. Ford's limp-home mode tops out at 35 mph on a flat surface (2015 owner's manual). Which lamp is on: wrench means a powertrain fault, service engine soon an emissions fault or misfire, Stop Safely a fault that will shut the car down, charging system a 12-volt battery not charging. NHTSA investigation PE13-003 covered 1.59 million 2009-2013 Fusion, Milan, Escape and Mariner vehicles and 59,807 throttle body warranty claims, about 50% with P2111 or P2112. Steps: note the lamps, read every module, test the 12-volt battery, check the VIN. The hybrid battery runs at about 300 volts DC.",
+    "caption": "The Fusion Hybrid wrench light, its documented causes and what to do, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding ford fusion hybrid wrench light comes and goes?",
-      "answer": "The most critical factor is the intermittent wrench icon on a ford fusion hybrid indicates throttle body actuator potentiometer drift, dirty mass airflow sensor elements, or inverter cooling pump failure. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Does the wrench light mean the hybrid battery is failing?",
+      "answer": "Not by itself. Ford's manual calls the wrench a general powertrain fault lamp, and NHTSA files tie it to throttle body faults on Fusion models. Ford uses the red Stop Safely lamp for hybrid faults that will shut the car down. Read the codes from every module to know."
     },
     {
-      "question": "Can ignoring issues with ford fusion hybrid wrench light comes and goes cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Can I clear the wrench light with a scan tool?",
+      "answer": "You can, but clearing codes erases the evidence and fixes nothing. Write down every code and its module first. In Ford's SSM 46076, technicians clear the codes only after repairing the low battery voltage, then check whether P0137 and U3003 come back."
     },
     {
-      "question": "How often should ford fusion hybrid wrench light comes and goes be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "How fast can a Fusion Hybrid drive in limp-home mode?",
+      "answer": "Ford's 2015 Fusion Hybrid manual says limp-home operation accelerates the car in a controlled way up to 35 mph (56 km/h) on a flat surface. NHTSA adds that the most severe throttle body mode, part of Ford's FMEM strategy, holds the engine near 900 rpm."
     },
     {
-      "question": "Does addressing ford fusion hybrid wrench light comes and goes directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Why did the wrench light go off after I restarted the car?",
+      "answer": "The fault was probably intermittent. NHTSA's PE13-003 summary describes throttle body motor contacts that lose connection on and off. Ford's 2012 Fusion Hybrid manual says to contact a dealer if the light stays on or continues to come on, so have it checked."
+    },
+    {
+      "question": "Is the wrench light the same as the check engine light?",
+      "answer": "No. The Fusion Hybrid has both. Ford's 2015 manual calls the wrench the powertrain fault lamp. The service engine soon lamp stays on for an emissions fault and blinks for a misfire that can damage the catalytic converter."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ford 2015 Fusion Hybrid owner's manual: warning lamps and limp home",
+      "url": "https://www.manualsdir.com/manuals/601989/ford-2015-fusion-hybrid.html?page=94"
+    },
+    {
+      "name": "Ford 2012 Fusion Hybrid owner's manual: instrument cluster warning lights",
+      "url": "https://www.manualsdir.com/manuals/602115/ford-2012-fusion-hybrid.html?page=24"
+    },
+    {
+      "name": "NHTSA investigation PE13-003 closing resume: Ford electronic throttle body",
+      "url": "https://static.nhtsa.gov/odi/inv/2013/INCLA-PE13003-4125.PDF"
+    },
+    {
+      "name": "Ford Special Service Message 46076: 2016 Fusion Hybrid P0137 and U3003 (NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10109069-9999.pdf"
+    },
+    {
+      "name": "NHTSA Part 573 safety recall report 23V-440: 2019-2020 Fusion plug-in hybrid",
+      "url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V440-2964.PDF"
+    },
+    {
+      "name": "Ford 2018 Fusion/MKZ Hybrid Emergency Response Guide (hosted copy)",
+      "url": "https://morongocsd.specialdistrict.org/files/63537c8ba/Lincoln+MKZ+HEV+2013-2018+ERG.pdf"
+    },
+    {
+      "name": "Ford 2015 Fusion Hybrid owner's manual: 12-volt battery",
+      "url": "https://www.manualsdir.com/manuals/601989/ford-2015-fusion-hybrid.html?page=265"
+    },
+    {
+      "name": "Get Eco Driver arithmetic (13N03 time limit)"
     }
   ]
 }

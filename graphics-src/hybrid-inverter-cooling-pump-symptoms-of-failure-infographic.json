@@ -1,0 +1,139 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/hybrid-inverter-cooling-pump-symptoms-of-failure-infographic.webp",
+  "slug": "hybrid-inverter-cooling-pump-symptoms-of-failure",
+  "kicker": "Inverter cooling pump",
+  "title": "Signs your hybrid's inverter pump is failing",
+  "subtitle": "What the pump does, the symptoms and codes Toyota documents, the recall and the checks an owner can make.",
+  "hero": {
+    "value": "350,000",
+    "label": "2004-2009 Prius recalled for a hybrid water pump that could fail",
+    "note": "Toyota safety recall 12V-536 (C0U)"
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Symptoms Toyota documents",
+      "icon": "alert",
+      "items": [
+        {
+          "title": "Warning lights come on",
+          "text": "The check engine light or several lamps at once.",
+          "icon": "alert"
+        },
+        {
+          "title": "Inverter cooling codes",
+          "text": "P0A93-346, P0A93-347 or P0C73-776.",
+          "icon": "info"
+        },
+        {
+          "title": "Loud pump, weak flow",
+          "text": "Toyota: a sign of air in the inverter loop.",
+          "icon": "drop"
+        },
+        {
+          "title": "Hybrid system stops",
+          "text": "Recall 12V-536: a pump short could blow the fuse.",
+          "icon": "car"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Codes that point to inverter cooling",
+      "icon": "tool",
+      "columns": [
+        "Code",
+        "Toyota name",
+        "Manual"
+      ],
+      "rows": [
+        [
+          "P0A93-346",
+          "Inverter cooling: water pump system",
+          "2004 Prius"
+        ],
+        [
+          "P0A93-347",
+          "Inverter cooling: electric fan system",
+          "2004 Prius"
+        ],
+        [
+          "P0C73-776",
+          "Motor electronics coolant pump A",
+          "2010 Prius"
+        ]
+      ],
+      "note": "Toyota repair manuals. A code points to a system; a technician confirms the part."
+    },
+    {
+      "type": "compare",
+      "title": "Who checks what",
+      "icon": "eye",
+      "left": {
+        "title": "Owner",
+        "icon": "eye",
+        "tone": "green",
+        "value": "Look",
+        "caption": "Car off, hybrid system cold",
+        "points": [
+          "Level between F and L",
+          "Wet hoses or caps"
+        ]
+      },
+      "right": {
+        "title": "Technician",
+        "icon": "tool",
+        "tone": "red",
+        "value": "Test",
+        "caption": "Hybrid-trained only",
+        "points": [
+          "Pump and fan tests",
+          "Bleeding air from the loop"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Inverter coolant facts (2010 Prius)",
+      "icon": "drop",
+      "columns": [
+        "Item",
+        "Toyota says"
+      ],
+      "rows": [
+        [
+          "Coolant type",
+          "Toyota Super Long Life Coolant or equal"
+        ],
+        [
+          "Mix in the US",
+          "50% coolant, 50% deionized water"
+        ],
+        [
+          "Inverter loop capacity",
+          "2.1 L (2.2 US qt)"
+        ],
+        [
+          "Check the level",
+          "Cold, between the F and L lines"
+        ]
+      ],
+      "note": "Toyota 2010 Prius owner's manual and repair manual."
+    },
+    {
+      "type": "fact",
+      "title": "Never open a hot reservoir",
+      "text": "Toyota warns hot coolant can spray out if the cap comes off while the system is hot. The inverter and orange cables carry high voltage, so pump and inverter repairs belong to a qualified hybrid technician.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "Toyota safety recall 12V-536 dealer notice (NHTSA)",
+    "Toyota 2004 Prius repair manual, DTC P0A93",
+    "Toyota 2010 Prius repair manual, inverter coolant replacement",
+    "Toyota 2010 Prius owner's manual",
+    "Toyota TSB EG001-07"
+  ]
+}

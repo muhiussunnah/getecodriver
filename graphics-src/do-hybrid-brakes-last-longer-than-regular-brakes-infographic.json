@@ -1,0 +1,150 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/do-hybrid-brakes-last-longer-than-regular-brakes-infographic.webp",
+  "slug": "do-hybrid-brakes-last-longer-than-regular-brakes",
+  "kicker": "Hybrid brakes",
+  "title": "Do hybrid brakes last longer?",
+  "subtitle": "How regenerative braking spares the pads, why rust becomes the risk and what Toyota does before brake work.",
+  "hero": {
+    "value": "52%",
+    "label": "of a regular car's friction braking, the default UN rules assume for a full hybrid",
+    "note": "UN GTR No. 24, Table 1"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Share of braking done by friction brakes",
+      "icon": "layers",
+      "unit": "%",
+      "max": 100,
+      "items": [
+        {
+          "label": "Conventional car",
+          "value": 100,
+          "text": "100%",
+          "tone": "navy"
+        },
+        {
+          "label": "20-60 V hybrid (such as 48 V)",
+          "value": 72,
+          "text": "72%",
+          "tone": "amber"
+        },
+        {
+          "label": "Full hybrid, over 60 V",
+          "value": 52,
+          "text": "52%",
+          "tone": "blue"
+        },
+        {
+          "label": "Plug-in hybrid",
+          "value": 34,
+          "text": "34%",
+          "tone": "green"
+        }
+      ],
+      "note": "Default friction braking share coefficients in UN GTR No. 24, the global brake-emissions test rule."
+    },
+    {
+      "type": "compare",
+      "title": "Less wear, new risk",
+      "icon": "alert",
+      "left": {
+        "title": "Pads and rotors",
+        "icon": "check",
+        "tone": "green",
+        "value": "Less work",
+        "caption": "DOE: hybrid brakes generally last longer",
+        "points": [
+          "The motor helps slow the car",
+          "Energy goes to the battery"
+        ]
+      },
+      "right": {
+        "title": "Discs and slides",
+        "icon": "alert",
+        "tone": "amber",
+        "value": "More rust",
+        "caption": "Toyota: light scoring or corrosion",
+        "points": [
+          "Discs work less hard",
+          "Check pins and pistons"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "When Toyota says to replace Prius front brakes",
+      "icon": "tool",
+      "columns": [
+        "Part",
+        "2016-2018 Prius",
+        "2023-2024 Prius"
+      ],
+      "rows": [
+        [
+          "Pad lining, new",
+          "10.0 mm",
+          "11.0 mm"
+        ],
+        [
+          "Pad lining, minimum",
+          "1.0 mm",
+          "1.5 mm"
+        ],
+        [
+          "Front disc, new",
+          "25.0 mm",
+          "22.0 mm (2WD)"
+        ],
+        [
+          "Front disc, minimum",
+          "22.0 mm",
+          "19.0 mm (2WD)"
+        ]
+      ],
+      "note": "Toyota repair manuals. AWD and plug-in 2023-2024 models use a 28.0 mm disc, minimum 25.0 mm."
+    },
+    {
+      "type": "steps",
+      "title": "Toyota's \"disable brake control\" step",
+      "icon": "shield",
+      "items": [
+        {
+          "title": "Wait at least 2 minutes",
+          "text": "After switching the power off (2016-2018 Prius).",
+          "icon": "clock"
+        },
+        {
+          "title": "Unplug the reservoir switch",
+          "text": "With the parking brake applied.",
+          "icon": "tool"
+        },
+        {
+          "title": "Disconnect the 12-volt battery",
+          "text": "Disconnect its negative cable.",
+          "icon": "spark"
+        },
+        {
+          "title": "Press the brake pedal 40 times",
+          "text": "Returns accumulator fluid to the reservoir.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Why this step matters",
+      "text": "Toyota says the brake control system activates when the pedal is pressed or a door opens, even with the power off. Keep hands clear of the caliper, and leave the orange high-voltage cables alone.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "UN GTR No. 24 Table 1 (via Green NCAP)",
+    "DOE Alternative Fuels Data Center",
+    "Toyota statement to Carbuyer, May 2018",
+    "Toyota 2016-2018 and 2023-2024 Prius repair manuals",
+    "SAE 2022-01-1161 (General Motors)"
+  ]
+}

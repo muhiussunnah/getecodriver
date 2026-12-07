@@ -1,65 +1,125 @@
 {
   "slug": "hybrid-inverter-cooling-pump-symptoms-of-failure",
-  "title": "Hybrid Inverter Cooling Pump Symptoms of Failure: Symptoms, Diagnostic Codes & Repair Protocols",
+  "title": "Hybrid Inverter Cooling Pump Failure Symptoms: Codes, Checks, Recall",
   "categorySlug": "hybrid-powertrains",
   "categoryName": "Hybrid Powertrains",
-  "description": "Comprehensive guide to hybrid inverter cooling pump symptoms of failure. Learn diagnostic protocols, exact engineering specifications, and real-world efficien",
+  "type": "info",
+  "description": "A failing hybrid inverter cooling pump sets codes like P0A93-346, lights warnings and can stop the car. Toyota recalled about 350,000 Prius for the pump.",
   "datePublished": "2026-12-29T19:09:52+00:00",
   "dateModified": "2026-12-29T19:09:52+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
-  "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/veepeak-scanner.webp",
-  "directAnswer": "A failed hybrid inverter coolant pump exhibits an absence of visible turbulent fluid swirling inside the inverter coolant reservoir while the vehicle is in \"READY\" operational mode. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "readTime": "9 min read",
+  "products": [
+    {
+      "key": "autel-maxicom-mk808s",
+      "score": 9.3,
+      "bestFor": "Reading hybrid cooling codes from every module"
+    },
+    {
+      "key": "toyota-super-long-life-coolant",
+      "score": 9.1,
+      "bestFor": "Topping up a low inverter reservoir with the right coolant"
+    },
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 8.7
+    }
+  ],
+  "intro": "<p>A failing inverter cooling pump in a hybrid usually shows up as warning lights and an inverter cooling code such as P0A93. Left alone, it lets the inverter overheat, and one pump defect could shut a Prius's hybrid system down while driving. A {{link:autel-maxicom-mk808s|scan tool that reads hybrid modules}} shows which code is stored.</p><p>This guide covers what the pump does, the symptoms and codes in Toyota's manuals, the Prius recall for the pump, the coolant the loop uses and the checks an owner can safely make. The inverter and its orange cables carry high voltage, so the repair itself belongs to a qualified hybrid technician.</p>",
+  "directAnswer": "The main symptoms of a failing hybrid inverter cooling pump are warning lights with an inverter cooling code such as P0A93-346, a loud pump with poor coolant flow in the inverter reservoir and, at worst, a hybrid system that shuts down. Toyota recall 12V-536 replaced the pump on about 350,000 2004-2009 Prius because its coil wire could break or short. Read the codes and see a hybrid technician.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Electric Water Pump] -> [Cavitation & Reservoir Swirl] -> [Zero Fluid Movement].",
-    "Primary Indicator: A failed hybrid inverter coolant pump exhibits an absence of visible turbulent fluid swirling inside the inverter coolan...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Its own loop:</b> Toyota's 2004 Prius manual says the inverter has a dedicated electric water pump, cooling fan and radiator, independent of the engine's.",
+    "<b>Codes:</b> P0A93-346 (water pump system), P0A93-347 (fan system) and P0C73-776 (coolant pump control) in Toyota manuals.",
+    "<b>Recall:</b> 12V-536 covered about 350,000 2004-2009 Prius; Toyota dealers replace the pump at no charge.",
+    "<b>Coolant:</b> Toyota Super Long Life Coolant, mixed 50/50 with deionized water in the US; the 2010 Prius inverter loop holds 2.1 L.",
+    "<b>Owner check:</b> the reservoir level should sit between the F and L lines with the hybrid system cold; never open the cap hot."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Hybrid Inverter Cooling Pump Symptoms of Failure",
-      "content": "<p>A failed hybrid inverter coolant pump exhibits an absence of visible turbulent fluid swirling inside the inverter coolant reservoir while the vehicle is in \"READY\" operational mode.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>hybrid inverter cooling pump symptoms of failure</strong>, the core mechanical interaction centers on <code>[Electric Water Pump] -> [Cavitation & Reservoir Swirl] -> [Zero Fluid Movement]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "What does the inverter cooling pump do in a hybrid?",
+      "content": "<p>The inverter cooling pump circulates coolant through the inverter, which gets hot while it turns battery power into current for the motors. Toyota's 2004 Prius repair manual says this heat could damage the inverter without cooling, so it has a dedicated system: an electric water pump, a cooling fan and a radiator.</p><p>That loop is independent of the engine cooling system. It has its own reservoir, which Toyota's 2010 Prius owner's manual calls the power control unit coolant reservoir, with F and L level lines. The hybrid control computer monitors the pump, the fan and the loop continuously.</p><div class=\"scroll\"><table><thead><tr><th>Part</th><th>Job</th><th>Source</th></tr></thead><tbody><tr><td>Electric water pump</td><td>Moves coolant through the inverter and radiator</td><td>Toyota 2004 Prius repair manual</td></tr><tr><td>Radiator and cooling fan</td><td>Shed the heat from the inverter coolant</td><td>Toyota 2004 Prius repair manual</td></tr><tr><td>Reservoir tank</td><td>Holds coolant; level lines F and L</td><td>Toyota 2010 Prius owner's manual</td></tr><tr><td>Hybrid control computer</td><td>Watches the pump, fan and loop; lights the check engine light at once on a fault</td><td>Toyota 2004 Prius repair manual</td></tr></tbody></table></div><p>Other makers use the same idea. Ford's 2012 Fusion Hybrid manual has a separate warning lamp for high motor electronics coolant temperature, alongside the engine coolant warning.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Hybrid Inverter Cooling Pump Symptoms of Failure",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>hybrid inverter cooling pump symptoms of failure</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "What are the symptoms of a failing inverter cooling pump?",
+      "content": "<p>The usual signs are warning lights with an inverter cooling code, a pump that is loud while the coolant barely moves, and in the worst case a hybrid system that stops. Toyota's recall papers for the Prius pump describe the first and the last; its repair manuals describe the codes and the noise.</p><figure class=\"diagram\"><img src=\"/assets/images/hybrid-inverter-cooling-pump-symptoms-of-failure-codes.webp\" alt=\"Diagram: the inverter cooling loop in Toyota's 2004 Prius manual, an electric water pump that keeps the coolant moving, the inverter whose conversion heat the coolant carries away, and a radiator and fan separate from the engine loop. Codes that point to it: P0A93-346 inverter cooling water pump system, P0A93-347 inverter cooling electric fan system, P0C73-776 motor electronics coolant pump A. Recall 12V-536 gave about 350,000 2004-2009 Prius a free new pump because a coil-wire short could blow a fuse and stop the hybrid system while driving.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>How the inverter cooling loop works, and the Toyota codes that point to a failing pump.</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>Symptom</th><th>What it points to</th><th>Toyota source</th></tr></thead><tbody><tr><td>Check engine light, or several warning lights at once</td><td>The pump has stopped or the loop has a fault</td><td>Recall 12V-536; TSB EG001-07</td></tr><tr><td>Code P0A93 with information code 346</td><td>Inverter cooling: water pump system</td><td>2004 Prius repair manual</td></tr><tr><td>Loud pump noise and poor circulation in the reservoir</td><td>Air in the inverter cooling loop</td><td>2010 Prius repair manual</td></tr><tr><td>No coolant movement in the reservoir with the power on</td><td>The pump is not running</td><td>2004 Prius repair manual (technician check)</td></tr><tr><td>Reservoir level at or below the L line</td><td>Low coolant or a leak</td><td>2010 Prius owner's manual</td></tr><tr><td>The hybrid system stops while driving</td><td>A pump short blew the fuse for its power supply</td><td>Recall 12V-536</td></tr></tbody></table></div><p>A pump fault can damage more than the pump. Toyota's 2010 Prius repair manual warns that driving with air in the inverter cooling system may cause damage, and lists codes it can set, from P0A93-346 to inverter performance codes P0A78 and P0A7A.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>hybrid inverter cooling pump symptoms of failure</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "Which codes point to the inverter coolant pump?",
+      "content": "<p>The main one is P0A93, inverter cooling system performance. Toyota adds a three-digit information code: 346 points to the water pump system and 347 to the electric cooling fan system. Newer Toyota manuals also list P0C73-776, motor electronics coolant pump \"A\" control performance.</p><div class=\"scroll\"><table><thead><tr><th>Code</th><th>Toyota name</th><th>Manual</th></tr></thead><tbody><tr><td>P0A93-346</td><td>Inverter cooling system performance (water pump system)</td><td>2004 Prius repair manual</td></tr><tr><td>P0A93-347</td><td>Inverter cooling system performance (electric cooling fan system)</td><td>2004 Prius repair manual</td></tr><tr><td>P0C73-776</td><td>Motor electronics coolant pump \"A\" control performance</td><td>2010 Prius repair manual</td></tr><tr><td>P0A78 / P0A7A</td><td>Drive motor and generator inverter performance; can set if the loop runs with air</td><td>2010 Prius repair manual</td></tr></tbody></table></div><p>A code points to a system, not a part. Toyota's 2004 manual checks the cheap things first, in this order:</p><ol><li>Check that there is enough coolant for the inverter.</li><li>Check that the cooling hoses are not bent or clogged.</li><li>Check that the water pump connector is secure.</li><li>With the power switch ON (IG), check that coolant is sloshing in the reservoir tank, which shows the pump is running.</li><li>Check the cooling fan connectors and both fan motors.</li><li>Only then, replace the inverter assembly.</li></ol>{{product:autel-maxicom-mk808s}}<p>Toyota's bulletin EG001-07 shows why that order matters. For 2004-2006 Prius cars with P0A93-346, it told dealers to replace the coolant pump with an improved part and not to replace the inverter. A Bluetooth adapter and a phone app are a cheaper way to see the stored P-code, although Toyota lists its own diagnostic tester as the essential tool.</p>{{product:veepeak-obdcheck-ble-plus}}"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>hybrid inverter cooling pump symptoms of failure</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "Is there a recall or extended warranty for the inverter pump?",
+      "content": "<p>Yes, for the second-generation Prius. Toyota safety recall 12V-536, campaign C0U, covers about 350,000 2004 to certain 2009 model year Prius cars in the US. Toyota dealers replace the hybrid electric water pump at no charge.</p><p>Toyota's dealer notice explains the defect. The coil wire in the pump's electric motor may have been scratched at the supplier. The wire can corrode there and break, which stops the pump and lights warning lights. A short between coil wires can also blow the fuse for the pump's power supply, and then the hybrid system stops while the car is moving.</p><div class=\"scroll\"><table><thead><tr><th>Action</th><th>Vehicles</th><th>What it covers</th><th>Date</th></tr></thead><tbody><tr><td>Safety recall 12V-536 (Toyota C0U)</td><td>About 350,000 2004 to certain 2009 Prius</td><td>Free replacement of the hybrid electric water pump</td><td>Filed November 2012; remedy letters from January 2013</td></tr><tr><td>Technical service bulletin EG001-07</td><td>2004-2005 Prius and early 2006 Prius</td><td>Improved pump for P0A93-346; do not replace the inverter</td><td>January 26, 2007</td></tr><tr><td>Toyota powertrain warranty (as applied in EG001-07)</td><td>Same cars</td><td>Pump repair</td><td>60 months or 60,000 miles</td></tr></tbody></table></div><p>We found no separate warranty enhancement for the inverter water pump in NHTSA's records. Toyota's long inverter programs for 2010-2015 Prius cars are written around the inverter's power module, covered in our guide to <a href=\"/can-you-drive-a-hybrid-car-with-a-bad-inverter/\">driving a hybrid with a bad inverter</a>. Check your VIN on NHTSA's recall lookup and ask a Toyota dealer whether a pump failure is covered for your car.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "What coolant does the inverter loop use, and what can an owner check?",
+      "content": "<p>Toyota specifies Toyota Super Long Life Coolant, or an equivalent ethylene glycol coolant with long-life hybrid organic acid technology. In the US it is mixed 50% coolant and 50% deionized water. An owner can check the reservoir level and look for leaks; draining and bleeding the loop is technician work.</p><p>Toyota's 2010 Prius owner's manual says the coolant must be non-silicate, non-amine, non-nitrite and non-borate. Its repair manual gives the inverter loop a capacity of 2.1 liters (2.2 US quarts). The premixed Toyota coolant is sold ready to pour.</p>{{product:toyota-super-long-life-coolant}}<ol><li>Park, switch the car off and let the hybrid system cool completely.</li><li>Find the power control unit (inverter) reservoir, which is separate from the engine coolant reservoir.</li><li>Check that the level sits between the F and L lines.</li><li>If it is on or below L, add the specified coolant up to F.</li><li>If the level drops again quickly, look at the radiator, hoses, reservoir cap, drain cock and water pump for leaks, as Toyota's manual says.</li><li>If you cannot find a leak, Toyota says to have a dealer pressure test the cap.</li></ol><p>Never remove the reservoir cap while the system is hot. Toyota warns that the cooling system may be under pressure and spray hot coolant, causing burns. Keep hands away from orange cables while you look under the hood.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>hybrid inverter cooling pump symptoms of failure</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "Can you drive with a bad inverter cooling pump?",
+      "content": "<p>Only as far as a safe place to stop. Without coolant flow, the inverter overheats, and Toyota's recall papers describe a pump fault that stopped the hybrid system while driving. Toyota's 2010 Prius owner's manual lists a hybrid system malfunction under \"Stop the vehicle immediately\".</p><p>Ford gives the same advice for its system. The 2012 Fusion Hybrid manual says that when the high motor electronics coolant temperature lamp lights, you should stop as soon as safely possible, switch off and let the car cool.</p><ul><li><b>Pull over safely</b> and switch the car off.</li><li><b>Note the warning lights</b> and the messages on the display.</li><li><b>Check the reservoir only when cold</b>, and never open a hot cap.</li><li><b>Read the codes</b> before anything is cleared.</li><li><b>Arrange a tow</b> to a Toyota dealer or a qualified hybrid technician if a cooling code is stored.</li></ul><p>For how the same warning looks on other cars, read <a href=\"/camry-hybrid-check-hybrid-system-warning-light-reset/\">what Check Hybrid System means on a Camry Hybrid</a> and <a href=\"/ford-fusion-hybrid-wrench-light-comes-and-goes/\">why a Ford Fusion Hybrid wrench light comes and goes</a>.</p>"
+    },
+    {
+      "heading": "Who should replace a hybrid inverter cooling pump?",
+      "content": "<p>A Toyota dealer or a qualified hybrid technician. The pump sits in the inverter's coolant loop next to high-voltage parts, and the job ends with bleeding air out of the loop, which Toyota does with its Techstream tool or by cycling the car in and out of READY.</p><p>Toyota's 2010 Prius repair manual shows the care needed. It says not to reuse drained coolant, to measure what comes out and add more than that, and to keep topping up to the F line while air bleeds out. Air is bled out when the pump gets quieter and circulation in the reservoir improves.</p><p>It also warns not to work in the engine compartment while the car is in READY, because the engine starts and stops on its own. The inverter and orange cables carry high voltage that can kill. Do not open the inverter, unplug an orange cable or probe any high-voltage part yourself.</p><p>If the car will not start at all after a cooling fault, rule out the cheap cause too; see <a href=\"/signs-of-weak-12v-battery-in-hybrid-car/\">signs of a weak 12V battery in a hybrid car</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/hybrid-inverter-cooling-pump-symptoms-of-failure-infographic.webp",
+    "width": 1200,
+    "height": 3608,
+    "alt": "Infographic: signs a hybrid inverter cooling pump is failing. Toyota recall 12V-536 covered about 350,000 2004-2009 Prius for a hybrid water pump that could fail. Symptoms: warning lights, inverter cooling codes P0A93-346, P0A93-347 or P0C73-776, a loud pump with weak flow from air in the loop, and a hybrid system that stops if a pump short blows the fuse. Owners check the reservoir level cold between the F and L lines and look for wet hoses; technicians test the pump and bleed the loop. 2010 Prius inverter coolant: Toyota Super Long Life Coolant, 50/50 with deionized water, 2.1 L. Never open a hot reservoir.",
+    "caption": "Inverter cooling pump symptoms, codes, the Prius recall and safe owner checks, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding hybrid inverter cooling pump symptoms of failure?",
-      "answer": "The most critical factor is a failed hybrid inverter coolant pump exhibits an absence of visible turbulent fluid swirling inside the inverter coolant reservoir while the vehicle is in \"ready\" operational mode. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "What does P0A93 mean on a Toyota hybrid?",
+      "answer": "P0A93 is inverter cooling system performance. In Toyota's 2004 Prius repair manual, information code 346 points to the water pump system and 347 to the electric cooling fan system. Toyota's diagnosis starts with the coolant level and hoses before the pump."
     },
     {
-      "question": "Can ignoring issues with hybrid inverter cooling pump symptoms of failure cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Can low inverter coolant cause P0A93?",
+      "answer": "It is the first thing Toyota checks. Step 1 of the P0A93 inspection in the 2004 Prius repair manual is to confirm there is enough coolant for the inverter, and step 2 is to check the hoses. Top up only when the system is cold."
     },
     {
-      "question": "How often should hybrid inverter cooling pump symptoms of failure be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Was my Prius part of the inverter pump recall?",
+      "answer": "Recall 12V-536 covered about 350,000 2004 to certain 2009 model year Prius cars in the US. Enter your VIN on NHTSA's recall lookup or ask a Toyota dealer; the dealer replaces the hybrid electric water pump at no charge if the work is still open."
     },
     {
-      "question": "Does addressing hybrid inverter cooling pump symptoms of failure directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Is inverter coolant the same as engine coolant in a Prius?",
+      "answer": "Toyota's 2010 Prius owner's manual specifies Toyota Super Long Life Coolant, 50/50 with deionized water in the US, for its coolant reservoirs. The inverter loop is still a separate system with its own reservoir, pump and radiator."
+    },
+    {
+      "question": "How much coolant does a Prius inverter loop hold?",
+      "answer": "Toyota's 2010 Prius repair manual gives 2.1 liters (2.2 US quarts) for the inverter cooling system. The manual also says to add more than the amount drained, because air must be bled out of the loop afterward."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Toyota safety recall 12V-536 (C0U) dealer notice: hybrid electric water pump (NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/rcl/2012/RCRIT-12V536-8967.pdf"
+    },
+    {
+      "name": "Toyota 2004 Prius repair manual: DTC P0A93 inverter cooling system performance (copy hosted by PriusChat)",
+      "url": "https://attachments.priuschat.com/attachment-files/2025/05/267768_P0A93.pdf"
+    },
+    {
+      "name": "Toyota TSB EG001-07: MIL on, DTC P0A93 information code 346 (copy hosted by PriusChat)",
+      "url": "https://attachments.priuschat.com/attachment-files/2016/09/113802_TSB_EG001-07.pdf"
+    },
+    {
+      "name": "Toyota 2010 Prius repair manual: inverter coolant replacement (copy hosted by PriusChat)",
+      "url": "https://attachments.priuschat.com/attachment-files/2017/03/121572_inverter_coolant_chg.pdf"
+    },
+    {
+      "name": "Toyota 2010 Prius owner's manual: coolant level and type",
+      "url": "https://www.manualsdir.com/manuals/746453/toyota-2010-prius.html?page=453"
+    },
+    {
+      "name": "Toyota 2010 Prius owner's manual: stop the vehicle immediately",
+      "url": "https://www.manualsdir.com/manuals/746453/toyota-2010-prius.html?page=531"
+    },
+    {
+      "name": "Ford 2012 Fusion Hybrid owner's manual: motor electronics coolant temperature warning",
+      "url": "https://www.manualsdir.com/manuals/602115/ford-2012-fusion-hybrid.html?page=22"
     }
   ]
 }

@@ -1,0 +1,67 @@
+{
+  "file": "../assets/images/hybrid-inverter-cooling-pump-symptoms-of-failure-codes.webp",
+  "slug": "hybrid-inverter-cooling-pump-symptoms-of-failure",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Inverter cooling pump",
+  "title": "The inverter has its own coolant loop and pump",
+  "subtitle": "How Toyota's dedicated inverter cooling system works, and the codes that point to a failing pump.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "The loop (Toyota 2004 Prius)",
+          "type": "steps",
+          "items": [
+            {
+              "title": "Electric water pump",
+              "text": "Keeps the coolant moving"
+            },
+            {
+              "title": "Inverter",
+              "text": "Coolant carries away conversion heat"
+            },
+            {
+              "title": "Radiator and fan",
+              "text": "Shed the heat, apart from the engine loop"
+            }
+          ]
+        },
+        {
+          "title": "Codes that point to it",
+          "type": "table",
+          "columns": [
+            "Code",
+            "Toyota name"
+          ],
+          "rows": [
+            [
+              "P0A93-346",
+              "Inverter cooling: water pump system"
+            ],
+            [
+              "P0A93-347",
+              "Inverter cooling: electric fan system"
+            ],
+            [
+              "P0C73-776",
+              "Motor electronics coolant pump A"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Recall 12V-536:",
+      "text": "about 350,000 2004-2009 Prius got a free new pump. A coil-wire short could blow a fuse and stop the hybrid system while driving.",
+      "tone": "bad"
+    }
+  ],
+  "source": "Toyota 2004 and 2010 Prius repair manuals; Toyota safety recall 12V-536 (C0U) dealer notice, NHTSA"
+}

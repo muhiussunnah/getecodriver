@@ -1,0 +1,60 @@
+{
+  "file": "../assets/images/prius-red-triangle-of-death-causes-and-fixes-causes.webp",
+  "slug": "prius-red-triangle-of-death-causes-and-fixes",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Prius red triangle",
+  "title": "What sets off the Prius red triangle",
+  "subtitle": "The causes Toyota documents, the codes that point to each and the program or recall behind it.",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Cause",
+        "Prius years",
+        "Codes Toyota lists",
+        "Toyota document"
+      ],
+      "rows": [
+        [
+          "Hybrid battery",
+          "2011 (bulletin)",
+          "P0A80",
+          "T-SB-0099-12"
+        ],
+        [
+          "Inverter power module",
+          "2010-2015",
+          "P0A7A, P0A78, P0A94, P0A1A, P324E, P3004",
+          "23TE02, 23TE03"
+        ],
+        [
+          "Brake booster and pump",
+          "2010-2015",
+          "C1391, C1252, C1256, C1253",
+          "ZJB"
+        ],
+        [
+          "Brake actuator",
+          "2004-2009",
+          "Brake warning lamps",
+          "ZG1"
+        ],
+        [
+          "Inverter coolant pump",
+          "2004-2009",
+          "P0A93",
+          "Recall 12V-536"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "20 years:",
+      "text": "programs 23TE02 and 23TE03 cover 2010-2015 Prius inverter power module failures, with no mileage limit.",
+      "tone": "good"
+    }
+  ],
+  "source": "Toyota T-SB-0099-12, programs 23TE02, 23TE03, ZJB and ZG1, recall 12V-536 (NHTSA)"
+}

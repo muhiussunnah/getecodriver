@@ -1,65 +1,125 @@
 {
   "slug": "do-hybrid-brakes-last-longer-than-regular-brakes",
-  "title": "Do Hybrid Brakes Last Longer Than Regular Brakes: Technical Guide & Diagnostic Benchmarks",
+  "title": "Do Hybrid Brakes Last Longer? Yes, but Rust Becomes the Risk",
   "categorySlug": "hybrid-powertrains",
   "categoryName": "Hybrid Powertrains",
-  "description": "Comprehensive guide to do hybrid brakes last longer than regular brakes. Learn diagnostic protocols, exact engineering specifications, and real-world efficien",
+  "type": "info",
+  "description": "Yes. Regenerative braking takes much of the load: UN test rules assume a full hybrid's friction brakes do 52% of a regular car's work. Rust is the new risk.",
   "datePublished": "2026-12-26T23:13:19+00:00",
   "dateModified": "2026-12-26T23:13:19+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
   "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/veepeak-scanner.webp",
-  "directAnswer": "Hybrid brake pads last between 80,000 and 100,000 miles—nearly triple conventional vehicles—because motor-generator regenerative drag absorbs up to 90% of kinetic braking force. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "products": [
+    {
+      "key": "big-red-jack-stands",
+      "score": 9.3,
+      "bestFor": "Holding the car safely for a brake inspection"
+    },
+    {
+      "key": "click-torque-wrench",
+      "score": 9.1,
+      "bestFor": "Tightening caliper bolts and lug nuts to spec"
+    },
+    {
+      "key": "autel-maxicom-mk808s",
+      "score": 8.9
+    }
+  ],
+  "intro": "<p>Hybrid brakes usually last longer than the brakes on a regular car, because the electric motor does much of the slowing down. The pads and rotors still wear, and lightly used parts bring a new problem: rust. A {{link:big-red-jack-stands|pair of jack stands}} makes a wheels-off brake check safe.</p><p>This guide covers how much of the braking a hybrid's friction brakes still do, what the sources say about pad life, why rotors and calipers corrode and the brake-control step Toyota requires before pad work. The figures come from the UN brake-emissions test rule, the US Department of Energy and Toyota repair manuals.</p>",
+  "directAnswer": "Yes, hybrid brakes usually last longer. Regenerative braking slows the car with the electric motor, so the pads and rotors do less of the work. The UN brake-emissions rule GTR No. 24 assumes a full hybrid's friction brakes do 52% of the braking of a conventional car, and DOE's Alternative Fuels Data Center says hybrid brake systems generally last longer. The trade-off is that lightly used rotors and calipers can rust.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Regenerative Braking] -> [Friction Wear] -> [80,000 to 100,000 mi].",
-    "Primary Indicator: Hybrid brake pads last between 80,000 and 100,000 miles—nearly triple conventional vehicles—because motor-generator rege...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Less work:</b> UN GTR No. 24 sets a full hybrid's default friction braking share at 52% of a conventional car's, and a plug-in hybrid's at 34%.",
+    "<b>Official view:</b> DOE's Alternative Fuels Data Center says hybrid brake systems generally last longer because of regenerative braking.",
+    "<b>Rust risk:</b> Toyota says hybrid discs work less hard, so light scoring or corrosion can occur more often.",
+    "<b>Service step:</b> Toyota's 2016-2018 Prius manual has technicians disable brake control before pad work, starting with a wait of at least 2 minutes.",
+    "<b>Replace at:</b> 1.0 mm of pad lining on a 2016-2018 Prius, down from 10.0 mm new (Toyota repair manual)."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Do Hybrid Brakes Last Longer Than Regular Brakes",
-      "content": "<p>Hybrid brake pads last between 80,000 and 100,000 miles—nearly triple conventional vehicles—because motor-generator regenerative drag absorbs up to 90% of kinetic braking force.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>do hybrid brakes last longer than regular brakes</strong>, the core mechanical interaction centers on <code>[Regenerative Braking] -> [Friction Wear] -> [80,000 to 100,000 mi]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "Do hybrid brakes last longer than regular brakes?",
+      "content": "<p>Yes, in most cases. Regenerative braking turns the car's motion into electricity, so the friction brakes absorb less energy and wear more slowly. DOE's Alternative Fuels Data Center says hybrid brake systems generally last longer than those on conventional vehicles because of regenerative braking.</p><p>No carmaker publishes a guaranteed pad life in miles for its hybrids. Pad life depends on how and where the car is driven. The sources below agree on the direction, and on the catch.</p><div class=\"scroll\"><table><thead><tr><th>Source</th><th>What it says</th></tr></thead><tbody><tr><td>DOE Alternative Fuels Data Center</td><td>Hybrid brake systems generally last longer than conventional ones because of regenerative braking</td></tr><tr><td>UN GTR No. 24 (brake-emissions test rule)</td><td>Default friction braking share: 52% for a full hybrid, 34% for a plug-in hybrid, 100% for a conventional car</td></tr><tr><td>General Motors engineers, SAE paper 2022-01-1161</td><td>Regenerative braking greatly affects pad life in the field, in most cases extending it significantly</td></tr><tr><td>Toyota (statement to Carbuyer, 2018)</td><td>Hybrid discs work less hard, so light scoring or corrosion can occur more often</td></tr></tbody></table></div><p>Longer pad life also saves fuel. fueleconomy.gov says regenerative braking recaptures energy normally lost during coasting or braking, and that energy goes back into the battery instead of into brake heat.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Do Hybrid Brakes Last Longer Than Regular Brakes",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>do hybrid brakes last longer than regular brakes</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "How does regenerative braking reduce brake wear?",
+      "content": "<p>When you lift off the accelerator or press the brake pedal lightly, the wheels turn the electric motor as a generator. fueleconomy.gov describes it this way: the motor generates electricity and helps slow the vehicle, so the friction brakes have less to do.</p><figure class=\"diagram\"><img src=\"/assets/images/do-hybrid-brakes-last-longer-than-regular-brakes-friction-share.webp\" alt=\"Diagram: default share of braking done by the friction brakes in UN GTR No. 24. Conventional car 100%, 12-20 V hybrid 90%, 20-60 V hybrid 72%, full hybrid over 60 V 52%, plug-in hybrid 34%. Regenerative braking means slower pad wear, less rotor work and energy sent to the battery; the things to watch are rust on discs, sticking slide pins and pads that still need checks. Toyota's manual has technicians disable brake control before brake work because the system can activate when a door opens.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>How much of the braking the friction brakes do, by vehicle type, in the UN brake-emissions test rule.</figcaption></figure><p>The UN test rule for brake emissions puts numbers on it. GTR No. 24 gives each vehicle type a default friction braking share coefficient, the part of the braking energy that still goes through the pads and rotors.</p><div class=\"scroll\"><table><thead><tr><th>Vehicle type in GTR No. 24</th><th>Traction battery</th><th>Default friction braking share</th></tr></thead><tbody><tr><td>Conventional car</td><td>None</td><td>1.0 (100%)</td></tr><tr><td>NOVC-HEV Category 0</td><td>Over 12 V up to 20 V, no plug</td><td>0.9 (90%)</td></tr><tr><td>NOVC-HEV Category 1</td><td>Over 20 V up to 60 V, no plug (such as 48 V mild hybrids)</td><td>0.72 (72%)</td></tr><tr><td>NOVC-HEV Category 2 (full hybrid)</td><td>Over 60 V, no plug</td><td>0.52 (52%)</td></tr><tr><td>OVC-HEV (plug-in hybrid)</td><td>Can be charged from outside</td><td>0.34 (34%)</td></tr></tbody></table></div><p>If pad wear tracked braking energy alone, a full hybrid's pads would last about 1.9 times as long, and a plug-in hybrid's about 2.9 times (our arithmetic: 1 / 0.52 and 1 / 0.34). Real wear is not that simple. The GM engineers' SAE paper says brake pad life models also depend on temperature, the battery's charge acceptance power, its state of charge and the electric drive unit, so a nearly full battery leaves more work for the pads.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>do hybrid brakes last longer than regular brakes</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "How long do hybrid brake pads last?",
+      "content": "<p>Longer than on a comparable conventional car, but there is no fixed mileage. Measure the pads instead of guessing: Toyota's repair manuals give the new and minimum thickness for each part, and the pads are due when they reach the minimum.</p><div class=\"scroll\"><table><thead><tr><th>Front brake part</th><th>2016-2018 Prius</th><th>2023-2024 Prius and Prius Prime</th></tr></thead><tbody><tr><td>Pad lining, new</td><td>10.0 mm</td><td>11.0 mm</td></tr><tr><td>Pad lining, minimum</td><td>1.0 mm</td><td>1.5 mm</td></tr><tr><td>Disc thickness, new</td><td>25.0 mm</td><td>22.0 mm (2WD hybrid); 28.0 mm (AWD and plug-in)</td></tr><tr><td>Disc thickness, minimum</td><td>22.0 mm</td><td>19.0 mm (2WD hybrid); 25.0 mm (AWD and plug-in)</td></tr><tr><td>Disc runout, maximum</td><td>0.05 mm</td><td>See the manual</td></tr></tbody></table></div><p>Toyota's inspection starts before the pads. Step 1 in both manuals is to check the caliper bore and piston for rust and scoring. On a hybrid, that check matters as much as pad thickness, because the parts may corrode long before the pads wear out.</p><p>Driving style still sets the wear rate. The GM engineers' paper ties regenerative capacity to how much charging power the battery can accept, so a hard stop that asks for more braking than the motor can take sends the rest to the pads.</p>{{product:big-red-jack-stands}}"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>do hybrid brakes last longer than regular brakes</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "Why do hybrid brake rotors and calipers rust?",
+      "content": "<p>Because they are used less. When the motor does much of the slowing, the discs and calipers work less often. Toyota told Carbuyer in 2018 that hybrid discs work less hard, so light scoring or corrosion can occur more often.</p><p>That statement came after a UK Yaris Hybrid owner had grooved rear discs and pads replaced at about 3,000 miles, then found the discs grooved again about 2,000 miles later. Toyota said this was not a manufacturing fault and did not affect braking performance. It shows the pattern: on a hybrid, the discs can need attention before the pads do.</p><p>Corrosion is now a design topic for engineers too. The GM authors of SAE paper 2022-01-1161 list corrosion protection decisions among the reasons better pad life estimates matter for regenerative braking vehicles.</p><ul><li><b>Scored or grooved discs:</b> rust and grit on a lightly used disc can cut grooves into it.</li><li><b>Sticking slide pins:</b> pins that rarely move can seize, so the pad drags or wears unevenly.</li><li><b>Rusty caliper pistons:</b> Toyota's inspection checks the piston and bore for rust and scoring.</li></ul><p>A dragging brake wastes fuel as well as pads; see <a href=\"/how-sticking-brake-caliper-ruins-gas-mileage/\">how a sticking brake caliper ruins gas mileage</a>. Cars that sit for weeks are the most exposed, so read <a href=\"/how-long-can-a-hybrid-sit-without-driving/\">how long a hybrid can sit without driving</a> before you store one.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "Do you have to disable the brakes before changing hybrid brake pads?",
+      "content": "<p>On many Toyota hybrids, yes. Toyota's 2016-2018 Prius repair manual warns that while the 12-volt battery is connected, even with the power switch off, the brake control system activates when the brake pedal is pressed or any door courtesy switch turns on.</p><p>That means the brake system can build pressure while a technician has a caliper apart. Toyota's front pad replacement procedure therefore begins with a step called \"disable brake control\". For the 2016-2018 Prius, the manual lists it like this:</p><ol><li>Wait at least 2 minutes after turning the power switch off.</li><li>With the parking brake applied, disconnect the brake fluid reservoir level switch connector.</li><li>Disconnect the cable from the negative terminal of the 12-volt battery.</li><li>Press the brake pedal 40 times or more to return the fluid in the accumulator to the reservoir, until the pedal cannot be pressed further.</li><li>Release the parking brake.</li></ol><p>Toyota's 2023-2024 Prius manual carries the same warning about the pedal and the doors. Procedures differ by model and year, so follow the repair manual for your exact car, or have a hybrid-trained shop do the job. Never touch the orange high-voltage cables while you work around the wheels.</p><p>Disconnecting the 12-volt battery has side effects. Toyota's manual lists initialization steps after reconnecting it, such as memorizing the steering angle neutral point for the lane departure and pre-collision systems. For more on that battery, see <a href=\"/signs-of-weak-12v-battery-in-hybrid-car/\">signs of a weak 12V battery in a hybrid car</a>.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>do hybrid brakes last longer than regular brakes</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "What brake service does a hybrid still need?",
+      "content": "<p>Regular inspections, clean and greased slide pins, correct torque and a road test after any pad change. Toyota's manuals include each of these steps, on top of the brake-control precautions above.</p><ol><li><b>Inspect at each service.</b> Measure pad lining and disc thickness, and check the caliper piston and bore for rust.</li><li><b>Grease the slides.</b> Toyota's 2023-2024 Prius manual applies lithium soap base glycol grease to the slide pins and their boots.</li><li><b>Torque the caliper.</b> The same manual tightens the front caliper mounting to 107 N·m (79 ft·lbf).</li><li><b>Pump the pedal.</b> Toyota says the pedal may feel soft after new pads; press it several times until it is firm.</li><li><b>Clear the expected code.</b> On the 2016-2018 Prius, code C1214 may be stored the first time the pedal is pressed after a pad change. Toyota says there is no malfunction; clear the code.</li><li><b>Road test.</b> Toyota warns braking performance may be reduced right after new pads are fitted, so test in a safe place.</li></ol>{{product:click-torque-wrench}}<p>A scan tool that reads the brake module lets you see and clear that expected code. Write down any other codes first, because they are not part of a normal pad change.</p>{{product:autel-maxicom-mk808s}}"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/do-hybrid-brakes-last-longer-than-regular-brakes-infographic.webp",
+    "width": 1200,
+    "height": 3506,
+    "alt": "Infographic: do hybrid brakes last longer? UN GTR No. 24 assumes a full hybrid's friction brakes do 52% of a conventional car's braking; a 20-60 V hybrid 72% and a plug-in hybrid 34%. DOE says hybrid brakes generally last longer, while Toyota says hybrid discs see light scoring or corrosion more often. Toyota Prius front pads: 10.0 mm new and 1.0 mm minimum on 2016-2018 models, 11.0 mm and 1.5 mm on 2023-2024 models. Toyota's disable brake control step: wait 2 minutes, unplug the reservoir switch, disconnect the 12-volt battery, press the pedal 40 times.",
+    "caption": "How much braking a hybrid saves, why rust becomes the risk and what Toyota does before brake work, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding do hybrid brakes last longer than regular brakes?",
-      "answer": "The most critical factor is hybrid brake pads last between 80,000 and 100,000 miles—nearly triple conventional vehicles—because motor-generator regenerative drag absorbs up to 90% of kinetic braking force. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Why do hybrid brake pads wear less?",
+      "answer": "The electric motor works as a generator when you slow down, so it does part of the braking. UN GTR No. 24 assumes a full hybrid's friction brakes handle 52% of the braking a conventional car's brakes handle, and DOE says hybrid brake systems generally last longer."
     },
     {
-      "question": "Can ignoring issues with do hybrid brakes last longer than regular brakes cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Do plug-in hybrids save their brakes more than regular hybrids?",
+      "answer": "The UN test rule assumes so. GTR No. 24 sets the default friction braking share at 34% for plug-in hybrids, against 52% for full hybrids with a traction battery over 60 volts and 72% for 20 to 60 volt hybrids such as 48-volt mild hybrids."
     },
     {
-      "question": "How often should do hybrid brakes last longer than regular brakes be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Why are the rotors on my hybrid rusty?",
+      "answer": "They get less use. Toyota says hybrid discs work less hard because of regenerative braking, so light scoring or corrosion can occur more often. Driving the car regularly and having the discs, pistons and slide pins checked at each service keeps it in check."
     },
     {
-      "question": "Does addressing do hybrid brakes last longer than regular brakes directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Can I change Prius brake pads myself?",
+      "answer": "Only if you follow the repair manual for your exact model. Toyota's 2016-2018 Prius procedure starts by disabling brake control, because the system activates when the pedal is pressed or a door opens. Use jack stands, and leave orange high-voltage cables alone."
+    },
+    {
+      "question": "Does a hybrid brake job cost less over the life of the car?",
+      "answer": "Usually the pads and rotors are replaced less often, because the friction brakes do less work. DOE says hybrid brake systems generally last longer. Rust can shorten disc life on lightly used cars, so inspections still matter."
+    }
+  ],
+  "sources": [
+    {
+      "name": "DOE Alternative Fuels Data Center: maintenance of hybrid and electric vehicles",
+      "url": "https://afdc.energy.gov/vehicles/electric-maintenance"
+    },
+    {
+      "name": "Green NCAP brake abrasion procedure v1.0.1 (Table 1 from UN GTR No. 24)",
+      "url": "https://www.greenncap.com/wp-content/uploads/GNT_Brake_Abrasion_Procedure_v1.0.1.pdf"
+    },
+    {
+      "name": "SAE 2022-01-1161: Estimating brake pad life in regenerative braking intensive vehicle applications (General Motors)",
+      "url": "https://saemobilus.sae.org/content/2022-01-1161"
+    },
+    {
+      "name": "Carbuyer: Toyota statement on Yaris Hybrid disc scoring (May 2018)",
+      "url": "https://www.carbuyer.co.uk/news/163609/watchdog-yaris-needs-two-sets-of-brakes-in-5000-miles"
+    },
+    {
+      "name": "Toyota 2016-2019 Prius repair manual: front brake (copy hosted by PriusChat)",
+      "url": "https://attachments.priuschat.com/attachment-files/2019/05/166199_Brakes.pdf"
+    },
+    {
+      "name": "Toyota 2023-2024 Prius repair manual: front brake installation (copy hosted by PriusChat)",
+      "url": "https://attachments.priuschat.com/attachment-files/2025/02/263953_1._FRONT_BRAKE_INSTALLATION.pdf"
+    },
+    {
+      "name": "Toyota 2023-2024 Prius repair manual: front brake inspection (copy hosted by PriusChat)",
+      "url": "https://attachments.priuschat.com/attachment-files/2026/05/291109_5th_Gen_-_Brakes_-_Front_Brake_Inspection.pdf"
+    },
+    {
+      "name": "fueleconomy.gov: hybrid technology (regenerative braking)",
+      "url": "https://www.fueleconomy.gov/feg/hybridtech.shtml"
     }
   ]
 }

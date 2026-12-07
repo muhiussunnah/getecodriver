@@ -1,0 +1,48 @@
+{
+  "file": "../assets/images/ford-fusion-hybrid-wrench-light-comes-and-goes-causes.webp",
+  "slug": "ford-fusion-hybrid-wrench-light-comes-and-goes",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Fusion Hybrid wrench light",
+  "title": "A wrench light that comes and goes is still a stored fault",
+  "subtitle": "Causes Ford and NHTSA documents name for the Fusion family, and how the wrench differs from Stop Safely.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Documented causes",
+          "type": "table",
+          "columns": ["Cause", "Codes or warning"],
+          "rows": [
+            ["Electronic throttle body", "P2111, P2112"],
+            ["Low 12-volt battery voltage", "P0137 and U3003"],
+            ["Energi battery control module", "Stop Safely Now"],
+            ["Other powertrain faults", "Wrench, limp home"]
+          ]
+        },
+        {
+          "type": "compare",
+          "left": {
+            "title": "Wrench light",
+            "tone": "warn",
+            "points": ["Powertrain fault stored", "Limp home up to 35 mph", "See a dealer soon"]
+          },
+          "right": {
+            "title": "Stop Safely lamp",
+            "tone": "bad",
+            "points": ["Fault will shut it down", "May stop without warning", "Pull over and tow"]
+          }
+        }
+      ],
+      "widths": [1, 1]
+    },
+    {
+      "type": "callout",
+      "label": "Read the codes first:",
+      "text": "write down every code and its module before anyone clears them. The light going out does not mean the fault is fixed.",
+      "tone": "warn"
+    }
+  ],
+  "source": "Ford 2012 and 2015 Fusion Hybrid owner's manuals; NHTSA PE13-003; Ford SSM 46076; NHTSA recall 23V-440"
+}

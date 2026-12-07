@@ -1,0 +1,86 @@
+{
+  "file": "../assets/images/do-hybrid-brakes-last-longer-than-regular-brakes-friction-share.webp",
+  "slug": "do-hybrid-brakes-last-longer-than-regular-brakes",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Hybrid brakes",
+  "title": "A full hybrid's friction brakes do about half the work",
+  "subtitle": "Default friction braking share by vehicle type in UN GTR No. 24, the global brake-emissions test rule.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Friction braking share (conventional car = 100%)",
+          "type": "bars",
+          "unit": "%",
+          "max": 100,
+          "items": [
+            {
+              "label": "Conventional car",
+              "value": 100,
+              "text": "100%",
+              "tone": "gray"
+            },
+            {
+              "label": "12-20 V hybrid",
+              "value": 90,
+              "text": "90%",
+              "tone": "warn"
+            },
+            {
+              "label": "20-60 V hybrid",
+              "value": 72,
+              "text": "72%",
+              "tone": "warn"
+            },
+            {
+              "label": "Full hybrid, over 60 V",
+              "value": 52,
+              "text": "52%",
+              "tone": "teal"
+            },
+            {
+              "label": "Plug-in hybrid",
+              "value": 34,
+              "text": "34%",
+              "tone": "ok"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "left": {
+            "title": "What regen saves",
+            "tone": "ok",
+            "points": [
+              "Slower pad wear",
+              "Less rotor work",
+              "Energy to battery"
+            ]
+          },
+          "right": {
+            "title": "What to watch",
+            "tone": "warn",
+            "points": [
+              "Rust on discs",
+              "Sticking slide pins",
+              "Pads still checked"
+            ]
+          }
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Before brake work on a Toyota hybrid:",
+      "text": "the brake system can activate when a door opens, so Toyota's manual has technicians disable brake control first.",
+      "tone": "bad"
+    }
+  ],
+  "source": "UN GTR No. 24 Table 1 (via Green NCAP brake abrasion procedure); Toyota statement to Carbuyer; Toyota 2016-2018 Prius repair manual"
+}

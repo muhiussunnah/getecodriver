@@ -1,0 +1,85 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ford-fusion-hybrid-wrench-light-comes-and-goes-infographic.webp",
+  "slug": "ford-fusion-hybrid-wrench-light-comes-and-goes",
+  "kicker": "Ford Fusion Hybrid",
+  "title": "Wrench light comes and goes: what it means",
+  "subtitle": "What Ford's manuals and NHTSA files say about the powertrain fault lamp, its causes and limp-home mode.",
+  "hero": {
+    "value": "35 mph",
+    "label": "top speed in Ford's limp-home mode on a flat surface",
+    "note": "Ford 2015 Fusion Hybrid owner's manual"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Which lamp is on?",
+      "icon": "eye",
+      "columns": ["Lamp", "What Ford says", "What to do"],
+      "rows": [
+        ["Wrench", "Powertrain fault detected", "Dealer as soon as possible"],
+        ["Service engine soon", "Emissions fault; blinks for a misfire", "Have it serviced"],
+        ["Stop Safely", "Fault that will shut the car down", "Stop in a safe place"],
+        ["Charging system", "12-volt battery not charging", "Dealer as soon as possible"]
+      ],
+      "note": "Ford 2012 and 2015 Fusion Hybrid owner's manuals."
+    },
+    {
+      "type": "stats",
+      "title": "The throttle body investigation",
+      "icon": "info",
+      "items": [
+        {"value": "1.59M", "label": "2009-2013 Fusion, Milan, Escape and Mariner vehicles", "icon": "car", "tone": "blue"},
+        {"value": "59,807", "label": "Ford warranty claims for throttle body replacement", "icon": "tool", "tone": "amber"},
+        {"value": "About 50%", "label": "of those claims set code P2111 or P2112", "icon": "percent", "tone": "red"}
+      ],
+      "note": "NHTSA investigation PE13-003, closed February 2014."
+    },
+    {
+      "type": "compare",
+      "title": "Wrench light or Stop Safely?",
+      "icon": "alert",
+      "left": {
+        "title": "Wrench light",
+        "icon": "tool",
+        "tone": "amber",
+        "value": "Fault",
+        "caption": "Powertrain fault stored",
+        "points": ["May limit power", "See a dealer soon"]
+      },
+      "right": {
+        "title": "Stop Safely",
+        "icon": "alert",
+        "tone": "red",
+        "value": "Stop",
+        "caption": "Car will shut down",
+        "points": ["May stop without warning", "Pull over and tow"]
+      }
+    },
+    {
+      "type": "steps",
+      "title": "When the wrench light comes on",
+      "icon": "check",
+      "items": [
+        {"title": "Note the lamps and when", "text": "Cold start, hills, after rain or after the car sat.", "icon": "eye"},
+        {"title": "Read codes from every module", "text": "Write each code down before anything is cleared.", "icon": "tool"},
+        {"title": "Test the 12-volt battery", "text": "Ford SSM 46076 tied P0137 and U3003 to low voltage.", "icon": "spark"},
+        {"title": "Check your VIN", "text": "Ask a Ford dealer about recalls and programs.", "icon": "shield"}
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Never touch the orange cables",
+      "text": "Ford's emergency guide puts the Fusion Hybrid battery at about 300 volts DC and says it stays live even with the service disconnect removed. High-voltage work is for a qualified hybrid technician only.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "Ford 2012 and 2015 Fusion Hybrid owner's manuals",
+    "NHTSA investigation PE13-003 closing resume",
+    "Ford Special Service Message 46076 (via NHTSA)",
+    "NHTSA recall 23V-440",
+    "Ford 2018 Fusion/MKZ Hybrid Emergency Response Guide"
+  ]
+}

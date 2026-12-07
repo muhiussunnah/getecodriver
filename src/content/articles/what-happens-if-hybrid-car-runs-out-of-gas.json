@@ -1,65 +1,128 @@
 {
   "slug": "what-happens-if-hybrid-car-runs-out-of-gas",
-  "title": "What Happens If Hybrid Car Runs Out of Gas: Technical Guide & Diagnostic Benchmarks",
+  "title": "What Happens If a Hybrid Runs Out of Gas? A Short Glide, Then a Stop",
   "categorySlug": "hybrid-powertrains",
   "categoryName": "Hybrid Powertrains",
-  "description": "Comprehensive guide to what happens if hybrid car runs out of gas. Learn diagnostic protocols, exact engineering specifications, and real-world efficiency opt",
+  "type": "info",
+  "description": "A hybrid that runs out of gas can glide a short way on battery, then stops. Toyota says add about 1.9 gallons to a 2011 Prius before it will restart.",
   "datePublished": "2026-12-30T22:22:00+00:00",
   "dateModified": "2026-12-30T22:22:00+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
   "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/veepeak-scanner.webp",
-  "directAnswer": "If a hybrid runs completely out of gasoline, the high-voltage traction battery propels the vehicle for approximately 1 to 2 miles before the hybrid ECU cuts power to prevent fatal deep discharge. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "products": [
+    {
+      "key": "scepter-smartcontrol-2-gallon-gas-can",
+      "score": 9.3,
+      "bestFor": "Carrying enough fuel for a hybrid restart"
+    },
+    {
+      "key": "performance-tool-w1498-warning-triangles",
+      "score": 9.1,
+      "bestFor": "Marking a stalled car without a flame"
+    },
+    {
+      "key": "noco-boost-plus-gb40",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>A hybrid that runs out of gas stops much like any other car. Toyota says the battery can move it only far enough to reach the shoulder, and only if the battery still has charge. A {{link:scepter-smartcontrol-2-gallon-gas-can|small 2-gallon gas can}} holds more than the 1.9 gallons Toyota says a 2011 Prius needs to restart.</p><p>This guide covers what Toyota, Ford and Honda say happens, how much fuel each model needs before the hybrid system will start again, the damage risk, what to do at the roadside and how to refuel from a can safely.</p>",
+  "directAnswer": "When a hybrid runs out of gas, the engine stops and the car generally cannot keep driving. Toyota says a hybrid with enough battery charge may move on the motor only far enough to reach the shoulder. To restart, Toyota tells 2011 Prius owners to add about 1.9 gallons (7.1 L), and Ford says about 1 gallon usually restarts a 2015 Fusion Hybrid.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Traction Pack Protection] -> [EV Depletion Limit] -> [Emergency 1-mile range].",
-    "Primary Indicator: If a hybrid runs completely out of gasoline, the high-voltage traction battery propels the vehicle for approximately 1 t...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Short glide only:</b> Toyota says a charged hybrid battery moves the car only far enough to pull onto the shoulder.",
+    "<b>Restart needs real fuel:</b> Toyota lists about 1.9 gal (7.1 L) for a 2011 Prius and about 2.5 gal (9.8 L) for a 2010 Camry Hybrid, on level ground.",
+    "<b>Ford needs less:</b> about 1 gal (3.8 L) normally restarts a 2015 Fusion Hybrid, with more needed on a steep grade.",
+    "<b>Engine risk:</b> Honda warns that running out of fuel can make the engine misfire and damage the catalytic converter.",
+    "<b>Plug-ins stop too:</b> Toyota says a plug-in hybrid cannot keep driving on grid charge once the fuel runs out."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of What Happens If Hybrid Car Runs Out of Gas",
-      "content": "<p>If a hybrid runs completely out of gasoline, the high-voltage traction battery propels the vehicle for approximately 1 to 2 miles before the hybrid ECU cuts power to prevent fatal deep discharge.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>what happens if hybrid car runs out of gas</strong>, the core mechanical interaction centers on <code>[Traction Pack Protection] -> [EV Depletion Limit] -> [Emergency 1-mile range]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "What happens when a hybrid runs out of gas while driving?",
+      "content": "<p>The engine stops, and the car generally cannot keep driving. Toyota's Japanese help site says a Toyota hybrid with enough battery charge can still move on the electric motor alone, but only far enough to pull onto the shoulder. Without that charge, it stops where it is.</p><p>Toyota adds three limits. If the tank is already empty when you start the car, a hybrid cannot move at all. A plug-in hybrid cannot keep running in EV mode either, even with grid charge left in its battery. A few older Japan-market models, such as the Estima Hybrid, cannot move at all once the fuel runs out.</p><p>Ford's 2015 Fusion Hybrid manual tells owners to avoid running out of fuel because it may have an adverse effect on vehicle components. Neither Ford nor Honda gives a battery-only distance. Treat any glide as a way to reach safety, not a way to reach a gas station.</p><div class=\"scroll\"><table><thead><tr><th>Maker (source)</th><th>When the fuel runs out</th><th>To restart</th></tr></thead><tbody><tr><td>Toyota (Japan FAQ, 2011 Prius manual)</td><td>Motor-only travel, just far enough to reach the shoulder, if the battery has charge</td><td>Add enough to turn off the low fuel light: about 1.9 gal (7.1 L)</td></tr><tr><td>Ford (2015 Fusion Hybrid manual)</td><td>May have an adverse effect on vehicle components</td><td>About 1 gal (3.8 L) normally; more on a steep grade</td></tr><tr><td>Honda (2023 Accord Hybrid manual)</td><td>The engine can misfire, damaging the catalytic converter</td><td>No minimum given; refuel when the gauge approaches E</td></tr></tbody></table></div>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for What Happens If Hybrid Car Runs Out of Gas",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>what happens if hybrid car runs out of gas</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "How much gas does a hybrid need before it will restart?",
+      "content": "<p>More than a splash. Toyota says to add at least enough gasoline to turn off the low fuel warning light, which is about 1.9 gallons (7.1 L) for a 2011 Prius on level ground. Ford says about 1 gallon (3.8 L) normally restarts a 2015 Fusion Hybrid.</p><figure class=\"diagram\"><img src=\"/assets/images/what-happens-if-hybrid-car-runs-out-of-gas-restart.webp\" alt=\"Diagram: what happens when a hybrid runs out of gas. The engine stops, Toyota says the car may glide on the battery only far enough to reach the shoulder, then it will not restart until you add fuel. Fuel to add before a restart: about 1.9 gal (7.1 L) for a 2011 Toyota Prius, about 2.5 gal (9.8 L) for a 2010 Camry Hybrid and about 1 gal (3.8 L) for a 2015 Ford Fusion Hybrid. Honda warns running out of fuel can make the engine misfire and damage the catalytic converter.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>What happens as a hybrid runs dry, and how much fuel three owner's manuals say to add before a restart.</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>Model (owner's manual)</th><th>Minimum fuel to add</th><th>Condition</th></tr></thead><tbody><tr><td>2011 Toyota Prius</td><td>About 1.9 gal (7.1 L)</td><td>Level surface; may vary on a slope</td></tr><tr><td>2013 Toyota Prius Plug-in (PHV)</td><td>About 1.9 gal</td><td>May vary on a slope</td></tr><tr><td>2010 Toyota Camry Hybrid</td><td>About 2.5 gal (9.8 L)</td><td>Level surface</td></tr><tr><td>2015 Ford Fusion Hybrid</td><td>About 1 gal (3.8 L)</td><td>More than 1 gal may be needed on a steep grade</td></tr></tbody></table></div><p>Toyota warns that if there is only a small amount of fuel, the hybrid system may not be able to start. The 2011 Prius low fuel light comes on with about 1.6 gallons (6.0 L) or less in the tank. The restart figure is therefore just above the point where the light turns on.</p><p>Ford says the crank time will be longer than usual after you refuel a Fusion Hybrid that ran dry. Ford also says the service engine soon indicator may come on. The figures are model-specific, so check the running-out-of-fuel page in your own owner's manual.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>what happens if hybrid car runs out of gas</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "Can running out of gas damage a hybrid?",
+      "content": "<p>It can. Honda's 2023 Accord Hybrid manual warns that running out of fuel can cause the engine to misfire, damaging the catalytic converter. Ford's 2015 Fusion Hybrid manual says running out may have an adverse effect on vehicle components.</p><p>The 12-volt battery is the second risk while you wait for help. Ford's manual says that hazard flashers used while the vehicle is not running will drain the battery. If it runs down, the car may need a jump start after you refuel. Our guide on <a href=\"/how-to-jumpstart-a-hybrid-car-dead-12v-battery/\">how to jump-start a hybrid with a dead 12V battery</a> covers the steps.</p>{{product:noco-boost-plus-gb40}}<p>Keep the flashers on whenever the car is a hazard to traffic, as Ford and AAA advise. Safety comes before the battery.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>what happens if hybrid car runs out of gas</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "What should you do the moment your hybrid runs out of gas?",
+      "content": "<p>Use the remaining momentum and any battery glide to get as far off the road as you can, then stop and turn on the hazard lights. AAA advises pulling onto the shoulder on level ground, staying with the car and calling for help.</p><ol><li>Signal, slow down gradually and pull onto the shoulder, avoiding sudden moves (AAA).</li><li>Stop as far off the road as possible while staying on level ground. Toyota's restart figures also assume a level surface.</li><li>Turn on the emergency flashers, especially at night or in bad weather.</li><li>Do not push the car. AAA says not to risk injury pushing it to a safer spot.</li><li>If it is safe, place flares or warning triangles behind the car. AAA says not to light a flare or use anything that makes a spark if you smell fuel.</li><li>Call for help and give your exact location, nearest intersection or exit number.</li><li>Stay in the car until a police officer or road service arrives. AAA says never to stand directly behind or in front of the car.</li></ol>{{product:performance-tool-w1498-warning-triangles}}<p>Ford's 2015 Fusion Hybrid manual says Ford Roadside Assistance delivers up to 2.0 gallons (7.5 L) of gasoline, with two no-charge fuel deliveries in 12 months. Two gallons is twice the 1 gallon Ford says a Fusion Hybrid normally needs (our arithmetic). It also beats Toyota's 1.9-gallon Prius figure but falls short of the 2.5-gallon Camry Hybrid figure, so tell the dispatcher how much your manual says to add.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "How do you add gas from a can to a hybrid safely?",
+      "content": "<p>Turn the hybrid system off, work outdoors and pour slowly through the funnel that came with the car if it has a capless filler. Honda and Ford both say not to insert a gas can's nozzle into a capless filler. Ford says it can damage the fuel system and its seal.</p><ol><li>Turn off the power system and keep heat, sparks and flames away (Honda).</li><li>Confirm that the fuel in the can is gasoline (Honda).</li><li>Take out the funnel supplied with the car and seat it fully in the filler opening.</li><li>Pour slowly, and add at least the minimum in your manual, such as about 1.9 gallons for a 2011 Prius.</li><li>Remove the funnel, wipe up any spilled fuel and close the fuel door.</li><li>Start the car as normal. Ford says cranking will take longer than usual.</li></ol>{{product:scepter-smartcontrol-2-gallon-gas-can}}<p>Honda's manual warns that gasoline is highly flammable and explosive. Handle it only outdoors and wipe up spills at once.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>what happens if hybrid car runs out of gas</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "What if the hybrid still will not start after refueling?",
+      "content": "<p>Try the normal start once more, then look beyond the fuel. Toyota's 2011 Prius manual lists other causes of a no-start: a discharged electronic key battery, an electrical problem such as an open circuit or blown fuse, and faults in the P position control or immobilizer systems.</p><p>A 12-volt battery drained by a long wait with the flashers on is the easiest cause to rule out. Our guide to <a href=\"/signs-of-weak-12v-battery-in-hybrid-car/\">signs of a weak 12V battery in a hybrid</a> shows what to look for. If a hybrid system warning appears instead, <a href=\"/camry-hybrid-check-hybrid-system-warning-light-reset/\">what the Check Hybrid System warning means</a> explains the next steps.</p><p>If the car still will not start, have it towed by a professional. Honda's 2023 Accord Hybrid manual calls a flatbed the best way to move the car and accepts a wheel lift with the front wheels raised. Honda warns that improper towing can damage the transmission.</p><p>Do not open hybrid components or touch the orange high-voltage cables. They can cause serious injury or death. A hybrid system fault belongs to a qualified hybrid technician.</p>"
+    },
+    {
+      "heading": "How do you keep a hybrid from running out of gas?",
+      "content": "<p>Refuel when the gauge approaches E, as Honda's manual tells Accord Hybrid owners, and treat the low fuel light as a signal to stop at the next station. The battery is not a reserve tank: Toyota says the motor alone only gets you to the shoulder.</p><ul><li>Know your reserve. The 2011 Prius low fuel light comes on with about 1.6 gallons (6.0 L) or less left.</li><li>Plug-in hybrid owners still need gas. Toyota says grid charge will not keep a plug-in hybrid moving once the fuel runs out.</li><li>Keep the manual's restart figure in mind, so you know how much to buy or ask for if it does happen.</li></ul><p>For how the engine and battery depend on each other, see <a href=\"/can-a-hybrid-car-run-on-gas-only/\">whether a hybrid can run on gas alone</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/what-happens-if-hybrid-car-runs-out-of-gas-infographic.webp",
+    "width": 1200,
+    "height": 3768,
+    "alt": "Infographic: what happens when a hybrid runs out of gas. The engine stops and Toyota says the battery moves the car only far enough to reach the shoulder. Fuel to add before a restart: about 1.9 gal (7.1 L) for a 2011 Prius, 1.9 gal for a 2013 Prius PHV, 2.5 gal (9.8 L) for a 2010 Camry Hybrid and 1 gal (3.8 L) for a 2015 Fusion Hybrid. AAA roadside steps, safe refueling with the car's funnel, and Honda's catalytic converter warning.",
+    "caption": "Running out of gas in a hybrid: what happens, how much fuel to add and what to do at the roadside."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding what happens if hybrid car runs out of gas?",
-      "answer": "The most critical factor is if a hybrid runs completely out of gasoline, the high-voltage traction battery propels the vehicle for approximately 1 to 2 miles before the hybrid ecu cuts power to prevent fatal deep discharge. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "How far can a Prius go on battery after it runs out of gas?",
+      "answer": "Toyota gives no mileage. Its Japanese help site says a Toyota hybrid with enough battery charge can move on the motor only far enough to pull onto the shoulder. If the tank is empty when you start the car, Toyota says it cannot move at all."
     },
     {
-      "question": "Can ignoring issues with what happens if hybrid car runs out of gas cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Will one gallon of gas restart a Prius that ran dry?",
+      "answer": "It may not. Toyota tells 2011 Prius owners to add at least enough fuel to turn off the low fuel light, about 1.9 gallons (7.1 L) on level ground, and warns that a small amount may not start the hybrid system. Ford's 1-gallon figure applies to the Fusion Hybrid."
     },
     {
-      "question": "How often should what happens if hybrid car runs out of gas be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Does roadside assistance bring enough gas to restart a hybrid?",
+      "answer": "Usually, but check the amount. Ford's 2015 Fusion Hybrid manual says Ford Roadside Assistance delivers up to 2.0 gallons of gasoline. That covers Toyota's 1.9-gallon Prius figure but not its 2.5-gallon figure for a 2010 Camry Hybrid, so tell the dispatcher what your manual requires."
     },
     {
-      "question": "Does addressing what happens if hybrid car runs out of gas directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Will the check engine light come on after running out of gas?",
+      "answer": "It can. Ford says the service engine soon indicator may come on after a 2015 Fusion Hybrid that ran dry is refueled, and that cranking will take longer than usual. If a warning light stays on after several drives, have the stored codes read."
+    },
+    {
+      "question": "Can a plug-in hybrid keep driving on electricity when the gas runs out?",
+      "answer": "No, according to Toyota. Its Japanese help site says a plug-in hybrid cannot keep running in EV mode once the fuel runs out, even with grid charge left in the battery. Toyota's 2013 Prius PHV manual lists about 1.9 gallons to add before a restart."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Toyota Japan FAQ: can hybrids and PHEVs run on the motor alone after running out of gas?",
+      "url": "https://toyota.jp/faq/show/5136.html"
+    },
+    {
+      "name": "Toyota 2011 Prius owner's manual: running out of fuel",
+      "url": "https://www.manualsdir.com/manuals/746439/toyota-2011-prius.html?page=64"
+    },
+    {
+      "name": "Toyota 2010 Camry Hybrid owner's manual: running out of fuel",
+      "url": "https://www.manualsdir.com/manuals/746444/toyota-2010-camry-hv.html?page=57"
+    },
+    {
+      "name": "Toyota 2013 Prius PHV owner's manual: running out of fuel",
+      "url": "https://www.manualsdir.com/manuals/746411/toyota-2013-prius-phv.html?page=115"
+    },
+    {
+      "name": "Ford 2015 Fusion Hybrid owner's manual: running out of fuel, roadside assistance, hazard flashers",
+      "url": "https://www.manualsdir.com/manuals/601989/ford-2015-fusion-hybrid.html?page=161"
+    },
+    {
+      "name": "Honda 2023 Accord Hybrid owner's manual: fuel gauge, refueling from a container, emergency towing",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/index.HTM"
+    },
+    {
+      "name": "AAA Club Alliance: what to do when your vehicle breaks down",
+      "url": "https://cluballiance.aaa.com/the-extra-mile/advice/car/what-to-do-when-your-vehicle-breaks-down"
+    },
+    {
+      "name": "Get Eco Driver arithmetic: roadside fuel delivery compared with manual restart figures"
     }
   ]
 }

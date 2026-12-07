@@ -1,0 +1,67 @@
+{
+  "file": "../assets/images/what-happens-if-hybrid-car-runs-out-of-gas-restart.webp",
+  "slug": "what-happens-if-hybrid-car-runs-out-of-gas",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Out of gas in a hybrid",
+  "title": "What happens when a hybrid runs dry",
+  "subtitle": "What Toyota, Ford and Honda manuals say, and the fuel each model needs before it will restart.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "As the tank runs dry",
+          "type": "steps",
+          "items": [
+            {
+              "title": "Engine stops",
+              "text": "No fuel, no engine"
+            },
+            {
+              "title": "Short glide, maybe",
+              "text": "Toyota: on battery, only to the shoulder"
+            },
+            {
+              "title": "Car stops",
+              "text": "Add fuel to restart"
+            }
+          ]
+        },
+        {
+          "title": "Fuel to add before a restart",
+          "type": "table",
+          "columns": [
+            "Model (manual)",
+            "Minimum to add"
+          ],
+          "rows": [
+            [
+              "2011 Toyota Prius",
+              "About 1.9 gal (7.1 L)"
+            ],
+            [
+              "2010 Toyota Camry Hybrid",
+              "About 2.5 gal (9.8 L)"
+            ],
+            [
+              "2015 Ford Fusion Hybrid",
+              "About 1 gal (3.8 L)"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Engine risk:",
+      "text": "Honda warns that running out of fuel can make the engine misfire, damaging the catalytic converter.",
+      "tone": "bad"
+    }
+  ],
+  "source": "Toyota Japan FAQ; Toyota 2011 Prius and 2010 Camry Hybrid manuals; Ford 2015 Fusion Hybrid manual; Honda 2023 Accord Hybrid manual"
+}

@@ -1,0 +1,154 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/prius-red-triangle-of-death-causes-and-fixes-infographic.webp",
+  "slug": "prius-red-triangle-of-death-causes-and-fixes",
+  "kicker": "Prius red triangle",
+  "title": "The Prius red triangle, decoded",
+  "subtitle": "What the master warning light means, the codes behind it, the order to diagnose it and the Toyota coverage to ask about.",
+  "hero": {
+    "value": "20 years",
+    "label": "Coverage for failed inverter modules in 2010-2015 Prius",
+    "note": "Programs 23TE02 and 23TE03, no mileage limit"
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "What the triangle is telling you",
+      "icon": "alert",
+      "items": [
+        {
+          "title": "Master warning light",
+          "text": "A buzzer sounds and the light flashes.",
+          "icon": "alert"
+        },
+        {
+          "title": "Check Hybrid System",
+          "text": "Toyota lists it under stop immediately.",
+          "icon": "car"
+        },
+        {
+          "title": "Other lamps join in",
+          "text": "Check engine, slip, brake or ABS.",
+          "icon": "eye"
+        },
+        {
+          "title": "Fail-safe mode",
+          "text": "Less power and a lower top speed.",
+          "icon": "info"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Causes and the codes Toyota lists",
+      "icon": "tool",
+      "columns": [
+        "Cause",
+        "Prius years",
+        "Codes"
+      ],
+      "rows": [
+        [
+          "Hybrid battery",
+          "2011 bulletin",
+          "P0A80"
+        ],
+        [
+          "Inverter power module",
+          "2010-2015",
+          "P0A7A, P0A78, P0A94, P0A1A, P324E, P3004"
+        ],
+        [
+          "Brake booster and pump",
+          "2010-2015",
+          "C1391, C1252, C1256, C1253"
+        ],
+        [
+          "Brake actuator",
+          "2004-2009",
+          "Brake warning lamps"
+        ],
+        [
+          "Inverter coolant pump",
+          "2004-2009",
+          "P0A93"
+        ]
+      ],
+      "note": "Toyota bulletin T-SB-0099-12, programs 23TE02, 23TE03, ZJB and ZG1, recall 12V-536."
+    },
+    {
+      "type": "steps",
+      "title": "Diagnose in this order",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Stop safely",
+          "text": "Note every lamp and message.",
+          "icon": "shield"
+        },
+        {
+          "title": "Read all codes",
+          "text": "Hybrid and brake modules, written down.",
+          "icon": "tool"
+        },
+        {
+          "title": "Test the 12V battery",
+          "text": "Rule it out before high-voltage parts.",
+          "icon": "spark"
+        },
+        {
+          "title": "Check the VIN",
+          "text": "Recalls and programs before paid work.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Toyota coverage to ask about",
+      "icon": "shield",
+      "columns": [
+        "Program",
+        "Covers",
+        "Term"
+      ],
+      "rows": [
+        [
+          "23TE02, 23TE03",
+          "Inverter IPM, 2010-2015",
+          "20 years, no mileage limit"
+        ],
+        [
+          "ZJB",
+          "Brake booster, 2010-2015",
+          "10 years or 150,000 mi"
+        ],
+        [
+          "ZG1",
+          "Brake actuator, 2004-2009",
+          "10 years or 150,000 mi"
+        ],
+        [
+          "Battery warranty",
+          "2020 and newer",
+          "10 years or 150,000 mi"
+        ]
+      ],
+      "note": "Terms run from the date of first use. ZJB and ZG1 have mostly or fully run out (our arithmetic)."
+    },
+    {
+      "type": "fact",
+      "title": "High voltage: hands off",
+      "icon": "alert",
+      "tone": "red",
+      "text": "Orange cables, the inverter and the hybrid battery carry high voltage that can kill. Read the codes, then let a qualified hybrid technician test and repair the part."
+    }
+  ],
+  "sources": [
+    "Toyota 2011 Prius owner's manual",
+    "Toyota programs 23TE02, 23TE03, ZE3, ZJB and ZG1 (NHTSA)",
+    "Toyota recall 12V-536 (NHTSA)",
+    "Toyota T-SB-0099-12",
+    "Toyota pressroom, October 2019"
+  ]
+}

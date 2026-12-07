@@ -1,0 +1,143 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/what-happens-if-hybrid-car-runs-out-of-gas-infographic.webp",
+  "slug": "what-happens-if-hybrid-car-runs-out-of-gas",
+  "kicker": "Out of gas in a hybrid",
+  "title": "What happens when a hybrid runs out of gas",
+  "subtitle": "What the owner's manuals say, how much fuel to add before a restart and what to do at the roadside.",
+  "hero": {
+    "value": "1.9 gal",
+    "label": "Fuel Toyota says to add before a 2011 Prius that ran dry will restart",
+    "note": "Toyota 2011 Prius owner's manual, level ground"
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "What happens as the tank runs dry",
+      "icon": "alert",
+      "items": [
+        {
+          "title": "The engine stops",
+          "text": "No fuel reaches it, so it cannot run.",
+          "icon": "car"
+        },
+        {
+          "title": "A battery glide, if charged",
+          "text": "Toyota: only far enough to reach the shoulder.",
+          "icon": "spark"
+        },
+        {
+          "title": "No restart on a splash",
+          "text": "Toyota: a small amount may not start it.",
+          "icon": "drop"
+        },
+        {
+          "title": "Plug-in hybrids stop too",
+          "text": "Toyota: grid charge will not keep them moving.",
+          "icon": "info"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fuel to add before a restart",
+      "icon": "drop",
+      "columns": [
+        "Model",
+        "Minimum",
+        "Condition"
+      ],
+      "rows": [
+        [
+          "2011 Prius",
+          "1.9 gal (7.1 L)",
+          "Level surface"
+        ],
+        [
+          "2013 Prius PHV",
+          "1.9 gal",
+          "May vary on a slope"
+        ],
+        [
+          "2010 Camry Hybrid",
+          "2.5 gal (9.8 L)",
+          "Level surface"
+        ],
+        [
+          "2015 Fusion Hybrid",
+          "1 gal (3.8 L)",
+          "More on a steep grade"
+        ]
+      ],
+      "note": "Owner's manuals. Check the figure for your own model."
+    },
+    {
+      "type": "steps",
+      "title": "At the roadside, AAA advises",
+      "icon": "shield",
+      "items": [
+        {
+          "title": "Pull well off the road",
+          "text": "On the shoulder, on level ground.",
+          "icon": "car"
+        },
+        {
+          "title": "Turn on the flashers",
+          "text": "Especially at night or in bad weather.",
+          "icon": "alert"
+        },
+        {
+          "title": "Triangles behind the car",
+          "text": "No flares if you smell fuel.",
+          "icon": "eye"
+        },
+        {
+          "title": "Stay in the car and call",
+          "text": "Give your exit number or intersection.",
+          "icon": "shield"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Refueling from a gas can",
+      "icon": "drop",
+      "left": {
+        "title": "Do",
+        "icon": "check",
+        "tone": "green",
+        "value": "Funnel",
+        "caption": "The one supplied with the car",
+        "points": [
+          "Hybrid system off, outdoors",
+          "Pour slowly, wipe up spills"
+        ]
+      },
+      "right": {
+        "title": "Don't",
+        "icon": "alert",
+        "tone": "red",
+        "value": "Nozzle",
+        "caption": "Pushed into a capless filler",
+        "points": [
+          "Ford: can damage the seal",
+          "No sparks or flames nearby"
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Running dry can hurt the engine",
+      "icon": "alert",
+      "tone": "red",
+      "text": "Honda warns that running out of fuel can make the engine misfire, damaging the catalytic converter. Ford says it may have an adverse effect on vehicle components. Refuel when the gauge approaches E."
+    }
+  ],
+  "sources": [
+    "Toyota Japan FAQ on hybrids that run out of gas",
+    "Toyota 2011 Prius, 2013 Prius PHV and 2010 Camry Hybrid owner's manuals",
+    "Ford 2015 Fusion Hybrid owner's manual",
+    "Honda 2023 Accord Hybrid owner's manual",
+    "AAA Club Alliance breakdown advice"
+  ]
+}
