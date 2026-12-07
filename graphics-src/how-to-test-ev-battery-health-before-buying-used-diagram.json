@@ -1,0 +1,50 @@
+{
+  "file": "../assets/images/how-to-test-ev-battery-health-before-buying-used-health-by-age.webp",
+  "slug": "how-to-test-ev-battery-health-before-buying-used",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Used EV battery health",
+  "title": "After 5 years, EVs in the data kept 88.5% to 95%",
+  "subtitle": "Battery health or range kept after about 5 years, by model, and the ways to read it on a car you are about to buy.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Kept after about 5 years",
+          "type": "bars",
+          "unit": "%",
+          "max": 100,
+          "items": [
+            {"label": "Tesla Model Y (range)", "value": 95, "text": "95%", "tone": "ok"},
+            {"label": "Tesla Model 3 (range)", "value": 93, "text": "93%", "tone": "ok"},
+            {"label": "2021 Mustang Mach-E", "value": 92, "text": "92%", "tone": "teal"},
+            {"label": "Nissan Leaf (range)", "value": 91, "text": "91%", "tone": "teal"},
+            {"label": "Geotab all-EV average", "value": 88.5, "text": "88.5%", "tone": "warn"},
+            {"label": "Usual warranty floor", "value": 70, "text": "70%", "tone": "bad"}
+          ]
+        },
+        {
+          "title": "How to read it before you buy",
+          "type": "table",
+          "columns": ["Method", "What it shows"],
+          "rows": [
+            ["Tesla Battery Health test", "% of energy kept vs new"],
+            ["LeafSpy (Nissan Leaf)", "SOH % and cell voltages"],
+            ["Car Scanner (Hyundai, Kia)", "SOH and remaining energy"],
+            ["Dealer capacity test", "Printed BMS reading"],
+            ["Recurrent report", "Range Score vs new"]
+          ]
+        }
+      ],
+      "widths": [1, 1]
+    },
+    {
+      "type": "callout",
+      "label": "Red flag:",
+      "tone": "bad",
+      "text": "A reading far below its model's typical figure, or near the 70% warranty floor. Ask for a printed result."
+    }
+  ],
+  "source": "Recurrent model data; Ford fleet data (2021 Mach-E); Geotab 22,700-EV analysis (our arithmetic: 5 x 2.3%); Tesla, LeafSpy, Car Scanner"
+}

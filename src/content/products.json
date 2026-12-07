@@ -1039,6 +1039,31 @@
         "More precision than road driving needs",
         "A race-shop tool, not a glovebox gauge"
       ]
+    },
+    "vgate-vlinker-mc-plus": {
+      "name": "Vgate vLinker MC+ Bluetooth OBD2 Adapter",
+      "short": "Vgate vLinker MC+",
+      "image": "/assets/images/products/vgate-vlinker-mc-plus.svg",
+      "illustration": true,
+      "query": "Vgate vLinker MC+ Bluetooth OBD2 adapter",
+      "bestFor": "Reading EV battery health with LeafSpy or Car Scanner",
+      "score": 9.5,
+      "specs": [
+        "Bluetooth OBD2 adapter",
+        "Works with iOS, Android and Windows",
+        "Reads Ford and GM MS-CAN and SW-CAN",
+        "Automatic sleep, online firmware updates"
+      ],
+      "blurb": "LeafSpy Pro's App Store listing recommends the vLinker MC+ for the Nissan Leaf, and Car Scanner lists it for iPhone use, so one adapter covers both battery-health apps.",
+      "pros": [
+        "Recommended by LeafSpy Pro and Car Scanner",
+        "Sleeps automatically when the car is off",
+        "Over-voltage and battery-drain protection"
+      ],
+      "cons": [
+        "Battery data depends on the app and the car",
+        "Some app features are paid extras"
+      ]
     }
   },
   "categoryDefaults": {

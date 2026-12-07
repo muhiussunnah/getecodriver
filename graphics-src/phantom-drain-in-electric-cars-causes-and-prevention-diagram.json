@@ -1,0 +1,50 @@
+{
+  "file": "../assets/images/phantom-drain-in-electric-cars-causes-and-prevention-app-polling.webp",
+  "slug": "phantom-drain-in-electric-cars-causes-and-prevention",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "EV phantom drain",
+  "title": "Hourly app wake-ups cost 8 miles in 18 hours parked",
+  "subtitle": "Recurrent test: miles of range a 2013 Tesla Model S lost in 18 hours parked, by how often an app woke it. Tesla's guideline is about 1% a day.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Range lost in 18 hours parked (miles)",
+          "type": "ranges",
+          "unit": " mi",
+          "min": 0,
+          "max": 10,
+          "items": [
+            {"label": "No app calls (2 runs)", "lo": 3.64, "hi": 5.09, "tone": "ok", "text": "3.64 to 5.09 mi"},
+            {"label": "3 calls a day (2 runs)", "lo": 0.73, "hi": 2.18, "tone": "ok", "text": "0.73 to 2.18 mi"},
+            {"label": "A call every hour", "lo": 8.0, "hi": 8.0, "tone": "warn", "text": "8.00 mi"},
+            {"label": "Every 30 minutes", "lo": 8.02, "hi": 8.02, "tone": "warn", "text": "8.02 mi"},
+            {"label": "Every minute", "lo": 9.45, "hi": 9.45, "tone": "bad", "text": "9.45 mi"}
+          ]
+        },
+        {
+          "title": "What else drains a parked EV",
+          "type": "table",
+          "columns": ["Cause", "Published figure"],
+          "rows": [
+            ["Standby, Tesla", "About 1% a day"],
+            ["Sentry Mode", "Owners: up to 7.2 kWh a day"],
+            ["Cabin Overheat Protection", "Up to 12 h after you exit"],
+            ["Battery heating", "Lowest drain at 50-70°F"],
+            ["12V top-ups", "HV charge may drop"]
+          ]
+        }
+      ],
+      "widths": [1, 1]
+    },
+    {
+      "type": "callout",
+      "label": "Biggest fixes:",
+      "tone": "teal",
+      "text": "Turn off camera modes where you park safely, stop frequent app checks, and leave the car plugged in."
+    }
+  ],
+  "source": "Recurrent (April 2021 test, 2013 Model S 60 kWh); Tesla Owner's Manual; Electrek (owner reports); Hyundai Ioniq 5 manual"
+}

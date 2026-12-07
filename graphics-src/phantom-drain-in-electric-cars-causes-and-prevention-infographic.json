@@ -1,0 +1,91 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/phantom-drain-in-electric-cars-causes-and-prevention-infographic.webp",
+  "slug": "phantom-drain-in-electric-cars-causes-and-prevention",
+  "kicker": "EV phantom drain",
+  "title": "Why a parked EV loses charge, and how to stop it",
+  "subtitle": "The features that keep a parked EV awake, what the carmakers say and the settings that cut the loss.",
+  "hero": {
+    "value": "1% a day",
+    "label": "of charge a parked, unplugged Tesla can lose; about 14% in two weeks",
+    "note": "Tesla Owner's Manual; cold weather, settings and features can raise it"
+  },
+  "sections": [
+    {
+      "type": "stats",
+      "title": "What keeps a parked EV awake",
+      "icon": "eye",
+      "items": [
+        {"value": "7.2 kWh", "label": "a day of Sentry Mode use some Tesla owners reported, per Electrek", "icon": "eye", "tone": "red"},
+        {"value": "12 h", "label": "how long Cabin Overheat Protection can run after you leave", "icon": "sun", "tone": "amber"},
+        {"value": "9.45 mi", "label": "lost in 18 hours with an app waking a Model S every minute", "icon": "clock", "tone": "blue"},
+        {"value": "50-70°F", "label": "where Recurrent measured the lowest drain; cold adds battery heating", "icon": "thermo", "tone": "cyan"}
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Drain is not the same as cold-weather range loss",
+      "icon": "layers",
+      "left": {
+        "title": "Phantom drain",
+        "icon": "drop",
+        "tone": "red",
+        "value": "1% a day",
+        "caption": "energy really leaves the battery while the car is parked",
+        "points": [
+          "The charge percentage falls",
+          "Plugging in replaces it"
+        ]
+      },
+      "right": {
+        "title": "Cold-weather range loss",
+        "icon": "thermo",
+        "tone": "blue",
+        "value": "12-41%",
+        "caption": "less range in the cold, without and with the heater (fueleconomy.gov)",
+        "points": [
+          "Miles per percent fall",
+          "Comes back in warm weather"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Settings that cut drain, by maker",
+      "icon": "tool",
+      "columns": ["Maker", "What to change"],
+      "rows": [
+        ["Tesla", "Sentry off at Home and Work; Overheat Protection to No A/C or off"],
+        ["Hyundai, Kia", "Avoid 12V accessories; Aux. Battery Saver+ tops up the 12V"],
+        ["Ford", "Over 30 days: about 50%, then disconnect the 12V"],
+        ["Any EV", "Fewer app checks; plug in when parked"]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Before you park for a few days",
+      "icon": "check",
+      "items": [
+        {"title": "Plug in if you can", "text": "Tesla says to leave it plugged in.", "icon": "spark"},
+        {"title": "Switch off camera modes", "text": "Where the car is safe.", "icon": "eye"},
+        {"title": "Limit cabin cooling", "text": "Fan only, or off.", "icon": "sun"},
+        {"title": "Close the apps", "text": "Each check wakes the car.", "icon": "clock"},
+        {"title": "Park in shade or a garage", "text": "Less heating and cooling.", "icon": "thermo"}
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "What it costs",
+      "icon": "dollar",
+      "tone": "amber",
+      "text": "At 1% a day on a 75 kWh pack, drain uses 0.75 kWh a day: about 13 cents at the 2025 US average of 17.3 cents per kWh (our arithmetic)."
+    }
+  ],
+  "sources": [
+    "Tesla Owner's Manual (Model S, Model Y)",
+    "Recurrent: Tesla vampire drain test",
+    "Electrek: Tesla works to slash Sentry Mode power use",
+    "Hyundai Ioniq 5 manual; Ford EV storage guide",
+    "fueleconomy.gov cold weather; EIA 2025 prices"
+  ]
+}

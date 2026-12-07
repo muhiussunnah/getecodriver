@@ -1,0 +1,92 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/lfp-vs-nmc-battery-charging-habits-comparison-infographic.webp",
+  "slug": "lfp-vs-nmc-battery-charging-habits-comparison",
+  "kicker": "LFP vs NMC",
+  "title": "LFP or NMC: charge each battery its own way",
+  "subtitle": "How the two main EV battery chemistries differ on daily limits, cold charging, fast charging and life.",
+  "hero": {
+    "value": "9,000 cycles",
+    "label": "to 80% capacity for the best LFP cells in a Sandia lab study (partly projected), versus up to 2,500 for NMC",
+    "note": "Preger et al., 2020"
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Daily habits by chemistry",
+      "icon": "layers",
+      "left": {
+        "title": "LFP",
+        "icon": "check",
+        "tone": "green",
+        "value": "100%",
+        "caption": "daily limit from Tesla, Ford and GM, so the battery computer stays calibrated",
+        "points": [
+          "GM: full charge at least weekly",
+          "Ford: full charge at least monthly"
+        ]
+      },
+      "right": {
+        "title": "NMC or NCA",
+        "icon": "info",
+        "tone": "blue",
+        "value": "80-90%",
+        "caption": "daily limit for nickel packs; Ford says 90% for its NCM batteries",
+        "points": [
+          "100% only before long trips",
+          "Stop DC fast charging near 80%"
+        ]
+      }
+    },
+    {
+      "type": "bars",
+      "title": "Energy stored per kilogram",
+      "icon": "percent",
+      "unit": "",
+      "max": 300,
+      "items": [
+        {"label": "NMC, latest generation", "value": 265, "text": "265 Wh/kg", "tone": "blue"},
+        {"label": "LFP, latest generation", "value": 205, "text": "205 Wh/kg", "tone": "green"}
+      ],
+      "note": "IEA Global EV Outlook 2026. LFP stores about 23% less per kilogram (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "Cold-weather charging",
+      "icon": "thermo",
+      "items": [
+        {"value": "20 kW", "label": "peak a cold LFP Model 3 reached at 11% charge", "icon": "thermo", "tone": "blue"},
+        {"value": "111 kW", "label": "the same car's peak with a battery near 25°C", "icon": "spark", "tone": "green"},
+        {"value": "-4°F", "label": "below which Recurrent says LFP charging is poor", "icon": "alert", "tone": "amber"}
+      ],
+      "note": "Bjørn Nyland test via InsideEVs (2021); Recurrent (2024). Preconditioning fixes most of it."
+    },
+    {
+      "type": "table",
+      "title": "Which chemistry is in your car?",
+      "icon": "car",
+      "columns": ["Car", "Battery"],
+      "rows": [
+        ["Tesla Model 3 Standard Range, built after Aug. 2021", "LFP"],
+        ["Tesla Long Range and Performance", "Nickel (NCA)"],
+        ["Mustang Mach-E Standard Range, 2023.5 on", "LFP"],
+        ["Rivian R1S and R1T 2025 Standard pack", "LFP"],
+        ["2027 Chevrolet Bolt", "LFP"]
+      ],
+      "note": "Recurrent, Ford, InsideEVs and GM. Confirm in your owner's manual."
+    },
+    {
+      "type": "fact",
+      "title": "Skipping full charges on LFP",
+      "icon": "info",
+      "tone": "amber",
+      "text": "GM says the charge-level error grows without regular 100% charges, and charging can slow sharply above 70%. A full charge to Charge Complete fixes it."
+    }
+  ],
+  "sources": [
+    "Preger et al., J. Electrochem. Soc. 167 (2020), Sandia",
+    "IEA Global EV Outlook 2026",
+    "Tesla, Ford and GM (TechLink) owner guidance",
+    "Recurrent; InsideEVs"
+  ]
+}

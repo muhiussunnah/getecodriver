@@ -1,0 +1,79 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-to-test-ev-battery-health-before-buying-used-infographic.webp",
+  "slug": "how-to-test-ev-battery-health-before-buying-used",
+  "kicker": "Used EV battery health",
+  "title": "Test the battery before you buy a used EV",
+  "subtitle": "Where to find the state-of-health number, what is normal for the car's age and what the warranty still covers.",
+  "hero": {
+    "value": "2.3% a year",
+    "label": "average battery capacity an EV loses, so a 5-year-old car near 88.5% is typical",
+    "note": "Geotab analysis of 22,700 EVs across 21 models; 5 x 2.3% is our arithmetic"
+  },
+  "sections": [
+    {
+      "type": "stats",
+      "title": "Four ways to read battery health",
+      "icon": "eye",
+      "items": [
+        {"value": "24 h", "label": "Tesla's Battery Health test, on 5 kW+ AC from under 20%", "icon": "clock", "tone": "blue"},
+        {"value": "96", "label": "cell-pair voltages that LeafSpy reads on a Nissan Leaf battery", "icon": "layers", "tone": "green"},
+        {"value": "2 numbers", "label": "to read in Car Scanner on Hyundai and Kia: SOH and remaining energy", "icon": "percent", "tone": "cyan"},
+        {"value": "Printout", "label": "of the dealer's capacity reading, with the car's VIN on it", "icon": "check", "tone": "amber"}
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Health or range kept after about 5 years",
+      "icon": "percent",
+      "unit": "%",
+      "max": 100,
+      "items": [
+        {"label": "Tesla Model Y (range)", "value": 95, "text": "95%", "tone": "green"},
+        {"label": "Tesla Model 3 (range)", "value": 93, "text": "93%", "tone": "green"},
+        {"label": "2021 Mustang Mach-E", "value": 92, "text": "92%", "tone": "blue"},
+        {"label": "Nissan Leaf (range)", "value": 91, "text": "91%", "tone": "blue"},
+        {"label": "Geotab all-EV average", "value": 88.5, "text": "88.5%", "tone": "amber"}
+      ],
+      "note": "Recurrent range data; Ford fleet data; Geotab 2.3% a year x 5 (our arithmetic)."
+    },
+    {
+      "type": "table",
+      "title": "What the battery warranty guarantees",
+      "icon": "shield",
+      "columns": ["Brand", "Years / miles", "Capacity floor"],
+      "rows": [
+        ["Hyundai, Kia, Genesis", "10 / 100,000", "70%"],
+        ["Tesla Model 3, Model Y", "8 / 100,000-120,000", "70%"],
+        ["Ford", "8 / 100,000", "70%"],
+        ["Chevrolet, Nissan", "8 / 100,000", "75%"]
+      ],
+      "note": "Recurrent warranty table and Ford's 2026 warranty guide. The clock starts when the car was first sold new."
+    },
+    {
+      "type": "steps",
+      "title": "Before you pay",
+      "icon": "tool",
+      "items": [
+        {"title": "Get an SoH number", "text": "Car screen, OBD2 app or dealer.", "icon": "percent"},
+        {"title": "Compare with its age", "text": "Use the model's typical figure.", "icon": "clock"},
+        {"title": "Test-drive 10-20%", "text": "Miles driven / % used = range.", "icon": "car"},
+        {"title": "Fast-charge to 80%", "text": "Check the charging speed.", "icon": "spark"},
+        {"title": "Run the VIN", "text": "Open recalls and warranty dates.", "icon": "law"}
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Ask how it was charged",
+      "icon": "spark",
+      "tone": "amber",
+      "text": "Geotab found EVs that fast-charged often at high power lost 3.0% a year, versus 1.5% for EVs that rarely fast-charged."
+    }
+  ],
+  "sources": [
+    "Geotab: How long do EV batteries last (22,700 EVs)",
+    "Recurrent: model data, Kia and Tesla guides, warranty table",
+    "Ford fleet data via Electrek; Ford 2026 BEV warranty guide",
+    "Tesla Owner's Manual; LeafSpy Pro; Car Scanner"
+  ]
+}

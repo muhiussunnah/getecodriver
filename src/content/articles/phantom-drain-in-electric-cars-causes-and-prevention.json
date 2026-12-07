@@ -1,65 +1,144 @@
 {
   "slug": "phantom-drain-in-electric-cars-causes-and-prevention",
-  "title": "Phantom Drain in Electric Cars Causes and Prevention: Symptoms, Diagnostic Codes & Repair Protocols",
+  "title": "Phantom Drain in Electric Cars: Why a Parked EV Loses About 1% a Day",
   "categorySlug": "ev-charging-and-range",
   "categoryName": "EV Charging & Range",
-  "description": "Comprehensive guide to phantom drain in electric cars causes and prevention. Learn diagnostic protocols, exact engineering specifications, and real-world effi",
+  "type": "info",
+  "description": "A parked EV loses about 1% of charge a day (Tesla). Sentry Mode, cabin cooling, app wake-ups and battery heating add more. Causes and fixes by maker.",
   "datePublished": "2026-12-25T23:30:32+00:00",
   "dateModified": "2026-12-25T23:30:32+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
-  "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/emporia-charger.webp",
-  "directAnswer": "EV phantom battery drain occurs primarily from active security camera sentry modes, high-frequency third-party app polling, and automatic battery thermal conditioning in extreme weather. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "readTime": "10 min read",
+  "products": [
+    {
+      "key": "emporia-level-2-charger",
+      "score": 9.4,
+      "bestFor": "Keeping the car plugged in at home"
+    },
+    {
+      "key": "weathertech-techshade-sun-shade",
+      "score": 9.1,
+      "bestFor": "Less cabin heat for overheat protection to fight"
+    },
+    {
+      "key": "emporia-vue-3-energy-monitor",
+      "score": 8.8
+    },
+    {
+      "key": "lectron-portable-level-2-charger",
+      "score": 8.6
+    }
+  ],
+  "intro": "<p>A parked electric car slowly loses charge even when it is off, because its computers, cameras and climate systems keep using power. This is called phantom drain or vampire drain, and most of it is under your control.</p><p>This guide covers the published numbers, what each cause costs, how Sentry Mode, cabin cooling and phone apps add to it, and the settings that cut it by carmaker. The simplest fix is to keep the car plugged in at home, which a {{link:emporia-level-2-charger|Level 2 home charger}} makes easy.</p>",
+  "directAnswer": "Phantom drain is the charge a parked EV loses while it is off. Tesla says a parked car can discharge about 1% a day, roughly 14% over two weeks. Camera modes such as Sentry Mode, Cabin Overheat Protection, frequent app wake-ups, battery heating or cooling and 12V top-ups add to it. Turn those off where safe, open the app less and leave the car plugged in.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Sentry Mode & Connectivity] -> [12V Polling] -> [1% to 3% daily loss].",
-    "Primary Indicator: EV phantom battery drain occurs primarily from active security camera sentry modes, high-frequency third-party app polli...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Baseline:</b> about 1% of charge a day for a parked Tesla, per its owner's manual, or about 14% over two weeks.",
+    "<b>Sentry Mode:</b> owner reports cited by Electrek reached 7.2 kWh a day, about 10% of a Long Range Model 3 or Model Y battery.",
+    "<b>App wake-ups:</b> in Recurrent's test, hourly polling cost a Model S 8.00 miles in 18 hours, versus 3.64 to 5.09 miles with none.",
+    "<b>Temperature:</b> Recurrent measured the lowest drain between 50°F and 70°F; battery heating adds drain below freezing.",
+    "<b>Cost:</b> 1% a day on a 75 kWh pack is 0.75 kWh, about 13 cents a day at 17.3 cents per kWh (our arithmetic)."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Phantom Drain in Electric Cars Causes and Prevention",
-      "content": "<p>EV phantom battery drain occurs primarily from active security camera sentry modes, high-frequency third-party app polling, and automatic battery thermal conditioning in extreme weather.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>phantom drain in electric cars causes and prevention</strong>, the core mechanical interaction centers on <code>[Sentry Mode & Connectivity] -> [12V Polling] -> [1% to 3% daily loss]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "What is phantom drain in an electric car?",
+      "content": "<p>Phantom drain, also called vampire drain, is the charge an EV loses while it is parked and switched off. Tesla's owner's manual says a parked car's battery can discharge at about 1% per day, and faster in cold weather or with some settings on.</p><p>The battery is not leaking. InsideEVs notes that lithium-ion cells self-discharge very slowly. The energy goes to the car's own electronics: computers that wake for checks, the 12V battery, cameras, cabin climate and battery temperature control.</p><div class=\"scroll\"><table><thead><tr><th>Situation</th><th>Reported drain</th><th>Source</th></tr></thead><tbody><tr><td>Parked Tesla, maker guideline</td><td>About 1% a day, or about 14% over two weeks</td><td>Tesla Owner's Manual</td></tr><tr><td>Kia EV6, unplugged nearly a month in a cold garage</td><td>80% fell to 78%</td><td>InsideEVs</td></tr><tr><td>2013 Tesla Model S, no app calls, 18 hours</td><td>3.64 to 5.09 miles of range</td><td>Recurrent</td></tr><tr><td>Tesla with Sentry Mode on</td><td>Up to 7.2 kWh a day in owner reports, about 10% of a Long Range Model 3 or Model Y battery</td><td>Electrek</td></tr></tbody></table></div><p>The spread is wide because features, not the battery, decide most of the loss. A car that sleeps soundly loses very little. A car that keeps waking for cameras, climate or phone apps can lose several times more.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Phantom Drain in Electric Cars Causes and Prevention",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>phantom drain in electric cars causes and prevention</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "What causes phantom drain in an EV?",
+      "content": "<p>Five things use energy in a parked EV: camera guard modes, cabin climate protection, app and network wake-ups, battery heating or cooling, and recharging the 12V battery. Each one keeps computers awake that would otherwise sleep.</p><figure class=\"diagram\"><img src=\"/assets/images/phantom-drain-in-electric-cars-causes-and-prevention-app-polling.webp\" alt=\"Diagram: range a 2013 Tesla Model S lost in 18 hours parked in a Recurrent test, by how often an app woke it. No app calls 3.64 to 5.09 miles, 3 calls a day 0.73 to 2.18 miles, every hour 8.00 miles, every 30 minutes 8.02 miles, every minute 9.45 miles. Other causes: Tesla standby about 1% a day, Sentry Mode up to 7.2 kWh a day in owner reports, Cabin Overheat Protection up to 12 hours after you exit, lowest drain at 50 to 70°F, and 12V top-ups.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>How app wake-ups changed overnight drain in Recurrent's test, and the other causes of drain.</figcaption></figure><ul><li><b>Camera guard modes.</b> Tesla's Sentry Mode records with the exterior cameras while the car is parked. Tesla's manual warns that power consumption may increase while it is active.</li><li><b>Cabin Overheat Protection.</b> Tesla's system uses the A/C or the fan to keep the cabin from going above 105°F (40°C). The US Model Y manual says it runs until 12 hours after you exit, or until the battery falls to the Low Power Mode threshold.</li><li><b>App wake-ups.</b> Checking the car's status in the phone app wakes it, and InsideEVs cites Tesla's Model Y guide saying that starts normal energy use. Third-party services that poll the car add more wake-ups.</li><li><b>Battery thermal management.</b> Pumps, fans and heaters protect the pack in heat and cold. Recurrent measured the lowest drain between 50°F and 70°F, and slightly more below freezing when the battery heater ran.</li><li><b>The 12V battery.</b> The main pack recharges the 12V battery that runs the car's electronics. Tesla's manual says an idle, unplugged car periodically uses battery energy for system tests and to recharge the low-voltage battery.</li></ul><p>Accessories wired to the 12V battery, such as hardwired dash cams, add their own load. Hyundai's Ioniq 5 manual warns that its 12V protection cannot prevent a discharge when unauthorized devices draw from the 12V battery.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>phantom drain in electric cars causes and prevention</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "How much range do Sentry Mode and Cabin Overheat Protection use?",
+      "content": "<p>Tesla does not publish a Sentry Mode figure; its manual says only that power consumption may increase. Owner reports cited by Electrek reached 7.2 kWh in a day, about 10% of a Long Range Model 3 or Model Y battery.</p><p>Tesla has acknowledged the cost. In February 2024, Drew Baglino, then Tesla's senior vice president of powertrain and energy engineering, said the team was working to cut Sentry Mode power use by about 40% in a software update, Electrek reported. The draw on a given car still depends on the model, the software and how much motion is around it.</p><p>Two built-in limits protect the battery. The 2020-2024 Model Y manual says Sentry Mode needs at least 20% charge, and it turns off and sends a phone alert if the battery falls below that. Newer manuals say it switches off when the car enters Low Power Mode. The manual also suggests turning Sentry Mode off in safe places, such as at home or work.</p><p>Cabin Overheat Protection has three settings in the manual: On, which uses the A/C, No A/C, which runs only the fan above 105°F (40°C), and Off. The fan-only setting uses less energy but lets the cabin get hotter. Either way, it stops 12 hours after you exit or when the battery reaches the Low Power Mode threshold.</p><p>Less heat in the cabin means less work for the fan or A/C. A fitted windshield sunshade cuts the sun load on a car parked outside in summer.</p>{{product:weathertech-techshade-sun-shade}}"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>phantom drain in electric cars causes and prevention</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "Does checking the app drain an EV's battery?",
+      "content": "<p>Yes, if you check often. Each check wakes the car's computers. In Recurrent's 2021 test, a 2013 Tesla Model S polled every hour lost 8.00 miles of range in 18 hours parked, versus 3.64 to 5.09 miles with no polling.</p><div class=\"scroll\"><table><thead><tr><th>How often an app woke the car</th><th>Range lost in 18 hours parked</th></tr></thead><tbody><tr><td>None (2 runs)</td><td>3.64 and 5.09 miles</td></tr><tr><td>3 times a day (2 runs)</td><td>0.73 and 2.18 miles</td></tr><tr><td>Every hour</td><td>8.00 miles</td></tr><tr><td>Every 30 minutes</td><td>8.02 miles</td></tr><tr><td>Every minute</td><td>9.45 miles</td></tr></tbody></table></div><p>Recurrent judged 3 calls a day no different from no calls; the gap between those runs is normal variation. The jump came when the car was woken every hour or more often, which keeps it from settling into sleep. The test ran in April 2021 at 40°F to 63°F, with Wi-Fi off, Energy Saving Mode on and Always Connected off.</p><p>The practical rule is simple. Open the app when you need it, not out of habit. If a third-party service is linked to your car account, check how often it contacts the car, and remove services you no longer use.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "How do you stop phantom drain, by carmaker?",
+      "content": "<p>Turn off the features that keep the car awake where it is safe to do so, and leave the car plugged in when you can. Tesla's manual tells owners to leave the vehicle plugged in when they are not using it.</p><div class=\"scroll\"><table><thead><tr><th>Carmaker</th><th>Setting or step</th><th>What the maker or data says</th></tr></thead><tbody><tr><td>Tesla</td><td>Turn Sentry Mode off in safe places such as home or work</td><td>Power use may increase with Sentry on; it switches off below 20%</td></tr><tr><td>Tesla</td><td>Set Cabin Overheat Protection to No A/C or Off</td><td>No A/C runs only the fan above 105°F (40°C)</td></tr><tr><td>Tesla</td><td>Leave the car plugged in when parked</td><td>The manual says to leave it plugged in when not in use</td></tr><tr><td>Hyundai and Kia</td><td>Avoid running accessories from the 12V battery</td><td>Aux. Battery Saver+ charges the 12V from the main pack, and the high-voltage level may drop afterward</td></tr><tr><td>Ford</td><td>Parking over 30 days: charge to about 50%, then disconnect the 12V battery</td><td>This reduces system loads on the high-voltage battery; the key fob will not lock or unlock</td></tr><tr><td>Any EV</td><td>Fewer app checks; shade in summer, a garage in winter</td><td>Recurrent measured the lowest drain at 50°F to 70°F</td></tr></tbody></table></div><ol><li>Plug in at home whenever the car will sit for more than a day or two.</li><li>Switch off camera guard modes where the car is parked safely.</li><li>Choose fan-only cabin protection, or turn it off, when nobody needs a cool cabin on return.</li><li>Close the app and unlink third-party services you do not use.</li><li>Park in shade in summer and in a garage in winter, so the battery needs less heating and cooling.</li></ol><p>A home Level 2 charger with app scheduling lets you leave the car plugged in and still choose when it charges. Any new 240V circuit needs a licensed electrician and a permit.</p>{{product:emporia-level-2-charger}}<p>For trips of a week or more, the plug-in and charge-limit settings are covered in <a href=\"/can-you-leave-an-ev-plugged-in-when-going-on-vacation/\">whether you can leave an EV plugged in on vacation</a>.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>phantom drain in electric cars causes and prevention</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "Is cold-weather range loss the same as phantom drain?",
+      "content": "<p>No. Phantom drain is energy leaving the battery while the car is parked. Cold-weather range loss is fewer miles per percent of charge while you drive, and it comes back when the weather warms.</p><p>fueleconomy.gov says an EV's range is about 12% lower at 20°F than at 75°F when the cabin heater is not used. In mixed city and highway driving, it says range can drop by 41%, and about two-thirds of the extra energy goes to heating the cabin.</p><p>The dashboard can blur the two. InsideEVs notes that Ford's Intelligent Range and Tesla's blue snowflake can lower the displayed range overnight without any real drain. A falling range estimate with a steady charge percentage points to the cold, not to drain.</p><p>Cold does add some real drain, because the car may heat the battery while parked. Recurrent saw slightly more loss below freezing when the battery heater ran. Preheating while plugged in shifts that energy to the wall; fueleconomy.gov says preheating the cabin while plugged in can extend range. Full numbers by temperature are in <a href=\"/how-much-does-cold-weather-reduce-ev-range/\">how much cold weather reduces EV range</a>.</p>"
+    },
+    {
+      "heading": "How much does phantom drain cost, and when should you worry?",
+      "content": "<p>At the normal rate, very little. At 1% a day, a 75 kWh pack loses 0.75 kWh a day, which costs about 13 cents at the 2025 US average residential price of 17.3 cents per kWh (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>Drain a day</th><th>Energy, 75 kWh pack</th><th>Cost a day at 17.3 cents</th><th>Cost over 30 days</th></tr></thead><tbody><tr><td>1% (Tesla guideline)</td><td>0.75 kWh</td><td>13 cents</td><td>$3.89</td></tr><tr><td>2%</td><td>1.5 kWh</td><td>26 cents</td><td>$7.79</td></tr><tr><td>10% (Sentry Mode owner reports)</td><td>7.5 kWh</td><td>$1.30</td><td>$38.93</td></tr></tbody></table></div><p>The inputs are the daily drain times 75 kWh, then times $0.173 per kWh, then times 30 days (our arithmetic). Charging losses add a little more on top, because some energy is lost between the wall and the battery, as covered in <a href=\"/level-1-vs-level-2-charger-energy-efficiency-comparison/\">Level 1 vs Level 2 charger efficiency</a>.</p><p>Watch for a sudden change. If a car that lost about 1% a day starts losing several percent with no new setting, check camera modes, climate settings, connected apps and any recently added 12V accessories. Drain does not mean the battery is wearing out; to check that, see <a href=\"/how-to-test-ev-battery-health-before-buying-used/\">how to test EV battery health</a>.</p><p>Never let a parked car sit near 0%. Tesla's manual says a car left unplugged for a long time may need a jump start or a new low-voltage battery before it can charge, and discharge-related costs are not covered by the warranty.</p><p>An energy monitor on the charger circuit shows how many kWh the car takes back after a few days parked, which is your real drain in dollars.</p>{{product:emporia-vue-3-energy-monitor}}<p>For more ways to stretch each charge, read <a href=\"/how-to-maximize-ev-range/\">how to maximize EV range</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/phantom-drain-in-electric-cars-causes-and-prevention-infographic.webp",
+    "width": 1200,
+    "height": 3969,
+    "alt": "Infographic: why a parked EV loses charge. A parked, unplugged Tesla can lose about 1% a day, about 14% in two weeks (Tesla). Owners reported Sentry Mode using up to 7.2 kWh a day; Cabin Overheat Protection can run 12 hours after you leave; an app waking a Model S every minute cost 9.45 miles in 18 hours; Recurrent measured the lowest drain at 50-70°F. Cold-weather range loss of 12-41% is different and comes back. Fixes by maker for Tesla, Hyundai, Kia and Ford, and the cost: 0.75 kWh or about 13 cents a day on a 75 kWh pack.",
+    "caption": "Phantom drain: what keeps a parked EV awake, the fixes by maker and what it costs."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding phantom drain in electric cars causes and prevention?",
-      "answer": "The most critical factor is ev phantom battery drain occurs primarily from active security camera sentry modes, high-frequency third-party app polling, and automatic battery thermal conditioning in extreme weather. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Is it normal for an EV to lose charge overnight?",
+      "answer": "Yes, a little. Tesla's manual gives about 1% a day for a parked car. In Recurrent's test, a Model S with no app wake-ups lost 3.64 to 5.09 miles of range in 18 hours. Losing several percent overnight points to a feature that keeps the car awake."
     },
     {
-      "question": "Can ignoring issues with phantom drain in electric cars causes and prevention cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Does phantom drain damage an EV battery?",
+      "answer": "Not by itself. The risk is letting the charge fall very low. Tesla's manual says a car left unplugged for a long time may need a jump start or a new low-voltage battery. At about 1% a day, plugging in every few days avoids that."
     },
     {
-      "question": "How often should phantom drain in electric cars causes and prevention be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Do all electric cars have phantom drain?",
+      "answer": "Yes, every EV uses some energy while parked, but the amount varies widely. InsideEVs reports a Kia EV6 that dropped only from 80% to 78% in nearly a month in a cold garage, while Tesla's guideline is about 1% a day. Features left on decide most of the gap."
     },
     {
-      "question": "Does addressing phantom drain in electric cars causes and prevention directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Should I turn off Sentry Mode at home?",
+      "answer": "Tesla's manual suggests turning Sentry Mode off in safe places such as home or work. Owner reports cited by Electrek reached 7.2 kWh a day with it on. Sentry Mode also switches itself off if the battery falls below 20%."
+    },
+    {
+      "question": "How long can an EV sit without charging?",
+      "answer": "Weeks, if it starts with enough charge. At about 1% a day, a car parked at 50% would take about 30 days to reach 20% (our arithmetic). Ford says to store at about 50% and disconnect the 12V battery for stays over 30 days."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tesla Owner's Manual: High voltage battery information (about 1% a day)",
+      "url": "https://www.tesla.com/ownersmanual/modely/en_us/GUID-7FE78D73-0A17-47C4-B21B-54F641FFAEF4.html"
+    },
+    {
+      "name": "Tesla Model Y Owner's Manual: Climate controls and Cabin Overheat Protection",
+      "url": "https://www.tesla.com/ownersmanual/modely/en_us/GUID-4F3599A1-20D9-4A49-B4A0-5261F957C096.html"
+    },
+    {
+      "name": "Tesla Model Y Owner's Manual (2020-2024): Sentry Mode",
+      "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-56703182-8191-4DAE-AF07-2FDC0EB64663.html"
+    },
+    {
+      "name": "Recurrent: Tesla vampire drain test",
+      "url": "https://www.recurrentauto.com/research/tesla-vampire-drain"
+    },
+    {
+      "name": "InsideEVs: How much range do EVs lose when parked?",
+      "url": "https://insideevs.com/news/812051/your-parked-ev-loses-range/"
+    },
+    {
+      "name": "Electrek: Tesla works to slash Sentry Mode power usage (2024)",
+      "url": "https://electrek.co/2024/02/22/tesla-works-slash-sentry-mode-power-usage/"
+    },
+    {
+      "name": "Hyundai Ioniq 5 Owner's Manual: Aux. Battery Saver+",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/ne1n/2026/en_us/topic_tgr_bzb_nvb.html"
+    },
+    {
+      "name": "Ford: How to prepare an EV for long-term storage",
+      "url": "https://www.ford.com/support/how-tos/electric-vehicles/electric-vehicle-maintenance/how-can-i-prepare-my-electric-vehicle-for-long-term-storage"
+    },
+    {
+      "name": "fueleconomy.gov: Fuel economy in cold weather",
+      "url": "https://www.fueleconomy.gov/feg/coldweather.shtml"
+    },
+    {
+      "name": "EIA: Electricity prices (2025 residential average 17.30 cents per kWh)",
+      "url": "https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php"
+    },
+    {
+      "name": "Get Eco Driver arithmetic: drain cost from 75 kWh x daily rate x $0.173 per kWh"
     }
   ]
 }
