@@ -1,0 +1,75 @@
+{
+  "file": "../assets/images/how-much-weight-does-it-take-to-reduce-mpg-by-vehicle-weight.webp",
+  "slug": "how-much-weight-does-it-take-to-reduce-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Extra weight and MPG",
+  "title": "100 extra pounds costs a small car the most",
+  "subtitle": "Estimated MPG lost from 100 lb of extra weight, by vehicle weight. Our arithmetic from fueleconomy.gov's method.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "MPG lost from 100 extra pounds",
+          "type": "bars",
+          "unit": "%",
+          "max": 1.5,
+          "items": [
+            {
+              "label": "2,600 lb small car",
+              "value": 1.27,
+              "text": "1.3%",
+              "tone": "bad"
+            },
+            {
+              "label": "3,200 lb car (fueleconomy.gov basis)",
+              "value": 1.03,
+              "text": "1.0%",
+              "tone": "warn"
+            },
+            {
+              "label": "4,000 lb SUV",
+              "value": 0.83,
+              "text": "0.8%",
+              "tone": "teal"
+            },
+            {
+              "label": "5,500 lb pickup",
+              "value": 0.6,
+              "text": "0.6%",
+              "tone": "ok"
+            }
+          ]
+        },
+        {
+          "title": "The rule behind it",
+          "type": "stats",
+          "items": [
+            {
+              "value": "0.33%",
+              "label": "better MPG per 1% less weight (Ricardo)",
+              "tone": "teal"
+            },
+            {
+              "value": "~1%",
+              "label": "MPG lost per 100 lb, says fueleconomy.gov",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "How to estimate yours:",
+      "text": "Extra weight ÷ vehicle weight × 100 × 0.33 = percent of MPG lost.",
+      "tone": "ok"
+    }
+  ],
+  "source": "fueleconomy.gov: Driving More Efficiently (0.33% per 1% weight, Ricardo Inc.); vehicle weights are examples, our arithmetic"
+}

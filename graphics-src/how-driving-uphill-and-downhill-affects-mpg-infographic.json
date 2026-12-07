@@ -1,0 +1,129 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-driving-uphill-and-downhill-affects-mpg-infographic.webp",
+  "slug": "how-driving-uphill-and-downhill-affects-mpg",
+  "kicker": "Hills and MPG",
+  "title": "How driving uphill and downhill affects MPG",
+  "subtitle": "What a climb costs, what a descent gives back and how to drive hills on less fuel.",
+  "hero": {
+    "value": "1-3%",
+    "label": "of light-duty car fuel use comes from road grade",
+    "note": "NREL estimate across large sets of real-world drives"
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Up versus down",
+      "icon": "car",
+      "left": {
+        "title": "Uphill",
+        "icon": "alert",
+        "tone": "red",
+        "value": "Costs fuel",
+        "caption": "the engine lifts the car",
+        "points": [
+          "Heavier cars need more energy",
+          "Hard throttle wastes the most"
+        ]
+      },
+      "right": {
+        "title": "Downhill",
+        "icon": "check",
+        "tone": "green",
+        "value": "Pays back",
+        "caption": "gravity does the work",
+        "points": [
+          "Lift off and stay in gear",
+          "Brakes turn energy into heat"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Extra gas to climb (our arithmetic)",
+      "icon": "drop",
+      "columns": [
+        "Climb",
+        "3,500 lb car",
+        "5,500 lb pickup"
+      ],
+      "rows": [
+        [
+          "500 ft",
+          "0.07-0.09 gal",
+          "0.10-0.14 gal"
+        ],
+        [
+          "1,000 ft",
+          "0.13-0.18 gal",
+          "0.20-0.28 gal"
+        ],
+        [
+          "3,000 ft",
+          "0.39-0.53 gal",
+          "0.61-0.84 gal"
+        ]
+      ],
+      "note": "Physics (weight x height), 33.7 kWh per gallon (EPA) and 22-30% of fuel energy reaching the wheels (fueleconomy.gov)."
+    },
+    {
+      "type": "steps",
+      "title": "Drive hills on less fuel",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Build speed gently before the hill",
+          "text": "Stay within the limit.",
+          "icon": "spark"
+        },
+        {
+          "title": "Let speed sag on the climb",
+          "text": "Hold the pedal steady instead of pushing harder.",
+          "icon": "car"
+        },
+        {
+          "title": "Ease off before the crest",
+          "text": "Let gravity carry you over the top.",
+          "icon": "eye"
+        },
+        {
+          "title": "Lift off on the way down",
+          "text": "Stay in gear and brake only as safety needs.",
+          "icon": "shield"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "EVs recover braking energy",
+      "icon": "spark",
+      "items": [
+        {
+          "value": "32%",
+          "label": "returned by regen in city driving",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "6%",
+          "label": "returned on the highway test",
+          "icon": "car",
+          "tone": "blue"
+        }
+      ],
+      "note": "Share of grid energy returned to the road, from fueleconomy.gov EV energy diagrams. EPA tests assume flat ground."
+    },
+    {
+      "type": "fact",
+      "title": "Your window sticker assumes flat roads",
+      "text": "fueleconomy.gov: the EPA test assumes vehicles operate on flat ground, and hilly terrain can reduce fuel economy.",
+      "icon": "info",
+      "tone": "amber"
+    }
+  ],
+  "sources": [
+    "NREL: Contribution of Road Grade to the Energy Use of Modern Automobiles (SAE 2014-01-1789)",
+    "fueleconomy.gov: Many Factors Affect MPG; Where the Energy Goes",
+    "EPA: Fuel economy and EV range testing"
+  ]
+}

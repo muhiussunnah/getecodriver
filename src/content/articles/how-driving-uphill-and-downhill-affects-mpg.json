@@ -1,65 +1,132 @@
 {
   "slug": "how-driving-uphill-and-downhill-affects-mpg",
-  "title": "How Driving Uphill and Downhill Affects MPG: Technical Guide & Diagnostic Benchmarks",
+  "title": "How Driving Uphill and Downhill Affects MPG: What Hills Really Cost",
   "categorySlug": "fuel-economy-and-hypermiling",
   "categoryName": "Fuel Economy & Hypermiling",
-  "description": "Comprehensive guide to how driving uphill and downhill affects mpg. Learn diagnostic protocols, exact engineering specifications, and real-world efficiency op",
+  "type": "info",
+  "description": "Climbs burn extra fuel and descents give some back. NREL says road grade causes 1% to 3% of car fuel use; a 1,000 ft climb takes 0.13-0.18 gallon.",
   "datePublished": "2026-12-23T18:47:55+00:00",
   "dateModified": "2026-12-23T18:47:55+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
   "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/scangauge-computer.webp",
-  "directAnswer": "Driving over hilly terrain always nets lower total fuel economy than flat highways because the energy gained from descending downhill never fully offsets the massive energy burned fighting gravity uphill. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "products": [
+    {
+      "key": "scangauge-ii",
+      "score": 9.4,
+      "bestFor": "Watching instant MPG on climbs and descents"
+    },
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 9.2,
+      "bestFor": "Logging trip MPG on hilly routes"
+    },
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 9.0
+    }
+  ],
+  "intro": "<p>Hills change your gas mileage in both directions. The climb costs extra fuel, and the descent gives some of it back. How much you lose depends on the car's weight, the height of the climb and how you use the pedals. A {{link:scangauge-ii|live MPG gauge}} shows the effect on every hill you drive.</p><p>This guide explains the physics in plain words, puts numbers on a climb, sums up the published data and gives a simple technique for driving hills on less fuel. It also covers how hybrids and EVs recover energy on the way down.</p>",
+  "directAnswer": "Driving uphill lowers MPG because the engine must lift the car's weight; driving downhill raises it because gravity does part of the work. Over a typical trip much of the climb is repaid, and NREL estimates road grade accounts for only 1% to 3% of light-duty fuel use. One climb still costs real fuel: about 0.13 to 0.18 gallon per 1,000 feet for a 3,500-pound car (our arithmetic).",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Potential Energy Storage] -> [Kinetic Recovery] -> [Net thermodynamic loss].",
-    "Primary Indicator: Driving over hilly terrain always nets lower total fuel economy than flat highways because the energy gained from descen...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Net effect:</b> NREL estimates road grade causes 1% to 3% of fuel use in light-duty cars.",
+    "<b>One climb:</b> lifting a 3,500-pound car 1,000 feet takes about 1.3 kWh at the wheels, or 0.13 to 0.18 gallon of gas (our arithmetic).",
+    "<b>The descent:</b> gravity returns that energy; braking turns it into heat, and regenerative braking returns some to the battery.",
+    "<b>Technique:</b> let speed sag on climbs and recover it downhill; fueleconomy.gov says aggressive driving costs 15% to 30% on the highway.",
+    "<b>Your sticker:</b> the EPA test assumes flat ground, and fueleconomy.gov says hilly terrain can reduce fuel economy."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of How Driving Uphill and Downhill Affects MPG",
-      "content": "<p>Driving over hilly terrain always nets lower total fuel economy than flat highways because the energy gained from descending downhill never fully offsets the massive energy burned fighting gravity uphill.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>how driving uphill and downhill affects mpg</strong>, the core mechanical interaction centers on <code>[Potential Energy Storage] -> [Kinetic Recovery] -> [Net thermodynamic loss]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "How does driving uphill and downhill affect MPG?",
+      "content": "<p>Driving uphill lowers your MPG because the engine has to lift the car as well as push it along. Driving downhill raises it because gravity does part of the work. fueleconomy.gov lists hilly or mountainous terrain among the factors that can reduce fuel economy.</p><div class=\"scroll\"><table><thead><tr><th>Situation</th><th>What happens to fuel use</th><th>Source</th></tr></thead><tbody><tr><td>Climbing</td><td>Rises: the engine lifts the car's weight</td><td>Physics; fueleconomy.gov</td></tr><tr><td>Descending without braking</td><td>Falls: gravity supplies the energy</td><td>Physics</td></tr><tr><td>Braking on a descent</td><td>The energy is lost as heat at the brakes</td><td>fueleconomy.gov</td></tr><tr><td>Real-world US driving overall</td><td>Road grade causes 1% to 3% of fuel use</td><td>NREL</td></tr><tr><td>EPA window-sticker test</td><td>Assumes flat ground</td><td>fueleconomy.gov</td></tr></tbody></table></div><p>The climb and the descent do not cancel perfectly. fueleconomy.gov estimates that 64% to 69% of a gas car's fuel energy is lost in the engine on the highway, so every gallon spent climbing buys only a fraction of its energy in height. Any braking on the way down then throws part of that height away.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for How Driving Uphill and Downhill Affects MPG",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>how driving uphill and downhill affects mpg</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "Why does climbing a hill use so much fuel?",
+      "content": "<p>Climbing uses extra fuel because lifting weight takes energy: weight times height. Lifting a 3,500-pound car 1,000 feet takes about 1.3 kWh at the wheels, which works out to 0.13 to 0.18 gallon of gas (our arithmetic).</p><figure class=\"diagram\"><img src=\"/assets/images/how-driving-uphill-and-downhill-affects-mpg-climb-fuel.webp\" alt=\"Diagram: extra fuel to lift a 3,500-pound car. 500-foot climb 0.07 to 0.09 gallon, 1,000 feet 0.13 to 0.18 gallon, 2,000 feet 0.26 to 0.36 gallon, 3,000 feet 0.39 to 0.53 gallon. 1.3 kWh at the wheels per 1,000 feet. NREL: road grade causes 1% to 3% of car fuel use.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Extra fuel to climb, on top of normal driving (our arithmetic from physics, EPA and fueleconomy.gov figures).</figcaption></figure><p>The arithmetic uses three published or physical facts:</p><ol><li><b>Energy to lift the car:</b> 3,500 lb is 1,588 kg and 1,000 ft is 305 m. 1,588 × 9.81 × 305 is about 4.7 million joules, or 1.3 kWh.</li><li><b>Energy in gasoline:</b> EPA says a gallon of gasoline has the energy of 33.7 kWh. So 1.3 kWh is about 0.039 gallon of energy.</li><li><b>Engine losses:</b> fueleconomy.gov says 22% to 30% of a gas car's fuel energy reaches the wheels on the highway. 0.039 divided by 0.30 to 0.22 is 0.13 to 0.18 gallon.</li></ol><p>Weight scales the cost directly. A 5,500-pound pickup needs about 0.20 to 0.28 gallon for the same 1,000-foot climb. That is why extra cargo hurts most in the mountains; see <a href=\"/how-much-weight-does-it-take-to-reduce-mpg/\">how much weight it takes to reduce MPG</a>.</p><p>For scale: on a 6% grade, a 1,000-foot climb takes about 3.2 miles. A car that gets 30 mpg on flat road would use about 0.11 gallon over that distance, so the climb more than doubles the fuel for that stretch (our arithmetic).</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>how driving uphill and downhill affects mpg</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "Do you get the fuel back going downhill?",
+      "content": "<p>You get much of it back if you let gravity do the work and keep off the brakes. On the way down, the height the climb paid for pushes the car, so the engine needs little power.</p><p>NREL's small 1% to 3% estimate suggests that over typical trips, much of the climbing energy is repaid on descents (our reading).</p><p>Two things waste the descent:</p><ul><li><b>Braking.</b> fueleconomy.gov notes that in a conventional car, braking energy is lost as heat through friction at the brakes.</li><li><b>A one-way trip.</b> If you finish higher than you started, the climb is never repaid. A drive up to a mountain town costs more than the drive home.</li></ul><p>Stay in gear on descents. Coasting in neutral reduces your control, and on long grades your owner's manual may advise a lower gear to spare the brakes. The fuel side of that choice is covered in <a href=\"/coasting-in-neutral-vs-in-gear-fuel-consumption/\">coasting in neutral versus in gear</a>.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>how driving uphill and downhill affects mpg</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "What does the published data say about hills and fuel use?",
+      "content": "<p>Published data on hills is thin but consistent: a single climb costs real fuel, while grade is a small share of fuel use overall. These are the key figures.</p><div class=\"scroll\"><table><thead><tr><th>Source</th><th>Finding</th></tr></thead><tbody><tr><td>NREL, SAE paper 2014-01-1789</td><td>Road grade could be responsible for 1% to 3% of fuel use in light-duty cars, from simulations of five vehicle models over real-world drives with elevation data</td></tr><tr><td>fueleconomy.gov</td><td>Hilly or mountainous terrain can reduce fuel economy; the EPA test assumes flat ground</td></tr><tr><td>fueleconomy.gov, gas cars</td><td>22% to 30% of fuel energy reaches the wheels on the highway, 14% to 20% in the city</td></tr><tr><td>fueleconomy.gov, EVs</td><td>71% to 73% of grid energy reaches the wheels on the highway; regenerative braking returns energy equal to 32% in the city and 6% on the highway</td></tr></tbody></table></div><p>The NREL authors note that grade has received relatively little attention in studies of real-world vehicle energy use. Your own number depends on the route. A commute over rolling hills that starts and ends at the same height costs little. A climb to a mountain town costs a lot.</p><p>The easiest way to see it is a live fuel gauge: instant MPG drops on every climb and jumps on every descent.</p>{{product:scangauge-ii}}"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "How should you drive uphill and downhill to save gas?",
+      "content": "<p>Drive hills with momentum: let your speed rise and fall a little instead of holding it exactly. Hard acceleration costs fuel anywhere, and fueleconomy.gov says aggressive driving can lower gas mileage by 15% to 30% at highway speeds.</p><ol><li><b>Look ahead</b> and spot the hill early.</li><li><b>Build a little speed on the approach,</b> gently and within the speed limit.</li><li><b>Hold the pedal steady on the climb</b> and let the speed fall a few mph rather than pressing harder.</li><li><b>Ease off before the crest</b> and let the car roll over the top.</li><li><b>Lift off on the descent,</b> stay in gear and let gravity bring the speed back.</li><li><b>Brake only as safety needs,</b> and leave enough space that you are not forced to brake.</li></ol><p>Safety comes first. Do not slow down where it creates a hazard, and keep right on long climbs if you are slower than traffic.</p><p>Cruise control holds a set speed, so it pushes harder on climbs than a driver using momentum. fueleconomy.gov says cruise control saves gas in most cases on the highway. For when to switch it off on rolling roads, see <a href=\"/does-cruise-control-save-gas-in-hilly-terrain/\">does cruise control save gas in hilly terrain</a>. Your cruising speed matters on every grade too; see <a href=\"/most-fuel-efficient-highway-speed/\">the most fuel-efficient highway speed</a>.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>how driving uphill and downhill affects mpg</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "Do hybrids and EVs recover energy going downhill?",
+      "content": "<p>Yes, partly. Hybrids and EVs use regenerative braking, which fueleconomy.gov says recaptures energy normally lost during coasting or braking. On a descent the motor acts as a generator, slowing the car while it charges the battery.</p><p>In a hybrid, fueleconomy.gov says the electric motor assists the engine in accelerating, passing or hill climbing. Energy stored on one descent can help on the next climb.</p><p>EVs are efficient in both directions. fueleconomy.gov says 71% to 73% of the energy from the grid reaches an EV's wheels on the highway, against 22% to 30% of fuel energy in a gas car. Regenerative braking still cannot return all of the climbing energy, because the motor, inverter and battery lose some each way.</p><p>On long descents, use the stronger regen setting or the B mode your owner's manual describes, if your car has one. Never touch orange high-voltage cables; leave hybrid and EV electrical work to a trained technician. More range habits are in <a href=\"/how-to-maximize-ev-range/\">how to maximize EV range</a>.</p>{{product:veepeak-obdcheck-ble-plus}}"
+    },
+    {
+      "heading": "How can you plan a hilly trip to use less fuel?",
+      "content": "<p>Plan around the climbs you cannot avoid: carry less, keep the tires right and drive the climbs smoothly. The table shows what one-way climbs cost in extra fuel (our arithmetic, same method as above).</p><div class=\"scroll\"><table><thead><tr><th>Climb</th><th>3,500 lb car</th><th>5,500 lb pickup</th></tr></thead><tbody><tr><td>500 ft</td><td>0.07 to 0.09 gal</td><td>0.10 to 0.14 gal</td></tr><tr><td>1,000 ft</td><td>0.13 to 0.18 gal</td><td>0.20 to 0.28 gal</td></tr><tr><td>3,000 ft</td><td>0.39 to 0.53 gal</td><td>0.61 to 0.84 gal</td></tr></tbody></table></div><ul><li><b>Lighten the load</b> before a mountain trip. Every pound you carry has to be lifted.</li><li><b>Set tire pressure</b> to the door-jamb placard. fueleconomy.gov says proper pressure improves gas mileage by 0.6% on average and up to 3%.</li><li><b>Fill up before long climbs</b> in remote areas, so you never risk running low on a grade.</li><li><b>Judge MPG over the round trip.</b> Expect it to fall short of the sticker on the way up and beat it on the way down.</li></ul>{{product:astroai-digital-tire-gauge}}<p>For every other fuel-saving habit, see <a href=\"/how-to-get-better-gas-mileage/\">how to get better gas mileage</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/how-driving-uphill-and-downhill-affects-mpg-infographic.webp",
+    "width": 1200,
+    "height": 3463,
+    "alt": "Infographic: how driving uphill and downhill affects MPG. NREL estimates road grade causes 1% to 3% of light-duty car fuel use. Uphill costs fuel because the engine lifts the car; downhill pays back because gravity does the work. Extra gas to climb 1,000 feet: 0.13 to 0.18 gallon for a 3,500-pound car and 0.20 to 0.28 for a 5,500-pound pickup. Four steps to drive hills on less fuel. EVs return 32% of grid energy by regen in city driving. The EPA test assumes flat ground.",
+    "caption": "What hills cost in fuel and how to drive them, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding how driving uphill and downhill affects mpg?",
-      "answer": "The most critical factor is driving over hilly terrain always nets lower total fuel economy than flat highways because the energy gained from descending downhill never fully offsets the massive energy burned fighting gravity uphill. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Why does my MPG drop so much going up a mountain?",
+      "answer": "Because the engine must lift the car's whole weight. Lifting a 3,500-pound car 1,000 feet takes about 1.3 kWh at the wheels, roughly 0.13 to 0.18 gallon of gas (our arithmetic). The descent gives much of it back if you avoid braking."
     },
     {
-      "question": "Can ignoring issues with how driving uphill and downhill affects mpg cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Is it better to speed up or slow down going uphill?",
+      "answer": "Hold the pedal steady and let speed fall a little, then regain it on the way down. Hard acceleration costs fuel; fueleconomy.gov says aggressive driving can lower gas mileage by 15% to 30% at highway speeds."
     },
     {
-      "question": "How often should how driving uphill and downhill affects mpg be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Do EPA MPG ratings account for hills?",
+      "answer": "No. fueleconomy.gov says the EPA test assumes vehicles operate on flat ground and that hilly or mountainous terrain can reduce fuel economy. NREL estimates road grade accounts for 1% to 3% of light-duty fuel use overall."
     },
     {
-      "question": "Does addressing how driving uphill and downhill affects mpg directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Do you save gas coasting downhill in neutral?",
+      "answer": "Do not coast in neutral; it reduces your control on a descent. Staying in gear and lifting off the gas lets gravity carry the car, and your owner's manual may advise a lower gear on long grades to spare the brakes."
+    },
+    {
+      "question": "Does an EV gain range going downhill?",
+      "answer": "It recovers some. Regenerative braking recaptures energy normally lost when coasting or braking, according to fueleconomy.gov. It cannot return everything the climb used, so a mountain round trip usually takes more energy than the same distance on flat roads."
+    }
+  ],
+  "sources": [
+    {
+      "name": "NREL (Wood, Burton, Duran, Gonder): Contribution of Road Grade to the Energy Use of Modern Automobiles, SAE 2014-01-1789",
+      "url": "https://saemobilus.sae.org/content/2014-01-1789"
+    },
+    {
+      "name": "fueleconomy.gov: Many Factors Affect MPG (terrain, flat-ground EPA test)",
+      "url": "https://www.fueleconomy.gov/feg/factors.shtml"
+    },
+    {
+      "name": "fueleconomy.gov: Where the Energy Goes, gasoline vehicles",
+      "url": "https://www.fueleconomy.gov/feg/atv.shtml"
+    },
+    {
+      "name": "fueleconomy.gov: Where the Energy Goes, electric vehicles",
+      "url": "https://www.fueleconomy.gov/feg/atv-ev.shtml"
+    },
+    {
+      "name": "fueleconomy.gov: Hybrid vehicle technology (regenerative braking, hill climbing)",
+      "url": "https://www.fueleconomy.gov/feg/hybridtech.shtml"
+    },
+    {
+      "name": "EPA: Fuel economy and EV range testing (33.7 kWh per gallon)",
+      "url": "https://www.epa.gov/greenvehicles/fuel-economy-and-ev-range-testing"
+    },
+    {
+      "name": "fueleconomy.gov: Driving More Efficiently (aggressive driving, cruise control)",
+      "url": "https://www.fueleconomy.gov/feg/driveHabits.jsp"
+    },
+    {
+      "name": "fueleconomy.gov: Keeping Your Vehicle in Shape (tire pressure)",
+      "url": "https://www.fueleconomy.gov/feg/maintain.jsp"
+    },
+    {
+      "name": "Get Eco Driver arithmetic (climb energy and fuel tables)"
     }
   ]
 }

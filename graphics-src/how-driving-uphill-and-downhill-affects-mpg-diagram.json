@@ -1,0 +1,80 @@
+{
+  "file": "../assets/images/how-driving-uphill-and-downhill-affects-mpg-climb-fuel.webp",
+  "slug": "how-driving-uphill-and-downhill-affects-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Hills and MPG",
+  "title": "Each 1,000 feet of climb burns about 0.13 to 0.18 gallon",
+  "subtitle": "Extra gas to lift a 3,500 lb car, on top of normal driving. Our arithmetic from physics and fueleconomy.gov data.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Extra fuel to climb, 3,500 lb car (gallons)",
+          "type": "ranges",
+          "unit": " gal",
+          "min": 0,
+          "max": 0.6,
+          "items": [
+            {
+              "label": "500 ft climb",
+              "lo": 0.065,
+              "hi": 0.089,
+              "text": "0.07-0.09 gal",
+              "tone": "teal"
+            },
+            {
+              "label": "1,000 ft climb",
+              "lo": 0.13,
+              "hi": 0.178,
+              "text": "0.13-0.18 gal",
+              "tone": "warn"
+            },
+            {
+              "label": "2,000 ft climb",
+              "lo": 0.261,
+              "hi": 0.356,
+              "text": "0.26-0.36 gal",
+              "tone": "warn"
+            },
+            {
+              "label": "3,000 ft climb",
+              "lo": 0.391,
+              "hi": 0.534,
+              "text": "0.39-0.53 gal",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "Context",
+          "type": "stats",
+          "items": [
+            {
+              "value": "1.3 kWh",
+              "label": "at the wheels to lift 3,500 lb by 1,000 ft",
+              "tone": "teal"
+            },
+            {
+              "value": "1-3%",
+              "label": "of car fuel use caused by road grade (NREL)",
+              "tone": "ok"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Downhill:",
+      "text": "Gravity gives the energy back. Lift off the gas, stay in gear and brake only as needed; braking turns it into heat.",
+      "tone": "ok"
+    }
+  ],
+  "source": "Our arithmetic: m x g x h; 33.7 kWh per gallon (EPA); 22-30% of fuel energy reaches the wheels on the highway (fueleconomy.gov). NREL SAE 2014-01-1789."
+}

@@ -1,0 +1,137 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-much-weight-does-it-take-to-reduce-mpg-infographic.webp",
+  "slug": "how-much-weight-does-it-take-to-reduce-mpg",
+  "kicker": "Weight and MPG",
+  "title": "How much weight does it take to reduce MPG?",
+  "subtitle": "The US government rule of thumb, worked examples and why towing is a different story.",
+  "hero": {
+    "value": "1%",
+    "label": "of your MPG for every extra 100 pounds you carry",
+    "note": "fueleconomy.gov, for a 3,200 lb vehicle"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "What common loads cost",
+      "icon": "layers",
+      "columns": [
+        "Load and vehicle",
+        "MPG lost"
+      ],
+      "rows": [
+        [
+          "180 lb passenger, 3,200 lb car",
+          "about 1.9%"
+        ],
+        [
+          "200 lb of luggage, 3,200 lb car",
+          "about 2.1%"
+        ],
+        [
+          "300 lb of tools, 2,800 lb compact",
+          "about 3.5%"
+        ],
+        [
+          "300 lb of tools, 5,500 lb pickup",
+          "about 1.8%"
+        ]
+      ],
+      "note": "Our arithmetic with fueleconomy.gov's method. Weights are examples."
+    },
+    {
+      "type": "compare",
+      "title": "Weight or drag?",
+      "icon": "car",
+      "left": {
+        "title": "500 lb inside",
+        "icon": "layers",
+        "tone": "blue",
+        "value": "5.2%",
+        "caption": "MPG lost, 3,200 lb car",
+        "points": [
+          "Our arithmetic",
+          "Using fueleconomy.gov's method"
+        ]
+      },
+      "right": {
+        "title": "Roof cargo box",
+        "icon": "alert",
+        "tone": "red",
+        "value": "6-17%",
+        "caption": "MPG lost on the highway",
+        "points": [
+          "fueleconomy.gov",
+          "10% to 25% at 65 to 75 mph"
+        ]
+      }
+    },
+    {
+      "type": "bars",
+      "title": "Towing a 3,500 lb enclosed trailer",
+      "icon": "percent",
+      "unit": "%",
+      "max": 50,
+      "items": [
+        {
+          "label": "City driving",
+          "value": 30,
+          "text": "30%",
+          "tone": "amber"
+        },
+        {
+          "label": "80 mph",
+          "value": 50,
+          "text": "50%",
+          "tone": "red"
+        }
+      ],
+      "note": "MPG lost by a 2009 Ford Explorer, Oak Ridge National Laboratory."
+    },
+    {
+      "type": "steps",
+      "title": "Cut the weight penalty",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Empty the trunk",
+          "text": "Remove heavy items you do not need.",
+          "icon": "layers"
+        },
+        {
+          "title": "Keep cargo off the roof",
+          "text": "Rear trays cost far less than roof boxes.",
+          "icon": "car"
+        },
+        {
+          "title": "Check tire pressure",
+          "text": "Use the door-jamb placard and your manual.",
+          "icon": "tool"
+        },
+        {
+          "title": "Respect the load limit",
+          "text": "The placard lists the most you can carry.",
+          "icon": "shield"
+        },
+        {
+          "title": "Slow down when loaded",
+          "text": "Towing losses grew with speed.",
+          "icon": "clock"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Hybrids and EVs",
+      "text": "Regenerative braking recaptures some energy when you slow down. fueleconomy.gov says its weight rule is less certain for these cars.",
+      "icon": "spark",
+      "tone": "green"
+    }
+  ],
+  "sources": [
+    "fueleconomy.gov: Driving More Efficiently",
+    "fueleconomy.gov: Hybrid technology",
+    "Oak Ridge National Laboratory 2014 study",
+    "FMVSS 110 (49 CFR 571.110)"
+  ]
+}
