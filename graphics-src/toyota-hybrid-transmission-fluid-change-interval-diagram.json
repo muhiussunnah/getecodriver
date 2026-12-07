@@ -1,0 +1,43 @@
+{
+  "file": "../assets/images/toyota-hybrid-transmission-fluid-change-interval-schedule.webp",
+  "slug": "toyota-hybrid-transmission-fluid-change-interval",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Toyota hybrid transaxle fluid",
+  "title": "Inspect every 30,000 miles, replace at 60,000 if you tow",
+  "subtitle": "What Toyota's maintenance guides list for the Prius, Camry Hybrid and RAV4 Hybrid.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Toyota schedule by mileage",
+          "type": "table",
+          "columns": ["Miles", "Normal driving", "Towing, roof carrier or heavy loads"],
+          "rows": [
+            ["30,000", "Inspect for leaks", "Inspect for leaks"],
+            ["60,000", "Inspect for leaks", "Replace the fluid"],
+            ["90,000", "Inspect for leaks", "Inspect for leaks"],
+            ["120,000", "Inspect for leaks", "Replace the fluid"]
+          ],
+          "highlight": [1, 3]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {"value": "30,000 mi", "label": "leak inspection interval in normal driving", "tone": "ok"},
+            {"value": "60,000 mi", "label": "replacement interval when towing or loaded", "tone": "warn"}
+          ]
+        }
+      ],
+      "widths": [2, 1]
+    },
+    {
+      "type": "callout",
+      "label": "Right fluid:",
+      "text": "ATF WS in earlier models; e-Transaxle Fluid TE in the 2023-2024 Prius. Check your owner's manual.",
+      "tone": "warn"
+    }
+  ],
+  "source": "Toyota 2024 Prius, 2024 RAV4 Hybrid and 2025 Camry Warranty & Maintenance Guides; Toyota repair manuals"
+}

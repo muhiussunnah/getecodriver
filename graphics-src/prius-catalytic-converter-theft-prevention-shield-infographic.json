@@ -1,0 +1,203 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/prius-catalytic-converter-theft-prevention-shield-infographic.webp",
+  "slug": "prius-catalytic-converter-theft-prevention-shield",
+  "kicker": "Prius catalytic converter theft",
+  "title": "How to stop Prius catalytic converter theft",
+  "subtitle": "Theft numbers from NICB and State Farm, shields that fit each Prius generation, and the steps that cut the risk.",
+  "hero": {
+    "value": "64,701",
+    "label": "catalytic converter theft claims in 2022, up from 16,660 claims in 2020",
+    "note": "NICB news release, May 10, 2023"
+  },
+  "sections": [
+    {
+      "type": "stats",
+      "title": "Why the Prius is a target",
+      "icon": "car",
+      "items": [
+        {
+          "value": "No. 1",
+          "label": "on NICB's list of most-targeted cars in California",
+          "icon": "alert",
+          "tone": "red"
+        },
+        {
+          "value": "~65%",
+          "label": "of converter thefts in one Maryland county hit a Prius (2021 police report)",
+          "icon": "eye",
+          "tone": "amber"
+        },
+        {
+          "value": "Minutes",
+          "label": "for a thief to remove a converter, NICB says",
+          "icon": "clock",
+          "tone": "blue"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "State Farm theft claims by year",
+      "icon": "layers",
+      "unit": "",
+      "max": 50000,
+      "items": [
+        {
+          "label": "2019",
+          "value": 2500,
+          "text": "2,500",
+          "tone": "green"
+        },
+        {
+          "label": "2020",
+          "value": 10000,
+          "text": "10,000",
+          "tone": "amber"
+        },
+        {
+          "label": "2021",
+          "value": 32000,
+          "text": "32,000",
+          "tone": "red"
+        },
+        {
+          "label": "2022",
+          "value": 45000,
+          "text": "45,000",
+          "tone": "red"
+        },
+        {
+          "label": "2023",
+          "value": 21200,
+          "text": "21,200",
+          "tone": "amber"
+        },
+        {
+          "label": "2024 (Jan-Jun)",
+          "value": 3800,
+          "text": "3,800+",
+          "tone": "green"
+        }
+      ],
+      "note": "State Farm says claims fell 74% in the first half of 2024 compared with the first half of 2023."
+    },
+    {
+      "type": "table",
+      "title": "MillerCAT Cat Shield by Prius generation",
+      "icon": "shield",
+      "columns": [
+        "Prius",
+        "Years",
+        "How it mounts"
+      ],
+      "rows": [
+        [
+          "Gen 1",
+          "2001-2003",
+          "Drill and rivet nuts; aluminum only"
+        ],
+        [
+          "Gen 2",
+          "2004-2009",
+          "Rivet nuts in 2 existing holes"
+        ],
+        [
+          "Gen 3 and Plug-In",
+          "2010-2015",
+          "Fully bolt-on; resonator cover"
+        ],
+        [
+          "Gen 4",
+          "2016-2022",
+          "Hand tools only; no drill listed"
+        ],
+        [
+          "Gen 5",
+          "2023-2026",
+          "Hand tools only; no drill listed"
+        ],
+        [
+          "Prius V",
+          "2012-2017",
+          "Fully bolt-on; resonator cover"
+        ],
+        [
+          "Prius C",
+          "2012-2019",
+          "Drill and rivet nuts; aluminum only"
+        ]
+      ],
+      "note": "Per MillerCAT's product pages. MillerCAT recommends professional installation."
+    },
+    {
+      "type": "compare",
+      "title": "Shield or cable cage?",
+      "icon": "shield",
+      "left": {
+        "title": "Shield",
+        "icon": "shield",
+        "tone": "green",
+        "value": "Plate",
+        "caption": "made per generation",
+        "points": [
+          "Covers the converter area",
+          "Tamper-proof screws",
+          "Stainless or aluminum"
+        ]
+      },
+      "right": {
+        "title": "Cable cage",
+        "icon": "tool",
+        "tone": "amber",
+        "value": "Cage",
+        "caption": "universal fit",
+        "points": [
+          "Fits pipes 1.75 to 3 in",
+          "Ropes tie it to the frame",
+          "No Prius fit list"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Four steps that cut the risk",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Fit a shield",
+          "text": "Pick the version made for your generation.",
+          "icon": "shield"
+        },
+        {
+          "title": "Etch the VIN",
+          "text": "State Farm and police programs advise it.",
+          "icon": "tool"
+        },
+        {
+          "title": "Park smart",
+          "text": "Garage, bright light or a camera on the car.",
+          "icon": "flashlight"
+        },
+        {
+          "title": "Check coverage",
+          "text": "Theft of parts falls under comprehensive.",
+          "icon": "law"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Safety first",
+      "text": "Lift the car only onto rated jack stands and never work under a car held by a jack alone. Toyota's Prius rescue guide says the high-voltage cables run under the floor pan: do not drill near orange cables, and leave high-voltage work to a qualified hybrid technician.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "NICB news release, May 10, 2023, and NICB regional pages",
+    "State Farm news release, Sept. 10, 2024",
+    "MillerCAT Prius Cat Shield product pages",
+    "Toyota Prius Emergency Response Guide"
+  ]
+}

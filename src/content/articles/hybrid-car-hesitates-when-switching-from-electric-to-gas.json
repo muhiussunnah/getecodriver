@@ -1,65 +1,133 @@
 {
   "slug": "hybrid-car-hesitates-when-switching-from-electric-to-gas",
-  "title": "Hybrid Car Hesitates When Switching From Electric to Gas: Technical Guide & Diagnostic Benchmarks",
+  "title": "Hybrid Car Hesitates When Switching From Electric to Gas? 6 Causes",
   "categorySlug": "hybrid-powertrains",
   "categoryName": "Hybrid Powertrains",
-  "description": "Comprehensive guide to hybrid car hesitates when switching from electric to gas. Learn diagnostic protocols, exact engineering specifications, and real-world ",
+  "type": "info",
+  "description": "A slight shudder when a hybrid's engine starts is normal, Toyota says. Repeated hesitation or codes P0300-P0304 or P0401 point to a fault you can trace.",
   "datePublished": "2026-12-18T22:33:38+00:00",
   "dateModified": "2026-12-18T22:33:38+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
-  "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/veepeak-scanner.webp",
-  "directAnswer": "Acceleration hesitation during electric-to-gas transition indicates throttle body carbon fouling, worn spark plugs, or dampener spring fatigue in the transaxle input disc. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "readTime": "9 min read",
+  "products": [
+    {
+      "key": "autel-maxicom-mk808s",
+      "score": 9.5,
+      "bestFor": "Reading engine and hybrid codes at home"
+    },
+    {
+      "key": "obdlink-mx-plus",
+      "score": 9.2,
+      "bestFor": "Logging live engine data on a phone"
+    },
+    {
+      "key": "topdon-bt100-battery-tester",
+      "score": 9.0
+    },
+    {
+      "key": "astroai-dm6000ar-multimeter",
+      "score": 8.7
+    }
+  ],
+  "intro": "<p>A hybrid that shudders slightly as the gas engine starts is usually working as designed. Toyota's Prius owner's manual lists that vibration as normal. A stumble that repeats, gets worse or turns on the check engine light is a fault, and a {{link:autel-maxicom-mk808s|scan tool}} is the fastest way to find which one.</p><p>This guide separates normal engine-start behavior from real faults, lists the causes Toyota has documented in service bulletins and shows which trouble codes point to each. Fixing a real fault matters for fuel cost: a hybrid saves fuel only when its engine starts, runs and stops cleanly.</p>",
+  "directAnswer": "A slight vibration when the gas engine starts or stops is normal; Toyota's Prius owner's manual says so. The engine also starts soon after a cold start to warm up. Hesitation that repeats, gets worse or brings a check engine light is a fault. Toyota bulletins tie cold-start roughness on 2010-2016 Prius models to a sticking EGR valve (code P0401) and to misfires (P0300-P0304) fixed by an engine computer update.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Power Split Device] -> [Damper Spring Fatigue] -> [Torque Delay].",
-    "Primary Indicator: Acceleration hesitation during electric-to-gas transition indicates throttle body carbon fouling, worn spark plugs, or d...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Normal:</b> Toyota says vibration may be felt when the gas engine starts or stops, and it is not a malfunction.",
+    "<b>Cold engine:</b> Toyota lists 4 cases when the engine may not stop: warm-up, a hot or cold battery, charging and the heater.",
+    "<b>EGR bulletin:</b> T-SB-0027-16 fixes rough cold starts and code P0401 on 2010-2012 Prius models with a new EGR valve.",
+    "<b>Misfire bulletin:</b> T-SB-0147-16 updates the engine computer for P0300-P0304 on 2013-2016 Prius family cars.",
+    "<b>12-volt link:</b> after a 12V battery is changed, the engine may not stop for a while; Toyota says see a dealer after a few days."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Hybrid Car Hesitates When Switching From Electric to Gas",
-      "content": "<p>Acceleration hesitation during electric-to-gas transition indicates throttle body carbon fouling, worn spark plugs, or dampener spring fatigue in the transaxle input disc.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>hybrid car hesitates when switching from electric to gas</strong>, the core mechanical interaction centers on <code>[Power Split Device] -> [Damper Spring Fatigue] -> [Torque Delay]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "Is it normal for a hybrid to hesitate when the gas engine starts?",
+      "content": "<p>A brief, soft vibration as the gas engine starts or stops is normal. Toyota's Prius owner's manual lists it among the sounds and vibrations that \"are not a malfunction.\" A stumble that repeats, a jerk on every start or a check engine light is not normal.</p><p>Toyota's manual describes how the two power sources blend. The engine stops when the car stops. The electric motor drives the car when it starts off, at slow speeds and on gentle downhill slopes. In normal driving the gasoline engine does most of the work, and the hybrid battery adds power when you press the accelerator hard.</p><ul><li><b>Vibration.</b> Toyota says vibration may be felt when the gasoline engine starts or stops.</li><li><b>Transmission sounds.</b> Sounds may come from the transmission when the engine starts or stops, at low speeds or at idle.</li><li><b>Engine sound.</b> The engine gets louder when you accelerate sharply.</li></ul><p>EV mode also ends on its own. Toyota says the engine may restart when the hybrid battery runs low, the speed rises, or you press the pedal firmly or climb a hill. In the Prius covered by this manual, EV drive mode goes up to about 1.3 miles (2 km) at about 25 mph (40 km/h) or less.</p><p>Forcing the car to stay electric does not save money. Toyota says driving in EV drive mode more than necessary may lower fuel economy.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Hybrid Car Hesitates When Switching From Electric to Gas",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>hybrid car hesitates when switching from electric to gas</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "Why does a hybrid's engine run more when it is cold?",
+      "content": "<p>The engine has to warm up, and the hybrid system keeps it running until it does. Toyota's Prius manual says that after a cold start the gasoline engine starts automatically after a short period to warm up. EV drive mode is not available until then.</p><figure class=\"diagram\"><img src=\"/assets/images/hybrid-car-hesitates-when-switching-from-electric-to-gas-normal-vs-fault.webp\" alt=\"Diagram: normal hybrid engine-start behavior versus a fault. Normal per Toyota: slight vibration as the engine starts or stops, the engine starting soon after a cold start, the engine staying on with the heater or a low battery, and EV mode ending on a hill or with a firm pedal. Get it checked: a stumble that repeats, a check engine light, rough idle or tapping after a cold soak, and code P3190. Toyota bulletins tie P0401 to a sticking EGR valve on 2010-2012 Prius models and P0300-P0304 to cold-start misfire on 2013-2016 models; spark plugs are due at 120,000 miles.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>What Toyota calls normal when a hybrid engine starts, and the signs its bulletins treat as a fault.</figcaption></figure><p>Toyota's manual lists four conditions in which the engine may not stop automatically:</p><ul><li>during gasoline engine warm-up</li><li>when the hybrid battery is hot or cold</li><li>while the hybrid battery is charging</li><li>when the heater is on</li></ul><p>Toyota adds that the engine may also keep running in other situations. Warm-up heats the catalytic converter too. Toyota engineers describe a \"catalyst warm up control\" in an SAE paper on Toyota's THS II plug-in hybrid, tuned to meet California's SULEV emission standard at every battery charge level.</p><div class=\"scroll\"><table><thead><tr><th>Situation</th><th>What the engine does</th><th>Normal?</th></tr></thead><tbody><tr><td>Cold start</td><td>Starts after a short delay to warm up</td><td>Yes, per Toyota</td></tr><tr><td>Heater on in winter</td><td>May keep running until the engine and cabin are warm</td><td>Yes, per Toyota</td></tr><tr><td>Hybrid battery low, hot or cold</td><td>May keep running or restart</td><td>Yes, per Toyota</td></tr><tr><td>Hill or firm pedal in EV mode</td><td>Restarts and EV mode cancels</td><td>Yes, per Toyota</td></tr><tr><td>After the 12V battery is discharged or replaced</td><td>May not stop even when it could</td><td>See a dealer if it lasts a few days</td></tr><tr><td>Rough idle or tapping after a cold soak, with a check engine light</td><td>Shakes or stumbles</td><td>No: see the Toyota bulletins below</td></tr></tbody></table></div><p>This warm-up costs fuel on short trips. Toyota says frequent short trips make the engine warm up again and again, which can lead to poor fuel consumption. In winter, Toyota says the engine will not cut out until the engine and the cabin are warm.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>hybrid car hesitates when switching from electric to gas</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "What causes a real hesitation when the engine kicks in?",
+      "content": "<p>Misfires, a sticking EGR valve, a loose vacuum line at the throttle body, a weak 12-volt battery and an overheated hybrid battery are the documented causes. Toyota has issued service bulletins for several of them on the 2ZR-FXE engine used in the Prius family.</p><ul><li><b>Misfire.</b> Worn spark plugs or a weak coil make the engine stumble as it takes load. Toyota's 2024 Prius guide replaces the spark plugs at 120,000 miles or 144 months. See <a href=\"/how-bad-spark-plugs-affect-gas-mileage-symptoms/\">how bad spark plugs affect gas mileage</a>.</li><li><b>Sticking EGR valve.</b> Toyota's T-SB-0027-16 says excess carbon at the EGR valve can make it stick, so engine speed fluctuates. Owners notice rough idle or a tapping noise from the hybrid transaxle at cold start.</li><li><b>Engine computer logic.</b> Toyota's T-SB-0147-16 describes the same cold-start vibration and tapping with misfire codes on later cars, and changes the engine computer logic to fix it.</li><li><b>Vacuum line at the throttle body.</b> Toyota's T-SB-0041-15 covers a purge VSV/PCV line that separates from the throttle body housing. It can set P0A0F (Engine Failed to Start), P3190 (Poor Engine Power), P3191 and P0171.</li><li><b>Weak 12-volt battery.</b> A low battery changes how the engine starts and stops. See the next sections.</li><li><b>Hot hybrid battery.</b> Toyota's manual says a blocked battery intake vent can make the hybrid battery overheat and reduce its output.</li></ul><div class=\"scroll\"><table><thead><tr><th>Toyota bulletin</th><th>Models</th><th>Symptom</th><th>Codes</th><th>Toyota's fix</th></tr></thead><tbody><tr><td>T-SB-0027-16 (2016)</td><td>2010-2012 Prius, 2012 Prius V, 2012 Prius PHV</td><td>Rough idle vibration or tapping from the transaxle after a cold soak</td><td>P0401</td><td>New EGR valve, harness change, engine ECU update</td></tr><tr><td>T-SB-0147-16 (2016)</td><td>2013-2015 Prius and Prius PHV, 2013-2016 Prius V</td><td>Vibration or tapping at cold start</td><td>P0300-P0304</td><td>Engine computer (ECM) update</td></tr><tr><td>T-SB-0041-15 (2015)</td><td>2010-2013 Prius, 2012-2013 Prius V</td><td>Engine fails to start, poor power</td><td>P0A0F, P3190, P3191, P0171</td><td>New purge VSV, ECM update</td></tr><tr><td>T-SB-0171-13 (2013)</td><td>2012-2014 Prius V</td><td>Check engine light from a dusty battery fan</td><td>P0A80, P0A7F</td><td>Clean fan, replace HV battery, add intake filter</td></tr></tbody></table></div><p>Toyota's EGR bulletin replaces the valve and reprograms the engine computer. It does not list cleaning of the EGR cooler.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>hybrid car hesitates when switching from electric to gas</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "How do you diagnose hybrid hesitation with trouble codes?",
+      "content": "<p>Read the stored and pending codes with a scan tool, then match them to when the hesitation happens. Toyota's manual says the check engine light covers the hybrid system, the electronic engine control system and the electronic throttle control system.</p><ol><li>Note when it happens: cold start only, warm engine, uphill, hard throttle or with the heater on.</li><li>Check the fuel cap. Toyota lists a loose cap as the first thing to check when the light comes on.</li><li>Read the codes with a scan tool that reaches the engine and hybrid modules, and save the freeze frame data.</li><li>Match the codes to the table below.</li><li>Test the 12-volt battery at rest.</li><li>Ask a Toyota dealer to check for bulletins and the engine computer calibration for your VIN.</li></ol>{{product:autel-maxicom-mk808s}}<div class=\"scroll\"><table><thead><tr><th>Code</th><th>Meaning in Toyota bulletins</th><th>Where it points</th></tr></thead><tbody><tr><td>P0300-P0304</td><td>Random/multiple cylinder misfire detected</td><td>Plugs, coils, engine computer update</td></tr><tr><td>P0401</td><td>Exhaust gas recirculation flow insufficient</td><td>Carbon at the EGR valve</td></tr><tr><td>P0171</td><td>System too lean (bank 1)</td><td>Vacuum lines, purge line</td></tr><tr><td>P0A0F and P3191</td><td>Engine failed to start; engine does not start</td><td>Purge VSV line, intake</td></tr><tr><td>P3190</td><td>Poor engine power</td><td>Intake and vacuum lines</td></tr><tr><td>P0A80, P0A7F</td><td>Hybrid battery pack codes</td><td>Battery cooling fan, then the pack</td></tr></tbody></table></div><p>Toyota's manual says the check engine light goes off after several driving trips once a temporary fault clears. If it stays on, Toyota says to contact a dealer as soon as possible. A Bluetooth adapter lets you log codes and live engine data on a phone between visits.</p>{{product:obdlink-mx-plus}}"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "Can a weak 12V battery or hybrid battery cause hesitation?",
+      "content": "<p>Yes, both change how the engine starts and stops. Toyota's Prius manual says that after the 12-volt battery has been discharged, changed or removed, the gasoline engine may not stop even when the car could run on the hybrid battery. If this continues for a few days, Toyota says to contact a dealer.</p><p>A weak 12-volt battery also brings on odd warning lights. Toyota's 2010 Prius repair manual puts a healthy resting voltage at 12.5 to 12.9 volts at 68°F. Read the <a href=\"/signs-of-weak-12v-battery-in-hybrid-car/\">signs of a weak 12V battery in a hybrid car</a> before you chase engine parts.</p>{{product:topdon-bt100-battery-tester}}<p>The hybrid battery needs cool air. Toyota's manual says a blocked intake vent can make the hybrid battery overheat, which reduces its output. Toyota's T-SB-0171-13 covers 2012-2014 Prius V cars that set P0A80 or P0A7F because dust built up in the battery cooling fan. That repair is covered under the hybrid system warranty for 96 months or 100,000 miles.</p><p>Start with the cheap check. See <a href=\"/toyota-hybrid-battery-fan-cleaning-symptoms/\">Toyota hybrid battery fan cleaning</a>, then the <a href=\"/signs-hybrid-battery-is-dying/\">signs a hybrid battery is dying</a>.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>hybrid car hesitates when switching from electric to gas</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "Can a software update fix hybrid hesitation?",
+      "content": "<p>Sometimes. Three of the Toyota bulletins above include a new engine computer calibration, and T-SB-0147-16 relies on it alone. The reflash needs Toyota's Techstream tool or an approved J2534 interface, so it is a dealer or specialist job.</p><ul><li><b>T-SB-0147-16.</b> Toyota modified the engine computer logic to reduce cold-start vibration and misfires. The repair is covered by the Federal Emission Warranty for 96 months or 80,000 miles, and longer for California-spec cars in the listed states.</li><li><b>T-SB-0027-16.</b> Toyota replaces the EGR valve, modifies the harness and reprograms the engine ECU. The repair falls under the 36-month or 36,000-mile basic warranty. The EGR valve gets longer emission coverage on California-spec cars in the listed states.</li><li><b>T-SB-0041-15.</b> Toyota replaces the purge VSV and reprograms the engine computer with the latest calibration.</li></ul><p>Each bulletin applies only to the models, years and VIN ranges it lists. Toyota's EGR bulletin, for example, covers cars built before a production change VIN. NHTSA publishes Toyota's bulletins, so you can read them before you visit a dealer.</p>"
+    },
+    {
+      "heading": "When should a hesitating hybrid go to a technician?",
+      "content": "<p>Book a visit when the hesitation repeats, the check engine light stays on after several trips or the car feels down on power. Toyota says to contact a dealer as soon as possible if the light does not go off after several trips.</p><ul><li><b>Check engine light that stays on.</b> Read the codes and book the dealer.</li><li><b>A hybrid system warning or reduced power.</b> See the <a href=\"/camry-hybrid-check-hybrid-system-warning-light-reset/\">Camry Hybrid \"check hybrid system\" warning</a> and <a href=\"/can-you-drive-a-hybrid-car-with-a-bad-inverter/\">whether you can drive with a bad inverter</a>.</li><li><b>An engine that never stops for days after battery work.</b> Toyota says to contact a dealer.</li></ul><p><b>Safety first.</b> Diagnose with a scan tool and the 12-volt battery only. Orange cables carry high voltage that can kill. The hybrid battery, the inverter and their wiring are a job for a qualified hybrid technician.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/hybrid-car-hesitates-when-switching-from-electric-to-gas-infographic.webp",
+    "alt": "Infographic: why a hybrid hesitates when the gas engine starts. Toyota lists 4 cases when the engine may not shut off: warm-up, a hot or cold hybrid battery, battery charging and the heater on. Slight vibration at engine start is normal. Toyota bulletins: T-SB-0027-16 (P0401, EGR valve, 2010-2012 Prius), T-SB-0147-16 (P0300-P0304, ECM update, 2013-2016 Prius family), T-SB-0041-15 (P0A0F, P3190, purge VSV). Codes P0171, P3190, P0A80 and P0A7F point to vacuum lines and the hybrid battery. Test the 12V battery: 12.5-12.9 V at rest.",
+    "caption": "Normal engine-start behavior, Toyota's bulletins and the codes that point to each cause.",
+    "width": 1200,
+    "height": 3782
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding hybrid car hesitates when switching from electric to gas?",
-      "answer": "The most critical factor is acceleration hesitation during electric-to-gas transition indicates throttle body carbon fouling, worn spark plugs, or dampener spring fatigue in the transaxle input disc. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Why does my Prius shake when the engine starts?",
+      "answer": "A light shake is normal: Toyota's Prius manual says vibration may be felt when the gasoline engine starts or stops. A strong shake after the car sits overnight, with a check engine light, matches Toyota bulletins for 2010-2016 Prius models and needs a code scan."
     },
     {
-      "question": "Can ignoring issues with hybrid car hesitates when switching from electric to gas cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Why does my hybrid's engine start right after I turn it on?",
+      "answer": "Because it is cold. Toyota's Prius manual says the engine starts automatically after a short period to warm up after a cold start, and EV drive mode is not available until then. A hot or cold hybrid battery, battery charging or the heater can also keep it running."
     },
     {
-      "question": "How often should hybrid car hesitates when switching from electric to gas be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Does the heater make a hybrid's engine run more?",
+      "answer": "Yes. Toyota lists the heater as one of the conditions in which the gas engine may not stop automatically. In winter, Toyota says the engine will not cut out until the engine and the cabin are warm, so short winter trips use more fuel."
     },
     {
-      "question": "Does addressing hybrid car hesitates when switching from electric to gas directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Can a new 12V battery change how my hybrid drives?",
+      "answer": "For a while, yes. Toyota's Prius manual says that after the 12-volt battery has been discharged, changed or removed, the gas engine may not stop even when the car could run on the hybrid battery. If this lasts a few days, Toyota says to contact a dealer."
+    },
+    {
+      "question": "Is a hybrid hesitation repair covered by Toyota's warranty?",
+      "answer": "It depends on the cause and the car. Toyota's T-SB-0147-16 engine computer update for 2013-2016 Prius family cars is covered by the Federal Emission Warranty for 96 months or 80,000 miles. The 2010-2012 EGR bulletin falls under the 36-month or 36,000-mile basic warranty."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Toyota Prius owner's manual, 2ZR-FXE engine: hybrid system and EV drive mode (Toyota Canada)",
+      "url": "https://www.toyota.ca/content/dam/toyota/documents/manuals/en/OM47A26U/OM47A26U.pdf"
+    },
+    {
+      "name": "Toyota T-SB-0027-16: MIL ON DTC P0401 and/or rattle after cold soak (NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10134238-9999.pdf"
+    },
+    {
+      "name": "Toyota T-SB-0147-16: Vibration/tapping and/or misfire after cold soak (NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10132859-9999.pdf"
+    },
+    {
+      "name": "Toyota T-SB-0041-15: DTC P0A0F, P3190, P3191, P0171 due to purge VSV vacuum line separation (NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10111294-9999.pdf"
+    },
+    {
+      "name": "Toyota T-SB-0171-13: DTC P0A80 or P0A7F due to dust or debris in HV battery cooling fan (NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10131823-9999.pdf"
+    },
+    {
+      "name": "Toyota 2024 Prius Warranty & Maintenance Guide",
+      "url": "https://www.toyota.com/content/dam/toyota/brochures/pdf/2024/T-MMS-24Prius.pdf"
+    },
+    {
+      "name": "SAE 2010-01-0831: Development of exhaust and evaporative emissions systems for Toyota THS II plug-in hybrid",
+      "url": "https://saemobilus.sae.org/articles/development-exhaust-evaporative-emissions-systems-toyota-ths-ii-plug-hybrid-electric-vehicle-2010-01-0831"
+    },
+    {
+      "name": "Toyota 2010 Prius repair manual: auxiliary battery inspection (copy hosted by PriusChat)",
+      "url": "https://attachments.priuschat.com/attachment-files/2015/04/73734_12VDC-Battery-2010-Toyota-Prius-Repair-Manual.pdf"
     }
   ]
 }

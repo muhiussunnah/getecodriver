@@ -1,0 +1,71 @@
+{
+  "file": "../assets/images/how-to-jumpstart-a-hybrid-car-dead-12v-battery-cable-order.webp",
+  "slug": "how-to-jumpstart-a-hybrid-car-dead-12v-battery",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Hybrid jump start",
+  "title": "Four clamps, in this order, then wait 5 minutes",
+  "subtitle": "Toyota's owner's manual order for jumping a hybrid with a dead 12-volt battery.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Connect (hood open, both cars off)",
+          "type": "steps",
+          "items": [
+            {
+              "title": "Red to your jump terminal",
+              "text": "Under-hood fuse box, or the 12V + post."
+            },
+            {
+              "title": "Red to donor positive (+)",
+              "text": "The second car's battery terminal."
+            },
+            {
+              "title": "Black to donor negative (-)",
+              "text": "The second car's battery terminal."
+            },
+            {
+              "title": "Black to bare metal on your car",
+              "text": "Solid, unpainted, away from the terminal."
+            }
+          ]
+        },
+        {
+          "title": "Then start",
+          "type": "steps",
+          "items": [
+            {
+              "title": "Donor runs about 5 minutes",
+              "text": "Engine speed raised slightly."
+            },
+            {
+              "title": "Press POWER",
+              "text": "Brake on; check that READY lights."
+            },
+            {
+              "title": "Remove in reverse order",
+              "text": "Black from your car comes off first."
+            },
+            {
+              "title": "Get the battery checked",
+              "text": "Toyota: see a dealer soon."
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Never:",
+      "tone": "bad",
+      "text": "Clamp onto orange high-voltage cables, push-start a hybrid, or use the jump terminal to jump another car."
+    }
+  ],
+  "source": "Toyota owner's manuals: 2010-2015 Prius, 2019-2022 Prius, Camry Hybrid, RAV4 Hybrid, 2023 Crown"
+}

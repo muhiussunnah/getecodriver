@@ -1,0 +1,151 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-to-jumpstart-a-hybrid-car-dead-12v-battery-infographic.webp",
+  "slug": "how-to-jumpstart-a-hybrid-car-dead-12v-battery",
+  "kicker": "Dead 12-volt battery",
+  "title": "How to jump-start a hybrid car safely",
+  "subtitle": "Toyota's jump points, cable order and timing, and jump pack rules.",
+  "hero": {
+    "value": "5 min",
+    "label": "Toyota says to let the donor car run slightly fast for about 5 minutes before you start the hybrid system",
+    "note": "Toyota hybrid owner's manuals"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Where the red clamp goes",
+      "icon": "car",
+      "columns": [
+        "Model",
+        "12V battery",
+        "Red clamp to"
+      ],
+      "rows": [
+        [
+          "2005 Prius (Gen 2)",
+          "Luggage area",
+          "Jump terminal, under hood"
+        ],
+        [
+          "2010-2015 Prius",
+          "Right side, luggage area",
+          "Jump terminal, under hood"
+        ],
+        [
+          "2019-2022 Prius",
+          "Engine compartment",
+          "12V battery + post"
+        ],
+        [
+          "Camry Hybrid (2AR-FXE)",
+          "Right side of trunk",
+          "Jump terminal, under hood"
+        ],
+        [
+          "RAV4 Hybrid (2016-2018)",
+          "Left side, luggage area",
+          "Jump terminal, under hood"
+        ],
+        [
+          "2023 Crown",
+          "Right side of trunk",
+          "Jump terminal, under hood"
+        ]
+      ],
+      "note": "From Toyota owner's manuals. Check your own manual: locations change by model and year."
+    },
+    {
+      "type": "steps",
+      "title": "Toyota's cable order",
+      "icon": "spark",
+      "items": [
+        {
+          "title": "Red to your car",
+          "text": "The jump terminal or the 12V + post.",
+          "icon": "spark"
+        },
+        {
+          "title": "Red to the donor",
+          "text": "The donor battery's + terminal.",
+          "icon": "spark"
+        },
+        {
+          "title": "Black to the donor",
+          "text": "The donor battery's - terminal.",
+          "icon": "tool"
+        },
+        {
+          "title": "Black to bare metal",
+          "text": "Unpainted metal on your car, away from the terminal.",
+          "icon": "tool"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Jump pack rules (NOCO GB40)",
+      "icon": "tool",
+      "items": [
+        {
+          "value": "12 V",
+          "label": "lead-acid batteries only, NOCO says",
+          "icon": "info",
+          "tone": "blue"
+        },
+        {
+          "value": "30 sec",
+          "label": "most it may need to stay connected before a start",
+          "icon": "clock",
+          "tone": "amber"
+        },
+        {
+          "value": "5 tries",
+          "label": "at most in 15 minutes, then rest it 15 minutes",
+          "icon": "alert",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Can a hybrid give a jump?",
+      "icon": "law",
+      "left": {
+        "title": "Receive a jump",
+        "icon": "check",
+        "tone": "green",
+        "value": "Yes",
+        "caption": "from a car or jump pack",
+        "points": [
+          "Use the jump terminal",
+          "Donor runs about 5 minutes",
+          "Then press POWER"
+        ]
+      },
+      "right": {
+        "title": "Give a jump",
+        "icon": "alert",
+        "tone": "red",
+        "value": "No",
+        "caption": "not through the jump terminal",
+        "points": [
+          "Terminal is for charging only",
+          "No push-starting either",
+          "Use a jump pack instead"
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Safety first",
+      "text": "Touch only the jump terminal, the 12-volt battery and a bare metal ground point. Orange cables carry high voltage that can kill: never clamp onto them. Wear safety glasses, keep flames away and keep the cables clear of the cooling fans.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "Toyota owner's manuals: 2005 Prius, 2010-2015 Prius, 2019-2022 Prius, Camry Hybrid, RAV4 Hybrid, 2023 Crown",
+    "NOCO GB40 user guide",
+    "Toyota Prius Emergency Response Guide"
+  ]
+}

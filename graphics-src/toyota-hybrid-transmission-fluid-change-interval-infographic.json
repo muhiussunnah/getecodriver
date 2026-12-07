@@ -1,0 +1,90 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/toyota-hybrid-transmission-fluid-change-interval-infographic.webp",
+  "slug": "toyota-hybrid-transmission-fluid-change-interval",
+  "kicker": "Toyota hybrid transaxle fluid",
+  "title": "When to change Toyota hybrid transmission fluid",
+  "subtitle": "What Toyota's maintenance guides and repair manuals say for the Prius, Camry Hybrid and RAV4 Hybrid.",
+  "hero": {
+    "value": "60,000 mi",
+    "label": "replacement interval when you mainly tow, use a car-top carrier or carry heavy loads",
+    "note": "Toyota Warranty & Maintenance Guides"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Toyota's schedule by model",
+      "icon": "clock",
+      "columns": ["Model and guide", "Normal driving", "Towing or heavy loads"],
+      "rows": [
+        ["Prius, 2024 guide", "Inspect every 30,000 mi", "Replace every 60,000 mi"],
+        ["RAV4 Hybrid, 2024 guide", "Inspect every 30,000 mi", "Replace every 60,000 mi"],
+        ["Camry, 2025 guide", "Inspect every 30,000 mi", "Replace every 60,000 mi"]
+      ],
+      "note": "Toyota: do the towing items only if most of your driving is done that way."
+    },
+    {
+      "type": "compare",
+      "title": "Use the fluid your manual names",
+      "icon": "drop",
+      "left": {
+        "title": "ATF WS",
+        "icon": "drop",
+        "tone": "green",
+        "value": "WS",
+        "caption": "Toyota Genuine ATF WS",
+        "points": ["Earlier Prius models", "2AR-FXE RAV4 Hybrid", "Other fluids may damage it"]
+      },
+      "right": {
+        "title": "e-Transaxle Fluid TE",
+        "icon": "drop",
+        "tone": "amber",
+        "value": "TE",
+        "caption": "Toyota Genuine e-Transaxle Fluid TE",
+        "points": ["2023-2024 Prius and Prius Prime", "Not interchangeable with WS (ENEOS)", "Wrong fluid: noise or vibration"]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "Reference fill volumes",
+      "icon": "layers",
+      "items": [
+        {"value": "3.3 L", "label": "2010 Prius transaxle (3.5 qt)", "icon": "drop", "tone": "green"},
+        {"value": "3.8 L", "label": "2AR-FXE RAV4 Hybrid front (4.0 qt)", "icon": "drop", "tone": "blue"},
+        {"value": "1.4 L", "label": "2023-2024 Prius AWD rear unit (1.5 qt)", "icon": "drop", "tone": "amber"}
+      ],
+      "note": "Toyota calls these reference amounts: fill to the level, not to the number."
+    },
+    {
+      "type": "fact",
+      "title": "Why many shops change it sooner",
+      "text": "ENEOS, a factory-fill fluid supplier, suggests a drain-and-fill every 40,000 to 60,000 miles as prevention. That is a fluid seller's advice, not Toyota's schedule.",
+      "icon": "info",
+      "tone": "blue"
+    },
+    {
+      "type": "steps",
+      "title": "How the change is done",
+      "icon": "tool",
+      "items": [
+        {"title": "Car level, on jack stands", "text": "2023-2024 Prius: within 1 degree.", "icon": "car"},
+        {"title": "Drain at the drain plug", "text": "10 mm hex socket, new gasket.", "icon": "tool"},
+        {"title": "Fill slowly at the side plug", "text": "To 0-10 mm below the opening.", "icon": "drop"},
+        {"title": "Torque the plugs", "text": "29 ft-lbf on a 2010 Prius.", "icon": "check"}
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Safety first",
+      "text": "Orange cables carry high voltage that can kill. Never touch them while you work under a hybrid. If you are not sure, have a Toyota dealer or a qualified hybrid technician do the job.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "Toyota 2024 Prius, 2024 RAV4 Hybrid and 2025 Camry Warranty & Maintenance Guides",
+    "Toyota 2010 and 2023-2024 Prius repair manuals",
+    "Toyota Prius and RAV4 Hybrid owner's manuals",
+    "ENEOS USA"
+  ]
+}

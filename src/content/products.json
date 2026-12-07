@@ -1389,6 +1389,106 @@
         "No iPhone support",
         "No Ford MS-CAN or GM SW-CAN access (MX+ needed)"
       ]
+    },
+    "toyota-genuine-atf-ws": {
+      "name": "Toyota Genuine ATF WS Automatic Transmission Fluid (00289-ATFWS, 1 qt)",
+      "short": "Toyota Genuine ATF WS",
+      "image": "/assets/images/products/toyota-genuine-atf-ws.svg",
+      "illustration": true,
+      "query": "Toyota Genuine ATF WS 00289-ATFWS quart",
+      "bestFor": "Toyota hybrids whose manual names ATF WS",
+      "score": 9.5,
+      "specs": [
+        "Toyota part number 00289-ATFWS",
+        "1-quart bottle",
+        "Replaces earlier part 08886-02305",
+        "Named in older Prius and RAV4 Hybrid manuals"
+      ],
+      "blurb": "The fluid Toyota's owner's manuals name for the hybrid transaxle in earlier Prius, Camry Hybrid and RAV4 Hybrid models. Check your manual first: Toyota's repair manual for the 2023-2024 Prius calls for e-Transaxle Fluid TE instead.",
+      "pros": [
+        "The exact fluid Toyota specifies for these transaxles",
+        "Sold by the quart, so you buy only what you need",
+        "Same part number at Toyota and Lexus parts counters"
+      ],
+      "cons": [
+        "Wrong fluid for 2023-and-newer Prius models",
+        "Most hybrid transaxles need about four quarts"
+      ]
+    },
+    "lumax-lx-1341-oil-pump": {
+      "name": "Lumax LX-1341 Multi-Purpose Oil Pump",
+      "short": "Lumax LX-1341 Oil Pump",
+      "image": "/assets/images/products/lumax-lx-1341-oil-pump.svg",
+      "illustration": true,
+      "query": "Lumax LX-1341 multi purpose oil pump",
+      "bestFor": "Filling a side-mounted transaxle fill plug slowly",
+      "score": 9.1,
+      "specs": [
+        "Lever-action hand pump",
+        "1-quart bottle",
+        "Long discharge tube",
+        "For light to medium viscosity fluids"
+      ],
+      "blurb": "Toyota hybrid transaxles fill through a plug on the side of the case, so you need a pump and a tube. Toyota's own procedure for the 2023-2024 Prius says to pump slowly, about one stroke every 2 seconds.",
+      "pros": [
+        "Reaches a side fill plug from under the car",
+        "Small strokes make a slow fill easy",
+        "Also works for gear oil and differentials"
+      ],
+      "cons": [
+        "Many strokes to move a full quart",
+        "Clean it well before switching fluid types"
+      ]
+    },
+    "millercat-prius-cat-shield": {
+      "name": "MillerCAT Cat Shield for Toyota Prius",
+      "short": "MillerCAT Prius Cat Shield",
+      "image": "/assets/images/products/millercat-prius-cat-shield.svg",
+      "illustration": true,
+      "query": "MillerCAT Cat Shield Toyota Prius catalytic converter shield",
+      "bestFor": "A plate made for your exact Prius generation",
+      "score": 9.6,
+      "specs": [
+        "Versions for Prius Gen 1 to Gen 5, Prius V and Prius C",
+        "304 stainless steel (16 gauge) or 5052 aluminum (12 gauge)",
+        "Tamper-proof screws as standard",
+        "Gen 3 and Prius V versions add a resonator cover"
+      ],
+      "blurb": "A model-specific plate that covers the catalytic converter area under the car. MillerCAT sells a separate version for each Prius generation, Prius V and Prius C, and it recommends professional installation.",
+      "pros": [
+        "Cut for one Prius generation, not a universal fit",
+        "Gen 3 and Prius V versions are fully bolt-on",
+        "Choice of stainless steel or aluminum on most versions"
+      ],
+      "cons": [
+        "Gen 1 and Prius C versions need drilling and rivet nuts",
+        "Listed for cars with the factory (OEM) converter"
+      ]
+    },
+    "catclamp-catalytic-converter-lock": {
+      "name": "CatClamp Catalytic Converter Lock",
+      "short": "CatClamp Converter Lock",
+      "image": "/assets/images/products/catclamp-catalytic-converter-lock.svg",
+      "illustration": true,
+      "query": "CatClamp catalytic converter lock",
+      "bestFor": "A cage when no shield fits your car",
+      "score": 9.2,
+      "specs": [
+        "Fits converter pipes 1.75 to 3 inches across",
+        "Wire rope cage tied to the frame",
+        "Split-collar ends clamp on each pipe",
+        "Made in the USA; stainless steel MAXX version"
+      ],
+      "blurb": "A cage of wire rope held by two collars, one on each pipe next to the converter. The ropes tie the converter to the car's frame, so the maker designed it to stay put even if the pipes are cut.",
+      "pros": [
+        "Universal fit by pipe size, from 1.75 to 3 inches",
+        "Ties the converter to the frame",
+        "Bolt-on collars, no welding"
+      ],
+      "cons": [
+        "No Prius fit list by generation",
+        "Standard version has a 1-year warranty (MAXX: lifetime)"
+      ]
     }
   },
   "categoryDefaults": {

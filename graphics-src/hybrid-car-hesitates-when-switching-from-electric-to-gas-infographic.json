@@ -1,0 +1,148 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/hybrid-car-hesitates-when-switching-from-electric-to-gas-infographic.webp",
+  "slug": "hybrid-car-hesitates-when-switching-from-electric-to-gas",
+  "kicker": "Hybrid engine start",
+  "title": "Why a hybrid hesitates when the gas engine starts",
+  "subtitle": "What Toyota calls normal, the faults its bulletins name and the codes that point to each one.",
+  "hero": {
+    "value": "4 cases",
+    "label": "when Toyota says the gas engine may not shut off: warm-up, a hot or cold hybrid battery, battery charging and the heater on",
+    "note": "Toyota Prius owner's manual (2ZR-FXE)"
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Normal blend or a fault?",
+      "icon": "car",
+      "left": {
+        "title": "Normal",
+        "icon": "check",
+        "tone": "green",
+        "value": "OK",
+        "caption": "Toyota: not a malfunction",
+        "points": [
+          "Slight vibration at engine start or stop",
+          "Engine starts soon after a cold start",
+          "EV mode ends on hills or a firm pedal"
+        ]
+      },
+      "right": {
+        "title": "Fault",
+        "icon": "alert",
+        "tone": "red",
+        "value": "Scan",
+        "caption": "read the codes first",
+        "points": [
+          "Stumble that repeats or gets worse",
+          "Check engine light is on",
+          "Rough idle or tapping after a cold soak"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Toyota bulletins on rough or weak starts",
+      "icon": "tool",
+      "columns": [
+        "Bulletin",
+        "Models",
+        "Codes and fix"
+      ],
+      "rows": [
+        [
+          "T‑SB‑0027‑16",
+          "2010-2012 Prius, 2012 Prius V and PHV",
+          "P0401; new EGR valve, ECU update"
+        ],
+        [
+          "T‑SB‑0147‑16",
+          "2013-2015 Prius, Prius PHV; 2013-2016 Prius V",
+          "P0300-P0304; ECM update"
+        ],
+        [
+          "T‑SB‑0041‑15",
+          "2010-2013 Prius, 2012-2013 Prius V",
+          "P0A0F, P3190; purge VSV, ECM update"
+        ]
+      ],
+      "note": "Bulletins apply only to the listed models and VIN ranges. Dealers check them by VIN."
+    },
+    {
+      "type": "table",
+      "title": "Codes that point to the cause",
+      "icon": "info",
+      "columns": [
+        "Code",
+        "Meaning in Toyota bulletins",
+        "Look at"
+      ],
+      "rows": [
+        [
+          "P0300‑P0304",
+          "Random/multiple cylinder misfire",
+          "Plugs, coils, ECM update"
+        ],
+        [
+          "P0401",
+          "EGR flow insufficient",
+          "EGR valve carbon"
+        ],
+        [
+          "P0171",
+          "System too lean",
+          "Vacuum lines, purge line"
+        ],
+        [
+          "P3190",
+          "Poor engine power",
+          "Intake and vacuum lines"
+        ],
+        [
+          "P0A80, P0A7F",
+          "Hybrid battery pack codes",
+          "Battery cooling fan, pack"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to diagnose it",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Note when it happens",
+          "text": "Cold start, warm engine, hill or hard throttle.",
+          "icon": "clock"
+        },
+        {
+          "title": "Read the codes",
+          "text": "Include pending codes and freeze frame data.",
+          "icon": "info"
+        },
+        {
+          "title": "Test the 12V battery",
+          "text": "Toyota: 12.5-12.9 V at rest on a 2010 Prius.",
+          "icon": "spark"
+        },
+        {
+          "title": "Ask about bulletins",
+          "text": "A dealer can check your ECM calibration.",
+          "icon": "tool"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Safety first",
+      "text": "Diagnose with a scan tool and the 12-volt battery only. Orange cables carry high voltage that can kill: leave the hybrid battery, inverter and their wiring to a qualified hybrid technician.",
+      "icon": "alert",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "Toyota Prius owner's manual (2ZR-FXE)",
+    "Toyota T-SB-0027-16, T-SB-0147-16, T-SB-0041-15 and T-SB-0171-13 (via NHTSA)",
+    "Toyota 2010 Prius repair manual (12V battery)"
+  ]
+}

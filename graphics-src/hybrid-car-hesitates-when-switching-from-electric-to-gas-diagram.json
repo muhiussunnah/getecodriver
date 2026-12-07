@@ -1,0 +1,62 @@
+{
+  "file": "../assets/images/hybrid-car-hesitates-when-switching-from-electric-to-gas-normal-vs-fault.webp",
+  "slug": "hybrid-car-hesitates-when-switching-from-electric-to-gas",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Hybrid engine start",
+  "title": "Normal blend or a fault? Read the pattern",
+  "subtitle": "What Toyota's Prius owner's manual calls normal, and what Toyota bulletins treat as a fault.",
+  "blocks": [
+    {
+      "type": "compare",
+      "left": {
+        "title": "Normal, per Toyota",
+        "tone": "ok",
+        "points": [
+          "Slight vibration as the engine starts or stops",
+          "Engine starts soon after a cold start to warm up",
+          "Engine stays on with the heater or a low battery",
+          "EV mode ends on a hill or with a firm pedal"
+        ]
+      },
+      "right": {
+        "title": "Get it checked",
+        "tone": "bad",
+        "points": [
+          "Stumble or shake that repeats or gets worse",
+          "Check engine light or stored trouble codes",
+          "Rough idle or tapping after a cold soak",
+          "Weak power with code P3190 (Poor Engine Power)"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "4 cases",
+          "label": "when Toyota says the engine may not stop",
+          "tone": "ok"
+        },
+        {
+          "value": "120,000 mi",
+          "label": "Toyota's spark plug interval, 2024 Prius",
+          "tone": "teal"
+        },
+        {
+          "value": "P0401",
+          "label": "EGR flow code tied to a sticking valve",
+          "tone": "bad"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Toyota bulletins:",
+      "text": "P0401 and a sticking EGR valve (2010-2012 Prius); P0300-P0304 cold-start misfire fixed by an ECM update (2013-2016 Prius family).",
+      "tone": "warn"
+    }
+  ],
+  "source": "Toyota Prius owner's manual (2ZR-FXE); Toyota T-SB-0027-16, T-SB-0147-16 and T-SB-0041-15 via NHTSA"
+}

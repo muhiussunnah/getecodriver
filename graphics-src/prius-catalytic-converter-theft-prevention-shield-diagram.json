@@ -1,0 +1,76 @@
+{
+  "file": "../assets/images/prius-catalytic-converter-theft-prevention-shield-theft-claims.webp",
+  "slug": "prius-catalytic-converter-theft-prevention-shield",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Catalytic converter theft",
+  "title": "Theft claims peaked in 2022, then fell fast",
+  "subtitle": "State Farm catalytic converter theft claims by year, plus NICB's national peak.",
+  "blocks": [
+    {
+      "type": "bars",
+      "unit": "",
+      "max": 50000,
+      "items": [
+        {
+          "label": "2019",
+          "value": 2500,
+          "text": "2,500",
+          "tone": "ok"
+        },
+        {
+          "label": "2020",
+          "value": 10000,
+          "text": "10,000",
+          "tone": "warn"
+        },
+        {
+          "label": "2021",
+          "value": 32000,
+          "text": "32,000",
+          "tone": "bad"
+        },
+        {
+          "label": "2022",
+          "value": 45000,
+          "text": "45,000 (peak)",
+          "tone": "bad"
+        },
+        {
+          "label": "2023",
+          "value": 21200,
+          "text": "21,200",
+          "tone": "warn"
+        },
+        {
+          "label": "2024, Jan-Jun",
+          "value": 3800,
+          "text": "3,800+ (half year)",
+          "tone": "ok"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "64,701",
+          "label": "NICB theft claims nationwide in 2022",
+          "tone": "bad"
+        },
+        {
+          "value": "-74%",
+          "label": "State Farm claims, first half of 2024 vs 2023",
+          "tone": "ok"
+        },
+        {
+          "value": "No. 1",
+          "label": "Prius on NICB's California target list",
+          "tone": "teal"
+        }
+      ]
+    }
+  ],
+  "source": "State Farm news release, Sept. 10, 2024; NICB news release, May 10, 2023; NICB West region (California)"
+}
