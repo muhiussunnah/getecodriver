@@ -1,0 +1,156 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/can-you-leave-an-ev-plugged-in-when-going-on-vacation-infographic.webp",
+  "slug": "can-you-leave-an-ev-plugged-in-when-going-on-vacation",
+  "kicker": "EV on vacation",
+  "title": "Can you leave an EV plugged in while you travel?",
+  "subtitle": "What the makers say, how much charge an unplugged EV loses, and a checklist before you go.",
+  "hero": {
+    "value": "50%",
+    "label": "the storage charge level Tesla and Ford give for long periods away",
+    "note": "Tesla: keep it plugged in if possible and hold 50% with the charge settings"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "What the makers say",
+      "icon": "info",
+      "columns": [
+        "Maker",
+        "Storage guidance"
+      ],
+      "rows": [
+        [
+          "Tesla",
+          "Plug in; hold about 50%; avoid 0% and 100%"
+        ],
+        [
+          "Ford",
+          "About 50% for 30+ days"
+        ],
+        [
+          "Hyundai",
+          "Charge every 3 months; stay above 10%"
+        ],
+        [
+          "Kia",
+          "Charge every 3 months"
+        ],
+        [
+          "Chevrolet",
+          "Do not store full or empty"
+        ],
+        [
+          "Nissan",
+          "Not below -13°F for over 7 days"
+        ]
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Charge lost while parked unplugged",
+      "icon": "clock",
+      "unit": "%",
+      "max": 32,
+      "items": [
+        {
+          "label": "Tesla, 7 days",
+          "value": 7,
+          "text": "7%",
+          "tone": "blue"
+        },
+        {
+          "label": "Tesla, 14 days",
+          "value": 14,
+          "text": "14%",
+          "tone": "amber"
+        },
+        {
+          "label": "Tesla, 30 days",
+          "value": 30,
+          "text": "30%",
+          "tone": "red"
+        },
+        {
+          "label": "Kia EV6, 28 days",
+          "value": 2,
+          "text": "2%",
+          "tone": "green"
+        }
+      ],
+      "note": "Tesla: about 1% a day (manual); 7 and 30 days are our arithmetic. Kia EV6: InsideEVs, 80% to 78%."
+    },
+    {
+      "type": "compare",
+      "title": "Plugged in or unplugged?",
+      "icon": "spark",
+      "left": {
+        "title": "Plugged in",
+        "icon": "check",
+        "tone": "green",
+        "value": "Limit 50%",
+        "caption": "held by the charge settings",
+        "points": [
+          "Tesla's main battery advice",
+          "Needs a sound, dedicated outlet"
+        ]
+      },
+      "right": {
+        "title": "Unplugged",
+        "icon": "alert",
+        "tone": "amber",
+        "value": "1% a day",
+        "caption": "Tesla's drain estimate",
+        "points": [
+          "Start high enough for the days away",
+          "Never return near 0%"
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Protect the 12-volt battery",
+      "text": "It runs the computers and locks. Tesla warns a car left at 0% may need a jump start or a new low-voltage battery. Ford says to disconnect it for storage over 30 days.",
+      "icon": "alert",
+      "tone": "amber"
+    },
+    {
+      "type": "steps",
+      "title": "Checklist before you leave",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Plug into a sound outlet",
+          "text": "No extension cords or power strips.",
+          "icon": "spark"
+        },
+        {
+          "title": "Set the limit near 50%",
+          "text": "Or the level in your manual.",
+          "icon": "percent"
+        },
+        {
+          "title": "Turn off wake-up features",
+          "text": "Such as Tesla Sentry Mode at home.",
+          "icon": "eye"
+        },
+        {
+          "title": "Check the 12-volt battery",
+          "text": "Test it before a long trip.",
+          "icon": "tool"
+        },
+        {
+          "title": "Park out of extremes",
+          "text": "Garage or shade if you can.",
+          "icon": "thermo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Tesla Model Y Owner's Manual: High Voltage Battery Information",
+    "Ford EV long-term storage; Hyundai and Kia owner's manuals",
+    "Chevrolet EV battery care; Nissan LEAF quick reference guide",
+    "InsideEVs (Kia EV6, 28 days); AAA Club Alliance"
+  ]
+}

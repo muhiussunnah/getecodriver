@@ -1,0 +1,83 @@
+{
+  "file": "../assets/images/can-you-leave-an-ev-plugged-in-when-going-on-vacation-parked-drain.webp",
+  "slug": "can-you-leave-an-ev-plugged-in-when-going-on-vacation",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "EV on vacation",
+  "title": "Unplugged, a Tesla can lose about 1% of charge a day",
+  "subtitle": "Charge lost while parked unplugged, and the storage levels makers give for long trips away.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Charge lost unplugged (Tesla: about 1%/day)",
+          "type": "bars",
+          "unit": "%",
+          "max": 32,
+          "items": [
+            {
+              "label": "Tesla, 7 days",
+              "value": 7,
+              "text": "about 7%",
+              "tone": "teal"
+            },
+            {
+              "label": "Tesla, 14 days",
+              "value": 14,
+              "text": "about 14%",
+              "tone": "warn"
+            },
+            {
+              "label": "Tesla, 30 days",
+              "value": 30,
+              "text": "about 30%",
+              "tone": "bad"
+            },
+            {
+              "label": "Kia EV6, 28 days",
+              "value": 2,
+              "text": "2% (80 to 78%)",
+              "tone": "ok"
+            }
+          ]
+        },
+        {
+          "title": "Storage charge level by maker",
+          "type": "table",
+          "columns": [
+            "Maker",
+            "Guidance"
+          ],
+          "rows": [
+            [
+              "Tesla",
+              "About 50%, plugged in"
+            ],
+            [
+              "Ford",
+              "About 50% for 30+ days"
+            ],
+            [
+              "Hyundai",
+              "70-80% (rep, via AAA)"
+            ],
+            [
+              "Hyundai, Kia",
+              "Charge every 3 months"
+            ],
+            [
+              "Chevrolet",
+              "Not full, not empty"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    }
+  ],
+  "source": "Tesla Model Y manual; InsideEVs (Kia EV6); Ford; Hyundai and Kia manuals; AAA; Chevrolet; our arithmetic at 1%/day"
+}

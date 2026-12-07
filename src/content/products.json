@@ -764,6 +764,106 @@
         "Listed as user-suggested, not developer-tested, for Dr. Prius",
         "Hybrid data still depends on the app and the car"
       ]
+    },
+    "lectron-explorer-level-1-2-charger": {
+      "name": "Lectron Explorer Portable Level 1 & 2 EV Charger (NEMA 5-15 and 14-50)",
+      "short": "Lectron Explorer Level 1 & 2",
+      "image": "/assets/images/products/lectron-explorer-level-1-2-charger.svg",
+      "illustration": true,
+      "query": "Lectron Explorer portable level 1 2 EV charger NEMA 5-15 14-50",
+      "bestFor": "One cord for 120-volt and 240-volt outlets on the road",
+      "score": 9.5,
+      "specs": [
+        "12 A on 120 V, 24 A on 240 V (base version)",
+        "Interchangeable NEMA 5-15 and 14-50 plugs",
+        "20 ft cable, IP67",
+        "Operating range -22°F to 122°F"
+      ],
+      "blurb": "Lectron's Explorer swaps between a household NEMA 5-15 plug and a NEMA 14-50 plug, so one charger covers a standard outlet at a relative's house and a 50-amp outlet at a campground.",
+      "pros": [
+        "Click-on plugs for 120 V and 240 V outlets",
+        "IP67 rating and a cold-weather operating range",
+        "J1772 and NACS versions listed"
+      ],
+      "cons": [
+        "Base version tops out at 24 A on 240 V",
+        "Higher-amp versions are separate models"
+      ]
+    },
+    "tesla-gen-3-mobile-connector": {
+      "name": "Tesla Mobile Connector (Gen 3)",
+      "short": "Tesla Mobile Connector",
+      "image": "/assets/images/products/tesla-gen-3-mobile-connector.svg",
+      "illustration": true,
+      "query": "Tesla Gen 3 Mobile Connector NEMA 14-50 adapter",
+      "bestFor": "Tesla and other NACS-port cars",
+      "score": 9.4,
+      "specs": [
+        "Up to 32 A (7.6 kW) on 14-50 or 6-50",
+        "Swappable adapters from 5-15 to 14-50",
+        "20 ft cable",
+        "Type 4X enclosure"
+      ],
+      "blurb": "Tesla's Mobile Connector takes snap-in outlet adapters and sets its current from the adapter, from 12 A on a 5-15 outlet to 32 A on a 14-50 or 6-50.",
+      "pros": [
+        "Widest set of outlet adapters",
+        "Adapter sets the safe current automatically",
+        "Type 4X enclosure, -22°F to 122°F operating range"
+      ],
+      "cons": [
+        "NACS connector only",
+        "Most adapters are sold separately"
+      ]
+    },
+    "megear-flex-ac-charger": {
+      "name": "MEGEAR Flex-AC Level 1-2 J1772 EV Charger (40 A, NEMA 5-15 and 14-50)",
+      "short": "MEGEAR Flex-AC",
+      "image": "/assets/images/products/megear-flex-ac-charger.svg",
+      "illustration": true,
+      "query": "MEGEAR Flex-AC level 1-2 J1772 EV charger 40 amp NEMA 14-50 5-15",
+      "bestFor": "App scheduling on a 40-amp portable unit",
+      "score": 8.9,
+      "specs": [
+        "Up to 40 A on 240 V",
+        "NEMA 5-15 and 14-50 plugs",
+        "22 ft cable",
+        "UL and CSA certified per Megear"
+      ],
+      "blurb": "Megear's Flex-AC charges on 120 volts or at up to 40 amps on a 240-volt outlet, with a Wi-Fi app for schedules.",
+      "pros": [
+        "40 A on a 14-50 outlet",
+        "App scheduling for cheap hours",
+        "Two-year warranty per Megear"
+      ],
+      "cons": [
+        "Megear's own store listed it out of stock when checked",
+        "No IP rating published"
+      ]
+    },
+    "ford-mobile-power-cord": {
+      "name": "Ford Mobile Power Cord (Level 1 and Level 2)",
+      "short": "Ford Mobile Power Cord",
+      "image": "/assets/images/products/ford-mobile-power-cord.svg",
+      "illustration": true,
+      "query": "Ford Mobile Power Cord level 1 level 2 EV charger",
+      "bestFor": "Ford EV owners who want the maker's own cord",
+      "score": 8.7,
+      "specs": [
+        "Plug-in, 120 V and 240 V",
+        "Up to 30/32 A",
+        "20 ft cord",
+        "Weatherproof"
+      ],
+      "blurb": "Ford's own portable cord charges on 120 or 240 volts; Ford lists about 20 miles of range per hour on 240 volts for a 2025 Mustang Mach-E.",
+      "pros": [
+        "Sold through Ford accessories and dealers",
+        "Weatherproof per Ford",
+        "Range figures published for Ford EVs"
+      ],
+      "cons": [
+        "No app or Wi-Fi",
+        "Ford's table does not list the 240-volt plug type"
+      ]
     }
   },
   "categoryDefaults": {

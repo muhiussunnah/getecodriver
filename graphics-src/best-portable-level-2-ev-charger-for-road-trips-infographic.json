@@ -1,0 +1,80 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/best-portable-level-2-ev-charger-for-road-trips-infographic.webp",
+  "slug": "best-portable-level-2-ev-charger-for-road-trips",
+  "kicker": "Road-trip charging",
+  "title": "Picking a portable Level 2 charger for the road",
+  "subtitle": "Five portable units compared on maker specs, the power each outlet allows, and the safety rules for charging away from home.",
+  "hero": {
+    "value": "40A",
+    "label": "the most a portable charger should draw from a NEMA 14-50 outlet on a 50-amp circuit",
+    "note": "80% of the circuit rating for a continuous load; that is 9.6 kW at 240 V"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "The five picks on maker specs",
+      "icon": "spark",
+      "columns": ["Charger", "Max on 240 V", "Plugs", "Cable"],
+      "rows": [
+        ["Lectron Explorer", "24 A (base)", "5-15, 14-50", "20 ft"],
+        ["Tesla Mobile Connector", "32 A", "Adapters, 5-15 to 14-50", "20 ft"],
+        ["Lectron Portable L2", "40 A", "14-50", "16 ft"],
+        ["MEGEAR Flex-AC", "40 A", "5-15, 14-50", "22 ft"],
+        ["Ford Mobile Power Cord", "30/32 A", "120 V and 240 V", "20 ft"]
+      ],
+      "note": "Lectron Portable L2 cable length from its ENERGY STAR listing."
+    },
+    {
+      "type": "bars",
+      "title": "Power by outlet",
+      "icon": "percent",
+      "unit": "",
+      "max": 10,
+      "items": [
+        {"label": "14-50, 40 A charger", "value": 9.6, "text": "9.6 kW", "tone": "green"},
+        {"label": "14-50 or 6-50, Tesla", "value": 7.6, "text": "7.6 kW", "tone": "blue"},
+        {"label": "14-30 or 10-30, Tesla", "value": 5.7, "text": "5.7 kW", "tone": "blue"},
+        {"label": "6-20, Tesla", "value": 3.8, "text": "3.8 kW", "tone": "amber"},
+        {"label": "5-15 at 120 V", "value": 1.3, "text": "1.3 kW", "tone": "red"}
+      ],
+      "note": "Tesla Gen 3 Mobile Connector adapter ratings; 40 A x 240 V = 9.6 kW."
+    },
+    {
+      "type": "stats",
+      "title": "Range added per hour",
+      "icon": "car",
+      "items": [
+        {"value": "32 mi", "label": "at 9.6 kW", "icon": "spark", "tone": "green"},
+        {"value": "25 mi", "label": "at 7.6 kW", "icon": "spark", "tone": "blue"},
+        {"value": "4 mi", "label": "at 1.3 kW on 120 V", "icon": "clock", "tone": "red"}
+      ],
+      "note": "EV using 30 kWh per 100 miles, before charging losses (our arithmetic)."
+    },
+    {
+      "type": "fact",
+      "title": "Never use an extension cord",
+      "text": "Tesla's manual warns against extension cords, multi-outlet adapters, conversion plugs and power strips, and against damaged, loose or worn outlets.",
+      "icon": "alert",
+      "tone": "red"
+    },
+    {
+      "type": "steps",
+      "title": "Before you plug in away from home",
+      "icon": "check",
+      "items": [
+        {"title": "Ask first", "text": "Get the owner's or campground's OK.", "icon": "info"},
+        {"title": "Inspect the outlet", "text": "Skip it if loose, burned or wet.", "icon": "eye"},
+        {"title": "Match the adapter", "text": "Use only the adapter made for that outlet.", "icon": "tool"},
+        {"title": "No generators", "text": "Tesla says not to charge from private generators.", "icon": "alert"},
+        {"title": "Check it mid-session", "text": "Stop charging if the plug feels hot.", "icon": "thermo"}
+      ]
+    }
+  ],
+  "sources": [
+    "Tesla Gen 3 Mobile Connector owner's manual",
+    "Lectron and MEGEAR product listings; ENERGY STAR EVSE data",
+    "Ford charger comparison table",
+    "AFDC: NEC Article 625 dedicated circuit"
+  ]
+}

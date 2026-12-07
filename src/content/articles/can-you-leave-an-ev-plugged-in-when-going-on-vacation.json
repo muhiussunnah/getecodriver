@@ -1,65 +1,152 @@
 {
   "slug": "can-you-leave-an-ev-plugged-in-when-going-on-vacation",
-  "title": "Can You Leave An EV Plugged in When Going on Vacation: Technical Guide & Diagnostic Benchmarks",
+  "title": "Can You Leave an EV Plugged In on Vacation? Yes, With a 50% Limit",
   "categorySlug": "ev-charging-and-range",
   "categoryName": "EV Charging & Range",
-  "description": "Comprehensive guide to can you leave an ev plugged in when going on vacation. Learn diagnostic protocols, exact engineering specifications, and real-world eff",
+  "type": "info",
+  "description": "Yes. Tesla says to leave an EV plugged in and hold about 50% for long storage; unplugged, it can lose about 1% a day. Maker rules, 12V tips and a checklist.",
   "datePublished": "2026-12-09T21:09:48+00:00",
   "dateModified": "2026-12-09T21:09:48+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
   "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/emporia-charger.webp",
-  "directAnswer": "An electric vehicle should remain plugged in with its charge limit set to 50% during extended vacations so the active thermal management system can condition the cells without depleting the 12V battery. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "products": [
+    {
+      "key": "topdon-bt100-battery-tester",
+      "score": 9.4,
+      "bestFor": "Checking the 12-volt battery before you leave"
+    },
+    {
+      "key": "noco-genius5-battery-maintainer",
+      "score": 9.2,
+      "bestFor": "Long storage where the maker allows a 12-volt maintainer"
+    },
+    {
+      "key": "emporia-level-2-charger",
+      "score": 9.0
+    },
+    {
+      "key": "noco-boost-plus-gb40",
+      "score": 8.7
+    }
+  ],
+  "intro": "<p>You can leave most electric cars plugged in while you travel, and Tesla says it is the best thing you can do for the battery. The key is a charge limit: plug in, set the limit near 50% for a long trip, and the car holds that level instead of sitting full. Check the 12-volt battery with a {{link:topdon-bt100-battery-tester|12-volt battery tester}} before you go, because a car with a flat 12-volt battery may not unlock or start charging.</p><p>This guide gives what Tesla, Ford, Hyundai, Kia, Chevrolet and Nissan say about storage, how much charge an unplugged EV loses, how to protect the 12-volt battery, and a checklist for the day you leave.</p>",
+  "directAnswer": "Yes. Tesla's owner's manual says to leave the car plugged in when you are not using it, and to hold about 50% charge with the charge settings for long storage. Ford also gives about 50% for storage over 30 days. Unplugged, a Tesla can lose about 1% of charge a day, roughly 14% over two weeks. Use a sound, dedicated outlet, avoid 0% and 100%, and protect the 12-volt battery.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [BMS Parasitic Drain] -> [Buffer Maintenance] -> [50% SOC storage floor].",
-    "Primary Indicator: An electric vehicle should remain plugged in with its charge limit set to 50% during extended vacations so the active th...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Plug it in:</b> Tesla calls leaving the car plugged in the most important way to preserve the battery when it is not in use.",
+    "<b>Set about 50%:</b> Tesla and Ford give about 50% for long storage; Chevrolet says not to store it full or empty.",
+    "<b>Unplugged drain:</b> about 1% a day for a Tesla, or roughly 14% over two weeks, per its manual.",
+    "<b>Hyundai and Kia:</b> charge at least once every three months during long storage; Hyundai says keep it above 10%.",
+    "<b>12-volt battery:</b> a car left at 0% may need a jump start or a new low-voltage battery (Tesla)."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of Can You Leave An EV Plugged in When Going on Vacation",
-      "content": "<p>An electric vehicle should remain plugged in with its charge limit set to 50% during extended vacations so the active thermal management system can condition the cells without depleting the 12V battery.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>can you leave an ev plugged in when going on vacation</strong>, the core mechanical interaction centers on <code>[BMS Parasitic Drain] -> [Buffer Maintenance] -> [50% SOC storage floor]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "Is it OK to leave an EV plugged in while you are on vacation?",
+      "content": "<p>Yes, for most EVs, as long as a charge limit is set. Tesla's manual says the most important way to preserve the battery is to leave the car plugged in when you are not using it. Other makers focus on the charge level rather than the plug.</p><div class=\"scroll\"><table><thead><tr><th>Maker</th><th>Plugged in during storage?</th><th>Storage charge level</th><th>Other rule</th></tr></thead><tbody><tr><td>Tesla (owner's manual)</td><td>Yes, keep it plugged in if possible</td><td>About 50%, held with the charge settings</td><td>Avoid leaving it at or near 0% or 100% for long periods</td></tr><tr><td>Ford (Mustang Mach-E)</td><td>Mach-E battery page: yes, for 30 days or more</td><td>About 50% (max charge limited to 50%)</td><td>US storage page: disconnect the 12-volt battery for storage over 30 days</td></tr><tr><td>Hyundai (owner's manual)</td><td>Not stated</td><td>70% to 80%, per a Hyundai representative quoted by AAA</td><td>Charge at least once every three months; keep it above 10%</td></tr><tr><td>Kia (owner's manual)</td><td>Not stated</td><td>If the charge is low, charge it fully before parking</td><td>Charge once every three months</td></tr><tr><td>Chevrolet (GM)</td><td>Not stated</td><td>Not fully charged or fully depleted; see your manual</td><td>Avoid extreme temperatures when storing</td></tr><tr><td>Nissan (LEAF guide)</td><td>Not stated</td><td>Not stated in the quick guide</td><td>Do not store below -13°F (-25°C) for over seven days</td></tr></tbody></table></div><p>The two Ford pages differ on the 12-volt battery, so follow the owner's manual for your model year. Where a maker does not say \"plug it in\", its rule still works with a plug: set the limit to the storage level and the car stays there.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for Can You Leave An EV Plugged in When Going on Vacation",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>can you leave an ev plugged in when going on vacation</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "How much charge does an EV lose while parked unplugged?",
+      "content": "<p>Expect roughly 1% a day for a Tesla, and often less for other cars. Tesla's manual says the battery can discharge at about 1% per day, or roughly 14% over two weeks, depending on weather, configuration and settings.</p><figure class=\"diagram\"><img src=\"/assets/images/can-you-leave-an-ev-plugged-in-when-going-on-vacation-parked-drain.webp\" alt=\"Diagram: charge lost while parked unplugged. Tesla at about 1% a day loses about 7% in 7 days, about 14% in 14 days (manual figure) and about 30% in 30 days. A Kia EV6 left 28 days in a garage lost 2%, from 80% to 78%. Storage levels: Tesla about 50% plugged in, Ford about 50% for 30 days or more, Hyundai 70% to 80% per a representative, Hyundai and Kia charge every three months, Chevrolet not full and not empty.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Unplugged drain at Tesla's 1% a day versus one Kia EV6, plus maker storage levels.</figcaption></figure><p>Other cars can lose much less. An InsideEVs writer left a Kia EV6 unplugged in a garage for 28 days, mostly in the 30s °F, and it went from 80% to 78%.</p><div class=\"scroll\"><table><thead><tr><th>Days away, unplugged</th><th>Charge lost at 1% a day</th><th>Start at 50%, return at</th><th>Start at 80%, return at</th></tr></thead><tbody><tr><td>7</td><td>7%</td><td>43%</td><td>73%</td></tr><tr><td>14</td><td>14%</td><td>36%</td><td>66%</td></tr><tr><td>21</td><td>21%</td><td>29%</td><td>59%</td></tr><tr><td>30</td><td>30%</td><td>20%</td><td>50%</td></tr></tbody></table></div><p>The table uses Tesla's 1% a day (our arithmetic). Features that keep the car awake raise the drain. Tesla lists Sentry Mode among the features to limit while parked, and lets you turn it off at home.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>can you leave an ev plugged in when going on vacation</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "What charge limit should you set before a vacation?",
+      "content": "<p>Set about 50% if the car stays plugged in for more than a few days. Tesla says to leave the battery at around 50% for long storage and to use the charge settings to hold it there. Ford also gives about 50% for storage over 30 days.</p><p>Hyundai is the outlier. A Hyundai representative told AAA that an Ioniq 5 should be stored at 70% to 80%. Both rules avoid the extremes: Tesla says to avoid leaving the battery at or near 0% or 100% for long periods, and Chevrolet says not to store the car fully charged or fully depleted.</p><ul><li><b>Away a weekend, plugged in:</b> keep your normal daily limit; Tesla's example daily limit is about 80%.</li><li><b>Away a week or more, plugged in:</b> drop the limit to about 50%, or the level in your manual.</li><li><b>Unplugged:</b> start high enough to cover about 1% a day and return well above Hyundai's 10% floor.</li></ul><p>Plan the last charge so you can still reach a charger on the way home. For why high daily limits wear the battery, see <a href=\"/charging-ev-to-80-vs-100-daily-degradation-difference/\">charging to 80% vs 100% every day</a>.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>can you leave an ev plugged in when going on vacation</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "What happens to the 12-volt battery while you are away?",
+      "content": "<p>The 12-volt battery keeps powering the car's computers and security while it sleeps, and the high-voltage pack recharges it. If the main pack runs very low, the 12-volt battery can go flat too. Tesla warns that a car left at 0% may need a jump start or a new low-voltage battery before it charges again.</p><p>Makers handle long storage differently:</p><ul><li><b>Hyundai:</b> charge at least once every three months so neither the high-voltage nor the 12-volt battery fully discharges.</li><li><b>Ford:</b> for storage over 30 days, reach about 50%, then disconnect the 12-volt battery. Keep the key fob and a copy of the manual outside the car first, because the fob will not unlock it.</li><li><b>AAA:</b> owners can fit a battery maintainer to the 12-volt battery or disconnect it. Check your manual first.</li></ul><p>Recurrent notes that many EV owners report replacing the 12-volt battery in two to three years. Test it before a long trip.</p>{{product:topdon-bt100-battery-tester}}<p>Leave the orange high-voltage cables and parts alone. Reach the 12-volt battery only where the owner's manual shows, and hand anything else to a qualified technician. For warning signs, see <a href=\"/signs-of-weak-12v-battery-in-hybrid-car/\">signs of a weak 12-volt battery</a>.</p>{{product:noco-genius5-battery-maintainer}}"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "Is it safe to leave an EV charging while nobody is home?",
+      "content": "<p>It is what Tesla recommends, but only on a sound circuit. Tesla's Mobile Connector manual calls for a dedicated, properly grounded circuit, and warns against damaged, loose or worn outlets.</p><ul><li><b>No extension cords.</b> Tesla warns against extension cords, multi-outlet adapters, multi-plugs, conversion plugs and power strips.</li><li><b>Dedicated circuit.</b> If the outlet shares a socket, plug nothing else into the other one, as Tesla's manual says.</li><li><b>Licensed electrician.</b> New 240-volt circuits are installed under the National Electrical Code, which treats EV charging as a continuous load, and may need a local permit (AFDC).</li></ul><p>Once the car reaches its limit it stops charging and only tops up as it drains. Level 2 wastes less energy per kWh than Level 1; see <a href=\"/level-1-vs-level-2-charger-energy-efficiency-comparison/\">Level 1 vs Level 2 charging efficiency</a>.</p>{{product:emporia-level-2-charger}}"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>can you leave an ev plugged in when going on vacation</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "Does heat or cold matter while an EV sits?",
+      "content": "<p>Yes. Extreme heat or cold while parked can cost capacity over time, so shade or a garage helps. Kia's manual says parking in high or low temperatures may reduce the high-voltage battery's capacity over time.</p><p>Nissan's LEAF guide says not to store the car below -13°F (-25°C) for over seven days, because the battery may freeze and then cannot be charged or drive the car. AAA reports that Ford's Mach-E manual suggests storing the car between 32°F and 113°F. Chevrolet advises avoiding extreme temperatures when storing the car long-term.</p><p>A plugged-in car can use wall power to manage battery temperature. Tesla's connector manual says the car heats or cools the battery before or during charging when it is outside its best range. For winter range on the road, see <a href=\"/how-much-does-cold-weather-reduce-ev-range/\">how much cold weather reduces EV range</a>.</p>"
+    },
+    {
+      "heading": "What should you do before leaving your EV for a trip?",
+      "content": "<p>Plug in, set the limit, quiet the car and check the 12-volt battery. Work through this list the day before you leave.</p><ol><li><b>Plug into a sound, dedicated outlet or Level 2 charger.</b> No extension cords or power strips.</li><li><b>Set the charge limit to about 50%</b> for a week or more, or to the level in your owner's manual.</li><li><b>Turn off features that wake the car,</b> such as Tesla's Sentry Mode at home.</li><li><b>Test the 12-volt battery</b> and replace it first if it is weak.</li><li><b>If it must stay unplugged,</b> start with enough charge for about 1% a day and a margin to reach a charger.</li><li><b>For 30 days or more,</b> follow your maker's storage steps: Ford's 12-volt disconnect, or Hyundai and Kia's charge every three months.</li><li><b>Park in a garage or shade</b> and away from long stretches below -13°F.</li></ol><p>Ford also suggests moving a stored car at least 25 feet every 15 days. If someone else will drive it, AAA suggests checking that your insurance covers them.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/can-you-leave-an-ev-plugged-in-when-going-on-vacation-infographic.webp",
+    "width": 1200,
+    "height": 3759,
+    "alt": "Infographic: can you leave an EV plugged in on vacation. Tesla says keep it plugged in and hold about 50% for long storage; Ford gives about 50% for 30 days or more; Hyundai and Kia say charge every three months; Chevrolet says not full or empty; Nissan says not below -13°F for over seven days. Unplugged, a Tesla loses about 1% a day: 7% in a week, 14% in two weeks, 30% in a month. A checklist before you leave.",
+    "caption": "Maker storage rules, unplugged drain and a pre-trip checklist, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding can you leave an ev plugged in when going on vacation?",
-      "answer": "The most critical factor is an electric vehicle should remain plugged in with its charge limit set to 50% during extended vacations so the active thermal management system can condition the cells without depleting the 12v battery. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Should I unplug my EV when I go on vacation?",
+      "answer": "Usually no. Tesla's manual says to leave the car plugged in when you are not using it and to hold about 50% with the charge settings for long storage. Unplug only if the outlet is shared, damaged or not on a dedicated circuit."
     },
     {
-      "question": "Can ignoring issues with can you leave an ev plugged in when going on vacation cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "How long can an EV sit without being charged?",
+      "answer": "Weeks, if it starts with enough charge. At Tesla's estimate of about 1% a day, a car left at 50% returns near 36% after two weeks. Hyundai and Kia say to charge at least once every three months during long storage."
     },
     {
-      "question": "How often should can you leave an ev plugged in when going on vacation be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Is it bad to leave an EV at 100% while away?",
+      "answer": "Yes, for long periods. Tesla says to avoid leaving the battery at or near 0% or 100% for long, and Chevrolet says not to store the car fully charged. Set the limit near 50% before a long trip instead."
     },
     {
-      "question": "Does addressing can you leave an ev plugged in when going on vacation directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "Can I leave my EV at the airport for two weeks?",
+      "answer": "Yes, if you start with enough charge. Tesla's manual estimates about 14% lost over two weeks unplugged, so leave a margin for that plus the drive home, and turn off features such as Sentry Mode."
+    },
+    {
+      "question": "Will a plugged-in EV keep charging the 12-volt battery?",
+      "answer": "The high-voltage pack normally keeps the 12-volt battery charged, according to AAA. Ford still says to disconnect the 12-volt battery for storage over 30 days, so follow your owner's manual."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tesla Model Y Owner's Manual: High Voltage Battery Information (plug in, 50% storage, about 1% a day)",
+      "url": "https://www.tesla.com/ownersmanual/modely/en_us/GUID-7FE78D73-0A17-47C4-B21B-54F641FFAEF4.html"
+    },
+    {
+      "name": "Ford: How can I prepare my electric vehicle for long-term storage?",
+      "url": "https://www.ford.com/support/how-tos/electric-vehicles/electric-vehicle-maintenance/how-can-i-prepare-my-electric-vehicle-for-long-term-storage"
+    },
+    {
+      "name": "Ford Mustang Mach-E: Caring for your battery (plugged in, 50% for 30 days or more)",
+      "url": "https://www.me.ford.com/en/omn/ownersite/discover-your-ford/mustang-mach-e/caring-for-your-battery/"
+    },
+    {
+      "name": "Hyundai owner's manual: Precautions when using the high voltage battery",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/NE1a/2026/en_US/id416ac10bed8.html"
+    },
+    {
+      "name": "Kia owner's manual: High voltage (HV) lithium-ion battery",
+      "url": "https://ownersmanual.kia.com/full_webhelp/CV1/2026/en_US/topics/t00233.html"
+    },
+    {
+      "name": "Chevrolet: How to take care of your EV battery",
+      "url": "https://www.chevrolet.com/support/vehicle/ev-charging/battery/how-to-take-care-of-your-electric-vehicle-(ev)-battery"
+    },
+    {
+      "name": "Nissan: 2024 LEAF Quick Reference Guide (cold storage limit)",
+      "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/leaf/2024/2024-nissan-leaf-quick-reference-guide.pdf"
+    },
+    {
+      "name": "AAA Club Alliance: How do I store an electric vehicle over the winter?",
+      "url": "https://cluballiance.aaa.com/the-extra-mile/advice/car/store-an-electric-vehicle-over-the-winter"
+    },
+    {
+      "name": "InsideEVs: Kia EV6 left unplugged for 28 days in winter",
+      "url": "https://insideevs.com/news/747033/kia-ev6-range-cold-garage-winter/"
+    },
+    {
+      "name": "Recurrent: There are 12-volt batteries in electric vehicles",
+      "url": "https://www.recurrentauto.com/research/there-are-12-volt-batteries-in-electric-vehicles"
+    },
+    {
+      "name": "Tesla Gen 2 Mobile Connector owner's manual (outlet and extension-cord warnings)",
+      "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/gen-2-mobile-connector-owners-manual.pdf"
+    },
+    {
+      "name": "AFDC: Charging electric vehicles at home (NEC continuous load, permits)",
+      "url": "https://afdc.energy.gov/fuels/electricity-charging-home"
+    },
+    {
+      "name": "Days-away table: Get Eco Driver arithmetic at Tesla's 1% a day"
     }
   ]
 }

@@ -1,0 +1,89 @@
+{
+  "file": "../assets/images/best-portable-level-2-ev-charger-for-road-trips-power-by-outlet.webp",
+  "slug": "best-portable-level-2-ev-charger-for-road-trips",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Portable charging",
+  "title": "A 50-amp outlet gives a portable charger up to 9.6 kW",
+  "subtitle": "Charging power by outlet and charger, and the range it adds per hour for an EV using 30 kWh per 100 miles.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Charging power, kW",
+          "type": "bars",
+          "unit": "",
+          "max": 10,
+          "items": [
+            {
+              "label": "14-50, 40 A charger",
+              "value": 9.6,
+              "text": "9.6 kW",
+              "tone": "ok"
+            },
+            {
+              "label": "14-50 or 6-50, Tesla 32 A",
+              "value": 7.6,
+              "text": "7.6 kW",
+              "tone": "teal"
+            },
+            {
+              "label": "14-50, Explorer 24 A",
+              "value": 5.7,
+              "text": "5.7 kW",
+              "tone": "teal"
+            },
+            {
+              "label": "6-20, Tesla 16 A",
+              "value": 3.8,
+              "text": "3.8 kW",
+              "tone": "warn"
+            },
+            {
+              "label": "5-15, 12 A (120 V)",
+              "value": 1.3,
+              "text": "1.3 kW",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "Range added per hour",
+          "type": "table",
+          "columns": [
+            "Power",
+            "Miles per hour"
+          ],
+          "rows": [
+            [
+              "9.6 kW",
+              "32"
+            ],
+            [
+              "7.6 kW",
+              "25"
+            ],
+            [
+              "5.7 kW",
+              "19"
+            ],
+            [
+              "3.8 kW",
+              "13"
+            ],
+            [
+              "1.3 kW",
+              "4"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "Tesla Gen 3 Mobile Connector manual; Lectron and Megear listings; miles at 30 kWh/100 mi before losses (our arithmetic)"
+}

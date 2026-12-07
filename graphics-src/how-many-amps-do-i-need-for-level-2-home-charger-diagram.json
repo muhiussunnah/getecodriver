@@ -1,0 +1,38 @@
+{
+  "file": "../assets/images/how-many-amps-do-i-need-for-level-2-home-charger-breaker-vs-charger.webp",
+  "slug": "how-many-amps-do-i-need-for-level-2-home-charger",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Home charging",
+  "title": "A Level 2 charger may draw 80% of its breaker",
+  "subtitle": "The largest charger current for each circuit size under the NEC continuous-load rule, the power at 240 V, and the range added per hour.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Charger power by breaker size, kW",
+          "type": "bars",
+          "unit": "",
+          "max": 20,
+          "items": [
+            {"label": "100 A breaker, 80 A", "value": 19.2, "text": "19.2 kW", "tone": "teal"},
+            {"label": "60 A breaker, 48 A", "value": 11.5, "text": "11.5 kW", "tone": "ok"},
+            {"label": "50 A breaker, 40 A", "value": 9.6, "text": "9.6 kW", "tone": "ok"},
+            {"label": "40 A breaker, 32 A", "value": 7.7, "text": "7.7 kW", "tone": "ok"},
+            {"label": "30 A breaker, 24 A", "value": 5.8, "text": "5.8 kW", "tone": "teal"},
+            {"label": "20 A breaker, 16 A", "value": 3.8, "text": "3.8 kW", "tone": "warn"}
+          ]
+        },
+        {
+          "title": "Range added per hour",
+          "type": "table",
+          "columns": ["Charger", "Miles per hour"],
+          "rows": [["80 A", "64"], ["48 A", "38"], ["40 A", "32"], ["32 A", "26"], ["24 A", "19"], ["16 A", "13"]]
+        }
+      ],
+      "widths": [3, 2]
+    }
+  ],
+  "source": "NEC continuous load (AFDC); Ford charger table; 240 V, 30 kWh/100 mi before losses (our arithmetic)"
+}

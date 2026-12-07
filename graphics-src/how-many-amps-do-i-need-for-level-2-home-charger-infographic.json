@@ -1,0 +1,170 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-many-amps-do-i-need-for-level-2-home-charger-infographic.webp",
+  "slug": "how-many-amps-do-i-need-for-level-2-home-charger",
+  "kicker": "Home charging",
+  "title": "How many amps your Level 2 charger needs",
+  "subtitle": "Match the charger to the circuit, the car and your daily miles, then let a licensed electrician check the panel.",
+  "hero": {
+    "value": "80%",
+    "label": "the most of a circuit's breaker rating an EV charger may draw for hours",
+    "note": "The NEC treats EV charging as a continuous load: 32 A on 40 A, 40 A on 50 A, 48 A on 60 A"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Breaker size vs charger amps",
+      "icon": "spark",
+      "columns": [
+        "Breaker",
+        "Charger max",
+        "Power",
+        "Miles per hour"
+      ],
+      "rows": [
+        [
+          "30 A",
+          "24 A",
+          "5.8 kW",
+          "19"
+        ],
+        [
+          "40 A",
+          "32 A",
+          "7.7 kW",
+          "26"
+        ],
+        [
+          "50 A",
+          "40 A",
+          "9.6 kW",
+          "32"
+        ],
+        [
+          "60 A",
+          "48 A",
+          "11.5 kW",
+          "38"
+        ],
+        [
+          "100 A",
+          "80 A",
+          "19.2 kW",
+          "64"
+        ]
+      ],
+      "note": "240 V; EV using 30 kWh per 100 miles, before charging losses (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Miles added in an 8-hour night",
+      "icon": "clock",
+      "unit": "",
+      "max": 320,
+      "items": [
+        {
+          "label": "16 A",
+          "value": 102,
+          "text": "102 mi",
+          "tone": "amber"
+        },
+        {
+          "label": "24 A",
+          "value": 154,
+          "text": "154 mi",
+          "tone": "blue"
+        },
+        {
+          "label": "32 A",
+          "value": 205,
+          "text": "205 mi",
+          "tone": "green"
+        },
+        {
+          "label": "40 A",
+          "value": 256,
+          "text": "256 mi",
+          "tone": "green"
+        },
+        {
+          "label": "48 A",
+          "value": 307,
+          "text": "307 mi",
+          "tone": "green"
+        }
+      ],
+      "note": "240 V, 30 kWh per 100 miles, before losses (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "Your car sets the ceiling",
+      "icon": "car",
+      "items": [
+        {
+          "value": "30 mi",
+          "label": "Mach-E per hour on Ford's 48 A and 80 A stations",
+          "icon": "spark",
+          "tone": "blue"
+        },
+        {
+          "value": "19 mi",
+          "label": "F-150 Lightning per hour on both",
+          "icon": "spark",
+          "tone": "blue"
+        },
+        {
+          "value": "10.9 kW",
+          "label": "Kia EV6 onboard charger",
+          "icon": "info",
+          "tone": "green"
+        }
+      ],
+      "note": "Ford charger comparison table (2025 models); Kia EV6 owner's manual."
+    },
+    {
+      "type": "fact",
+      "title": "A 14-50 plug tops out at 40 A",
+      "text": "A 14-50 outlet is on a 50-amp circuit, so a plugged-in charger stops at 40 amps. A 48-amp unit needs a 60-amp circuit, usually hardwired.",
+      "icon": "alert",
+      "tone": "amber"
+    },
+    {
+      "type": "steps",
+      "title": "Before you buy a charger",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Check your car",
+          "text": "Find the onboard charger's kW in the manual.",
+          "icon": "car"
+        },
+        {
+          "title": "Count your miles",
+          "text": "Most days need far less than a full charge.",
+          "icon": "clock"
+        },
+        {
+          "title": "Call an electrician",
+          "text": "A licensed electrician checks panel capacity.",
+          "icon": "tool"
+        },
+        {
+          "title": "Get the permit",
+          "text": "Local permits may be required.",
+          "icon": "info"
+        },
+        {
+          "title": "Set the charger",
+          "text": "Match its current to the circuit.",
+          "icon": "check"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "AFDC: NEC Article 625, continuous load, permits",
+    "Ford charger table",
+    "Kia EV6 owner's manual",
+    "our arithmetic"
+  ]
+}
