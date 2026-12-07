@@ -1,0 +1,149 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-much-does-tire-pressure-affect-mpg-infographic.webp",
+  "slug": "how-much-does-tire-pressure-affect-mpg",
+  "kicker": "Tire pressure",
+  "title": "How much does tire pressure affect MPG?",
+  "subtitle": "The fuel cost of low tires, how common they are, the safety risk and the monthly check that fixes it.",
+  "hero": {
+    "value": "0.2%",
+    "label": "MPG lost for every 1 psi drop in the average pressure of all four tires",
+    "note": "fueleconomy.gov (DOE and EPA)"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "MPG lost by average psi below spec",
+      "icon": "percent",
+      "unit": "%",
+      "max": 2.4,
+      "items": [
+        {
+          "label": "2 psi low",
+          "value": 0.4,
+          "text": "0.4%",
+          "tone": "cyan"
+        },
+        {
+          "label": "4 psi low",
+          "value": 0.8,
+          "text": "0.8%",
+          "tone": "cyan"
+        },
+        {
+          "label": "6 psi low",
+          "value": 1.2,
+          "text": "1.2%",
+          "tone": "amber"
+        },
+        {
+          "label": "8 psi low",
+          "value": 1.6,
+          "text": "1.6%",
+          "tone": "amber"
+        },
+        {
+          "label": "10 psi low",
+          "value": 2.0,
+          "text": "2.0%",
+          "tone": "red"
+        }
+      ],
+      "note": "0.2% per psi from fueleconomy.gov, multiplied out (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "How common low tires are",
+      "icon": "eye",
+      "note": "NHTSA Tire Pressure Monitoring System Special Study, 2011 survey of model year 2004-2011 vehicles",
+      "items": [
+        {
+          "value": "71.1%",
+          "label": "had at least one tire 1 psi or more low",
+          "icon": "car",
+          "tone": "amber"
+        },
+        {
+          "value": "12.4%",
+          "label": "had a tire 25% or more below spec",
+          "icon": "alert",
+          "tone": "red"
+        },
+        {
+          "value": "55.6%",
+          "label": "lower chance of a severely low tire with TPMS",
+          "icon": "shield",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Which pressure to use",
+      "icon": "info",
+      "left": {
+        "title": "Door-jamb placard",
+        "icon": "check",
+        "tone": "green",
+        "value": "Use it",
+        "caption": "the carmaker's cold pressure, also in the owner's manual",
+        "points": [
+          "Set by your carmaker",
+          "Check it with the tires cold"
+        ]
+      },
+      "right": {
+        "title": "Sidewall maximum",
+        "icon": "alert",
+        "tone": "red",
+        "value": "Skip it",
+        "caption": "the tire's maximum rated pressure",
+        "points": [
+          "fueleconomy.gov: do not use it",
+          "Michelin: do not compare to it"
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Low tires are a safety problem first",
+      "text": "NHTSA found that tires 25% or more underinflated were 3 times as likely to be cited as the critical event before a crash. NHTSA also links underinflation to heat buildup, longer stopping distances and blowouts.",
+      "icon": "alert",
+      "tone": "red"
+    },
+    {
+      "type": "steps",
+      "title": "The monthly check",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Check once a month",
+          "text": "And before a long trip, spare included (Michelin).",
+          "icon": "clock"
+        },
+        {
+          "title": "Check the tires cold",
+          "text": "Before driving, or 3 hours after.",
+          "icon": "thermo"
+        },
+        {
+          "title": "Use a gauge",
+          "text": "Read all four tires and the spare.",
+          "icon": "eye"
+        },
+        {
+          "title": "Fill to the placard",
+          "text": "Never to the sidewall maximum.",
+          "icon": "check"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "fueleconomy.gov: Keeping your vehicle in shape",
+    "NHTSA DOT HS 811 681 (2012): Effectiveness of TPMS",
+    "NHTSA DOT HS 811 617 (2012): Tire-related factors in the pre-crash phase",
+    "TRB Special Report 286 (2006)",
+    "Michelin: Tire pressure"
+  ]
+}

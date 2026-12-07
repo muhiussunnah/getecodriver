@@ -1,0 +1,73 @@
+{
+  "file": "../assets/images/0w-20-vs-5w-30-gas-mileage-difference-in-hybrid-mpg-gap.webp",
+  "slug": "0w-20-vs-5w-30-gas-mileage-difference-in-hybrid",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "0W-20 vs 5W-30 in a hybrid",
+  "title": "A thicker grade costs about 1%-1.5% of a hybrid's mileage",
+  "subtitle": "No public test isolates 0W-20 against 5W-30 in a hybrid. These are the closest published figures, plus what they mean at 50 mpg.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Published fuel effects of the oil grade (%)",
+          "type": "ranges",
+          "unit": "%",
+          "min": 0,
+          "max": 3,
+          "items": [
+            {
+              "label": "5W-30 for 5W-20",
+              "lo": 1,
+              "hi": 1.5,
+              "text": "1%-1.5% loss",
+              "tone": "warn"
+            },
+            {
+              "label": "10W-30 for 5W-30",
+              "lo": 1,
+              "hi": 2,
+              "text": "1%-2% loss",
+              "tone": "bad"
+            },
+            {
+              "label": "To 0W-20 (Mobil)",
+              "lo": 0.2,
+              "hi": 2.3,
+              "text": "0.2%-2.3% gain",
+              "tone": "teal"
+            }
+          ]
+        },
+        {
+          "title": "At 50 mpg and 12,000 miles a year",
+          "type": "stats",
+          "items": [
+            {
+              "value": "0.5-0.75",
+              "label": "mpg lost at 1%-1.5%",
+              "tone": "warn"
+            },
+            {
+              "value": "2.4-3.7",
+              "label": "more gallons a year",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1.15,
+        0.85
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Rule:",
+      "text": "use only a grade your owner's manual lists. Toyota calls 0W-16 the best choice for fuel economy and cold starting in its 2ZR-FXE and M20A-FXS hybrid engines, with 0W-20 as the fallback.",
+      "tone": "gray"
+    }
+  ],
+  "source": "fueleconomy.gov; Mobil 1 AFE FAQs; Toyota owner's manuals; MPG and gallons are our arithmetic at 50 mpg and 12,000 miles"
+}

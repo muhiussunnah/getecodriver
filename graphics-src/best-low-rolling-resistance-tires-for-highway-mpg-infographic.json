@@ -1,0 +1,130 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/best-low-rolling-resistance-tires-for-highway-mpg-infographic.webp",
+  "slug": "best-low-rolling-resistance-tires-for-highway-mpg",
+  "kicker": "Fuel-saving tires",
+  "title": "Low rolling resistance tires for highway MPG",
+  "subtitle": "What these tires save, what they can cost you, and six picks with the makers' own claims.",
+  "hero": {
+    "value": "1-⁠2%",
+    "label": "better MPG for each 10% cut in rolling resistance",
+    "note": "TRB Special Report 286, National Academies (2006)"
+  },
+  "sections": [
+    {
+      "type": "stats",
+      "title": "Why the savings are modest",
+      "icon": "info",
+      "note": "TRB Special Report 286. The 1.4% figure is for typical passenger tires.",
+      "items": [
+        {
+          "value": "4-7%",
+          "label": "of a vehicle's energy goes to rolling resistance",
+          "icon": "percent",
+          "tone": "blue"
+        },
+        {
+          "value": "6-12 gal",
+          "label": "saved per vehicle a year by a 10% cut",
+          "icon": "drop",
+          "tone": "green"
+        },
+        {
+          "value": "1.4%",
+          "label": "more rolling resistance for each psi low",
+          "icon": "alert",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The six picks and their makers' claims",
+      "icon": "check",
+      "columns": [
+        "Tire",
+        "Best for",
+        "Maker's claim"
+      ],
+      "rows": [
+        [
+          "Michelin e.Primacy All Season",
+          "Gas, hybrid or EV",
+          "6.46 kg/t rolling resistance"
+        ],
+        [
+          "Bridgestone Ecopia EP422 Plus",
+          "Sedans, minivans",
+          "+20 miles per 400-mile tank"
+        ],
+        [
+          "Bridgestone Ecopia H/L 422 Plus",
+          "Crossovers, SUVs",
+          "70,000-mile warranty"
+        ],
+        [
+          "Continental PureContact LS",
+          "Long tread life",
+          "UTQG 700 in all sizes"
+        ],
+        [
+          "Goodyear ElectricDrive 2",
+          "Quiet EVs",
+          "Lower RR than ElectricDrive GT"
+        ],
+        [
+          "Hankook iON evo AS",
+          "EVs on 18-21 in wheels",
+          "+32 km on a 500 km EV"
+        ]
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Wet grip: no penalty in these tests",
+      "text": "In tests of 149 tire types for the California Energy Commission, fuel-efficient and EV tires had among the lowest rolling resistance and among the highest wet grip.",
+      "icon": "drop",
+      "tone": "green"
+    },
+    {
+      "type": "fact",
+      "title": "Tread life: the real trade-off",
+      "text": "In the same tests, fuel-efficient tires with higher treadwear grades tended to have higher rolling resistance.",
+      "icon": "clock",
+      "tone": "amber"
+    },
+    {
+      "type": "steps",
+      "title": "How to choose",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Match the placard size",
+          "text": "The door-jamb placard lists the original tire size.",
+          "icon": "info"
+        },
+        {
+          "title": "Look for a number",
+          "text": "A rolling resistance figure beats a vague eco claim.",
+          "icon": "eye"
+        },
+        {
+          "title": "Check traction grade",
+          "text": "UTQG traction runs AA, A, B, C, from best.",
+          "icon": "shield"
+        },
+        {
+          "title": "Keep them inflated",
+          "text": "Low pressure undoes the savings.",
+          "icon": "check"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "TRB Special Report 286 (National Academies, 2006)",
+    "Smithers for the California Energy Commission: Summary of Tire Testing (2023)",
+    "Michelin, Bridgestone, Continental, Goodyear and Hankook product releases and pages",
+    "FMVSS No. 110 (vehicle placard)"
+  ]
+}

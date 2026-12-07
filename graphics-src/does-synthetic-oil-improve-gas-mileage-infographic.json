@@ -1,0 +1,138 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/does-synthetic-oil-improve-gas-mileage-infographic.webp",
+  "slug": "does-synthetic-oil-improve-gas-mileage",
+  "kicker": "Motor oil and MPG",
+  "title": "Does synthetic oil improve gas mileage?",
+  "subtitle": "What the published data says about grade, base oil, the API labels and when synthetic is required.",
+  "hero": {
+    "value": "1%-2%",
+    "label": "better gas mileage from the oil grade your carmaker recommends",
+    "note": "fueleconomy.gov (DOE and EPA)"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "GF-7 fuel-economy test minimums",
+      "icon": "percent",
+      "unit": "%",
+      "max": 5,
+      "items": [
+        {
+          "label": "XW-20 oils",
+          "value": 4.3,
+          "text": "4.3%",
+          "tone": "green"
+        },
+        {
+          "label": "XW-30 oils",
+          "value": 3.6,
+          "text": "3.6%",
+          "tone": "cyan"
+        },
+        {
+          "label": "10W-30 oils",
+          "value": 3.0,
+          "text": "3.0%",
+          "tone": "amber"
+        }
+      ],
+      "note": "Sequence VIE FEI Sum: fuel economy index against a 20W-30 baseline oil, set by grade (Chevron, SwRI)."
+    },
+    {
+      "type": "stats",
+      "title": "What the API marks mean",
+      "icon": "shield",
+      "note": "API Motor Oil Guide, 2025. GF-7A and API SQ were introduced in March 2025.",
+      "items": [
+        {
+          "value": "Starburst",
+          "label": "ILSAC GF-7A protection and fuel economy",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "Shield",
+          "label": "meets GF-7B, for 0W-16 oils only",
+          "icon": "shield",
+          "tone": "cyan"
+        },
+        {
+          "value": "SQ + RC",
+          "label": "API SQ Resource Conserving matches GF-7A",
+          "icon": "info",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Synthetic vs conventional (AAA, 2017)",
+      "icon": "layers",
+      "left": {
+        "title": "Synthetic",
+        "icon": "check",
+        "tone": "green",
+        "value": "47%",
+        "caption": "better on average in AAA's protection tests",
+        "points": [
+          "Shear, deposits, volatility, oxidation",
+          "Fuel economy was not tested"
+        ]
+      },
+      "right": {
+        "title": "Conventional",
+        "icon": "info",
+        "tone": "amber",
+        "value": "Allowed",
+        "caption": "when it meets the carmaker's requirements",
+        "points": [
+          "AAA: either type may be used",
+          "Few 2016 models required synthetic"
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Never go thinner than your manual allows",
+      "text": "API says to follow the carmaker's viscosity grade. Mobil says its 0W-20 AFE oil is only for engines designed for 0W-20 or 5W-20. Honda warned that its 0W-16 oil can cause engine failure in a vehicle that is not approved for it.",
+      "icon": "alert",
+      "tone": "red"
+    },
+    {
+      "type": "steps",
+      "title": "Choosing oil for MPG",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Read the manual",
+          "text": "Find the grade and any carmaker spec.",
+          "icon": "eye"
+        },
+        {
+          "title": "Match the grade",
+          "text": "Thicker oil can cost 1%-2% MPG.",
+          "icon": "drop"
+        },
+        {
+          "title": "Check the label",
+          "text": "Starburst, or the Shield for 0W-16.",
+          "icon": "shield"
+        },
+        {
+          "title": "Pick the base oil",
+          "text": "Synthetic or conventional, if it meets spec.",
+          "icon": "check"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "fueleconomy.gov: Keeping your vehicle in shape",
+    "API Motor Oil Guide (EOLCS, 2025)",
+    "Chevron Lubricants: ILSAC GF-7 slides (2025)",
+    "SwRI: Sequence VIE fuel economy test (ASTM D8114)",
+    "AAA: Synthetic vs. conventional engine oil (2017)",
+    "Mobil 1 AFE FAQs; Honda ServiceNews (2017)"
+  ]
+}

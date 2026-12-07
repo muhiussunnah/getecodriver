@@ -1,0 +1,90 @@
+{
+  "file": "../assets/images/best-low-rolling-resistance-tires-for-highway-mpg-fuel-savings.webp",
+  "slug": "best-low-rolling-resistance-tires-for-highway-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Low rolling resistance tires",
+  "title": "10% less rolling resistance means 1% to 2% better MPG",
+  "subtitle": "National Academies rule of thumb, scaled to bigger cuts (our arithmetic), and what the tire makers claim.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Cut in rolling resistance vs fuel economy gained",
+          "type": "ranges",
+          "unit": "%",
+          "min": 0,
+          "max": 6,
+          "items": [
+            {
+              "label": "-5%",
+              "lo": 0.5,
+              "hi": 1,
+              "text": "0.5-1%",
+              "tone": "teal"
+            },
+            {
+              "label": "-10%",
+              "lo": 1,
+              "hi": 2,
+              "text": "1-2%",
+              "tone": "teal"
+            },
+            {
+              "label": "-20%",
+              "lo": 2,
+              "hi": 4,
+              "text": "2-4%",
+              "tone": "ok"
+            },
+            {
+              "label": "-30%",
+              "lo": 3,
+              "hi": 6,
+              "text": "3-6%",
+              "tone": "ok"
+            }
+          ]
+        },
+        {
+          "title": "What the makers claim",
+          "type": "table",
+          "columns": [
+            "Tire or maker",
+            "Claim"
+          ],
+          "rows": [
+            [
+              "Michelin e.Primacy",
+              "6.46 kg/t vs rivals' 7.24 and 8.75"
+            ],
+            [
+              "Bridgestone EP422 Plus",
+              "+20 miles per 400-mile tank"
+            ],
+            [
+              "Continental",
+              "15% less: 0.1 L/100 km saved"
+            ],
+            [
+              "Hankook iON evo AS",
+              "+32 km on a 500 km EV"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Keep it in proportion:",
+      "text": "rolling resistance uses only about 4% to 7% of a vehicle's energy (TRB), so tires trim fuel use rather than transform it.",
+      "tone": "gray"
+    }
+  ],
+  "source": "TRB Special Report 286 (2006); Michelin, Bridgestone, Continental and Hankook maker claims; scaled rows are our arithmetic"
+}

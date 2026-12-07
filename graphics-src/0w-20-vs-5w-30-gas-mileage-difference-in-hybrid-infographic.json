@@ -1,0 +1,132 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/0w-20-vs-5w-30-gas-mileage-difference-in-hybrid-infographic.webp",
+  "slug": "0w-20-vs-5w-30-gas-mileage-difference-in-hybrid",
+  "kicker": "Hybrid oil grades",
+  "title": "0W-20 vs 5W-30 gas mileage in a hybrid",
+  "subtitle": "What the grade numbers mean, why hybrids use thin oil, the published mileage gap and the grades Toyota and Honda list.",
+  "hero": {
+    "value": "1%-1.5%",
+    "label": "less gas mileage from 5W-30 in an engine designed for 5W-20, the closest published match",
+    "note": "fueleconomy.gov (DOE and EPA)"
+  },
+  "sections": [
+    {
+      "type": "stats",
+      "title": "What the grade numbers mean",
+      "icon": "drop",
+      "note": "SAE J300 grades, as explained by STLE. Each number stands for a range, not one exact viscosity.",
+      "items": [
+        {
+          "value": "0W",
+          "label": "cold-start flow rating; the W is for winter",
+          "icon": "thermo",
+          "tone": "cyan"
+        },
+        {
+          "value": "20",
+          "label": "viscosity range at normal operating heat",
+          "icon": "sun",
+          "tone": "amber"
+        },
+        {
+          "value": "0W-20",
+          "label": "flows more easily cold and is thinner hot than 5W-30",
+          "icon": "check",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Why hybrids use thin oil",
+      "text": "Toyota, ExxonMobil and EMG Lubricants engineers wrote in a 2019 SAE paper that hybrid engines run more often at low oil temperatures, so the oil must thin out when cold to cut friction. Toyota's manual calls 0W-16 the best choice for fuel economy and cold starting.",
+      "icon": "info",
+      "tone": "green"
+    },
+    {
+      "type": "table",
+      "title": "Hybrid oil grades by model",
+      "icon": "car",
+      "columns": [
+        "Model or engine",
+        "Factory oil",
+        "Also listed"
+      ],
+      "rows": [
+        [
+          "Toyota 2ZR-FXE (UK manual)",
+          "0W-16",
+          "0W-20, 5W-30"
+        ],
+        [
+          "Toyota M20A-FXS (UK manual)",
+          "0W-16",
+          "0W-20, 5W-30"
+        ],
+        [
+          "Prius M20A-FXS (Japan, 2025)",
+          "0W-8",
+          "0W-16, 0W-20, 5W-30"
+        ],
+        [
+          "Honda 2024 Accord Hybrid",
+          "0W-20",
+          "No other grade"
+        ],
+        [
+          "Honda 2025 CR-V Hybrid",
+          "0W-20",
+          "No other grade"
+        ],
+        [
+          "Accord Hybrid 2014, 2015, 2017",
+          "0W-20",
+          "0W-16 (Honda oil)"
+        ]
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Never use a grade your manual does not list",
+      "text": "Honda warned that its 0W-16 oil can cause engine failure in a vehicle that is not approved for it. Mobil says its 0W-20 fuel economy oil is only for engines designed for 0W-20 or 5W-20.",
+      "icon": "alert",
+      "tone": "red"
+    },
+    {
+      "type": "steps",
+      "title": "Changing a hybrid's oil safely",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Check the manual",
+          "text": "Use a grade it lists for your engine.",
+          "icon": "eye"
+        },
+        {
+          "title": "Stop the hybrid system",
+          "text": "Toyota: wait at least 5 minutes to read the dipstick.",
+          "icon": "clock"
+        },
+        {
+          "title": "Use jack stands",
+          "text": "Never work under a car on a jack alone.",
+          "icon": "shield"
+        },
+        {
+          "title": "Avoid orange cables",
+          "text": "High voltage: leave them to a technician.",
+          "icon": "spark"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "fueleconomy.gov: Keeping your vehicle in shape",
+    "STLE TLT: Engine oil viscosity",
+    "SAE 2019-01-2203 (Toyota, ExxonMobil, EMG)",
+    "Toyota owner's manuals (UK and Japan)",
+    "Honda owner's manuals; Honda ServiceNews (2017)",
+    "Mobil 1 AFE FAQs"
+  ]
+}

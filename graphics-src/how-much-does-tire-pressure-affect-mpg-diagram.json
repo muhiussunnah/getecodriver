@@ -1,0 +1,92 @@
+{
+  "file": "../assets/images/how-much-does-tire-pressure-affect-mpg-psi-chart.webp",
+  "slug": "how-much-does-tire-pressure-affect-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Tire pressure and MPG",
+  "title": "Every 1 psi too low costs about 0.2% of your gas mileage",
+  "subtitle": "MPG lost by how far the average of all four tires sits below the door-jamb pressure (fueleconomy.gov rate).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Average psi below the door-jamb number vs MPG lost",
+          "type": "bars",
+          "unit": "%",
+          "max": 2.4,
+          "items": [
+            {
+              "label": "1 psi low",
+              "value": 0.2,
+              "text": "0.2%",
+              "tone": "teal"
+            },
+            {
+              "label": "2 psi low",
+              "value": 0.4,
+              "text": "0.4%",
+              "tone": "teal"
+            },
+            {
+              "label": "4 psi low",
+              "value": 0.8,
+              "text": "0.8%",
+              "tone": "teal"
+            },
+            {
+              "label": "6 psi low",
+              "value": 1.2,
+              "text": "1.2%",
+              "tone": "warn"
+            },
+            {
+              "label": "8 psi low",
+              "value": 1.6,
+              "text": "1.6%",
+              "tone": "warn"
+            },
+            {
+              "label": "10 psi low",
+              "value": 2.0,
+              "text": "2.0%",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "The sourced numbers",
+          "type": "stats",
+          "items": [
+            {
+              "value": "0.6%",
+              "label": "average MPG gain from correct pressure, up to 3%",
+              "tone": "ok"
+            },
+            {
+              "value": "1.4%",
+              "label": "more rolling resistance for each psi lost",
+              "tone": "warn"
+            },
+            {
+              "value": "71.1%",
+              "label": "of vehicles: a tire at least 1 psi low",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Fix:",
+      "text": "check the tires cold once a month and fill to the door-jamb number, not the maximum on the sidewall.",
+      "tone": "gray"
+    }
+  ],
+  "source": "fueleconomy.gov; TRB Special Report 286; NHTSA DOT HS 811 681 (2012); bars use 0.2% per psi (our arithmetic)"
+}
