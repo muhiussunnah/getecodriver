@@ -1,0 +1,179 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/why-does-ev-range-drop-suddenly-on-the-highway-infographic.webp",
+  "slug": "why-does-ev-range-drop-suddenly-on-the-highway",
+  "kicker": "EV highway range",
+  "title": "Why EV range drops on the highway",
+  "subtitle": "Air drag, lost regen and an optimistic estimate, with published tests.",
+  "hero": {
+    "value": "12.5%",
+    "label": "less range than the EPA rating, on average, for EVs in Car and Driver's steady 75-mph test",
+    "note": "SAE paper 2023-01-0349. Gas cars beat their EPA highway rating by 4% in the same test."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Air drag compared with 55 mph",
+      "icon": "spark",
+      "unit": "x",
+      "max": 2,
+      "items": [
+        {
+          "label": "45 mph",
+          "value": 0.67,
+          "text": "0.67x",
+          "tone": "green"
+        },
+        {
+          "label": "55 mph",
+          "value": 1.0,
+          "text": "1.00x",
+          "tone": "blue"
+        },
+        {
+          "label": "65 mph",
+          "value": 1.4,
+          "text": "1.40x",
+          "tone": "amber"
+        },
+        {
+          "label": "75 mph",
+          "value": 1.86,
+          "text": "1.86x",
+          "tone": "red"
+        }
+      ],
+      "note": "Drag rises with the square of speed (NASA drag equation). Our arithmetic."
+    },
+    {
+      "type": "stats",
+      "title": "Regen helps in town, not on the highway",
+      "icon": "car",
+      "items": [
+        {
+          "value": "32%",
+          "label": "energy recovered by regen in city driving",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "6%",
+          "label": "energy recovered on the EPA highway test",
+          "icon": "alert",
+          "tone": "red"
+        },
+        {
+          "value": "48 mph",
+          "label": "average speed of that EPA highway test",
+          "icon": "clock",
+          "tone": "amber"
+        }
+      ],
+      "note": "Fueleconomy.gov: Where the energy goes, electric cars."
+    },
+    {
+      "type": "table",
+      "title": "Consumer Reports, steady 70 mph",
+      "icon": "info",
+      "columns": [
+        "EV",
+        "EPA range",
+        "CR result"
+      ],
+      "rows": [
+        [
+          "Ford F-150 Lightning Lariat ER",
+          "320 mi",
+          "270 mi"
+        ],
+        [
+          "Lucid Air Touring",
+          "384 mi",
+          "344 mi"
+        ],
+        [
+          "Tesla Model S Long Range",
+          "405 mi",
+          "366 mi"
+        ],
+        [
+          "Ford Mustang Mach-E Premium AWD ER",
+          "270 mi",
+          "299 mi"
+        ],
+        [
+          "Mercedes-Benz EQE 350 4Matic",
+          "260 mi",
+          "332 mi"
+        ]
+      ],
+      "note": "Tested at 70 to 90°F with the cabin at 72°F, as reported by InsideEVs in 2023."
+    },
+    {
+      "type": "table",
+      "title": "What else cuts highway range",
+      "icon": "alert",
+      "columns": [
+        "Factor",
+        "Effect"
+      ],
+      "rows": [
+        [
+          "22 mph (10 m/s) headwind",
+          "About 19% less highway range (Xweather)"
+        ],
+        [
+          "Very cold weather",
+          "Accessories can use over 25% of highway energy (fueleconomy.gov)"
+        ],
+        [
+          "Large roof box, 65 to 75 mph",
+          "10% to 25% worse gas mileage (fueleconomy.gov)"
+        ],
+        [
+          "Rain or snow on the road",
+          "Higher rolling resistance (Xweather)"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Get more miles from a highway trip",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Drop 5 to 10 mph",
+          "text": "Drag falls with the square of speed.",
+          "icon": "clock"
+        },
+        {
+          "title": "Precondition while plugged in",
+          "text": "Heat the cabin on grid power.",
+          "icon": "thermo"
+        },
+        {
+          "title": "Set tires to the placard",
+          "text": "Check them cold before you leave.",
+          "icon": "drop"
+        },
+        {
+          "title": "Carry gear behind, not on top",
+          "text": "Rear carriers cost far less.",
+          "icon": "layers"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Why the estimate drops fast",
+      "icon": "eye",
+      "tone": "amber",
+      "text": "A 2025 Ioniq 5 RWD is rated at 26 kWh per 100 miles in the city and 34 on the highway. An estimate built on town driving overstates highway range."
+    }
+  ],
+  "sources": [
+    "Car and Driver, SAE paper 2023-01-0349; Consumer Reports via InsideEVs",
+    "Fueleconomy.gov: EPA ratings data, Where the energy goes, and driving habits",
+    "NASA drag equation; Xweather EV range report (2026)"
+  ]
+}

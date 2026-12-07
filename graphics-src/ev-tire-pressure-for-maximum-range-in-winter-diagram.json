@@ -1,0 +1,69 @@
+{
+  "file": "../assets/images/ev-tire-pressure-winter-range-loss.webp",
+  "slug": "ev-tire-pressure-for-maximum-range-in-winter",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "EV tire pressure",
+  "title": "Tire air loss cut simulated EV range to 344 km",
+  "subtitle": "Range after six months of normal air loss, versus 360 km with none. Study by Geely, Linglong and ExxonMobil.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Simulated range after six months, km",
+          "type": "bars",
+          "unit": " km",
+          "max": 380,
+          "items": [
+            {
+              "label": "No air loss (baseline)",
+              "value": 360,
+              "text": "360 km",
+              "tone": "ok"
+            },
+            {
+              "label": "Low-leak tires",
+              "value": 353,
+              "text": "353 km",
+              "tone": "teal"
+            },
+            {
+              "label": "High-leak tires",
+              "value": 344,
+              "text": "344 km",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "Why it matters",
+          "type": "stats",
+          "items": [
+            {
+              "value": "0.2%",
+              "label": "mileage lost per 1 psi of average underinflation (fueleconomy.gov)",
+              "tone": "warn"
+            },
+            {
+              "value": "69%",
+              "label": "share of Ioniq 5 losses at 20 mph that are constant, tire-type losses (ORNL)",
+              "tone": "teal"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        5,
+        4
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Fix:",
+      "tone": "gray",
+      "text": "Fill to the door-placard pressure with the tires cold, check monthly, and never go above the sidewall maximum."
+    }
+  ],
+  "source": "SAE Automotive Engineering (Geely, Linglong, ExxonMobil), 2020; fueleconomy.gov; Oak Ridge National Laboratory, 2024"
+}

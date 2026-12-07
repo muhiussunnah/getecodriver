@@ -1,0 +1,69 @@
+{
+  "file": "../assets/images/ev-regenerative-braking-energy-recovered-city-highway.webp",
+  "slug": "what-is-ev-regenerative-braking-one-pedal-driving-efficiency",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "EV regenerative braking",
+  "title": "Regen recovers the most energy in stop-and-go driving",
+  "subtitle": "Net regenerative braking energy returned to the battery and then to the road, from fueleconomy.gov.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Share of total energy returned by regen",
+          "type": "bars",
+          "unit": "%",
+          "max": 35,
+          "items": [
+            {
+              "label": "City driving",
+              "value": 32,
+              "text": "32%",
+              "tone": "ok"
+            },
+            {
+              "label": "Combined driving",
+              "value": 22,
+              "text": "22%",
+              "tone": "teal"
+            },
+            {
+              "label": "Highway driving",
+              "value": 6,
+              "text": "6%",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "Why",
+          "type": "stats",
+          "items": [
+            {
+              "value": "25% vs 7%",
+              "label": "of wheel energy lost to braking, combined vs highway driving",
+              "tone": "teal"
+            },
+            {
+              "value": "0.2 g",
+              "label": "maximum slowing from Nissan's e-Pedal when you lift off",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        5,
+        4
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "One-pedal is not always best:",
+      "tone": "warn",
+      "text": "In Virginia Tech modeling (SAE 2023-01-0347), coasting used the least energy and regen the least travel time. Hyundai says regen level 3 is slightly more efficient than its one-pedal i-PEDAL mode."
+    }
+  ],
+  "source": "Fueleconomy.gov: Where the energy goes, electric cars; Nissan e-Pedal; Hyundai Ioniq 5 owner's manual; SAE paper 2023-01-0347"
+}

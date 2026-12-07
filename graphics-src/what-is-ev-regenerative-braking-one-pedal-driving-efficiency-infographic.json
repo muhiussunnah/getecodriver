@@ -1,0 +1,166 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/what-is-ev-regenerative-braking-one-pedal-driving-efficiency-infographic.webp",
+  "slug": "what-is-ev-regenerative-braking-one-pedal-driving-efficiency",
+  "kicker": "EV regenerative braking",
+  "title": "Regen and one-pedal driving explained",
+  "subtitle": "How much energy regen returns, how each maker does one-pedal, and its limits.",
+  "hero": {
+    "value": "32%",
+    "label": "of the energy an EV draws in city driving is returned by regenerative braking",
+    "note": "Fueleconomy.gov: 22% in combined driving, 6% on the highway."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Energy returned by regen",
+      "icon": "spark",
+      "unit": "%",
+      "max": 35,
+      "items": [
+        {
+          "label": "City driving",
+          "value": 32,
+          "text": "32%",
+          "tone": "green"
+        },
+        {
+          "label": "Combined driving",
+          "value": 22,
+          "text": "22%",
+          "tone": "blue"
+        },
+        {
+          "label": "Highway driving",
+          "value": 6,
+          "text": "6%",
+          "tone": "red"
+        }
+      ],
+      "note": "Fueleconomy.gov: Where the energy goes, electric cars."
+    },
+    {
+      "type": "table",
+      "title": "One-pedal driving by carmaker",
+      "icon": "car",
+      "columns": [
+        "Maker",
+        "Name",
+        "How it works"
+      ],
+      "rows": [
+        [
+          "Tesla",
+          "Stopping Mode: Hold",
+          "Slows to a stop and holds the car"
+        ],
+        [
+          "Nissan",
+          "e-Pedal",
+          "Up to 0.2 g of slowing; stops and holds"
+        ],
+        [
+          "Hyundai",
+          "i-PEDAL",
+          "Left paddle at regen level 3"
+        ],
+        [
+          "GM",
+          "One-Pedal Driving",
+          "Touchscreen: normal, high or off"
+        ]
+      ],
+      "note": "From each maker's owner's manual, newsroom or support pages."
+    },
+    {
+      "type": "compare",
+      "title": "Regen or coast?",
+      "icon": "check",
+      "left": {
+        "title": "Use regen",
+        "icon": "check",
+        "value": "Slowing",
+        "points": [
+          "Stop signs and traffic ahead",
+          "Long downhill grades",
+          "Stop-and-go city driving"
+        ]
+      },
+      "right": {
+        "title": "Coast",
+        "icon": "clock",
+        "value": "Cruising",
+        "points": [
+          "No need to slow down",
+          "Steady highway driving",
+          "Gentle drop in speed ahead"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "When regen is limited",
+      "icon": "alert",
+      "items": [
+        {
+          "value": "Full",
+          "label": "battery near full charge (GM, Tesla)",
+          "icon": "layers",
+          "tone": "amber"
+        },
+        {
+          "value": "Cold",
+          "label": "battery very cold, or very hot (GM)",
+          "icon": "thermo",
+          "tone": "blue"
+        },
+        {
+          "value": "Snow",
+          "label": "Hyundai SNOW mode caps regen at level 1",
+          "icon": "drop",
+          "tone": "red"
+        }
+      ],
+      "note": "Newer GM EVs blend in the friction brakes so the pedal feels the same."
+    },
+    {
+      "type": "steps",
+      "title": "Get the most from regen",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Look ahead and lift early",
+          "text": "Let regen, not the pads, slow you.",
+          "icon": "eye"
+        },
+        {
+          "title": "Use strong regen in town",
+          "text": "That is where it recovers most.",
+          "icon": "car"
+        },
+        {
+          "title": "Hold a steady highway speed",
+          "text": "There is little to recover.",
+          "icon": "clock"
+        },
+        {
+          "title": "Leave room in the battery",
+          "text": "A full pack limits regen.",
+          "icon": "layers"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Brakes still need care",
+      "icon": "shield",
+      "tone": "amber",
+      "text": "Tesla schedules a brake caliper clean and lube every year or 12,500 miles where roads are salted in winter."
+    }
+  ],
+  "sources": [
+    "Fueleconomy.gov: Where the energy goes, electric cars",
+    "GM newsroom (2025); Nissan e-Pedal; Hyundai Ioniq 5 owner's manuals; Tesla owner's manuals",
+    "SAE paper 2023-01-0347 (Virginia Tech)"
+  ]
+}

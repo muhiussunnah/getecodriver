@@ -1,0 +1,75 @@
+{
+  "file": "../assets/images/ev-heat-pump-vs-resistive-heater-hvac-power.webp",
+  "slug": "ev-heat-pump-vs-resistive-heater-energy-consumption",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Heat pump vs resistive heater",
+  "title": "20°F: 1,848 W with a heat pump, 2,898 W without",
+  "subtitle": "Argonne test at idle, 72°F cabin: a heat pump EV (with resistive backup) vs a resistive-only EV.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Climate-system power at idle, watts",
+          "type": "bars",
+          "unit": " W",
+          "max": 4000,
+          "items": [
+            {
+              "label": "20°F, heat pump car",
+              "value": 1848,
+              "text": "1,848 W",
+              "tone": "ok"
+            },
+            {
+              "label": "20°F, resistive only",
+              "value": 2898,
+              "text": "2,898 W",
+              "tone": "bad"
+            },
+            {
+              "label": "0°F, heat pump car",
+              "value": 3376,
+              "text": "3,376 W",
+              "tone": "warn"
+            },
+            {
+              "label": "0°F, resistive only",
+              "value": 3732,
+              "text": "3,732 W",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "Key numbers",
+          "type": "stats",
+          "items": [
+            {
+              "value": "38%",
+              "label": "less climate-system power at 20°F with a heat pump (DOE)",
+              "tone": "ok"
+            },
+            {
+              "value": "50 W",
+              "label": "per heated seat, vs 2,000 to 4,000 W to heat cabin air (DOE)",
+              "tone": "teal"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Deep cold:",
+      "tone": "warn",
+      "text": "At 0°F the heat pump car ran its resistive heater for most of the load, so the gap shrank to 356 W."
+    }
+  ],
+  "source": "DOE Vehicle Technologies Office program record, Impact of Cold Ambient Temperature on EVs, with Argonne National Laboratory test data (2024)"
+}

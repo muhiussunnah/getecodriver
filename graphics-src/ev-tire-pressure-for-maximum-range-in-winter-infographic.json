@@ -1,0 +1,158 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ev-tire-pressure-for-maximum-range-in-winter-infographic.webp",
+  "slug": "ev-tire-pressure-for-maximum-range-in-winter",
+  "kicker": "EV tire pressure",
+  "title": "EV tire pressure for winter range",
+  "subtitle": "The right number, what low pressure costs, and why more air is not better.",
+  "hero": {
+    "value": "0.2%",
+    "label": "of mileage lost for every 1 psi drop in the average pressure of all four tires",
+    "note": "Fueleconomy.gov estimate. Tesla says under-inflation also reduces range."
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Which number to use",
+      "icon": "check",
+      "left": {
+        "title": "Door placard",
+        "icon": "check",
+        "value": "Use it",
+        "points": [
+          "Set by the carmaker for your car",
+          "Measured with the tires cold",
+          "Same number all year"
+        ]
+      },
+      "right": {
+        "title": "Sidewall maximum",
+        "icon": "alert",
+        "value": "Never",
+        "points": [
+          "The most air the tire should ever hold",
+          "Smaller, stiffer contact patch",
+          "Less grip for stopping"
+        ]
+      }
+    },
+    {
+      "type": "bars",
+      "title": "Simulated range after six months of air loss",
+      "icon": "drop",
+      "unit": " km",
+      "max": 380,
+      "items": [
+        {
+          "label": "No air loss (baseline)",
+          "value": 360,
+          "text": "360 km",
+          "tone": "green"
+        },
+        {
+          "label": "Low-leak tires",
+          "value": 353,
+          "text": "353 km",
+          "tone": "blue"
+        },
+        {
+          "label": "High-leak tires",
+          "value": 344,
+          "text": "344 km",
+          "tone": "red"
+        }
+      ],
+      "note": "Geely, Linglong and ExxonMobil study published by SAE, 2020."
+    },
+    {
+      "type": "stats",
+      "title": "Tires matter most in town",
+      "icon": "car",
+      "items": [
+        {
+          "value": "69%",
+          "label": "of Ioniq 5 losses at 20 mph are the constant kind",
+          "icon": "layers",
+          "tone": "amber"
+        },
+        {
+          "value": "15%",
+          "label": "of losses at 80 mph",
+          "icon": "clock",
+          "tone": "blue"
+        },
+        {
+          "value": "+5%",
+          "label": "total losses at 20 mph if the constant losses rise 10%",
+          "icon": "alert",
+          "tone": "red"
+        }
+      ],
+      "note": "Oak Ridge National Laboratory, 2024, for a 2022 Hyundai Ioniq 5. Tire rolling loss is part of the constant losses."
+    },
+    {
+      "type": "table",
+      "title": "Tire changes and EV range (ORNL)",
+      "icon": "info",
+      "columns": [
+        "Change",
+        "Range at highway speeds"
+      ],
+      "rows": [
+        [
+          "Original tires wear down",
+          "4% to 15% more"
+        ],
+        [
+          "New tires, same rolling resistance",
+          "2% to 14% less"
+        ],
+        [
+          "New tires, 20% more rolling resistance",
+          "5% to 25% less"
+        ]
+      ],
+      "note": "Modeled for 2022 EVs. ORNL did not test winter tires by name."
+    },
+    {
+      "type": "steps",
+      "title": "Winter pressure check",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Check cold",
+          "text": "After the car has sat for 3+ hours.",
+          "icon": "clock"
+        },
+        {
+          "title": "Use a gauge",
+          "text": "Radial tires can look fine when low.",
+          "icon": "eye"
+        },
+        {
+          "title": "Fill to the placard",
+          "text": "Not the sidewall number.",
+          "icon": "drop"
+        },
+        {
+          "title": "Repeat monthly",
+          "text": "Cold weather lowers pressure.",
+          "icon": "thermo"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Never bleed hot tires",
+      "icon": "shield",
+      "tone": "red",
+      "text": "Tesla warns that a hot tire at or below the recommended cold pressure is dangerously under-inflated, so do not let air out after a drive."
+    }
+  ],
+  "sources": [
+    "Fueleconomy.gov: Keeping your vehicle in shape",
+    "Tesla owner's manual: Tire care and maintenance",
+    "NHTSA: Tire Safety, Everything Rides on It; Michelin tire pressure guidance",
+    "Oak Ridge National Laboratory: EV range loss with replacement tires (2024); SAE, Geely study (2020)"
+  ]
+}

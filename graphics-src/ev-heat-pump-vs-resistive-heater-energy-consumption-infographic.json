@@ -1,0 +1,170 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ev-heat-pump-vs-resistive-heater-energy-consumption-infographic.webp",
+  "slug": "ev-heat-pump-vs-resistive-heater-energy-consumption",
+  "kicker": "EV winter heating",
+  "title": "Heat pump vs resistive heater in an EV",
+  "subtitle": "How much energy each one uses, how much range a heat pump saves, and where its edge runs out.",
+  "hero": {
+    "value": "38%",
+    "label": "less climate-system power at 20°F in an EV with a heat pump than in one with only a resistive heater",
+    "note": "DOE program record with Argonne National Laboratory test data (2024)."
+  },
+  "sections": [
+    {
+      "type": "stats",
+      "title": "Heat out per unit of electricity in",
+      "icon": "spark",
+      "items": [
+        {
+          "value": "1x",
+          "label": "resistive heater: all the electricity becomes heat",
+          "icon": "thermo",
+          "tone": "red"
+        },
+        {
+          "value": "3-4x",
+          "label": "heat pump, per Recurrent",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "About 1x",
+          "label": "heat pump as it nears 0°F",
+          "icon": "alert",
+          "tone": "amber"
+        }
+      ],
+      "note": "Energy.gov (resistive heating); Recurrent (heat pump figures)."
+    },
+    {
+      "type": "bars",
+      "title": "Tesla Model S range kept in winter",
+      "icon": "car",
+      "unit": "%",
+      "max": 100,
+      "items": [
+        {
+          "label": "2021+ with heat pump, 32°F",
+          "value": 90,
+          "text": "90%",
+          "tone": "green"
+        },
+        {
+          "label": "2012-2020 without, 32°F",
+          "value": 83,
+          "text": "83%",
+          "tone": "red"
+        },
+        {
+          "label": "2021+ with heat pump, 20°F",
+          "value": 82,
+          "text": "82%",
+          "tone": "green"
+        },
+        {
+          "label": "2012-2020 without, 20°F",
+          "value": 76,
+          "text": "76%",
+          "tone": "red"
+        }
+      ],
+      "note": "Recurrent data from 59,000+ US EVs. The 2021 Model S update changed more than the heater."
+    },
+    {
+      "type": "compare",
+      "title": "How they make heat",
+      "icon": "thermo",
+      "left": {
+        "title": "Heat pump",
+        "icon": "check",
+        "value": "3-4x",
+        "points": [
+          "Moves heat from outside air and motors",
+          "Uses less power in most winter driving",
+          "Loses its edge near 0°F"
+        ]
+      },
+      "right": {
+        "title": "Resistive heater",
+        "icon": "thermo",
+        "value": "1x",
+        "points": [
+          "Turns battery power straight into heat",
+          "Same output in any cold",
+          "Backs up the heat pump in deep cold"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Which EVs have a heat pump (US)",
+      "icon": "car",
+      "columns": [
+        "Model",
+        "Heat pump"
+      ],
+      "rows": [
+        [
+          "Tesla Model Y 2020+; Model 3, S, X 2021+",
+          "All"
+        ],
+        [
+          "Hyundai Ioniq 5 2022+",
+          "AWD versions"
+        ],
+        [
+          "Kia EV6 2022+",
+          "AWD; optional on RWD"
+        ],
+        [
+          "Ford Mustang Mach-E 2025+",
+          "All"
+        ],
+        [
+          "Chevrolet Equinox EV 2024+",
+          "All"
+        ],
+        [
+          "Volkswagen ID.4",
+          "None in the US"
+        ]
+      ],
+      "note": "Recurrent list, updated November 2026. Check your window sticker or manual."
+    },
+    {
+      "type": "steps",
+      "title": "Cut heating energy in any EV",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Preheat while plugged in",
+          "text": "The warm-up runs on grid power.",
+          "icon": "spark"
+        },
+        {
+          "title": "Use heated seats first",
+          "text": "About 50 W per seat (DOE).",
+          "icon": "thermo"
+        },
+        {
+          "title": "Park in a garage",
+          "text": "A warmer car needs less heat.",
+          "icon": "car"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Deep cold changes the math",
+      "icon": "alert",
+      "tone": "amber",
+      "text": "At 0°F the DOE heat pump test car ran its resistive heater for most of the load, drawing 3,376 W against 3,732 W for the resistive-only car."
+    }
+  ],
+  "sources": [
+    "DOE Vehicle Technologies Office: Impact of Cold Ambient Temperature on EVs (Argonne data, 2024)",
+    "Recurrent: Best EV for winter range; Which EVs have heat pumps",
+    "Energy.gov: Electric resistance heating; fueleconomy.gov"
+  ]
+}

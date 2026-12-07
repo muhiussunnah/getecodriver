@@ -1,65 +1,132 @@
 {
   "slug": "ev-tire-pressure-for-maximum-range-in-winter",
-  "title": "EV Tire Pressure for Maximum Range in Winter: Technical Guide & Diagnostic Benchmarks",
+  "title": "EV Tire Pressure for Winter Range: Set the Door Placard, Cold",
   "categorySlug": "ev-charging-and-range",
   "categoryName": "EV Charging & Range",
-  "description": "Comprehensive guide to ev tire pressure for maximum range in winter. Learn diagnostic protocols, exact engineering specifications, and real-world efficiency o",
+  "type": "info",
+  "description": "For maximum EV range in winter, fill tires to the door-placard pressure when cold, never the sidewall max. Each 1 psi low costs about 0.2% (fueleconomy.gov).",
   "datePublished": "2026-12-21T23:24:25+00:00",
   "dateModified": "2026-12-21T23:24:25+00:00",
-  "author": "TN Tayyab",
-  "authorCredentials": "Senior Automotive Diagnostic Engineer & Eco-Driving Specialist",
-  "readTime": "8 min read",
-  "featuredImage": "/assets/images/products/emporia-charger.webp",
-  "directAnswer": "In winter conditions, inflate EV tires 2 to 3 PSI above cold door placard specifications to compensate for thermal pressure contraction and prevent heavy rolling resistance drag. Accurate diagnosis requires measuring key physical parameters against OEM specifications. When values deviate beyond calibrated thresholds, addressing the root cause restores vehicle fuel economy, range efficiency, and powertrain durability.",
+  "readTime": "9 min read",
+  "products": [
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 9.5,
+      "bestFor": "Cold-morning pressure checks"
+    },
+    {
+      "key": "portable-tire-inflator",
+      "score": 9.3,
+      "bestFor": "Topping up to the placard number at home"
+    },
+    {
+      "key": "digital-tread-depth-gauge",
+      "score": 8.9
+    }
+  ],
+  "intro": "<p>Low tire pressure quietly costs EV range, and winter makes it worse because cold air lowers the pressure in every tire. The fix is simple: fill to the pressure on the door-jamb placard while the tires are cold, and check again every month.</p><p>This guide covers which number to use and how much range low pressure costs, using fueleconomy.gov, Tesla, Oak Ridge National Laboratory and a study published by SAE. It also explains why more air than the sidewall maximum is never the answer, and what winter tires do to range. A {{link:astroai-digital-tire-gauge|digital tire gauge}} makes the monthly check quick and accurate.</p>",
+  "directAnswer": "For maximum winter range, inflate an EV's tires to the pressure on the door-jamb placard, measured cold, and recheck every month as temperatures fall. Never go above the maximum pressure molded on the sidewall. Tesla says under-inflation reduces range, and fueleconomy.gov estimates mileage drops about 0.2% for every 1 psi drop in average tire pressure. Winter tires can cost some range, but they add needed grip.",
   "keyTakeaways": [
-    "Core Diagnostic Parameter: [Cold Air Contraction] -> [Boyle's Law] -> [+2 to +3 PSI offset].",
-    "Primary Indicator: In winter conditions, inflate EV tires 2 to 3 PSI above cold door placard specifications to compensate for thermal press...",
-    "Zero-Fluff Methodology: All decisions must rely on empirical measurement rather than subjective observation.",
-    "Preventive Schedule: Regular sensor auditing prevents minor drift from compounding into severe powertrain damage.",
-    "Systemic Efficiency: Correcting isolated mechanical variances directly recovers lost fuel economy and battery range."
+    "<b>Right number:</b> the door-placard pressure, measured cold, all year; Michelin says the recommended pressure does not change in winter.",
+    "<b>Cost of low pressure:</b> about 0.2% of mileage per 1 psi drop in average pressure (fueleconomy.gov); Tesla says under-inflation reduces range.",
+    "<b>Slow leaks add up:</b> a simulated EV's 360 km range fell to 344 km after six months with fast-leaking tires (SAE-published study).",
+    "<b>Worst in town:</b> constant, tire-type losses were 69% of an Ioniq 5's driving losses at 20 mph but about 15% at 80 mph (ORNL).",
+    "<b>Never above the sidewall max:</b> it is the most air the tire should ever hold (NHTSA), and overinflation cuts grip (Michelin)."
   ],
   "sections": [
     {
-      "heading": "Engineering Architecture & Core Principles of EV Tire Pressure for Maximum Range in Winter",
-      "content": "<p>In winter conditions, inflate EV tires 2 to 3 PSI above cold door placard specifications to compensate for thermal pressure contraction and prevent heavy rolling resistance drag.</p>\n<p>Modern vehicle efficiency depends on closed-loop control systems where electronic sensors provide real-time telemetry to the primary powertrain controller. When analyzing <strong>ev tire pressure for maximum range in winter</strong>, the core mechanical interaction centers on <code>[Cold Air Contraction] -> [Boyle's Law] -> [+2 to +3 PSI offset]</code>. Understanding these physics-based interactions prevents premature component replacement and isolates the root cause of efficiency loss.</p>\n<p>Automotive manufacturers calibrate powertrain control units to operate within stringent tolerance envelopes. In hybrid and high-efficiency internal combustion systems, deviations beyond factory threshold parameters trigger closed-loop compensations that reduce total system efficiency.</p>"
+      "heading": "What tire pressure should an EV run in winter?",
+      "content": "<p>Run the pressure printed on the door-jamb placard, measured when the tires are cold. The number does not change in winter. Michelin says the recommended pressure stays the same all year, but monthly checks matter more in cold weather because pressure drops.</p><p>NHTSA says the vehicle maker, not the tire maker, sets the correct pressure for the tires on your car. Tesla's owner's manual tells drivers to keep the tires at the pressures on the tire information label, even if that differs from the pressure printed on the tire. Michelin lists the driver's door or door jamb, the fuel door and the owner's manual as places to find the number.</p><div class=\"scroll\"><table><thead><tr><th>Number</th><th>Where it is</th><th>What it means</th><th>Use it for winter range?</th></tr></thead><tbody><tr><td>Recommended cold pressure</td><td>Door-jamb placard and owner's manual</td><td>The pressure the carmaker chose for your car</td><td>Yes, all year</td></tr><tr><td>Maximum permissible pressure</td><td>Molded on the tire sidewall</td><td>The most air the tire should ever hold in normal driving (NHTSA)</td><td>Never as a target</td></tr><tr><td>Tire pressure warning light</td><td>Dashboard</td><td>A tire is already well below the placard</td><td>Too late for best range</td></tr></tbody></table></div><p>Cold air lowers tire pressure, so a tire set correctly in autumn reads low on a January morning. How much it drops per degree is covered in <a href=\"/does-cold-weather-reduce-tire-pressure/\">how cold weather reduces tire pressure</a>.</p>"
     },
     {
-      "heading": "Technical Specifications & Diagnostic Thresholds for EV Tire Pressure for Maximum Range in Winter",
-      "content": "<p>Accurate mechanical assessment requires measurable numerical baselines. The table below outlines the core diagnostic parameters, operating limits, and performance deltas associated with <strong>ev tire pressure for maximum range in winter</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Metric / Parameter</th>\n<th>Normal Operating Range</th>\n<th>Degraded / Alert Threshold</th>\n<th>Critical Failure Limit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Primary System Metric</td>\n<td>Optimal nominal range</td>\n<td>±10% to 15% variance</td>\n<td>Exceeds 25% tolerance delta</td>\n</tr>\n<tr>\n<td>Sensor Telemetry Delta</td>\n<td>Closed-loop stable</td>\n<td>Intermittent latency spikes</td>\n<td>Open-circuit or default failsafe</td>\n</tr>\n<tr>\n<td>Efficiency Impact</td>\n<td>100% rated MPG / kWh</td>\n<td>5% to 12% parasitic penalty</td>\n<td>>20% sustained range loss</td>\n</tr>\n<tr>\n<td>Thermal Operating Window</td>\n<td>20°C to 45°C (68°F to 113°F)</td>\n<td>46°C to 60°C (115°F to 140°F)</td>\n<td>>65°C (>149°F) active throttling</td>\n</tr>\n</tbody>\n</table>\n<p>Verifying these specifications using calibrated diagnostic tools ensures decisions are driven by empirical data rather than guesswork.</p>"
+      "heading": "How much range does low tire pressure cost an EV?",
+      "content": "<p>Fueleconomy.gov estimates that mileage falls about 0.2% for every 1 psi drop in the average pressure of all four tires. Tesla's owner's manual says under-inflation reduces range and tire tread life. Neither source gives an EV-only figure per psi, so treat 0.2% as a guide.</p><figure class=\"diagram\"><img src=\"/assets/images/ev-tire-pressure-winter-range-loss.webp\" alt=\"Diagram: simulated EV range after six months of normal tire air loss, from a Geely, Linglong and ExxonMobil study published by SAE. Range is 360 km with no air loss, 353 km with low-leak tires and 344 km with high-leak tires. Fueleconomy.gov estimates 0.2% of mileage lost per 1 psi of average underinflation. Oak Ridge National Laboratory found constant, tire-type losses are 69% of a Hyundai Ioniq 5's driving losses at 20 mph.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>How slow air loss erodes EV range, and why low pressure matters most at low speed.</figcaption></figure><p>An underinflated tire is less stiff and flexes more, which turns more energy into heat and raises rolling resistance. That is the finding of a study by Geely Research Institute, Linglong Tire and ExxonMobil, published in SAE's Automotive Engineering magazine in 2020. The study simulated an EV with 360 km of range if its tires never lost air. After six months of normal air loss, range fell to 344 km with the fastest-leaking tires and to 353 km with the tightest tires. Energy use rose from 11.5 to 11.9 kWh per 100 km with the leakiest tires.</p><div class=\"scroll\"><table><thead><tr><th>Source</th><th>Finding</th></tr></thead><tbody><tr><td>Fueleconomy.gov</td><td>About 0.2% lower mileage per 1 psi drop in average pressure; correct inflation improves mileage 0.6% on average and up to 3%</td></tr><tr><td>Tesla owner's manual</td><td>Under-inflation reduces range and tire tread life</td></tr><tr><td>Geely, Linglong and ExxonMobil (SAE, simulation)</td><td>360 km of range fell to 344 km after six months with fast-leaking tires, and to 353 km with slow-leaking tires</td></tr><tr><td>Michelin</td><td>Underinflated tires have higher rolling resistance, which raises energy use</td></tr></tbody></table></div><p>An example with fueleconomy.gov's rate: tires that average 4 psi low cost about 0.8% (our arithmetic). On an EV with 300 miles of range, that is about 2.4 miles (our arithmetic, example inputs). The SAE study's drop from 360 km to 344 km is 4.4% (our arithmetic), which shows how months of unchecked air loss add up.</p>"
     },
     {
-      "heading": "Step-by-Step Diagnostic & Execution Protocol",
-      "content": "<p>To safely evaluate and optimize <strong>ev tire pressure for maximum range in winter</strong>, follow this standardized five-step engineering procedure:</p>\n<ol>\n<li><strong>Pre-Inspection Verification:</strong> Connect an OBD-II CAN bus scanner or high-precision multimeter to establish baseline operational status before introducing dynamic loads.</li>\n<li><strong>Dynamic Telemetry Capture:</strong> Record live sensor telemetry while cycling the system through its full range of operating temperatures and road loads.</li>\n<li><strong>Delta Isolation:</strong> Compare measured values against OEM factory service manual specifications to calculate the exact percentage of component deviation.</li>\n<li><strong>Targeted Component Correction:</strong> Perform physical cleaning, hardware recalibration, or replacement strictly based on isolated out-of-spec parameters.</li>\n<li><strong>Post-Correction Verification:</strong> Clear diagnostic trouble codes, perform drive-cycle readiness monitors, and confirm that real-time consumption numbers return to target baselines.</li>\n</ol>\n<p>Adhering to this structured sequence eliminates diagnostic error and protects delicate high-voltage or computerized electronics from damage.</p>"
+      "heading": "Why does tire pressure matter more for EV range in town?",
+      "content": "<p>Tire losses are a bigger share of an EV's energy use at low speed. Oak Ridge National Laboratory (ORNL) found that constant losses, which include tire rolling resistance, were 69% of a 2022 Hyundai Ioniq 5's driving losses at 20 mph, but only about 15% at 80 mph.</p><p>At highway speed, air drag takes over instead. ORNL gives an example: if the constant losses rise 10%, total driving losses rise 5% at 20 mph but only 1.1% at 80 mph. A soft tire therefore costs the most range on slow, stop-and-go winter commutes.</p><div class=\"scroll\"><table><thead><tr><th>Speed</th><th>Constant losses as a share of the total</th><th>Total losses if constant losses rise 10%</th></tr></thead><tbody><tr><td>20 mph</td><td>69%</td><td>Up 5%</td></tr><tr><td>80 mph</td><td>About 15%</td><td>Up 1.1%</td></tr></tbody></table></div><p>The same report shows why tire choice matters as much as pressure. California Energy Commission tests cited by ORNL found average rolling resistance coefficients of 7.65 N/kN for original-equipment tires, 8.16 N/kN for tires sold as efficient and 9.23 N/kN for replacement tires. Original-equipment tires had the lowest average, so keeping them at the right pressure protects an advantage the car left the factory with.</p>"
     },
     {
-      "heading": "Failure Modes, Common Misconceptions & Real-World Risks",
-      "content": "<p>A prevalent mistake among drivers and DIY technicians is confusing secondary symptoms with root mechanical causes. In the context of <strong>ev tire pressure for maximum range in winter</strong>, common failure modes stem from neglected auxiliary maintenance rather than catastrophic component failure.</p>\n<ul>\n<li><strong>Misidentifying Auxiliary Degradation:</strong> Degradation in auxiliary cooling loops or 12-volt accessory circuits frequently mimics high-voltage or mechanical powertrain failure.</li>\n<li><strong>Ignoring Thermal Saturation:</strong> Operating equipment under prolonged ambient thermal stress accelerates chemical and electrical degradation exponentially.</li>\n<li><strong>Incomplete Diagnostic Reset:</strong> Clearing trouble codes without completing required drive cycles leaves adaptation tables uncalibrated, causing erratic fuel delivery or charging resistance.</li>\n</ul>"
+      "heading": "Why should you never inflate past the sidewall maximum?",
+      "content": "<p>The sidewall number is a limit, not a target. NHTSA describes the maximum permissible inflation pressure as the greatest amount of air pressure that should ever be put in the tire under normal driving.</p><p>Michelin says inflating to the sidewall maximum is overinflation for most vehicles. An overinflated tire has a smaller, stiffer contact patch that grips the road less in wet and dry conditions. Less contact area means less friction for stopping. The tire also absorbs impacts less well, so potholes and debris are more likely to damage it. Michelin adds that higher pressure does not reliably save fuel.</p><div class=\"scroll\"><table><thead><tr><th>Pressure</th><th>Range</th><th>Grip and safety</th><th>Tread wear (Michelin)</th></tr></thead><tbody><tr><td>Below the placard</td><td>Lower range (Tesla, fueleconomy.gov)</td><td>Less grip; Michelin says a 1-bar (14 psi) difference can add 11 m to wet braking distance</td><td>Faster wear on the shoulders</td></tr><tr><td>At the placard, set cold</td><td>The carmaker's chosen balance</td><td>Tested for the car's weight, suspension and handling (Michelin)</td><td>Even wear</td></tr><tr><td>Above the placard</td><td>No reliable gain (Michelin)</td><td>Smaller, stiffer contact patch and less stopping friction</td><td>Faster wear in the center</td></tr></tbody></table></div><p>Do not chase range by overinflating. Winter roads already cut grip, and stopping distance matters more than a few miles of range.</p><p>Never let air out of hot tires, either. Tesla warns that a hot tire at or below the recommended cold pressure is dangerously under-inflated. Set pressure before you drive, after the car has been parked for more than three hours, as Tesla's manual specifies.</p>"
     },
     {
-      "heading": "Efficiency Optimization & Preventive Longevity Guidelines",
-      "content": "<p>Maximizing long-term reliability and operational efficiency requires proactive maintenance schedules tailored to real-world operating conditions:</p>\n<ul>\n<li><strong>Routine Telemetry Auditing:</strong> Inspect live data streams every 10,000 to 15,000 miles to detect early sensor drift before check engine lights illuminate.</li>\n<li><strong>Thermal Maintenance:</strong> Keep cooling heat exchangers, air intake ducts, and ventilation fans free of dust and debris to prevent efficiency-robbing thermal throttling.</li>\n<li><strong>Precision Hardware Sizing:</strong> When replacing wear items, select OEM-equivalent or higher-grade components specifically rated for low parasitic drag and tight electrical tolerances.</li>\n</ul>"
+      "heading": "How often should you check EV tire pressure in winter?",
+      "content": "<p>Check at least once a month, and again after a big temperature drop. Michelin says a tire naturally loses about 0.07 bar a month, which is about 1 psi (our conversion), and that monthly checks matter more in cold weather.</p><ol><li>Check before driving, with the tires cold. Tesla's procedure calls for the car to be parked for more than three hours.</li><li>Use an accurate gauge. NHTSA says it is usually not possible to spot underinflation in radial tires by looking at them.</li><li>Compare each tire with the door placard, front and rear separately if the placard lists two numbers.</li><li>Add air until each tire reaches the placard number.</li><li>If the tire pressure warning light comes on, inflate the tires before driving, as Tesla's manual advises.</li></ol>{{product:astroai-digital-tire-gauge}}<p>A 12V inflator that stops at a preset pressure lets you top up at home on a cold morning instead of driving to an air pump on soft tires.</p>{{product:portable-tire-inflator}}<p>If the warning light flashes instead of staying on, read <a href=\"/tire-pressure-light-flashing/\">what a flashing tire pressure light means</a>.</p>"
     },
     {
-      "heading": "Algorithmic Summary & Quick Reference Matrix",
-      "content": "<p>The matrix below summarizes the decisive action pathways for <strong>ev tire pressure for maximum range in winter</strong> based on operational symptoms:</p>\n<table>\n<thead>\n<tr>\n<th>Observed Condition</th>\n<th>Root Mechanical Cause</th>\n<th>Recommended Immediate Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Minor baseline variance</td>\n<td>Normal component aging or slight thermal drift</td>\n<td>Log telemetry; monitor during next service interval</td>\n</tr>\n<tr>\n<td>Measurable efficiency drop</td>\n<td>Sensor fouling, electrical resistance, or air restriction</td>\n<td>Perform targeted cleaning and physical sensor inspection</td>\n</tr>\n<tr>\n<td>Persistent warning light or code</td>\n<td>Component failure or severe threshold violation</td>\n<td>Execute full multimeter/OBD2 diagnostic isolation protocol</td>\n</tr>\n</tbody>\n</table>"
+      "heading": "Do winter tires reduce EV range?",
+      "content": "<p>Often a little, but it depends on the tire model, and the grip is worth it on snow and ice. AAA says EV winter tires may slightly reduce range and increase road resistance, but they provide valuable traction.</p><p>ORNL did not test winter tires by name, but it modeled what happens when EV owners change tires. Replacing worn original tires with new tires of the same rolling resistance cut modeled range 2% to 14% at highway speeds. With new tires that had 20% more rolling resistance, the loss grew to 5% to 25%. California Energy Commission data in the same report show replacement tires averaging 20.7% higher rolling resistance than original-equipment tires.</p><div class=\"scroll\"><table><thead><tr><th>Change (ORNL model, 2022 EVs)</th><th>Range at steady highway speeds</th></tr></thead><tbody><tr><td>Original tires wear down over their life</td><td>4% to 15% more</td></tr><tr><td>Worn tires replaced with the same rolling resistance</td><td>2% to 14% less</td></tr><tr><td>Worn tires replaced with 20% more rolling resistance</td><td>5% to 25% less</td></tr></tbody></table></div><p>Tread depth explains part of that swing. ORNL cites a study in which rolling resistance fell about 20% over the tread life. A brand-new set of winter tires therefore rolls harder than a worn set of the same model, so compare range only after the tires have some miles on them.</p>{{product:digital-tread-depth-gauge}}<p>Safety comes first: on snow and ice, grip matters more than a few percent of range. Set winter tires to the placard pressure as well, unless the carmaker lists a different number for them.</p>"
+    },
+    {
+      "heading": "What else helps EV range in cold weather?",
+      "content": "<p>Tire pressure is one of several winter fixes, and it is the cheapest. Cabin heating is the bigger drain in cold weather, so pair the monthly pressure check with these habits.</p><ul><li>Preheat the cabin while the car is plugged in; fueleconomy.gov says this can extend range.</li><li>Use the seat warmers instead of the cabin heater, which fueleconomy.gov says saves energy. For how much a heat pump helps, see <a href=\"/ev-heat-pump-vs-resistive-heater-energy-consumption/\">EV heat pump vs resistive heater</a>.</li><li>Park in a garage or other warm spot when you can (fueleconomy.gov).</li><li>Keep the tires at the placard pressure all winter, checked cold every month.</li></ul><p>For the full list, read <a href=\"/how-to-maximize-ev-range/\">how to maximize EV range</a>, and for the size of the winter range loss by temperature, see <a href=\"/how-much-does-cold-weather-reduce-ev-range/\">how much cold weather reduces EV range</a>.</p>"
     }
   ],
+  "infographic": {
+    "src": "/assets/images/ev-tire-pressure-for-maximum-range-in-winter-infographic.webp",
+    "width": 1200,
+    "height": 3865,
+    "alt": "Infographic: EV tire pressure for winter range. Fueleconomy.gov estimates 0.2% of mileage lost per 1 psi drop in average tire pressure. Use the door placard, measured cold, never the sidewall maximum. A simulated EV's range fell from 360 km to 353 km with low-leak tires and 344 km with high-leak tires after six months. ORNL: constant losses are 69% of an Ioniq 5's losses at 20 mph and 15% at 80 mph; new tires can cut range 2% to 25%. A four-step monthly check, and Tesla's warning never to bleed hot tires.",
+    "caption": "EV tire pressure in winter: the right number, what low pressure costs and how to check it, in one image."
+  },
   "faqs": [
     {
-      "question": "What is the most critical factor regarding ev tire pressure for maximum range in winter?",
-      "answer": "The most critical factor is in winter conditions, inflate ev tires 2 to 3 psi above cold door placard specifications to compensate for thermal pressure contraction and prevent heavy rolling resistance drag. Measuring numerical values against factory service limits provides the only reliable basis for repair."
+      "question": "Should you add extra air to EV tires in winter?",
+      "answer": "No. Fill to the door-placard pressure, measured cold, and no higher. Michelin says the recommended pressure stays the same all year, and the sidewall maximum is never a target. Cold weather lowers pressure, so check monthly and top up to the placard number."
     },
     {
-      "question": "Can ignoring issues with ev tire pressure for maximum range in winter cause permanent damage?",
-      "answer": "Yes. Neglecting persistent operational variances forces adjacent powertrain components to compensate under heavier electrical or mechanical load, accelerating secondary wear."
+      "question": "Does the tire pressure warning light mean you are already losing range?",
+      "answer": "Usually, yes. The warning comes on only when a tire is well below the placard, and rolling resistance is already up by then. Fueleconomy.gov estimates mileage drops about 0.2% for every 1 psi drop in average pressure, so a monthly gauge check catches the loss earlier."
     },
     {
-      "question": "How often should ev tire pressure for maximum range in winter be inspected or tested?",
-      "answer": "Perform diagnostic baseline checks every 12 to 18 months, or immediately upon noticing an unexpected decline in real-world fuel economy or charging speed."
+      "question": "Can you let air out of your tires after a long drive?",
+      "answer": "No. Tesla warns that a hot tire at or below the recommended cold pressure is dangerously under-inflated. Pressure rises as tires warm up, so set it only when the tires are cold, after the car has been parked for more than three hours."
     },
     {
-      "question": "Does addressing ev tire pressure for maximum range in winter directly improve fuel economy or range?",
-      "answer": "Yes. Eliminating parasitic drag, thermal throttling, or sensor drift consistently recovers between 3% and 15% of lost vehicle efficiency."
+      "question": "How much air does a tire lose each month?",
+      "answer": "Michelin says a tire naturally loses about 0.07 bar a month, which is about 1 psi. In a study published by SAE, six months of normal air loss cut a simulated EV's range from 360 km to 344 km with fast-leaking tires."
+    },
+    {
+      "question": "What if the placard lists different front and rear pressures?",
+      "answer": "Use both numbers exactly as written. NHTSA says the vehicle maker sets the correct pressure for the tires on your car, and Tesla's manual says to keep tires at the label pressures even if they differ from the number printed on the tire."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Fueleconomy.gov: Keeping your vehicle in shape",
+      "url": "https://www.fueleconomy.gov/feg/maintain.jsp"
+    },
+    {
+      "name": "Tesla owner's manual: Tire care and maintenance",
+      "url": "https://www.tesla.com/ownersmanual/models/en_qa/GUID-94F63B13-EA2C-45D9-83AB-5DCA6295D587.html"
+    },
+    {
+      "name": "NHTSA: Tire Safety, Everything Rides on It",
+      "url": "https://www.nhtsa.gov/document/tire-safety-everything-rides-it"
+    },
+    {
+      "name": "Michelin: What tire pressure should I use?",
+      "url": "https://www.michelinman.com/auto/auto-tips-and-advice/tire-pressure/what-tire-pressure"
+    },
+    {
+      "name": "Michelin Canada: Wear in the center of the tread (overinflation)",
+      "url": "https://www.michelin.ca/en/auto/learn/tire-damage/wear-problems/symptom-wear-in-center"
+    },
+    {
+      "name": "Oak Ridge National Laboratory: Study of Electric Vehicle Range Loss Associated with Replacement Tires (2024)",
+      "url": "https://info.ornl.gov/sites/publications/Files/Pub212813.pdf"
+    },
+    {
+      "name": "SAE Automotive Engineering: Tire pressure's impact on EV driving range (Geely, Linglong, ExxonMobil, 2020)",
+      "url": "https://saemobilus.sae.org/articles/tire-pressures-impact-ev-driving-range-20autp11_03"
+    },
+    {
+      "name": "AAA: Do you need winter tires for electric vehicles?",
+      "url": "https://ev.aaa.com/articles/do-you-need-winter-tires-for-electric-vehicles"
+    },
+    {
+      "name": "Get Eco Driver arithmetic: example psi loss, percentage drop and bar-to-psi conversion"
     }
   ]
 }

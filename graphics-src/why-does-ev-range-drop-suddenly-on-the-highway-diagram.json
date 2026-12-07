@@ -1,0 +1,87 @@
+{
+  "file": "../assets/images/ev-highway-range-drop-epa-city-vs-highway.webp",
+  "slug": "why-does-ev-range-drop-suddenly-on-the-highway",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "EV highway range",
+  "title": "EVs are rated for less range on the highway than in town",
+  "subtitle": "EPA city and highway range for three 2025 EVs (Ford F-150 Lightning ER1), from fueleconomy.gov data.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "EPA range, miles",
+          "type": "bars",
+          "unit": " mi",
+          "max": 380,
+          "items": [
+            {
+              "label": "Ioniq 5 RWD, city",
+              "value": 356,
+              "text": "356 mi",
+              "tone": "ok"
+            },
+            {
+              "label": "Ioniq 5 RWD, highway",
+              "value": 272,
+              "text": "272 mi",
+              "tone": "bad"
+            },
+            {
+              "label": "Lightning ER, city",
+              "value": 350,
+              "text": "350 mi",
+              "tone": "ok"
+            },
+            {
+              "label": "Lightning ER, highway",
+              "value": 283,
+              "text": "283 mi",
+              "tone": "bad"
+            },
+            {
+              "label": "Model Y LR AWD, city",
+              "value": 325,
+              "text": "325 mi",
+              "tone": "ok"
+            },
+            {
+              "label": "Model Y LR AWD, highway",
+              "value": 294,
+              "text": "294 mi",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "Why",
+          "type": "stats",
+          "items": [
+            {
+              "value": "1.86x",
+              "label": "air drag at 75 mph vs 55 mph (drag rises with speed squared)",
+              "tone": "warn"
+            },
+            {
+              "value": "32% vs 6%",
+              "label": "energy recovered by regen, city vs highway (fueleconomy.gov)",
+              "tone": "teal"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "At 75 mph:",
+      "tone": "bad",
+      "text": "EVs averaged 12.5% less range than their EPA rating in Car and Driver's steady-speed tests (SAE paper 2023-01-0349)."
+    }
+  ],
+  "source": "Fueleconomy.gov data for 2025 models; NASA drag equation (our arithmetic); fueleconomy.gov Where the Energy Goes; Car and Driver via SAE"
+}
