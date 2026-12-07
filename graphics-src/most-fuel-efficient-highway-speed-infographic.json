@@ -1,0 +1,183 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/most-fuel-efficient-highway-speed-infographic.webp",
+  "slug": "most-fuel-efficient-highway-speed",
+  "kicker": "Best speed for MPG",
+  "title": "What is the most fuel-efficient highway speed?",
+  "subtitle": "What DOE, ORNL, AAA and EV range tests show about speed and fuel use.",
+  "hero": {
+    "value": "36%",
+    "label": "less MPG at 80 mph than at 50 mph, on average",
+    "note": "ORNL study of 74 vehicles: 31.9 mpg at 50 mph, 20.5 mpg at 80 mph"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Where each federal study peaked",
+      "icon": "layers",
+      "columns": [
+        "Study",
+        "Best average",
+        "At 70 mph"
+      ],
+      "rows": [
+        [
+          "1984, 15 vehicles",
+          "33.6 mpg at 35-40 mph",
+          "22.5 mpg"
+        ],
+        [
+          "1997, 9 vehicles",
+          "32.4 mpg at 50-55 mph",
+          "26.8 mpg"
+        ],
+        [
+          "2012, 74 vehicles",
+          "33.2 mpg at 40 mph",
+          "24.1 mpg"
+        ]
+      ],
+      "note": "ORNL Transportation Energy Data Book, Table 4.34. The 2012 study measured 40, 50, 60, 70 and 80 mph only."
+    },
+    {
+      "type": "bars",
+      "title": "MPG lost from 60 to 80 mph in AAA's test",
+      "icon": "percent",
+      "unit": "%",
+      "max": 40,
+      "items": [
+        {
+          "label": "2017 Toyota Prius",
+          "value": 27.9,
+          "text": "27.9%",
+          "tone": "green"
+        },
+        {
+          "label": "2018 Hyundai Santa Fe Sport",
+          "value": 29.5,
+          "text": "29.5%",
+          "tone": "amber"
+        },
+        {
+          "label": "2016 Nissan Versa Note",
+          "value": 29.6,
+          "text": "29.6%",
+          "tone": "amber"
+        },
+        {
+          "label": "2017 Ford F-150",
+          "value": 35.8,
+          "text": "35.8%",
+          "tone": "red"
+        },
+        {
+          "label": "Average of 11 vehicles",
+          "value": 28.7,
+          "text": "28.7%",
+          "tone": "blue"
+        }
+      ],
+      "note": "AAA Automotive Research Center, 2018, steady speeds on a dynamometer. Percentages are our arithmetic."
+    },
+    {
+      "type": "compare",
+      "title": "Hybrids and EVs slow down too",
+      "icon": "spark",
+      "left": {
+        "title": "Hybrid",
+        "icon": "drop",
+        "tone": "green",
+        "value": "55 to 33",
+        "caption": "mpg, 45 to 75 mph",
+        "points": [
+          "Argonne model, midsize hybrid car",
+          "AAA Prius: 58.1 mpg at 60 mph",
+          "Same Prius: 41.9 mpg at 80 mph"
+        ]
+      },
+      "right": {
+        "title": "Electric",
+        "icon": "spark",
+        "tone": "blue",
+        "value": "-9.8%",
+        "caption": "Bolt range, 70 to 80 mph",
+        "points": [
+          "2027 Chevy Bolt LT: 243.1 to 219.3 miles",
+          "Porsche Macan RWD: 343 to 284 miles",
+          "State of Charge tests, via InsideEVs"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "What slowing down saves",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "7-14%",
+          "label": "better MPG from driving 5 to 10 mph slower",
+          "icon": "percent",
+          "tone": "green"
+        },
+        {
+          "value": "$0.25",
+          "label": "per gallon for each 5 mph over 50 mph",
+          "icon": "dollar",
+          "tone": "amber"
+        },
+        {
+          "value": "5.5 gal",
+          "label": "saved on 1,000 miles at 65 vs 75 mph",
+          "icon": "drop",
+          "tone": "blue"
+        }
+      ],
+      "note": "fueleconomy.gov, gas at $3.64. The 5.5 gallons use AAA's 11-vehicle averages (our arithmetic)."
+    },
+    {
+      "type": "steps",
+      "title": "Cruise efficiently and safely",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Lowest legal, safe speed",
+          "text": "Keep up with the flow of traffic in your lane.",
+          "icon": "law"
+        },
+        {
+          "title": "Cruise control on flat roads",
+          "text": "fueleconomy.gov: it saves gas in most cases.",
+          "icon": "car"
+        },
+        {
+          "title": "Accelerate smoothly",
+          "text": "Aggressive driving costs 15% to 30% on the highway.",
+          "icon": "drop"
+        },
+        {
+          "title": "Check tire pressure cold",
+          "text": "Use the pressure on the door-jamb placard.",
+          "icon": "tool"
+        },
+        {
+          "title": "Leave a little earlier",
+          "text": "Then a slower pace will not make you late.",
+          "icon": "clock"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Speed costs more than fuel",
+      "text": "IIHS: each 5 mph rise in a state's maximum speed limit was tied to an 8% higher fatality rate on interstates and freeways.",
+      "icon": "shield",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "DOE Vehicle Technologies Office: FOTW #1240 and dataset",
+    "ORNL Transportation Energy Data Book, Ed. 40, Tables 4.33 and 4.34; ORNL (2022)",
+    "fueleconomy.gov: Driving More Efficiently",
+    "AAA Automotive Research Center (2018); State of Charge tests via InsideEVs; IIHS"
+  ]
+}

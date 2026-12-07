@@ -1,0 +1,103 @@
+{
+  "file": "../assets/images/does-cruise-control-save-gas-in-hilly-terrain-grade-penalty.webp",
+  "slug": "does-cruise-control-save-gas-in-hilly-terrain",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Fuel cost of hills",
+  "title": "Road grade adds 0.2% to 4.1% to a gas car's energy use",
+  "subtitle": "Average by metro area in NREL simulations of 878,000+ miles of real US driving.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Midsize gas car: extra energy from grade",
+          "type": "bars",
+          "unit": "%",
+          "max": 4.5,
+          "items": [
+            {
+              "label": "San Diego",
+              "value": 4.1,
+              "text": "4.1%",
+              "tone": "bad"
+            },
+            {
+              "label": "San Francisco",
+              "value": 3.1,
+              "text": "3.1%",
+              "tone": "warn"
+            },
+            {
+              "label": "Los Angeles",
+              "value": 2.5,
+              "text": "2.5%",
+              "tone": "warn"
+            },
+            {
+              "label": "Chicago",
+              "value": 0.6,
+              "text": "0.6%",
+              "tone": "teal"
+            },
+            {
+              "label": "Houston",
+              "value": 0.2,
+              "text": "0.2%",
+              "tone": "teal"
+            }
+          ]
+        },
+        {
+          "title": "Midsize hybrid: same trips",
+          "type": "bars",
+          "unit": "%",
+          "max": 4.5,
+          "items": [
+            {
+              "label": "San Diego",
+              "value": 3.0,
+              "text": "3.0%",
+              "tone": "warn"
+            },
+            {
+              "label": "San Francisco",
+              "value": 2.0,
+              "text": "2.0%",
+              "tone": "teal"
+            },
+            {
+              "label": "Los Angeles",
+              "value": 1.8,
+              "text": "1.8%",
+              "tone": "teal"
+            },
+            {
+              "label": "Chicago",
+              "value": 0.2,
+              "text": "0.2%",
+              "tone": "ok"
+            },
+            {
+              "label": "Houston",
+              "value": 0.1,
+              "text": "0.1%",
+              "tone": "ok"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Single trips swing more:",
+      "text": "NREL found double-digit changes in energy use on some trips. Gas cars lost 25% to 73% more to grade than hybrids.",
+      "tone": "warn"
+    }
+  ],
+  "source": "NREL, Wood, Burton, Duran and Gonder: Contribution of road grade to the energy use of modern automobiles (SAE World Congress 2014), Table 3"
+}

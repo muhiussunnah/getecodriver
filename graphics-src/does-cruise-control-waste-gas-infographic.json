@@ -1,0 +1,141 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/does-cruise-control-waste-gas-infographic.webp",
+  "slug": "does-cruise-control-waste-gas",
+  "kicker": "Cruise control and MPG",
+  "title": "Does cruise control waste gas?",
+  "subtitle": "When a set speed saves fuel, when it wastes fuel, and when it is unsafe.",
+  "hero": {
+    "value": "14%",
+    "label": "better mileage with cruise control at a steady 70 mph",
+    "note": "Edmunds test of a Land Rover LR3, against speed varied between 65 and 75 mph"
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Flat highway or hills?",
+      "icon": "car",
+      "left": {
+        "title": "Flat highway",
+        "icon": "check",
+        "tone": "green",
+        "value": "Saves",
+        "caption": "gas in most cases (fueleconomy.gov)",
+        "points": [
+          "Holds a constant speed",
+          "Stops slow speed creep"
+        ]
+      },
+      "right": {
+        "title": "Hilly road",
+        "icon": "alert",
+        "tone": "amber",
+        "value": "Can waste",
+        "caption": "fuel on climbs (Quebec government)",
+        "points": [
+          "Holds the set speed up every climb",
+          "Flexible cruise did 3.5-3.9% better (GM)"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "Adaptive cruise in real traffic",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "~2%",
+          "label": "more fuel on trips that used adaptive cruise",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "Cruising",
+          "label": "is where it used more fuel than drivers",
+          "icon": "car",
+          "tone": "red"
+        },
+        {
+          "value": "Traffic",
+          "label": "behind another car is where it can save fuel",
+          "icon": "check",
+          "tone": "green"
+        }
+      ],
+      "note": "Argonne analysis of GM fleet driving data, Nature Communications (2024)."
+    },
+    {
+      "type": "steps",
+      "title": "How predictive cruise handles a hill",
+      "icon": "layers",
+      "items": [
+        {
+          "title": "Builds momentum",
+          "text": "Speeds up before a known climb and holds the top gear longer.",
+          "icon": "spark"
+        },
+        {
+          "title": "Avoids downshifting",
+          "text": "Skips needless gear changes on the way up.",
+          "icon": "tool"
+        },
+        {
+          "title": "Curbs speed on the crest",
+          "text": "Stops accelerating when a downhill is coming.",
+          "icon": "eye"
+        },
+        {
+          "title": "Coasts before the downhill",
+          "text": "Briefly disengages the driveline to save energy.",
+          "icon": "drop"
+        },
+        {
+          "title": "Controls downhill braking",
+          "text": "Knows where the slope ends and brakes only as needed.",
+          "icon": "shield"
+        }
+      ],
+      "note": "Volvo Trucks I-See fact sheet: energy savings up to 5% on routes with frequent hills and heavy cruise use."
+    },
+    {
+      "type": "table",
+      "title": "When not to use cruise control",
+      "icon": "alert",
+      "columns": [
+        "Condition",
+        "Says who"
+      ],
+      "rows": [
+        [
+          "Slippery, icy or snow-covered roads",
+          "Mazda, Honda manuals"
+        ],
+        [
+          "Puddles or a film of water (adaptive cruise)",
+          "Honda manual"
+        ],
+        [
+          "Heavy traffic or sharp curves",
+          "Mazda manual"
+        ],
+        [
+          "Long downslopes or steep slopes",
+          "Mazda manual"
+        ]
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Why wet roads matter",
+      "text": "AAA: a set speed that is too high can make the car hydroplane when it hits standing water.",
+      "icon": "shield",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "fueleconomy.gov: Driving More Efficiently",
+    "Edmunds 2005 test via Work Truck; Gouvernement du Quebec eco-driving tips",
+    "Moawad et al., Nature Communications (2024), incl. GM SAE 2023-01-1606",
+    "Volvo Trucks I-See fact sheet; Mazda, Honda owner's manuals; AAA"
+  ]
+}

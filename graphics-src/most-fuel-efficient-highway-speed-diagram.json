@@ -1,0 +1,81 @@
+{
+  "file": "../assets/images/most-fuel-efficient-highway-speed-mpg-by-speed.webp",
+  "slug": "most-fuel-efficient-highway-speed",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Fuel economy by speed",
+  "title": "Average MPG falls 36% between 50 and 80 mph",
+  "subtitle": "ORNL dynamometer study of 74 cars and light trucks, model years 2003 to 2012.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Average fuel economy at a steady speed",
+          "type": "bars",
+          "unit": " mpg",
+          "max": 40,
+          "items": [
+            {
+              "label": "40 mph",
+              "value": 33.2,
+              "text": "33.2 mpg",
+              "tone": "ok"
+            },
+            {
+              "label": "50 mph",
+              "value": 31.9,
+              "text": "31.9 mpg",
+              "tone": "ok"
+            },
+            {
+              "label": "60 mph",
+              "value": 27.9,
+              "text": "27.9 mpg",
+              "tone": "teal"
+            },
+            {
+              "label": "70 mph",
+              "value": 24.1,
+              "text": "24.1 mpg",
+              "tone": "warn"
+            },
+            {
+              "label": "80 mph",
+              "value": 20.5,
+              "text": "20.5 mpg",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "The speed penalty",
+          "type": "stats",
+          "items": [
+            {
+              "value": "7%",
+              "label": "MPG lost per 5 mph over 50 (ORNL)",
+              "tone": "warn"
+            },
+            {
+              "value": "27%",
+              "label": "lower MPG at 80 mph than at 60 mph (DOE)",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Best speed:",
+      "text": "DOE puts the optimum for cars and light trucks at 40 to 50 mph. On the highway, drive the lowest speed that is legal and safe.",
+      "tone": "ok"
+    }
+  ],
+  "source": "DOE Vehicle Technologies Office FOTW #1240 and dataset; ORNL Transportation Energy Data Book Ed. 40, Table 4.34; ORNL (2022). 36% is our arithmetic."
+}

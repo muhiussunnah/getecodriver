@@ -1,0 +1,145 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/does-cruise-control-save-gas-in-hilly-terrain-infographic.webp",
+  "slug": "does-cruise-control-save-gas-in-hilly-terrain",
+  "kicker": "Cruise control on hills",
+  "title": "Does cruise control save gas in hilly terrain?",
+  "subtitle": "Why a rigid set speed costs fuel on climbs, and how to use momentum instead.",
+  "hero": {
+    "value": "3.5%",
+    "label": "better fuel economy for a gas car when cruise let speed drop on climbs",
+    "note": "GM test on a hilly US-23 grade profile; diesel and electric gained 3.9% and 3.8%. Speed could vary by up to 8 km/h (about 5 mph)."
+  },
+  "sections": [
+    {
+      "type": "stats",
+      "title": "Where rigid cruise loses fuel",
+      "icon": "alert",
+      "items": [
+        {
+          "value": "Climbs",
+          "label": "extra torque and downshifts to hold speed",
+          "icon": "tool",
+          "tone": "red"
+        },
+        {
+          "value": "~15%",
+          "label": "less power on climbs when speed may drop",
+          "icon": "percent",
+          "tone": "green"
+        },
+        {
+          "value": "Descents",
+          "label": "engine braking to keep from speeding up",
+          "icon": "drop",
+          "tone": "amber"
+        }
+      ],
+      "note": "GM study SAE 2023-01-1606, as summarized by Argonne researchers in Nature Communications (2024)."
+    },
+    {
+      "type": "steps",
+      "title": "Use momentum on a hill, safely",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Look ahead",
+          "text": "Hold a steady, legal speed into the climb.",
+          "icon": "eye"
+        },
+        {
+          "title": "Take over on long climbs",
+          "text": "Switch off cruise or lower the set speed.",
+          "icon": "car"
+        },
+        {
+          "title": "Let speed sag a few mph",
+          "text": "Within the limit, traffic flow and any minimum speed.",
+          "icon": "clock"
+        },
+        {
+          "title": "Use the highest gear that pulls",
+          "text": "Quebec's eco-driving guide advises it uphill.",
+          "icon": "tool"
+        },
+        {
+          "title": "Ease off before the crest",
+          "text": "Let gravity bring the speed back, never over the limit.",
+          "icon": "law"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "What predictive cruise does on a hill",
+      "icon": "layers",
+      "columns": [
+        "Point on the hill",
+        "Volvo I-See"
+      ],
+      "rows": [
+        [
+          "Before the climb",
+          "Builds momentum, holds top gear"
+        ],
+        [
+          "On the climb",
+          "Avoids needless downshifts"
+        ],
+        [
+          "At the crest",
+          "Stops accelerating"
+        ],
+        [
+          "Before the downhill",
+          "Coasts with the driveline open"
+        ],
+        [
+          "On the downhill",
+          "Brakes only as needed"
+        ]
+      ],
+      "note": "Volvo Trucks fact sheet: energy savings up to 5% on routes with frequent inclines and declines."
+    },
+    {
+      "type": "compare",
+      "title": "Gas car or hybrid on hills?",
+      "icon": "car",
+      "left": {
+        "title": "Gas car",
+        "icon": "drop",
+        "tone": "amber",
+        "value": "4.1%",
+        "caption": "grade penalty, San Diego",
+        "points": [
+          "Brake heat wastes energy on descents",
+          "25% to 73% larger penalty than a hybrid"
+        ]
+      },
+      "right": {
+        "title": "Hybrid",
+        "icon": "spark",
+        "tone": "green",
+        "value": "3.0%",
+        "caption": "grade penalty, San Diego",
+        "points": [
+          "Regenerative braking recovers energy",
+          "EV penalties were about the same"
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Know when to switch it off",
+      "text": "Mazda's owner's manual: do not use cruise control on a steep slope or a long downslope.",
+      "icon": "shield",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "Moawad et al., Nature Communications (2024), citing GM SAE 2023-01-1606",
+    "NREL: Contribution of road grade to the energy use of modern automobiles (2014)",
+    "Volvo Trucks I-See fact sheet; Gouvernement du Quebec eco-driving tips",
+    "Mazda and Honda owner's manuals"
+  ]
+}

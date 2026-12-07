@@ -1,0 +1,88 @@
+{
+  "file": "../assets/images/does-cruise-control-waste-gas-flat-vs-hills.webp",
+  "slug": "does-cruise-control-waste-gas",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Cruise control and MPG",
+  "title": "Cruise control saves fuel on flat highways",
+  "subtitle": "On hills, a cruise system that lets speed vary a little beats one that holds speed rigidly.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Edmunds: cruise at 70 vs varied 65-75 mph",
+          "type": "bars",
+          "unit": "%",
+          "max": 15,
+          "items": [
+            {
+              "label": "Land Rover LR3",
+              "value": 14,
+              "text": "14%",
+              "tone": "ok"
+            },
+            {
+              "label": "Ford Mustang GT",
+              "value": 4.5,
+              "text": "4.5%",
+              "tone": "teal"
+            }
+          ]
+        },
+        {
+          "title": "Gain from flexible cruise on a hilly route (GM)",
+          "type": "bars",
+          "unit": "%",
+          "max": 15,
+          "items": [
+            {
+              "label": "Gasoline vehicle",
+              "value": 3.5,
+              "text": "3.5%",
+              "tone": "teal"
+            },
+            {
+              "label": "Diesel vehicle",
+              "value": 3.9,
+              "text": "3.9%",
+              "tone": "teal"
+            },
+            {
+              "label": "Electric vehicle",
+              "value": 3.8,
+              "text": "3.8%",
+              "tone": "teal"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "~2%",
+          "label": "more fuel on trips using adaptive cruise, GM fleet data (Argonne)",
+          "tone": "warn"
+        },
+        {
+          "value": "Up to 5%",
+          "label": "saved by predictive cruise on hilly truck routes (Volvo I-See)",
+          "tone": "ok"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Safety first:",
+      "text": "Do not use cruise control on wet, icy or snow-covered roads, in heavy traffic or on sharp curves (Mazda and Honda owner's manuals).",
+      "tone": "bad"
+    }
+  ],
+  "source": "Edmunds 2005 test via Work Truck; GM and Argonne (Nature Communications 2024); Volvo I-See fact sheet; Mazda and Honda manuals"
+}
