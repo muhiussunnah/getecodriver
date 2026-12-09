@@ -1,0 +1,69 @@
+{
+  "file": "../assets/images/gas-cost-calculator-trip-cost-adjustments.webp",
+  "slug": "gas-cost-calculator",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Trip gas cost",
+  "title": "Speed and a roof box add the most to a road trip's gas bill",
+  "subtitle": "Fuel cost of a 500-mile trip in a 30 MPG car at $3.10 a gallon, each adjustment on its own and all four together.",
+  "blocks": [
+    {
+      "title": "Estimated fuel cost for 500 miles",
+      "type": "bars",
+      "unit": "",
+      "max": 95,
+      "items": [
+        {
+          "label": "No adjustments, 55 mph or less",
+          "value": 51.67,
+          "text": "$51.67",
+          "tone": "ok"
+        },
+        {
+          "label": "150 lb of extra luggage",
+          "value": 52.45,
+          "text": "$52.45",
+          "tone": "ok"
+        },
+        {
+          "label": "Hitch cargo carrier",
+          "value": 53.26,
+          "text": "$53.26",
+          "tone": "ok"
+        },
+        {
+          "label": "Hot day, A/C on",
+          "value": 57.61,
+          "text": "$57.61",
+          "tone": "warn"
+        },
+        {
+          "label": "Cold day, about 20°F",
+          "value": 60.78,
+          "text": "$60.78",
+          "tone": "warn"
+        },
+        {
+          "label": "Rooftop cargo box at 70 mph",
+          "value": 62.63,
+          "text": "$62.63",
+          "tone": "warn"
+        },
+        {
+          "label": "Cruising at 70 mph",
+          "value": 64.23,
+          "text": "$64.23",
+          "tone": "bad"
+        },
+        {
+          "label": "70 mph, roof box, A/C and 150 lb",
+          "value": 88.13,
+          "text": "$88.13",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "Effects: ORNL (7% per 5 mph; A/C 9-14% more fuel at 70 mph), fueleconomy.gov (roof box, hitch, cold, weight), EIA 2025 price. Midpoints and costs: our estimate"
+}

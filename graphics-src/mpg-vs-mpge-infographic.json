@@ -1,0 +1,223 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/mpg-vs-mpge-infographic.webp",
+  "slug": "mpg-vs-mpge",
+  "kicker": "MPG vs MPGe",
+  "title": "What MPGe means, and what a mile really costs",
+  "subtitle": "MPGe compares energy. Your electricity and gas prices decide the cost per mile.",
+  "hero": {
+    "value": "33.705 kWh",
+    "label": "of electricity counts as 1 gallon of gasoline in EPA's MPGe math",
+    "note": "40 CFR 600.002; the window sticker rounds it to 33.7 kWh"
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "MPG vs MPGe in one look",
+      "icon": "layers",
+      "left": {
+        "title": "MPG",
+        "icon": "drop",
+        "tone": "amber",
+        "value": "1 gallon",
+        "caption": "miles per gallon of gasoline",
+        "points": [
+          "Gas measured at the pump",
+          "Cost per mile = gas price ÷ MPG"
+        ]
+      },
+      "right": {
+        "title": "MPGe",
+        "icon": "spark",
+        "tone": "green",
+        "value": "33.705 kWh",
+        "caption": "miles per gallon-equivalent of electricity",
+        "points": [
+          "Power measured at the wall outlet",
+          "Charging losses already included"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "MPGe conversion chart",
+      "icon": "percent",
+      "columns": [
+        "MPGe",
+        "kWh/100 mi",
+        "mi/kWh",
+        "Cost-equivalent MPG"
+      ],
+      "rows": [
+        [
+          "80",
+          "42.1",
+          "2.37",
+          "42.5"
+        ],
+        [
+          "90",
+          "37.5",
+          "2.67",
+          "47.8"
+        ],
+        [
+          "100",
+          "33.7",
+          "2.97",
+          "53.2"
+        ],
+        [
+          "110",
+          "30.6",
+          "3.26",
+          "58.5"
+        ],
+        [
+          "120",
+          "28.1",
+          "3.56",
+          "63.8"
+        ],
+        [
+          "130",
+          "25.9",
+          "3.86",
+          "69.1"
+        ],
+        [
+          "140",
+          "24.1",
+          "4.15",
+          "74.4"
+        ]
+      ],
+      "note": "kWh/100 mi = 3,370.5 ÷ MPGe. Cost-equivalent MPG at 17.3¢/kWh and $3.10/gal (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Combined MPGe of popular 2026 EVs",
+      "icon": "car",
+      "unit": "",
+      "max": 150,
+      "items": [
+        {
+          "label": "Model 3 Standard RWD",
+          "value": 139,
+          "text": "139",
+          "tone": "green"
+        },
+        {
+          "label": "Model Y Long Range AWD",
+          "value": 123,
+          "text": "123",
+          "tone": "green"
+        },
+        {
+          "label": "Hyundai Ioniq 5 RWD",
+          "value": 114,
+          "text": "114",
+          "tone": "green"
+        },
+        {
+          "label": "Chevrolet Equinox EV FWD",
+          "value": 108,
+          "text": "108",
+          "tone": "blue"
+        },
+        {
+          "label": "Honda Prologue FWD",
+          "value": 104,
+          "text": "104",
+          "tone": "blue"
+        },
+        {
+          "label": "Ford Mustang Mach-E AWD",
+          "value": 100,
+          "text": "100",
+          "tone": "blue"
+        },
+        {
+          "label": "Kia EV9 Long Range AWD",
+          "value": 84,
+          "text": "84",
+          "tone": "amber"
+        },
+        {
+          "label": "Rivian R1S Dual Large, 20 in",
+          "value": 79,
+          "text": "79",
+          "tone": "amber"
+        },
+        {
+          "label": "Silverado EV Ext. Range WT",
+          "value": 70,
+          "text": "70",
+          "tone": "red"
+        }
+      ],
+      "note": "EPA combined ratings listed on fueleconomy.gov, model year 2026 (Model 3 and Model Y are Teslas)."
+    },
+    {
+      "type": "stats",
+      "title": "What is a good MPGe?",
+      "icon": "check",
+      "note": "335 model year 2026 EV listings on fueleconomy.gov, December 2026 (our arithmetic).",
+      "items": [
+        {
+          "value": "91",
+          "label": "median MPGe of 2026 EVs",
+          "icon": "spark",
+          "tone": "blue"
+        },
+        {
+          "value": "104+",
+          "label": "MPGe puts a 2026 EV in the top quarter",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "51–146",
+          "label": "full range of 2026 ratings",
+          "icon": "layers",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Turn MPGe into dollars",
+      "icon": "dollar",
+      "items": [
+        {
+          "title": "Get kWh per 100 miles",
+          "text": "3,370.5 ÷ MPGe, or read it off the sticker.",
+          "icon": "spark"
+        },
+        {
+          "title": "Price a mile",
+          "text": "kWh per mile × your price per kWh.",
+          "icon": "dollar"
+        },
+        {
+          "title": "Compare with gas",
+          "text": "Gas price ÷ EV cost per mile = cost-equivalent MPG.",
+          "icon": "drop"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Do not count charging losses twice",
+      "icon": "info",
+      "tone": "amber",
+      "text": "fueleconomy.gov says MPGe and kWh/100 mi ratings include the energy lost while charging. Use the rating as it is."
+    }
+  ],
+  "sources": [
+    "EPA: 40 CFR 600.002 (33.705 kWh per gallon)",
+    "fueleconomy.gov: 2026 EV ratings; charging losses",
+    "EIA: 2025 averages, 17.3¢/kWh and $3.10/gal",
+    "Get Eco Driver arithmetic"
+  ]
+}

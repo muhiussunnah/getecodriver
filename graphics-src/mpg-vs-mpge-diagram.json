@@ -1,0 +1,71 @@
+{
+  "file": "../assets/images/mpg-vs-mpge-cost-equivalent-mpg.webp",
+  "slug": "mpg-vs-mpge",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "MPG vs MPGe",
+  "title": "A 100 MPGe EV costs like a 53 MPG gas car per mile",
+  "subtitle": "MPGe counts energy, not dollars. Cost-equivalent MPG with home power at 17.3¢/kWh and gas at $3.10 a gallon.",
+  "blocks": [
+    {
+      "title": "MPG a gas car needs to match the EV's cost per mile",
+      "type": "bars",
+      "unit": "",
+      "max": 90,
+      "items": [
+        {
+          "label": "EV rated 80 MPGe",
+          "value": 42.5,
+          "text": "42.5 MPG",
+          "tone": "teal"
+        },
+        {
+          "label": "EV rated 100 MPGe",
+          "value": 53.2,
+          "text": "53.2 MPG",
+          "tone": "teal"
+        },
+        {
+          "label": "EV rated 120 MPGe",
+          "value": 63.8,
+          "text": "63.8 MPG",
+          "tone": "ok"
+        },
+        {
+          "label": "EV rated 140 MPGe",
+          "value": 74.4,
+          "text": "74.4 MPG",
+          "tone": "ok"
+        },
+        {
+          "label": "New non-plug-in car (EPA)",
+          "value": 25.5,
+          "text": "25.5 MPG",
+          "tone": "warn"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "33.705 kWh",
+          "label": "of electricity holds the energy in 1 gallon of gas (EPA)",
+          "tone": "teal"
+        },
+        {
+          "value": "$5.83",
+          "label": "is what 33.705 kWh costs at the 17.3¢/kWh home average",
+          "tone": "warn"
+        },
+        {
+          "value": "$3.10",
+          "label": "for a gallon of regular gas, the 2025 US average (EIA)",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA 40 CFR 600.002 (33.705 kWh per gallon); EIA 2025 averages (17.3¢/kWh, $3.10/gal); EPA Automotive Trends, MY2024 (25.5 MPG = 27.2 - 1.7); our arithmetic"
+}

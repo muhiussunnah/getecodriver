@@ -1,0 +1,92 @@
+{
+  "file": "../assets/images/hot-vs-cold-tire-pressure-calculator-psi-by-temperature.webp",
+  "slug": "hot-vs-cold-tire-pressure-calculator",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Hot vs cold tire pressure",
+  "title": "One 35 psi tire reads 26.6 psi at -20°F and 37.8 psi at 100°F",
+  "subtitle": "Tire set to 35 psi at 70°F. Gauge pressure at other air temperatures by the gas law (our arithmetic).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Gauge pressure at the air temperature",
+          "type": "bars",
+          "unit": " psi",
+          "max": 40,
+          "items": [
+            {
+              "label": "100°F",
+              "value": 37.8,
+              "tone": "warn",
+              "text": "37.8 psi"
+            },
+            {
+              "label": "70°F (set here)",
+              "value": 35.0,
+              "tone": "ok",
+              "text": "35.0 psi"
+            },
+            {
+              "label": "40°F",
+              "value": 32.2,
+              "tone": "teal",
+              "text": "32.2 psi"
+            },
+            {
+              "label": "20°F",
+              "value": 30.3,
+              "tone": "teal",
+              "text": "30.3 psi"
+            },
+            {
+              "label": "0°F",
+              "value": 28.4,
+              "tone": "warn",
+              "text": "28.4 psi"
+            },
+            {
+              "label": "-20°F",
+              "value": 26.6,
+              "tone": "bad",
+              "text": "26.6 psi"
+            }
+          ]
+        },
+        {
+          "title": "Hot and cold in numbers",
+          "type": "stats",
+          "items": [
+            {
+              "value": "~1 psi",
+              "label": "change per 10°F (Bridgestone rule)",
+              "tone": "teal"
+            },
+            {
+              "value": "4-6 psi",
+              "label": "above cold after driving (Honda)",
+              "tone": "warn"
+            },
+            {
+              "value": "26.3 psi",
+              "label": "TPMS light at 25% below 35 psi",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Rule:",
+      "text": "Set pressure cold, to the door-jamb number. Never let air out of hot tires.",
+      "tone": "gray"
+    }
+  ],
+  "source": "Gas law with 14.7 psi atmosphere (our arithmetic); Bridgestone; Honda owner's guide; FMVSS No. 138 S4.2"
+}

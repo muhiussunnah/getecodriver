@@ -1,0 +1,141 @@
+{
+  "slug": "gas-cost-calculator",
+  "title": "Gas Cost Calculator: Trip Fuel Cost Adjusted for Speed and Load",
+  "categorySlug": "fuel-economy-and-hypermiling",
+  "categoryName": "Fuel Economy & Hypermiling",
+  "type": "info",
+  "calculator": "trip-gas-cost",
+  "description": "Trip gas cost calculator: miles / MPG x price, adjusted for speed, roof box, A/C, cold and cargo. 500 miles at 30 MPG and $3.10 costs $51.67.",
+  "datePublished": "2026-12-09T17:20:00+00:00",
+  "dateModified": "2026-12-09T17:20:00+00:00",
+  "readTime": "10 min read",
+  "products": [
+    {
+      "key": "scangauge-ii",
+      "score": 9.6,
+      "bestFor": "Seeing your real trip MPG instead of an estimate"
+    },
+    {
+      "key": "curt-18153-hitch-cargo-carrier",
+      "score": 9.4,
+      "bestFor": "Carrying luggage with less drag than a roof box"
+    },
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 9.2
+    },
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 9.0
+    },
+    {
+      "key": "thule-t2-pro-xtr",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>This gas cost calculator works out the fuel cost of a trip from the distance, your car's MPG and the gas price, then splits it per person. Unlike plain miles-times-price tools, it also adjusts your MPG for highway speed, roof or hitch loads, A/C, cold weather and cargo weight, using published averages from ORNL, fueleconomy.gov and Consumer Reports.</p><p>The extra-cost line shows what those choices add compared with driving at 55 mph or less with nothing on the car. The adjustments are estimates; to see your car's real trip MPG as you drive, a {{link:scangauge-ii|plug-in MPG gauge}} reads it live from the engine computer.</p>",
+  "directAnswer": "Trip gas cost equals miles divided by MPG, times the price per gallon. A 500-mile trip in a 30 MPG car at $3.10 a gallon, the 2025 EIA average, costs about $51.67. Real driving costs more: cruising at 70 mph instead of 55 uses about 24% more gas by ORNL's 7%-per-5-mph rule, and fueleconomy.gov says a rooftop cargo box cuts MPG 10% to 25% at 65 to 75 mph.",
+  "keyTakeaways": [
+    "<b>Formula:</b> gas cost = miles / MPG x price per gallon. 500 miles at 30 MPG and $3.10 a gallon costs $51.67.",
+    "<b>Speed:</b> ORNL says fuel economy drops about 7% for every 5 mph over 50 mph; 70 mph instead of 55 uses about 24% more gas (our arithmetic).",
+    "<b>Roof vs hitch:</b> a rooftop cargo box costs 10% to 25% of MPG at 65 to 75 mph; a hitch carrier costs 1% to 5% on the highway (fueleconomy.gov).",
+    "<b>Weather:</b> A/C at maximum used 9% to 14% more fuel at 70 mph in ORNL tests; at 20&deg;F, MPG is about 15% lower in city driving (fueleconomy.gov).",
+    "<b>Gas price:</b> regular averaged $3.10 a gallon in the US in 2025, from $2.39 on the Gulf Coast to $4.32 on the West Coast (EIA)."
+  ],
+  "sections": [
+    {
+      "heading": "What is the formula for trip gas cost?",
+      "content": "<p>Trip gas cost equals the miles you drive divided by your MPG, multiplied by the price per gallon. The division gives the gallons you need, and the multiplication turns gallons into dollars.</p><ol><li><b>Total miles:</b> the one-way distance, times 2 for a round trip.</li><li><b>Gallons:</b> total miles / MPG.</li><li><b>Fuel cost:</b> gallons x price per gallon.</li><li><b>Cost per person:</b> fuel cost / people sharing it.</li><li><b>Cost per mile:</b> price per gallon / MPG.</li></ol><p>Worked example (our arithmetic): a 250-mile drive each way is 500 miles round trip. A car rated 30 MPG needs 500 / 30 = 16.67 gallons. At $3.10 a gallon, the 2025 US average for regular gasoline according to the EIA, the trip costs $51.67. Two people pay $25.83 each, and each mile costs $3.10 / 30 = $0.103.</p><p>The same trip costs more in real summer driving. At 70 mph with a rooftop cargo box, the A/C on and 150 lb of luggage, the calculator estimates 17.6 MPG. That is 28.4 gallons and $88.13, or $22.03 each for four people. It is $36.47 more than the 55 mph, no-load figure (our arithmetic, using the effects in the next section).</p><p>For a monthly gas cost, enter your monthly miles as a one-way trip.</p>"
+    },
+    {
+      "heading": "How much do speed, roof loads, A/C and cold add to the cost?",
+      "content": "<p>Cruising at 70 mph instead of 55 uses about 24% more gas, and a rooftop cargo box costs 10% to 25% of your MPG at 65 to 75 mph. A/C at maximum adds 9% to 14% to fuel use at 70 mph, and a 20&deg;F day cuts MPG by about 15%.</p><figure class=\"diagram\"><img src=\"/assets/images/gas-cost-calculator-trip-cost-adjustments.webp\" alt=\"Diagram: estimated fuel cost of a 500-mile trip in a 30 MPG car at $3.10 a gallon. No adjustments at 55 mph or less $51.67; 150 lb of extra luggage $52.45; hitch cargo carrier $53.26; hot day with A/C on $57.61; cold day near 20&deg;F $60.78; rooftop cargo box at 70 mph $62.63; cruising at 70 mph $64.23; 70 mph with a roof box, A/C and 150 lb $88.13.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>One 500-mile trip, each adjustment on its own and all four together (our estimate from ORNL, fueleconomy.gov and EIA figures).</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>Adjustment</th><th>Published effect</th><th>Source</th><th>Value the calculator uses</th></tr></thead><tbody><tr><td>Cruising above 55 mph</td><td>About 7% lower fuel economy for every 5 mph over 50 mph</td><td>ORNL</td><td>MPG x 0.93 per 5 mph above 55</td></tr><tr><td>Empty roof rack (crossbars)</td><td>2% to 11% lower MPG at 65 mph</td><td>Consumer Reports</td><td>6.5%</td></tr><tr><td>Roof rack with 2 bikes</td><td>19% to 28% lower MPG at 65 mph</td><td>Consumer Reports</td><td>23.5%</td></tr><tr><td>Rooftop cargo box</td><td>6% to 17% on the highway; 10% to 25% at 65 to 75 mph</td><td>fueleconomy.gov</td><td>11.5% up to 60 mph; 17.5% at 65 mph and up</td></tr><tr><td>Hitch cargo carrier</td><td>1% to 5% on the highway</td><td>fueleconomy.gov</td><td>3%</td></tr><tr><td>Hitch rack with 2 bikes</td><td>12% to 25% lower MPG at 65 mph</td><td>Consumer Reports</td><td>18.5%</td></tr><tr><td>Hot day, A/C at maximum</td><td>9% to 14% more fuel at 70 mph</td><td>ORNL</td><td>11.5% more fuel</td></tr><tr><td>Cold, about 20&deg;F</td><td>About 15% lower MPG than at 77&deg;F, city driving</td><td>fueleconomy.gov</td><td>15%</td></tr><tr><td>Extra cargo weight</td><td>About 1% lower MPG per 100 lb</td><td>fueleconomy.gov</td><td>1% per 100 lb</td></tr></tbody></table></div><p>Where a source gives a range, the calculator uses the midpoint. ORNL says fuel economy drops about 7% for every 5 mph over 50 mph. The calculator applies that from 55 mph as a compounding step: each 5 mph multiplies MPG by 0.93. That gives 25% lower MPG at 80 mph than at 60 mph, close to the US Department of Energy figure of about 27% (our arithmetic).</p><p>The A/C figure comes from ORNL tests of a 2009 Toyota Corolla and a 2009 Ford Explorer with the A/C at maximum cooling. The same tests found 22% to 27% more fuel at 40 mph, so the A/C costs a bigger share on slow roads. The cold figure is the fueleconomy.gov number for city driving. The site gives no highway-only figure, and it says short trips of 3 to 4 miles can lose up to 24%.</p><p>Multiplying the effects together is an estimate, not a measurement. Your car, load and route will differ.</p>"
+    },
+    {
+      "heading": "How much does gas cost per 100 miles at your MPG?",
+      "content": "<p>Gas cost per 100 miles equals 100 divided by your MPG, times the price per gallon. At $3.10 a gallon, a 30 MPG car spends $10.33 per 100 miles and a 20 MPG car spends $15.50. Find your MPG row and your price column below.</p><div class=\"scroll\"><table><thead><tr><th>Fuel economy</th><th>$2.50/gal</th><th>$3.00/gal</th><th>$3.10/gal</th><th>$3.50/gal</th><th>$4.00/gal</th><th>$4.50/gal</th></tr></thead><tbody><tr><td>15 MPG</td><td>$16.67</td><td>$20.00</td><td>$20.67</td><td>$23.33</td><td>$26.67</td><td>$30.00</td></tr><tr><td>20 MPG</td><td>$12.50</td><td>$15.00</td><td>$15.50</td><td>$17.50</td><td>$20.00</td><td>$22.50</td></tr><tr><td>25 MPG</td><td>$10.00</td><td>$12.00</td><td>$12.40</td><td>$14.00</td><td>$16.00</td><td>$18.00</td></tr><tr><td>30 MPG</td><td>$8.33</td><td>$10.00</td><td>$10.33</td><td>$11.67</td><td>$13.33</td><td>$15.00</td></tr><tr><td>35 MPG</td><td>$7.14</td><td>$8.57</td><td>$8.86</td><td>$10.00</td><td>$11.43</td><td>$12.86</td></tr><tr><td>40 MPG</td><td>$6.25</td><td>$7.50</td><td>$7.75</td><td>$8.75</td><td>$10.00</td><td>$11.25</td></tr><tr><td>45 MPG</td><td>$5.56</td><td>$6.67</td><td>$6.89</td><td>$7.78</td><td>$8.89</td><td>$10.00</td></tr><tr><td>50 MPG</td><td>$5.00</td><td>$6.00</td><td>$6.20</td><td>$7.00</td><td>$8.00</td><td>$9.00</td></tr></tbody></table></div><p>Values are 100 / MPG x price (our arithmetic), at the rated MPG with no speed, load or weather adjustment. For any trip, multiply the figure by the trip miles and divide by 100. For the cost per mile, divide the figure by 100: 30 MPG at $3.10 is about $0.103 a mile.</p><p>Higher MPG saves less money per step as MPG rises. Going from 15 to 20 MPG saves $5.17 per 100 miles at $3.10, while going from 40 to 50 MPG saves $1.55 (our arithmetic).</p>"
+    },
+    {
+      "heading": "Why does a road trip use more gas than the EPA rating?",
+      "content": "<p>A road trip usually runs faster, heavier and in harsher weather than the EPA test. The EPA highway test averages 48.3 mph with a top speed of 60 mph and the A/C off, according to fueleconomy.gov.</p><p>Since the 2008 models, three extra tests adjust the label for higher speeds, A/C use and colder temperatures. The high-speed test reaches 80 mph, the A/C test runs at 95&deg;F and the cold test at 20&deg;F. The label therefore already includes some of these losses, but not a full day at 75 mph with a roof box.</p><p>Speed is the biggest gap on most trips. The US Department of Energy, citing an ORNL study of 74 vehicles, puts the best cruising speed for cars and light trucks at 40 to 50 mph. It says fuel economy at 80 mph is about 27% lower than at 60 mph.</p><p>Because the label includes some high-speed, A/C and cold driving, the combined adjustments may overstate the loss for some cars. The best baseline is your own MPG, measured with the fill-up method or read live from the OBD2 port.</p>{{product:scangauge-ii}}<p>Hybrids react more to weather. fueleconomy.gov says hybrid fuel economy can drop about 30% to 34% in the same 20&deg;F conditions. The calculator uses figures for conventional gas cars, so hybrid owners should expect bigger cold-weather losses.</p>"
+    },
+    {
+      "heading": "What gas price should you use for a road trip?",
+      "content": "<p>Use the price at the stations on your route. The calculator starts at $3.10 a gallon, the 2025 US average for regular gasoline, which the EIA says was $0.21 less than in 2024.</p><p>Prices vary a lot by region. The EIA says 2025 annual averages ranged from $2.39 a gallon on the Gulf Coast to $4.32 on the West Coast. The national price peaked at $3.24 in early April 2025 and fell to $2.81 in late December.</p><p>Each 10 cents a gallon changes the 500-mile, 30 MPG example by about $1.67 (our arithmetic: 16.67 gallons x $0.10). On a trip through several states, an average of the prices along the route is close enough for planning.</p>"
+    },
+    {
+      "heading": "How can you cut the fuel cost of a road trip?",
+      "content": "<p>Slow down, keep cargo off the roof and pack light. Those changes remove the biggest adjustments in the calculator, and none of them costs money.</p><ol><li><b>Cruise 5 to 10 mph slower.</b> fueleconomy.gov says that improves fuel economy by 7% to 14%. Stay within the limit and with the flow of traffic; see <a href=\"/most-fuel-efficient-highway-speed/\">the most fuel-efficient highway speed</a>.</li><li><b>Use a hitch carrier, not the roof.</b> A rear carrier costs 1% to 5% on the highway, against 6% to 17% for a roof box, says fueleconomy.gov. In the example above, a hitch carrier at 65 mph instead of a roof box at 70 mph cuts the estimate from $88.13 to $69.71 (our arithmetic). The full comparison is in <a href=\"/do-roof-cargo-boxes-hurt-gas-mileage-more-than-hitch-carriers/\">roof cargo box vs hitch carrier MPG</a>.</li><li><b>Take racks off after the trip.</b> Empty crossbars cost 2% to 11% at 65 mph in Consumer Reports tests; see <a href=\"/do-roof-racks-hurt-gas-mileage/\">whether roof racks hurt gas mileage</a>.</li><li><b>Cut the A/C load.</b> ORNL recorded 7 to 25 minutes of full A/C load after a hot start. It says parking in the shade and opening the windows briefly at the start lower the fuel penalty. More in <a href=\"/how-much-does-ac-really-reduce-gas-mileage/\">how much AC reduces gas mileage</a>.</li><li><b>Set tires to the door-jamb pressure, cold.</b> Check them before you leave, and again after a cold snap; see <a href=\"/does-cold-weather-reduce-tire-pressure/\">does cold weather reduce tire pressure</a>.</li><li><b>Pack light.</b> Every extra 100 lb costs about 1% of your MPG, says fueleconomy.gov.</li></ol>{{product:curt-18153-hitch-cargo-carrier}}<p>Check the hitch and vehicle weight ratings before you load a rear carrier, and the roof load limit in the owner's manual before you load the roof. For every other habit, ranked by MPG gain, read <a href=\"/how-to-get-better-gas-mileage/\">how to get better gas mileage</a>.</p>{{product:astroai-digital-tire-gauge}}"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/gas-cost-calculator-infographic.webp",
+    "width": 1200,
+    "height": 3978,
+    "alt": "Infographic: what a road trip really costs in gas. $51.67 for 500 miles at 30 MPG and $3.10 a gallon. Fuel economy drops about 7% per 5 mph over 50 mph; a roof box costs 10% to 25% at 65 to 75 mph; A/C on max uses 9% to 14% more fuel at 70 mph; MPG is about 15% lower at 20 degrees F. The same trip costs $64.23 at 70 mph, $77.86 with a roof box and $88.13 with A/C and 150 lb, or $69.71 with a hitch carrier at 65 mph. Gas cost per 100 miles by MPG and price, and five ways to cut it.",
+    "caption": "Trip gas cost, what speed, cargo and weather add, and how to cut it, in one image."
+  },
+  "faqs": [
+    {
+      "question": "How do I calculate gas cost for a road trip?",
+      "answer": "Divide the total miles by your car's MPG to get gallons, then multiply by the price per gallon. A 500-mile trip at 30 MPG and $3.10 a gallon costs about $51.67. Cruising at 70 mph instead of 55 raises that to about $64.23, roughly 24% more (our estimate from ORNL's 7% per 5 mph)."
+    },
+    {
+      "question": "How much gas money should I ask for?",
+      "answer": "Divide the trip's fuel cost by the number of people who share it. A trip that costs $64.23 in gas comes to about $16.06 each for four people. Agree before you leave whether the driver pays a share and whether tolls and parking are split too; the calculator counts fuel only."
+    },
+    {
+      "question": "Is the gas cost of a round trip double the one-way cost?",
+      "answer": "Yes, when you drive the same route at the same speed and load both ways, because twice the miles takes twice the gallons. It is not exactly double if conditions change, such as a roof box on one leg only, a hot afternoon one way, or a different gas price at each fill-up."
+    },
+    {
+      "question": "Should I use city, highway or combined MPG for a trip?",
+      "answer": "Use the EPA highway MPG for a trip that is mostly interstate and the combined MPG for a mix of town and highway. fueleconomy.gov lists both for each model. Your own fill-up MPG is better still if you measured it at the speed you plan to drive."
+    },
+    {
+      "question": "How much does a 1,000-mile road trip cost in gas?",
+      "answer": "About $103 in a 30 MPG car at $3.10 a gallon, the 2025 EIA average, because 1,000 miles / 30 MPG is 33.3 gallons. Cruising at 70 mph instead of 55 raises the estimate to about $128. A 20 MPG car needs about $155 at its rated MPG (our arithmetic)."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EIA: In 2025, US retail gasoline prices decreased for third consecutive year ($3.10 regular; $2.39 Gulf Coast to $4.32 West Coast)",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=66964"
+    },
+    {
+      "name": "ORNL: Transportation, fueling up on savings (7% lower fuel economy per 5 mph over 50 mph)",
+      "url": "https://www.ornl.gov/news/transportation-fueling-savings"
+    },
+    {
+      "name": "US DOE Vehicle Technologies Office: FOTW #1240, fuel economy about 27% lower at 80 mph than at 60 mph (ORNL, 74 vehicles)",
+      "url": "https://www.energy.gov/cmei/vehicles/articles/fotw-1240-may-30-2022-slow-down-save-fuel-fuel-economy-decreases-about-27"
+    },
+    {
+      "name": "fueleconomy.gov: Driving More Efficiently (roof and rear cargo, extra weight, slowing down 5 to 10 mph)",
+      "url": "https://www.fueleconomy.gov/feg/driveHabits.jsp"
+    },
+    {
+      "name": "fueleconomy.gov: Fuel Economy in Cold Weather (15% at 20°F, hybrids 30% to 34%)",
+      "url": "https://www.fueleconomy.gov/feg/coldweather.shtml"
+    },
+    {
+      "name": "ORNL/TM-2016/275, Thomas, Huff, Moore and West: Measurement of Vehicle Air Conditioning Pull-Down Period (A/C fuel use at 40 to 70 mph)",
+      "url": "https://info.ornl.gov/sites/publications/files/Pub68201.pdf"
+    },
+    {
+      "name": "Consumer Reports: How rooftop carriers affect fuel economy (2019 Altima and RAV4 at 65 mph), republished on Yahoo",
+      "url": "https://www.yahoo.com/news/rooftop-carriers-affect-fuel-economy-100004945.html"
+    },
+    {
+      "name": "Torque News: Consumer Reports finds bicycles can significantly affect gas mileage (roof and hitch bike racks at 65 mph)",
+      "url": "https://www.torquenews.com/14093/consumer-reports-analysts-find-bicycles-can-significantly-affect-your-car-s-gas-mileage"
+    },
+    {
+      "name": "fueleconomy.gov: Detailed test information (EPA test speeds, A/C and cold tests)",
+      "url": "https://www.fueleconomy.gov/feg/fe_test_schedules.shtml"
+    },
+    {
+      "name": "Trip costs, cost per 100 miles and midpoints: Get Eco Driver arithmetic"
+    }
+  ]
+}

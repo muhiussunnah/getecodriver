@@ -1,0 +1,190 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/gas-cost-calculator-infographic.webp",
+  "slug": "gas-cost-calculator",
+  "kicker": "Trip fuel cost",
+  "title": "What a road trip really costs in gas",
+  "subtitle": "The basic formula, then what speed, cargo and weather add to it.",
+  "hero": {
+    "value": "$51.67",
+    "label": "of gas for a 500-mile trip at 30 MPG",
+    "note": "At $3.10 a gallon. Cost = miles / MPG x price (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "stats",
+      "title": "What each habit costs in MPG",
+      "icon": "percent",
+      "items": [
+        {
+          "value": "7%",
+          "label": "lower MPG for every 5 mph over 50 mph",
+          "icon": "clock",
+          "tone": "red"
+        },
+        {
+          "value": "10-25%",
+          "label": "lower MPG with a roof box at 65 to 75 mph",
+          "icon": "alert",
+          "tone": "red"
+        },
+        {
+          "value": "9-14%",
+          "label": "more fuel with the A/C on max at 70 mph",
+          "icon": "sun",
+          "tone": "amber"
+        },
+        {
+          "value": "15%",
+          "label": "lower MPG at 20°F than at 77°F in city driving",
+          "icon": "thermo",
+          "tone": "amber"
+        }
+      ],
+      "note": "Speed and A/C: ORNL. Roof box and cold: fueleconomy.gov."
+    },
+    {
+      "type": "bars",
+      "title": "The 500-mile trip with real-world driving",
+      "icon": "dollar",
+      "unit": "",
+      "max": 90,
+      "items": [
+        {
+          "label": "On paper, 55 mph or less",
+          "value": 51.67,
+          "text": "$51.67",
+          "tone": "green"
+        },
+        {
+          "label": "Cruising at 70 mph",
+          "value": 64.23,
+          "text": "$64.23",
+          "tone": "amber"
+        },
+        {
+          "label": "Plus a rooftop cargo box",
+          "value": 77.86,
+          "text": "$77.86",
+          "tone": "red"
+        },
+        {
+          "label": "Plus A/C and 150 lb",
+          "value": 88.13,
+          "text": "$88.13",
+          "tone": "red"
+        },
+        {
+          "label": "Hitch carrier at 65 mph instead",
+          "value": 69.71,
+          "text": "$69.71",
+          "tone": "blue"
+        }
+      ],
+      "note": "30 MPG car, $3.10 a gallon. Published averages combined by multiplying (our estimate)."
+    },
+    {
+      "type": "table",
+      "title": "Gas cost per 100 miles",
+      "icon": "layers",
+      "columns": [
+        "MPG",
+        "$2.50/gal",
+        "$3.10/gal",
+        "$3.50/gal",
+        "$4.50/gal"
+      ],
+      "rows": [
+        [
+          "15",
+          "$16.67",
+          "$20.67",
+          "$23.33",
+          "$30.00"
+        ],
+        [
+          "20",
+          "$12.50",
+          "$15.50",
+          "$17.50",
+          "$22.50"
+        ],
+        [
+          "25",
+          "$10.00",
+          "$12.40",
+          "$14.00",
+          "$18.00"
+        ],
+        [
+          "30",
+          "$8.33",
+          "$10.33",
+          "$11.67",
+          "$15.00"
+        ],
+        [
+          "40",
+          "$6.25",
+          "$7.75",
+          "$8.75",
+          "$11.25"
+        ],
+        [
+          "50",
+          "$5.00",
+          "$6.20",
+          "$7.00",
+          "$9.00"
+        ]
+      ],
+      "note": "100 / MPG x price (our arithmetic). $3.10 is the 2025 US average for regular (EIA)."
+    },
+    {
+      "type": "steps",
+      "title": "Five ways to cut a trip's gas bill",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Cruise 5 to 10 mph slower",
+          "text": "Within the limit and the flow of traffic.",
+          "icon": "clock"
+        },
+        {
+          "title": "Pack inside first",
+          "text": "Weight costs far less than roof drag.",
+          "icon": "layers"
+        },
+        {
+          "title": "Use the hitch, not the roof",
+          "text": "1-5% instead of 6-17% on the highway.",
+          "icon": "car"
+        },
+        {
+          "title": "Remove racks after the trip",
+          "text": "Empty bars still cost 2% to 11%.",
+          "icon": "tool"
+        },
+        {
+          "title": "Set tires to the door placard",
+          "text": "Check them cold before you leave.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Splitting the cost",
+      "text": "Divide the total by everyone who shares it. A round trip doubles the miles, so it doubles the gas cost when the route, speed and load are the same both ways.",
+      "icon": "dollar",
+      "tone": "blue"
+    }
+  ],
+  "sources": [
+    "EIA: US retail gasoline prices in 2025 ($3.10 regular)",
+    "ORNL: 7% per 5 mph over 50; A/C fuel use (ORNL/TM-2016/275)",
+    "fueleconomy.gov: Driving More Efficiently; Fuel Economy in Cold Weather",
+    "Consumer Reports: roof rack tests at 65 mph",
+    "Costs and midpoints: Get Eco Driver arithmetic"
+  ]
+}

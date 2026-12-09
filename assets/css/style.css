@@ -1545,3 +1545,6 @@ a.btn,a.btn:link,a.btn:visited,a.btn:hover,a.btn:focus,a.btn:active,
 .tool-item a:hover{border-color:var(--primary)}
 .tool-name{font-weight:700;color:var(--primary);font-size:1.125rem}
 .tool-desc{font-size:1rem;color:var(--muted);line-height:1.5}
+
+/* Phones: two result tiles per row so the answer stays near the inputs */
+@media (max-width:480px){.calc{padding:1rem .9rem}.calc-results{grid-template-columns:1fr 1fr;gap:.5rem}.calc-out{padding:.6rem .65rem}.calc-val{font-size:1.25rem;overflow-wrap:anywhere}.calc-lab{font-size:.8rem}}

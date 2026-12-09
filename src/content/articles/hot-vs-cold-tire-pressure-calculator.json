@@ -1,0 +1,140 @@
+{
+  "slug": "hot-vs-cold-tire-pressure-calculator",
+  "title": "Hot vs Cold Tire Pressure Calculator: PSI Change by Temperature",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "calculator": "tire-pressure-temp",
+  "calculatorOptions": {
+    "title": "Tire pressure temperature calculator"
+  },
+  "description": "Tire pressure changes about 1 psi per 10°F, and hot tires read 4 to 6 psi above cold. Calculator for cold mornings, warm garages and hot readings.",
+  "datePublished": "2026-12-10T22:10:00+00:00",
+  "dateModified": "2026-12-10T22:10:00+00:00",
+  "readTime": "10 min read",
+  "products": [
+    {
+      "key": "jaco-elitepro-digital-tire-gauge",
+      "score": 9.6,
+      "bestFor": "Reading cold pressure to 0.1 psi"
+    },
+    {
+      "key": "portable-tire-inflator",
+      "score": 9.4,
+      "bestFor": "Filling outdoors at the driving temperature"
+    },
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 9.2
+    },
+    {
+      "key": "milton-mil507kit-digital-inflator-gauge",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>This calculator predicts tire pressure at any air temperature with the gas law, and shows the common rule of about 1 psi per 10°F next to it. It also answers two questions most tire pressure charts skip: how much air to set in a warm garage before a cold morning, and whether a hot reading after driving is normal.</p><p>Every number starts from cold tire pressure, the reading taken before driving, which is the pressure on the driver's door-jamb sticker. A {{link:jaco-elitepro-digital-tire-gauge|digital tire gauge that reads to 0.1 psi}} makes these small changes easy to see.</p>",
+  "directAnswer": "Cold tire pressure is the reading taken after the car has been parked at least 3 hours, and it is the number on the door-jamb sticker. Hot tire pressure is the higher reading after driving: Honda says up to 4 to 6 psi above cold. Air temperature moves pressure about 1 psi per 10°F (Bridgestone), so a 35 psi tire set at 70°F reads about 30.3 psi at 20°F. Never let air out of hot tires.",
+  "keyTakeaways": [
+    "<b>Cold pressure:</b> the reading after at least 3 hours parked (Bridgestone) or under 1 mile driven (Honda); the door-jamb number is a cold pressure.",
+    "<b>Temperature:</b> about 1 psi per 10°F (Bridgestone); the gas law gives 0.94 psi per 10°F for a 35 psi tire set at 70°F (our arithmetic).",
+    "<b>Hot tires:</b> 4 to 6 psi above cold after driving is normal (Honda); never let air out of a warm tire (Michelin).",
+    "<b>Warm garage:</b> set 39.1 psi in a 60°F garage so a 35 psi tire reads 35 psi at 20°F outside (our arithmetic).",
+    "<b>Warning light:</b> FMVSS 138 requires it at 25% below the door-jamb pressure, which is 26.3 psi for a 35 psi placard."
+  ],
+  "sections": [
+    {
+      "heading": "What does cold tire pressure mean?",
+      "content": "<p>Cold tire pressure is the pressure of a tire that has not been driven for at least 3 hours, so the air inside is at the outside air temperature. It is the only reading to compare with the door-jamb sticker. Federal rule FMVSS 110 requires that placard to list the vehicle maker's recommended cold tire inflation pressure for the front, rear and spare tires.</p><p>Tire and car makers define \"cold\" in slightly different words:</p><div class=\"scroll\"><table><thead><tr><th>Source</th><th>What counts as a cold tire</th></tr></thead><tbody><tr><td>Bridgestone</td><td>Not driven for at least 3 hours</td></tr><tr><td>Honda owner's guide</td><td>Parked at least 3 hours, or driven less than 1 mile</td></tr><tr><td>Michelin</td><td>Not used in the last 2 hours, or driven less than 2 miles at low speed</td></tr><tr><td>Goodyear</td><td>Not driven for several hours, with time to cool down</td></tr></tbody></table></div><p>The safest reading is the first one of the day, before you drive. If the nearest air pump is more than a mile or two away, the tires are no longer cold by Honda's and Michelin's definitions when you get there. A gauge of your own lets you read them in the driveway.</p><p>Cold pressure does not mean cold weather. A tire on a 90°F morning is still cold if it has not been driven. The pressure to set is the same door-jamb number in every season; only the reading moves with the air temperature.</p>{{product:jaco-elitepro-digital-tire-gauge}}"
+    },
+    {
+      "heading": "How much does tire pressure change with temperature?",
+      "content": "<p>Tire pressure changes about 1 psi for every 10°F change in air temperature, according to Bridgestone. It rises when the air warms and falls when it cools. Goodyear and Michelin give a wider range of 1 to 2 psi per 10 degrees.</p><figure class=\"diagram\"><img src=\"/assets/images/hot-vs-cold-tire-pressure-calculator-psi-by-temperature.webp\" alt=\"Diagram: a tire set to 35 psi at 70°F reads 37.8 psi at 100°F, 32.2 psi at 40°F, 30.3 psi at 20°F, 28.4 psi at 0°F and 26.6 psi at -20°F by the gas law; about 1 psi changes per 10°F (Bridgestone); a hot tire reads 4 to 6 psi above cold after driving (Honda); the TPMS light comes on at 26.3 psi, 25% below a 35 psi placard.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>One 35 psi tire from 100°F to -20°F, with the normal hot rise after driving (our gas-law arithmetic).</figcaption></figure><p>The gas law explains the spread. The change per 10°F depends on how much air is in the tire, so higher pressures move more. For tires filled at 70°F, the change works out as below.</p><div class=\"scroll\"><table><thead><tr><th>Pressure set at 70°F</th><th>Change per 10°F (gas law)</th></tr></thead><tbody><tr><td>30 psi</td><td>0.84 psi</td></tr><tr><td>32 psi</td><td>0.88 psi</td></tr><tr><td>35 psi</td><td>0.94 psi</td></tr><tr><td>38 psi</td><td>0.99 psi</td></tr><tr><td>44 psi</td><td>1.11 psi</td></tr><tr><td>80 psi</td><td>1.79 psi</td></tr></tbody></table></div><p class=\"note\">Our arithmetic from the gas law, 14.7 psi atmosphere at sea level.</p><p>For tires set between 30 and 38 psi, the 1 psi rule is within 0.2 psi per 10°F of the gas law. The 1 to 2 psi range fits higher pressures: an 80 psi tire changes 1.79 psi per 10°F. Winter checks and the TPMS light are covered in <a href=\"/does-cold-weather-reduce-tire-pressure/\">how cold weather lowers tire pressure</a>.</p>"
+    },
+    {
+      "heading": "How do you calculate tire pressure at a different temperature?",
+      "content": "<p>Add 14.7 psi to your gauge reading, scale it by the ratio of the two absolute temperatures, then subtract 14.7 again. This is Amontons's law, often called Gay-Lussac's law: for a gas in a fixed volume, absolute pressure divided by absolute temperature stays constant.</p><p><b>Formula:</b> new psi = (psi + 14.7) × (new °F + 459.67) ÷ (old °F + 459.67) − 14.7</p><p>The University of Calgary chemistry textbook notes that gas-law temperatures must be on an absolute scale. In Fahrenheit units that scale is Rankine, which is °F plus 459.67. A tire gauge reads pressure above the atmosphere, so the 14.7 psi of air pressure at sea level is added first and taken off at the end.</p><p><b>Worked example (our arithmetic):</b> a tire reads 35 psi at 70°F, and tomorrow morning will be 20°F.</p><ol><li>35 + 14.7 = 49.7 psi absolute.</li><li>70°F + 459.67 = 529.67°R, and 20°F + 459.67 = 479.67°R.</li><li>49.7 × 479.67 ÷ 529.67 = 45.0 psi absolute.</li><li>45.0 − 14.7 = 30.3 psi on the gauge, a drop of 4.7 psi.</li></ol><p>The 1 psi per 10°F rule gives 35 − 5 = 30.0 psi for the same morning, 0.3 psi lower than the gas law.</p><p>Elevation changes the answer slightly. NASA's Earth Atmosphere Model puts air pressure at about 12.1 psi at 5,280 feet, against 14.7 psi at sea level (our arithmetic from the model). The same 70°F to 20°F drop then gives 30.6 psi instead of 30.3 psi. The calculator takes your elevation into account.</p><p>All results are estimates from a simplified model. It treats the tire's volume as fixed and the air inside as being at the outside temperature, which is true for a cold tire but not for one that was just driven.</p>"
+    },
+    {
+      "heading": "What is the tire pressure temperature chart for a 35 psi tire?",
+      "content": "<p>A tire set to 35 psi at 70°F reads about 37.8 psi at 100°F and about 26.6 psi at -20°F. The chart gives the gas-law value and the 1 psi per 10°F rule for every 10°F step, and how far each reading sits from a 35 psi door-jamb pressure.</p><div class=\"scroll\"><table><thead><tr><th>Air temperature</th><th>Gas law</th><th>Rule of thumb (1 psi per 10°F)</th><th>Gas law vs a 35 psi placard</th></tr></thead><tbody><tr><td>100°F</td><td>37.8 psi</td><td>38.0 psi</td><td>2.8 psi over</td></tr><tr><td>90°F</td><td>36.9 psi</td><td>37.0 psi</td><td>1.9 psi over</td></tr><tr><td>80°F</td><td>35.9 psi</td><td>36.0 psi</td><td>0.9 psi over</td></tr><tr><td>70°F</td><td>35.0 psi</td><td>35.0 psi</td><td>0.0 (set here)</td></tr><tr><td>60°F</td><td>34.1 psi</td><td>34.0 psi</td><td>0.9 psi under (3%)</td></tr><tr><td>50°F</td><td>33.1 psi</td><td>33.0 psi</td><td>1.9 psi under (5%)</td></tr><tr><td>40°F</td><td>32.2 psi</td><td>32.0 psi</td><td>2.8 psi under (8%)</td></tr><tr><td>30°F</td><td>31.2 psi</td><td>31.0 psi</td><td>3.8 psi under (11%)</td></tr><tr><td>20°F</td><td>30.3 psi</td><td>30.0 psi</td><td>4.7 psi under (13%)</td></tr><tr><td>10°F</td><td>29.4 psi</td><td>29.0 psi</td><td>5.6 psi under (16%)</td></tr><tr><td>0°F</td><td>28.4 psi</td><td>28.0 psi</td><td>6.6 psi under (19%)</td></tr><tr><td>-10°F</td><td>27.5 psi</td><td>27.0 psi</td><td>7.5 psi under (21%)</td></tr><tr><td>-20°F</td><td>26.6 psi</td><td>26.0 psi</td><td>8.4 psi under (24%)</td></tr></tbody></table></div><p class=\"note\">Our arithmetic, gas law with 14.7 psi atmosphere at sea level.</p><p>The lower half of the chart works as a cold weather tire pressure chart. A tire filled on a mild 70°F afternoon is 4.7 psi under its placard on a 20°F morning and 6.6 psi under at 0°F. The TPMS warning point for a 35 psi placard is 26.3 psi, so a correctly filled tire stays just above it down to about -23°F.</p><p>The upper half shows the summer side. The same tire reads 37.8 psi on a 100°F afternoon before it is driven. That is normal, and it returns to 35 psi when the air cools.</p>"
+    },
+    {
+      "heading": "How much air should you add in a warm garage for a cold morning?",
+      "content": "<p>Add about 1 psi above the door-jamb pressure for every 10°F the garage is warmer than outside. For a 35 psi placard, a 60°F garage and a 20°F morning, the gas law gives 39.1 psi to set in the garage, and the rule of thumb gives 39.0 psi (our arithmetic).</p><p>The formula is the cold-weather formula run backward: garage psi = (placard + 14.7) × (garage °F + 459.67) ÷ (outdoor °F + 459.67) − 14.7. Filling to only 35 psi in the same garage leaves the tire at about 31.2 psi outside, 3.8 psi low.</p><div class=\"scroll\"><table><thead><tr><th>Garage</th><th>Outside</th><th>Set in the garage (gas law)</th><th>Rule of thumb</th><th>Outside if you set 35 psi in the garage</th></tr></thead><tbody><tr><td>70°F</td><td>40°F</td><td>38.0 psi</td><td>38.0 psi</td><td>32.2 psi</td></tr><tr><td>70°F</td><td>20°F</td><td>40.2 psi</td><td>40.0 psi</td><td>30.3 psi</td></tr><tr><td>60°F</td><td>20°F</td><td>39.1 psi</td><td>39.0 psi</td><td>31.2 psi</td></tr><tr><td>60°F</td><td>0°F</td><td>41.5 psi</td><td>41.0 psi</td><td>29.3 psi</td></tr><tr><td>50°F</td><td>20°F</td><td>38.1 psi</td><td>38.0 psi</td><td>32.1 psi</td></tr></tbody></table></div><p class=\"note\">For a 35 psi door-jamb pressure (our arithmetic).</p><p>Three safety rules apply:</p><ul><li><b>Never exceed the sidewall maximum.</b> Bridgestone notes the sidewall number is the tire's maximum pressure, not the right pressure for the car. If the garage setting would pass it, fill outdoors instead.</li><li><b>Recheck outside.</b> Check the tires cold the next morning before driving, and adjust to the door-jamb number.</li><li><b>Use each axle's number.</b> The placard lists front and rear pressures separately, and they can differ.</li></ul><p>If you fill from a shop compressor in the garage, an inflator with a built-in gauge sets the higher number in one step.</p>{{product:milton-mil507kit-digital-inflator-gauge}}"
+    },
+    {
+      "heading": "How much higher is hot tire pressure after driving?",
+      "content": "<p>A hot tire normally reads about 4 to 6 psi above its cold pressure after driving. Honda's owner's guide says a hot tire can read as much as 4 to 6 psi (30 to 40 kPa) higher than when it was checked cold. Never let air out to bring a hot tire down to the door-jamb number.</p><div class=\"scroll\"><table><thead><tr><th>Source</th><th>What it says about hot tires</th></tr></thead><tbody><tr><td>Honda owner's guide</td><td>Up to 4 to 6 psi (30 to 40 kPa) above the cold reading</td></tr><tr><td>Michelin</td><td>If you must check warm tires, add 0.3 bar (4.35 psi) to the recommended pressure, then readjust cold; never deflate a warm tire</td></tr><tr><td>Bridgestone</td><td>Tires may read a higher psi after a long drive, so check before you drive</td></tr><tr><td>Goodyear</td><td>Heat raises pressure about 1 to 2 psi for every 10 degrees</td></tr></tbody></table></div><p>The gas law shows how warm the air inside gets. For a tire set to 35 psi at 70°F, a hot reading of 39 psi means the air inside is about 113°F, and 41 psi means about 134°F (our arithmetic). That heat fades once the car is parked, which is why Bridgestone and Honda define a cold tire as one parked for 3 hours.</p><p>Letting air out of a hot tire leaves it underinflated once it cools. A tire bled from a hot 39 psi back to 35 psi would read about 31.3 psi when it cools to 70°F (our arithmetic). Michelin says to never deflate a warm tire for this reason.</p><p>The calculator's hot-tire mode compares your reading with Honda's 4 to 6 psi range and Michelin's warm-check target, and estimates the cold pressure behind it.</p>"
+    },
+    {
+      "heading": "When does cold weather turn on the tire pressure light?",
+      "content": "<p>The tire pressure light must come on within 20 minutes once a tire is 25% or more below the door-jamb pressure, under federal rule FMVSS 138. For a 35 psi placard that point is 26.3 psi. The rule also sets minimum warning pressures of 20 psi for P-metric standard-load tires and 23 psi for extra-load tires, and the higher of the two thresholds applies.</p><p>Cold alone rarely takes a correctly filled tire that low. A 35 psi tire set at 70°F needs about -23°F outside to reach 26.3 psi. A tire already 3 psi low, at 32 psi, reaches it at about 5°F (our arithmetic). Bridgestone says tires lose about 1 psi a month on their own, so skipped checks plus a cold snap are the usual cause.</p><p>A light that flashes at start-up and then stays on signals a system fault rather than low pressure; see <a href=\"/tire-pressure-light-flashing/\">why the tire pressure light flashes</a>. After you fill the tires, most lights go off on their own, and <a href=\"/how-to-reset-tire-pressure-light/\">how to reset the tire pressure light</a> covers the rest.</p><p>Filling outdoors at the temperature you drive in avoids the garage math entirely. A 12-volt inflator makes that a five-minute job in the driveway.</p>{{product:portable-tire-inflator}}<p>Correct pressure also protects fuel economy and tread wear. See <a href=\"/how-much-does-tire-pressure-affect-mpg/\">how much tire pressure affects MPG</a>, and check all four tires each time you <a href=\"/how-often-to-rotate-tires/\">rotate your tires</a>.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/hot-vs-cold-tire-pressure-calculator-infographic.webp",
+    "width": 1200,
+    "height": 3619,
+    "alt": "Infographic: hot vs cold tire pressure. A hot tire reads 4 to 6 psi above its cold pressure after driving (Honda). A 35 psi tire set at 70°F reads 37.8 psi at 100°F, 30.3 psi at 20°F and 26.6 psi at -20°F. Garage settings for a cold morning, such as 39.1 psi in a 60°F garage for 20°F outside; the three-step gas-law formula; and the TPMS light at 26.3 psi for a 35 psi placard.",
+    "caption": "Hot vs cold tire pressure, the temperature chart and the warm-garage fix, in one image."
+  },
+  "faqs": [
+    {
+      "question": "Should I check tire pressure hot or cold?",
+      "answer": "Check it cold, before driving or after at least 3 hours parked, as Bridgestone advises. The door-jamb pressure is a cold figure. A hot reading can be 4 to 6 psi higher (Honda), so it cannot be compared with the sticker."
+    },
+    {
+      "question": "How much does tire pressure drop overnight in cold weather?",
+      "answer": "About 1 psi for every 10°F the air cools, according to Bridgestone. A 35 psi tire set at 70°F in the afternoon reads about 30.3 psi on a 20°F morning, a drop of 4.7 psi with no leak (our arithmetic)."
+    },
+    {
+      "question": "Is 40 psi too high for a hot tire?",
+      "answer": "Not if the cold pressure is 34 to 36 psi, because Honda says a hot tire can read 4 to 6 psi above cold. Do not let air out. Recheck after 3 hours parked, and adjust only the cold reading to the door-jamb number."
+    },
+    {
+      "question": "Does altitude change tire pressure?",
+      "answer": "Yes, slightly. Air pressure falls from 14.7 psi at sea level to about 12.1 psi at 5,280 feet in NASA's atmosphere model, so the same tire reads about 2.6 psi higher on the gauge there at the same temperature (our arithmetic)."
+    },
+    {
+      "question": "Should I fill tires to the max psi on the sidewall in winter?",
+      "answer": "No. The sidewall number is the tire's maximum pressure, not the vehicle's setting (Bridgestone). Fill to the door-jamb cold pressure at the outdoor temperature, or add about 1 psi per 10°F in a warm garage while staying under the sidewall maximum."
+    }
+  ],
+  "sources": [
+    {
+      "name": "FMVSS No. 138, Tire pressure monitoring systems (49 CFR 571.138), S4.2 and Table 1",
+      "url": "https://www.law.cornell.edu/cfr/text/49/571.138"
+    },
+    {
+      "name": "FMVSS No. 110, Tire selection and rims (49 CFR 571.110), S4.3 vehicle placard",
+      "url": "https://www.law.cornell.edu/cfr/text/49/571.110"
+    },
+    {
+      "name": "Bridgestone Americas: Proper tire inflation and tire pressure",
+      "url": "https://www.bridgestoneamericas.com/en/company/safety/maintaining-tires/tire-inflation"
+    },
+    {
+      "name": "Goodyear: Impacts to tire pressure during cold weather",
+      "url": "https://www.goodyear.com/en-us/learn/tire-pressure-cold-weather"
+    },
+    {
+      "name": "Michelin: How to properly inflate your car tires",
+      "url": "https://www.michelinman.com/auto/auto-tips-and-advice/tire-pressure/how-to-inflate-tires"
+    },
+    {
+      "name": "Honda owner's guide: Inflation guidelines",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/QS/AH/BTY21919GW/enu/GUID-71841C99-7A86-45F2-8AF4-57F4E5AAB9A9.html"
+    },
+    {
+      "name": "NASA Glenn Research Center: Earth Atmosphere Model (imperial units)",
+      "url": "https://www.grc.nasa.gov/www/k-12/airplane/atmos.html"
+    },
+    {
+      "name": "University of Calgary Chemistry Textbook: Pressure and temperature, Amontons's law",
+      "url": "https://chem-textbook.ucalgary.ca/pressure-and-temperature-amontonss-law/"
+    },
+    {
+      "name": "Pressure-temperature tables: Get Eco Driver arithmetic (Amontons's law, 14.7 psi atmosphere, Rankine temperatures)"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "slug": "mpg-vs-mpge",
+  "title": "MPG vs MPGe: What MPGe Means, Plus a Cost-per-Mile Converter",
+  "categorySlug": "ev-charging-and-range",
+  "categoryName": "EV Charging & Range",
+  "type": "info",
+  "calculator": "mpge-converter",
+  "calculatorOptions": {
+    "title": "MPGe converter and cost-per-mile calculator"
+  },
+  "description": "MPGe is miles per 33.705 kWh, the energy in a gallon of gas. At 2025 US prices a 100 MPGe EV costs like a 53 MPG car. Convert MPGe and price a mile.",
+  "datePublished": "2026-12-11T16:45:00+00:00",
+  "dateModified": "2026-12-11T16:45:00+00:00",
+  "readTime": "9 min read",
+  "products": [
+    {
+      "key": "emporia-vue-3-energy-monitor",
+      "score": 9.4,
+      "bestFor": "Measuring the real kWh your EV draws"
+    },
+    {
+      "key": "grizzl-e-classic-40a",
+      "score": 9.2,
+      "bestFor": "Plug-in Level 2 charging at home"
+    },
+    {
+      "key": "chargepoint-home-flex",
+      "score": 9.0
+    },
+    {
+      "key": "scangauge-ii",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>This converter turns an EV's MPGe rating into kWh per 100 miles, miles per kWh and Wh per mile, then prices every mile at your own electricity and gas rates. It also shows what no window sticker does: the MPG a gas car would need to match the EV's cost per mile, because MPGe compares energy, not money.</p><p>At the 2025 US average of 17.3 cents per kWh, a 100 MPGe EV costs about the same per mile as a 53 MPG gas car with gas at $3.10 a gallon (our arithmetic). To price your miles with real numbers, a {{link:emporia-vue-3-energy-monitor|home energy monitor on the charger circuit}} shows the kWh your car actually draws.</p>",
+  "directAnswer": "MPGe means miles per gallon of gasoline-equivalent. EPA counts 33.705 kWh of electricity as one gallon of gasoline, so a 100 MPGe EV uses 33.7 kWh per 100 miles. MPG measures miles per gallon of gas; MPGe measures miles per gallon's worth of energy. It compares efficiency, not cost: at 2025 EIA average prices, a 100 MPGe EV costs as much per mile as a 53 MPG gas car (our arithmetic).",
+  "keyTakeaways": [
+    "<b>Definition:</b> MPGe is miles per 33.705 kWh, the electricity EPA counts as one gallon of gasoline (stickers round it to 33.7 kWh).",
+    "<b>Conversion:</b> kWh per 100 miles = 3,370.5 &divide; MPGe, so 100 MPGe = 33.7 kWh/100 mi = 2.97 mi/kWh.",
+    "<b>Cost:</b> at 17.3&cent;/kWh and $3.10 gas, a 100 MPGe EV costs like a 53.2 MPG gas car (our arithmetic).",
+    "<b>Charging losses:</b> already included in MPGe and kWh/100 mi ratings, says fueleconomy.gov; do not add them again.",
+    "<b>Good MPGe:</b> the median 2026 EV listing on fueleconomy.gov is 91 MPGe; 104 or more is the top quarter."
+  ],
+  "sections": [
+    {
+      "heading": "What does MPGe mean?",
+      "content": "<p>MPGe means miles per gallon of gasoline-equivalent. It is how far an electric car goes on the amount of electricity that holds the same energy as one gallon of gasoline. EPA sets that amount at 33.705 kWh.</p><p>The definition sits in the federal fuel economy rules, 40 CFR 600.002: \"one gallon of gasoline is equivalent to 33.705 kilowatt-hours of electricity.\" Window stickers and fueleconomy.gov round the figure to 33.7 kWh. EPA's 2011 label rule uses MPGe for EVs, for plug-in hybrids running on electricity and for natural gas vehicles.</p><p>EPA gets an EV's MPGe in four steps:</p><ol><li>The car runs EPA's fuel economy test procedures, the same tests behind a gas car's MPG.</li><li>The battery is recharged to full, and the energy is measured at the electrical outlet.</li><li>EPA divides that energy by the miles driven to get kWh per mile.</li><li>MPGe = 33.705 &divide; kWh per mile.</li></ol><p>Because the energy is metered at the outlet, the rating includes charging losses. EPA's label rule says it does not include losses at the power plant or on transmission lines. The sticker shows MPGe as the large number and kWh per 100 miles beside it. The kWh figure is the one to use for cost, because your utility bills you per kWh.</p>"
+    },
+    {
+      "heading": "What is the difference between MPG and MPGe?",
+      "content": "<p>MPG counts miles per gallon of gasoline. MPGe counts miles per 33.705 kWh of electricity, the energy in that same gallon. Both measure energy efficiency, and neither tells you the cost per mile until you add your own fuel and electricity prices.</p><figure class=\"diagram\"><img src=\"/assets/images/mpg-vs-mpge-cost-equivalent-mpg.webp\" alt=\"Diagram: cost-equivalent MPG at 17.3 cents per kWh and $3.10 a gallon. An EV rated 80 MPGe costs like a 42.5 MPG gas car, 100 MPGe like 53.2 MPG, 120 MPGe like 63.8 MPG and 140 MPGe like 74.4 MPG, against 25.5 MPG for the average new non-plug-in car (EPA). 33.705 kWh, the energy in one gallon, costs $5.83 at home versus $3.10 for a gallon of regular.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>MPGe counts energy; cost-equivalent MPG counts dollars (our arithmetic from EPA and EIA figures).</figcaption></figure><div class=\"scroll\"><table><thead><tr><th></th><th>MPG</th><th>MPGe</th></tr></thead><tbody><tr><td>Stands for</td><td>Miles per gallon</td><td>Miles per gallon of gasoline-equivalent</td></tr><tr><td>Used for</td><td>Gas cars and hybrids</td><td>EVs and plug-in hybrids on electricity</td></tr><tr><td>One \"gallon\" is</td><td>1 US gallon of gasoline</td><td>33.705 kWh of electricity</td></tr><tr><td>Energy counted</td><td>Fuel used on EPA tests</td><td>Electricity from the wall outlet, charging losses included</td></tr><tr><td>Consumption figure on the sticker</td><td>Gallons per 100 miles</td><td>kWh per 100 miles</td></tr><tr><td>Cost per mile</td><td>Gas price &divide; MPG</td><td>kWh per mile &times; price per kWh</td></tr><tr><td>Typical value</td><td>25.5 MPG: EPA average for new model year 2024 vehicles without plugs</td><td>91 MPGe: median of 2026 EV listings on fueleconomy.gov</td></tr></tbody></table></div><p>The median 2026 EV rating, 91 MPGe, is 3.6 times the 25.5 MPG new-car average (our arithmetic). The reason is that electric drive wastes less energy. fueleconomy.gov says EVs convert over 77% of the electrical energy from the grid to power at the wheels. Gasoline vehicles convert only about 12% to 30% of the energy in gasoline, by the same source. The 25.5 MPG figure is EPA's model year 2024 real-world average of 27.2 mpg minus the 1.7 mpg that EVs and plug-in hybrids added (our arithmetic).</p>"
+    },
+    {
+      "heading": "How do you convert MPGe to kWh per 100 miles and miles per kWh?",
+      "content": "<p>Divide 3,370.5 by the MPGe to get kWh per 100 miles. Divide the MPGe by 33.705 to get miles per kWh. A 100 MPGe EV uses 33.7 kWh per 100 miles and goes 2.97 miles per kWh.</p><ul><li><b>kWh per 100 miles</b> = 3,370.5 &divide; MPGe</li><li><b>Miles per kWh</b> = MPGe &divide; 33.705</li><li><b>Wh per mile</b> = 33,705 &divide; MPGe</li><li><b>MPGe from kWh per 100 miles</b> = 3,370.5 &divide; kWh per 100 miles</li><li><b>MPGe from miles per kWh</b> = miles per kWh &times; 33.705</li></ul><p>Worked example (our arithmetic): fueleconomy.gov rates the 2026 Chevrolet Equinox EV FWD at 108 MPGe combined. 3,370.5 &divide; 108 = 31.2 kWh per 100 miles, which the sticker rounds to 31. 108 &divide; 33.705 = 3.20 miles per kWh. 33,705 &divide; 108 = 312 Wh per mile.</p><p>This chart converts common ratings and adds the cost at 2025 US average prices:</p><div class=\"scroll\"><table><thead><tr><th>MPGe</th><th>kWh/100 mi</th><th>mi/kWh</th><th>Wh/mi</th><th>Cost per 100 mi at 17.3&cent;/kWh</th><th>Cost-equivalent MPG at $3.10/gal</th></tr></thead><tbody><tr><td>80</td><td>42.1</td><td>2.37</td><td>421</td><td>$7.29</td><td>42.5</td></tr><tr><td>90</td><td>37.5</td><td>2.67</td><td>374</td><td>$6.48</td><td>47.8</td></tr><tr><td>100</td><td>33.7</td><td>2.97</td><td>337</td><td>$5.83</td><td>53.2</td></tr><tr><td>110</td><td>30.6</td><td>3.26</td><td>306</td><td>$5.30</td><td>58.5</td></tr><tr><td>120</td><td>28.1</td><td>3.56</td><td>281</td><td>$4.86</td><td>63.8</td></tr><tr><td>130</td><td>25.9</td><td>3.86</td><td>259</td><td>$4.49</td><td>69.1</td></tr><tr><td>140</td><td>24.1</td><td>4.15</td><td>241</td><td>$4.16</td><td>74.4</td></tr></tbody></table></div><p>All columns are our arithmetic from EPA's 33.705 kWh per gallon and EIA's 2025 averages of 17.3 cents per kWh and $3.10 a gallon. To turn kWh into miles, multiply the kWh by miles per kWh: 10 kWh in a 100 MPGe EV covers about 29.7 miles. That works for kWh you buy at the wall. Battery kWh shown on the car's screen go a little further, because the rating already counts charging losses.</p>"
+    },
+    {
+      "heading": "What MPG does a gas car need to match an EV's cost per mile?",
+      "content": "<p>Divide the gas price by the EV's cost per mile. At 17.3 cents per kWh and $3.10 a gallon, a 100 MPGe EV costs $0.058 a mile, so a gas car would need 53.2 MPG to match it (our arithmetic). This is the cost-equivalent MPG, and the calculator above works it out for your prices.</p><p>MPGe and cost-equivalent MPG differ because a gallon's worth of electricity and a gallon of gas cost different amounts. At the 2025 US average residential price of 17.3 cents per kWh (EIA), 33.705 kWh costs $5.83. A gallon of regular averaged $3.10 in 2025 (EIA). At those prices, cost-equivalent MPG is about 0.53 times the MPGe (our arithmetic).</p><p><b>Formula:</b> cost-equivalent MPG = gas price &divide; (kWh per mile &times; price per kWh) = MPGe &times; gas price &divide; (33.705 &times; price per kWh).</p><p>Worked example (our arithmetic) for a 100 MPGe EV against a 25.5 MPG gas car over 1,000 miles:</p><ol><li>kWh per mile: 33.705 &divide; 100 = 0.337 kWh.</li><li>EV cost per mile: 0.337 &times; $0.173 = $0.0583, or $5.83 per 100 miles.</li><li>Cost-equivalent MPG: $3.10 &divide; $0.0583 = 53.2 MPG.</li><li>Gas car: 1,000 &divide; 25.5 &times; $3.10 = $121.57 per 1,000 miles. EV: $58.31. Saving: $63.26.</li><li>Break-even electricity price: ($3.10 &divide; 25.5) &divide; 0.337 kWh = 36.1 cents per kWh. Above that price, the 25.5 MPG car costs less per mile.</li></ol><p>Your price per kWh moves the answer as much as the rating does. At twice the average, 34.6 cents per kWh, the same 100 MPGe EV costs like a 26.6 MPG gas car (our arithmetic). If you charge in public, type the price per kWh shown on the charger into the tool to see whether that session beats gas.</p><p>Your real cost depends on the kWh your car actually pulls from the wall. A circuit-level energy monitor on the charger shows that number for every session. Panel work belongs to a licensed electrician.</p>{{product:emporia-vue-3-energy-monitor}}"
+    },
+    {
+      "heading": "What MPGe do popular EVs get?",
+      "content": "<p>Popular 2026 EVs are rated from 70 MPGe for a full-size electric pickup to 139 MPGe for the Tesla Model 3 Standard RWD, according to fueleconomy.gov. Fewer kWh per 100 miles means a cheaper mile at any electricity price.</p><div class=\"scroll\"><table><thead><tr><th>2026 EV (trim)</th><th>Combined MPGe</th><th>kWh/100 mi</th><th>Cost per 100 mi at 17.3&cent;/kWh</th><th>Cost-equivalent MPG at $3.10/gal</th></tr></thead><tbody><tr><td>Tesla Model 3 Standard RWD</td><td>139</td><td>24</td><td>$4.15</td><td>74.7</td></tr><tr><td>Tesla Model Y Long Range AWD</td><td>123</td><td>27</td><td>$4.67</td><td>66.4</td></tr><tr><td>Hyundai Ioniq 5 RWD</td><td>114</td><td>30</td><td>$5.19</td><td>59.7</td></tr><tr><td>Chevrolet Equinox EV FWD</td><td>108</td><td>31</td><td>$5.36</td><td>57.8</td></tr><tr><td>Honda Prologue FWD</td><td>104</td><td>33</td><td>$5.71</td><td>54.3</td></tr><tr><td>Ford Mustang Mach-E AWD</td><td>100</td><td>34</td><td>$5.88</td><td>52.7</td></tr><tr><td>Kia EV9 Long Range AWD</td><td>84</td><td>40</td><td>$6.92</td><td>44.8</td></tr><tr><td>Rivian R1S Dual Large (20-inch wheels)</td><td>79</td><td>43</td><td>$7.44</td><td>41.7</td></tr><tr><td>Chevrolet Silverado EV Extended Range WT</td><td>70</td><td>48</td><td>$8.30</td><td>37.3</td></tr></tbody></table></div><p>MPGe and kWh per 100 miles are EPA combined ratings listed on fueleconomy.gov for model year 2026. The cost columns are our arithmetic from the kWh rating, 17.3 cents per kWh and $3.10 a gallon. Trim and wheels change the rating: the 2026 Hyundai Ioniq 5 AWD is rated 106 MPGe on 19-inch wheels and 98 MPGe on 20-inch wheels.</p><p>Look up your exact model, trim and wheel size on fueleconomy.gov before you use the calculator. The guide to <a href=\"/how-much-does-it-cost-to-charge-an-electric-car/\">how much it costs to charge an electric car</a> turns the same rating into a monthly bill.</p>"
+    },
+    {
+      "heading": "What is a good MPGe?",
+      "content": "<p>Anything above 100 MPGe is good. Only 94 of the 335 model year 2026 EV listings on fueleconomy.gov reach 100 MPGe or more, and the median listing is 91 MPGe (our arithmetic).</p><ul><li><b>Excellent:</b> 120 MPGe or more, reached by 28 listings.</li><li><b>Top quarter:</b> 104 MPGe or more, reached by 85 listings.</li><li><b>Middle half:</b> 81 to 104 MPGe.</li><li><b>Full range:</b> 51 MPGe (Bugatti Rimac Nevera R) to 146 MPGe (Lucid Air Pure RWD with 19-inch wheels).</li></ul><p>Compare within the class you are shopping. The electric pickup and the three-row SUVs in the table above are rated 70 to 84 MPGe. In miles per kWh, 3.0 miles per kWh equals 101 MPGe, and the 91 MPGe median equals 2.70 miles per kWh (our arithmetic).</p><p>A good MPGe for your wallet is one whose cost-equivalent MPG beats the car you drive now. At 2025 average prices, even an 80 MPGe EV costs like a 42.5 MPG gas car (our arithmetic).</p>"
+    },
+    {
+      "heading": "Do MPGe ratings include charging losses?",
+      "content": "<p>Yes. fueleconomy.gov says MPGe and kWh per 100 mile estimates for plug-in vehicles include the losses that occur during charging. Do not add a charging-loss percentage on top of the sticker number, or you count the same loss twice.</p><p>Your own kWh per mile will still differ from the label. Three things move it most:</p><ul><li><b>Charging method.</b> Slow Level 1 charging loses more energy than Level 2; see <a href=\"/level-1-vs-level-2-charger-energy-efficiency-comparison/\">Level 1 vs Level 2 charger efficiency</a>.</li><li><b>Cold weather.</b> Battery and cabin heating raise energy use; see <a href=\"/how-much-does-cold-weather-reduce-ev-range/\">how much cold weather reduces EV range</a>.</li><li><b>Speed and habits.</b> Highway speed, tire pressure and heater use all count; see <a href=\"/how-to-maximize-ev-range/\">how to maximize EV range</a>.</li></ul><p>To find your real number, divide the kWh you paid for by the miles you drove, multiply by 100 and enter it in the tool as kWh per 100 miles. A Level 2 charger on a 240-volt circuit is the usual home setup. Have a licensed electrician install the circuit to the NEC and your local permit rules.</p>{{product:grizzl-e-classic-40a}}<p>Do the same honest math for the gas car. Use your fill-up MPG from the <a href=\"/mpg-calculator/\">MPG calculator</a> instead of the sticker, or read it live from the OBD2 port.</p>{{product:scangauge-ii}}"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/mpg-vs-mpge-infographic.webp",
+    "width": 1200,
+    "height": 4400,
+    "alt": "Infographic: MPG vs MPGe. EPA counts 33.705 kWh of electricity as one gallon of gasoline. A conversion chart from 80 to 140 MPGe, where 100 MPGe equals 33.7 kWh per 100 miles, 2.97 miles per kWh and a cost-equivalent 53.2 MPG at 17.3 cents per kWh and $3.10 gas. Combined ratings of nine popular 2026 EVs from 70 to 139 MPGe, a 2026 median of 91 MPGe, and three steps to turn MPGe into dollars.",
+    "caption": "What MPGe means and what a mile really costs, in one image."
+  },
+  "faqs": [
+    {
+      "question": "How do you convert MPGe to MPG?",
+      "answer": "On energy, MPGe already works like MPG: 100 MPGe uses the energy of a 100 MPG car. On cost, multiply MPGe by the gas price and divide by 33.705 times your price per kWh. At 17.3 cents per kWh and $3.10 gas, 100 MPGe works out to 53.2 MPG (our arithmetic)."
+    },
+    {
+      "question": "How many kWh equal one gallon of gas?",
+      "answer": "33.705 kWh. That is EPA's definition of a gasoline gallon equivalent in 40 CFR 600.002, and window stickers round it to 33.7 kWh. It matches the energy in a gallon, not its price: at 17.3 cents per kWh, 33.705 kWh costs $5.83."
+    },
+    {
+      "question": "How many miles per kWh is good for an EV?",
+      "answer": "About 3 miles per kWh or more is good. 3.0 miles per kWh equals 101 MPGe, which beats most 2026 EVs. The median 2026 EV listing on fueleconomy.gov, 91 MPGe, equals 2.70 miles per kWh (our arithmetic)."
+    },
+    {
+      "question": "Why are MPGe numbers so much higher than MPG?",
+      "answer": "Electric drive wastes far less energy. fueleconomy.gov says EVs turn over 77% of grid electricity into power at the wheels, while gas cars use about 12% to 30% of the energy in gasoline. MPGe also leaves out power plant and transmission losses, per EPA's label rule."
+    },
+    {
+      "question": "Does a higher MPGe always mean a cheaper mile?",
+      "answer": "Only at the same electricity price. MPGe ranks energy use, and your price per kWh sets the cost. A 100 MPGe EV costs $5.83 per 100 miles at 17.3 cents per kWh and $11.66 at 34.6 cents, so a cheaper rate can beat a better rating (our arithmetic)."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EPA rule via Cornell LII: 40 CFR 600.002, one gallon of gasoline = 33.705 kWh",
+      "url": "https://www.law.cornell.edu/cfr/text/40/600.002"
+    },
+    {
+      "name": "EPA and NHTSA: 2011 fuel economy label final rule (MPGe energy measured at the outlet, includes charging losses)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2011-07-06/html/2011-14291.htm"
+    },
+    {
+      "name": "fueleconomy.gov: Download fuel economy data (MPGe and kWh/100 mi include charging losses)",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "fueleconomy.gov: 2026 all-electric vehicles (combined MPGe and kWh/100 mi)",
+      "url": "https://www.fueleconomy.gov/feg/byfuel/EV2026.shtml"
+    },
+    {
+      "name": "fueleconomy.gov: All-electric vehicles (over 77% vs 12% to 30% of energy to the wheels)",
+      "url": "https://www.fueleconomy.gov/feg/evtech.shtml"
+    },
+    {
+      "name": "EIA: Electricity explained, prices (2025 residential average 17.30 cents/kWh)",
+      "url": "https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php"
+    },
+    {
+      "name": "EIA: US retail gasoline prices in 2025 (regular averaged $3.10 a gallon)",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=66964"
+    },
+    {
+      "name": "EPA: Highlights of the Automotive Trends Report (model year 2024: 27.2 mpg; 1.7 mpg lower without EVs and plug-in hybrids)",
+      "url": "https://www.epa.gov/automotive-trends/highlights-automotive-trends-report"
+    },
+    {
+      "name": "Conversions, costs and 2026 rating statistics: Get Eco Driver arithmetic (3,370.5 / MPGe; gas price / EV cost per mile)"
+    }
+  ]
+}

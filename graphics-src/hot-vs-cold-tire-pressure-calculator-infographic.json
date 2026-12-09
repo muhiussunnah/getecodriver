@@ -1,0 +1,164 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/hot-vs-cold-tire-pressure-calculator-infographic.webp",
+  "slug": "hot-vs-cold-tire-pressure-calculator",
+  "kicker": "Hot vs cold tire pressure",
+  "title": "Which tire pressure reading is right?",
+  "subtitle": "Cold pressure is the number on the door-jamb sticker. Heat from the sun and the road raises it, and cold mornings lower it.",
+  "hero": {
+    "value": "4⁠–⁠6 psi",
+    "label": "higher than the cold reading is normal for a tire checked hot after driving",
+    "note": "Honda owner's guide. Never let air out of hot tires."
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Cold reading vs hot reading",
+      "icon": "thermo",
+      "left": {
+        "title": "Cold tire",
+        "icon": "check",
+        "tone": "green",
+        "value": "35 psi",
+        "caption": "the door-jamb number, read before driving",
+        "points": [
+          "Parked 3 hours or more (Bridgestone)",
+          "The only reading to adjust"
+        ]
+      },
+      "right": {
+        "title": "Hot tire",
+        "icon": "alert",
+        "tone": "amber",
+        "value": "39-41 psi",
+        "caption": "the same tire after a drive (Honda)",
+        "points": [
+          "Normal: do not let air out",
+          "Michelin: add 0.3 bar (4.35 psi) if you must check warm"
+        ]
+      },
+      "note": "Example for a 35 psi door-jamb pressure."
+    },
+    {
+      "type": "bars",
+      "title": "Same tire, different air temperature",
+      "icon": "sun",
+      "unit": " psi",
+      "max": 40,
+      "items": [
+        {
+          "label": "100°F",
+          "value": 37.8,
+          "text": "37.8 psi",
+          "tone": "amber"
+        },
+        {
+          "label": "70°F, set here",
+          "value": 35.0,
+          "text": "35.0 psi",
+          "tone": "green"
+        },
+        {
+          "label": "40°F",
+          "value": 32.2,
+          "text": "32.2 psi",
+          "tone": "cyan"
+        },
+        {
+          "label": "20°F",
+          "value": 30.3,
+          "text": "30.3 psi",
+          "tone": "cyan"
+        },
+        {
+          "label": "0°F",
+          "value": 28.4,
+          "text": "28.4 psi",
+          "tone": "amber"
+        },
+        {
+          "label": "-20°F",
+          "value": 26.6,
+          "text": "26.6 psi",
+          "tone": "red"
+        }
+      ],
+      "note": "Tire set to 35 psi at 70°F, gas law with 14.7 psi atmosphere (our arithmetic). Bridgestone's rule: about 1 psi per 10°F."
+    },
+    {
+      "type": "table",
+      "title": "Filling in a warm garage for a cold morning",
+      "icon": "clock",
+      "columns": [
+        "Garage",
+        "Outside",
+        "Set in the garage",
+        "Rule of thumb"
+      ],
+      "rows": [
+        [
+          "70°F",
+          "20°F",
+          "40.2 psi",
+          "40.0 psi"
+        ],
+        [
+          "60°F",
+          "20°F",
+          "39.1 psi",
+          "39.0 psi"
+        ],
+        [
+          "60°F",
+          "0°F",
+          "41.5 psi",
+          "41.0 psi"
+        ],
+        [
+          "50°F",
+          "20°F",
+          "38.1 psi",
+          "38.0 psi"
+        ]
+      ],
+      "note": "Garage setting that reads 35 psi outside, for a 35 psi door-jamb pressure (our gas-law arithmetic). Never fill past the sidewall maximum."
+    },
+    {
+      "type": "steps",
+      "title": "The formula in three steps",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Add the atmosphere",
+          "text": "35 psi + 14.7 = 49.7 psi absolute.",
+          "icon": "layers"
+        },
+        {
+          "title": "Scale by temperature",
+          "text": "49.7 × (20 + 459.67) ÷ (70 + 459.67) = 45.0 psi absolute.",
+          "icon": "thermo"
+        },
+        {
+          "title": "Take the atmosphere off",
+          "text": "45.0 − 14.7 = 30.3 psi on the gauge.",
+          "icon": "check"
+        }
+      ],
+      "note": "Amontons's (Gay-Lussac's) law: absolute pressure rises and falls with absolute temperature."
+    },
+    {
+      "type": "fact",
+      "title": "When the warning light must come on",
+      "text": "FMVSS 138 requires the TPMS light at 25% below the door-jamb pressure: 26.3 psi for a 35 psi placard.",
+      "icon": "law",
+      "tone": "red"
+    }
+  ],
+  "sources": [
+    "Honda owner's guide: Inflation guidelines",
+    "Michelin: How to properly inflate your car tires",
+    "Bridgestone Americas: Tire inflation",
+    "FMVSS No. 138, 49 CFR 571.138 S4.2",
+    "Gas law arithmetic by Get Eco Driver"
+  ]
+}
