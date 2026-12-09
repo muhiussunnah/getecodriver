@@ -1530,3 +1530,8 @@ html,body{overflow-x:clip!important;overflow-y:visible!important}
 .calc-val{font-size:1.6rem;font-weight:800;color:var(--primary);line-height:1.15}
 .calc-lab{font-size:.88rem;color:var(--muted)}
 .calc-note{margin:.9rem 0 0;font-size:.85rem;color:var(--muted)}
+
+/* Filled buttons keep white text in every link state. Without this, a:visited, a:hover and .prose a:hover
+   (higher specificity than .btn) turned the text dark green on the dark green button after a click. */
+a.btn,a.btn:link,a.btn:visited,a.btn:hover,a.btn:focus,a.btn:active,
+.prose a.btn,.prose a.btn:visited,.prose a.btn:hover,.prose a.btn:focus,.prose a.btn:active{color:var(--primary-ink)}
