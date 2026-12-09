@@ -11,7 +11,7 @@
   "description": "MPGe is miles per 33.705 kWh, the energy in a gallon of gas. At 2025 US prices a 100 MPGe EV costs like a 53 MPG car. Convert MPGe and price a mile.",
   "datePublished": "2026-12-11T16:45:00+00:00",
   "dateModified": "2026-12-11T16:45:00+00:00",
-  "readTime": "9 min read",
+  "readTime": "10 min read",
   "products": [
     {
       "key": "emporia-vue-3-energy-monitor",
@@ -68,7 +68,7 @@
     },
     {
       "heading": "Do MPGe ratings include charging losses?",
-      "content": "<p>Yes. fueleconomy.gov says MPGe and kWh per 100 mile estimates for plug-in vehicles include the losses that occur during charging. Do not add a charging-loss percentage on top of the sticker number, or you count the same loss twice.</p><p>Your own kWh per mile will still differ from the label. Three things move it most:</p><ul><li><b>Charging method.</b> Slow Level 1 charging loses more energy than Level 2; see <a href=\"/level-1-vs-level-2-charger-energy-efficiency-comparison/\">Level 1 vs Level 2 charger efficiency</a>.</li><li><b>Cold weather.</b> Battery and cabin heating raise energy use; see <a href=\"/how-much-does-cold-weather-reduce-ev-range/\">how much cold weather reduces EV range</a>.</li><li><b>Speed and habits.</b> Highway speed, tire pressure and heater use all count; see <a href=\"/how-to-maximize-ev-range/\">how to maximize EV range</a>.</li></ul><p>To find your real number, divide the kWh you paid for by the miles you drove, multiply by 100 and enter it in the tool as kWh per 100 miles. A Level 2 charger on a 240-volt circuit is the usual home setup. Have a licensed electrician install the circuit to the NEC and your local permit rules.</p>{{product:grizzl-e-classic-40a}}<p>Do the same honest math for the gas car. Use your fill-up MPG from the <a href=\"/mpg-calculator/\">MPG calculator</a> instead of the sticker, or read it live from the OBD2 port.</p>{{product:scangauge-ii}}"
+      "content": "<p>Yes. fueleconomy.gov says MPGe and kWh per 100 mile estimates for plug-in vehicles include the losses that occur during charging. Do not add a charging-loss percentage on top of the sticker number, or you count the same loss twice.</p><p>Your own kWh per mile will still differ from the label. Three things move it most:</p><ul><li><b>Charging method.</b> Slow Level 1 charging loses more energy than Level 2; see <a href=\"/level-1-vs-level-2-charger-energy-efficiency-comparison/\">Level 1 vs Level 2 charger efficiency</a>.</li><li><b>Cold weather.</b> Battery and cabin heating raise energy use; see <a href=\"/how-much-does-cold-weather-reduce-ev-range/\">how much cold weather reduces EV range</a>.</li><li><b>Speed and habits.</b> Highway speed, tire pressure and heater use all count; see <a href=\"/how-to-maximize-ev-range/\">how to maximize EV range</a>.</li></ul><p>To find your real number, divide the kWh you paid for by the miles you drove, multiply by 100 and enter it in the tool as kWh per 100 miles. A Level 2 charger on a 240-volt circuit is the usual home setup. Have a licensed electrician install the circuit to the NEC and your local permit rules.</p>{{product:grizzl-e-classic-40a}}<p>Do the same honest math for the gas car. Use your fill-up MPG from the <a href=\"/mpg-calculator/\">MPG calculator</a> instead of the sticker, or read it live from the OBD2 port.</p>{{product:scangauge-ii}}<p>Related: <a href=\"/how-long-to-charge-an-electric-car/\">how long it takes to charge an electric car</a>.</p>"
     }
   ],
   "infographic": {
