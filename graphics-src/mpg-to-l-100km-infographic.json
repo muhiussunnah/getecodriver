@@ -1,0 +1,174 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/mpg-to-l-100km-infographic.webp",
+  "slug": "mpg-to-l-100km",
+  "kicker": "Fuel economy units",
+  "title": "MPG to L/100 km in one division",
+  "subtitle": "The formula both ways, a quick chart and why L/100 km tracks the fuel you burn.",
+  "hero": {
+    "value": "235.215",
+    "label": "divided by US MPG = L/100 km",
+    "note": "Example: 30 MPG = 7.84 L/100 km (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Convert in either direction",
+      "icon": "layers",
+      "items": [
+        {
+          "title": "MPG to L/100 km",
+          "text": "Divide 235.215 by US MPG.",
+          "icon": "drop"
+        },
+        {
+          "title": "L/100 km to MPG",
+          "text": "Divide 235.215 by L/100 km.",
+          "icon": "drop"
+        },
+        {
+          "title": "UK (imperial) MPG",
+          "text": "Use 282.481 instead of 235.215.",
+          "icon": "info"
+        },
+        {
+          "title": "MPG to km/L",
+          "text": "Multiply US MPG by 0.425144.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Quick chart",
+      "icon": "layers",
+      "columns": [
+        "US MPG",
+        "L/100 km",
+        "UK MPG"
+      ],
+      "rows": [
+        [
+          "15",
+          "15.68",
+          "18.0"
+        ],
+        [
+          "20",
+          "11.76",
+          "24.0"
+        ],
+        [
+          "25",
+          "9.41",
+          "30.0"
+        ],
+        [
+          "30",
+          "7.84",
+          "36.0"
+        ],
+        [
+          "35",
+          "6.72",
+          "42.0"
+        ],
+        [
+          "40",
+          "5.88",
+          "48.0"
+        ],
+        [
+          "50",
+          "4.70",
+          "60.0"
+        ]
+      ],
+      "note": "L/100 km = 235.215 / US MPG; UK MPG = US MPG x 1.20095 (our arithmetic from NIST factors)."
+    },
+    {
+      "type": "bars",
+      "title": "Gallons burned per 10,000 miles",
+      "icon": "drop",
+      "unit": "",
+      "max": 1000,
+      "items": [
+        {
+          "label": "10 MPG",
+          "value": 1000,
+          "text": "1,000 gal",
+          "tone": "red"
+        },
+        {
+          "label": "15 MPG",
+          "value": 666.7,
+          "text": "666.7 gal",
+          "tone": "amber"
+        },
+        {
+          "label": "20 MPG",
+          "value": 500,
+          "text": "500.0 gal",
+          "tone": "amber"
+        },
+        {
+          "label": "30 MPG",
+          "value": 333.3,
+          "text": "333.3 gal",
+          "tone": "blue"
+        },
+        {
+          "label": "40 MPG",
+          "value": 250,
+          "text": "250.0 gal",
+          "tone": "green"
+        },
+        {
+          "label": "50 MPG",
+          "value": 200,
+          "text": "200.0 gal",
+          "tone": "green"
+        }
+      ],
+      "note": "10,000 / MPG (our arithmetic). Each extra MPG saves less fuel than the one before."
+    },
+    {
+      "type": "compare",
+      "title": "US gallon vs UK gallon",
+      "icon": "info",
+      "left": {
+        "title": "US MPG",
+        "icon": "drop",
+        "value": "3.785 L",
+        "points": [
+          "1 US gallon = 3.785411784 L",
+          "L/100 km = 235.215 / MPG",
+          "Used on US window stickers"
+        ]
+      },
+      "right": {
+        "title": "UK MPG",
+        "icon": "drop",
+        "value": "4.546 L",
+        "points": [
+          "1 imperial gallon = 4.54609 L",
+          "L/100 km = 282.481 / MPG",
+          "Same car shows about 20% more MPG"
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "title": "The MPG illusion",
+      "icon": "alert",
+      "tone": "amber",
+      "text": "Going from 12 to 14 MPG saves about 119 gallons per 10,000 miles. Going from 28 to 40 MPG saves about 107. Larrick and Soll, Science, 2008."
+    }
+  ],
+  "sources": [
+    "NIST SP 811 Appendix B.8; NIST Handbook 44 Appendix C (2026)",
+    "Larrick & Soll, The MPG Illusion, Science 320 (2008)",
+    "UK VCA: VCA062 Environmental Labels 2026",
+    "Conversions: Get Eco Driver arithmetic"
+  ]
+}

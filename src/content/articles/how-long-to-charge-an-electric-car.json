@@ -1,0 +1,188 @@
+{
+  "slug": "how-long-to-charge-an-electric-car",
+  "title": "How Long to Charge an Electric Car? Charging Time Calculator",
+  "categorySlug": "ev-charging-and-range",
+  "categoryName": "EV Charging & Range",
+  "type": "info",
+  "calculator": "ev-charging-time",
+  "calculatorOptions": {
+    "title": "EV charging time calculator"
+  },
+  "description": "A 75 kWh EV takes about 6.5 hours from 20% to 80% on a 7.7 kW Level 2 charger and 29 minutes at 150 kW. Our calculator shows what limits your speed.",
+  "datePublished": "2026-12-10T15:35:00+00:00",
+  "dateModified": "2026-12-10T15:35:00+00:00",
+  "readTime": "13 min read",
+  "products": [
+    {
+      "key": "chargepoint-home-flex",
+      "score": 9.5,
+      "bestFor": "Matching charger amps to your car and circuit"
+    },
+    {
+      "key": "emporia-vue-3-energy-monitor",
+      "score": 9.3,
+      "bestFor": "Checking the real kWh your car draws"
+    },
+    {
+      "key": "tesla-gen-3-mobile-connector",
+      "score": 9.2
+    },
+    {
+      "key": "grizzl-e-classic-40a",
+      "score": 9.0
+    },
+    {
+      "key": "lectron-portable-level-2-charger",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>This calculator estimates how long your electric car takes to charge, how many kWh it adds and draws from the grid, and how many miles of range you gain per hour. Unlike a simple battery-divided-by-kW calculator, it applies the limits that really set the speed: your charger, your car's onboard AC charger, its peak DC rate and the slowdown as the battery fills.</p><p>Charging time runs from under 20 minutes at a DC fast charger to 20 hours or more on a 120-volt outlet, according to the Department of Energy's Alternative Fuels Data Center (AFDC). For most homes the practical middle is a {{link:chargepoint-home-flex|Level 2 charger set to match your car and circuit}}.</p>",
+  "directAnswer": "Charging an electric car takes from under 20 minutes at a DC fast charger to 20 hours or more on a 120-volt outlet, the AFDC says. A 75 kWh battery charged from 20% to 80% takes about 6.5 hours on a 7.7 kW Level 2 charger, 4.4 hours at 11.5 kW, 29 minutes at 150 kW and 37 hours on Level 1 (our estimate). The slower of the charger and the car sets the speed.",
+  "keyTakeaways": [
+    "<b>Formula:</b> hours = kWh added / (charging kW x efficiency), where kWh added = battery kWh x (target % - start %) / 100.",
+    "<b>Home Level 2:</b> a 75 kWh battery from 20% to 80% takes about 6.5 hours at 7.7 kW and 4.4 hours at 11.5 kW (our estimate).",
+    "<b>Car limit:</b> Tesla caps the Model Y RWD and AWD at 32 A (7.7 kW), so a 48 A Wall Connector still adds about 30 miles per hour.",
+    "<b>Fast charging:</b> the last 20% is slow. A Mustang Mach-E took 47 minutes to reach 80% and 102 more minutes to reach 100% (InsideEVs).",
+    "<b>Safety:</b> EV charging is a continuous load, so a 40 A charger needs a 50 A breaker (125%) and a licensed electrician."
+  ],
+  "sections": [
+    {
+      "heading": "How long does it take to charge an electric car?",
+      "content": "<p>Charging an electric car takes from under 20 minutes to 20 hours or more, depending on the charger and the car, the AFDC says. Our estimate for a 75 kWh battery from 20% to 80% is about 37 hours on Level 1, 6.5 hours at 7.7 kW and 29 minutes at 150 kW.</p><div class=\"scroll\"><table><thead><tr><th>Charger level</th><th>Power</th><th>Range added (AFDC)</th><th>75 kWh, 20% to 80% (our estimate)</th></tr></thead><tbody><tr><td>Level 1, 120 V outlet</td><td>About 1.9 kW in the AFDC example; 1.44 kW at 12 A</td><td>About 5 miles per hour</td><td>37 h 17 min at 1.44 kW</td></tr><tr><td>Level 2, 240 V</td><td>2.9 to 19.2 kW; most home units up to 7.2 kW</td><td>About 25 miles per hour</td><td>6 h 33 min at 7.7 kW; 4 h 23 min at 11.5 kW</td></tr><tr><td>DC fast charging</td><td>Up to 500 kW from the station</td><td>About 100 to 200+ miles per 30 minutes</td><td>1 h at 50 kW; 29 min at 150 kW</td></tr></tbody></table></div><p>The AFDC range figures assume 1.9 kW for Level 1. Our times use the assumptions listed under the next table. Level 1 means a standard 120-volt household outlet, often called 110 volts. The AFDC says 8 hours on 120 volts replenishes about 40 miles of range for a mid-size EV.</p><p>Three numbers decide your own time. The first is how much energy the battery needs. The second is the power the car actually accepts. The third is how much of that power is lost as heat on the way in. The calculator above uses all three.</p>"
+    },
+    {
+      "heading": "How long does each charger take for 60, 75 and 100 kWh batteries?",
+      "content": "<p>A Level 2 charger refills a 60 to 100 kWh battery from 20% to 80% in about 3.5 to 9 hours, and a 150 kW fast charger does it in about 23 to 39 minutes (our estimate). A full charge takes far longer at a fast charger, because power tapers near full.</p><figure class=\"diagram\"><img src=\"/assets/images/how-long-to-charge-an-electric-car-time-by-charger.webp\" alt=\"Diagram: estimated time to charge a 75 kWh battery from 20% to 80%. Level 1 at 120 V and 12 A: 37 h 17 min. Level 2 at 240 V: 13 h 6 min at 16 A, 6 h 33 min at 32 A and 4 h 23 min at 48 A. DC fast charging: 1 h at 50 kW, 29 min at 150 kW, and still 29 min at 350 kW for a car that takes 150 kW at most.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Estimated hours to charge a 75 kWh battery from 20% to 80%, by charger (our arithmetic; assumptions below).</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>Battery</th><th>Charge</th><th>Level 1 (1.44 kW)</th><th>Level 2 (7.7 kW)</th><th>Level 2 (11.5 kW)</th><th>DC fast (150 kW)</th></tr></thead><tbody><tr><td>60 kWh</td><td>20% to 80%</td><td>29 h 50 min</td><td>5 h 15 min</td><td>3 h 30 min</td><td>23 min</td></tr><tr><td>60 kWh</td><td>10% to 100%</td><td>44 h 45 min</td><td>7 h 52 min</td><td>5 h 15 min</td><td>1 h 17 min</td></tr><tr><td>75 kWh</td><td>20% to 80%</td><td>37 h 17 min</td><td>6 h 33 min</td><td>4 h 23 min</td><td>29 min</td></tr><tr><td>75 kWh</td><td>10% to 100%</td><td>55 h 56 min</td><td>9 h 50 min</td><td>6 h 34 min</td><td>1 h 36 min</td></tr><tr><td>100 kWh</td><td>20% to 80%</td><td>49 h 43 min</td><td>8 h 44 min</td><td>5 h 50 min</td><td>39 min</td></tr><tr><td>100 kWh</td><td>10% to 100%</td><td>74 h 35 min</td><td>13 h 6 min</td><td>8 h 45 min</td><td>2 h 8 min</td></tr></tbody></table></div><p>Assumptions (our arithmetic): Level 1 is 120 V at 12 A (1.44 kW), and Level 2 is 240 V at 32 A (7.7 kW) or 48 A (11.5 kW). The car accepts 11.5 kW on AC and 150 kW on DC, and the battery is warm. Wall-to-battery efficiency is 83.8% on Level 1 and 89.4% on Level 2, from a Vermont field study by Sears, Roberts and Glitman (2014). DC efficiency is 90%, the middle of the 5% to 15% losses ADAC measured. DC times use our simplified taper curve, explained below, and AC charging is treated as steady to the target.</p><p>Two patterns stand out. On AC, 10% to 100% takes 1.5 times as long as 20% to 80%, because it adds 1.5 times the energy. On DC, 10% to 100% takes about 3.3 times as long, because the last 20% crawls.</p><p>Maker figures land close to the Level 2 column. Hyundai quotes about 7 hours 20 minutes from 10% to 100% on a 240-volt home charger for the 2027 Ioniq 5. Our formula gives 7 hours 21 minutes for an 84 kWh battery, the 2025 Ioniq 5 Long Range size, at 11.5 kW (our arithmetic).</p>"
+    },
+    {
+      "heading": "What limits how fast an electric car charges?",
+      "content": "<p>Four things limit charging speed: the charger, the car's onboard AC charger, the car's peak DC rate, and the battery's charge level and temperature. The slowest of them sets the pace at each moment.</p><ol><li><b>The charger.</b> Level 1 and Level 2 power is volts times amps. ChargePoint lists its Home Flex at 7.7 kW on the 32 A setting, 9.6 kW at 40 A and 11.5 kW at 48 A.</li><li><b>The car's onboard charger.</b> On Level 1 and Level 2, the car turns AC into DC with its own onboard charger. Ford's charger table says the vehicle onboard charger may limit the rate of charging. Tesla says the Model 3 Rear-Wheel Drive, Model Y Rear-Wheel Drive and Model Y All-Wheel Drive charge at 32 A (7.7 kW) at most. On a 48 A Wall Connector they still add about 30 miles of range per hour, not the 44 Tesla lists for that setting. fueleconomy.gov even lists the 2025 Chevrolet Equinox EV AWD in two versions, with an 11 kW or a 19 kW charger.</li><li><b>The car's peak DC rate.</b> On DC, the station converts the power itself; ADAC measured about 3% conversion loss inside the station. The car's DC limit then applies. The AFDC says many EVs on the road today cannot charge faster than 200 kW. Ford lists the 2025 Mustang Mach-E at up to 150 kW, so a 350 kW station charges it no faster than a 150 kW one.</li><li><b>Charge level and temperature.</b> The AFDC says DC charging power varies by vehicle and by the battery's state of charge. Idaho National Laboratory found DC fast charging roughly three times slower in the coldest conditions than in warm weather.</li></ol><p>The calculator names the limit for your inputs, and its table shows the average power in each 10% band. For the battery chemistry behind the slowdown near full, see <a href=\"/why-does-ev-charging-slow-down-after-80-percent/\">why EV charging slows down after 80%</a>. Cold also cuts driving range, as covered in <a href=\"/how-much-does-cold-weather-reduce-ev-range/\">how much cold weather reduces EV range</a>.</p>"
+    },
+    {
+      "heading": "How do you calculate EV charging time?",
+      "content": "<p>Charging time equals the energy the battery needs divided by the power that reaches it. The energy is battery capacity times the share of charge you add. The power is the lower of the charger and the car's limit, times charging efficiency.</p><ul><li><b>kWh added</b> = usable battery kWh x (target % - start %) / 100</li><li><b>Power to the battery</b> (kW) = the lower of charger kW and car limit kW, x efficiency</li><li><b>Hours</b> = kWh added / power to the battery</li><li><b>kWh from the grid</b> = kWh added / efficiency</li><li><b>Miles added</b> = kWh added / (kWh per 100 mi / 100)</li></ul><p><b>Worked example (our arithmetic):</b> a 75 kWh battery from 20% to 80% on a 32 A Level 2 charger. The car has an 11.5 kW onboard charger and uses 30 kWh per 100 miles.</p><ol><li>kWh added: 75 x (80 - 20) / 100 = 45 kWh.</li><li>Charger power: 240 V x 32 A = 7.68 kW. That is below the car's 11.5 kW, so the charger sets the speed.</li><li>Power to the battery: 7.68 x 0.894 = 6.87 kW.</li><li>Time: 45 / 6.87 = 6.55 hours, or about 6 hours 33 minutes.</li><li>Energy from the grid: 45 / 0.894 = 50.3 kWh.</li><li>Range: 45 / 0.30 = 150 miles, or about 23 miles per hour of charging.</li></ol><p>Efficiency matters most on Level 1. The same 45 kWh draws 53.7 kWh from a 120-volt outlet at 83.8% efficiency, versus 50.3 kWh on Level 2 (our arithmetic). The reasons are in <a href=\"/level-1-vs-level-2-charger-energy-efficiency-comparison/\">Level 1 vs Level 2 charging efficiency</a>. Multiply the grid kWh by your electricity rate for the price of the session, as shown in <a href=\"/how-much-does-it-cost-to-charge-an-electric-car/\">how much it costs to charge an electric car</a>.</p><p>The presets use Ford's usable capacities for the 2025 Mustang Mach-E (73, 88 and 91 kWh) and Hyundai's 63 and 84 kWh figures for the 2025 Ioniq 5. Hyundai does not say whether its figures are usable or total. Energy use comes from fueleconomy.gov: 31 kWh per 100 miles for both Mach-E RWD versions, 37 for the Mach-E GT, 29 for the Ioniq 5 Standard Range and 30 for the Ioniq 5 RWD.</p><p>The EPA says its MPGe values include charging losses and assume Level 2 charging. The calculator applies your energy use to the kWh that reach the battery, so with an EPA rating the miles shown run about 10% low. That keeps the range estimate on the cautious side.</p><p>To check the estimate against your own car, measure the charger circuit. A panel energy monitor shows the real kWh drawn from the grid for each session.</p>{{product:emporia-vue-3-energy-monitor}}"
+    },
+    {
+      "heading": "How long does it take to charge a Tesla?",
+      "content": "<p>A Tesla Model Y adds about 5 miles of range per hour on a 120-volt outlet and 27 on a 240-volt NEMA 14-50 outlet, according to Tesla's Mobile Connector table. On a Wall Connector, the Model Y RWD and AWD top out at 32 A (7.7 kW), or about 30 miles per hour.</p><div class=\"scroll\"><table><thead><tr><th>Tesla charger and outlet</th><th>Circuit and maximum output</th><th>Model 3 (mi per hour)</th><th>Model Y (mi per hour)</th></tr></thead><tbody><tr><td>Mobile Connector, NEMA 5-15 (120 V)</td><td>15 A breaker</td><td>6</td><td>5</td></tr><tr><td>Mobile Connector, NEMA 5-20 (120 V)</td><td>20 A breaker, 16 A output</td><td>7</td><td>7</td></tr><tr><td>Mobile Connector, NEMA 14-30 (240 V)</td><td>30 A breaker, 24 A output</td><td>22</td><td>21</td></tr><tr><td>Mobile Connector, NEMA 14-50 (240 V)</td><td>50 A breaker, 32 A output</td><td>30</td><td>27</td></tr><tr><td>Wall Connector</td><td>40 A breaker, 32 A output (7.7 kW)</td><td>30</td><td>30</td></tr><tr><td>Wall Connector</td><td>60 A breaker, 48 A output (11.5 kW)</td><td>44 (30 for Model 3 RWD)</td><td>44 (30 for Model Y RWD and AWD)</td></tr></tbody></table></div><p>Tesla calls these speeds approximate, and its Mobile Connector page also says a household outlet gives up to 3 miles of range per hour. \"220 volts\" in US searches means the 240-volt circuits in the table. At 30 miles per hour, adding 300 miles takes 10 hours, and at 5 miles per hour it takes 60 hours (our arithmetic).</p><p>At a Supercharger, Tesla lists the Model Y Rear-Wheel Drive at 225 kW maximum and up to 166 miles added in 15 minutes, based on constant-speed data. Like any fast charge, the miles added per minute fall as the battery fills.</p><p>Tesla advises installing the Wall Connector with a circuit breaker that matches the car's onboard charger. A Model Y RWD or AWD gets no extra speed from a 60 A circuit over a 40 A one. For travel, the Mobile Connector takes snap-in adapters for the outlets above and sets its current from the adapter.</p>{{product:tesla-gen-3-mobile-connector}}"
+    },
+    {
+      "heading": "How long does it take to charge at a public charging station?",
+      "content": "<p>At a 150 kW fast charging station, our estimate for 20% to 80% is 23 to 39 minutes for a 60 to 100 kWh battery. Going on to 100% can take as long again or longer. Public Level 2 stations take hours, like home Level 2.</p><div class=\"scroll\"><table><thead><tr><th>Car and source</th><th>Charger</th><th>Published time</th></tr></thead><tbody><tr><td>Ford Mustang Mach-E, extended range, 88 kWh usable (InsideEVs test, 2021)</td><td>Electrify America DC fast charger</td><td>47 min from 0% to 80%; 102 min more to 100%</td></tr><tr><td>2027 Hyundai Ioniq 5 (Hyundai)</td><td>350 kW DC fast charger</td><td>10% to 80% in as little as 20 min</td></tr><tr><td>Tesla Model Y Rear-Wheel Drive (Tesla)</td><td>Supercharger, 225 kW maximum</td><td>Up to 166 miles added in 15 min</td></tr></tbody></table></div><p><b>How the calculator models the taper (an estimate):</b> the car takes its full peak rate up to 10% charge. Its power then eases in straight lines to 50% of peak at 80%, 12% at 90% and 3% at 100%. The station's power caps the curve. We shaped this curve on published sessions. In the InsideEVs Mach-E test, the car drew 145 kW at its peak, 74 kW at 80% (51% of peak), 12 kW at 90% (8%) and 2 kW at 100%.</p><p>Checked against that test, the model gives 43 minutes from 0% to 80% and 78 minutes from 80% to 100% for an 88 kWh car with a 145 kW peak. The test measured 47 and 102 minutes (our arithmetic). Real curves vary by car, charger and battery temperature, so treat DC results as estimates, not measurements.</p><p>The shape explains road-trip advice: unplug near 80% when the next charger is comfortably in range. Charging past 80% is worth it when the gap to the next charger needs the range. For how daily charge limits affect battery wear, see <a href=\"/charging-ev-to-80-vs-100-daily-degradation-difference/\">charging to 80% vs 100% every day</a>.</p>"
+    },
+    {
+      "heading": "How can you charge faster at home safely?",
+      "content": "<p>To charge faster at home, move from a 120-volt outlet to a 240-volt Level 2 charger sized to your car's onboard charger. Have a licensed electrician install it on its own circuit. More amps help only up to the car's onboard limit.</p><ul><li><b>Continuous load.</b> The AFDC says the National Electrical Code (NEC) treats EV charging as a continuous load, and NEC Article 625 covers most charging equipment.</li><li><b>Breaker at 125%.</b> ChargePoint says its Home Flex is a continuous load device, so the circuit must be rated for 125% of the maximum load. A 40 A charger goes on a 50 A breaker, 32 A on 40 A and 48 A on 60 A.</li><li><b>Permit.</b> The AFDC says permits may be required, and many areas need a site installation plan approved before work starts.</li><li><b>Licensed electrician.</b> ChargePoint says to use a licensed electrician for its hardwired charger. The AFDC says an electrician can tell whether your home has enough electrical capacity.</li><li><b>Plug-in limits.</b> ChargePoint allows its plug-in NEMA 14-50 or 6-50 version only at 32 A or 40 A. Its 48 A setting needs a hardwired install.</li></ul><div class=\"scroll\"><table><thead><tr><th>Charger setting</th><th>Power at 240 V</th><th>Breaker (125%)</th><th>75 kWh, 20% to 80% (our estimate)</th></tr></thead><tbody><tr><td>16 A</td><td>3.8 kW</td><td>20 A</td><td>13 h 6 min</td></tr><tr><td>32 A</td><td>7.7 kW</td><td>40 A</td><td>6 h 33 min</td></tr><tr><td>40 A</td><td>9.6 kW</td><td>50 A</td><td>5 h 15 min</td></tr><tr><td>48 A</td><td>11.5 kW</td><td>60 A</td><td>4 h 23 min</td></tr></tbody></table></div><p>Power and breaker sizes come from ChargePoint's Home Flex table, and Tesla's Wall Connector table uses the same pairs. The times assume the car accepts 11.5 kW. A charger with adjustable amps lets the electrician match it to the circuit and the car.</p>{{product:chargepoint-home-flex}}<p>If you are still deciding whether you need 240 volts at all, compare the two in <a href=\"/level-1-vs-level-2-charger/\">Level 1 vs Level 2 chargers</a>.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/how-long-to-charge-an-electric-car-infographic.webp",
+    "width": 1200,
+    "height": 3674,
+    "alt": "Infographic: how long it takes to charge an electric car. A 75 kWh battery from 20% to 80% takes 6 h 33 min on a 32 A Level 2 charger (7.7 kW). From 20% to 80%, 60 to 100 kWh batteries take 29 h 50 min to 49 h 43 min on Level 1, 5 h 15 min to 8 h 44 min at 7.7 kW, 3 h 30 min to 5 h 50 min at 11.5 kW and 23 to 39 min at 150 kW DC. A Tesla Model Y adds 5 to 30 miles per hour at home. Safe wiring: a 40 A charger on a 50 A breaker.",
+    "caption": "EV charging time by charger, the four limits on speed, Tesla figures and safe home wiring, in one image."
+  },
+  "faqs": [
+    {
+      "question": "How long does it take to charge an electric car on a 110-volt outlet?",
+      "answer": "Expect about 4 to 5 miles of range per hour. The AFDC says about 5, and our 12-amp estimate gives about 4 for a car using 30 kWh per 100 miles. Charging a 75 kWh battery from 20% to 80% at 12 amps takes about 37 hours (our estimate)."
+    },
+    {
+      "question": "How long does a Tesla take to charge on 220 volts?",
+      "answer": "On a 240-volt NEMA 14-50 outlet at 32 amps, Tesla lists about 30 miles of range per hour for a Model 3 and 27 for a Model Y. At 30 miles per hour, adding 300 miles takes about 10 hours (our arithmetic)."
+    },
+    {
+      "question": "Will a bigger home charger charge my EV faster?",
+      "answer": "Only up to your car's onboard charger limit. Tesla caps the Model Y RWD and AWD at 32 A (7.7 kW), so a 48 A Wall Connector adds no speed for them. Check your car's maximum AC rate before paying for more amps."
+    },
+    {
+      "question": "How long does it take to charge an EV from 20% to 80%?",
+      "answer": "For a 75 kWh battery, about 6.5 hours on a 7.7 kW Level 2 charger, 4.4 hours at 11.5 kW and 29 minutes on a 150 kW fast charger, by our estimate. Level 1 takes about 37 hours for the same charge."
+    },
+    {
+      "question": "Why does my EV charge slower than the estimate?",
+      "answer": "A cold battery and a high state of charge are the usual reasons. Idaho National Laboratory found DC fast charging roughly three times slower in the coldest conditions, and the AFDC says DC power varies with the battery's state of charge."
+    }
+  ],
+  "sources": [
+    {
+      "name": "AFDC (DOE): Electric vehicle charging stations (Level 1, Level 2 and DC power, range per hour, 200 kW note)",
+      "url": "https://afdc.energy.gov/fuels/electricity-stations"
+    },
+    {
+      "name": "AFDC (DOE): Charging electric vehicles at home (NEC continuous load, Article 625, permits, electricians)",
+      "url": "https://afdc.energy.gov/fuels/electricity-charging-home"
+    },
+    {
+      "name": "Tesla: Wall Connector charging speeds by circuit breaker and model",
+      "url": "https://www.tesla.com/support/charging/wall-connector"
+    },
+    {
+      "name": "Tesla: Mobile Connector adapters and charging speeds",
+      "url": "https://www.tesla.com/support/charging/mobile-connector"
+    },
+    {
+      "name": "Tesla: Model Y specs (Supercharging maximum and miles added in 15 minutes)",
+      "url": "https://www.tesla.com/modely"
+    },
+    {
+      "name": "ChargePoint: Home Flex installation FAQ (amp settings, kW, breaker ratings, plug-in limits)",
+      "url": "https://www.chargepoint.com/drivers/home/installation/flex"
+    },
+    {
+      "name": "ChargePoint: Pre-installation guidelines for electricians (continuous load, 125% rule, permits)",
+      "url": "https://docs.chargepoint.com/cpdocs-sec/content/1-home/cph50/pre-ig/elctrcn-instlltn-tps.htm"
+    },
+    {
+      "name": "Sears, Roberts and Glitman (2014): A comparison of electric vehicle Level 1 and Level 2 charging efficiency, IEEE SusTech",
+      "url": "https://ieeexplore.ieee.org/document/7046253"
+    },
+    {
+      "name": "ADAC (2026): Ladeverluste beim Elektroauto (DC losses 5% to 15%, station conversion about 3%)",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/ladeverluste-elektroauto-studie/"
+    },
+    {
+      "name": "InsideEVs: Mustang Mach-E DC fast charge test from 0% to 100% (2021)",
+      "url": "https://insideevs.com/news/503880/mustang-mach-e-dc-fast-charge-test/"
+    },
+    {
+      "name": "Ford: 2025 Mustang Mach-E technical specifications (usable capacity, up to 150 kW DC)",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025%20Ford-Mustang-Mach-E-Technical-Specifications.pdf"
+    },
+    {
+      "name": "Ford: Chargers comparison table (onboard charger may limit the rate)",
+      "url": "https://www.ford.com/content/dam/brand_ford/en_us/brand/navigation/ev-chargers/ChargerComparisonTable.pdf"
+    },
+    {
+      "name": "Hyundai: 2025 IONIQ 5 release (battery capacities)",
+      "url": "https://www.hyundainews.com/releases/4231"
+    },
+    {
+      "name": "Hyundai: IONIQ 5 charging times (10% to 80% and 10% to 100%)",
+      "url": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5"
+    },
+    {
+      "name": "fueleconomy.gov: 2025 Ford Mustang Mach-E ratings (kWh/100 mi)",
+      "url": "https://www.fueleconomy.gov/feg/bymodel/2025_Ford_Mustang_Mach-E.shtml"
+    },
+    {
+      "name": "fueleconomy.gov: 2025 Hyundai Ioniq 5 ratings (kWh/100 mi)",
+      "url": "https://www.fueleconomy.gov/feg/bymodel/2025_Hyundai_Ioniq_5.shtml"
+    },
+    {
+      "name": "fueleconomy.gov: 2025 Chevrolet Equinox EV versions with 11 kW and 19 kW chargers",
+      "url": "https://www.fueleconomy.gov/feg/bymodel/2025_Chevrolet_Equinox.shtml"
+    },
+    {
+      "name": "EPA: Fuel economy and EV range testing (MPGe includes charging losses, assumes Level 2)",
+      "url": "https://www.epa.gov/greenvehicles/fuel-economy-and-ev-range-testing"
+    },
+    {
+      "name": "Idaho National Laboratory (via EurekAlert): EV charging in cold temperatures (2018)",
+      "url": "https://www.eurekalert.org/news-releases/854713"
+    },
+    {
+      "name": "Charging times, the taper model and the tables: Get Eco Driver arithmetic"
+    }
+  ]
+}

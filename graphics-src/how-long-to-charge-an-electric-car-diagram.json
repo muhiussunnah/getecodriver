@@ -1,0 +1,80 @@
+{
+  "file": "../assets/images/how-long-to-charge-an-electric-car-time-by-charger.webp",
+  "slug": "how-long-to-charge-an-electric-car",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "EV charging time",
+  "title": "75 kWh from 20% to 80%: 37 hours or 29 minutes",
+  "subtitle": "Estimated time to add 45 kWh to the battery, by charger, for a car that accepts 11.5 kW AC and 150 kW DC.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Home charging (hours)",
+          "type": "bars",
+          "unit": " h",
+          "max": 40,
+          "items": [
+            {
+              "label": "Level 1: 120 V, 12 A",
+              "value": 37.3,
+              "text": "37 h 17 min",
+              "tone": "bad"
+            },
+            {
+              "label": "Level 2: 240 V, 16 A",
+              "value": 13.1,
+              "text": "13 h 6 min",
+              "tone": "warn"
+            },
+            {
+              "label": "Level 2: 240 V, 32 A",
+              "value": 6.55,
+              "text": "6 h 33 min",
+              "tone": "teal"
+            },
+            {
+              "label": "Level 2: 240 V, 48 A",
+              "value": 4.38,
+              "text": "4 h 23 min",
+              "tone": "ok"
+            }
+          ]
+        },
+        {
+          "title": "Fast charging",
+          "type": "stats",
+          "items": [
+            {
+              "value": "1 h",
+              "label": "at 50 kW",
+              "tone": "warn"
+            },
+            {
+              "value": "29 min",
+              "label": "at 150 kW",
+              "tone": "ok"
+            },
+            {
+              "value": "29 min",
+              "label": "at 350 kW, if the car takes 150 kW max",
+              "tone": "gray"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Rule:",
+      "tone": "teal",
+      "text": "The slower of the charger and the car sets the speed, and fast charging tapers as the battery fills."
+    }
+  ],
+  "source": "Our estimate: volts x amps; 83.8% (Level 1) and 89.4% (Level 2) efficiency from Sears et al. 2014; 90% DC (ADAC 5-15% losses); simplified DC taper"
+}

@@ -1,0 +1,72 @@
+{
+  "file": "../assets/images/mpg-to-l-100km-mpg-illusion.webp",
+  "slug": "mpg-to-l-100km",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "The MPG illusion",
+  "title": "A 4 MPG gain can save more gas than a 16 MPG gain",
+  "subtitle": "Gallons saved over 10,000 miles by five car swaps, listed from the biggest MPG gain to the smallest.",
+  "blocks": [
+    {
+      "title": "Gallons saved per 10,000 miles",
+      "type": "bars",
+      "unit": "",
+      "max": 220,
+      "items": [
+        {
+          "label": "34 to 50 MPG (+16)",
+          "value": 94.1,
+          "text": "94.1 gal",
+          "tone": "warn"
+        },
+        {
+          "label": "18 to 28 MPG (+10)",
+          "value": 198.4,
+          "text": "198.4 gal",
+          "tone": "ok"
+        },
+        {
+          "label": "42 to 48 MPG (+6)",
+          "value": 29.8,
+          "text": "29.8 gal",
+          "tone": "bad"
+        },
+        {
+          "label": "16 to 20 MPG (+4)",
+          "value": 125.0,
+          "text": "125.0 gal",
+          "tone": "ok"
+        },
+        {
+          "label": "22 to 24 MPG (+2)",
+          "value": 37.9,
+          "text": "37.9 gal",
+          "tone": "teal"
+        }
+      ]
+    },
+    {
+      "title": "How 77 students ranked these swaps",
+      "type": "stats",
+      "items": [
+        {
+          "value": "60%",
+          "label": "ranked them by the MPG gain",
+          "tone": "bad"
+        },
+        {
+          "value": "1%",
+          "label": "ranked them by the gas really saved",
+          "tone": "warn"
+        },
+        {
+          "value": "198.4 gal",
+          "label": "the real top saver: 18 to 28 MPG",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "Larrick & Soll, \"The MPG Illusion\", Science 320:1593 (2008), study 1 table. Gallons saved = 10,000/old MPG - 10,000/new MPG"
+}

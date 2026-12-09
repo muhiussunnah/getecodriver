@@ -1,0 +1,152 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-long-to-charge-an-electric-car-infographic.webp",
+  "slug": "how-long-to-charge-an-electric-car",
+  "kicker": "EV charging time",
+  "title": "How long does it take to charge an electric car?",
+  "subtitle": "Time by charger, what limits the speed, Tesla data and safe wiring.",
+  "hero": {
+    "value": "6 h 33 min",
+    "label": "to charge a 75 kWh battery from 20% to 80% on a 32 A Level 2 charger (7.7 kW)",
+    "note": "Our estimate at 89.4% charging efficiency (Sears et al. 2014)"
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Four things set your charging speed",
+      "icon": "layers",
+      "items": [
+        {
+          "title": "The charger",
+          "text": "Power is volts x amps: 240 V x 32 A = 7.7 kW.",
+          "icon": "spark"
+        },
+        {
+          "title": "Onboard charger",
+          "text": "On AC the car takes only up to its own limit.",
+          "icon": "tool"
+        },
+        {
+          "title": "Peak DC rate",
+          "text": "Many EVs cannot take more than 200 kW (AFDC).",
+          "icon": "clock"
+        },
+        {
+          "title": "Taper and cold",
+          "text": "Power falls as the battery fills and when it is cold.",
+          "icon": "thermo"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Hours from 20% to 80%, by battery size",
+      "icon": "clock",
+      "columns": [
+        "Battery",
+        "Level 1",
+        "Level 2, 7.7 kW",
+        "Level 2, 11.5 kW",
+        "DC, 150 kW"
+      ],
+      "rows": [
+        [
+          "60 kWh",
+          "29 h 50 min",
+          "5 h 15 min",
+          "3 h 30 min",
+          "23 min"
+        ],
+        [
+          "75 kWh",
+          "37 h 17 min",
+          "6 h 33 min",
+          "4 h 23 min",
+          "29 min"
+        ],
+        [
+          "100 kWh",
+          "49 h 43 min",
+          "8 h 44 min",
+          "5 h 50 min",
+          "39 min"
+        ]
+      ],
+      "note": "Our estimate. Level 1 is 120 V at 12 A (1.44 kW). The car accepts 11.5 kW AC and 150 kW DC."
+    },
+    {
+      "type": "bars",
+      "title": "Tesla Model Y: miles of range per hour",
+      "icon": "spark",
+      "unit": " mi",
+      "max": 35,
+      "items": [
+        {
+          "label": "120 V outlet (NEMA 5-15)",
+          "value": 5,
+          "text": "5 mi",
+          "tone": "red"
+        },
+        {
+          "label": "240 V, 24 A (NEMA 14-30)",
+          "value": 21,
+          "text": "21 mi",
+          "tone": "orange"
+        },
+        {
+          "label": "240 V, 32 A (NEMA 14-50)",
+          "value": 27,
+          "text": "27 mi",
+          "tone": "blue"
+        },
+        {
+          "label": "Wall Connector, 32 A max",
+          "value": 30,
+          "text": "30 mi",
+          "tone": "green"
+        }
+      ],
+      "note": "Tesla support pages. Model Y RWD and AWD charge at up to 32 A (7.7 kW) even on a 48 A Wall Connector."
+    },
+    {
+      "type": "fact",
+      "title": "Fast charging slows near full",
+      "icon": "percent",
+      "tone": "blue",
+      "text": "In an InsideEVs test, a Ford Mustang Mach-E took 47 minutes to reach 80% on a DC fast charger and 102 more minutes to reach 100%."
+    },
+    {
+      "type": "steps",
+      "title": "Safe faster charging at home",
+      "icon": "shield",
+      "items": [
+        {
+          "title": "Licensed electrician",
+          "text": "A 240 V circuit is not a DIY job.",
+          "icon": "tool"
+        },
+        {
+          "title": "Breaker at 125%",
+          "text": "40 A charger on a 50 A breaker; 48 A on 60 A.",
+          "icon": "law"
+        },
+        {
+          "title": "Permit",
+          "text": "Many areas need one before work starts (AFDC).",
+          "icon": "check"
+        },
+        {
+          "title": "Match the car",
+          "text": "Set the charger to the circuit and the car.",
+          "icon": "spark"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "AFDC (DOE): Electric vehicle charging stations; Charging at home",
+    "Tesla support: Wall Connector and Mobile Connector charging speeds",
+    "Sears, Roberts and Glitman (2014): Level 1 vs Level 2 charging efficiency; ADAC DC losses",
+    "InsideEVs Mustang Mach-E DC fast-charging test (2021); ChargePoint Home Flex installation table"
+  ]
+}

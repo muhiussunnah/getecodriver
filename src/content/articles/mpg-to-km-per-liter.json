@@ -1,0 +1,142 @@
+{
+  "slug": "mpg-to-km-per-liter",
+  "title": "MPG to km/L Converter: Multiply by 0.425 (and km/L to MPG)",
+  "categorySlug": "fuel-economy-and-hypermiling",
+  "categoryName": "Fuel Economy & Hypermiling",
+  "type": "info",
+  "calculator": "fuel-economy-converter",
+  "calculatorOptions": {
+    "from": "mpg-us",
+    "to": "kml",
+    "title": "MPG to km/L converter"
+  },
+  "description": "Convert MPG to km/L by multiplying US MPG by 0.425144: 30 MPG is 12.75 km/L. Reverse it with km/L × 2.352. Charts for 10-60 MPG and 5-30 km/L.",
+  "datePublished": "2026-12-11T23:30:00+00:00",
+  "dateModified": "2026-12-11T23:30:00+00:00",
+  "readTime": "7 min read",
+  "products": [
+    {
+      "key": "scangauge-3",
+      "score": 9.6,
+      "bestFor": "Live MPG on a touch screen, no phone"
+    },
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 9.5,
+      "bestFor": "Logging real MPG to a phone app"
+    },
+    {
+      "key": "obdlink-cx",
+      "score": 9.3
+    }
+  ],
+  "intro": "<p>This converter turns US MPG into kilometers per liter, and km/L back into US or UK MPG, with L/100 km shown alongside. It also shows the fuel each rating burns per 1,000 miles and how much a second car saves over 10,000 miles, which km/L and MPG both hide.</p><p>Multiply MPG by 0.425144 to get km/L, or multiply km/L by 2.352 to get MPG. It helps when you read a spec from Japan, India, Mexico, Brazil or the Philippines, where labels use km/L. To convert your own car, start from a measured number; a {{link:scangauge-3|touch-screen OBD2 gauge}} shows it live.</p>",
+  "directAnswer": "To convert MPG to km/L, multiply US MPG by 0.425144. To convert km/L to MPG, multiply by 2.352, which is the same as dividing by 0.425144. So 30 MPG is 12.75 km/L, and 15 km/L is 35.3 MPG. For UK (imperial) MPG, multiply by 0.354 instead. NIST lists the 0.4251437 factor in its unit conversion guide.",
+  "keyTakeaways": [
+    "<b>Formula:</b> km/L = US MPG × 0.425144, and US MPG = km/L × 2.352 (NIST factor).",
+    "<b>Example:</b> 30 MPG is 12.75 km/L; the EPA's 2024 real-world average of 25.5 MPG without plug-ins is 10.84 km/L (our arithmetic).",
+    "<b>Where km/L is used:</b> Japan, India, Mexico, Brazil and the Philippines rate cars in km/L; the US uses MPG.",
+    "<b>On paper only:</b> Japan's 2030 fleet target of 25.4 km/L equals 59.7 US MPG, but it is measured on a WLTP-based cycle, not the EPA test.",
+    "<b>Hidden savings:</b> 5 to 6 km/L saves 333 liters per 10,000 km; 20 to 25 km/L saves only 100 liters (our arithmetic)."
+  ],
+  "sections": [
+    {
+      "heading": "How do you convert MPG to km/L?",
+      "content": "<p>Multiply the US MPG figure by 0.425144 to get kilometers per liter. NIST lists this factor as 0.4251437 km/L per mile per US gallon in its unit conversion guide, Special Publication 811.</p><p>The factor is 1.609344 km per mile divided by 3.785411784 liters per US gallon, both exact definitions in NIST Handbook 44 (our arithmetic). For UK (imperial) MPG, multiply by 0.354006 instead, because an imperial gallon holds 4.54609 liters.</p><ol><li>Take the US MPG figure, for example 35 MPG.</li><li>Multiply it by 0.425144: 35 &times; 0.425144 = 14.88.</li><li>Read the result as kilometers per liter: 14.88 km/L.</li></ol><p>Worked example (our arithmetic): the EPA's 2025 Automotive Trends Report puts the average model year 2024 new vehicle at 27.2 MPG in real-world driving, and 1.7 MPG lower without battery-electric and plug-in hybrid models. That is 25.5 MPG, and 25.5 &times; 0.425144 = 10.84 km/L. The converter above starts from that number.</p><p>A quick mental check: km/L is a little under half the US MPG figure. If your answer is bigger than the MPG, you multiplied by the wrong factor.</p>"
+    },
+    {
+      "heading": "Which countries rate fuel economy in km/L?",
+      "content": "<p>Japan, India, Mexico, Brazil and the Philippines publish fuel economy in kilometers per liter. The United States uses miles per gallon, so a US driver reading a spec sheet from these markets needs the conversion.</p><figure class=\"diagram\"><img src=\"/assets/images/mpg-to-km-per-liter-where-km-l-is-used.webp\" alt=\"Diagram: where fuel economy is rated in km/L. Japan: fuel efficiency standards, 2030 target 25.4 km/L = 59.7 MPG. India: maker specs, Maruti Swift manual 24.8 km/l = 58.3 MPG. Mexico: CONUEE catalog, city, highway and combined km/l. Brazil: Inmetro PBEV table, city and highway km/l for ethanol and gasoline. Philippines: DOE label on new cars from 2025, EVs in km/Lge. United States: MPG on the EPA sticker. Converted figures are on paper only, because each market uses its own test.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Where km/L is on the label, with published figures converted to US MPG on paper (km/L &times; 2.352, our arithmetic).</figcaption></figure><ul><li><b>Japan:</b> fuel efficiency standards are set in km/L. DieselNet's summary of the rules puts the 2030 fleet-average target at 25.4 km/L, which is 59.7 US MPG on paper (our arithmetic).</li><li><b>India:</b> carmakers quote km/l. Maruti Suzuki lists the Swift at 24.8 km/l with the manual gearbox and 25.75 km/l with the AMT, or 58.3 and 60.6 US MPG on paper (our arithmetic).</li><li><b>Mexico:</b> CONUEE, the national energy efficiency commission, defines fuel economy as distance driven divided by fuel used, in km/l. Its yearly catalog lists city, highway and combined figures.</li><li><b>Brazil:</b> Inmetro's vehicle labeling table (PBEV) gives city and highway figures in km/l, with separate columns for ethanol and gasoline.</li><li><b>Philippines:</b> the Department of Energy's fuel economy label, required on new cars for sale from 2025, shows km/L, TopGear Philippines reports. Electric cars get km/L of gasoline equivalent (km/Lge).</li></ul><p>These figures come from each country's own test, not the EPA's. DieselNet says Japan's 2030 targets are measured on the WLTP cycle without its extra-high-speed phase. CONUEE warns that its lab results may not be repeatable in everyday driving.</p>"
+    },
+    {
+      "heading": "What is 10 to 60 MPG in km/L?",
+      "content": "<p>Find the MPG in the chart and read the km/L next to it. 30 MPG is 12.75 km/L, 35 MPG is 14.88 and 40 MPG is 17.01. Each value is US MPG &times; 0.425144, rounded to two decimals (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>US MPG</th><th>km/L</th><th>US MPG</th><th>km/L</th><th>US MPG</th><th>km/L</th></tr></thead><tbody><tr><td>10 MPG</td><td>4.25</td><td>27 MPG</td><td>11.48</td><td>44 MPG</td><td>18.71</td></tr><tr><td>11 MPG</td><td>4.68</td><td>28 MPG</td><td>11.90</td><td>45 MPG</td><td>19.13</td></tr><tr><td>12 MPG</td><td>5.10</td><td>29 MPG</td><td>12.33</td><td>46 MPG</td><td>19.56</td></tr><tr><td>13 MPG</td><td>5.53</td><td>30 MPG</td><td>12.75</td><td>47 MPG</td><td>19.98</td></tr><tr><td>14 MPG</td><td>5.95</td><td>31 MPG</td><td>13.18</td><td>48 MPG</td><td>20.41</td></tr><tr><td>15 MPG</td><td>6.38</td><td>32 MPG</td><td>13.60</td><td>49 MPG</td><td>20.83</td></tr><tr><td>16 MPG</td><td>6.80</td><td>33 MPG</td><td>14.03</td><td>50 MPG</td><td>21.26</td></tr><tr><td>17 MPG</td><td>7.23</td><td>34 MPG</td><td>14.45</td><td>51 MPG</td><td>21.68</td></tr><tr><td>18 MPG</td><td>7.65</td><td>35 MPG</td><td>14.88</td><td>52 MPG</td><td>22.11</td></tr><tr><td>19 MPG</td><td>8.08</td><td>36 MPG</td><td>15.31</td><td>53 MPG</td><td>22.53</td></tr><tr><td>20 MPG</td><td>8.50</td><td>37 MPG</td><td>15.73</td><td>54 MPG</td><td>22.96</td></tr><tr><td>21 MPG</td><td>8.93</td><td>38 MPG</td><td>16.16</td><td>55 MPG</td><td>23.38</td></tr><tr><td>22 MPG</td><td>9.35</td><td>39 MPG</td><td>16.58</td><td>56 MPG</td><td>23.81</td></tr><tr><td>23 MPG</td><td>9.78</td><td>40 MPG</td><td>17.01</td><td>57 MPG</td><td>24.23</td></tr><tr><td>24 MPG</td><td>10.20</td><td>41 MPG</td><td>17.43</td><td>58 MPG</td><td>24.66</td></tr><tr><td>25 MPG</td><td>10.63</td><td>42 MPG</td><td>17.86</td><td>59 MPG</td><td>25.08</td></tr><tr><td>26 MPG</td><td>11.05</td><td>43 MPG</td><td>18.28</td><td>60 MPG</td><td>25.51</td></tr></tbody></table></div><p>Higher is better for both MPG and km/L. For a UK MPG figure, multiply by 0.354006 instead: 40 UK MPG is 14.16 km/L (our arithmetic). Pick UK MPG in the converter's unit box to skip the math.</p>"
+    },
+    {
+      "heading": "How do you convert km/L to MPG?",
+      "content": "<p>Multiply km/L by 2.352146 to get US MPG; dividing by 0.425144 gives the same result. For example, 15 km/L &times; 2.352146 = 35.3 US MPG (our arithmetic). For UK MPG, multiply km/L by 2.82481.</p><div class=\"scroll\"><table><thead><tr><th>km/L</th><th>US MPG</th><th>km/L</th><th>US MPG</th></tr></thead><tbody><tr><td>5 km/L</td><td>11.8</td><td>18 km/L</td><td>42.3</td></tr><tr><td>6 km/L</td><td>14.1</td><td>19 km/L</td><td>44.7</td></tr><tr><td>7 km/L</td><td>16.5</td><td>20 km/L</td><td>47.0</td></tr><tr><td>8 km/L</td><td>18.8</td><td>21 km/L</td><td>49.4</td></tr><tr><td>9 km/L</td><td>21.2</td><td>22 km/L</td><td>51.7</td></tr><tr><td>10 km/L</td><td>23.5</td><td>23 km/L</td><td>54.1</td></tr><tr><td>11 km/L</td><td>25.9</td><td>24 km/L</td><td>56.5</td></tr><tr><td>12 km/L</td><td>28.2</td><td>25 km/L</td><td>58.8</td></tr><tr><td>13 km/L</td><td>30.6</td><td>26 km/L</td><td>61.2</td></tr><tr><td>14 km/L</td><td>32.9</td><td>27 km/L</td><td>63.5</td></tr><tr><td>15 km/L</td><td>35.3</td><td>28 km/L</td><td>65.9</td></tr><tr><td>16 km/L</td><td>37.6</td><td>29 km/L</td><td>68.2</td></tr><tr><td>17 km/L</td><td>40.0</td><td>30 km/L</td><td>70.6</td></tr></tbody></table></div><p>Values are km/L &times; 2.352146, rounded to one decimal (our arithmetic). To turn km/L into liters per 100 km, divide 100 by it: 15 km/L is 6.67 L/100 km. L/100 km is the unit that shows fuel burned, which matters for the next two sections.</p>"
+    },
+    {
+      "heading": "How do you read a km/L fuel sticker as a US driver?",
+      "content": "<p>Convert the km/L figure to US MPG, then check which fuel and which test it belongs to before you compare it with an EPA rating. Five steps keep the comparison fair:</p><ol><li><b>Convert.</b> Multiply km/L by 2.352 for US MPG. A 20 km/L sticker reads 47.0 US MPG.</li><li><b>Pick the fuel.</b> Brazil's Inmetro table lists ethanol and gasoline figures side by side; use the gasoline column to compare with a US gas car.</li><li><b>Match city, highway or combined.</b> Mexico's catalog lists all three; compare combined with the EPA combined MPG.</li><li><b>Check the test.</b> The figure comes from that country's test procedure, not the EPA's, so treat the converted MPG as a rough guide.</li><li><b>Look up the US model.</b> If the same car is sold in the US, its EPA rating on fueleconomy.gov is the number to plan with.</li></ol><p>Electric cars need extra care. TopGear Philippines reports that the Philippine label rates an EV that covers 1 km per kWh at 8.89 km/Lge. That is an energy equivalent, so do not compare it with a gasoline car's km/L as if it were liters of fuel.</p>"
+    },
+    {
+      "heading": "Why does km/L hide fuel savings the same way MPG does?",
+      "content": "<p>km/L counts distance per liter, like MPG, so each extra km/L saves less fuel than the one before. Fuel burned over 10,000 km is 10,000 &divide; km/L liters, so the same gain saves far more at the low end (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>Swap</th><th>km/L gain</th><th>Liters saved per 10,000 km</th></tr></thead><tbody><tr><td>5 to 6 km/L</td><td>+1</td><td>333.3</td></tr><tr><td>10 to 12 km/L</td><td>+2</td><td>166.7</td></tr><tr><td>15 to 20 km/L</td><td>+5</td><td>166.7</td></tr><tr><td>20 to 25 km/L</td><td>+5</td><td>100.0</td></tr></tbody></table></div><p>A 1 km/L gain from 5 to 6 km/L saves 333.3 liters per 10,000 km. A 5 km/L gain from 20 to 25 km/L saves 100.0 liters (our arithmetic). The <a href=\"/mpg-to-l-100km/\">MPG to L/100 km converter</a> covers the Science study that named this effect the \"MPG illusion\".</p><p>Enter two ratings in the converter's compare row to see the liters saved per 10,000 km, the gallons and dollars saved per 10,000 miles, and the percent less fuel. A Bluetooth OBD2 adapter logs your real MPG to a phone app, so the ratings you compare can be your own.</p>{{product:veepeak-obdcheck-ble-plus}}"
+    },
+    {
+      "heading": "How do you measure your own km/L or MPG?",
+      "content": "<p>Fill the tank, reset the trip meter, drive, refill, and divide the distance by the fuel. Kilometers and liters give km/L directly; miles and gallons give MPG, which the converter turns into km/L.</p><p>The <a href=\"/mpg-calculator/\">MPG calculator</a> walks through the fill-up method step by step. Average several tanks for a steadier number.</p><p>A touch-screen gauge shows instant and average MPG with no phone, so the cost of a hard launch or a faster cruise shows up while you drive.</p>{{product:scangauge-3}}<p>To raise the number you just measured, start with <a href=\"/how-to-get-better-gas-mileage/\">how to get better gas mileage</a> and <a href=\"/most-fuel-efficient-highway-speed/\">the most fuel-efficient highway speed</a>.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/mpg-to-km-per-liter-infographic.webp",
+    "width": 1200,
+    "height": 3798,
+    "alt": "Infographic: MPG to km/L and back. Multiply US MPG by 0.425 for km/L: 20 MPG is 8.50 km/L, 30 is 12.75, 40 is 17.01 and 50 is 21.26. Multiply km/L by 2.352 for US MPG: 10 km/L is 23.5 MPG, 15 is 35.3, 20 is 47.0 and 25 is 58.8. Four steps to read a km/L sticker as a US driver. Liters burned per 10,000 km fall from 2,000 at 5 km/L to 400 at 25 km/L; 5 to 6 km/L saves 333 liters, 20 to 25 km/L only 100.",
+    "caption": "MPG to km/L and km/L to MPG, plus how to read a km/L sticker, in one image."
+  },
+  "faqs": [
+    {
+      "question": "How many km/L is 30 MPG?",
+      "answer": "30 US MPG is 12.75 km/L, because 30 × 0.425144 = 12.75. The same car uses 7.84 liters per 100 km and rates 36.0 MPG in UK (imperial) gallons."
+    },
+    {
+      "question": "Is 15 km/L good fuel economy?",
+      "answer": "15 km/L equals 35.3 US MPG. That beats the EPA's real-world average for model year 2024 new vehicles without plug-ins, about 25.5 MPG or 10.84 km/L. Check which country's test produced the 15 km/L figure first."
+    },
+    {
+      "question": "How do you convert km/L to L/100 km?",
+      "answer": "Divide 100 by the km/L figure. 12.5 km/L is 8 L/100 km and 20 km/L is 5 L/100 km. The two units are reciprocals, so a higher km/L means a lower L/100 km."
+    },
+    {
+      "question": "What do kmpl and kpl mean?",
+      "answer": "Both are short forms of kilometers per liter, the same unit as km/L. Convert any of them to US MPG by multiplying by 2.352146, so 18 kmpl is 42.3 US MPG."
+    },
+    {
+      "question": "What is 20 km/L in MPG?",
+      "answer": "20 km/L is 47.0 US MPG and 56.5 UK MPG. Multiply 20 by 2.352146 for US MPG, or by 2.82481 for UK MPG."
+    }
+  ],
+  "sources": [
+    {
+      "name": "NIST SP 811, Appendix B.8: conversion factors (MPG to km/L = 0.4251437; imperial gallon 4.54609 L; mile 1.609344 km)",
+      "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+    },
+    {
+      "name": "NIST Handbook 44 (2026), Appendix C: 1 gallon = 3.785411784 L, 1 mile = 1.609344 km",
+      "url": "https://www.nist.gov/document/2026-nist-handbook-44-appendix-c"
+    },
+    {
+      "name": "DieselNet: Japan fuel economy standards (km/L; 25.4 km/L fleet target for 2030; WLTP)",
+      "url": "https://dieselnet.com/standards/jp/fe.php"
+    },
+    {
+      "name": "Maruti Suzuki: Swift (24.8 km/l MT, 25.75 km/l AMT)",
+      "url": "https://www.marutisuzuki.com/swift"
+    },
+    {
+      "name": "CONUEE: Rendimiento de combustible en vehículos ligeros de venta en México 2021 (fuel economy in km/l)",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/789190/Cat_logo_de_Rendimientos_2021_V22.08.pdf"
+    },
+    {
+      "name": "Inmetro / Conpet: PBEV fuel consumption table 2024 (city and highway km/l), copy hosted by Hyundai Brasil",
+      "url": "https://www.hyundai.com.br/content/dam/hmb/ibama/Tabela_PBEV-2024-30-SET_2.pdf"
+    },
+    {
+      "name": "TopGear Philippines: DOE fuel economy labels required on new cars (km/L, km/Lge), January 9, 2025",
+      "url": "https://www.topgear.com.ph/news/industry-news/doe-official-fuel-economy-a5100-20250109"
+    },
+    {
+      "name": "EPA: Highlights of the Automotive Trends Report (model year 2024: 27.2 MPG, 1.7 MPG lower without BEVs and PHEVs)",
+      "url": "https://www.epa.gov/automotive-trends/highlights-automotive-trends-report"
+    },
+    {
+      "name": "EIA: US retail gasoline prices in 2025 (regular averaged $3.10 a gallon)",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=66964"
+    },
+    {
+      "name": "Conversion charts and savings: Get Eco Driver arithmetic (MPG × 0.425144; 10,000 ÷ km/L)"
+    }
+  ]
+}

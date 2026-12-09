@@ -1,0 +1,134 @@
+{
+  "slug": "mpg-to-l-100km",
+  "title": "MPG to L/100km Converter: Convert Both Ways, Plus a 10-60 MPG Chart",
+  "categorySlug": "fuel-economy-and-hypermiling",
+  "categoryName": "Fuel Economy & Hypermiling",
+  "type": "info",
+  "calculator": "fuel-economy-converter",
+  "calculatorOptions": {
+    "from": "mpg-us",
+    "to": "l100km",
+    "title": "MPG to L/100km converter"
+  },
+  "description": "Convert MPG to L/100km by dividing 235.215 by US MPG: 30 MPG is 7.84 L/100 km. The same math turns L/100 km into MPG. Charts for 10-60 MPG.",
+  "datePublished": "2026-12-09T21:05:00+00:00",
+  "dateModified": "2026-12-09T21:05:00+00:00",
+  "readTime": "8 min read",
+  "products": [
+    {
+      "key": "scangauge-ii",
+      "score": 9.7,
+      "bestFor": "Live MPG to convert, no fill-up math"
+    },
+    {
+      "key": "obdlink-mx-plus",
+      "score": 9.4,
+      "bestFor": "Logging real fuel use on each trip"
+    },
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 9.2
+    }
+  ],
+  "intro": "<p>This converter turns US MPG into liters per 100 km, and L/100 km back into MPG, with UK MPG and km/L shown at the same time. It also shows the fuel a car burns per 1,000 miles and how many gallons a second car saves over 10,000 miles, the number MPG hides.</p><p>The formula is short: divide 235.215 by US MPG to get L/100 km, or divide 235.215 by L/100 km to get MPG. Convert your real MPG, not just the sticker figure; a {{link:scangauge-ii|plug-in MPG gauge}} reads it live from the car's computer.</p>",
+  "directAnswer": "To convert MPG to L/100 km, divide 235.215 by the US MPG figure. The same division works backward: 235.215 ÷ L/100 km gives US MPG. So 30 MPG is 7.84 L/100 km, and 8 L/100 km is 29.4 MPG. For UK (imperial) MPG, use 282.481 instead. Both constants come from NIST's exact gallon, liter and mile definitions.",
+  "keyTakeaways": [
+    "<b>Formula:</b> L/100 km = 235.215 ÷ US MPG, and US MPG = 235.215 ÷ L/100 km (NIST factors).",
+    "<b>Example:</b> 30 MPG is 7.84 L/100 km; the EPA's 2024 real-world average of 25.5 MPG without plug-ins is 9.22 L/100 km (our arithmetic).",
+    "<b>UK MPG:</b> divide 282.481 instead, because an imperial gallon holds 4.54609 L and a US gallon 3.785411784 L.",
+    "<b>MPG illusion:</b> going from 12 to 14 MPG saves about 119 gallons per 10,000 miles, more than going from 28 to 40 MPG (107 gallons), per Larrick and Soll in Science (2008).",
+    "<b>Why L/100 km:</b> it rises in a straight line with the fuel you burn, so equal steps save equal fuel; MPG steps do not."
+  ],
+  "sections": [
+    {
+      "heading": "How do you convert MPG to L/100 km?",
+      "content": "<p>Divide 235.215 by the US MPG figure to get liters per 100 km. NIST, the US measurement agency, gives this exact rule in its unit conversion guide, Special Publication 811.</p><p>The constant comes from two definitions in NIST Handbook 44: one US gallon is 3.785411784 liters and one mile is 1.609344 kilometers. 100 &times; 3.785411784 &divide; 1.609344 = 235.215 (our arithmetic).</p><ol><li>Take your MPG figure, for example 28 MPG.</li><li>Divide 235.215 by it: 235.215 &divide; 28 = 8.40.</li><li>Read the result as liters per 100 km: 8.40 L/100 km.</li></ol><p>Worked example (our arithmetic): the EPA's 2025 Automotive Trends Report puts the average model year 2024 new vehicle at 27.2 MPG in real-world driving, and 1.7 MPG lower without battery-electric and plug-in hybrid models. That is 25.5 MPG, and 235.215 &divide; 25.5 = 9.22 L/100 km. The converter above starts from that number.</p><p>If your figure is in UK (imperial) MPG, divide 282.481 by it instead. The section on UK MPG below explains why the constant changes.</p>"
+    },
+    {
+      "heading": "Why does L/100 km show fuel use better than MPG?",
+      "content": "<p>L/100 km counts the fuel burned over a fixed distance, so it rises and falls in a straight line with the fuel you buy. MPG counts distance per gallon, so equal MPG gains save less and less fuel as MPG climbs. Richard Larrick and Jack Soll of Duke University called this the \"MPG illusion\" in Science in 2008.</p><figure class=\"diagram\"><img src=\"/assets/images/mpg-to-l-100km-mpg-illusion.webp\" alt=\"Diagram: gallons saved over 10,000 miles by five car swaps from Larrick and Soll's MPG illusion study. 34 to 50 MPG (+16) saves 94.1 gallons; 18 to 28 MPG (+10) saves 198.4; 42 to 48 MPG (+6) saves 29.8; 16 to 20 MPG (+4) saves 125.0; 22 to 24 MPG (+2) saves 37.9. 60% of 77 students ranked the swaps by MPG gain and 1% by gas really saved.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Bigger MPG gains do not always save more gas: gallons saved per 10,000 miles for five swaps (Larrick and Soll, Science, 2008).</figcaption></figure><p>Their lead example: a car at 12 MPG burns 833 gallons over 10,000 miles, and one at 14 MPG burns 714. That 2 MPG step saves about 119 gallons, more than replacing a 28 MPG car with a 40 MPG car saves over the same distance (107 gallons, our arithmetic).</p><p>In their first study, 77 college students ranked five car swaps by how much gas each would save. Sixty percent ranked them by the MPG gain. Only 1% ranked them by the gas really saved.</p><div class=\"scroll\"><table><thead><tr><th>Car swap</th><th>MPG gain</th><th>Gallons saved per 10,000 miles</th></tr></thead><tbody><tr><td>34 to 50 MPG</td><td>+16</td><td>94.1</td></tr><tr><td>18 to 28 MPG</td><td>+10</td><td>198.4</td></tr><tr><td>42 to 48 MPG</td><td>+6</td><td>29.8</td></tr><tr><td>16 to 20 MPG</td><td>+4</td><td>125.0</td></tr><tr><td>22 to 24 MPG</td><td>+2</td><td>37.9</td></tr></tbody></table></div><p>A third study gave 171 adults a fleet choice framed in MPG or in gallons per 100 miles. The share who picked the option that saved more fuel rose from 25% with MPG to 64% with gallons per 100 miles.</p><p>fueleconomy.gov makes the same point with its own numbers: going from 10 to 15 MPG saves about 33 gallons per 1,000 miles, while going from 30 to 35 MPG saves only about 5. The EPA fuel economy label shows a fuel consumption rate, gallons over a set distance, next to MPG for this reason. L/100 km is that same kind of number in metric units.</p>"
+    },
+    {
+      "heading": "What is 10 to 60 MPG in L/100 km?",
+      "content": "<p>Find your MPG in the chart and read the L/100 km next to it. 20 MPG is 11.76 L/100 km, 30 MPG is 7.84 and 40 MPG is 5.88. Every value is 235.215 divided by the US MPG, rounded to two decimals (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>US MPG</th><th>L/100 km</th><th>US MPG</th><th>L/100 km</th><th>US MPG</th><th>L/100 km</th></tr></thead><tbody><tr><td>10 MPG</td><td>23.52</td><td>27 MPG</td><td>8.71</td><td>44 MPG</td><td>5.35</td></tr><tr><td>11 MPG</td><td>21.38</td><td>28 MPG</td><td>8.40</td><td>45 MPG</td><td>5.23</td></tr><tr><td>12 MPG</td><td>19.60</td><td>29 MPG</td><td>8.11</td><td>46 MPG</td><td>5.11</td></tr><tr><td>13 MPG</td><td>18.09</td><td>30 MPG</td><td>7.84</td><td>47 MPG</td><td>5.00</td></tr><tr><td>14 MPG</td><td>16.80</td><td>31 MPG</td><td>7.59</td><td>48 MPG</td><td>4.90</td></tr><tr><td>15 MPG</td><td>15.68</td><td>32 MPG</td><td>7.35</td><td>49 MPG</td><td>4.80</td></tr><tr><td>16 MPG</td><td>14.70</td><td>33 MPG</td><td>7.13</td><td>50 MPG</td><td>4.70</td></tr><tr><td>17 MPG</td><td>13.84</td><td>34 MPG</td><td>6.92</td><td>51 MPG</td><td>4.61</td></tr><tr><td>18 MPG</td><td>13.07</td><td>35 MPG</td><td>6.72</td><td>52 MPG</td><td>4.52</td></tr><tr><td>19 MPG</td><td>12.38</td><td>36 MPG</td><td>6.53</td><td>53 MPG</td><td>4.44</td></tr><tr><td>20 MPG</td><td>11.76</td><td>37 MPG</td><td>6.36</td><td>54 MPG</td><td>4.36</td></tr><tr><td>21 MPG</td><td>11.20</td><td>38 MPG</td><td>6.19</td><td>55 MPG</td><td>4.28</td></tr><tr><td>22 MPG</td><td>10.69</td><td>39 MPG</td><td>6.03</td><td>56 MPG</td><td>4.20</td></tr><tr><td>23 MPG</td><td>10.23</td><td>40 MPG</td><td>5.88</td><td>57 MPG</td><td>4.13</td></tr><tr><td>24 MPG</td><td>9.80</td><td>41 MPG</td><td>5.74</td><td>58 MPG</td><td>4.06</td></tr><tr><td>25 MPG</td><td>9.41</td><td>42 MPG</td><td>5.60</td><td>59 MPG</td><td>3.99</td></tr><tr><td>26 MPG</td><td>9.05</td><td>43 MPG</td><td>5.47</td><td>60 MPG</td><td>3.92</td></tr></tbody></table></div><p>Lower L/100 km means less fuel. Halving L/100 km halves the fuel you buy for the same distance. Doubling MPG does the same, but each extra MPG saves less fuel than the one before, as the chart's shrinking steps show: 10 to 11 MPG drops 2.14 L/100 km, while 50 to 51 MPG drops 0.09.</p>"
+    },
+    {
+      "heading": "How do you convert L/100 km to MPG?",
+      "content": "<p>Divide 235.215 by the L/100 km figure to get US MPG. The rule is the same in both directions, because each unit is 235.215 divided by the other. For example, 11 L/100 km is 235.215 &divide; 11 = 21.4 US MPG (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>L/100 km</th><th>US MPG</th><th>UK MPG</th></tr></thead><tbody><tr><td>4</td><td>58.8</td><td>70.6</td></tr><tr><td>5</td><td>47.0</td><td>56.5</td></tr><tr><td>6</td><td>39.2</td><td>47.1</td></tr><tr><td>7</td><td>33.6</td><td>40.4</td></tr><tr><td>8</td><td>29.4</td><td>35.3</td></tr><tr><td>9</td><td>26.1</td><td>31.4</td></tr><tr><td>10</td><td>23.5</td><td>28.2</td></tr><tr><td>11</td><td>21.4</td><td>25.7</td></tr><tr><td>12</td><td>19.6</td><td>23.5</td></tr><tr><td>13</td><td>18.1</td><td>21.7</td></tr><tr><td>14</td><td>16.8</td><td>20.2</td></tr><tr><td>15</td><td>15.7</td><td>18.8</td></tr><tr><td>16</td><td>14.7</td><td>17.7</td></tr><tr><td>17</td><td>13.8</td><td>16.6</td></tr><tr><td>18</td><td>13.1</td><td>15.7</td></tr><tr><td>19</td><td>12.4</td><td>14.9</td></tr><tr><td>20</td><td>11.8</td><td>14.1</td></tr></tbody></table></div><p>US MPG is 235.215 &divide; L/100 km and UK MPG is 282.481 &divide; L/100 km (our arithmetic). Larrick and Soll note that fuel used per distance, such as liters per 100 km, is the common way to state efficiency outside the United States. Use this table when a review, a rental spec or an overseas forum quotes L/100 km, or pick L/100 km in the converter's unit box for any other value.</p>"
+    },
+    {
+      "heading": "Is UK MPG the same as US MPG?",
+      "content": "<p>No. A UK (imperial) gallon holds 4.54609 liters and a US gallon holds 3.785411784 liters, according to NIST. NIST Handbook 44 puts the imperial gallon at about 20% larger, so the same car shows a higher MPG figure in the UK. One US MPG equals 1.20095 UK MPG (our arithmetic).</p><p>To convert UK MPG to L/100 km, divide 282.481 by the UK MPG. The UK Vehicle Certification Agency (VCA) uses this constant on its car labels: its worked example turns 6.0 L/100 km into 47.1 mpg.</p><div class=\"scroll\"><table><thead><tr><th>US MPG</th><th>Same car in UK MPG</th><th>Same car in L/100 km</th></tr></thead><tbody><tr><td>25.0</td><td>30.0</td><td>9.41</td></tr><tr><td>30.0</td><td>36.0</td><td>7.84</td></tr><tr><td>40.0</td><td>48.0</td><td>5.88</td></tr><tr><td>50.0</td><td>60.0</td><td>4.70</td></tr></tbody></table></div><p>UK MPG = US MPG &times; 1.20095; L/100 km = 235.215 &divide; US MPG (our arithmetic). A 40 MPG figure in a UK review is about 33.3 US MPG. Check which gallon a source uses before you compare two cars; the converter has a separate UK MPG unit for this.</p>"
+    },
+    {
+      "heading": "How much fuel does a better rating save?",
+      "content": "<p>A better rating saves the difference in fuel burned over the distance you drive. Gallons per 10,000 miles is 10,000 &divide; MPG, the yardstick Larrick and Soll used, so subtract one car's number from the other's.</p><p>Worked example (our arithmetic), the converter's default comparison:</p><ul><li><b>25.5 MPG</b> (9.22 L/100 km) burns 392.2 gallons per 10,000 miles.</li><li><b>30 MPG</b> (7.84 L/100 km) burns 333.3 gallons per 10,000 miles.</li><li>The 30 MPG car saves <b>58.8 gallons</b>, or <b>$182</b> at $3.10 a gallon, the EIA's 2025 US average for regular gasoline.</li><li>In metric, the same gap saves <b>138.4 liters</b> per 10,000 km, or 15.0% less fuel per mile.</li></ul><p>Enter two ratings in the converter's compare row to run your own pair. Speed and habits move real-world fuel use too; see <a href=\"/most-fuel-efficient-highway-speed/\">the most fuel-efficient highway speed</a> before you blame the car. A Bluetooth OBD2 adapter feeds live MPG to a phone app, so you can compare two cars or two routes with your own numbers instead of ratings.</p>{{product:obdlink-mx-plus}}"
+    },
+    {
+      "heading": "How do you get an accurate MPG number to convert?",
+      "content": "<p>Measure it with the fill-up method: fill the tank, reset the trip meter, drive, refill, and divide the miles by the gallons. The <a href=\"/mpg-calculator/\">MPG calculator</a> walks through each step and averages several tanks.</p><p>A converted number is only as good as the MPG you start from. A plug-in gauge reads live MPG from the OBD-II port, so you see the effect of a hard launch or a higher cruising speed as it happens.</p>{{product:scangauge-ii}}<p>If your measured MPG sits well below the EPA rating for your model on fueleconomy.gov, check tire pressure and driving habits first. Start with <a href=\"/how-much-does-tire-pressure-affect-mpg/\">how much tire pressure affects MPG</a> and <a href=\"/how-to-get-better-gas-mileage/\">how to get better gas mileage</a>, then convert the improved number.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/mpg-to-l-100km-infographic.webp",
+    "width": 1200,
+    "height": 3730,
+    "alt": "Infographic: MPG to L/100 km in one division. 235.215 divided by US MPG gives liters per 100 km; use 282.481 for UK MPG and multiply by 0.425144 for km/L. Quick chart: 15 MPG is 15.68 L/100 km, 20 is 11.76, 25 is 9.41, 30 is 7.84, 35 is 6.72, 40 is 5.88 and 50 is 4.70. Gallons burned per 10,000 miles fall from 1,000 at 10 MPG to 200 at 50 MPG. A US gallon is 3.785 L and an imperial gallon 4.546 L. 12 to 14 MPG saves about 119 gallons per 10,000 miles, more than 28 to 40 MPG (107).",
+    "caption": "MPG to L/100 km both ways, a quick chart, and why L/100 km tracks the fuel you burn."
+  },
+  "faqs": [
+    {
+      "question": "How many L/100 km is 25 MPG?",
+      "answer": "25 US MPG is 9.41 L/100 km, because 235.215 ÷ 25 = 9.41. The same car rates 30.0 MPG in UK (imperial) gallons. A lower L/100 km number means the car burns less fuel over the same distance."
+    },
+    {
+      "question": "Is 7 L/100 km good fuel economy?",
+      "answer": "7 L/100 km equals 33.6 US MPG (235.215 ÷ 7). That beats the EPA's real-world average for model year 2024 new vehicles without plug-ins, about 25.5 MPG or 9.22 L/100 km."
+    },
+    {
+      "question": "Why is lower better for L/100 km but higher better for MPG?",
+      "answer": "L/100 km counts the liters burned to cover 100 km, so fewer liters is better. MPG counts the miles covered on one gallon, so more miles is better. Each is 235.215 divided by the other for US gallons."
+    },
+    {
+      "question": "What is 11 L/100 km in MPG?",
+      "answer": "11 L/100 km is 21.4 US MPG and 25.7 UK MPG. Divide 235.215 by 11 for US MPG, or 282.481 by 11 for UK MPG."
+    },
+    {
+      "question": "Does the formula change for diesel or hybrid cars?",
+      "answer": "No. The conversion only changes units of distance and volume, so 235.215 ÷ MPG works the same for gasoline, diesel and hybrid ratings. It does not apply to MPGe or kWh per 100 miles ratings for electric cars, which measure energy rather than liters of fuel."
+    }
+  ],
+  "sources": [
+    {
+      "name": "NIST SP 811, Appendix B.8: conversion factors (US and imperial gallon, mile, MPG to L/100 km = 235.215 ÷ MPG)",
+      "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+    },
+    {
+      "name": "NIST Handbook 44 (2026), Appendix C: 1 gallon = 3.785411784 L, 1 mile = 1.609344 km",
+      "url": "https://www.nist.gov/document/2026-nist-handbook-44-appendix-c"
+    },
+    {
+      "name": "Larrick, R. P. & Soll, J. B. (2008). The MPG Illusion. Science, 320(5883), 1593-1594",
+      "url": "https://doi.org/10.1126/science.1154983"
+    },
+    {
+      "name": "fueleconomy.gov: Learn more about the gasoline label (fuel consumption rate; 10 vs 15 MPG and 30 vs 35 MPG)",
+      "url": "https://www.fueleconomy.gov/feg/label/learn-more-gasoline-label.shtml"
+    },
+    {
+      "name": "EPA: Highlights of the Automotive Trends Report (model year 2024: 27.2 MPG, 1.7 MPG lower without BEVs and PHEVs)",
+      "url": "https://www.epa.gov/automotive-trends/highlights-automotive-trends-report"
+    },
+    {
+      "name": "UK Vehicle Certification Agency: VCA062 Environmental Labels 2026 (282.481 ÷ L/100 km = imperial MPG)",
+      "url": "https://www.vehicle-certification-agency.gov.uk/download-publication/2603/VCA062%20Environmental%20Labels%202026%20-%20explanation%20of%20fields%20used%20Rev%206/"
+    },
+    {
+      "name": "EIA: US retail gasoline prices in 2025 (regular averaged $3.10 a gallon)",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=66964"
+    },
+    {
+      "name": "Conversion charts and savings: Get Eco Driver arithmetic (235.215 ÷ MPG; 10,000 ÷ MPG)"
+    }
+  ]
+}
