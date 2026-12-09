@@ -20,7 +20,40 @@ REQUIRED = ['slug', 'title', 'categorySlug', 'categoryName', 'type', 'descriptio
 FORBIDDEN = ['author', 'authorCredentials', 'featuredImage']
 NOW = datetime.now(timezone.utc).isoformat()
 STATIC_PATHS = {'', 'about-us', 'contact', 'privacy-policy', 'terms-of-service', 'ev-charging-and-range',
-                'fuel-economy-and-hypermiling', 'hybrid-powertrains', 'eco-maintenance-and-gear'}
+                'fuel-economy-and-hypermiling', 'hybrid-powertrains', 'eco-maintenance-and-gear', 'calculators'}
+BUILTIN_CALCS = {'mpg', 'ev-cost'}
+CALC_DIR = os.path.join(ROOT, 'src', 'calculators')
+
+
+def check_calculator(kind, opts=None):
+    """Render a calculator module with node and return a list of problems (empty = fine)."""
+    if kind in BUILTIN_CALCS:
+        return []
+    mod = os.path.join(CALC_DIR, kind + '.js')
+    if not os.path.exists(mod):
+        return [f'calculator "{kind}" has no module at src/calculators/{kind}.js']
+    js = (
+        "const m=require(process.argv[1]);"
+        "const esc=s=>String(s).replace(/&/g,'&amp;').replace(/\"/g,'&quot;').replace(/</g,'&lt;');"
+        "const h={calcField:(id,l,v,s,u)=>`<input id=\"${id}\">`,calcOut:(id,l)=>`<span id=\"${id}\"></span>`,"
+        "calcSelect:(id,l,o)=>`<select id=\"${id}\"></select>`,calcSection:(t,a,i,n)=>`<section class=\"calc\" id=\"calculator\"><h2>${t}</h2>${i}</section>`,escAttr:esc};"
+        "if(!m.title)throw new Error('missing title');const out=m.render(h,JSON.parse(process.argv[2]||'{}'));"
+        "if(!/id=\"calculator\"/.test(out))throw new Error('no #calculator section');"
+        "if(!/<script>/.test(out))throw new Error('no <script>');"
+        r"if(/\{\{/.test(out))throw new Error('contains {{ marker');"
+        r"const scripts=[...out.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(x=>x[1]);"
+        "for(const sc of scripts){new Function(sc);}"
+        "console.log('OK');"
+    )
+    try:
+        r = subprocess.run(['node', '-e', js, mod, json.dumps(opts or {})], capture_output=True, text=True, timeout=30)
+    except FileNotFoundError:
+        return []
+    if r.returncode != 0 or 'OK' not in r.stdout:
+        lines = r.stderr.strip().splitlines() or ['unknown error']
+        msg = next((l.strip() for l in lines if 'Error' in l), lines[-1])
+        return [f'calculator "{kind}" failed to render: {msg}']
+    return []
 TEMPLATE_PHRASES = ['engineering architecture', 'algorithmic summary', 'zero-fluff', 'telemetry',
                     'diagnostic protocol', 'diagnostic benchmarks', 'quick reference matrix', 'closed-loop stable',
                     'primary system metric', 'parasitic penalty', 'delta isolation', 'technical guide &',
@@ -132,6 +165,10 @@ def check(slug, arts, pkeys):
     kw = slug.replace('-', ' ')
     if len(kw.split()) >= 6 and low.count(kw) > 2:
         E(f'slug phrase "{kw}" repeated {low.count(kw)} times (keyword stuffing)')
+
+    if a.get('calculator'):
+        for msg in check_calculator(a['calculator'], a.get('calculatorOptions')):
+            E(msg)
 
     isbest = a.get('type') == 'best'
     bw = words(re.sub(r'\{\{[^}]+\}\}', ' ', body))

@@ -1535,3 +1535,13 @@ html,body{overflow-x:clip!important;overflow-y:visible!important}
    (higher specificity than .btn) turned the text dark green on the dark green button after a click. */
 a.btn,a.btn:link,a.btn:visited,a.btn:hover,a.btn:focus,a.btn:active,
 .prose a.btn,.prose a.btn:visited,.prose a.btn:hover,.prose a.btn:focus,.prose a.btn:active{color:var(--primary-ink)}
+
+/* Calculator selects and the /calculators/ hub list */
+.calc-input select{flex:1;min-width:0;border:0;padding:.6rem .7rem;font-size:1.05rem;font-family:inherit;background:transparent;color:var(--ink);cursor:pointer}
+.calc-input select:focus{outline:none}
+.calc-table-wrap{overflow-x:auto;margin-top:1rem}
+.tool-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:12px}
+.tool-item a{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);color:var(--ink)}
+.tool-item a:hover{border-color:var(--primary)}
+.tool-name{font-weight:700;color:var(--primary);font-size:1.125rem}
+.tool-desc{font-size:1rem;color:var(--muted);line-height:1.5}

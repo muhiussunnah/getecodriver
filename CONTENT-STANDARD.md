@@ -135,10 +135,21 @@ Run the tools from `graphics-src/`. Copy the spec style of the examples there: `
 
 Set `PYTHONIOENCODING=utf-8` if the console fails to print a character.
 
-## 8. Working rules
+## 8. Tool pages (calculators and converters)
+
+A tool page is an info article (section 4 still applies) whose centerpiece is a working tool.
+- Set `"calculator": "<kind>"`. Build the tool as `src/calculators/<kind>.js`; the contract is in `src/calculators/README.md`.
+- The tool must do something the pages ranking now do not: personal inputs, real-world adjustments or a second useful output. Say what it does in the intro's first two sentences.
+- Show the formula in the body, with a worked example "(our arithmetic)".
+- Defaults come from named sources (EIA, EPA, DOE, maker specs) and appear in the tool's note.
+- One section holds a reference table that answers the query without the tool, such as a conversion chart.
+- Results that rest on a simplified model say so. Never present an estimate as a measurement.
+- The checker renders the module with node; it must pass.
+
+## 9. Working rules
 
 - Write JSON with a Python script (`json.dump(…, indent=2, ensure_ascii=False)`). Keep your generator scripts outside the repo (your scratch folder).
-- Only touch your own articles' JSON, your `graphics-src/<slug>-*.json` specs, your images and your `research/products-new/<batch-id>.json`.
+- Only touch your own articles' JSON, your `graphics-src/<slug>-*.json` specs, your images, your `research/products-new/<batch-id>.json` and, for tool pages, your own `src/calculators/<kind>.js`.
 - Never edit `build.js`, CSS, `products.json`, `topical-map.json` or other articles.
 - Do not run `node build.js`, and do not commit or push. The lead does that.
 - Work through your articles in `datePublished` order, earliest first.

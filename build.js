@@ -172,7 +172,7 @@ ${prevTag}${nextTag}<link rel="icon" type="image/x-icon" href="/favicon.ico?v=3.
 ${page.image ? `<meta property="og:image" content="${SITE.url}${page.image}">
 ` : ''}<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1F4D3A">
-<link rel="stylesheet" href="/assets/css/style.css?v=4.3">
+<link rel="stylesheet" href="/assets/css/style.css?v=4.4">
 ${schemaBlocks}`;
 }
 
@@ -316,16 +316,41 @@ function renderAnswerPick(p) {
 </div>`;
 }
 
-// Calculators: an article with "calculator": "mpg" | "ev-cost" gets a working tool as its centerpiece,
+// Calculators: an article with "calculator": "<kind>" gets a working tool as its centerpiece,
 // right after the intro. Defaults are sourced in the article text (EIA 2025 averages).
+// Built-in kinds: mpg, ev-cost. Every other kind is a module in src/calculators/<kind>.js that
+// exports { title, render(h) }; render gets the helpers below and returns the tool's
+// <section class="calc"> plus its <script>. See src/calculators/README.md.
 const CALC_TITLES = { 'mpg': 'MPG calculator', 'ev-cost': 'EV charging cost calculator' };
+const CALC_DIR = path.join(ROOT, 'src', 'calculators');
+const CALC_MODULES = {};
+if (fs.existsSync(CALC_DIR)) {
+  for (const f of fs.readdirSync(CALC_DIR).filter(f => f.endsWith('.js'))) {
+    const kind = f.slice(0, -3);
+    CALC_MODULES[kind] = require(path.join(CALC_DIR, f));
+    CALC_TITLES[kind] = CALC_MODULES[kind].title;
+  }
+}
+function calcSelect(id, label, options) {
+  const opts = options.map(o => `<option value="${escAttr(o.value)}"${o.selected ? ' selected' : ''}>${o.label}</option>`).join('');
+  return `<label class="calc-field" for="${id}"><span>${label}</span><span class="calc-input"><select id="${id}">${opts}</select></span></label>`;
+}
+function calcSection(title, help, inner, note) {
+  return `<section class="calc" id="calculator" aria-labelledby="calculator-h">
+  <h2 id="calculator-h">${title}</h2>
+  ${help ? `<p class="calc-help">${help}</p>` : ''}
+  ${inner}
+  ${note ? `<p class="calc-note">${note}</p>` : ''}
+</section>`;
+}
 function calcField(id, label, value, step, unit) {
   return `<label class="calc-field" for="${id}"><span>${label}</span><span class="calc-input"><input id="${id}" type="number" inputmode="decimal" min="0" step="${step}" value="${value}">${unit ? `<em>${unit}</em>` : ''}</span></label>`;
 }
 function calcOut(id, label) {
   return `<div class="calc-out"><span class="calc-val" id="${id}">-</span><span class="calc-lab">${label}</span></div>`;
 }
-function renderCalculator(kind) {
+function renderCalculator(kind, opts = {}) {
+  if (CALC_MODULES[kind]) return CALC_MODULES[kind].render({ calcField, calcOut, calcSelect, calcSection, escAttr }, opts);
   if (kind === 'mpg') {
     return `<section class="calc" id="calculator" aria-labelledby="calculator-h">
   <h2 id="calculator-h">MPG calculator</h2>
@@ -532,8 +557,8 @@ articles.forEach(art => {
   // "Gear for this job" glance after the takeaways.
   const glanceHtml = state.glance ? '' : renderGlance(plist.slice(0, isBest ? plist.length : 3), isBest ? 'Our picks at a glance' : 'Gear that helps with this');
   if (!state.glance) headings.unshift({ id: 'picks', title: isBest ? 'Our picks at a glance' : 'Gear that helps with this' });
-  const calcHtml = art.calculator ? renderCalculator(art.calculator) : '';
-  if (art.calculator) headings.unshift({ id: 'calculator', title: CALC_TITLES[art.calculator] });
+  const calcHtml = art.calculator ? renderCalculator(art.calculator, art.calculatorOptions || {}) : '';
+  if (art.calculator) headings.unshift({ id: 'calculator', title: (art.calculatorOptions && art.calculatorOptions.title) || CALC_TITLES[art.calculator] });
 
   // FAQs
   let faqHtml = '';
@@ -752,6 +777,53 @@ ${renderFooter()}
     ensureDir(targetDir);
     fs.writeFileSync(path.join(targetDir, 'index.html'), html);
   });
+}
+
+// 2b. Calculators hub: every live article that carries a "calculator" tool, newest first.
+{
+  const tools = articles.filter(a => a.calculator);
+  if (tools.length) {
+    const hubUrl = '/calculators/';
+    allUrls.push({ url: hubUrl, lastmod: new Date().toISOString().split('T')[0] });
+    const items = tools.map(a => `
+      <li class="tool-item"><a href="/${a.slug}/"><span class="tool-name">${(a.calculatorOptions && a.calculatorOptions.title) || CALC_TITLES[a.calculator] || a.title}</span><span class="tool-desc">${a.description}</span></a></li>`).join('');
+    const hubHtml = `<!doctype html>
+<html lang="${SITE.language}">
+<head>
+${renderHead({
+  title: 'Free Fuel Economy and EV Calculators',
+  description: `Free calculators for drivers: trip gas cost, MPG, fuel economy unit converters, EV charging time and cost, and tire pressure. Each tool shows its formula and sources.`,
+  path: hubUrl
+})}
+</head>
+<body class="is-post">
+
+<a class="skip" href="#main">Skip to content</a>
+${renderHeader(hubUrl)}
+
+<main id="main" class="wrap">
+  <div class="layout">
+    <div>
+      <article class="article">
+        <span class="kicker">Calculators</span>
+        <h1>Free Fuel Economy and EV Calculators</h1>
+        <div class="prose" style="margin-top:1.5rem;">
+          <p>Each calculator runs in your browser, needs no sign-up, and shows the formula and the sources behind its default numbers. Pick a tool:</p>
+          <ul class="tool-list">${items}
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</main>
+
+${renderFooter()}
+</body>
+</html>`;
+    const hubDir = path.join(DIST, 'calculators');
+    ensureDir(hubDir);
+    fs.writeFileSync(path.join(hubDir, 'index.html'), hubHtml);
+  }
 }
 
 // 3. Generate Category Hubs (pillar pages). Each hub lists its topic clusters from
@@ -1107,7 +1179,7 @@ ${AHREFS_ANALYTICS}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page Not Found | ${SITE.name}</title>
 <meta name="robots" content="noindex, follow">
-<link rel="stylesheet" href="/assets/css/style.css?v=4.3">
+<link rel="stylesheet" href="/assets/css/style.css?v=4.4">
 </head>
 <body>
 
