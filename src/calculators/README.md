@@ -1,6 +1,6 @@
 # Calculator modules
 
-An article becomes a tool page when its JSON has `"calculator": "<kind>"`. The build renders the tool right after the intro, adds it to the table of contents and lists the page on `/calculators/`.
+An article becomes a tool page when its JSON has `"calculator": "<kind>"`. The build places the tool inside the content, after the first H2 section by default (set `"calculatorAfter": <number of sections before the tool>` to move it), adds a "Jump to the calculator" link under the Direct Answer, adds it to the table of contents and lists the page on `/calculators/`. Write the first section so it leads into the tool (the definition or the formula), and keep real guide content after it.
 
 `mpg` and `ev-cost` are built into `build.js`. Every other kind is a file here: `src/calculators/<kind>.js`.
 

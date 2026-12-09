@@ -172,7 +172,7 @@ ${prevTag}${nextTag}<link rel="icon" type="image/x-icon" href="/favicon.ico?v=3.
 ${page.image ? `<meta property="og:image" content="${SITE.url}${page.image}">
 ` : ''}<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1F4D3A">
-<link rel="stylesheet" href="/assets/css/style.css?v=4.5">
+<link rel="stylesheet" href="/assets/css/style.css?v=4.6">
 ${schemaBlocks}`;
 }
 
@@ -317,7 +317,7 @@ function renderAnswerPick(p) {
 }
 
 // Calculators: an article with "calculator": "<kind>" gets a working tool as its centerpiece,
-// right after the intro. Defaults are sourced in the article text (EIA 2025 averages).
+// inside the content (see calculatorAfter). Defaults are sourced in the article text (EIA 2025 averages).
 // Built-in kinds: mpg, ev-cost. Every other kind is a module in src/calculators/<kind>.js that
 // exports { title, render(h) }; render gets the helpers below and returns the tool's
 // <section class="calc"> plus its <script>. See src/calculators/README.md.
@@ -551,14 +551,20 @@ articles.forEach(art => {
     if (sectionBlocks.length > 1 && plist[1]) sectionBlocks[1] += renderPbox(plist[1]);
     if (sectionBlocks.length > 3 && plist[2]) sectionBlocks[3] += renderPbox(plist[2]);
   }
+  // Tool pages: the tool sits inside the content, after `calculatorAfter` sections (default 1),
+  // so readers get the answer and context first and the guide continues below the tool.
+  const calcTitle = art.calculator ? ((art.calculatorOptions && art.calculatorOptions.title) || CALC_TITLES[art.calculator]) : '';
+  if (art.calculator) {
+    const after = Math.min(Math.max(Number.isInteger(art.calculatorAfter) ? art.calculatorAfter : 1, 0), sectionBlocks.length);
+    sectionBlocks.splice(after, 0, renderCalculator(art.calculator, art.calculatorOptions || {}));
+    headings.splice(after, 0, { id: 'calculator', title: calcTitle });
+  }
   const sectionsHtml = sectionBlocks.join('');
 
   // Glance block: best pages put {{picks}} in the intro; info pages get a short
   // "Gear for this job" glance after the takeaways.
   const glanceHtml = state.glance ? '' : renderGlance(plist.slice(0, isBest ? plist.length : 3), isBest ? 'Our picks at a glance' : 'Gear that helps with this');
   if (!state.glance) headings.unshift({ id: 'picks', title: isBest ? 'Our picks at a glance' : 'Gear that helps with this' });
-  const calcHtml = art.calculator ? renderCalculator(art.calculator, art.calculatorOptions || {}) : '';
-  if (art.calculator) headings.unshift({ id: 'calculator', title: (art.calculatorOptions && art.calculatorOptions.title) || CALC_TITLES[art.calculator] });
 
   // FAQs
   let faqHtml = '';
@@ -644,7 +650,6 @@ ${renderHeader(articleUrl)}
 
         <div class="prose">
           ${art.intro ? applyMarkers(bust(art.intro)) : ''}
-          ${calcHtml}
           ${art.directAnswer ? `
           <div class="answer">
             <div class="answer-label">
@@ -654,6 +659,7 @@ ${renderHeader(articleUrl)}
             <p class="answer-text">${art.directAnswer}</p>
             ${isBest ? '' : renderAnswerPick(plist[0])}
           </div>` : ''}
+          ${art.calculator ? `<p class="calc-jump"><a href="#calculator">Jump to the ${escAttr(/^[A-Z][a-z]/.test(calcTitle) ? calcTitle.charAt(0).toLowerCase() + calcTitle.slice(1) : calcTitle)}</a></p>` : ''}
 
           <!-- Mobile Inline Accordion TOC -->
           <details class="toc toc-inline">
@@ -1179,7 +1185,7 @@ ${AHREFS_ANALYTICS}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page Not Found | ${SITE.name}</title>
 <meta name="robots" content="noindex, follow">
-<link rel="stylesheet" href="/assets/css/style.css?v=4.5">
+<link rel="stylesheet" href="/assets/css/style.css?v=4.6">
 </head>
 <body>
 

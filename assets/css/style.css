@@ -1548,3 +1548,8 @@ a.btn,a.btn:link,a.btn:visited,a.btn:hover,a.btn:focus,a.btn:active,
 
 /* Phones: two result tiles per row so the answer stays near the inputs */
 @media (max-width:480px){.calc{padding:1rem .9rem}.calc-results{grid-template-columns:1fr 1fr;gap:.5rem}.calc-out{padding:.6rem .65rem}.calc-val{font-size:1.25rem;overflow-wrap:anywhere}.calc-lab{font-size:.8rem}}
+
+/* Tool pages: jump link under the Direct Answer (the tool sits after the first section) */
+.calc-jump{margin:.25rem 0 1.25rem}
+.calc-jump a{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.calc-jump a::after{content:" \2193"}

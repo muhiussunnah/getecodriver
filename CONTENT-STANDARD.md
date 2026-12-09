@@ -140,6 +140,7 @@ Set `PYTHONIOENCODING=utf-8` if the console fails to print a character.
 A tool page is an info article (section 4 still applies) whose centerpiece is a working tool.
 - Set `"calculator": "<kind>"`. Build the tool as `src/calculators/<kind>.js`; the contract is in `src/calculators/README.md`.
 - The tool must do something the pages ranking now do not: personal inputs, real-world adjustments or a second useful output. Say what it does in the intro's first two sentences.
+- The tool sits inside the content: after the first H2 section by default (`calculatorAfter` moves it). Write that first section as the lead-in (definition or formula) and keep the rest of the guide below the tool.
 - Show the formula in the body, with a worked example "(our arithmetic)".
 - Defaults come from named sources (EIA, EPA, DOE, maker specs) and appear in the tool's note.
 - One section holds a reference table that answers the query without the tool, such as a conversion chart.
