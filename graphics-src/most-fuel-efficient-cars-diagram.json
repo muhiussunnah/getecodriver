@@ -1,0 +1,71 @@
+{
+  "file": "../assets/images/most-fuel-efficient-cars-class-leaders.webp",
+  "slug": "most-fuel-efficient-cars",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Class leaders vs the median model",
+  "title": "Buying the class leader saves $687 to $1,230 a year in gas",
+  "subtitle": "Yearly gas cost of the most efficient 2026-2027 model in each EPA class and of the class median model, 15,000 miles at $3.434 a gallon.",
+  "blocks": [
+    {
+      "title": "Dollars of gas per year: each bar runs from the class leader (left end) to the class median model (right end)",
+      "type": "ranges",
+      "unit": "",
+      "min": 800,
+      "max": 2500,
+      "items": [
+        {
+          "label": "Large car: Sonata Hybrid",
+          "lo": 1010.0,
+          "hi": 2239.57,
+          "text": "saves $1,230 (51 vs 23 MPG)",
+          "tone": "ok"
+        },
+        {
+          "label": "Standard SUV: Grand Highlander Hybrid",
+          "lo": 1430.83,
+          "hi": 2452.86,
+          "text": "saves $1,022 (36 vs 21 MPG)",
+          "tone": "ok"
+        },
+        {
+          "label": "Pickup: Maverick Hybrid",
+          "lo": 1355.53,
+          "hi": 2341.36,
+          "text": "saves $986 (38 vs 22 MPG)",
+          "tone": "ok"
+        },
+        {
+          "label": "Minivan: Sienna",
+          "lo": 1430.83,
+          "hi": 2341.36,
+          "text": "saves $911 (36 vs 22 MPG)",
+          "tone": "ok"
+        },
+        {
+          "label": "Small SUV: Niro Hybrid",
+          "lo": 1030.2,
+          "hi": 1907.78,
+          "text": "saves $878 (50 vs 27 MPG)",
+          "tone": "ok"
+        },
+        {
+          "label": "Midsize car: Prius",
+          "lo": 936.55,
+          "hi": 1807.37,
+          "text": "saves $871 (55 vs 28.5 MPG)",
+          "tone": "ok"
+        },
+        {
+          "label": "Compact car: Corolla Hybrid",
+          "lo": 1030.2,
+          "hi": 1717.0,
+          "text": "saves $687 (50 vs 30 MPG)",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy), best version of each model; AAA regular, Dec 12, 2026. Costs: our arithmetic"
+}

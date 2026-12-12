@@ -1,0 +1,263 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/most-fuel-efficient-cars-infographic.webp",
+  "slug": "most-fuel-efficient-cars",
+  "kicker": "EPA data as of November 2026",
+  "title": "The most fuel efficient cars of 2026-2027",
+  "subtitle": "All 234 non-plug-in models ranked by their best version, then priced at AAA averages on December 12, 2026.",
+  "hero": {
+    "value": "55 MPG",
+    "label": "combined for the 2027 Toyota Prius, the top car without a plug",
+    "note": "$937 of gas a year: 15,000 miles at $3.434 (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Top 10 by combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 60,
+      "items": [
+        {
+          "label": "2027 Toyota Prius",
+          "value": 55,
+          "text": "55 MPG",
+          "tone": "green"
+        },
+        {
+          "label": "2026 Hyundai Elantra Hybrid",
+          "value": 54,
+          "text": "54 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 Toyota Camry Hybrid",
+          "value": 51,
+          "text": "51 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 Hyundai Sonata Hybrid",
+          "value": 51,
+          "text": "51 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 Toyota Corolla Hybrid",
+          "value": 50,
+          "text": "50 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 Kia Niro Hybrid",
+          "value": 50,
+          "text": "50 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 Honda Civic Hybrid sedan",
+          "value": 49,
+          "text": "49 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2026 Honda Accord Hybrid",
+          "value": 48,
+          "text": "48 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 Lexus ES 350h",
+          "value": 46,
+          "text": "46 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 Honda Prelude",
+          "value": 44,
+          "text": "44 MPG",
+          "tone": "blue"
+        }
+      ],
+      "note": "Best version of each model, newest rated model year. The Lexus ES 350h is listed for premium gas."
+    },
+    {
+      "type": "table",
+      "title": "Most fuel efficient in each class",
+      "icon": "layers",
+      "columns": [
+        "Class",
+        "Leader",
+        "MPG",
+        "Gas per year"
+      ],
+      "rows": [
+        [
+          "Compact car",
+          "2027 Toyota Corolla Hybrid",
+          "50",
+          "$1,030"
+        ],
+        [
+          "Midsize car",
+          "2027 Toyota Prius",
+          "55",
+          "$937"
+        ],
+        [
+          "Large car",
+          "2027 Hyundai Sonata Hybrid",
+          "51",
+          "$1,010"
+        ],
+        [
+          "Small SUV",
+          "2027 Kia Niro Hybrid",
+          "50",
+          "$1,030"
+        ],
+        [
+          "Standard SUV",
+          "2027 Toyota Grand Highlander Hybrid",
+          "36",
+          "$1,431"
+        ],
+        [
+          "3-row SUV",
+          "2027 Kia Sorento Hybrid",
+          "37",
+          "$1,392"
+        ],
+        [
+          "Minivan",
+          "2026 Toyota Sienna",
+          "36",
+          "$1,431"
+        ],
+        [
+          "Pickup",
+          "2027 Ford Maverick Hybrid",
+          "38",
+          "$1,356"
+        ]
+      ],
+      "note": "15,000 miles at $3.434 for regular (our arithmetic). The 3-row list is judged by model; EPA has no seat-row field."
+    },
+    {
+      "type": "stats",
+      "title": "What the data shows",
+      "icon": "percent",
+      "items": [
+        {
+          "value": "18 of 234",
+          "label": "models reach 40 MPG; all 18 are hybrids",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "$725",
+          "label": "a year more for the same Prius in Hawaii than in Ohio",
+          "icon": "dollar",
+          "tone": "amber"
+        },
+        {
+          "value": "$687-$1,230",
+          "label": "saved a year by buying the class leader instead of the class median model",
+          "icon": "layers",
+          "tone": "blue"
+        },
+        {
+          "value": "$1,075",
+          "label": "more a year for a 24 MPG diesel pickup than a 23 MPG F-150 Hybrid",
+          "icon": "alert",
+          "tone": "red"
+        }
+      ],
+      "note": "Our analysis of EPA data and AAA prices on December 12, 2026."
+    },
+    {
+      "type": "compare",
+      "title": "Hybrids gain most in town",
+      "icon": "clock",
+      "left": {
+        "title": "City ratings",
+        "value": "59 vs 32",
+        "icon": "car",
+        "tone": "green",
+        "caption": "MPG, best hybrid vs best non-hybrid",
+        "points": [
+          "Worth $737 a year over 15,000 miles",
+          "Prius vs Honda Civic sedan"
+        ]
+      },
+      "right": {
+        "title": "Highway ratings",
+        "value": "58 vs 41",
+        "icon": "car",
+        "tone": "navy",
+        "caption": "MPG, best hybrid vs best non-hybrid",
+        "points": [
+          "Worth $368 a year over 15,000 miles",
+          "Elantra Hybrid vs Civic and Corolla"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Most efficient EVs",
+      "icon": "spark",
+      "columns": [
+        "EV",
+        "kWh/100 mi",
+        "MPGe",
+        "Range"
+      ],
+      "rows": [
+        [
+          "2027 Lucid Air Pure RWD",
+          "23.1",
+          "146",
+          "420 mi"
+        ],
+        [
+          "2027 Tesla Model 3 RWD",
+          "25.0",
+          "137",
+          "321 mi"
+        ],
+        [
+          "2027 Tesla Model Y RWD",
+          "25.0",
+          "136",
+          "321 mi"
+        ],
+        [
+          "2027 Toyota bZ FWD",
+          "25.5",
+          "131",
+          "314 mi"
+        ],
+        [
+          "2027 Subaru Uncharted FWD",
+          "25.7",
+          "129",
+          "308 mi"
+        ]
+      ],
+      "note": "Fewer kWh per 100 miles means a smaller charging bill."
+    },
+    {
+      "type": "fact",
+      "title": "How we built these numbers",
+      "icon": "info",
+      "tone": "blue",
+      "text": "Newest rated model year of each car, best version of each model, ties share a rank. Gas per year = 15,000 miles / combined MPG x the AAA national price of the fuel the car uses."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov, copy of November 29, 2026)",
+    "AAA gas price averages, December 12, 2026",
+    "Kia and Hyundai model pages (third rows)",
+    "Ranks and costs: Get Eco Driver arithmetic"
+  ]
+}
