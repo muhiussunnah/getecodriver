@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<!-- Google tag (gtag.js) & GTM container -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4NEK6JKTV1"></script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K3S3Q7WM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-4NEK6JKTV1');
+</script>
+<script src="https://analytics.ahrefs.com/analytics.js" data-key="gR1AIPBkCw5jpP6T67CjeA" async></script>
+<meta charset="utf-8">
+<meta name="yandex-verification" content="1cd8264b2c81ffaf">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Read Instant Fuel Economy on an OBD2 Scanner, With the Math | Get Eco Driver</title>
+<meta name="description" content="Instant MPG on an OBD2 scanner is speed divided by fuel flow from the MAF sensor. At 60 mph and 20 g/s of airflow, that works out to about 34.3 MPG.">
+<link rel="canonical" href="https://getecodriver.com/how-to-read-instant-fuel-economy-on-obd2-scanner/">
+<link rel="icon" type="image/x-icon" href="/favicon.ico?v=3.0">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png?v=3.0">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png?v=3.0">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/images/android-chrome-192x192.png?v=3.0">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png?v=3.0">
+<meta property="og:locale" content="en-US">
+<meta property="og:site_name" content="Get Eco Driver">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Read Instant Fuel Economy on an OBD2 Scanner, With the Math | Get Eco Driver">
+<meta property="og:description" content="Instant MPG on an OBD2 scanner is speed divided by fuel flow from the MAF sensor. At 60 mph and 20 g/s of airflow, that works out to about 34.3 MPG.">
+<meta property="og:url" content="https://getecodriver.com/how-to-read-instant-fuel-economy-on-obd2-scanner/">
+<meta property="og:image" content="https://getecodriver.com/assets/images/how-to-read-instant-fuel-economy-on-obd2-scanner-infographic.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1F4D3A">
+<link rel="stylesheet" href="/assets/css/style.css?v=4.6">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Get Eco Driver","url":"https://getecodriver.com","description":"Master eco-friendly driving, EV charging optimization, hybrid powertrain management, and fuel-saving techniques with engineering-backed guides."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Read Instant Fuel Economy on an OBD2 Scanner, With the Math","description":"Instant MPG on an OBD2 scanner is speed divided by fuel flow from the MAF sensor. At 60 mph and 20 g/s of airflow, that works out to about 34.3 MPG.","mainEntityOfPage":"https://getecodriver.com/how-to-read-instant-fuel-economy-on-obd2-scanner/","datePublished":"2026-12-11T19:02:39+00:00","dateModified":"2026-12-11T19:02:39+00:00","author":{"@type":"Person","name":"EcoDriver Editorial Board"},"publisher":{"@type":"Organization","name":"Get Eco Driver","url":"https://getecodriver.com"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://getecodriver.com"},{"@type":"ListItem","position":2,"name":"Fuel Economy & Hypermiling","item":"https://getecodriver.com/fuel-economy-and-hypermiling/"},{"@type":"ListItem","position":3,"name":"How to Read Instant Fuel Economy on an OBD2 Scanner, With the Math","item":"https://getecodriver.com/how-to-read-instant-fuel-economy-on-obd2-scanner/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the MAF to MPG formula?","acceptedAnswer":{"@type":"Answer","text":"MPG = 11.43 x mph / MAF in grams per second, or 7.10 x km/h / MAF (our arithmetic). It assumes a 14.7:1 air-fuel ratio and 6.17 lb per gallon. At 60 mph and 20 g/s, the result is about 34.3 MPG."}},{"@type":"Question","name":"Can any OBD2 scanner show MPG?","acceptedAnswer":{"@type":"Answer","text":"Only tools that read live data and calculate fuel economy show MPG. Examples are a Bluetooth adapter with Car Scanner, OBD Fusion or Torque, or a dash gauge such as the ScanGauge II or ScanGauge 3."}},{"@type":"Question","name":"Is instant MPG or average MPG more useful?","acceptedAnswer":{"@type":"Answer","text":"Use instant MPG to see the cost of each habit, such as a hard launch, and average MPG to judge the car. Average MPG over a full tank is the number to compare with pump math and the EPA rating."}},{"@type":"Question","name":"Does an OBD2 MPG reading work on a diesel?","acceptedAnswer":{"@type":"Answer","text":"Apps handle diesel through the fuel-type setting in the vehicle profile; Torque's wiki says its MPG math depends on that setting. The 14.7:1 airflow method described here is for gasoline engines, so set the fuel type correctly before trusting the number."}},{"@type":"Question","name":"Can I leave an OBD2 adapter plugged in?","acceptedAnswer":{"@type":"Answer","text":"For a few days, usually yes. Veepeak says its adapter can stay in if the battery is healthy or the car is driven often, but should be removed if the car sits for more than a week."}}]}</script>
+
+</head>
+<body class="is-post">
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="/" aria-label="Get Eco Driver"><picture><source srcset="/assets/images/logo.webp?v=3.0" type="image/webp"><img src="/assets/images/logo.png?v=3.0" alt="Get Eco Driver" class="site-logo-img" width="260" height="52"></picture></a>
+<nav class="nav" aria-label="Main"><a href="/">Home</a><a href="/ev-charging-and-range/">EV Charging & Range</a><a href="/fuel-economy-and-hypermiling/">Fuel Economy & Hypermiling</a><a href="/hybrid-powertrains/">Hybrid Powertrains</a><a href="/eco-maintenance-and-gear/">Eco Maintenance & Gear</a><a href="/calculators/">Calculators</a></nav>
+<details class="menu"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="m-open">Menu</span><span class="m-close">Close</span></summary><nav aria-label="Main menu"><a href="/">Home</a><a href="/ev-charging-and-range/">EV Charging & Range</a><a href="/fuel-economy-and-hypermiling/">Fuel Economy & Hypermiling</a><a href="/hybrid-powertrains/">Hybrid Powertrains</a><a href="/eco-maintenance-and-gear/">Eco Maintenance & Gear</a><a href="/calculators/">Calculators</a></nav></details>
+</div></header>
+
+<main id="main" class="wrap">
+  <nav class="crumbs sr-only" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li><a href="/fuel-economy-and-hypermiling/">Fuel Economy & Hypermiling</a></li>
+      <li aria-current="page">How to Read Instant Fuel Economy on an OBD2 Scanner, With the Math</li>
+    </ol>
+  </nav>
+
+  <div class="layout has-toc">
+    <!-- 1. LEFT STICKY COLUMN: Table of Contents & Amazon Earning Box -->
+    <aside class="toc-col">
+      <div class="toc-stick">
+        <nav class="toc-side" aria-label="On this page">
+          <p class="toc-title">On this page</p>
+          <ol>
+            <li><a href="#picks">Gear that helps with this</a></li><li><a href="#how-does-an-obd2-scanner-calculate-instant-mpg">How does an OBD2 scanner calculate instant MPG?</a></li><li><a href="#what-is-the-formula-for-instant-mpg-from-maf-and-speed">What is the formula for instant MPG from MAF and speed?</a></li><li><a href="#how-do-you-read-instant-fuel-economy-in-an-obd2-app">How do you read instant fuel economy in an OBD2 app?</a></li><li><a href="#which-obd2-gauges-show-instant-mpg-without-a-phone">Which OBD2 gauges show instant MPG without a phone?</a></li><li><a href="#why-does-instant-mpg-differ-from-the-mpg-you-calculate-at-the-pump">Why does instant MPG differ from the MPG you calculate at the pump?</a></li><li><a href="#what-do-0-mpg-and-9999-mpg-mean-on-an-obd2-gauge">What do 0 MPG and 9999 MPG mean on an OBD2 gauge?</a></li><li><a href="#how-can-instant-mpg-help-you-use-less-fuel">How can instant MPG help you use less fuel?</a></li><li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+          </ol>
+        </nav>
+        <aside class="toc-earn" aria-label="Earning information">
+          <p class="toc-earn-title">Earning information</p>
+          <p>As an Amazon Associate, we earn from qualifying purchases, at no extra cost to you.</p>
+        </aside>
+      </div>
+    </aside>
+
+    <!-- 2. CENTER MAIN COLUMN: Article Header & Prose -->
+    <div>
+      <article class="article">
+        <span class="kicker">Fuel Economy & Hypermiling</span>
+        <h1>How to Read Instant Fuel Economy on an OBD2 Scanner, With the Math</h1>
+        <p class="meta">Updated on <time datetime="2026-12-11T19:02:39+00:00">December 11, 2026</time> · By <a href="/about-us/">EcoDriver Editorial Board</a> · <span>8 min read</span></p>
+        <p class="disclosure-inline">As an Amazon Associate, we earn from qualifying purchases, at no extra cost to you.</p>
+
+        <div class="prose">
+          <p>Instant fuel economy on an OBD2 scanner is your speed divided by the fuel the engine burns at that moment. Most apps and gauges work it out from two standard readings: mass airflow and vehicle speed. A <a class="amz" href="https://www.amazon.com/s?k=Veepeak%20OBDCheck%20BLE%2B%20Bluetooth%20OBD2&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank"><b>Bluetooth OBD2 adapter</b></a> and a phone app are enough to see it live.</p><p>This guide shows which readings the number comes from, the formula with a worked example, how to set up an app, and why the result never quite matches the MPG you work out at the pump.</p>
+          
+          <div class="answer">
+            <div class="answer-label">
+              <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path class="frame" d="M12 6h8M16 3v3M10 9h12l-1.5 3h-9z"/><rect class="frame" x="10" y="12" width="12" height="13" rx="3"/><ellipse class="glow" cx="16" cy="18.5" rx="3" ry="4"/><path class="frame" d="M9 28h14"/></svg>
+              Direct Answer
+            </div>
+            <p class="answer-text">An OBD2 scanner shows instant fuel economy by reading two standard PIDs: vehicle speed (PID 0D) and mass airflow (PID 10, in grams per second). It divides the airflow by the 14.7:1 air-fuel ratio of gasoline to get fuel flow, converts grams to gallons, then divides speed by gallons per hour. At 60 mph and 20 g/s of airflow, that is about 34.3 MPG (our arithmetic).</p>
+            <div class="answer-pick">
+  <a class="ap-img" href="https://www.amazon.com/s?k=Veepeak%20OBDCheck%20BLE%2B%20Bluetooth%20OBD2&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank" tabindex="-1" aria-hidden="true"><img src="/assets/images/products/veepeak-scanner.webp" alt="Veepeak OBDCheck BLE+ Bluetooth OBD2 Adapter" width="72" height="72" loading="lazy" decoding="async"></a>
+  <div><p class="ap-kicker">Our top pick for this</p><p class="ap-name"><a href="https://www.amazon.com/s?k=Veepeak%20OBDCheck%20BLE%2B%20Bluetooth%20OBD2&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">Veepeak OBDCheck BLE+ Bluetooth OBD2 Adapter</a></p><p class="ap-score"><b>9.6</b>/10 our score</p></div>
+  <a class="btn" href="https://www.amazon.com/s?k=Veepeak%20OBDCheck%20BLE%2B%20Bluetooth%20OBD2&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">See it on Amazon</a>
+</div>
+          </div>
+          
+
+          <!-- Mobile Inline Accordion TOC -->
+          <details class="toc toc-inline">
+            <summary>On this page <span class="count">(9 sections)</span></summary>
+            <ol>
+              <li><a href="#picks">Gear that helps with this</a></li><li><a href="#how-does-an-obd2-scanner-calculate-instant-mpg">How does an OBD2 scanner calculate instant MPG?</a></li><li><a href="#what-is-the-formula-for-instant-mpg-from-maf-and-speed">What is the formula for instant MPG from MAF and speed?</a></li><li><a href="#how-do-you-read-instant-fuel-economy-in-an-obd2-app">How do you read instant fuel economy in an OBD2 app?</a></li><li><a href="#which-obd2-gauges-show-instant-mpg-without-a-phone">Which OBD2 gauges show instant MPG without a phone?</a></li><li><a href="#why-does-instant-mpg-differ-from-the-mpg-you-calculate-at-the-pump">Why does instant MPG differ from the MPG you calculate at the pump?</a></li><li><a href="#what-do-0-mpg-and-9999-mpg-mean-on-an-obd2-gauge">What do 0 MPG and 9999 MPG mean on an OBD2 gauge?</a></li><li><a href="#how-can-instant-mpg-help-you-use-less-fuel">How can instant MPG help you use less fuel?</a></li><li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+            </ol>
+          </details>
+
+          
+          <div class="takeaways-box">
+            <h2>Key takeaways</h2>
+            <ul>
+              <li><b>Formula:</b> instant MPG = 11.43 x mph / MAF in g/s, or 7.10 x km/h / MAF (our arithmetic, at 14.7:1 and 6.17 lb per gallon).</li><li><b>Example:</b> 60 mph with 20 g/s of airflow burns 1.75 gallons an hour, which is about 34.3 MPG.</li><li><b>Two PIDs:</b> speed (0D, km/h) and mass airflow (10, g/s) are standard SAE J1979 readings.</li><li><b>Accuracy:</b> AAA found in-dash MPG displays off by 2.3% on average, and one read 6.4% high.</li><li><b>Best use:</b> watch instant MPG to change habits, and judge your real MPG over a full tank.</li>
+            </ul>
+          </div>
+
+          <section class="glance" id="picks" aria-label="Gear that helps with this">
+  <p class="glance-title">Gear that helps with this</p>
+  <ol class="g-top">
+    <li class="g-card"><span class="g-rank">1</span>
+      <a class="g-img" href="https://www.amazon.com/s?k=Veepeak%20OBDCheck%20BLE%2B%20Bluetooth%20OBD2&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank" tabindex="-1" aria-hidden="true"><img src="/assets/images/products/veepeak-scanner.webp" alt="Veepeak OBDCheck BLE+ Bluetooth OBD2 Adapter" width="140" height="140" loading="lazy" decoding="async"></a>
+      <div class="g-body">
+        <span class="badge">Best for instant MPG in a phone app</span>
+        <p class="g-name"><a href="https://www.amazon.com/s?k=Veepeak%20OBDCheck%20BLE%2B%20Bluetooth%20OBD2&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">Veepeak OBDCheck BLE+ Bluetooth OBD2 Adapter</a></p>
+        <p class="g-score"><b>9.6</b>/10 our score</p>
+        <a class="btn" href="https://www.amazon.com/s?k=Veepeak%20OBDCheck%20BLE%2B%20Bluetooth%20OBD2&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">See it on Amazon</a>
+      </div>
+    </li>
+    <li class="g-card"><span class="g-rank">2</span>
+      <a class="g-img" href="https://www.amazon.com/s?k=OBDLink%20MX%2B%20Bluetooth%20OBD2%20scanner&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank" tabindex="-1" aria-hidden="true"><img src="/assets/images/products/obdlink-mx-plus.svg" alt="Illustration of the OBDLink MX+ Bluetooth OBD2 Scanner" width="140" height="140" loading="lazy" decoding="async"></a>
+      <div class="g-body">
+        <span class="badge">Best for an adapter that can stay plugged in</span>
+        <p class="g-name"><a href="https://www.amazon.com/s?k=OBDLink%20MX%2B%20Bluetooth%20OBD2%20scanner&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">OBDLink MX+ Bluetooth OBD2 Scanner</a></p>
+        <p class="g-score"><b>9.4</b>/10 our score</p>
+        <a class="btn" href="https://www.amazon.com/s?k=OBDLink%20MX%2B%20Bluetooth%20OBD2%20scanner&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">See it on Amazon</a>
+      </div>
+    </li>
+    <li class="g-card"><span class="g-rank">3</span>
+      <a class="g-img" href="https://www.amazon.com/s?k=ScanGauge%20II%20fuel%20economy%20gauge&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank" tabindex="-1" aria-hidden="true"><img src="/assets/images/products/scangauge-computer.webp" alt="ScanGauge II Real-Time MPG Gauge" width="140" height="140" loading="lazy" decoding="async"></a>
+      <div class="g-body">
+        <span class="badge">Best for live MPG feedback while you drive</span>
+        <p class="g-name"><a href="https://www.amazon.com/s?k=ScanGauge%20II%20fuel%20economy%20gauge&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">ScanGauge II Real-Time MPG Gauge</a></p>
+        <p class="g-score"><b>9.3</b>/10 our score</p>
+        <a class="btn" href="https://www.amazon.com/s?k=ScanGauge%20II%20fuel%20economy%20gauge&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">See it on Amazon</a>
+      </div>
+    </li></ol>
+  <p class="score-note">Scores compare each listing's published specs with the job in this guide. We do not run lab tests on these units.</p>
+</section>
+          <h2 id="how-does-an-obd2-scanner-calculate-instant-mpg">How does an OBD2 scanner calculate instant MPG?</h2>
+<p>An OBD2 scanner calculates instant MPG from vehicle speed and mass airflow. It assumes the engine burns gasoline at the 14.7:1 air-fuel ratio, so the airflow tells it how much fuel is going in. Speed divided by that fuel flow is instant MPG.</p><p>The car does not send MPG over the standard OBD2 link. It sends raw sensor readings, called PIDs, and the app does the math. These are the standard mode 01 PIDs that matter, as listed in the SAE J1979 table published by CSS Electronics:</p><div class="scroll"><table><thead><tr><th>PID (mode 01)</th><th>Reading</th><th>Unit</th><th>Scaling</th></tr></thead><tbody><tr><td>0D</td><td>Vehicle speed</td><td>km/h</td><td>Raw value, 0 to 255</td></tr><tr><td>10</td><td>Mass airflow (MAF)</td><td>g/s</td><td>0.01 x raw value</td></tr><tr><td>5E</td><td>Engine fuel rate</td><td>L/h</td><td>0.05 x raw value</td></tr><tr><td>06 and 07</td><td>Short- and long-term fuel trim, bank 1</td><td>%</td><td>-100 + raw / 1.28</td></tr></tbody></table></div><p>The 14.7 comes from chemistry. The Department of Energy's fuel properties table lists the stoichiometric air-fuel ratio of gasoline as 14.7 by weight. That is the mix that burns all the fuel with all the oxygen. The SAE study cited below found that airflow data closely matched measured fuel use while engines ran at this ratio.</p><p>The standard also defines PID 5E, engine fuel rate in liters per hour. When a car reports it, an app can read fuel flow directly and skip the airflow step.</p>
+<h2 id="what-is-the-formula-for-instant-mpg-from-maf-and-speed">What is the formula for instant MPG from MAF and speed?</h2>
+<p>The formula is instant MPG = 11.43 x speed in mph / MAF in grams per second. With speed in km/h, as the PID reports it, the constant is 7.10 (our arithmetic). Both come from the 14.7:1 air-fuel ratio and a gasoline weight of 6.17 lb per gallon.</p><figure class="diagram"><img src="/assets/images/how-to-read-instant-fuel-economy-on-obd2-scanner-maf-formula.webp?v=3.0" alt="Diagram: how an OBD2 app turns airflow into instant MPG. 20 grams per second of air divided by 14.7 is 1.36 grams of fuel per second, 4,898 grams per hour, or 1.75 gallons per hour at 2,799 grams per gallon. 60 mph divided by 1.75 gallons per hour is 34.3 MPG. At 60 mph, 10 g/s gives 68.6 MPG, 15 g/s 45.7, 20 g/s 34.3, 25 g/s 27.4, 30 g/s 22.9 and 40 g/s 17.1 MPG." width="1600" height="900" loading="lazy" decoding="async"><figcaption>From mass airflow and speed to instant MPG, step by step (our arithmetic).</figcaption></figure><p>Here is the worked example, step by step (our arithmetic):</p><ol><li><b>Fuel flow:</b> 20 g/s of air divided by 14.7 is 1.36 g of fuel per second.</li><li><b>Per hour:</b> 1.36 g/s x 3,600 seconds is 4,898 g of fuel per hour.</li><li><b>Gallons per hour:</b> one gallon at 6.17 lb weighs about 2,799 g (6.17 x 453.6). 4,898 divided by 2,799 is 1.75 gallons per hour.</li><li><b>MPG:</b> 60 mph divided by 1.75 gallons per hour is 34.3 MPG.</li></ol><p>The same math at 60 mph with other airflow readings gives this table (our arithmetic):</p><div class="scroll"><table><thead><tr><th>Airflow (MAF)</th><th>Fuel burned</th><th>Instant MPG at 60 mph</th></tr></thead><tbody><tr><td>10 g/s</td><td>0.88 gal/h</td><td>68.6 MPG</td></tr><tr><td>15 g/s</td><td>1.31 gal/h</td><td>45.7 MPG</td></tr><tr><td>20 g/s</td><td>1.75 gal/h</td><td>34.3 MPG</td></tr><tr><td>25 g/s</td><td>2.19 gal/h</td><td>27.4 MPG</td></tr><tr><td>30 g/s</td><td>2.63 gal/h</td><td>22.9 MPG</td></tr><tr><td>40 g/s</td><td>3.50 gal/h</td><td>17.1 MPG</td></tr></tbody></table></div><p>The gasoline weight is an assumption. The DOE table gives a range of 6.0 to 6.5 lb per gallon. At 6.0 lb the example drops to 33.3 MPG, and at 6.5 lb it rises to 36.1 MPG (our arithmetic). That spread alone is about -3% to +5%.</p>
+<h2 id="how-do-you-read-instant-fuel-economy-in-an-obd2-app">How do you read instant fuel economy in an OBD2 app?</h2>
+<p>Plug a Bluetooth OBD2 adapter into the port under the dashboard, connect it inside an app, and add an instant MPG gauge to a dashboard. Do the setup while parked. The steps are the same in most apps.</p><ol><li>Find the OBD2 port under the dashboard. Cars and light trucks made for the US since 1996 have one, according to Veepeak.</li><li>Plug in the adapter and switch the ignition on.</li><li>Connect from the app. Veepeak says iPhones use Bluetooth LE and connect inside the app, not from the phone's Bluetooth menu.</li><li>Fill in the vehicle profile: fuel type and engine size in liters. Torque's wiki says to enter a 1.6-liter engine as 1.6, not 1600.</li><li>Add gauges for instant MPG, average MPG and gallons per hour.</li><li>Reset the trip or average at a fill-up, so the average covers a whole tank.</li></ol><div class="scroll"><table><thead><tr><th>App</th><th>Phones</th><th>Notes</th></tr></thead><tbody><tr><td>Car Scanner ELM OBD2</td><td>iOS and Android</td><td>Mostly free; trip computer and live data</td></tr><tr><td>OBD Fusion</td><td>iOS and Android</td><td>Paid; custom dashboards and fuel economy estimates</td></tr><tr><td>Torque Lite and Torque Pro</td><td>Android only</td><td>Pro is paid; MPG settings in the vehicle profile</td></tr><tr><td>OBDLink app</td><td>iPhone, iPad and Android</td><td>Estimates fuel economy; maps trips in real time</td></tr></tbody></table></div><p>Veepeak lists Car Scanner, OBD Fusion and Torque as compatible with its adapter. Veepeak also advises unplugging the adapter if the car will sit for more than a week.</p><aside class="pbox" aria-label="Recommended product">
+  <a href="https://www.amazon.com/s?k=Veepeak%20OBDCheck%20BLE%2B%20Bluetooth%20OBD2&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank" tabindex="-1" aria-hidden="true"><img src="/assets/images/products/veepeak-scanner.webp" alt="Veepeak OBDCheck BLE+ Bluetooth OBD2 Adapter" width="96" height="96" loading="lazy" decoding="async"></a>
+  <div><p class="ap-kicker">Recommended for this step</p><p class="pbox-name"><a href="https://www.amazon.com/s?k=Veepeak%20OBDCheck%20BLE%2B%20Bluetooth%20OBD2&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">Veepeak OBDCheck BLE+ Bluetooth OBD2 Adapter</a> <span class="pbox-score"><b>9.6</b>/10</span></p>
+  <p class="why">A small Bluetooth adapter sends live engine data to a phone app, so you can log MPG, fuel trims and trouble codes.</p>
+  <a class="btn" href="https://www.amazon.com/s?k=Veepeak%20OBDCheck%20BLE%2B%20Bluetooth%20OBD2&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">See it on Amazon</a></div>
+</aside><p>An adapter that sleeps on its own is easier to leave in place. OBDLink says the MX+ has automatic sleep and wake-up and a BatterySaver mode that draws 2 mA.</p><aside class="pbox" aria-label="Recommended product">
+  <a href="https://www.amazon.com/s?k=OBDLink%20MX%2B%20Bluetooth%20OBD2%20scanner&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank" tabindex="-1" aria-hidden="true"><img src="/assets/images/products/obdlink-mx-plus.svg" alt="Illustration of the OBDLink MX+ Bluetooth OBD2 Scanner" width="96" height="96" loading="lazy" decoding="async"></a>
+  <div><p class="ap-kicker">Recommended for this step</p><p class="pbox-name"><a href="https://www.amazon.com/s?k=OBDLink%20MX%2B%20Bluetooth%20OBD2%20scanner&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">OBDLink MX+ Bluetooth OBD2 Scanner</a> <span class="pbox-score"><b>9.4</b>/10</span></p>
+  <p class="why">A Bluetooth OBD2 adapter with automatic sleep, so it can stay in the port and feed instant MPG, speed and airflow to a phone app.</p>
+  <a class="btn" href="https://www.amazon.com/s?k=OBDLink%20MX%2B%20Bluetooth%20OBD2%20scanner&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">See it on Amazon</a></div>
+</aside>
+<h2 id="which-obd2-gauges-show-instant-mpg-without-a-phone">Which OBD2 gauges show instant MPG without a phone?</h2>
+<p>Dash-mounted gauges such as the ScanGauge II and ScanGauge 3 show instant MPG on their own screen, with no phone or app. They read the same OBD2 data and do the same airflow math.</p><p>The ScanGauge II manual says its instant fuel economy updates about every 2 seconds at the normal rate. Both models also show average MPG, gallons per hour and cost per mile, and both let you correct the fuel calculation with the gallons from each fill-up.</p><aside class="pbox" aria-label="Recommended product">
+  <a href="https://www.amazon.com/s?k=ScanGauge%20II%20fuel%20economy%20gauge&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank" tabindex="-1" aria-hidden="true"><img src="/assets/images/products/scangauge-computer.webp" alt="ScanGauge II Real-Time MPG Gauge" width="96" height="96" loading="lazy" decoding="async"></a>
+  <div><p class="ap-kicker">Recommended for this step</p><p class="pbox-name"><a href="https://www.amazon.com/s?k=ScanGauge%20II%20fuel%20economy%20gauge&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">ScanGauge II Real-Time MPG Gauge</a> <span class="pbox-score"><b>9.3</b>/10</span></p>
+  <p class="why">Instant MPG on the dash turns fuel-saving habits into numbers you can see change as you lift off the throttle.</p>
+  <a class="btn" href="https://www.amazon.com/s?k=ScanGauge%20II%20fuel%20economy%20gauge&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">See it on Amazon</a></div>
+</aside><p>The ScanGauge 3 shows up to 9 gauges at once on a touch screen, against 4 on the ScanGauge II. See <a href="/scangauge-ii-vs-scangauge-3-differences-review/">ScanGauge II vs ScanGauge 3</a> for the full spec comparison.</p><p>Mount any screen where it does not block your view or sit over an airbag. The ScanGauge manuals say settings should only be changed when it is safe, and the same goes for a phone app.</p>
+<h2 id="why-does-instant-mpg-differ-from-the-mpg-you-calculate-at-the-pump">Why does instant MPG differ from the MPG you calculate at the pump?</h2>
+<p>Instant MPG is an estimate built on fixed assumptions, while pump MPG measures fuel you actually bought. AAA tested in-dash displays on 2018-2020 model-year cars in 2021 and found an average error of 2.3% (0.7 MPG); one display read 6.4% (2.2 MPG) high.</p><p>AAA also found that errors varied a lot over short distances, even when a display was accurate over the full test. OBD2 apps face the same limits, plus a few of their own:</p><ul><li><b>The engine is not always at 14.7:1.</b> The SAE study below needed extra corrections for cold starts and for fuel cut-off while slowing down.</li><li><b>Ethanol changes the math.</b> The DOE table lists ethanol's stoichiometric ratio as 9:1, so blended gasoline needs slightly less air per pound of fuel.</li><li><b>Fuel weight varies.</b> The 6.0 to 6.5 lb per gallon range alone moves the result by several percent.</li><li><b>Everything rests on the MAF reading.</b> Keep the sensor clean; see <a href="/how-to-clean-mass-air-flow-sensor-to-improve-mpg/">how to clean a MAF sensor</a>.</li><li><b>Speed can be off.</b> The ScanGauge manuals let you correct speed for tire size and tire wear, because both change the speed the car reports.</li></ul><p>Research backs this up. A 2014 SAE paper by Eastern Research Group and the ICCT found that standard PIDs gave cumulative fuel use about 3% and 13% lower than injector-based data on two vehicles. Adding corrections for cold starts and fuel cut-off brought OBD estimates within 3% of dynamometer results.</p><p>The fix is to check the gauge against the pump. Fill up, drive a full tank, and divide miles by gallons in the <a href="/mpg-calculator/">MPG calculator</a>.</p>
+<h2 id="what-do-0-mpg-and-9999-mpg-mean-on-an-obd2-gauge">What do 0 MPG and 9999 MPG mean on an OBD2 gauge?</h2>
+<p>0 MPG at a stop is normal, because the car burns fuel while covering no distance. A huge reading such as 9999 MPG usually means the injectors are off while you coast, so almost no fuel is flowing.</p><p>At a standstill, gallons per hour is the more useful number. fueleconomy.gov says idling can use a quarter to half a gallon per hour, depending on engine size and air conditioner use.</p><p>The ScanGauge manuals explain the coasting case. Many cars turn off the injectors during fuel cut-off. The gauge tries to detect it from the closed-loop status and throttle position, and a wrong guess shows as 9999 MPG.</p><p>Cars without a MAF sensor need another route. Apps then estimate airflow from other sensors plus your engine size and a volumetric efficiency setting. Torque's wiki says modern vehicles are typically around 85% volumetric efficiency, and suggests adjusting that figure first if MPG looks wrong.</p>
+<h2 id="how-can-instant-mpg-help-you-use-less-fuel">How can instant MPG help you use less fuel?</h2>
+<p>Instant MPG helps when you act on it. fueleconomy.gov cites a study in which drivers who used feedback devices to save fuel improved gas mileage by about 10%, while drivers in general gained about 3%.</p><p>The live number makes waste visible. fueleconomy.gov says aggressive driving can lower gas mileage by roughly 15% to 30% at highway speeds and 10% to 40% in stop-and-go traffic.</p><ul><li>Accelerate gently and watch how far instant MPG falls on a hard launch.</li><li>Lift early for red lights; on cars that cut fuel while coasting, the reading jumps.</li><li>Compare cruising speeds on the same road; mileage usually drops quickly above 50 mph.</li></ul><p>For the speed side, see <a href="/most-fuel-efficient-highway-speed/">the most fuel-efficient highway speed</a>. For every other fix, start with <a href="/how-to-get-better-gas-mileage/">how to get better gas mileage</a>.</p>
+
+          <figure class="infographic" id="infographic">
+  <img src="/assets/images/how-to-read-instant-fuel-economy-on-obd2-scanner-infographic.webp" alt="Infographic: how an OBD2 scanner shows instant MPG. 60 mph with 20 grams per second of airflow is about 34.3 MPG (our arithmetic: 11.43 x mph / MAF). The PIDs: 0D vehicle speed in km/h, 10 mass airflow in g/s, 5E engine fuel rate in L/h. Steps: divide air by 14.7, convert grams to gallons at about 2,799 g per gallon, divide speed by fuel flow. At 60 mph, 10 g/s is 68.6 MPG, 20 g/s 34.3, 30 g/s 22.9 and 40 g/s 17.1. AAA found in-dash displays off by 2.3% on average and up to 6.4%." width="1200" height="3304" loading="lazy" decoding="async">
+  <figcaption>Instant MPG from OBD2 data, in one image. Free to share with a link back to Get Eco Driver.
+    <details class="embed"><summary>Embed this infographic</summary><textarea readonly rows="4" onclick="this.select()">&lt;a href=&quot;https://getecodriver.com/how-to-read-instant-fuel-economy-on-obd2-scanner/&quot;>&lt;img src=&quot;https://getecodriver.com/assets/images/how-to-read-instant-fuel-economy-on-obd2-scanner-infographic.webp&quot; alt=&quot;Infographic: how an OBD2 scanner shows instant MPG. 60 mph with 20 grams per second of airflow is about 34.3 MPG (our arithmetic: 11.43 x mph / MAF). The PIDs: 0D vehicle speed in km/h, 10 mass airflow in g/s, 5E engine fuel rate in L/h. Steps: divide air by 14.7, convert grams to gallons at about 2,799 g per gallon, divide speed by fuel flow. At 60 mph, 10 g/s is 68.6 MPG, 20 g/s 34.3, 30 g/s 22.9 and 40 g/s 17.1. AAA found in-dash displays off by 2.3% on average and up to 6.4%.&quot; width=&quot;1200&quot; height=&quot;3304&quot; style=&quot;max-width:100%;height:auto&quot;>&lt;/a>&lt;br>Infographic by &lt;a href=&quot;https://getecodriver.com/&quot;>Get Eco Driver&lt;/a></textarea></details>
+  </figcaption>
+</figure>
+          <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <h3>What is the MAF to MPG formula?</h3>
+        <p>MPG = 11.43 x mph / MAF in grams per second, or 7.10 x km/h / MAF (our arithmetic). It assumes a 14.7:1 air-fuel ratio and 6.17 lb per gallon. At 60 mph and 20 g/s, the result is about 34.3 MPG.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can any OBD2 scanner show MPG?</h3>
+        <p>Only tools that read live data and calculate fuel economy show MPG. Examples are a Bluetooth adapter with Car Scanner, OBD Fusion or Torque, or a dash gauge such as the ScanGauge II or ScanGauge 3.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is instant MPG or average MPG more useful?</h3>
+        <p>Use instant MPG to see the cost of each habit, such as a hard launch, and average MPG to judge the car. Average MPG over a full tank is the number to compare with pump math and the EPA rating.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Does an OBD2 MPG reading work on a diesel?</h3>
+        <p>Apps handle diesel through the fuel-type setting in the vehicle profile; Torque's wiki says its MPG math depends on that setting. The 14.7:1 airflow method described here is for gasoline engines, so set the fuel type correctly before trusting the number.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can I leave an OBD2 adapter plugged in?</h3>
+        <p>For a few days, usually yes. Veepeak says its adapter can stay in if the battery is healthy or the car is driven often, but should be removed if the car sits for more than a week.</p>
+      </div>
+          <section class="topic-links" aria-labelledby="more-in-topic">
+  <h2 id="more-in-topic">More in Measuring real MPG and fuel trims</h2>
+  <ul><li class="topic-lead"><span class="topic-tag">Start here</span><a href="/mpg-calculator/">MPG Calculator: Work Out Your Real Fuel Economy and Cost per Mile</a></li><li><a href="/scangauge-ii-vs-scangauge-3-differences-review/">ScanGauge II vs ScanGauge 3: Yes, the 3 Exists. Here Is What Changed</a></li><li><a href="/gas-cost-calculator/">Gas Cost Calculator: Trip Fuel Cost Adjusted for Speed and Load</a></li><li><a href="/mpg-to-l-100km/">MPG to L/100km Converter: Convert Both Ways, Plus a 10-60 MPG Chart</a></li><li><a href="/mpg-to-km-per-liter/">MPG to km/L Converter: Multiply by 0.425 (and km/L to MPG)</a></li></ul>
+  <p class="topic-hub">Part of our <a href="/fuel-economy-and-hypermiling/">Fuel Economy & Hypermiling guides</a>.</p>
+</section>
+          <section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">Sources</h2><ol><li><a href="https://www.csselectronics.com/pages/obd2-pid-table-on-board-diagnostics-j1979" rel="nofollow noopener" target="_blank">CSS Electronics: OBD2 PID table (SAE J1979 mode 01)</a></li><li><a href="https://webarchive.library.unt.edu/web/20120915084148/http://www.eere.energy.gov/afdc/pdfs/fueltable.pdf" rel="nofollow noopener" target="_blank">US DOE Alternative Fuels Data Center: Properties of fuels (stoichiometric ratio, density)</a></li><li><a href="https://newsroom.aaa.com/wp-content/uploads/2021/07/Accuracy-of-In-Dash-Fuel-Economy-Displays-Fact-Sheet-FINAL-7-12-21.pdf" rel="nofollow noopener" target="_blank">AAA: Accuracy of in-dash fuel economy displays, fact sheet (July 2021)</a></li><li><a href="https://saemobilus.sae.org/content/2014-01-1623" rel="nofollow noopener" target="_blank">SAE 2014-01-1623: In-use fuel economy and CO2 measurement using OBD data (ERG and ICCT)</a></li><li><a href="https://cdn.shopify.com/s/files/1/0596/9123/7423/files/OBDCheck_BLE_Plus_User_Instructions-English.pdf" rel="nofollow noopener" target="_blank">Veepeak: OBDCheck BLE+ user instructions</a></li><li><a href="https://wiki.torque-bhp.com/view/MPG" rel="nofollow noopener" target="_blank">Torque wiki: MPG settings</a></li><li><a href="https://www.scangauge.com/support/pdfs/SGIIManual.pdf" rel="nofollow noopener" target="_blank">Linear Logic: ScanGauge II user manual</a></li><li><a href="https://www.fueleconomy.gov/feg/driveHabits.jsp" rel="nofollow noopener" target="_blank">fueleconomy.gov: Driving more efficiently</a></li><li>Formula constants, worked example and MPG table: Get Eco Driver arithmetic</li></ol></section>
+        </div>
+      </article>
+    </div>
+
+    <!-- 3. RIGHT STICKY COLUMN: Our top picks -->
+    <aside class="rail-col" aria-label="Products in this guide">
+  <div class="rail">
+    <p class="rail-title">Products in this guide</p>
+    <ol class="rail-list">
+    <li class="rail-row"><span class="rail-rank">1</span>
+      <img src="/assets/images/products/veepeak-scanner.webp" alt="Veepeak OBDCheck BLE+ Bluetooth OBD2 Adapter" width="64" height="64" loading="lazy" decoding="async">
+      <div class="rail-body">
+        <a class="rail-name" href="https://www.amazon.com/s?k=Veepeak%20OBDCheck%20BLE%2B%20Bluetooth%20OBD2&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">Veepeak OBDCheck BLE+</a>
+        <span class="rail-meta"><span class="rail-score"><b>9.6</b>/10 our score</span><a class="rail-go" href="https://www.amazon.com/s?k=Veepeak%20OBDCheck%20BLE%2B%20Bluetooth%20OBD2&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">Check it</a></span>
+      </div>
+    </li>
+    <li class="rail-row"><span class="rail-rank">2</span>
+      <img src="/assets/images/products/obdlink-mx-plus.svg" alt="Illustration of the OBDLink MX+ Bluetooth OBD2 Scanner" width="64" height="64" loading="lazy" decoding="async">
+      <div class="rail-body">
+        <a class="rail-name" href="https://www.amazon.com/s?k=OBDLink%20MX%2B%20Bluetooth%20OBD2%20scanner&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">OBDLink MX+</a>
+        <span class="rail-meta"><span class="rail-score"><b>9.4</b>/10 our score</span><a class="rail-go" href="https://www.amazon.com/s?k=OBDLink%20MX%2B%20Bluetooth%20OBD2%20scanner&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">Check it</a></span>
+      </div>
+    </li>
+    <li class="rail-row"><span class="rail-rank">3</span>
+      <img src="/assets/images/products/scangauge-computer.webp" alt="ScanGauge II Real-Time MPG Gauge" width="64" height="64" loading="lazy" decoding="async">
+      <div class="rail-body">
+        <a class="rail-name" href="https://www.amazon.com/s?k=ScanGauge%20II%20fuel%20economy%20gauge&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">ScanGauge II MPG Gauge</a>
+        <span class="rail-meta"><span class="rail-score"><b>9.3</b>/10 our score</span><a class="rail-go" href="https://www.amazon.com/s?k=ScanGauge%20II%20fuel%20economy%20gauge&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">Check it</a></span>
+      </div>
+    </li>
+    <li class="rail-row"><span class="rail-rank">4</span>
+      <img src="/assets/images/products/scangauge-3.svg" alt="Illustration of the ScanGauge 3 Touch-Screen OBD2 Vehicle Monitor" width="64" height="64" loading="lazy" decoding="async">
+      <div class="rail-body">
+        <a class="rail-name" href="https://www.amazon.com/s?k=ScanGauge%203%20touch%20screen%20OBD2%20gauge&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">ScanGauge 3</a>
+        <span class="rail-meta"><span class="rail-score"><b>9.2</b>/10 our score</span><a class="rail-go" href="https://www.amazon.com/s?k=ScanGauge%203%20touch%20screen%20OBD2%20gauge&tag=getecodrivers-20" rel="nofollow sponsored noopener" target="_blank">Check it</a></span>
+      </div>
+    </li>
+    </ol>
+    <a class="rail-more" href="#picks">See all 4 picks</a>
+  </div>
+</aside>
+  </div>
+</main>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const batterySelect = document.getElementById('calc-battery');
+  const chargerSelect = document.getElementById('calc-charger');
+  const windowSelect = document.getElementById('calc-window');
+  const resTime = document.getElementById('res-time');
+  const resSpeed = document.getElementById('res-speed');
+  const resEff = document.getElementById('res-eff');
+  const resCost = document.getElementById('res-cost');
+
+  function updateCalc() {
+    if (!batterySelect || !chargerSelect || !windowSelect) return;
+    const battery = parseFloat(batterySelect.value);
+    const kw = parseFloat(chargerSelect.value);
+    const windowFactor = parseFloat(windowSelect.value);
+    const kwhNeeded = battery * windowFactor;
+
+    // Efficiency: Level 1 (1.4 kW) is 76%, Level 2 is 89-91%
+    let efficiency = kw <= 1.5 ? 0.76 : (kw < 7 ? 0.86 : 0.895);
+    const totalKwhFromWall = kwhNeeded / efficiency;
+    const hours = (totalKwhFromWall / kw);
+    const milesPerHour = (kw * efficiency) * 3.4;
+    const cost = totalKwhFromWall * 0.16;
+
+    if (resTime) resTime.textContent = hours.toFixed(1) + ' Hours';
+    if (resSpeed) resSpeed.textContent = milesPerHour.toFixed(1) + ' Miles/Hr';
+    if (resEff) resEff.textContent = (efficiency * 100).toFixed(1) + '%';
+    if (resCost) resCost.textContent = '$' + cost.toFixed(2);
+  }
+
+  [batterySelect, chargerSelect, windowSelect].forEach(function(el) {
+    if (el) el.addEventListener('change', updateCalc);
+  });
+  updateCalc();
+});
+</script>
+
+<footer class="site-footer"><div class="wrap">
+<div class="brand"><a href="/" aria-label="Get Eco Driver"><picture><source srcset="/assets/images/logo.webp?v=3.0" type="image/webp"><img src="/assets/images/logo.png?v=3.0" alt="Get Eco Driver" class="site-footer-logo-img" width="220" height="44"></picture></a></div>
+<p>Master eco-friendly driving, EV charging optimization, hybrid powertrain management, and fuel-saving techniques with engineering-backed guides.</p>
+<ul class="links cats" aria-label="Guides"><li><a href="/ev-charging-and-range/">EV Charging & Range</a></li><li><a href="/fuel-economy-and-hypermiling/">Fuel Economy & Hypermiling</a></li><li><a href="/hybrid-powertrains/">Hybrid Powertrains</a></li><li><a href="/eco-maintenance-and-gear/">Eco Maintenance & Gear</a></li></ul>
+<ul class="links">
+  <li><a href="/about-us/">About Us</a></li>
+  <li><a href="/contact/">Contact Us</a></li>
+  <li><a href="/privacy-policy/">Privacy Policy</a></li>
+  <li><a href="/terms-of-service/">Terms of Service</a></li>
+  <li><a href="/sitemap.xml">XML Sitemap</a></li>
+</ul>
+<p class="disclaimer">Get Eco Driver is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. Additionally, we may participate in other affiliate programs and may be compensated for referring traffic and business to these companies at no cost to you.</p>
+<p>&copy; 2026 Get Eco Driver. All rights reserved.</p>
+</div></footer>
+</body>
+</html>

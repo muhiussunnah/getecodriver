@@ -1530,3 +1530,26 @@ html,body{overflow-x:clip!important;overflow-y:visible!important}
 .calc-val{font-size:1.6rem;font-weight:800;color:var(--primary);line-height:1.15}
 .calc-lab{font-size:.88rem;color:var(--muted)}
 .calc-note{margin:.9rem 0 0;font-size:.85rem;color:var(--muted)}
+
+/* Filled buttons keep white text in every link state. Without this, a:visited, a:hover and .prose a:hover
+   (higher specificity than .btn) turned the text dark green on the dark green button after a click. */
+a.btn,a.btn:link,a.btn:visited,a.btn:hover,a.btn:focus,a.btn:active,
+.prose a.btn,.prose a.btn:visited,.prose a.btn:hover,.prose a.btn:focus,.prose a.btn:active{color:var(--primary-ink)}
+
+/* Calculator selects and the /calculators/ hub list */
+.calc-input select{flex:1;min-width:0;border:0;padding:.6rem .7rem;font-size:1.05rem;font-family:inherit;background:transparent;color:var(--ink);cursor:pointer}
+.calc-input select:focus{outline:none}
+.calc-table-wrap{overflow-x:auto;margin-top:1rem}
+.tool-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:12px}
+.tool-item a{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);color:var(--ink)}
+.tool-item a:hover{border-color:var(--primary)}
+.tool-name{font-weight:700;color:var(--primary);font-size:1.125rem}
+.tool-desc{font-size:1rem;color:var(--muted);line-height:1.5}
+
+/* Phones: two result tiles per row so the answer stays near the inputs */
+@media (max-width:480px){.calc{padding:1rem .9rem}.calc-results{grid-template-columns:1fr 1fr;gap:.5rem}.calc-out{padding:.6rem .65rem}.calc-val{font-size:1.25rem;overflow-wrap:anywhere}.calc-lab{font-size:.8rem}}
+
+/* Tool pages: jump link under the Direct Answer (the tool sits after the first section) */
+.calc-jump{margin:.25rem 0 1.25rem}
+.calc-jump a{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.calc-jump a::after{content:" \2193"}
