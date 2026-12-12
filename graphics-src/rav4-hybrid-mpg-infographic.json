@@ -1,0 +1,267 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/rav4-hybrid-mpg-infographic.webp",
+  "slug": "rav4-hybrid-mpg",
+  "kicker": "RAV4 Hybrid MPG",
+  "title": "RAV4 Hybrid MPG: the label, the winter and the payback",
+  "subtitle": "Every EPA rating since 2016, what the hybrid saves over the gas RAV4 at today's prices, and how it ranks.",
+  "hero": {
+    "value": "25⁠–⁠29 MPG",
+    "label": "a realistic 20°F winter for a RAV4 Hybrid rated 39 MPG",
+    "note": "39 MPG x published cold, winter fuel and tire effects (our estimate)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA ratings by model year",
+      "icon": "layers",
+      "columns": [
+        "Model year",
+        "Version",
+        "City",
+        "Hwy",
+        "Combined"
+      ],
+      "rows": [
+        [
+          "2016-2018",
+          "AWD",
+          "34",
+          "30",
+          "32"
+        ],
+        [
+          "2019-2023",
+          "AWD",
+          "41",
+          "38",
+          "40"
+        ],
+        [
+          "2024-2025",
+          "AWD",
+          "41",
+          "38",
+          "39"
+        ],
+        [
+          "2023-2025",
+          "Woodland AWD",
+          "38",
+          "35",
+          "37"
+        ],
+        [
+          "2026",
+          "FWD",
+          "47",
+          "40",
+          "43"
+        ],
+        [
+          "2026",
+          "AWD SE, LE",
+          "46",
+          "39",
+          "42"
+        ],
+        [
+          "2026",
+          "AWD XLE, Limited, XSE",
+          "43-45",
+          "37-38",
+          "41"
+        ],
+        [
+          "2026",
+          "Woodland AWD",
+          "41",
+          "35",
+          "38"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026. Plug-in models left out."
+    },
+    {
+      "type": "bars",
+      "title": "Fuel saved per year vs the gas RAV4",
+      "icon": "dollar",
+      "unit": "",
+      "max": 700,
+      "items": [
+        {
+          "label": "Hawaii, $5.54/gal",
+          "value": 640,
+          "text": "$640",
+          "tone": "green"
+        },
+        {
+          "label": "California, $5.22/gal",
+          "value": 603,
+          "text": "$603",
+          "tone": "green"
+        },
+        {
+          "label": "Nevada, $4.38/gal",
+          "value": 505,
+          "text": "$505",
+          "tone": "green"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 396,
+          "text": "$396",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.94/gal",
+          "value": 339,
+          "text": "$339",
+          "tone": "amber"
+        },
+        {
+          "label": "Oklahoma, $2.91/gal",
+          "value": 336,
+          "text": "$336",
+          "tone": "amber"
+        },
+        {
+          "label": "Ohio, $2.89/gal",
+          "value": 333,
+          "text": "$333",
+          "tone": "amber"
+        }
+      ],
+      "note": "2024-2025 hybrid (39 MPG) vs gas RAV4 (30 MPG), 15,000 miles. AAA prices, December 12, 2026 (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "Payback of the $3,050 hybrid premium",
+      "icon": "clock",
+      "items": [
+        {
+          "value": "7 yr 8 mo",
+          "label": "at the US average of $3.434 a gallon",
+          "icon": "clock",
+          "tone": "blue"
+        },
+        {
+          "value": "4 yr 9 mo",
+          "label": "in Hawaii, the most expensive state",
+          "icon": "dollar",
+          "tone": "green"
+        },
+        {
+          "value": "9 yr 2 mo",
+          "label": "in Ohio, the cheapest state",
+          "icon": "dollar",
+          "tone": "amber"
+        },
+        {
+          "value": "$3.30",
+          "label": "a gallon needed to pay back within 8 years",
+          "icon": "percent",
+          "tone": "navy"
+        }
+      ],
+      "note": "Toyota 2025 MSRPs: Hybrid LE $31,900 (AWD) vs LE FWD $28,850. 15,000 miles a year (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "2026 AWD and 4WD hybrid SUVs, combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 45,
+      "items": [
+        {
+          "label": "Toyota RAV4 SE, LE",
+          "value": 42,
+          "text": "42",
+          "tone": "green"
+        },
+        {
+          "label": "Toyota Corolla Cross Hybrid",
+          "value": 42,
+          "text": "42",
+          "tone": "green"
+        },
+        {
+          "label": "Ford Escape Hybrid",
+          "value": 39,
+          "text": "39",
+          "tone": "blue"
+        },
+        {
+          "label": "Mazda CX-50 Hybrid",
+          "value": 38,
+          "text": "38",
+          "tone": "blue"
+        },
+        {
+          "label": "Hyundai Tucson Hybrid Blue",
+          "value": 38,
+          "text": "38",
+          "tone": "blue"
+        },
+        {
+          "label": "Honda CR-V Hybrid",
+          "value": 37,
+          "text": "37",
+          "tone": "amber"
+        },
+        {
+          "label": "Subaru Forester Hybrid",
+          "value": 35,
+          "text": "35",
+          "tone": "amber"
+        },
+        {
+          "label": "Kia Sportage Hybrid",
+          "value": 35,
+          "text": "35",
+          "tone": "amber"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026. The CR-V's 37 costs $166 a year more than 42 at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "steps",
+      "title": "Five ways to get closer to the label",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Check tire pressure in the cold",
+          "text": "0.2% MPG per psi low (fueleconomy.gov).",
+          "icon": "thermo"
+        },
+        {
+          "title": "Cruise 5 to 10 mph slower",
+          "text": "About 7% per 5 mph over 50 (ORNL).",
+          "icon": "clock"
+        },
+        {
+          "title": "Take empty roof bars off",
+          "text": "2% on a 2019 RAV4 at 65 mph (CR).",
+          "icon": "car"
+        },
+        {
+          "title": "Combine short winter trips",
+          "text": "Cold short trips cost hybrids most.",
+          "icon": "moon"
+        },
+        {
+          "title": "Track MPG over several tanks",
+          "text": "Miles / gallons, not one fill-up.",
+          "icon": "drop"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov, November 2026)",
+    "AAA state gas prices, December 12, 2026",
+    "Toyota pressroom: 2025 RAV4 pricing",
+    "fueleconomy.gov cold-weather and maintenance pages; AAA 2026 temperature study",
+    "ORNL; Consumer Reports"
+  ]
+}

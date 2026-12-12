@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/rav4-hybrid-mpg-lab-label-real.webp",
+  "slug": "rav4-hybrid-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "RAV4 Hybrid MPG",
+  "title": "The 39 MPG label is already 28% below the lab result, and winter cuts deeper",
+  "subtitle": "2024-2025 RAV4 Hybrid AWD in combined MPG, from the EPA lab cycles to a 20°F winter.",
+  "blocks": [
+    {
+      "title": "Combined MPG",
+      "type": "bars",
+      "unit": "",
+      "max": 60,
+      "items": [
+        {
+          "label": "EPA lab cycles, before adjustment",
+          "value": 54.3,
+          "text": "54.3",
+          "tone": "gray"
+        },
+        {
+          "label": "EPA window-sticker label",
+          "value": 39,
+          "text": "39",
+          "tone": "teal"
+        },
+        {
+          "label": "Fuelly owners, 2021 model (label 40)",
+          "value": 36.9,
+          "text": "36.9",
+          "tone": "ok"
+        },
+        {
+          "label": "Hot day, A/C on (AAA: -12.0%)",
+          "value": 34.3,
+          "text": "34.3",
+          "tone": "warn"
+        },
+        {
+          "label": "20°F, heater on (AAA: -22.8%)",
+          "value": 30.1,
+          "text": "30.1",
+          "tone": "warn"
+        },
+        {
+          "label": "20°F city driving (fueleconomy.gov: -30%)",
+          "value": 27.3,
+          "text": "27.3",
+          "tone": "bad"
+        },
+        {
+          "label": "20°F city driving (fueleconomy.gov: -34%)",
+          "value": 25.7,
+          "text": "25.7",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "EPA/DOE data (Nov 2026); Fuelly, user-reported; AAA 2026; fueleconomy.gov. Lab average and drops applied to 39 MPG: our arithmetic"
+}
