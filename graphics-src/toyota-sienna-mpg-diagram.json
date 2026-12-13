@@ -1,0 +1,64 @@
+{
+  "file": "../assets/images/toyota-sienna-mpg-hybrid-savings.webp",
+  "slug": "toyota-sienna-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Gas Sienna vs Sienna Hybrid",
+  "title": "A Sienna Hybrid saves $911 to $1,390 a year over a 2011-2020 gas Sienna",
+  "subtitle": "Yearly gas cost over 15,000 miles at AAA's $3.434 national average (Dec 12, 2026), each gas Sienna against the 2021-2026 hybrid with the same drive.",
+  "blocks": [
+    {
+      "title": "Dollars of gas per year: from the hybrid (left end; 36 MPG FWD, 35 MPG AWD) to the gas Sienna (right end)",
+      "type": "ranges",
+      "unit": "",
+      "min": 1000,
+      "max": 3400,
+      "items": [
+        {
+          "label": "2011 AWD V6, 18 MPG",
+          "lo": 1471.71,
+          "hi": 2861.67,
+          "text": "saves $1,390",
+          "tone": "ok"
+        },
+        {
+          "label": "2012-2016 AWD V6, 19 MPG",
+          "lo": 1471.71,
+          "hi": 2711.05,
+          "text": "saves $1,239",
+          "tone": "ok"
+        },
+        {
+          "label": "2011 FWD V6, 20 MPG",
+          "lo": 1430.83,
+          "hi": 2575.5,
+          "text": "saves $1,145",
+          "tone": "ok"
+        },
+        {
+          "label": "2017-2020 AWD V6, 20 MPG",
+          "lo": 1471.71,
+          "hi": 2575.5,
+          "text": "saves $1,104",
+          "tone": "ok"
+        },
+        {
+          "label": "2011-2016 and 2020 FWD, 21 MPG",
+          "lo": 1430.83,
+          "hi": 2452.86,
+          "text": "saves $1,022",
+          "tone": "ok"
+        },
+        {
+          "label": "2017-2019 FWD V6, 22 MPG",
+          "lo": 1430.83,
+          "hi": 2341.36,
+          "text": "saves $911",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA regular, Dec 12, 2026. Costs: our arithmetic"
+}

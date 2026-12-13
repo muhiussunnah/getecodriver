@@ -1,0 +1,236 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/toyota-sienna-mpg-infographic.webp",
+  "slug": "toyota-sienna-mpg",
+  "kicker": "Toyota Sienna MPG",
+  "title": "Toyota Sienna MPG, 1998-2026: what the hybrid switch saves",
+  "subtitle": "Every EPA rating since 1998, the savings over a gas Sienna by state, owner-reported MPG and the rival minivans.",
+  "hero": {
+    "value": "$911 a year",
+    "label": "saved by a 36 MPG Sienna Hybrid over a 22 MPG gas Sienna, both with front-wheel drive",
+    "note": "2021-2026 hybrid vs 2017-2019 V6, 15,000 miles at AAA's $3.434 average on Dec 12, 2026: 265.2 gallons a year (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by generation",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Engine",
+        "FWD",
+        "AWD"
+      ],
+      "rows": [
+        [
+          "1998-2003",
+          "3.0L V6",
+          "19",
+          "-"
+        ],
+        [
+          "2004-2010",
+          "3.3L or 3.5L V6",
+          "19-20",
+          "17-18"
+        ],
+        [
+          "2011-2020",
+          "3.5L V6 or 2.7L four",
+          "20-22",
+          "18-20"
+        ],
+        [
+          "2021-2026",
+          "2.5L hybrid",
+          "36",
+          "35"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026; no 2027 Sienna rated yet. AWD arrived for 2004."
+    },
+    {
+      "type": "bars",
+      "title": "Saved per year, 2017-2019 FWD gas Sienna to FWD hybrid",
+      "icon": "dollar",
+      "unit": "",
+      "max": 1600,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 1470,
+          "text": "$1,470",
+          "tone": "green"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 1385,
+          "text": "$1,385",
+          "tone": "green"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 1161,
+          "text": "$1,161",
+          "tone": "green"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 911,
+          "text": "$911",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 780,
+          "text": "$780",
+          "tone": "amber"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 771,
+          "text": "$771",
+          "tone": "amber"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 765,
+          "text": "$765",
+          "tone": "amber"
+        }
+      ],
+      "note": "15,000 miles, 22 vs 36 MPG, AAA regular on Dec 12, 2026 (our arithmetic). With AWD (20 vs 35 MPG) the savings run from $928 in Ohio to $1,782 in Hawaii."
+    },
+    {
+      "type": "compare",
+      "title": "City vs highway: why the hybrid gains most in town",
+      "icon": "car",
+      "left": {
+        "title": "Gas V6, 2017-2019 FWD",
+        "icon": "drop",
+        "value": "19 / 27",
+        "points": [
+          "City / highway MPG: 8 lower in town",
+          "Lab city 36.8% below lab highway",
+          "All-city year: $2,711 of gas"
+        ]
+      },
+      "right": {
+        "title": "Hybrid, 2021-2026 FWD",
+        "icon": "spark",
+        "value": "36 / 36",
+        "points": [
+          "City / highway MPG: the same",
+          "Lab city 2.0% below lab highway",
+          "All-city year: $1,431, saves $1,280"
+        ]
+      },
+      "note": "Why: regenerative braking and engine stop at idle (fueleconomy.gov). EPA label and unadjusted lab results; costs for 15,000 miles at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Minivans, newest EPA rating (combined MPG)",
+      "icon": "car",
+      "unit": "",
+      "max": 40,
+      "items": [
+        {
+          "label": "Toyota Sienna FWD (2026)",
+          "value": 36,
+          "text": "36",
+          "tone": "green"
+        },
+        {
+          "label": "Toyota Sienna AWD (2026)",
+          "value": 35,
+          "text": "35",
+          "tone": "green"
+        },
+        {
+          "label": "Kia Carnival Hybrid (2027)",
+          "value": 33,
+          "text": "33",
+          "tone": "blue"
+        },
+        {
+          "label": "Pacifica Hybrid, gas only (2026)",
+          "value": 30,
+          "text": "30",
+          "tone": "cyan"
+        },
+        {
+          "label": "Honda Odyssey (2027)",
+          "value": 22,
+          "text": "22",
+          "tone": "amber"
+        },
+        {
+          "label": "Chrysler Pacifica FWD (2027)",
+          "value": 22,
+          "text": "22",
+          "tone": "amber"
+        },
+        {
+          "label": "Chrysler Voyager (2026)",
+          "value": 22,
+          "text": "22",
+          "tone": "amber"
+        },
+        {
+          "label": "Kia Carnival (2027)",
+          "value": 21,
+          "text": "21",
+          "tone": "amber"
+        },
+        {
+          "label": "Chrysler Pacifica AWD (2027)",
+          "value": 20,
+          "text": "20",
+          "tone": "red"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026. The Pacifica Hybrid is a plug-in: 32 miles on electricity, then 30 MPG on gas. The Sienna is the only hybrid minivan with AWD."
+    },
+    {
+      "type": "stats",
+      "title": "What owners report (Fuelly, user-reported)",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "32.1 MPG",
+          "label": "2021-2024 Sienna Hybrids, 8.8 million miles",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "20.6 MPG",
+          "label": "2017-2020 gas Siennas, 10.0 million miles",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "260 gal",
+          "label": "saved per 15,000 miles at owner averages ($893)",
+          "icon": "dollar",
+          "tone": "blue"
+        }
+      ],
+      "note": "Fuelly page as archived May 23, 2025; years pooled by miles tracked (our arithmetic). Labels: 36 FWD / 35 AWD and 22 FWD / 20 AWD."
+    },
+    {
+      "type": "fact",
+      "title": "Winter: expect about 23 to 27 MPG in 20°F town driving",
+      "icon": "thermo",
+      "tone": "amber",
+      "text": "fueleconomy.gov says hybrids lose about 30% to 34% in city driving at 20°F, and AAA measured 22.8%. With winter gasoline and cold tires, a 36 MPG Sienna Hybrid lands near 23 to 27 MPG (our estimate), still about 1.5 to 1.7 times a gas V6 in the same cold."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026",
+    "fueleconomy.gov: How Hybrids Work; Fuel Economy in Cold Weather",
+    "AAA temperature study, May 2026",
+    "Fuelly Toyota Sienna page, user-reported (Wayback copy of May 23, 2025)",
+    "Toyota pressroom (2021, 2022 and 2026 Sienna)"
+  ]
+}

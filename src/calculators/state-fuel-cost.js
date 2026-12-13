@@ -2,7 +2,11 @@
 // your state's AAA average price for regular gasoline, plus yearly and multi-year savings, cost per mile and
 // gallons saved. Used by /most-fuel-efficient-cars/. Contract: src/calculators/README.md. Ids use the sfc- prefix.
 // calculatorOptions (all optional): {"newMpg": 55, "currentMpg": 25.5, "miles": 15000, "years": 5,
-//   "state": "US" or a state name, "title": "...", "newMpgNote"/"currentMpgNote": source text for the note}.
+//   "state": "US" or a state name, "title": "...", "newMpgNote"/"currentMpgNote": source text for the note,
+//   "currentName"/"newName": plain-text names for the two cars, lower case unless a proper noun (e.g. "your older
+//   Sienna", "Sienna Hybrid"); they replace "current car"/"new car" in labels, results and the table header,
+//   "help"/"note": plain text that replaces the whole help line / note}. Without these four options the output is
+//   unchanged. Used with names by /toyota-sienna-mpg/.
 // Prices: AAA state averages for regular gasoline, as of 12/12/26 (gasprices.aaa.com/state-gas-price-averages/).
 // US average: AAA national average for regular that day, $3.4339, used as $3.434.
 
@@ -86,6 +90,8 @@ function sfcNum(v, d) { return typeof v === 'number' && isFinite(v) && v > 0 ? v
 function sfcEsc(s) {
   return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
+function sfcStr(v) { return typeof v === 'string' && v.trim() ? v.trim() : ''; }
+function sfcCap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
 
 module.exports = {
   title: 'Fuel cost by state calculator',
@@ -99,6 +105,13 @@ module.exports = {
     const miles = sfcNum(o.miles, 15000);
     const years = sfcNum(o.years, 5);
     const state = SFC_PRICES[o.state] ? o.state : 'US';
+    const curName = sfcStr(o.currentName), newName = sfcStr(o.newName);
+    const curField = curName ? sfcEsc(sfcCap(curName)) + '\'s MPG' : 'Your current car\'s MPG';
+    const newField = newName ? sfcEsc(sfcCap(newName)) + '\'s MPG' : 'New car\'s MPG';
+    const curTag = curName ? sfcEsc(curName) : 'current car';
+    const newTag = newName ? sfcEsc(newName) : 'new car';
+    const curHead = curName ? sfcEsc(sfcCap(curName)) : 'Current car';
+    const newHead = newName ? sfcEsc(sfcCap(newName)) : 'New car';
     const names = Object.keys(SFC_PRICES);
     let lo = names[0], hi = names[0];
     for (const n of names) { if (SFC_PRICES[n] < SFC_PRICES[lo]) lo = n; if (SFC_PRICES[n] > SFC_PRICES[hi]) hi = n; }
@@ -108,24 +121,24 @@ module.exports = {
   <div class="calc-grid">
     ${h.calcSelect('sfc-state', 'Your state (AAA regular price)', options)}
     ${h.calcField('sfc-price', 'Or the price you pay (optional)', '', '0.01', '$/gal')}
-    ${h.calcField('sfc-cur', 'Your current car\'s MPG', curMpg, '0.1', 'MPG')}
-    ${h.calcField('sfc-new', 'New car\'s MPG', newMpg, '0.1', 'MPG')}
+    ${h.calcField('sfc-cur', curField, curMpg, '0.1', 'MPG')}
+    ${h.calcField('sfc-new', newField, newMpg, '0.1', 'MPG')}
     ${h.calcField('sfc-miles', 'Miles you drive per year', miles, '500', 'mi/yr')}
     ${h.calcField('sfc-years', 'Years you will keep it', years, '1', 'years')}
   </div>
   <div class="calc-results" aria-live="polite">
-    ${h.calcOut('sfc-cc', 'fuel cost per year, current car')}
-    ${h.calcOut('sfc-cn', 'fuel cost per year, new car')}
+    ${h.calcOut('sfc-cc', 'fuel cost per year, ' + curTag)}
+    ${h.calcOut('sfc-cn', 'fuel cost per year, ' + newTag)}
     ${h.calcOut('sfc-sv', 'saved per year')}
     ${h.calcOut('sfc-st', 'saved over the years you keep it')}
-    ${h.calcOut('sfc-pc', 'cost per mile, current car')}
-    ${h.calcOut('sfc-pn', 'cost per mile, new car')}
+    ${h.calcOut('sfc-pc', 'cost per mile, ' + curTag)}
+    ${h.calcOut('sfc-pn', 'cost per mile, ' + newTag)}
     ${h.calcOut('sfc-gs', 'gallons saved per year')}
     ${h.calcOut('sfc-pu', 'gas price used, $/gal')}
   </div>
   <div class="calc-table-wrap">
     <table>
-      <thead><tr><th>Gas price</th><th>Current car per year</th><th>New car per year</th><th>Saved per year</th></tr></thead>
+      <thead><tr><th>Gas price</th><th>${curHead} per year</th><th>${newHead} per year</th><th>Saved per year</th></tr></thead>
       <tbody>
         <tr><td>Cheapest: ${sfcEsc(lo)}, $${SFC_PRICES[lo].toFixed(3)}</td><td id="sfc-t-lo-c">-</td><td id="sfc-t-lo-n">-</td><td id="sfc-t-lo-s">-</td></tr>
         <tr><td>US average, $${SFC_US.toFixed(3)}</td><td id="sfc-t-us-c">-</td><td id="sfc-t-us-n">-</td><td id="sfc-t-us-s">-</td></tr>
@@ -134,7 +147,7 @@ module.exports = {
       </tbody>
     </table>
   </div>`;
-    const help = 'Pick your state or type the price you pay. Enter your current car\'s EPA combined MPG (or the MPG you measure) and the MPG of the car you are thinking of buying. The tool shows each car\'s yearly fuel bill, what the better one saves, and what every mile costs.';
+    const help = sfcStr(o.help) ? sfcEsc(sfcStr(o.help)) : 'Pick your state or type the price you pay. Enter your current car\'s EPA combined MPG (or the MPG you measure) and the MPG of the car you are thinking of buying. The tool shows each car\'s yearly fuel bill, what the better one saves, and what every mile costs.';
     const curSrc = o.currentMpgNote || (curMpg === 25.5
       ? 'the EPA\'s real-world average for model year 2024 new vehicles without battery-electric and plug-in hybrid models (27.2 MPG minus 1.7, EPA Automotive Trends Report; our arithmetic)'
       : 'an example; enter your car\'s rating');
@@ -142,7 +155,7 @@ module.exports = {
       ? 'the highest combined rating without a plug in EPA data as of November 2026 (2027 Toyota Prius, front-wheel drive)'
       : 'an example; enter the rating of the car you are considering');
     const milesSrc = miles === 15000 ? 'the distance fueleconomy.gov uses for its annual fuel cost' : 'an example; enter your own';
-    const note = 'Prices: state averages for regular gasoline (AAA, December 12, 2026); the US average is AAA\'s national average that day, $3.434 a gallon. Default current car, ' + curMpg + ' MPG: ' + sfcEsc(curSrc) + '. Default new car, ' + newMpg + ' MPG: ' + sfcEsc(newSrc) + '. ' + miles.toLocaleString('en-US') + ' miles a year: ' + milesSrc + '. If a car needs premium or diesel, type that price instead. Cost = miles / MPG x price. This is an estimate: real-world MPG changes with speed, weather, load and upkeep, and pump prices change daily.';
+    const note = sfcStr(o.note) ? sfcEsc(sfcStr(o.note)) : 'Prices: state averages for regular gasoline (AAA, December 12, 2026); the US average is AAA\'s national average that day, $3.434 a gallon. Default current car, ' + curMpg + ' MPG: ' + sfcEsc(curSrc) + '. Default new car, ' + newMpg + ' MPG: ' + sfcEsc(newSrc) + '. ' + miles.toLocaleString('en-US') + ' miles a year: ' + milesSrc + '. If a car needs premium or diesel, type that price instead. Cost = miles / MPG x price. This is an estimate: real-world MPG changes with speed, weather, load and upkeep, and pump prices change daily.';
     return h.calcSection(title, help, inner, note) + `
 <script>
 (function(){
