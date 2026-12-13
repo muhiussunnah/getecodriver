@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/prius-mpg-lab-label-real.webp",
+  "slug": "prius-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Prius MPG",
+  "title": "The 57 MPG label is already 29% below the lab result, and winter cuts deeper",
+  "subtitle": "2023-2026 Prius LE with front-wheel drive, combined MPG, from the EPA lab cycles to a 20°F winter.",
+  "blocks": [
+    {
+      "title": "Combined MPG",
+      "type": "bars",
+      "unit": "",
+      "max": 85,
+      "items": [
+        {
+          "label": "EPA lab cycles, before adjustment",
+          "value": 80.5,
+          "text": "80.5",
+          "tone": "gray"
+        },
+        {
+          "label": "EPA window-sticker label",
+          "value": 57,
+          "text": "57",
+          "tone": "teal"
+        },
+        {
+          "label": "Hot day, A/C on (AAA: -12.0%)",
+          "value": 50.2,
+          "text": "50.2",
+          "tone": "warn"
+        },
+        {
+          "label": "Fuelly owners, 2023-2025 models, all versions",
+          "value": 49.4,
+          "text": "49.4",
+          "tone": "ok"
+        },
+        {
+          "label": "20°F, heater on (AAA: -22.8%)",
+          "value": 44.0,
+          "text": "44.0",
+          "tone": "warn"
+        },
+        {
+          "label": "20°F city driving (fueleconomy.gov: -30%)",
+          "value": 39.9,
+          "text": "39.9",
+          "tone": "bad"
+        },
+        {
+          "label": "20°F city driving (fueleconomy.gov: -34%)",
+          "value": 37.6,
+          "text": "37.6",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "EPA/DOE data (Nov 2026); Fuelly, user-reported; AAA 2026; fueleconomy.gov. Lab average and drops applied to 57 MPG: our arithmetic"
+}

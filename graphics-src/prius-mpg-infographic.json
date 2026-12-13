@@ -1,0 +1,215 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/prius-mpg-infographic.webp",
+  "slug": "prius-mpg",
+  "kicker": "Prius MPG",
+  "title": "Prius MPG by year: every generation, the 2027 change and the fuel bill",
+  "subtitle": "EPA ratings from 2001 to 2027, what owners report, and what each Prius costs to fuel at today's prices.",
+  "hero": {
+    "value": "55 MPG",
+    "label": "the 2027 Prius with front-wheel drive, down from 57 for 2023-2026",
+    "note": "59 city and 50 highway, against 57 and 56 (EPA data as of November 2026)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by generation",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "EPA combined, FWD",
+        "Fuelly owners"
+      ],
+      "rows": [
+        [
+          "2001-2003",
+          "41",
+          "40.4"
+        ],
+        [
+          "2004-2009",
+          "46",
+          "42.9"
+        ],
+        [
+          "2010-2015",
+          "48 to 50",
+          "44.4"
+        ],
+        [
+          "2016-2022",
+          "52 (Eco 56)",
+          "50.2"
+        ],
+        [
+          "2023-2026",
+          "57 (XLE, Limited 52)",
+          "49.4 (2023-2025)"
+        ],
+        [
+          "2027",
+          "55 (XLE, Limited 51)",
+          "-"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026. Fuelly figures are user-reported, all versions mixed, weighted by miles (our arithmetic)."
+    },
+    {
+      "type": "compare",
+      "title": "2026 vs 2027 Prius LE, front-wheel drive",
+      "icon": "car",
+      "left": {
+        "title": "2026 Prius LE",
+        "value": "57 MPG",
+        "caption": "combined",
+        "tone": "blue",
+        "points": [
+          "57 MPG city",
+          "56 MPG highway",
+          "Lab: 82.8 city, 77.8 highway"
+        ]
+      },
+      "right": {
+        "title": "2027 Prius LE",
+        "value": "55 MPG",
+        "caption": "combined",
+        "tone": "navy",
+        "points": [
+          "59 MPG city (+2)",
+          "50 MPG highway (-6)",
+          "Lab: 83.5 city, 77.3 highway"
+        ]
+      },
+      "note": "The lab results barely moved; the label did. Neither Toyota nor the EPA data gives a reason."
+    },
+    {
+      "type": "bars",
+      "title": "Gas per year at $3.434, 15,000 miles",
+      "icon": "dollar",
+      "unit": "",
+      "max": 2100,
+      "items": [
+        {
+          "label": "Typical vehicle, 25.5 MPG",
+          "value": 2020,
+          "text": "$2,020",
+          "tone": "red"
+        },
+        {
+          "label": "2001-2003 Prius, 41 MPG",
+          "value": 1256,
+          "text": "$1,256",
+          "tone": "amber"
+        },
+        {
+          "label": "2004-2009 Prius, 46 MPG",
+          "value": 1120,
+          "text": "$1,120",
+          "tone": "amber"
+        },
+        {
+          "label": "2011-2015 Prius, 48 MPG",
+          "value": 1073,
+          "text": "$1,073",
+          "tone": "blue"
+        },
+        {
+          "label": "2016-2022 Prius, 52 MPG",
+          "value": 991,
+          "text": "$991",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 Prius, 55 MPG",
+          "value": 937,
+          "text": "$937",
+          "tone": "green"
+        },
+        {
+          "label": "2016-2022 Prius Eco, 56 MPG",
+          "value": 920,
+          "text": "$920",
+          "tone": "green"
+        },
+        {
+          "label": "2023-2026 Prius, 57 MPG",
+          "value": 904,
+          "text": "$904",
+          "tone": "green"
+        }
+      ],
+      "note": "AAA national average for regular, December 12, 2026. Typical vehicle: EPA's model-year 2024 average without EVs and plug-ins (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "2027 Prius LE vs gas Corolla LE",
+      "icon": "clock",
+      "items": [
+        {
+          "value": "$5,430",
+          "label": "MSRP premium for the Prius",
+          "icon": "dollar",
+          "tone": "navy"
+        },
+        {
+          "value": "$535",
+          "label": "fuel saved a year at $3.434",
+          "icon": "drop",
+          "tone": "green"
+        },
+        {
+          "value": "10 yr 2 mo",
+          "label": "payback at the US average",
+          "icon": "clock",
+          "tone": "blue"
+        },
+        {
+          "value": "6 yr 3 mo",
+          "label": "payback in Hawaii, the priciest state",
+          "icon": "dollar",
+          "tone": "amber"
+        }
+      ],
+      "note": "Toyota 2027 MSRPs: Prius LE $28,755, Corolla LE $23,325. 55 vs 35 MPG, 15,000 miles a year (our arithmetic)."
+    },
+    {
+      "type": "steps",
+      "title": "Five ways to get closer to the label",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Check tire pressure in the cold",
+          "text": "0.2% MPG per psi low (fueleconomy.gov).",
+          "icon": "thermo"
+        },
+        {
+          "title": "Cruise 5 to 10 mph slower",
+          "text": "About 7% per 5 mph over 50 (ORNL).",
+          "icon": "clock"
+        },
+        {
+          "title": "Combine short winter trips",
+          "text": "Cold short trips cost hybrids most.",
+          "icon": "moon"
+        },
+        {
+          "title": "Drive off gently after 30 seconds",
+          "text": "Keep warm-up idling short (fueleconomy.gov).",
+          "icon": "sun"
+        },
+        {
+          "title": "Track MPG over several tanks",
+          "text": "Miles / gallons, not one fill-up.",
+          "icon": "drop"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov, November 2026)",
+    "AAA state gas prices, December 12, 2026",
+    "Fuelly, user-reported (archived October 2025)",
+    "Toyota pressroom: 2027 Prius and Corolla pricing",
+    "fueleconomy.gov; AAA 2026 temperature study; ORNL; EPA Automotive Trends"
+  ]
+}
