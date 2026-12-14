@@ -1,0 +1,255 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ford-maverick-mpg-infographic.webp",
+  "slug": "ford-maverick-mpg",
+  "kicker": "Ford Maverick MPG",
+  "title": "Ford Maverick MPG by year: Hybrid vs EcoBoost",
+  "subtitle": "Every EPA rating for the 2022-2027 Maverick, the hybrid's savings by state, owner-reported MPG, rival pickups and towing.",
+  "hero": {
+    "value": "$847 a year",
+    "label": "saved by a 2027 Maverick Hybrid AWD (37 MPG) over the XLT EcoBoost AWD (23 MPG)",
+    "note": "15,000 miles at AAA's $3.434 average on Dec 12, 2026: 246.8 gallons (our arithmetic). Ford's window stickers show a $1,595 price gap, repaid in about 23 months."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by model year",
+      "icon": "layers",
+      "columns": [
+        "Year",
+        "Hybrid FWD",
+        "Hybrid AWD",
+        "EcoBoost FWD / AWD",
+        "Tremor / Lobo"
+      ],
+      "rows": [
+        [
+          "2022",
+          "37",
+          "-",
+          "26 / 25",
+          "- / -"
+        ],
+        [
+          "2023",
+          "37",
+          "-",
+          "25 / 24",
+          "21 / -"
+        ],
+        [
+          "2024",
+          "37",
+          "-",
+          "26 / 25",
+          "21 / -"
+        ],
+        [
+          "2025",
+          "38",
+          "37",
+          "- / 25",
+          "23 / 24"
+        ],
+        [
+          "2026",
+          "38",
+          "37 (Lariat 36)",
+          "26 / 25",
+          "23 / 24"
+        ],
+        [
+          "2027",
+          "38",
+          "37 (Lariat 36)",
+          "- / 23 (FX4)",
+          "22 / 24"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026. The AWD hybrid arrived for 2025; the 2027 XLT EcoBoost comes only with AWD and FX4."
+    },
+    {
+      "type": "bars",
+      "title": "Saved per year, 2027 Hybrid AWD over XLT EcoBoost AWD",
+      "icon": "dollar",
+      "unit": "",
+      "max": 1500,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 1368,
+          "text": "$1,368",
+          "tone": "green"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 1289,
+          "text": "$1,289",
+          "tone": "green"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 1081,
+          "text": "$1,081",
+          "tone": "green"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 847,
+          "text": "$847",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 726,
+          "text": "$726",
+          "tone": "amber"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 718,
+          "text": "$718",
+          "tone": "amber"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 712,
+          "text": "$712",
+          "tone": "amber"
+        }
+      ],
+      "note": "15,000 miles, 23 vs 37 MPG, AAA regular on Dec 12, 2026 (our arithmetic). The 2026 FWD pair (26 vs 38 MPG) saves $526 in Ohio to $1,010 in Hawaii."
+    },
+    {
+      "type": "compare",
+      "title": "City vs highway: the hybrid gains most in town",
+      "icon": "car",
+      "left": {
+        "title": "XLT EcoBoost AWD, 2027",
+        "icon": "drop",
+        "value": "20 / 28",
+        "points": [
+          "City / highway MPG: 8 lower in town",
+          "All-city year: $2,576 of gas",
+          "All-highway year: $1,840"
+        ]
+      },
+      "right": {
+        "title": "Hybrid AWD, 2027",
+        "icon": "spark",
+        "value": "40 / 34",
+        "points": [
+          "City / highway MPG: 6 higher in town",
+          "All-city year: $1,288, saves $1,288",
+          "All-highway year: $1,515, saves $325"
+        ]
+      },
+      "note": "Why: regenerative braking and engine stop at idle (fueleconomy.gov). 15,000 miles at $3.434 (our arithmetic). Payback of $1,595: about 15 months all-city, 4 years 11 months all-highway."
+    },
+    {
+      "type": "stats",
+      "title": "What owners report (Fuelly, user-reported)",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "38.6 MPG",
+          "label": "175 hybrid-like 2022 trucks (33-48 MPG group)",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "24.8 MPG",
+          "label": "125 EcoBoost-like 2022 trucks (15-29 MPG group)",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "31.3 MPG",
+          "label": "all 322 trucks of 2022, 7.3 million miles",
+          "icon": "car",
+          "tone": "blue"
+        }
+      ],
+      "note": "Fuelly 2022 Maverick page as archived Nov 9, 2025. Groups are our split of the per-truck chart, an approximation. Labels: 37 hybrid, 25-26 EcoBoost."
+    },
+    {
+      "type": "bars",
+      "title": "Pickups, newest EPA rating (combined MPG)",
+      "icon": "car",
+      "unit": "",
+      "max": 40,
+      "items": [
+        {
+          "label": "Maverick Hybrid FWD (2027)",
+          "value": 38,
+          "text": "38",
+          "tone": "green"
+        },
+        {
+          "label": "Maverick Hybrid AWD (2027)",
+          "value": 37,
+          "text": "37",
+          "tone": "green"
+        },
+        {
+          "label": "Hyundai Santa Cruz FWD (2027)",
+          "value": 25,
+          "text": "25",
+          "tone": "blue"
+        },
+        {
+          "label": "Maverick Lobo EcoBoost (2027)",
+          "value": 24,
+          "text": "24",
+          "tone": "blue"
+        },
+        {
+          "label": "Maverick XLT EcoBoost (2027)",
+          "value": 23,
+          "text": "23",
+          "tone": "amber"
+        },
+        {
+          "label": "Toyota Tacoma Hybrid 4WD (2026)",
+          "value": 23,
+          "text": "23",
+          "tone": "amber"
+        },
+        {
+          "label": "Ford Ranger 2WD (2026)",
+          "value": 23,
+          "text": "23",
+          "tone": "amber"
+        },
+        {
+          "label": "Chevrolet Colorado 2WD (2027)",
+          "value": 21,
+          "text": "21",
+          "tone": "red"
+        },
+        {
+          "label": "Nissan Frontier 2WD (2027)",
+          "value": 21,
+          "text": "21",
+          "tone": "red"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026; EV and plug-in rows left out. The EPA classes the Santa Cruz as a small SUV."
+    },
+    {
+      "type": "fact",
+      "title": "Towing: 2,000 lb, or 4,000 lb with 4K Tow Package",
+      "icon": "alert",
+      "tone": "amber",
+      "text": "Ford rates every 2027 Maverick at 2,000 lb, and the Hybrid AWD and XLT EcoBoost AWD at 4,000 lb with the 4K Tow Package (not on Lobo or Tremor). EPA tests assume 300 lb of load and no trailer. In one Cars.com test, a 2022 Hybrid towing about 1,800 lb averaged 27.5 to 28.4 MPG, 27% to 29% below its 38.7 MPG unloaded."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026",
+    "ford.com 2027 Maverick pages and Ford window stickers, December 14, 2026",
+    "fueleconomy.gov: How Hybrids Work; Factors That Affect Fuel Economy",
+    "Fuelly Ford Maverick pages, user-reported (Wayback copies)",
+    "Cars.com towing test, January 19, 2023"
+  ]
+}

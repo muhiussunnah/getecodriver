@@ -1,0 +1,71 @@
+{
+  "file": "../assets/images/ford-maverick-mpg-hybrid-vs-ecoboost.webp",
+  "slug": "ford-maverick-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "2027 Maverick: Hybrid AWD vs XLT EcoBoost AWD",
+  "title": "The Maverick Hybrid saves $712 to $1,368 a year on gas",
+  "subtitle": "Yearly gas cost over 15,000 miles, Hybrid AWD at 37 MPG against XLT EcoBoost AWD at 23 MPG, at AAA regular prices on Dec 12, 2026.",
+  "blocks": [
+    {
+      "title": "Dollars of gas per year: Hybrid AWD (left end) to XLT EcoBoost AWD (right end)",
+      "type": "ranges",
+      "unit": "",
+      "min": 1000,
+      "max": 3800,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "lo": 2247.32,
+          "hi": 3615.26,
+          "text": "saves $1,368",
+          "tone": "ok"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "lo": 2116.97,
+          "hi": 3405.52,
+          "text": "saves $1,289",
+          "tone": "ok"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "lo": 1775.68,
+          "hi": 2856.52,
+          "text": "saves $1,081",
+          "tone": "ok"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "lo": 1392.16,
+          "hi": 2239.57,
+          "text": "saves $847",
+          "tone": "ok"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "lo": 1191.97,
+          "hi": 1917.52,
+          "text": "saves $726",
+          "tone": "ok"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "lo": 1179.12,
+          "hi": 1896.85,
+          "text": "saves $718",
+          "tone": "ok"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "lo": 1170.28,
+          "hi": 1882.63,
+          "text": "saves $712",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA regular, Dec 12, 2026. Costs: our arithmetic"
+}
