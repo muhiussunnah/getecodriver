@@ -1,0 +1,249 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/camry-hybrid-mpg-infographic.webp",
+  "slug": "camry-hybrid-mpg",
+  "kicker": "Toyota Camry Hybrid MPG",
+  "title": "Camry Hybrid MPG, 2007-2027: every rating, trim and dollar",
+  "subtitle": "All 46 EPA ratings, what the hybrid saves over a gas Camry by state, the LE's edge, owner-reported MPG and the rival hybrids.",
+  "hero": {
+    "value": "51 MPG",
+    "label": "2025-2027 Camry Hybrid LE with front-wheel drive, EPA combined (52 city, 49 highway for 2026-2027)",
+    "note": "The 2018-2024 LE holds the record at 52. At 15,000 miles and AAA's $3.434 average on Dec 12, 2026: $1,010 of gas a year, against $1,610 for a 32 MPG gas Camry (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by generation",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Engine",
+        "LE",
+        "Other trims"
+      ],
+      "rows": [
+        [
+          "2007-2011",
+          "2.4L hybrid",
+          "33-34 (one trim)",
+          "-"
+        ],
+        [
+          "2012-2017",
+          "2.5L hybrid",
+          "40",
+          "38-39"
+        ],
+        [
+          "2018-2024",
+          "2.5L Dynamic Force",
+          "52",
+          "46"
+        ],
+        [
+          "2025-2027 FWD",
+          "2.5L, 5th-gen system",
+          "51",
+          "46-47"
+        ],
+        [
+          "2025-2027 AWD",
+          "2.5L, rear e-motor",
+          "50",
+          "43-46"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026. 46 Camry Hybrid ratings in all; 2026 and 2027 are identical."
+    },
+    {
+      "type": "bars",
+      "title": "Saved per year: 2018-2024 gas Camry LE (32 MPG) to hybrid LE (51)",
+      "icon": "dollar",
+      "unit": "",
+      "max": 1100,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 968,
+          "text": "$968",
+          "tone": "green"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 912,
+          "text": "$912",
+          "tone": "green"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 765,
+          "text": "$765",
+          "tone": "green"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 600,
+          "text": "$600",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 513,
+          "text": "$513",
+          "tone": "amber"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 508,
+          "text": "$508",
+          "tone": "amber"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 504,
+          "text": "$504",
+          "tone": "amber"
+        }
+      ],
+      "note": "15,000 miles: 468.8 gallons against 294.1, so 174.6 gallons saved, at AAA regular on Dec 12, 2026 (our arithmetic)."
+    },
+    {
+      "type": "compare",
+      "title": "Why the LE wins: 2018-2024 Camry Hybrid trims",
+      "icon": "car",
+      "left": {
+        "title": "LE",
+        "icon": "spark",
+        "value": "52 MPG",
+        "points": [
+          "Lab city / highway: 71.7 / 71.9",
+          "16-inch wheels, 205 mm tires",
+          "3,480 lb (2021-2024)",
+          "$991 of gas a year"
+        ]
+      },
+      "right": {
+        "title": "SE, XLE, XSE",
+        "icon": "drop",
+        "value": "46 MPG",
+        "points": [
+          "Lab city / highway: 61.7 / 64.5",
+          "18- or 19-inch wheels, 235 mm tires",
+          "3,535 to 3,580 lb",
+          "$1,120 of gas a year"
+        ]
+      },
+      "note": "EPA label and unadjusted lab results; weights and wheels from Toyota's 2021-2024 spec books. The LE saves 37.6 gallons, $129 a year at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Hybrid sedans, newest EPA rating (combined MPG)",
+      "icon": "car",
+      "unit": "",
+      "max": 60,
+      "items": [
+        {
+          "label": "Toyota Prius FWD (2027)",
+          "value": 55,
+          "text": "55",
+          "tone": "cyan"
+        },
+        {
+          "label": "Camry Hybrid LE FWD (2027)",
+          "value": 51,
+          "text": "51",
+          "tone": "green"
+        },
+        {
+          "label": "Sonata Hybrid Blue (2027)",
+          "value": 51,
+          "text": "51",
+          "tone": "blue"
+        },
+        {
+          "label": "Corolla Hybrid FWD (2027)",
+          "value": 50,
+          "text": "50",
+          "tone": "cyan"
+        },
+        {
+          "label": "Camry Hybrid LE AWD (2027)",
+          "value": 50,
+          "text": "50",
+          "tone": "green"
+        },
+        {
+          "label": "Honda Accord Hybrid (2026)",
+          "value": 48,
+          "text": "48",
+          "tone": "blue"
+        },
+        {
+          "label": "Hyundai Sonata Hybrid (2027)",
+          "value": 47,
+          "text": "47",
+          "tone": "blue"
+        },
+        {
+          "label": "Camry SE/XLE/XSE FWD (2027)",
+          "value": 46,
+          "text": "46",
+          "tone": "green"
+        },
+        {
+          "label": "Accord Sport/Touring (2026)",
+          "value": 44,
+          "text": "44",
+          "tone": "amber"
+        },
+        {
+          "label": "Camry Hybrid XSE AWD (2027)",
+          "value": 43,
+          "text": "43",
+          "tone": "amber"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026. Kia's last hybrid sedan, the 2020 Optima Hybrid, got 42 MPG."
+    },
+    {
+      "type": "stats",
+      "title": "What owners report (user-reported)",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "48.5 MPG",
+          "label": "27 Camry Hybrid LEs, 2018-2024 (label 52), fueleconomy.gov",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "36.6 MPG",
+          "label": "205 first-generation cars, 2007-2011 (label 33-34)",
+          "icon": "drop",
+          "tone": "blue"
+        },
+        {
+          "value": "43.3 MPG",
+          "label": "220 2025 Camrys on Fuelly, 1.54 million miles, all trims",
+          "icon": "eye",
+          "tone": "amber"
+        }
+      ],
+      "note": "fueleconomy.gov shared MPG pages (Wayback copies, mostly May 2, 2025), averaged by number of vehicles; Fuelly page as archived Dec 4, 2025."
+    },
+    {
+      "type": "fact",
+      "title": "Winter: expect about 33 to 38 MPG in 20°F town driving",
+      "icon": "thermo",
+      "tone": "amber",
+      "text": "fueleconomy.gov says hybrids lose about 30% to 34% in city driving at 20°F, and AAA measured 22.8%. With winter gasoline and cold tires, a 51 MPG Camry Hybrid LE lands near 33 to 38 MPG (our estimate). A gas Camry LE, rated 28 city, falls to about 23 by the same math."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026",
+    "Toyota pressroom and Camry SourceBooks, 2018-2027",
+    "fueleconomy.gov: Fuel Economy in Cold Weather; AAA temperature study, May 2026",
+    "fueleconomy.gov shared MPG estimates and Fuelly, user-reported (Wayback copies)"
+  ]
+}

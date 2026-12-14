@@ -1,0 +1,64 @@
+{
+  "file": "../assets/images/camry-hybrid-mpg-gas-vs-hybrid.webp",
+  "slug": "camry-hybrid-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Gas Camry vs Camry Hybrid",
+  "title": "A 2025-2027 Camry Hybrid saves $505 to $861 a year over a 2018-2024 gas Camry",
+  "subtitle": "Yearly gas cost over 15,000 miles at AAA's $3.434 national average (Dec 12, 2026): each gas Camry against the closest hybrid trim with the same drive.",
+  "blocks": [
+    {
+      "title": "Dollars of gas per year: hybrid (left end) to gas Camry (right end), combined MPG in brackets",
+      "type": "ranges",
+      "unit": "",
+      "min": 900,
+      "max": 2100,
+      "items": [
+        {
+          "label": "2018-2024 V6 (26 MPG) to SE/XLE/XSE (46)",
+          "lo": 1119.78,
+          "hi": 1981.15,
+          "text": "saves $861",
+          "tone": "ok"
+        },
+        {
+          "label": "2020-2024 AWD LE/SE (29) to LE (50)",
+          "lo": 1030.2,
+          "hi": 1776.21,
+          "text": "saves $746",
+          "tone": "ok"
+        },
+        {
+          "label": "2020-2024 AWD XLE/XSE (28) to SE/XLE (46)",
+          "lo": 1119.78,
+          "hi": 1839.64,
+          "text": "saves $720",
+          "tone": "ok"
+        },
+        {
+          "label": "2018-2024 LE/SE (32) to LE (51)",
+          "lo": 1010.0,
+          "hi": 1609.69,
+          "text": "saves $600",
+          "tone": "ok"
+        },
+        {
+          "label": "2020-2024 XLE/XSE (31) to SE/XLE/XSE (46)",
+          "lo": 1119.78,
+          "hi": 1661.61,
+          "text": "saves $542",
+          "tone": "ok"
+        },
+        {
+          "label": "2018-2020 L (34) to LE (51)",
+          "lo": 1010.0,
+          "hi": 1515.0,
+          "text": "saves $505",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA regular, Dec 12, 2026. Costs: our arithmetic"
+}
