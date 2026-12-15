@@ -1,0 +1,338 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/honda-accord-hybrid-mpg-infographic.webp",
+  "slug": "honda-accord-hybrid-mpg",
+  "kicker": "Honda Accord Hybrid MPG",
+  "title": "Accord Hybrid MPG, 2005-2027: every rating, trim and dollar",
+  "subtitle": "All 21 EPA ratings plus Honda's 2027 figures, what the hybrid saves over the 1.5T by state, the price gap, owner-reported MPG and rival hybrids.",
+  "hero": {
+    "value": "48 MPG",
+    "label": "2023-2027 Accord Hybrid on 17-inch wheels (EX-L Hybrid, and the LX Hybrid from 2027), EPA combined: 51 city, 44 highway",
+    "note": "Sport, Sport-L and Touring on 19-inch wheels: 44. At 15,000 miles and AAA's $3.434 average on Dec 12, 2026: $1,073 of gas a year, against $1,610 for the 32 MPG Accord 1.5T (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by model year",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Powertrain",
+        "17-inch trims",
+        "19-inch trims"
+      ],
+      "rows": [
+        [
+          "2005-2007",
+          "3.0L V6 hybrid",
+          "25-28 (one trim)",
+          "-"
+        ],
+        [
+          "2014-2015",
+          "2.0L two-motor",
+          "47 (all trims)",
+          "-"
+        ],
+        [
+          "2017-2020",
+          "2.0L two-motor",
+          "47-48 (all trims)",
+          "-"
+        ],
+        [
+          "2021-2022",
+          "2.0L two-motor",
+          "47-48",
+          "43"
+        ],
+        [
+          "2023-2026",
+          "2.0L, new two-motor",
+          "48",
+          "44"
+        ],
+        [
+          "2027 (Honda)",
+          "2.0L, new two-motor",
+          "48",
+          "44"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026; 2027 from Honda's Dec 3, 2026 release. The data has no Accord Hybrid for 2008-2013 or 2016."
+    },
+    {
+      "type": "bars",
+      "title": "Saved per year, 1.5T (32 MPG) to hybrid (48)",
+      "icon": "dollar",
+      "unit": "",
+      "max": 1000,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 866,
+          "text": "$866",
+          "tone": "green"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 816,
+          "text": "$816",
+          "tone": "green"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 684,
+          "text": "$684",
+          "tone": "green"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 537,
+          "text": "$537",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 459,
+          "text": "$459",
+          "tone": "amber"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 454,
+          "text": "$454",
+          "tone": "amber"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 451,
+          "text": "$451",
+          "tone": "amber"
+        }
+      ],
+      "note": "15,000 miles: 468.8 gallons against 312.5, so 156.25 gallons saved, at AAA regular on Dec 12, 2026 (our arithmetic)."
+    },
+    {
+      "type": "table",
+      "title": "Price gap and fuel payback by model year",
+      "icon": "clock",
+      "columns": [
+        "Model year",
+        "Cheapest hybrid vs LX 1.5T",
+        "Price gap",
+        "Payback"
+      ],
+      "rows": [
+        [
+          "2021",
+          "Hybrid, 48 vs 33 MPG",
+          "$1,600",
+          "3 yr 3 mo"
+        ],
+        [
+          "2022",
+          "Hybrid, 47 vs 33 MPG",
+          "$1,200",
+          "2 yr 7 mo"
+        ],
+        [
+          "2023",
+          "Sport Hybrid, 44 vs 32 MPG",
+          "$4,600",
+          "10 yr 6 mo"
+        ],
+        [
+          "2024",
+          "Sport Hybrid, 44 vs 32 MPG",
+          "$4,300",
+          "9 yr 10 mo"
+        ],
+        [
+          "2025",
+          "Sport Hybrid, 44 vs 32 MPG",
+          "$5,360",
+          "12 yr 3 mo"
+        ],
+        [
+          "2026",
+          "Sport Hybrid, 44 vs 32 MPG",
+          "$5,400",
+          "12 yr 4 mo"
+        ],
+        [
+          "2027",
+          "LX Hybrid, 48 vs 32 MPG",
+          "$2,300",
+          "4 yr 3 mo"
+        ]
+      ],
+      "note": "Honda MSRPs without destination; fuel only, 15,000 miles at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "compare",
+      "title": "Why 48 vs 44: 2023-2027 trims",
+      "icon": "car",
+      "left": {
+        "title": "EX-L, LX Hybrid",
+        "icon": "spark",
+        "value": "48 MPG",
+        "points": [
+          "Lab city / highway: 72.4 / 66.9",
+          "17-inch wheels, 225/50R17 tires",
+          "3,468 lb (2027)",
+          "$1,073 of gas a year"
+        ]
+      },
+      "right": {
+        "title": "Sport, Sport-L, Touring",
+        "icon": "drop",
+        "value": "44 MPG",
+        "points": [
+          "Lab city / highway: 65.9 / 60.5",
+          "19-inch wheels, 235/40R19 tires",
+          "3,477 to 3,532 lb (2027)",
+          "$1,171 of gas a year"
+        ]
+      },
+      "note": "EPA label and unadjusted lab results; wheels, tires and weights from Honda's 2027 spec sheet. The 48 MPG trims save 28.4 gallons, $98 a year at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "The 2023 redesign, base hybrid against 2022",
+      "icon": "info",
+      "items": [
+        {
+          "value": "+3 MPG",
+          "label": "City: 48 to 51 MPG; lab result up 5.5%",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "-3 MPG",
+          "label": "Highway: 47 to 44; lab result down only 0.9%",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "+1 MPG",
+          "label": "Combined: 47 to 48, saving 6.6 gallons, $23 a year",
+          "icon": "dollar",
+          "tone": "blue"
+        }
+      ],
+      "note": "EPA data as of November 2026 (our analysis). Honda's 2023 launch release cites gains in city and combined ratings; it gives no reason for the highway drop."
+    },
+    {
+      "type": "bars",
+      "title": "Hybrid cars, newest EPA rating (combined MPG)",
+      "icon": "car",
+      "unit": "",
+      "max": 60,
+      "items": [
+        {
+          "label": "Toyota Prius FWD (2027)",
+          "value": 55,
+          "text": "55",
+          "tone": "cyan"
+        },
+        {
+          "label": "Elantra Hybrid Blue (2026)",
+          "value": 54,
+          "text": "54",
+          "tone": "cyan"
+        },
+        {
+          "label": "Camry Hybrid LE FWD (2027)",
+          "value": 51,
+          "text": "51",
+          "tone": "blue"
+        },
+        {
+          "label": "Sonata Hybrid Blue (2027)",
+          "value": 51,
+          "text": "51",
+          "tone": "blue"
+        },
+        {
+          "label": "Corolla Hybrid FWD (2027)",
+          "value": 50,
+          "text": "50",
+          "tone": "cyan"
+        },
+        {
+          "label": "Civic Hybrid sedan (2027)",
+          "value": 49,
+          "text": "49",
+          "tone": "cyan"
+        },
+        {
+          "label": "Accord Hybrid, 17-inch (2026)",
+          "value": 48,
+          "text": "48",
+          "tone": "green"
+        },
+        {
+          "label": "Sonata Hybrid (2027)",
+          "value": 47,
+          "text": "47",
+          "tone": "blue"
+        },
+        {
+          "label": "Camry SE/XLE/XSE FWD (2027)",
+          "value": 46,
+          "text": "46",
+          "tone": "blue"
+        },
+        {
+          "label": "Accord Hybrid, 19-inch (2026)",
+          "value": 44,
+          "text": "44",
+          "tone": "amber"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026. On the highway the Accord Hybrid's 44 trails the Camry LE's 49 and the Sonata Hybrid Blue's 56."
+    },
+    {
+      "type": "stats",
+      "title": "What owners report (user-reported)",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "42.5 MPG",
+          "label": "127 Accord Hybrids, 2014 to 2024, fueleconomy.gov",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "43.1 MPG",
+          "label": "201 hybrid-like 2023-2025 Accords on Fuelly",
+          "icon": "eye",
+          "tone": "blue"
+        },
+        {
+          "value": "32.6 MPG",
+          "label": "14 gas Accord 1.5Ts, 2018 to 2023, fueleconomy.gov",
+          "icon": "drop",
+          "tone": "amber"
+        }
+      ],
+      "note": "EPA labels: 43 to 48 for the hybrids, 44 to 48 for the Fuelly group, 32 to 33 for the 1.5Ts. fueleconomy.gov shared MPG pages (Wayback copies, mostly May 2, 2025), averaged by number of vehicles; Fuelly pages as archived in 2025, our split of its per-car chart."
+    },
+    {
+      "type": "fact",
+      "title": "Winter: expect about 33 to 38 MPG in 20°F town driving",
+      "icon": "thermo",
+      "tone": "amber",
+      "text": "fueleconomy.gov says hybrids lose about 30% to 34% in city driving at 20°F, and AAA measured 22.8%. With winter gasoline and cold tires, the 51 MPG city rating of a 48 MPG Accord Hybrid lands near 33 to 38 MPG (our estimate). A 1.5T Accord, rated 29 city, falls to about 24 by the same math."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026",
+    "Honda news releases: pricing, EPA ratings and specifications, 2013-2026",
+    "fueleconomy.gov: cold weather, test schedules, how hybrids work",
+    "fueleconomy.gov shared MPG and Fuelly pages, user-reported (Wayback copies)",
+    "AAA hybrid temperature study, May 2026"
+  ]
+}

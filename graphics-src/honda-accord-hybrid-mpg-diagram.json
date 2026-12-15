@@ -1,0 +1,71 @@
+{
+  "file": "../assets/images/honda-accord-hybrid-mpg-hybrid-vs-1-5t.webp",
+  "slug": "honda-accord-hybrid-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Accord 1.5T (32 MPG) vs Accord Hybrid on 17-inch wheels (48 MPG)",
+  "title": "Accord Hybrid saves $451 to $866 a year on gas",
+  "subtitle": "Yearly gas cost over 15,000 miles for the 32 MPG Accord LX 1.5T and the 48 MPG EX-L or LX Hybrid (2023-2027), at AAA regular prices on Dec 12, 2026.",
+  "blocks": [
+    {
+      "title": "Dollars of gas per year: Accord Hybrid (left end) to Accord 1.5T (right end)",
+      "type": "ranges",
+      "unit": "",
+      "min": 800,
+      "max": 2800,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "lo": 1732.31,
+          "hi": 2598.47,
+          "text": "saves $866",
+          "tone": "ok"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "lo": 1631.81,
+          "hi": 2447.72,
+          "text": "saves $816",
+          "tone": "ok"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "lo": 1368.75,
+          "hi": 2053.12,
+          "text": "saves $684",
+          "tone": "ok"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "lo": 1073.12,
+          "hi": 1609.69,
+          "text": "saves $537",
+          "tone": "ok"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "lo": 918.81,
+          "hi": 1378.22,
+          "text": "saves $459",
+          "tone": "ok"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "lo": 908.91,
+          "hi": 1363.36,
+          "text": "saves $454",
+          "tone": "ok"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "lo": 902.09,
+          "hi": 1353.14,
+          "text": "saves $451",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); Honda 2027 ratings; AAA regular, Dec 12, 2026. Costs: our arithmetic"
+}
