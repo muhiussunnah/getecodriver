@@ -1,0 +1,253 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/hyundai-tucson-hybrid-mpg-infographic.webp",
+  "slug": "hyundai-tucson-hybrid-mpg",
+  "kicker": "Hyundai Tucson Hybrid MPG",
+  "title": "Tucson Hybrid MPG by year: hybrid, gas and plug-in",
+  "subtitle": "Every EPA rating for the 2022-2026 Tucson, what the hybrid saves, the plug-in's cost per mile, owner-reported MPG and rival hybrids.",
+  "hero": {
+    "value": "$484 a year",
+    "label": "saved by a 2026 Tucson Hybrid FWD (38 MPG) over the 2.5L gas Tucson FWD (28 MPG)",
+    "note": "15,000 miles at AAA's $3.434 average on Dec 12, 2026: 141.0 gallons (our arithmetic). Hyundai's $1,600 MSRP gap between the two SE models is repaid in about 3 years 4 months."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by model year",
+      "icon": "layers",
+      "columns": [
+        "Year",
+        "Hybrid AWD",
+        "Hybrid SE AWD (Blue)",
+        "Hybrid FWD",
+        "Plug-in on gas",
+        "Gas FWD / AWD"
+      ],
+      "rows": [
+        [
+          "2022",
+          "37",
+          "38",
+          "-",
+          "35",
+          "29 / 26"
+        ],
+        [
+          "2023",
+          "37",
+          "38",
+          "-",
+          "35",
+          "28 / 25"
+        ],
+        [
+          "2024",
+          "37",
+          "38",
+          "-",
+          "35",
+          "28 / 25"
+        ],
+        [
+          "2025",
+          "35",
+          "38",
+          "-",
+          "35",
+          "28 / 26"
+        ],
+        [
+          "2026",
+          "36",
+          "38",
+          "38",
+          "35",
+          "28 / 26"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026; no 2027 Tucson in the file yet. The FWD hybrid arrived in 2026."
+    },
+    {
+      "type": "compare",
+      "title": "City vs highway: the hybrid gains most in town",
+      "icon": "car",
+      "left": {
+        "title": "Gas Tucson FWD, 2026",
+        "icon": "drop",
+        "value": "25 / 33",
+        "points": [
+          "City / highway MPG",
+          "All-city year: $2,060 of gas",
+          "All-highway year: $1,561"
+        ]
+      },
+      "right": {
+        "title": "Tucson Hybrid FWD, 2026",
+        "icon": "spark",
+        "value": "40 / 35",
+        "points": [
+          "City / highway MPG",
+          "All-city year: $1,288, saves $773",
+          "All-highway year: $1,472, saves $89"
+        ]
+      },
+      "note": "15,000 miles at $3.434 (our arithmetic). The $1,600 gap pays back in about 2 years 1 month all-city, 17 years 11 months all-highway."
+    },
+    {
+      "type": "fact",
+      "title": "The 2025 dip and the 2026 FWD puzzle",
+      "icon": "alert",
+      "tone": "amber",
+      "text": "The 2025 Hybrid AWD fell from 37 to 35 MPG as its unadjusted lab city result dropped 9.9% (50.7 to 45.7); the SE AWD (Blue) stayed at 38. The 2026 Hybrid FWD has the best lab results of any Tucson, 53.8 city and 53.3 highway, yet a 35 MPG highway label, 34.3% below the lab, against 21.6% for the SE AWD. The data does not say why."
+    },
+    {
+      "type": "bars",
+      "title": "Cents of fuel per mile, US averages",
+      "icon": "dollar",
+      "unit": "",
+      "max": 14,
+      "items": [
+        {
+          "label": "Plug-in on electricity (44 kWh/100 mi)",
+          "value": 8.0,
+          "text": "8.0¢",
+          "tone": "green"
+        },
+        {
+          "label": "Tucson Hybrid at 38 MPG",
+          "value": 9.04,
+          "text": "9.0¢",
+          "tone": "green"
+        },
+        {
+          "label": "Tucson Hybrid AWD at 36 MPG",
+          "value": 9.54,
+          "text": "9.5¢",
+          "tone": "blue"
+        },
+        {
+          "label": "Plug-in on gas only (35 MPG)",
+          "value": 9.81,
+          "text": "9.8¢",
+          "tone": "blue"
+        },
+        {
+          "label": "Gas Tucson FWD (28 MPG)",
+          "value": 12.26,
+          "text": "12.3¢",
+          "tone": "amber"
+        },
+        {
+          "label": "Gas Tucson AWD (26 MPG)",
+          "value": 13.21,
+          "text": "13.2¢",
+          "tone": "red"
+        }
+      ],
+      "note": "Gas at $3.434 (AAA, Dec 12, 2026); electricity at 18.19 cents/kWh (EIA residential, Jan-Sep 2026). In 11 states, charging at home costs more per mile than running the plug-in on gas."
+    },
+    {
+      "type": "stats",
+      "title": "What owners report (user-reported)",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "32 MPG",
+          "label": "median of 72 Tucson Hybrids on Fuelly (20-49 MPG)",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "31.9 MPG",
+          "label": "9 hybrids on fueleconomy.gov, 86% of their labels",
+          "icon": "eye",
+          "tone": "blue"
+        },
+        {
+          "value": "5 of 72",
+          "label": "Fuelly hybrids averaging 37 MPG or more",
+          "icon": "alert",
+          "tone": "amber"
+        }
+      ],
+      "note": "Fuelly Tucson Hybrid page as archived Sep 8, 2025; fueleconomy.gov Shared MPG pages for 2022-2024 hybrids as archived 2025. Labels: 35 to 38."
+    },
+    {
+      "type": "bars",
+      "title": "Compact hybrids, newest EPA rating (combined MPG)",
+      "icon": "car",
+      "unit": "",
+      "max": 45,
+      "items": [
+        {
+          "label": "Toyota RAV4 FWD (2026)",
+          "value": 43,
+          "text": "43",
+          "tone": "green"
+        },
+        {
+          "label": "Toyota RAV4 AWD SE, LE (2026)",
+          "value": 42,
+          "text": "42",
+          "tone": "green"
+        },
+        {
+          "label": "Kia Sportage Hybrid FWD (2027)",
+          "value": 41,
+          "text": "41",
+          "tone": "green"
+        },
+        {
+          "label": "Honda CR-V FWD (2027)",
+          "value": 40,
+          "text": "40",
+          "tone": "blue"
+        },
+        {
+          "label": "Ford Escape AWD (2026)",
+          "value": 39,
+          "text": "39",
+          "tone": "blue"
+        },
+        {
+          "label": "Tucson Hybrid FWD, SE AWD (2026)",
+          "value": 38,
+          "text": "38",
+          "tone": "blue"
+        },
+        {
+          "label": "Honda CR-V AWD (2027)",
+          "value": 37,
+          "text": "37",
+          "tone": "amber"
+        },
+        {
+          "label": "Tucson Hybrid AWD (2026)",
+          "value": 36,
+          "text": "36",
+          "tone": "amber"
+        },
+        {
+          "label": "Santa Fe Hybrid FWD (2027)",
+          "value": 36,
+          "text": "36",
+          "tone": "amber"
+        },
+        {
+          "label": "Kia Sportage Hybrid AWD (2027)",
+          "value": 35,
+          "text": "35",
+          "tone": "red"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026; plug-in rows left out. The Sportage Hybrid shares the Tucson's 1.6L turbo and 6-speed."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026",
+    "EIA Electric Power Monthly, table 5.6.B (residential, Jan-Sep 2026)",
+    "hyundaiusa.com 2026 Tucson pages, December 15, 2026",
+    "Fuelly and fueleconomy.gov Shared MPG, user-reported (Wayback copies)"
+  ]
+}

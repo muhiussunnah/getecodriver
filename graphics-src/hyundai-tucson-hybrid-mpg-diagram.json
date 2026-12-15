@@ -1,0 +1,71 @@
+{
+  "file": "../assets/images/hyundai-tucson-hybrid-mpg-hybrid-vs-gas.webp",
+  "slug": "hyundai-tucson-hybrid-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "2026 Tucson: Hybrid FWD vs gas FWD",
+  "title": "The Tucson Hybrid saves $407 to $781 a year on gas",
+  "subtitle": "Yearly gas cost over 15,000 miles, Hybrid FWD at 38 MPG against the 2.5L gas FWD at 28 MPG, at AAA regular prices on Dec 12, 2026.",
+  "blocks": [
+    {
+      "title": "Dollars of gas per year: Tucson Hybrid (left end) to gas Tucson (right end)",
+      "type": "ranges",
+      "unit": "",
+      "min": 800,
+      "max": 3200,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "lo": 2188.18,
+          "hi": 2969.68,
+          "text": "saves $781",
+          "tone": "ok"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "lo": 2061.24,
+          "hi": 2797.39,
+          "text": "saves $736",
+          "tone": "ok"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "lo": 1728.95,
+          "hi": 2346.43,
+          "text": "saves $617",
+          "tone": "ok"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "lo": 1355.53,
+          "hi": 1839.64,
+          "text": "saves $484",
+          "tone": "ok"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "lo": 1160.61,
+          "hi": 1575.11,
+          "text": "saves $415",
+          "tone": "ok"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "lo": 1148.09,
+          "hi": 1558.12,
+          "text": "saves $410",
+          "tone": "ok"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "lo": 1139.49,
+          "hi": 1546.45,
+          "text": "saves $407",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA regular, Dec 12, 2026. Costs: our arithmetic"
+}
