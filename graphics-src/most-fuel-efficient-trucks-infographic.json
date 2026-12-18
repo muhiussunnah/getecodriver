@@ -1,0 +1,263 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/most-fuel-efficient-trucks-infographic.webp",
+  "slug": "most-fuel-efficient-trucks",
+  "kicker": "EPA data as of November 2026",
+  "title": "The most fuel efficient trucks of 2026-2027",
+  "subtitle": "All 13 pickup models in EPA data ranked by their best version, then priced at AAA averages on December 12, 2026.",
+  "hero": {
+    "value": "38 MPG",
+    "label": "combined for the 2027 Ford Maverick Hybrid, the top pickup without a plug",
+    "note": "$1,356 of gas a year over 15,000 miles at the AAA average of $3.434 a gallon (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Best version of each pickup, combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 40,
+      "items": [
+        {
+          "label": "2027 Ford Maverick Hybrid",
+          "value": 38,
+          "text": "38 MPG",
+          "tone": "green"
+        },
+        {
+          "label": "2027 Chevrolet Silverado diesel",
+          "value": 24,
+          "text": "24 MPG",
+          "tone": "amber"
+        },
+        {
+          "label": "2027 GMC Sierra diesel",
+          "value": 24,
+          "text": "24 MPG",
+          "tone": "amber"
+        },
+        {
+          "label": "2026 Toyota Tacoma Hybrid",
+          "value": 23,
+          "text": "23 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 Ford F-150 Hybrid",
+          "value": 23,
+          "text": "23 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2026 Ford Ranger",
+          "value": 23,
+          "text": "23 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2026 Toyota Tundra Hybrid",
+          "value": 22,
+          "text": "22 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 Ram 1500 mild hybrid",
+          "value": 22,
+          "text": "22 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 Chevrolet Colorado",
+          "value": 21,
+          "text": "21 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 GMC Canyon",
+          "value": 21,
+          "text": "21 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 Nissan Frontier",
+          "value": 21,
+          "text": "21 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2026 Honda Ridgeline",
+          "value": 21,
+          "text": "21 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 Jeep Gladiator",
+          "value": 19,
+          "text": "19 MPG",
+          "tone": "blue"
+        }
+      ],
+      "note": "Newest rated model year of each version. Amber bars are diesels, which cost $3,314 a year to fuel at $5.303 a gallon."
+    },
+    {
+      "type": "stats",
+      "title": "What the data shows",
+      "icon": "percent",
+      "items": [
+        {
+          "value": "14 MPG",
+          "label": "gap between the Maverick Hybrid and the next pickup in the ranking",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "$986",
+          "label": "more gas a year for the median 22 MPG truck: $829 in Ohio, $1,591 in Hawaii",
+          "icon": "dollar",
+          "tone": "amber"
+        },
+        {
+          "value": "15.5 MPG",
+          "label": "gas truck with the same yearly fuel bill as a 24 MPG diesel pickup",
+          "icon": "drop",
+          "tone": "red"
+        },
+        {
+          "value": "14 of 41",
+          "label": "pickup listings rated in both years lost 1 or 2 MPG for 2027",
+          "icon": "alert",
+          "tone": "blue"
+        }
+      ],
+      "note": "Our analysis of EPA data and AAA prices on December 12, 2026."
+    },
+    {
+      "type": "compare",
+      "title": "Small MPG gains save big on thirsty trucks",
+      "icon": "layers",
+      "left": {
+        "title": "F-150 Hybrid 2WD",
+        "value": "+4 MPG",
+        "icon": "car",
+        "tone": "navy",
+        "caption": "23 vs 19 MPG, same 3.5L turbo engine",
+        "points": [
+          "Saves 137.3 gallons a year",
+          "Worth $471 a year at $3.434"
+        ]
+      },
+      "right": {
+        "title": "Maverick Hybrid FWD",
+        "value": "+12 MPG",
+        "icon": "car",
+        "tone": "green",
+        "caption": "38 vs 26 MPG, 2026 hybrid vs gas",
+        "points": [
+          "Saves 182.2 gallons a year",
+          "Worth $626 a year at $3.434"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "What 4WD costs: 0 to 3 MPG",
+      "icon": "dollar",
+      "columns": [
+        "Truck",
+        "2WD MPG",
+        "4WD MPG",
+        "Extra fuel a year"
+      ],
+      "rows": [
+        [
+          "Maverick Hybrid",
+          "38",
+          "37",
+          "$37"
+        ],
+        [
+          "Tacoma, 2.4L turbo gas",
+          "23",
+          "21",
+          "$213"
+        ],
+        [
+          "F-150 Hybrid",
+          "23",
+          "21",
+          "$213"
+        ],
+        [
+          "Ram 1500, 3.6L mild hybrid",
+          "22",
+          "21",
+          "$111"
+        ],
+        [
+          "Silverado diesel",
+          "24",
+          "22",
+          "$301"
+        ],
+        [
+          "Sierra diesel",
+          "24",
+          "21",
+          "$473"
+        ]
+      ],
+      "note": "26 matched pairs: 4WD costs 1 MPG in 15 of them. Median extra fuel: $171 a year (our arithmetic)."
+    },
+    {
+      "type": "table",
+      "title": "Most efficient electric pickups",
+      "icon": "spark",
+      "columns": [
+        "Electric pickup",
+        "kWh/100 mi",
+        "MPGe",
+        "Range"
+      ],
+      "rows": [
+        [
+          "2027 Rivian R1T",
+          "38.8",
+          "87",
+          "420 mi"
+        ],
+        [
+          "2026 Tesla Cybertruck RWD",
+          "43.4",
+          "78",
+          "335 mi"
+        ],
+        [
+          "2027 Chevrolet Silverado EV",
+          "47.8",
+          "70",
+          "424 mi"
+        ],
+        [
+          "2027 GMC Sierra EV",
+          "51.1",
+          "66",
+          "396 mi"
+        ]
+      ],
+      "note": "Most efficient version of each. At 18.19 cents per kWh at home, the R1T uses $1,060 of electricity a year."
+    },
+    {
+      "type": "fact",
+      "title": "How we built these numbers",
+      "icon": "info",
+      "tone": "blue",
+      "text": "EPA pickup classes, model years 2026 and 2027. Newest rated year of each version, best version of each model, ties share a rank. Fuel per year = 15,000 miles / combined MPG x the AAA national price of the fuel the truck uses."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov, copy of November 29, 2026)",
+    "AAA gas price averages, December 12, 2026",
+    "EIA Electric Power Monthly, table 5.6.B (residential, Jan-Sep 2026)",
+    "Ranks, gaps and costs: Get Eco Driver arithmetic"
+  ]
+}

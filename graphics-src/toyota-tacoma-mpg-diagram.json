@@ -1,0 +1,87 @@
+{
+  "file": "../assets/images/toyota-tacoma-mpg-hybrid-payback.webp",
+  "slug": "toyota-tacoma-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "2027 Tacoma: Hybrid vs gas 4WD",
+  "title": "The Tacoma Hybrid takes 11 to 21 years to repay $3,720",
+  "subtitle": "Fuel savings only: Hybrid at 23 MPG against a gas 4WD Tacoma at 21 MPG, 15,000 miles a year, AAA regular prices on Dec 12, 2026.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Years to repay the $3,720 price gap from fuel savings alone",
+          "type": "bars",
+          "unit": "",
+          "max": 36,
+          "items": [
+            {
+              "label": "Hawaii, $5.543/gal",
+              "value": 10.8,
+              "text": "10.8 yr ($344/yr)",
+              "tone": "warn"
+            },
+            {
+              "label": "California, $5.222/gal",
+              "value": 11.5,
+              "text": "11.5 yr ($324/yr)",
+              "tone": "warn"
+            },
+            {
+              "label": "Nevada, $4.380/gal",
+              "value": 13.7,
+              "text": "13.7 yr ($272/yr)",
+              "tone": "warn"
+            },
+            {
+              "label": "US average, $3.434/gal",
+              "value": 17.4,
+              "text": "17.4 yr ($213/yr)",
+              "tone": "teal"
+            },
+            {
+              "label": "Arkansas, $2.940/gal",
+              "value": 20.4,
+              "text": "20.4 yr ($183/yr)",
+              "tone": "bad"
+            },
+            {
+              "label": "Oklahoma, $2.909/gal",
+              "value": 20.6,
+              "text": "20.6 yr ($181/yr)",
+              "tone": "bad"
+            },
+            {
+              "label": "Ohio, $2.887/gal",
+              "value": 20.7,
+              "text": "20.7 yr ($179/yr)",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "The sum at the US average",
+          "type": "stats",
+          "items": [
+            {
+              "value": "$213/yr",
+              "label": "saved at $3.434, from 62.1 gallons a year",
+              "tone": "ok"
+            },
+            {
+              "value": "$5.99/gal",
+              "label": "gas price needed to repay it in 10 years",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (Nov 29, 2026 copy); Toyota price list, Dec 15, 2026; AAA regular, Dec 12, 2026. Our arithmetic"
+}

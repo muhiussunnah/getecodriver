@@ -1,0 +1,264 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/toyota-tacoma-mpg-infographic.webp",
+  "slug": "toyota-tacoma-mpg",
+  "kicker": "Toyota Tacoma MPG",
+  "title": "Toyota Tacoma miles per gallon, 1995 to 2027",
+  "subtitle": "EPA ratings by generation, what the hybrid and 4WD cost in gas, owner-reported MPG and rival pickups.",
+  "hero": {
+    "value": "20⁠-⁠23 MPG",
+    "label": "EPA combined rating of the 2027 Tacoma: 22-23 with 2WD, 21 with 4WD, 20 with the manual",
+    "note": "The Tacoma Hybrid is rated 22 city, 24 highway and 23 combined (2026 rows). EPA and DOE data as of November 2026."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by generation",
+      "icon": "layers",
+      "columns": [
+        "Generation",
+        "Gas 2WD",
+        "Gas 4WD",
+        "Hybrid 4WD"
+      ],
+      "rows": [
+        [
+          "1st, 1995-2004",
+          "16-22",
+          "16-18",
+          "-"
+        ],
+        [
+          "2nd, 2005-2015",
+          "16-23",
+          "15-19",
+          "-"
+        ],
+        [
+          "3rd, 2016-2023",
+          "21",
+          "18-20",
+          "-"
+        ],
+        [
+          "4th, 2024-2027",
+          "22-23",
+          "20-21",
+          "23-24"
+        ]
+      ],
+      "note": "260 EPA rows, all on regular gasoline. Pre-2008 figures are fueleconomy.gov's adjusted ratings."
+    },
+    {
+      "type": "bars",
+      "title": "The 4WD automatic with the larger engine, 1995-2027",
+      "icon": "car",
+      "unit": "",
+      "max": 24,
+      "items": [
+        {
+          "label": "1995, 3.4L V6",
+          "value": 16,
+          "text": "16 MPG",
+          "tone": "red"
+        },
+        {
+          "label": "2005, 4.0L V6",
+          "value": 17,
+          "text": "17 MPG",
+          "tone": "amber"
+        },
+        {
+          "label": "2015, 4.0L V6",
+          "value": 18,
+          "text": "18 MPG",
+          "tone": "amber"
+        },
+        {
+          "label": "2016, 3.5L V6",
+          "value": 20,
+          "text": "20 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2027, 2.4L turbo four",
+          "value": 21,
+          "text": "21 MPG",
+          "tone": "green"
+        }
+      ],
+      "note": "Combined label MPG. The unadjusted lab result rose by the same 31%, from 21.0 to 27.5 MPG, so the gain is real: 223.2 fewer gallons, $767 a year at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "Tacoma Hybrid vs gas 4WD: the payback",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "$213",
+          "label": "gas saved a year by the hybrid at 23 MPG",
+          "icon": "drop",
+          "tone": "green"
+        },
+        {
+          "value": "$3,720",
+          "label": "Toyota MSRP gap, 2027 TRD Sport 4x4",
+          "icon": "dollar",
+          "tone": "amber"
+        },
+        {
+          "value": "17 yr 5 mo",
+          "label": "to repay the gap from gas savings alone",
+          "icon": "clock",
+          "tone": "red"
+        }
+      ],
+      "note": "15,000 miles at AAA's $3.434 average on Dec 12, 2026; Toyota price list of Dec 15, 2026 (our arithmetic). From 10.8 years in Hawaii to 20.7 in Ohio."
+    },
+    {
+      "type": "compare",
+      "title": "City vs highway: the hybrid gains in town",
+      "icon": "spark",
+      "left": {
+        "title": "Gas 4WD TRD Sport",
+        "icon": "drop",
+        "value": "19 / 23",
+        "points": [
+          "City / highway MPG",
+          "All-city year: $2,711 of gas",
+          "All-highway year: $2,240"
+        ]
+      },
+      "right": {
+        "title": "Tacoma Hybrid 4WD",
+        "icon": "spark",
+        "value": "22 / 24",
+        "points": [
+          "City / highway MPG",
+          "All-city year: $2,341, saves $370",
+          "All-highway year: $2,146, saves $93"
+        ]
+      },
+      "note": "15,000 miles at $3.434 (our arithmetic). In the lab the hybrid is 21% ahead on the city cycle and 6% on the highway cycle. It also makes 326 hp against 278."
+    },
+    {
+      "type": "stats",
+      "title": "What 4WD costs on a 2027 Tacoma SR",
+      "icon": "alert",
+      "items": [
+        {
+          "value": "2 MPG",
+          "label": "23 combined with 2WD, 21 with 4WD",
+          "icon": "car",
+          "tone": "amber"
+        },
+        {
+          "value": "$213",
+          "label": "62.1 more gallons of gas every year",
+          "icon": "drop",
+          "tone": "red"
+        },
+        {
+          "value": "$3,200",
+          "label": "4x4 over 4x2 on Toyota's price list",
+          "icon": "dollar",
+          "tone": "blue"
+        }
+      ],
+      "note": "Across 85 same-engine pairs from 1995 to 2027, 4WD is rated 1.4 MPG lower on average. fueleconomy.gov says 4WD trucks are tested in 2-wheel drive."
+    },
+    {
+      "type": "bars",
+      "title": "Owners' average MPG (Fuelly, user-reported)",
+      "icon": "eye",
+      "unit": "",
+      "max": 24,
+      "items": [
+        {
+          "label": "2015 trucks (label 18)",
+          "value": 17.12,
+          "text": "17.12",
+          "tone": "amber"
+        },
+        {
+          "label": "2016 trucks (label 20)",
+          "value": 18.33,
+          "text": "18.33",
+          "tone": "blue"
+        },
+        {
+          "label": "2024 trucks (label 21)",
+          "value": 19.02,
+          "text": "19.02",
+          "tone": "green"
+        }
+      ],
+      "note": "Fuelly pages archived March to August 2025: 645, 647 and 138 trucks. Label = EPA combined of the 4WD automatic with the larger engine. Owners run 5% to 9% below it."
+    },
+    {
+      "type": "bars",
+      "title": "4WD pickups, newest EPA rating (combined MPG)",
+      "icon": "car",
+      "unit": "",
+      "max": 40,
+      "items": [
+        {
+          "label": "Maverick Hybrid AWD (2027)",
+          "value": 37,
+          "text": "37",
+          "tone": "green"
+        },
+        {
+          "label": "Toyota Tacoma Hybrid (2026)",
+          "value": 23,
+          "text": "23",
+          "tone": "blue"
+        },
+        {
+          "label": "Toyota Tacoma 4WD (2027)",
+          "value": 21,
+          "text": "21",
+          "tone": "blue"
+        },
+        {
+          "label": "Ford Ranger 4WD (2026)",
+          "value": 21,
+          "text": "21",
+          "tone": "amber"
+        },
+        {
+          "label": "Honda Ridgeline AWD (2026)",
+          "value": 21,
+          "text": "21",
+          "tone": "amber"
+        },
+        {
+          "label": "Chevy Colorado 4WD (2027)",
+          "value": 19,
+          "text": "19",
+          "tone": "red"
+        },
+        {
+          "label": "Nissan Frontier 4WD (2027)",
+          "value": 19,
+          "text": "19",
+          "tone": "red"
+        },
+        {
+          "label": "Jeep Gladiator 4WD (2027)",
+          "value": 19,
+          "text": "19",
+          "tone": "red"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026, best-rated row per truck; EV and plug-in rows left out. The GMC Canyon 4WD is also rated 19."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026",
+    "Toyota Full-Line Pricing (December 15, 2026) and 2027 Tacoma product information",
+    "fueleconomy.gov: Ratings Changes; Factors That Affect Fuel Economy",
+    "Fuelly Toyota Tacoma pages, user-reported (Wayback copies, 2025)"
+  ]
+}

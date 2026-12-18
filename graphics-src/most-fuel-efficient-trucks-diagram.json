@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/most-fuel-efficient-trucks-fuel-cost-by-power.webp",
+  "slug": "most-fuel-efficient-trucks",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Fuel per year by power type",
+  "title": "24 MPG on diesel costs more than 17 MPG on gas",
+  "subtitle": "Yearly fuel cost of 2026-2027 pickups over 15,000 miles at AAA national averages on December 12, 2026: regular $3.434, diesel $5.303, premium $4.360 a gallon.",
+  "blocks": [
+    {
+      "title": "Dollars of fuel per year, with each truck's EPA combined MPG",
+      "type": "bars",
+      "unit": "",
+      "max": 5600,
+      "items": [
+        {
+          "label": "Maverick Hybrid FWD, 38 MPG",
+          "value": 1355.53,
+          "text": "$1,356",
+          "tone": "ok"
+        },
+        {
+          "label": "Maverick 2.0L turbo FWD (2026), 26 MPG",
+          "value": 1981.15,
+          "text": "$1,981",
+          "tone": "teal"
+        },
+        {
+          "label": "Tacoma, Ranger, F-150 Hybrid 2WD, 23 MPG",
+          "value": 2239.57,
+          "text": "$2,240",
+          "tone": "teal"
+        },
+        {
+          "label": "F-150 2.7L turbo 2WD (2026), 21 MPG",
+          "value": 2452.86,
+          "text": "$2,453",
+          "tone": "teal"
+        },
+        {
+          "label": "Silverado 5.7L gas 2WD, 17 MPG",
+          "value": 3030.0,
+          "text": "$3,030",
+          "tone": "gray"
+        },
+        {
+          "label": "Silverado and Sierra 2WD diesel, 24 MPG",
+          "value": 3314.38,
+          "text": "$3,314",
+          "tone": "warn"
+        },
+        {
+          "label": "F-150 Raptor R on premium gas, 12 MPG",
+          "value": 5450.0,
+          "text": "$5,450",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA averages, Dec 12, 2026. Costs: our arithmetic"
+}
