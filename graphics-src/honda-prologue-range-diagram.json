@@ -1,0 +1,71 @@
+{
+  "file": "../assets/images/honda-prologue-range-charging-vs-gas.webp",
+  "slug": "honda-prologue-range",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Honda Prologue FWD vs gas Honda CR-V FWD",
+  "title": "Home charging beats gas by $269 to $1,539 a year",
+  "subtitle": "Yearly energy cost over 15,000 miles: Prologue FWD at 32.5 kWh per 100 miles on each state's home electricity price, against a 30 MPG gas CR-V on its regular gas price.",
+  "blocks": [
+    {
+      "title": "Dollars per year: Prologue on home electricity (left end) to gas CR-V (right end)",
+      "type": "ranges",
+      "unit": "",
+      "min": 400,
+      "max": 2500,
+      "items": [
+        {
+          "label": "Nevada: 13.35¢/kWh, $4.380/gal",
+          "lo": 650.81,
+          "hi": 2190.0,
+          "text": "saves $1,539",
+          "tone": "ok"
+        },
+        {
+          "label": "Washington: 14.47¢, $4.242",
+          "lo": 705.41,
+          "hi": 2120.95,
+          "text": "saves $1,416",
+          "tone": "ok"
+        },
+        {
+          "label": "Oregon: 15.49¢, $3.887",
+          "lo": 755.14,
+          "hi": 1943.65,
+          "text": "saves $1,189",
+          "tone": "ok"
+        },
+        {
+          "label": "US average: 18.19¢, $3.434",
+          "lo": 886.76,
+          "hi": 1717.0,
+          "text": "saves $830",
+          "tone": "ok"
+        },
+        {
+          "label": "Rhode Island: 29.14¢, $3.411",
+          "lo": 1420.58,
+          "hi": 1705.3,
+          "text": "saves $285",
+          "tone": "ok"
+        },
+        {
+          "label": "Massachusetts: 30.27¢, $3.506",
+          "lo": 1475.66,
+          "hi": 1753.2,
+          "text": "saves $278",
+          "tone": "ok"
+        },
+        {
+          "label": "Maine: 30.33¢, $3.495",
+          "lo": 1478.59,
+          "hi": 1747.5,
+          "text": "saves $269",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (Nov 29, 2026 copy); EIA table 5.6.B, Jan-Sep 2026; AAA regular, Dec 12, 2026. Costs: our arithmetic"
+}

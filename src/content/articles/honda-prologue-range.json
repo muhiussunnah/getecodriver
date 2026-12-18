@@ -1,0 +1,234 @@
+{
+  "slug": "honda-prologue-range",
+  "title": "Honda Prologue Range: 273 to 308 Miles by Trim, Year and Weather",
+  "categorySlug": "ev-charging-and-range",
+  "categoryName": "EV Charging & Range",
+  "type": "info",
+  "calculator": "ev-range-cost",
+  "calculatorOptions": {
+    "title": "Honda Prologue range and charging cost calculator",
+    "trims": [
+      {
+        "name": "2025-2026 Prologue FWD (EX, Touring)",
+        "range": 308,
+        "kwh100": 32.5,
+        "battery": 85,
+        "selected": true
+      },
+      {
+        "name": "2025-2026 Prologue AWD (EX, Touring)",
+        "range": 294,
+        "kwh100": 34.1,
+        "battery": 85
+      },
+      {
+        "name": "2025-2026 Prologue Elite AWD",
+        "range": 283,
+        "kwh100": 35.3,
+        "battery": 85
+      },
+      {
+        "name": "2024 Prologue FWD (EX, Touring)",
+        "range": 296,
+        "kwh100": 34.0,
+        "battery": 85
+      },
+      {
+        "name": "2024 Prologue AWD (EX, Touring)",
+        "range": 281,
+        "kwh100": 35.5,
+        "battery": 85
+      },
+      {
+        "name": "2024 Prologue Elite AWD",
+        "range": 273,
+        "kwh100": 36.8,
+        "battery": 85
+      }
+    ],
+    "miles": 15000,
+    "gasMpg": 30,
+    "gasName": "Honda CR-V",
+    "coldLoss": [
+      {
+        "label": "at 32°F",
+        "loss": 22
+      },
+      {
+        "label": "at 20°F",
+        "loss": 33
+      }
+    ],
+    "help": "Pick your Prologue, then your state, or type the price per kWh from your power bill. Set the miles you drive a year. If you use public fast chargers, enter the share of your charging done there and the price you pay per kWh. The gas car starts as a 30 MPG Honda CR-V with the gas engine and front-wheel drive: type 40 for the CR-V Hybrid FWD, 29 or 37 for the AWD versions, or 21 for a Passport.",
+    "note": "Estimate, not a quote. Range and kWh per 100 miles are EPA ratings (EPA data as of November 2026), with kWh rounded to one decimal; the 85 kWh battery is Honda's figure. A full charge = EPA range x kWh per 100 miles; the EPA figure is measured at the wall, so charging losses are included. Electricity: EIA average residential price by state, January to September 2026 (Electric Power Monthly, table 5.6.B); US average 18.19 cents per kWh. Gas: AAA state averages for regular on December 12, 2026; US average $3.434. 30 MPG is the EPA combined rating of the 2026 Honda CR-V FWD with the gas engine. 15,000 miles a year is the basis of fueleconomy.gov's annual fuel cost. Fast charging is priced at the same kWh per mile, a simplification, and has no default price because networks set their own. Cold-weather range applies Recurrent's 2026 owner data for the Prologue (78% of range kept at 32°F, 67% at 20°F) to the EPA range; it is an estimate, not a measurement. A minus sign on the saving means electricity costs more than gas."
+  },
+  "description": "The 2025-2026 Honda Prologue is rated 283 to 308 miles and the 2024 model 273 to 296. City, highway and cold-weather range, charge times and a cost tool.",
+  "datePublished": "2026-12-22T20:08:00+00:00",
+  "dateModified": "2026-12-22T20:08:00+00:00",
+  "readTime": "19 min read",
+  "products": [
+    {
+      "key": "chargepoint-home-flex",
+      "score": 9.5,
+      "bestFor": "A 48-amp setting, the rate behind Honda's Level 2 figure"
+    },
+    {
+      "key": "emporia-level-2-charger",
+      "score": 9.3,
+      "bestFor": "Scheduled overnight charging at home"
+    },
+    {
+      "key": "emporia-vue-3-energy-monitor",
+      "score": 9.0
+    },
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>The Honda Prologue range is 283 to 308 miles for the 2025 and 2026 model years and 273 to 296 miles for 2024, depending on drive and trim. This page lists every EPA rating with the city and highway range behind it, and its calculator turns any version into a cost per charge, per mile and per year at your state's electricity price, next to a gas Honda CR-V.</p><p>Electricity prices are EIA's residential averages for January to September 2026, and gas prices are AAA's on December 12, 2026. The page also estimates highway and cold-weather range from published research and works out charging times from EPA and Honda figures. Most charging happens at home, where a {{link:emporia-level-2-charger|Level 2 home charger}} refills the battery overnight.</p>",
+  "directAnswer": "The EPA rates the 2025 and 2026 Honda Prologue at 308 miles of range with front-wheel drive, 294 miles with all-wheel drive in EX and Touring trims, and 283 miles as the AWD Elite. The 2024 Prologue is rated 296, 281 and 273 miles. Every version has the 85 kWh battery Honda lists and takes about 100 kWh from the wall for a full charge (EPA data as of November 2026; our arithmetic).",
+  "keyTakeaways": [
+    "<b>By trim and year:</b> 308 miles (FWD), 294 (AWD EX and Touring) and 283 (Elite) for 2025-2026; 296, 281 and 273 for 2024 (EPA data as of November 2026).",
+    "<b>City vs highway:</b> the FWD's EPA range is 333 miles in the city and 278 on the highway, 16.5% less; at a steady 75 mph we estimate about 262 miles from ORNL's 15% per 10 mph (our arithmetic).",
+    "<b>Full charge:</b> about 100 kWh from the wall for every version; for the FWD that is $18.21 at the 18.19-cent US home average, or 5.9 cents a mile (our arithmetic).",
+    "<b>Against gas:</b> over 15,000 miles the FWD costs $887 to charge at home, $830 less than a 30 MPG gas CR-V, from $1,539 less in Nevada to $269 less in Maine; a 40 MPG CR-V Hybrid costs less in 6 states (our arithmetic).",
+    "<b>Cold:</b> Recurrent's owner data has the Prologue keeping 78% of its range at 32&deg;F and 67% at 20&deg;F, about 240 and 206 miles for the FWD (our estimate)."
+  ],
+  "sections": [
+    {
+      "heading": "What is the Honda Prologue range by trim and model year?",
+      "content": "<p>The 2026 Honda Prologue range is 308 miles with front-wheel drive, 294 miles with all-wheel drive in the EX and Touring, and 283 miles as the Elite. The 2025 Honda Prologue range is the same. The 2024 Honda Prologue range is 296, 281 and 273 miles (EPA data as of November 2026).</p><p>The table lists every Prologue in the EPA and DOE fuel economy data: three versions in each of the 2024, 2025 and 2026 model years, nine rows in all, shown once where the years share a rating (our analysis of EPA data). The file has no 2027 Prologue, and Honda's newsroom had published no 2027 ratings when we checked on December 18, 2026. City and highway range are the EPA's own figures for each row. The EPA weights them 55% city and 45% highway to get the range on the label: 0.55 &times; 333 + 0.45 &times; 278 = 308.25, the FWD's 308 miles.</p><div class=\"scroll\"><table><thead><tr><th>Model years</th><th>Version</th><th>Drive</th><th>EPA range (label)</th><th>City range</th><th>Highway range</th><th>MPGe city / hwy / combined</th><th>kWh per 100 mi</th><th>kWh from the wall, full charge</th></tr></thead><tbody><tr><td>2025-2026</td><td>EX, Touring</td><td>FWD</td><td>308 miles</td><td>333</td><td>278</td><td>113 / 94 / 104</td><td>32.5</td><td>100.1</td></tr><tr><td>2025-2026</td><td>EX, Touring (EPA: AWD Touring)</td><td>AWD</td><td>294 miles</td><td>318</td><td>265</td><td>108 / 90 / 99</td><td>34.1</td><td>100.3</td></tr><tr><td>2025-2026</td><td>Elite</td><td>AWD</td><td>283 miles</td><td>306</td><td>255</td><td>104 / 87 / 95</td><td>35.3</td><td>99.9</td></tr><tr><td>2024</td><td>EX, Touring</td><td>FWD</td><td>296 miles</td><td>318</td><td>269</td><td>107 / 91 / 99</td><td>34.0</td><td>100.6</td></tr><tr><td>2024</td><td>EX, Touring (EPA: AWD Touring)</td><td>AWD</td><td>281 miles</td><td>299</td><td>259</td><td>101 / 88 / 95</td><td>35.5</td><td>99.8</td></tr><tr><td>2024</td><td>Elite</td><td>AWD</td><td>273 miles</td><td>293</td><td>248</td><td>99 / 84 / 92</td><td>36.8</td><td>100.5</td></tr></tbody></table></div><p>Three things in the table are easy to miss (our analysis of EPA data):</p><ul><li><b>Miles per charge follow efficiency, not battery size.</b> Honda lists one 85 kWh battery for every trim. Multiply each range by its kWh per 100 miles and every version takes 99.8 to 100.6 kWh from the wall for a full charge. The 25-mile gap between the FWD and the Elite comes from how much energy each one uses per mile.</li><li><b>Highway range is lower than the label.</b> The FWD is rated 278 miles on the highway against 333 in the city, 16.5% less. Every 2025-2026 Prologue loses 16.5% to 16.7% from city to highway, and the 2024 models 13.4% to 15.4%.</li><li><b>The 2025 model year added 10 to 13 miles.</b> The 2026 ratings repeat the 2025 ones, so a 2025 Prologue is rated to go as far as a 2026.</li></ul><p>What does a charge cost? The EPA's kWh per 100 miles is measured at the wall outlet, so it already includes charging losses; the EPA says its figures account for losses in the charging cable and the on-board charger. A full charge therefore takes the range times that figure, and the cost is those kWh times your price per kWh.</p><p>Worked example for the 2025-2026 FWD (our arithmetic): 308 miles &times; 32.5 kWh &divide; 100 = 100.1 kWh from the wall. Honda's 85 kWh is about 85% of that; the rest is charging loss plus any gap between listed and usable capacity, which our sources do not separate. At the 18.19 cents per kWh that US homes paid on average from January to September 2026 (EIA), 100.1 kWh costs $18.21, and each mile 5.9 cents. Over 15,000 miles the Prologue uses 4,875 kWh, $887.</p><p>A gas Honda CR-V with front-wheel drive, rated 30 MPG combined, needs 10.3 gallons for the same 308 miles: $35.26 at AAA prices on December 12, 2026 ($3.434 a gallon). Over 15,000 miles it burns 500 gallons, $1,717, so the Prologue saves $830 a year. The calculator below starts from these numbers; pick your version and your state.</p>"
+    },
+    {
+      "heading": "How much does it cost to charge a Honda Prologue, and how does that compare with gas?",
+      "content": "<p>A full charge at home costs $18.21 at the US average price, from $12.63 in North Dakota to $46.69 in Hawaii. Over 15,000 miles the front-wheel-drive Prologue costs $887 in electricity, $830 less than a 30 MPG gas Honda CR-V (our arithmetic from EIA and AAA prices).</p><figure class=\"diagram\"><img src=\"/assets/images/honda-prologue-range-charging-vs-gas.webp\" alt=\"Diagram: yearly energy cost over 15,000 miles of a Honda Prologue FWD charged at home (32.5 kWh per 100 miles, EIA residential electricity prices for January to September 2026) against a 30 MPG gas Honda CR-V FWD at AAA regular prices on December 12, 2026. Nevada $651 vs $2,190, saves $1,539; Washington $705 vs $2,121, saves $1,416; Oregon $755 vs $1,944, saves $1,189; US average $887 vs $1,717, saves $830; Rhode Island $1,421 vs $1,705, saves $285; Massachusetts $1,476 vs $1,753, saves $278; Maine $1,479 vs $1,748, saves $269.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Prologue FWD on home electricity (left end of each bar) against the gas CR-V FWD (right end) in the three states where it saves most and the three where it saves least; our arithmetic from EPA ratings, EIA electricity prices and AAA gas prices.</figcaption></figure><p>Which gas SUV is the fair comparison? Honda says the Prologue sits alongside the Passport in its lineup and is about 8 inches longer and 5 inches wider than the CR-V. The table sets the three Prologue versions against the 2026 CR-V, CR-V Hybrid and Passport, all at 15,000 miles a year, 18.19 cents per kWh and $3.434 a gallon (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>2026 Honda, 15,000 miles at US average prices</th><th>EPA combined rating</th><th>Energy a year</th><th>Cost a year</th><th>Cents per mile</th></tr></thead><tbody><tr><td>Prologue FWD</td><td>32.5 kWh per 100 mi</td><td>4,875 kWh</td><td>$887</td><td>5.9</td></tr><tr><td>Prologue AWD (EX, Touring)</td><td>34.1 kWh per 100 mi</td><td>5,115 kWh</td><td>$930</td><td>6.2</td></tr><tr><td>Prologue Elite AWD</td><td>35.3 kWh per 100 mi</td><td>5,295 kWh</td><td>$963</td><td>6.4</td></tr><tr><td>CR-V Hybrid FWD</td><td>40 MPG</td><td>375.0 gal</td><td>$1,288</td><td>8.6</td></tr><tr><td>CR-V Hybrid AWD</td><td>37 MPG</td><td>405.4 gal</td><td>$1,392</td><td>9.3</td></tr><tr><td>CR-V FWD, gas engine</td><td>30 MPG</td><td>500.0 gal</td><td>$1,717</td><td>11.4</td></tr><tr><td>CR-V AWD, gas engine</td><td>29 MPG</td><td>517.2 gal</td><td>$1,776</td><td>11.8</td></tr><tr><td>Passport AWD</td><td>21 MPG</td><td>714.3 gal</td><td>$2,453</td><td>16.4</td></tr></tbody></table></div><p>With all-wheel drive the Prologue costs $930 a year against $1,776 for the gas CR-V AWD and $2,453 for the Passport, a saving of $846 or $1,522. State prices move the answer more than the choice of trim does. The next table prices the FWD in the states at both ends, plus three large ones, against the gas CR-V and the CR-V Hybrid with the same drive.</p><div class=\"scroll\"><table><thead><tr><th>State: home electricity per kWh, regular gas per gallon</th><th>Full charge at home</th><th>Prologue FWD a year</th><th>Gas CR-V FWD a year (30 MPG)</th><th>Prologue saves</th><th>CR-V Hybrid FWD a year (40 MPG)</th><th>Prologue against the hybrid</th></tr></thead><tbody><tr><td>Nevada: 13.35&cent;, $4.380</td><td>$13.36</td><td>$651</td><td>$2,190</td><td>$1,539</td><td>$1,642</td><td>$992 less</td></tr><tr><td>Washington: 14.47&cent;, $4.242</td><td>$14.48</td><td>$705</td><td>$2,121</td><td>$1,416</td><td>$1,591</td><td>$885 less</td></tr><tr><td>Oregon: 15.49&cent;, $3.887</td><td>$15.51</td><td>$755</td><td>$1,944</td><td>$1,189</td><td>$1,458</td><td>$703 less</td></tr><tr><td>California: 32.35&cent;, $5.222</td><td>$32.38</td><td>$1,577</td><td>$2,611</td><td>$1,034</td><td>$1,958</td><td>$381 less</td></tr><tr><td>Texas: 16.01&cent;, $2.971</td><td>$16.03</td><td>$780</td><td>$1,485</td><td>$705</td><td>$1,114</td><td>$334 less</td></tr><tr><td>Florida: 15.25&cent;, $3.329</td><td>$15.27</td><td>$743</td><td>$1,665</td><td>$921</td><td>$1,248</td><td>$505 less</td></tr><tr><td><b>US average: 18.19&cent;, $3.434</b></td><td><b>$18.21</b></td><td><b>$887</b></td><td><b>$1,717</b></td><td><b>$830</b></td><td><b>$1,288</b></td><td><b>$401 less</b></td></tr><tr><td>New York: 29.17&cent;, $3.741</td><td>$29.20</td><td>$1,422</td><td>$1,870</td><td>$448</td><td>$1,403</td><td>$19 more</td></tr><tr><td>New Hampshire: 27.12&cent;, $3.486</td><td>$27.15</td><td>$1,322</td><td>$1,743</td><td>$421</td><td>$1,307</td><td>$15 more</td></tr><tr><td>Rhode Island: 29.14&cent;, $3.411</td><td>$29.17</td><td>$1,421</td><td>$1,705</td><td>$285</td><td>$1,279</td><td>$142 more</td></tr><tr><td>Massachusetts: 30.27&cent;, $3.506</td><td>$30.30</td><td>$1,476</td><td>$1,753</td><td>$278</td><td>$1,315</td><td>$161 more</td></tr><tr><td>Maine: 30.33&cent;, $3.495</td><td>$30.36</td><td>$1,479</td><td>$1,748</td><td>$269</td><td>$1,311</td><td>$168 more</td></tr><tr><td>Hawaii: 46.64&cent;, $5.543</td><td>$46.69</td><td>$2,274</td><td>$2,772</td><td>$498</td><td>$2,079</td><td>$195 more</td></tr></tbody></table></div><p><b>Where the Prologue saves most and least.</b> Against the gas CR-V, home charging costs less in all 50 states and the District of Columbia. The saving is largest in Nevada ($1,539 a year), Washington ($1,416) and Oregon ($1,189), where power is cheap and gas is not. It is smallest in Maine ($269), Massachusetts ($278) and Rhode Island ($285), where homes pay 29 to 30 cents per kWh (our arithmetic).</p><p><b>Against a hybrid the answer flips in six states.</b> A 40 MPG CR-V Hybrid costs less to fuel than a home-charged Prologue FWD in Hawaii ($195 a year less), Maine ($168), Massachusetts ($161), Rhode Island ($142), New York ($19) and New Hampshire ($15). Nationally the Prologue still saves $401 a year over the hybrid. At $3.434 a gallon, the Prologue FWD beats the 40 MPG hybrid per mile while electricity costs less than 26.4 cents per kWh, and beats the 30 MPG gas CR-V up to 35.2 cents (our arithmetic). Hybrid SUV ratings are on our <a href=\"/rav4-hybrid-mpg/\">RAV4 Hybrid MPG</a> and <a href=\"/hyundai-tucson-hybrid-mpg/\">Tucson Hybrid MPG</a> pages, and other models on <a href=\"/most-fuel-efficient-cars/\">the most fuel-efficient cars and SUVs</a>.</p><p><b>Public fast charging has the same break-even.</b> Networks set their own prices per kWh. Above about 35 cents, a fast-charged mile in the Prologue FWD costs more than a mile in the gas CR-V at $3.434; above about 26 cents it costs more than a mile in the CR-V Hybrid. Enter the share of charging you do in public and the price you pay in the calculator. Network pricing is covered in <a href=\"/how-much-does-it-cost-to-charge-an-electric-car/\">how much it costs to charge an electric car</a>.</p><p>Your own cost depends on the kWh your car pulls from the wall, which an energy monitor on the charger circuit shows for every session. Work inside the breaker panel belongs to a licensed electrician.</p>{{product:emporia-vue-3-energy-monitor}}"
+    },
+    {
+      "heading": "Which Honda Prologue has the longest range, and what does AWD cost in miles?",
+      "content": "<p>The front-wheel-drive EX and Touring go furthest: 308 miles for 2025 and 2026. All-wheel drive costs 14 miles, for 294, and the Elite, which comes only with AWD, another 11, for 283. The shortest-range Prologue is the 2024 Elite at 273 miles (EPA data as of November 2026).</p><p>The table pairs the EPA ratings with Honda's own specifications for the 2026 trims. Battery size is not in it because it never changes: Honda lists 85 kWh for every one.</p><div class=\"scroll\"><table><thead><tr><th>2026 version</th><th>EPA range</th><th>kWh per 100 mi</th><th>Motors and power (Honda)</th><th>Wheels and tires (Honda)</th><th>Curb weight (Honda)</th><th>MSRP (Honda, Sept 9, 2026)</th></tr></thead><tbody><tr><td>EX FWD</td><td>308 miles</td><td>32.5</td><td>Single motor, 220 hp</td><td>19-inch, 255/60R19</td><td>4,932 lb</td><td>$39,900</td></tr><tr><td>Touring FWD</td><td>308 miles</td><td>32.5</td><td>Single motor, 220 hp</td><td>19-inch, 255/60R19</td><td>5,053 lb</td><td>$44,200</td></tr><tr><td>EX AWD</td><td>294 miles</td><td>34.1</td><td>Dual motor, 300 hp</td><td>19-inch, 255/60R19</td><td>5,086 lb</td><td>$42,000</td></tr><tr><td>Touring AWD</td><td>294 miles</td><td>34.1</td><td>Dual motor, 300 hp</td><td>19-inch, 255/60R19</td><td>5,207 lb</td><td>$47,000</td></tr><tr><td>Elite AWD</td><td>283 miles</td><td>35.3</td><td>Dual motor, 300 hp</td><td>21-inch, 275/45R21</td><td>5,273 lb</td><td>$50,400</td></tr></tbody></table></div><p><b>What separates them.</b> All-wheel drive adds a second motor at the rear and 154 lb, and uses 4.9% more electricity per mile: 34.1 kWh per 100 miles against 32.5. The Elite adds 21-inch wheels with wider 275/45R21 tires and 66 lb over a Touring AWD, and uses another 3.5%. The EPA data shows the result but does not split it between weight, the second motor and the tires (our analysis of EPA data; equipment from Honda).</p><p><b>What it costs.</b> In electricity the gap is small. Over 15,000 miles at 18.19 cents per kWh, AWD costs $44 a year more than FWD and the Elite $76 more (our arithmetic). In purchase price it is larger: Honda's September 9, 2026 price list puts AWD $2,100 above FWD on the EX and $2,800 above it on the Touring, before the $1,595 destination charge. AWD brings 300 hp against 220 and four driven wheels. It does not bring range.</p><p><b>What changed between model years.</b> For 2025 Honda fitted what it calls an upgraded front power unit, and every rating rose.</p><div class=\"scroll\"><table><thead><tr><th>Version</th><th>2024 range</th><th>2025-2026 range</th><th>Gain</th><th>2024 kWh per 100 mi</th><th>2025-2026 kWh per 100 mi</th></tr></thead><tbody><tr><td>FWD (EX, Touring)</td><td>296 miles</td><td>308 miles</td><td>12 miles</td><td>34.0</td><td>32.5</td></tr><tr><td>AWD (EX, Touring)</td><td>281 miles</td><td>294 miles</td><td>13 miles</td><td>35.5</td><td>34.1</td></tr><tr><td>Elite AWD</td><td>273 miles</td><td>283 miles</td><td>10 miles</td><td>36.8</td><td>35.3</td></tr></tbody></table></div><p>The battery stayed at 85 kWh, so the whole gain is efficiency: the FWD went from 34.0 to 32.5 kWh per 100 miles, 4.4% less, worth about $41 a year at 15,000 miles and 18.19 cents per kWh (our arithmetic). The 2026 Honda Prologue range is unchanged from 2025. For 2026 Honda made a portable charging kit standard equipment, and in April 2026 it lowered the list price: its April 1, 2026 price list shows the EX FWD at $39,900, against $47,400 in October 2025, a cut of $7,500. A used 2024 Prologue has 10 to 13 fewer miles of rated range than a newer one with the same drive and trim.</p>"
+    },
+    {
+      "heading": "How far does a Honda Prologue go on the highway and in cold weather?",
+      "content": "<p>Less than the label in both cases. The EPA's own highway range for the front-wheel-drive Prologue is 278 miles, and Recurrent's owner data shows the Prologue keeping 78% of its range at 32&deg;F and 67% at 20&deg;F. Applied to the 308-mile label, that is about 240 and 206 miles (our estimate).</p><p>Every figure below the first three rows is an estimate: a published percentage multiplied by the EPA range (our arithmetic). None is a measurement of a Prologue, and we did not drive one.</p><div class=\"scroll\"><table><thead><tr><th>Condition</th><th>Published figure</th><th>Source</th><th>FWD</th><th>AWD (EX, Touring)</th><th>Elite AWD</th></tr></thead><tbody><tr><td>EPA label range (55% city, 45% highway)</td><td>Rating</td><td>EPA data</td><td>308 miles</td><td>294 miles</td><td>283 miles</td></tr><tr><td>EPA city range</td><td>Rating</td><td>EPA data</td><td>333</td><td>318</td><td>306</td></tr><tr><td>EPA highway range</td><td>Rating</td><td>EPA data</td><td>278</td><td>265</td><td>255</td></tr><tr><td>Steady 65 mph, mild weather</td><td>Label range is a reasonable value</td><td>ORNL</td><td>about 308</td><td>about 294</td><td>about 283</td></tr><tr><td>Steady 75 mph, mild weather</td><td>About 15% less range per 10 mph</td><td>ORNL</td><td>about 262</td><td>about 250</td><td>about 241</td></tr><tr><td>32&deg;F, as owners drive</td><td>Prologue keeps 78% of its best range</td><td>Recurrent</td><td>about 240</td><td>about 229</td><td>about 221</td></tr><tr><td>20&deg;F, as owners drive</td><td>Prologue keeps 67% of its best range</td><td>Recurrent</td><td>about 206</td><td>about 197</td><td>about 190</td></tr><tr><td>0&deg;F highway, cabin at 72&deg;F</td><td>39% less range (lab, other EVs)</td><td>DOE and Argonne</td><td>about 188</td><td>about 179</td><td>about 173</td></tr><tr><td>0&deg;F city with idling, cabin at 72&deg;F</td><td>59% less range (lab, other EVs)</td><td>DOE and Argonne</td><td>about 126</td><td>about 121</td><td>about 116</td></tr></tbody></table></div><p><b>Highway.</b> Two published yardsticks bracket a mild-weather trip. Oak Ridge National Laboratory (ORNL) found that the range on the window sticker is a reasonable value for steady driving at 65 mph, and that range falls by a median of about 15% for each 10 mph faster, in 2020-2023 EVs. That puts the FWD near 308 miles at 65 mph and about 262 at 75 mph. The EPA's highway range, 278 miles, sits between them. The EPA says its range figures already carry an adjustment, most often a factor of 0.7 on the lab result, for air conditioning, cold and faster, more aggressive driving.</p><p><b>Cold.</b> Recurrent's 2026 winter study covers more than 59,000 EVs and 43 models, as their owners drive them. Its Prologue figures, 78% at 32&deg;F and 67% at 20&deg;F, are level with the 78% all-model average at freezing and 2 points under the 69% average at 20&deg;F. Honda says the Prologue was co-developed with GM, yet it holds more winter range than the Chevrolet Blazer EV (71% and 59%) and the Cadillac Lyriq (74% and 63%) in the same table. Recurrent's data does not say why.</p><p>Two cautions apply. Recurrent measures each model against its own best range, usually seen between 70&deg;F and 80&deg;F, not against the EPA label, so our miles assume the two are equal. And the 0&deg;F rows come from Argonne lab tests of other EVs with the cabin held at 72&deg;F; they show the direction, not a Prologue result.</p><p><b>Planning a winter trip.</b> Honda quotes its fast-charging time from 20% to 80%, a window worth 60% of the range. For the FWD that is 185 miles on the label, 167 at the EPA highway range and about 124 miles at 20&deg;F (our estimate). Fueleconomy.gov says preheating the cabin while plugged into the charger can extend range. Check tire pressure on cold mornings as well, and set it to the number on the door-jamb placard. The studies behind these percentages are compared in <a href=\"/how-much-does-cold-weather-reduce-ev-range/\">how much cold weather reduces EV range</a>.</p>{{product:astroai-digital-tire-gauge}}"
+    },
+    {
+      "heading": "How long does it take to charge a Honda Prologue?",
+      "content": "<p>About 9.5 hours for a full charge at 240 volts, by the EPA's figure for every Prologue. At a DC fast charger, Honda says the Prologue charges at up to 150 kW, adds about 65 miles in 10 minutes and goes from 20% to 80% in 35 minutes.</p><p>The table puts the EPA and Honda figures side by side and turns them into rates. Neither the EPA file nor Honda's specification page gives a time for a 120-volt outlet, so this page does not either.</p><div class=\"scroll\"><table><thead><tr><th>Charging</th><th>Figure</th><th>Source</th><th>What it works out to (our arithmetic)</th></tr></thead><tbody><tr><td>240 volts, full charge</td><td>9.5 hours, every Prologue</td><td>EPA data</td><td>100.1 kWh &divide; 9.5 hours = 10.5 kW from the wall on average; 32 miles of range per hour for the FWD</td></tr><tr><td>240 volts with a 48-amp station on a 60-amp circuit</td><td>34.1 miles of range per hour</td><td>Honda</td><td>308 miles &divide; 34.1 = about 9 hours for the FWD</td></tr><tr><td>DC fast charging, peak rate</td><td>Up to 150 kW</td><td>Honda</td><td>-</td></tr><tr><td>DC fast charging, 10 minutes</td><td>65 miles (EX FWD); 62 to 64 for the other versions</td><td>Honda</td><td>65 miles is 21% of the FWD's range</td></tr><tr><td>DC fast charging, 20% to 80%</td><td>35 minutes</td><td>Honda</td><td>60% of the range: 185 miles for the FWD, 176 for the AWD EX and Touring, 170 for the Elite; about 87 kW on average</td></tr></tbody></table></div><p><b>Peak is not average.</b> Sixty percent of an 85 kWh battery is 51 kWh. Delivered in 35 minutes, that is about 87 kW on average, 58% of the 150 kW peak (our arithmetic; it assumes the percentages refer to the full 85 kWh). The Honda pages we read give no time for the last 20%. Honda adds that actual times vary with battery condition, charger output and outside temperature.</p><p><b>At home.</b> Honda's 34.1 miles per hour needs a professionally installed 48-amp charging station on a dedicated 60-amp circuit. A typical day needs far less than a full charge: 15,000 miles a year is 41 miles a day, 13.4 kWh, or about 1.3 hours at the 10.5 kW average (our arithmetic). A new 240-volt circuit is a job for a licensed electrician, with a permit under local code.</p>{{product:chargepoint-home-flex}}<p>For other cars and charger sizes, use the calculator on <a href=\"/how-long-to-charge-an-electric-car/\">how long it takes to charge an electric car</a>.</p>"
+    },
+    {
+      "heading": "How does the Prologue range compare with other electric SUVs?",
+      "content": "<p>It is mid-pack on range and better than most on efficiency. Among the 200 electric SUV rows for the 2026 model year in the EPA data, 67 are rated for more than the Prologue FWD's 308 miles, and its 32.5 kWh per 100 miles is lower than 146 of them (our analysis of EPA data).</p><p>The median of those 200 rows is 296 miles and 36.5 kWh per 100 miles. The AWD EX and Touring rank 104th for range and the Elite 131st. The EPA puts the Prologue in its standard SUV class, the heavier of its two SUV classes; among that class's 107 electric rows the FWD ranks 8th for efficiency and 53rd for range. Of the 14 front-wheel-drive electric SUV rows, only the Chevrolet Equinox EV (319 miles), the Toyota bZ (314) and the Chevrolet Blazer EV (312) go further, and the Subaru Uncharted ties it at 308.</p><p>The table takes the longest-range 2026 version of the Prologue and of 15 other electric SUVs (our analysis of EPA data).</p><div class=\"scroll\"><table><thead><tr><th>2026 model, longest-range version</th><th>Drive</th><th>EPA range</th><th>Highway range</th><th>kWh per 100 mi</th><th>Electricity per 15,000 miles at 18.19&cent;</th></tr></thead><tbody><tr><td>Tesla Model Y Long Range</td><td>RWD</td><td>357 miles</td><td>327</td><td>25.2</td><td>$688</td></tr><tr><td>Hyundai Ioniq 9</td><td>RWD</td><td>335 miles</td><td>296</td><td>37.0</td><td>$1,010</td></tr><tr><td>Acura ZDX</td><td>RWD</td><td>327 miles</td><td>293</td><td>36.9</td><td>$1,007</td></tr><tr><td>Cadillac Lyriq</td><td>RWD</td><td>326 miles</td><td>293</td><td>36.8</td><td>$1,004</td></tr><tr><td>Ford Mustang Mach-E Extended</td><td>RWD</td><td>320 miles</td><td>302</td><td>30.7</td><td>$838</td></tr><tr><td>Chevrolet Equinox EV</td><td>FWD</td><td>319 miles</td><td>291</td><td>31.1</td><td>$849</td></tr><tr><td>Kia EV6 Long Range</td><td>RWD</td><td>319 miles</td><td>278</td><td>29.6</td><td>$808</td></tr><tr><td>Hyundai Ioniq 5</td><td>RWD</td><td>318 miles</td><td>272</td><td>30.0</td><td>$819</td></tr><tr><td>Cadillac Optiq</td><td>RWD</td><td>317 miles</td><td>277</td><td>32.1</td><td>$876</td></tr><tr><td>Toyota bZ</td><td>FWD</td><td>314 miles</td><td>287</td><td>25.5</td><td>$696</td></tr><tr><td>Chevrolet Blazer EV</td><td>FWD</td><td>312 miles</td><td>281</td><td>32.3</td><td>$881</td></tr><tr><td><b>Honda Prologue</b></td><td><b>FWD</b></td><td><b>308 miles</b></td><td><b>278</b></td><td><b>32.5</b></td><td><b>$887</b></td></tr><tr><td>Kia EV9 Long Range</td><td>RWD</td><td>305 miles</td><td>266</td><td>38.0</td><td>$1,037</td></tr><tr><td>Volkswagen ID.4</td><td>RWD</td><td>291 miles</td><td>264</td><td>29.8</td><td>$813</td></tr><tr><td>Nissan Ariya 87 kWh</td><td>FWD</td><td>289 miles</td><td>266</td><td>34.4</td><td>$939</td></tr><tr><td>Subaru Solterra</td><td>AWD</td><td>288 miles</td><td>259</td><td>28.0</td><td>$764</td></tr></tbody></table></div><p>The closest match is the Chevrolet Blazer EV FWD: 312 miles, 32.3 kWh per 100 miles, the same 9.5 hours at 240 volts and 100.8 kWh from the wall for a full charge (our arithmetic). The Tesla Model Y Long Range goes 49 miles further on much less energy, 25.2 kWh per 100 miles, which is $688 a year in electricity, $199 less than the Prologue FWD. The two are not the same size: the EPA classes the Model Y as a small SUV. Rated range also says nothing about charging speed, price or space, so treat this table as one input.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>Every rating comes from the EPA and DOE fuel economy dataset (fueleconomy.gov vehicles file, copy of November 29, 2026, from the Wayback Machine because fueleconomy.gov resets connections). The page uses EPA data as of November 2026, EIA electricity prices for January to September 2026 and AAA prices on December 12, 2026. We did not drive or test any car.</p><ul><li><b>Prologue rows:</b> make Honda, base model Prologue: 9 rows, model years 2024 to 2026 (ids in our data script). The EPA file names them Prologue FWD, Prologue AWD Touring and Prologue AWD Elite; Honda lists the AWD Touring rating for the EX AWD as well.</li><li><b>City and highway range:</b> the file's own city and highway range columns for each row. The EPA's data description defines these columns for a second fuel only, so we checked them: 55% of city range plus 45% of highway range reproduces the label range of all nine rows within 0.25 miles, the weighting the EPA describes for the label.</li><li><b>kWh per 100 miles:</b> the file's combined figure, rounded to one decimal before any arithmetic so that the text, the tables and the calculator agree. Fueleconomy.gov shows whole numbers. The 2025 AWD Touring row lists 33.8 against 34.1 for 2026 with the same MPGe; we use 34.1 for both years.</li><li><b>Full charge:</b> label range times kWh per 100 miles. This is energy from the wall for the rated range, not battery capacity.</li><li><b>Electricity:</b> EIA Electric Power Monthly, table 5.6.B, average residential price by state, year to date through September 2026 (released November 24, 2026); US average 18.19 cents per kWh. Time-of-use rates, fees and solar are not modeled.</li><li><b>Gas:</b> AAA state averages for regular on December 12, 2026, national average $3.434. The gas Hondas are the 2026 CR-V, CR-V Hybrid and Passport rows in the same EPA file, on their combined MPG.</li><li><b>Miles:</b> 15,000 a year, the basis of fueleconomy.gov's annual fuel cost.</li><li><b>Highway and cold estimates:</b> published percentages multiplied by the EPA range: ORNL for speed, Recurrent's 2026 study for 32&deg;F and 20&deg;F (Prologue figures as published by InsideEVs), and the DOE and Argonne program record for 0&deg;F.</li><li><b>Honda figures:</b> battery size, wheels, tires, weights, power and charging times from the Honda Information Center's 2026 Prologue specifications and Honda's news releases; MSRPs from Honda's September 9, 2026 price list, without the $1,595 destination charge.</li><li><b>Rivals:</b> every 2026 row with the EV type and an SUV size class, 200 rows from 25 makes; the comparison table shows the longest-range row of each model named.</li><li><b>Not included:</b> purchase price, tax credits, insurance, maintenance, battery aging and any change in energy prices over time.</li></ul>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/honda-prologue-range-infographic.webp",
+    "width": 1200,
+    "height": 4943,
+    "alt": "Infographic: Honda Prologue range by trim, year, speed and weather. EPA range: 308 miles for the 2025-2026 FWD (333 city, 278 highway), 294 for the AWD EX and Touring (318, 265) and 283 for the Elite AWD (306, 255); the 2024 models 296, 281 and 273. One full charge of the FWD takes 100.1 kWh from the wall for a battery Honda lists at 85 kWh and costs $18.21 at the 18.19-cent US home average, 5.9 cents a mile against 11.4 on gas at 30 MPG. FWD range by condition: EPA city 333, combined 308, highway 278, an estimated 262 at a steady 75 mph, 240 at 32°F and 206 at 20°F. Over 15,000 miles the Prologue FWD costs $887 in home electricity against $1,717 of gas for a Honda CR-V FWD and $1,288 for a CR-V Hybrid, which costs less in 6 states. Charging: 9.5 hours at 240 volts (EPA), 150 kW peak and 35 minutes from 20% to 80% at a fast charger (Honda). Rivals, longest-range 2026 version: Tesla Model Y 357 miles, Cadillac Lyriq 326, Ford Mustang Mach-E 320, Chevrolet Equinox EV 319, Kia EV6 319, Hyundai Ioniq 5 318, Toyota bZ 314, Chevrolet Blazer EV 312, Honda Prologue 308, Volkswagen ID.4 291, Nissan Ariya 289.",
+    "caption": "Every Prologue rating since 2024, what a full charge takes and costs, range on the highway and in the cold, charging times and rival electric SUVs."
+  },
+  "faqs": [
+    {
+      "question": "How many miles per charge does a Honda Prologue get?",
+      "answer": "The EPA rates the 2025 and 2026 Honda Prologue at 308 miles per charge with front-wheel drive, 294 with all-wheel drive in EX and Touring trims and 283 as the Elite. The 2024 models are rated 296, 281 and 273 miles (EPA data as of November 2026)."
+    },
+    {
+      "question": "What size battery does the Honda Prologue have?",
+      "answer": "Honda lists an 85 kWh lithium-ion battery for every Prologue trim. A full charge takes about 100 kWh from the wall, because the EPA's 32.5 kWh per 100 miles for the 308-mile FWD is measured at the outlet and includes charging losses (our arithmetic)."
+    },
+    {
+      "question": "Is the 2026 Honda Prologue range different from 2025?",
+      "answer": "No. The EPA ratings are the same for 2025 and 2026: 308, 294 and 283 miles. The change came for 2025, when Honda fitted an upgraded front power unit and range rose 10 to 13 miles over the 2024 Prologue's 296, 281 and 273."
+    },
+    {
+      "question": "Is a Honda Prologue cheaper to run than a CR-V Hybrid?",
+      "answer": "In most states, yes. Over 15,000 miles at US average prices, the Prologue FWD costs $887 to charge at home against $1,288 of gas for a 40 MPG CR-V Hybrid. The hybrid costs less in six states with expensive electricity, led by Hawaii and Maine (our arithmetic)."
+    },
+    {
+      "question": "How much range does a Honda Prologue lose in winter?",
+      "answer": "Recurrent's 2026 data from more than 59,000 EVs shows the Prologue keeping 78% of its range at 32°F and 67% at 20°F. For the 308-mile FWD that is about 240 and 206 miles (our estimate). Fueleconomy.gov says preheating the cabin while plugged in can extend range."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026): range, city and highway range, kWh per 100 miles, MPGe and 240-volt charge time",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "fueleconomy.gov: Web services data description (field definitions; annual fuel cost based on 15,000 miles, 55% city)",
+      "url": "https://www.fueleconomy.gov/feg/ws/index.shtml"
+    },
+    {
+      "name": "EPA: Fuel economy and EV range testing (MPGe includes charging losses; city and highway range weighted 55% and 45%; 0.7 adjustment factor), updated July 1, 2026",
+      "url": "https://www.epa.gov/greenvehicles/fuel-economy-and-ev-range-testing"
+    },
+    {
+      "name": "EIA Electric Power Monthly, table 5.6.B: average residential price of electricity by state, January to September 2026 (US 18.19 cents/kWh), released November 24, 2026",
+      "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b"
+    },
+    {
+      "name": "AAA: State gas price averages, as of December 12, 2026 (national average regular $3.434)",
+      "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+    },
+    {
+      "name": "Honda Information Center: 2026 Prologue specifications (85 kWh battery, wheels and tires, curb weights, 34.1 miles per hour at 240 volts, 20% to 80% in 35 minutes), read December 18, 2026",
+      "url": "https://www.hondainfocenter.com/2026/Prologue/Feature-Guide/Specifications/"
+    },
+    {
+      "name": "Honda News: 2026 Honda Prologue pricing and EPA ratings (September 9, 2026): MSRP by trim, $1,595 destination charge",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-bb136e6e7af7ccb6b0336e10d811aafd-2026-honda-prologue-pricing-and-epa-ratings-september"
+    },
+    {
+      "name": "Honda News: 2026 Honda Prologue now at dealers (December 5, 2025): DC fast charging up to 150 kW, 65 miles in about 10 minutes, portable charging kit standard",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-c26685400737027f7d053958c30bd2f6-2026-honda-prologue-now-at-dealers-with-enhanced-charging-packages-available"
+    },
+    {
+      "name": "Honda News: 2026 Honda Prologue pricing and EPA ratings (April 1, 2026 price list: EX FWD $39,900)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-8fa536ee8b843d5cf766c58616009076-2026-honda-prologue-pricing-and-epa-ratings"
+    },
+    {
+      "name": "Honda News: 2026 Honda Prologue pricing and EPA ratings (October 28, 2025 price list: EX FWD $47,400)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-e5d30c25af38c0c6604e43e79c0143e1-2026-honda-prologue-pricing-and-epa-ratings"
+    },
+    {
+      "name": "Honda News: Building on success: 2025 Honda Prologue goes farther (March 3, 2025): upgraded front power unit, range up 10 to 13 miles",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-28556cec8c60d45354dbdd1404014728-building-on-success-2025-honda-prologue-goes-farther"
+    },
+    {
+      "name": "Honda News: Honda Prologue reveal (September 28, 2023): co-developed with GM, alongside the Passport, about 8 inches longer and 5 inches wider than the CR-V",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-cc39196e84787a20ec3cb086fb01773a-stylish-sporty-spacious-and-all-electric-honda-prologue-suv-available-early-next-year-with-anticipated-epa-range-rating-of-300-miles"
+    },
+    {
+      "name": "Honda News: Prologue pricing and EPA ratings releases (newest September 9, 2026, for the 2026 model; no 2027 release when read on December 18, 2026)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/channels/prologue?selectedTabId=prologue-pricing-and-epa"
+    },
+    {
+      "name": "Recurrent: Best EV for winter and cold weather range (November 25, 2026): 59,000+ vehicles, 43 models, 78% of range kept at 32°F and 69% at 20°F on average",
+      "url": "https://www.recurrentauto.com/research/winter-ev-range-loss"
+    },
+    {
+      "name": "InsideEVs: EV range in cold weather, Recurrent data by model (November 25, 2026): Honda Prologue 78% at 32°F and 67% at 20°F",
+      "url": "https://insideevs.com/news/816753/ev-winter-range-loss-2026-ranking/"
+    },
+    {
+      "name": "Oak Ridge National Laboratory: Consumer-oriented energy use and range metrics for battery electric vehicles, SAE paper 2024-01-2596 (about 15% less range per 10 mph; label range reasonable at 65 mph)",
+      "url": "https://www.ornl.gov/publication/consumer-oriented-energy-use-and-range-metrics-battery-electric-vehicles"
+    },
+    {
+      "name": "DOE Vehicle Technologies Office program record: Impact of cold ambient temperature and extreme conditions on electric vehicles (Argonne data, 2024): 39% to 59% range loss at 0°F",
+      "url": "https://www.energy.gov/sites/default/files/2024-10/Impact_of_Cold_Ambient_Temperature_on_BEV_Performance_v15_TechEditFinal_12Sep2024__0.pdf"
+    },
+    {
+      "name": "fueleconomy.gov: Fuel economy in cold weather (preheating the cabin while plugged in can extend range)",
+      "url": "https://www.fueleconomy.gov/feg/coldweather.shtml"
+    },
+    {
+      "name": "Wall energy per charge, costs by state, savings, break-even prices, rankings and the highway and cold-weather estimates: Get Eco Driver arithmetic (EPA data as of November 2026, EIA prices for January to September 2026, AAA prices on December 12, 2026)"
+    }
+  ]
+}

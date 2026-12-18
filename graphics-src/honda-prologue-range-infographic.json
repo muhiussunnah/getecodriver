@@ -1,0 +1,278 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/honda-prologue-range-infographic.webp",
+  "slug": "honda-prologue-range",
+  "kicker": "Honda Prologue range",
+  "title": "Honda Prologue range by trim, year, speed and weather",
+  "subtitle": "Every EPA rating for the 2024-2026 Prologue, what a full charge takes and costs, and estimates for the highway and the cold.",
+  "hero": {
+    "value": "308 miles",
+    "label": "EPA range of the 2025-2026 Honda Prologue with front-wheel drive",
+    "note": "AWD EX and Touring are rated 294 miles and the AWD Elite 283. The 2024 models were rated 296, 281 and 273 (EPA data as of November 2026)."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA range in miles: combined, city and highway",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Version",
+        "Combined",
+        "City",
+        "Highway"
+      ],
+      "rows": [
+        [
+          "2025-2026",
+          "FWD (EX, Touring)",
+          "308",
+          "333",
+          "278"
+        ],
+        [
+          "2025-2026",
+          "AWD (EX, Touring)",
+          "294",
+          "318",
+          "265"
+        ],
+        [
+          "2025-2026",
+          "Elite AWD",
+          "283",
+          "306",
+          "255"
+        ],
+        [
+          "2024",
+          "FWD (EX, Touring)",
+          "296",
+          "318",
+          "269"
+        ],
+        [
+          "2024",
+          "AWD (EX, Touring)",
+          "281",
+          "299",
+          "259"
+        ],
+        [
+          "2024",
+          "Elite AWD",
+          "273",
+          "293",
+          "248"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026. The EPA weights city range 55% and highway range 45% to get the label figure."
+    },
+    {
+      "type": "stats",
+      "title": "One full charge, 2025-2026 FWD",
+      "icon": "spark",
+      "items": [
+        {
+          "value": "100.1 kWh",
+          "label": "from the wall, for a battery Honda lists at 85 kWh",
+          "icon": "spark",
+          "tone": "blue"
+        },
+        {
+          "value": "$18.21",
+          "label": "at the 18.19-cent average home price",
+          "icon": "dollar",
+          "tone": "green"
+        },
+        {
+          "value": "5.9¢",
+          "label": "per mile on electricity; gas at 30 MPG costs 11.4",
+          "icon": "car",
+          "tone": "green"
+        }
+      ],
+      "note": "308 miles x 32.5 kWh per 100 miles; EPA's figure is metered at the wall, so charging losses are included (our arithmetic). Every version comes to about 100 kWh."
+    },
+    {
+      "type": "bars",
+      "title": "FWD range by condition (miles)",
+      "icon": "thermo",
+      "unit": "",
+      "max": 360,
+      "items": [
+        {
+          "label": "EPA city range",
+          "value": 333,
+          "text": "333",
+          "tone": "green"
+        },
+        {
+          "label": "EPA combined, the label",
+          "value": 308,
+          "text": "308",
+          "tone": "green"
+        },
+        {
+          "label": "EPA highway range",
+          "value": 278,
+          "text": "278",
+          "tone": "blue"
+        },
+        {
+          "label": "Steady 75 mph, estimate",
+          "value": 262,
+          "text": "262",
+          "tone": "blue"
+        },
+        {
+          "label": "At 32°F, estimate",
+          "value": 240,
+          "text": "240",
+          "tone": "amber"
+        },
+        {
+          "label": "At 20°F, estimate",
+          "value": 206,
+          "text": "206",
+          "tone": "red"
+        }
+      ],
+      "note": "Estimates are our arithmetic: 15% less per 10 mph above 65 (ORNL median); 78% of range kept at 32°F and 67% at 20°F (Recurrent's Prologue data). Not test results."
+    },
+    {
+      "type": "compare",
+      "title": "A year of driving: 15,000 miles at US average prices",
+      "icon": "dollar",
+      "left": {
+        "title": "Prologue FWD on electricity",
+        "icon": "spark",
+        "value": "$887",
+        "points": [
+          "4,875 kWh of home charging",
+          "Saves $830 over a gas CR-V",
+          "Saves $401 over a CR-V Hybrid"
+        ]
+      },
+      "right": {
+        "title": "Honda CR-V FWD on gas",
+        "icon": "drop",
+        "value": "$1,717",
+        "points": [
+          "500 gallons at $3.434",
+          "CR-V Hybrid at 40 MPG: $1,288",
+          "Hybrid costs less in 6 states"
+        ]
+      },
+      "note": "EIA residential electricity, Jan-Sep 2026; AAA regular, Dec 12, 2026 (our arithmetic). The six states: Hawaii, Maine, Massachusetts, Rhode Island, New York and New Hampshire."
+    },
+    {
+      "type": "stats",
+      "title": "Charging times",
+      "icon": "clock",
+      "items": [
+        {
+          "value": "9.5 hours",
+          "label": "EPA time for a full charge at 240 volts",
+          "icon": "clock",
+          "tone": "blue"
+        },
+        {
+          "value": "150 kW",
+          "label": "Honda's peak rate at a DC fast charger",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "35 min",
+          "label": "from 20% to 80% on a fast charger (Honda)",
+          "icon": "clock",
+          "tone": "amber"
+        }
+      ],
+      "note": "20% to 80% of the FWD's 308 miles is about 185 miles, or 167 at its EPA highway range (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Range against ten rival electric SUVs (EPA miles)",
+      "icon": "car",
+      "unit": "",
+      "max": 380,
+      "items": [
+        {
+          "label": "Tesla Model Y LR RWD",
+          "value": 357,
+          "text": "357",
+          "tone": "green"
+        },
+        {
+          "label": "Cadillac Lyriq RWD",
+          "value": 326,
+          "text": "326",
+          "tone": "blue"
+        },
+        {
+          "label": "Ford Mach-E RWD Extended",
+          "value": 320,
+          "text": "320",
+          "tone": "blue"
+        },
+        {
+          "label": "Chevrolet Equinox EV FWD",
+          "value": 319,
+          "text": "319",
+          "tone": "blue"
+        },
+        {
+          "label": "Kia EV6 Long Range RWD",
+          "value": 319,
+          "text": "319",
+          "tone": "blue"
+        },
+        {
+          "label": "Hyundai Ioniq 5 RWD",
+          "value": 318,
+          "text": "318",
+          "tone": "blue"
+        },
+        {
+          "label": "Toyota bZ FWD",
+          "value": 314,
+          "text": "314",
+          "tone": "blue"
+        },
+        {
+          "label": "Chevrolet Blazer EV FWD",
+          "value": 312,
+          "text": "312",
+          "tone": "blue"
+        },
+        {
+          "label": "Honda Prologue FWD",
+          "value": 308,
+          "text": "308",
+          "tone": "green"
+        },
+        {
+          "label": "Volkswagen ID.4 RWD",
+          "value": 291,
+          "text": "291",
+          "tone": "amber"
+        },
+        {
+          "label": "Nissan Ariya FWD 87 kWh",
+          "value": 289,
+          "text": "289",
+          "tone": "amber"
+        }
+      ],
+      "note": "The longest-range 2026 version of each model named, in EPA and DOE data as of November 2026. The Prologue FWD uses less electricity per mile than 146 of the 200 electric SUV rows for 2026."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "Honda: 2026 Prologue specifications and releases (85 kWh, 150 kW, 20% to 80% in 35 minutes)",
+    "EIA Electric Power Monthly, table 5.6.B (residential, Jan-Sep 2026); AAA state gas prices, December 12, 2026",
+    "Recurrent 2026 winter range study (via InsideEVs); ORNL, SAE paper 2024-01-2596"
+  ]
+}
