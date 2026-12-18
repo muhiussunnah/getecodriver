@@ -1,0 +1,176 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/kpa-to-psi-infographic.webp",
+  "slug": "kpa-to-psi",
+  "kicker": "Tire pressure units",
+  "title": "kPa to psi in one division",
+  "subtitle": "The formula both ways, a quick chart with the warning-light level, and why label pairs are rounded.",
+  "hero": {
+    "value": "6.894757",
+    "label": "kPa in one psi: divide kPa by it, or multiply psi by it",
+    "note": "NIST SP 811. Example: 240 kPa = 34.81 psi."
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Convert in either direction",
+      "icon": "layers",
+      "items": [
+        {
+          "title": "kPa to psi",
+          "text": "Divide kPa by 6.894757, or multiply by 0.1450377.",
+          "icon": "check"
+        },
+        {
+          "title": "psi to kPa",
+          "text": "Multiply psi by 6.894757.",
+          "icon": "check"
+        },
+        {
+          "title": "kPa to bar",
+          "text": "Divide kPa by 100. So 240 kPa is 2.4 bar.",
+          "icon": "info"
+        },
+        {
+          "title": "kgf/cm² to kPa",
+          "text": "Multiply by 98.0665. It is not the same as bar.",
+          "icon": "alert"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Quick chart with the TPMS warning level",
+      "icon": "layers",
+      "columns": [
+        "kPa",
+        "psi",
+        "bar",
+        "Light at"
+      ],
+      "rows": [
+        [
+          "200",
+          "29.01",
+          "2.00",
+          "150.0 kPa"
+        ],
+        [
+          "220",
+          "31.91",
+          "2.20",
+          "165.0 kPa"
+        ],
+        [
+          "240",
+          "34.81",
+          "2.40",
+          "180.0 kPa"
+        ],
+        [
+          "250",
+          "36.26",
+          "2.50",
+          "187.5 kPa"
+        ],
+        [
+          "280",
+          "40.61",
+          "2.80",
+          "210.0 kPa"
+        ],
+        [
+          "300",
+          "43.51",
+          "3.00",
+          "225.0 kPa"
+        ],
+        [
+          "350",
+          "50.76",
+          "3.50",
+          "262.5 kPa"
+        ]
+      ],
+      "note": "psi = kPa ÷ 6.894757. Light at 25% below the placard pressure (FMVSS 138, standard load)."
+    },
+    {
+      "type": "table",
+      "title": "Printed pairs against the exact value",
+      "icon": "law",
+      "columns": [
+        "Printed in the rule",
+        "Exact psi",
+        "Gap"
+      ],
+      "rows": [
+        [
+          "240 kPa (35 psi)",
+          "34.81",
+          "0.19 psi"
+        ],
+        [
+          "300 kPa (44 psi)",
+          "43.51",
+          "0.49 psi"
+        ],
+        [
+          "340 kPa (49 psi)",
+          "49.31",
+          "0.31 psi"
+        ],
+        [
+          "350 kPa (51 psi)",
+          "50.76",
+          "0.24 psi"
+        ],
+        [
+          "420 kPa (60 psi)",
+          "60.92",
+          "0.92 psi"
+        ]
+      ],
+      "note": "Pairs as printed in FMVSS No. 138 Table 1 and FMVSS No. 139; exact values are our arithmetic from the NIST factor."
+    },
+    {
+      "type": "compare",
+      "title": "Two shortcuts for 240 kPa",
+      "icon": "info",
+      "left": {
+        "title": "Divide by 7",
+        "icon": "alert",
+        "tone": "amber",
+        "value": "34.29 psi",
+        "caption": "0.52 psi under the exact value",
+        "points": [
+          "Always 1.5% low",
+          "0.76 psi low at 350 kPa"
+        ]
+      },
+      "right": {
+        "title": "Multiply by 0.145",
+        "icon": "check",
+        "tone": "green",
+        "value": "34.80 psi",
+        "caption": "0.01 psi under the exact value",
+        "points": [
+          "Close enough for a tire gauge",
+          "Exact answer: 34.81 psi"
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "title": "When the warning light must come on",
+      "icon": "law",
+      "tone": "red",
+      "text": "FMVSS 138 requires the TPMS light at 25% below the placard pressure. For a 240 kPa placard that is 180 kPa (26.11 psi)."
+    }
+  ],
+  "sources": [
+    "NIST SP 811 Appendix B.8: conversion factors",
+    "FMVSS No. 138, 49 CFR 571.138 S4.2 and Table 1",
+    "FMVSS No. 139, 49 CFR 571.139 S5.5.4 and S5.5.5",
+    "Conversions and gaps: Get Eco Driver arithmetic"
+  ]
+}

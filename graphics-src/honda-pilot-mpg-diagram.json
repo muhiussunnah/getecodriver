@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/honda-pilot-mpg-awd-by-generation.webp",
+  "slug": "honda-pilot-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Honda Pilot AWD, 2003-2026",
+  "title": "Pilot AWD peaked at 22 MPG in 2016-2022; now 21",
+  "subtitle": "EPA combined MPG of every all-wheel-drive Honda Pilot, with yearly gas cost for 15,000 miles at AAA's $3.434 average (Dec 12, 2026).",
+  "blocks": [
+    {
+      "title": "EPA combined MPG, AWD or 4WD (front-wheel drive is rated 1 MPG higher in most years)",
+      "type": "bars",
+      "unit": "",
+      "max": 31,
+      "items": [
+        {
+          "label": "2003-2008 4WD, 5-speed",
+          "value": 17,
+          "text": "17 MPG, $3,030 a year",
+          "tone": "bad"
+        },
+        {
+          "label": "2009-2011 4WD, 5-speed",
+          "value": 18,
+          "text": "18 MPG, $2,862 a year",
+          "tone": "warn"
+        },
+        {
+          "label": "2012-2015 4WD, 5-speed",
+          "value": 20,
+          "text": "20 MPG, $2,576 a year",
+          "tone": "gray"
+        },
+        {
+          "label": "2016-2020 AWD, 6-speed",
+          "value": 21,
+          "text": "21 MPG, $2,453 a year",
+          "tone": "teal"
+        },
+        {
+          "label": "2016-2022 AWD, 9-speed",
+          "value": 22,
+          "text": "22 MPG, $2,341 a year",
+          "tone": "ok"
+        },
+        {
+          "label": "2023-2026 AWD, 10-speed",
+          "value": 21,
+          "text": "21 MPG, $2,453 a year",
+          "tone": "teal"
+        },
+        {
+          "label": "2023-2026 TrailSport",
+          "value": 20,
+          "text": "20 MPG, $2,576 a year",
+          "tone": "gray"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA regular, Dec 12, 2026. Costs: our arithmetic"
+}

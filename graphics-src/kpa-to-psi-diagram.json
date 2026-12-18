@@ -1,0 +1,92 @@
+{
+  "file": "../assets/images/kpa-to-psi-common-tire-pressures.webp",
+  "slug": "kpa-to-psi",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "kPa to psi",
+  "title": "240 kPa on a tire label is 34.81 psi, not quite the 35 printed",
+  "subtitle": "Common tire pressures in kPa, converted with the NIST factor: psi = kPa ÷ 6.894757 (our arithmetic).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "The same pressure in psi",
+          "type": "bars",
+          "unit": " psi",
+          "max": 68,
+          "items": [
+            {
+              "label": "200 kPa",
+              "value": 29.01,
+              "tone": "teal",
+              "text": "29.01 psi"
+            },
+            {
+              "label": "220 kPa",
+              "value": 31.91,
+              "tone": "teal",
+              "text": "31.91 psi"
+            },
+            {
+              "label": "240 kPa",
+              "value": 34.81,
+              "tone": "ok",
+              "text": "34.81 psi"
+            },
+            {
+              "label": "250 kPa",
+              "value": 36.26,
+              "tone": "teal",
+              "text": "36.26 psi"
+            },
+            {
+              "label": "300 kPa",
+              "value": 43.51,
+              "tone": "warn",
+              "text": "43.51 psi"
+            },
+            {
+              "label": "350 kPa",
+              "value": 50.76,
+              "tone": "warn",
+              "text": "50.76 psi"
+            }
+          ]
+        },
+        {
+          "title": "The numbers behind it",
+          "type": "stats",
+          "items": [
+            {
+              "value": "6.894757",
+              "label": "kPa in one psi (NIST SP 811)",
+              "tone": "teal"
+            },
+            {
+              "value": "0.19 psi",
+              "label": "gap between 240 kPa and 35 psi",
+              "tone": "warn"
+            },
+            {
+              "value": "180 kPa",
+              "label": "TPMS light for a 240 kPa placard",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Rule:",
+      "text": "Set tires cold, to the door-placard pressure. Never go above the sidewall maximum.",
+      "tone": "gray"
+    }
+  ],
+  "source": "NIST SP 811 Appendix B.8 (1 psi = 6.894757 kPa); FMVSS No. 138 S4.2 and Table 1; conversions are our arithmetic"
+}

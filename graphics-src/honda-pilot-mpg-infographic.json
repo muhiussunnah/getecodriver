@@ -1,0 +1,243 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/honda-pilot-mpg-infographic.webp",
+  "slug": "honda-pilot-mpg",
+  "kicker": "Honda Pilot MPG",
+  "title": "Honda Pilot MPG, 2003-2026: every rating and what it costs",
+  "subtitle": "All 64 EPA ratings by generation, the AWD and TrailSport penalty, gas cost by state, owner-reported MPG and ten rival SUVs.",
+  "hero": {
+    "value": "21 MPG",
+    "label": "EPA combined rating of the 2023-2026 Honda Pilot with all-wheel drive: 19 city, 25 highway",
+    "note": "22 with front-wheel drive, 20 as the TrailSport. At 15,000 miles and AAA's $3.434 average on Dec 12, 2026: 714.3 gallons and $2,453 of gas a year (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by generation",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Automatic",
+        "2WD",
+        "AWD"
+      ],
+      "rows": [
+        [
+          "2003-2008",
+          "5-speed",
+          "18 (from 2006)",
+          "17"
+        ],
+        [
+          "2009-2011",
+          "5-speed",
+          "19",
+          "18"
+        ],
+        [
+          "2012-2015",
+          "5-speed",
+          "20",
+          "20"
+        ],
+        [
+          "2016-2022",
+          "6- or 9-speed",
+          "22-23",
+          "21-22"
+        ],
+        [
+          "2023-2026",
+          "10-speed",
+          "22",
+          "20-21"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026. Every Pilot is a 3.5L V6 on regular gas; the 20 is the TrailSport. No 2027 Pilot is rated yet."
+    },
+    {
+      "type": "compare",
+      "title": "2026 Pilot: front-wheel drive vs all-wheel drive",
+      "icon": "car",
+      "left": {
+        "title": "Front-wheel drive",
+        "icon": "check",
+        "value": "19 / 27 / 22",
+        "points": [
+          "City / highway / combined MPG",
+          "Lab city / highway: 24.8 / 38.5",
+          "$2,341 of gas a year",
+          "15,000 highway miles: $1,908"
+        ]
+      },
+      "right": {
+        "title": "All-wheel drive",
+        "icon": "drop",
+        "value": "19 / 25 / 21",
+        "points": [
+          "Same city rating, 2 lower on highway",
+          "Lab city / highway: 23.9 / 35.6",
+          "$2,453 of gas a year, $111 more",
+          "15,000 highway miles: $2,060"
+        ]
+      },
+      "note": "TrailSport: 18 / 23 / 20, $2,576 a year, $234 more than 2WD. EPA label and unadjusted lab results; 15,000 miles at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Gas per year, Pilot AWD at 21 MPG, by state",
+      "icon": "dollar",
+      "unit": "",
+      "max": 4400,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 3960,
+          "text": "$3,960",
+          "tone": "red"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 3730,
+          "text": "$3,730",
+          "tone": "red"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 3129,
+          "text": "$3,129",
+          "tone": "amber"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 2453,
+          "text": "$2,453",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 2100,
+          "text": "$2,100",
+          "tone": "green"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 2078,
+          "text": "$2,078",
+          "tone": "green"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 2062,
+          "text": "$2,062",
+          "tone": "green"
+        }
+      ],
+      "note": "15,000 miles, 714.3 gallons, AAA regular on Dec 12, 2026 (our arithmetic). The same Pilot costs $1,898 more a year in Hawaii than in Ohio."
+    },
+    {
+      "type": "bars",
+      "title": "Three-row AWD SUVs: newest EPA combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 40,
+      "items": [
+        {
+          "label": "Toyota Highlander Hybrid",
+          "value": 35,
+          "text": "35",
+          "tone": "green"
+        },
+        {
+          "label": "Grand Highlander Hybrid",
+          "value": 34,
+          "text": "34",
+          "tone": "green"
+        },
+        {
+          "label": "Kia Telluride Hybrid",
+          "value": 31,
+          "text": "31",
+          "tone": "green"
+        },
+        {
+          "label": "Hyundai Palisade Hybrid",
+          "value": 30,
+          "text": "30",
+          "tone": "green"
+        },
+        {
+          "label": "Toyota Highlander, gas",
+          "value": 24,
+          "text": "24",
+          "tone": "cyan"
+        },
+        {
+          "label": "Atlas, Explorer 2.3L, Pathfinder",
+          "value": 23,
+          "text": "23",
+          "tone": "cyan"
+        },
+        {
+          "label": "Honda Pilot",
+          "value": 21,
+          "text": "21",
+          "tone": "blue"
+        },
+        {
+          "label": "Chevrolet Traverse",
+          "value": 21,
+          "text": "21",
+          "tone": "amber"
+        },
+        {
+          "label": "Telluride and Palisade, gas",
+          "value": 20,
+          "text": "20",
+          "tone": "red"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026: model year 2027, except the 2026 Highlander and Pilot; standard AWD trims. A 35 MPG Highlander Hybrid AWD burns 285.7 fewer gallons a year than a Pilot AWD: $981 at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "What owners report (Fuelly, user-reported)",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "20.4 MPG",
+          "label": "2016-2022 Pilots, 32.4 million miles",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "19.9 MPG",
+          "label": "2023-2025 Pilots, 2.0 million miles",
+          "icon": "car",
+          "tone": "blue"
+        },
+        {
+          "value": "17.7 MPG",
+          "label": "2012-2015 Pilots, 89% of the 20 MPG label",
+          "icon": "drop",
+          "tone": "amber"
+        }
+      ],
+      "note": "Fuelly page as archived October 8, 2025; model years pooled by miles tracked (our arithmetic). Fuelly mixes 2WD and AWD. Labels: 21-23, 20-22 and 20."
+    },
+    {
+      "type": "fact",
+      "title": "Cold short trips: 19 MPG in town can fall to about 14",
+      "icon": "thermo",
+      "tone": "amber",
+      "text": "fueleconomy.gov says a gas car's city MPG is roughly 15% lower at 20°F and as much as 24% lower on 3- to 4-mile trips. On the 2023-2026 Pilot's 19 MPG city rating that is about 16 and about 14 MPG; on a 2003-2008 4WD Pilot's 15 MPG it is about 13 and about 11 (our estimate)."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026",
+    "Honda newsroom: 2026 Pilot Specifications & Features; Pilot Timeline and Milestones",
+    "Fuelly Honda Pilot page, user-reported (Wayback copy of October 8, 2025)",
+    "fueleconomy.gov: Fuel Economy in Cold Weather"
+  ]
+}

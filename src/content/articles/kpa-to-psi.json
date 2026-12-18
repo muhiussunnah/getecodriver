@@ -1,0 +1,152 @@
+{
+  "slug": "kpa-to-psi",
+  "title": "kPa to psi Converter: Formula, Tire Pressure Chart and psi to kPa",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "calculator": "pressure-converter",
+  "calculatorOptions": {
+    "title": "kPa to psi converter",
+    "from": "kpa",
+    "to": "psi",
+    "value": 240,
+    "tire": "p-sl",
+    "swing": -30,
+    "tempUnit": "F",
+    "help": "Type a pressure in kPa and read it in psi as you type. Pick psi in the \"From unit\" box to convert psi to kPa. The same pressure also appears in bar and kgf/cm².",
+    "note": "Factors from NIST Special Publication 811, Appendix B.8: 1 psi = 6.894757 kPa, 1 bar = 100 kPa and 1 kgf/cm² = 98.0665 kPa. The starting value of 240 kPa is an example; a 2025 Hyundai owner's manual prints it beside 35 psi. Enter the cold pressure from your own door placard. Warning level: FMVSS No. 138 requires the low tire pressure light at 25% below the recommended cold pressure, or at the Table 1 minimum for the tire type if that is higher (140 kPa standard load, 160 kPa extra load, 200 kPa load range C, 240 kPa load ranges D and E). Temperature: Bridgestone's rule of thumb, about 1 psi for every 10°F change in air temperature. It is an estimate, not a measurement. Safety: set tires cold, to the door-placard pressure, and never above the maximum pressure on the sidewall."
+  },
+  "description": "Convert kPa to psi by dividing by 6.894757: 240 kPa is 34.81 psi. Charts for 180 to 350 kPa and 26 to 51 psi, with the TPMS warning level.",
+  "datePublished": "2026-12-19T11:45:00+00:00",
+  "dateModified": "2026-12-19T11:45:00+00:00",
+  "readTime": "16 min read",
+  "products": [
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 9.6,
+      "bestFor": "Reading kPa, psi or bar on one gauge"
+    },
+    {
+      "key": "portable-tire-inflator",
+      "score": 9.4,
+      "bestFor": "Filling to the placard number at home"
+    },
+    {
+      "key": "jaco-elitepro-digital-tire-gauge",
+      "score": 9.2
+    },
+    {
+      "key": "milton-mil507kit-digital-inflator-gauge",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>This converter turns kPa into psi and psi back into kPa as you type, and shows the same pressure in bar and kgf/cm². It also gives the pressure at which the tire pressure light must come on for that placard value, and an estimate of the change for a swing in air temperature.</p><p>The formula is one division: psi = kPa ÷ 6.894757, so 240 kPa is 34.81 psi. Below the tool are charts for every common tire pressure in both directions. A {{link:astroai-digital-tire-gauge|digital tire gauge with a kPa setting}} lets you check a metric label without converting at all.</p>",
+  "directAnswer": "To convert kPa to psi, divide the kPa figure by 6.894757, or multiply it by 0.1450377. NIST lists 1 psi as 6.894757 kPa. So 240 kPa is 34.81 psi, 200 kPa is 29.01 psi and 300 kPa is 43.51 psi. To convert psi to kPa, multiply by 6.894757: 35 psi is 241.3 kPa. Tire labels round these pairs, which is why 240 kPa is printed beside 35 psi.",
+  "keyTakeaways": [
+    "<b>Formula:</b> psi = kPa ÷ 6.894757, and kPa = psi × 6.894757 (NIST SP 811 factor).",
+    "<b>Example:</b> 240 kPa is 34.81 psi and 2.4 bar; 35 psi is 241.3 kPa (our arithmetic).",
+    "<b>Label rounding:</b> FMVSS 139 has sidewall psi rounded to the next higher whole number, so 240 kPa is printed as 35 psi, a 0.19 psi gap.",
+    "<b>Warning light:</b> FMVSS 138 requires it at 25% below the placard pressure, which is 180 kPa (26.11 psi) for a 240 kPa placard.",
+    "<b>Shortcut:</b> dividing by 7 reads 1.5% low, 0.52 psi at 240 kPa; multiplying by 0.145 is within 0.01 psi."
+  ],
+  "sections": [
+    {
+      "heading": "How do you convert kPa to psi?",
+      "content": "<p>Divide the kPa figure by 6.894757 to get psi. NIST, the US measurement agency, lists one pound-force per square inch as 6.894757 kilopascals in Special Publication 811, its guide to SI units. Multiplying by 0.1450377 gives the same answer (our arithmetic: 1 ÷ 6.894757).</p><p><b>Formula:</b> psi = kPa ÷ 6.894757, or psi = kPa × 0.1450377</p><p><b>Worked example (our arithmetic):</b> a door placard lists 240 kPa.</p><ol><li>Take the kPa figure: 240.</li><li>Divide it by 6.894757: 240 ÷ 6.894757 = 34.809.</li><li>Round to what a gauge can show: 34.81 psi, or 34.8 psi on a gauge that reads in tenths.</li></ol><p>The kPa to psi conversion is one multiplication, so it scales evenly. Every 10 kPa is 1.45 psi, and every 100 kPa is 14.50 psi (our arithmetic). NIST's table gives the factor from psi to the pascal and to the kilopascal, so both numbers describe the same pressure in a tire.</p><p>Two more units appear on tire labels and gauges. NIST lists 1 bar as 100 kPa, so 240 kPa is 2.4 bar. It lists 1 kgf/cm² as 98.0665 kPa, so 240 kPa is 2.447 kgf/cm² (our arithmetic). The two are close but not equal.</p><p>The converter below starts at 240 kPa and works in every direction between kPa, psi, bar and kgf/cm². It also shows the pressure at which the tire pressure light must come on if your number is a door-placard pressure, and an estimate of what a change in air temperature does to it.</p>"
+    },
+    {
+      "heading": "What is 200, 240, 300 or 350 kPa in psi?",
+      "content": "<p>200 kPa is 29.01 psi, 240 kPa is 34.81 psi, 300 kPa is 43.51 psi and 350 kPa is 50.76 psi. Each value is the kPa figure divided by 6.894757 (our arithmetic from the NIST factor).</p><figure class=\"diagram\"><img src=\"/assets/images/kpa-to-psi-common-tire-pressures.webp\" alt=\"Diagram: common tire pressures converted from kPa to psi with the NIST factor 6.894757. 200 kPa is 29.01 psi, 220 kPa is 31.91 psi, 240 kPa is 34.81 psi, 250 kPa is 36.26 psi, 300 kPa is 43.51 psi and 350 kPa is 50.76 psi. The gap between 240 kPa and the 35 psi printed beside it is 0.19 psi, and the TPMS light for a 240 kPa placard comes on at 180 kPa.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Six common tire pressures in kPa and psi (our arithmetic from the NIST factor, 1 psi = 6.894757 kPa).</figcaption></figure><p>The chart covers every 10 kPa step from 180 to 350 kPa. Federal rule FMVSS 139 sets the maximum pressure a passenger car tire may carry at 240, 280, 300, 340 or 350 kPa, so 350 kPa is the top of the chart. The last column is the pressure at which the low tire pressure light must come on, if the kPa figure is the cold pressure on your door placard.</p><div class=\"scroll\"><table><thead><tr><th>kPa</th><th>psi</th><th>bar</th><th>TPMS warning level if this is the placard pressure</th></tr></thead><tbody><tr><td>180 kPa</td><td>26.11 psi</td><td>1.80 bar</td><td>140.0 kPa (20.31 psi) *</td></tr><tr><td>190 kPa</td><td>27.56 psi</td><td>1.90 bar</td><td>142.5 kPa (20.67 psi)</td></tr><tr><td>200 kPa</td><td>29.01 psi</td><td>2.00 bar</td><td>150.0 kPa (21.76 psi)</td></tr><tr><td>210 kPa</td><td>30.46 psi</td><td>2.10 bar</td><td>157.5 kPa (22.84 psi)</td></tr><tr><td>220 kPa</td><td>31.91 psi</td><td>2.20 bar</td><td>165.0 kPa (23.93 psi)</td></tr><tr><td>230 kPa</td><td>33.36 psi</td><td>2.30 bar</td><td>172.5 kPa (25.02 psi)</td></tr><tr><td>240 kPa</td><td>34.81 psi</td><td>2.40 bar</td><td>180.0 kPa (26.11 psi)</td></tr><tr><td>250 kPa</td><td>36.26 psi</td><td>2.50 bar</td><td>187.5 kPa (27.19 psi)</td></tr><tr><td>260 kPa</td><td>37.71 psi</td><td>2.60 bar</td><td>195.0 kPa (28.28 psi)</td></tr><tr><td>270 kPa</td><td>39.16 psi</td><td>2.70 bar</td><td>202.5 kPa (29.37 psi)</td></tr><tr><td>280 kPa</td><td>40.61 psi</td><td>2.80 bar</td><td>210.0 kPa (30.46 psi)</td></tr><tr><td>290 kPa</td><td>42.06 psi</td><td>2.90 bar</td><td>217.5 kPa (31.55 psi)</td></tr><tr><td>300 kPa</td><td>43.51 psi</td><td>3.00 bar</td><td>225.0 kPa (32.63 psi)</td></tr><tr><td>310 kPa</td><td>44.96 psi</td><td>3.10 bar</td><td>232.5 kPa (33.72 psi)</td></tr><tr><td>320 kPa</td><td>46.41 psi</td><td>3.20 bar</td><td>240.0 kPa (34.81 psi)</td></tr><tr><td>330 kPa</td><td>47.86 psi</td><td>3.30 bar</td><td>247.5 kPa (35.90 psi)</td></tr><tr><td>340 kPa</td><td>49.31 psi</td><td>3.40 bar</td><td>255.0 kPa (36.98 psi)</td></tr><tr><td>350 kPa</td><td>50.76 psi</td><td>3.50 bar</td><td>262.5 kPa (38.07 psi)</td></tr></tbody></table></div><p class=\"note\">Our arithmetic. psi = kPa ÷ 6.894757; bar = kPa ÷ 100. Warning level: 25% below the placard pressure, for standard-load passenger tires (FMVSS 138 S4.2). * At 180 kPa the 25% figure is 135 kPa, which is below the rule's 140 kPa minimum for those tires, so 140 kPa applies.</p><p>Three more values from the chart answer common lookups. 220 kPa is 31.91 psi, 230 kPa is 33.36 psi and 250 kPa is 36.26 psi. None of them lands on a whole psi, which is why a label that shows both units never matches this chart to the last digit.</p><p>The warning column comes from the rule text. FMVSS 138 requires the light within 20 minutes once a tire is at or below the pressure 25% under the vehicle maker's recommended cold pressure, or at the minimum in the rule's Table 1 for the tire type, whichever is higher. For a 240 kPa placard that is 180 kPa, or 26.11 psi. The Table 1 minimum for standard-load passenger tires is 140 kPa. It takes over for any placard below 186.7 kPa, about 27.1 psi (our arithmetic).</p><p>Other tire types have higher minimums in Table 1, and they take over sooner. For extra-load passenger tires the minimum is 160 kPa, which sets the warning level for any placard below 213.3 kPa (30.94 psi). For load range C light-truck tires it is 200 kPa, which applies below a 266.7 kPa (38.68 psi) placard. For load ranges D and E it is 240 kPa, which applies below a 320 kPa (46.41 psi) placard (our arithmetic: minimum ÷ 0.75). The chart column is for standard-load tires only, and the converter has a tire-type box for the rest.</p><p>A gauge that shows kPa directly removes the conversion step when the label is metric.</p>{{product:astroai-digital-tire-gauge}}"
+    },
+    {
+      "heading": "How do you convert psi to kPa?",
+      "content": "<p>Multiply the psi figure by 6.894757 to get kPa. It is the same NIST factor used the other way. So 35 psi is 35 × 6.894757 = 241.3 kPa, and 32 psi is 220.6 kPa (our arithmetic).</p><p><b>Formula:</b> kPa = psi × 6.894757</p><p><b>Worked example (our arithmetic):</b> a gauge reads 35 psi and the label is in kPa.</p><ol><li>Take the psi figure: 35.</li><li>Multiply it by 6.894757: 35 × 6.894757 = 241.316.</li><li>Round to one decimal: 241.3 kPa. A label would show this tire as 240 kPa.</li></ol><p>The psi to kPa chart runs from 26 to 51 psi in 1 psi steps. That is the same range as the kPa chart: 26 psi is 179.3 kPa and 51 psi is 351.6 kPa. The last column again gives the warning-light level for a placard at that pressure.</p><div class=\"scroll\"><table><thead><tr><th>psi</th><th>kPa</th><th>bar</th><th>TPMS warning level if this is the placard pressure</th></tr></thead><tbody><tr><td>26 psi</td><td>179.3 kPa</td><td>1.79 bar</td><td>20.31 psi (140.0 kPa) *</td></tr><tr><td>27 psi</td><td>186.2 kPa</td><td>1.86 bar</td><td>20.31 psi (140.0 kPa) *</td></tr><tr><td>28 psi</td><td>193.1 kPa</td><td>1.93 bar</td><td>21.00 psi (144.8 kPa)</td></tr><tr><td>29 psi</td><td>199.9 kPa</td><td>2.00 bar</td><td>21.75 psi (150.0 kPa)</td></tr><tr><td>30 psi</td><td>206.8 kPa</td><td>2.07 bar</td><td>22.50 psi (155.1 kPa)</td></tr><tr><td>31 psi</td><td>213.7 kPa</td><td>2.14 bar</td><td>23.25 psi (160.3 kPa)</td></tr><tr><td>32 psi</td><td>220.6 kPa</td><td>2.21 bar</td><td>24.00 psi (165.5 kPa)</td></tr><tr><td>33 psi</td><td>227.5 kPa</td><td>2.28 bar</td><td>24.75 psi (170.6 kPa)</td></tr><tr><td>34 psi</td><td>234.4 kPa</td><td>2.34 bar</td><td>25.50 psi (175.8 kPa)</td></tr><tr><td>35 psi</td><td>241.3 kPa</td><td>2.41 bar</td><td>26.25 psi (181.0 kPa)</td></tr><tr><td>36 psi</td><td>248.2 kPa</td><td>2.48 bar</td><td>27.00 psi (186.2 kPa)</td></tr><tr><td>37 psi</td><td>255.1 kPa</td><td>2.55 bar</td><td>27.75 psi (191.3 kPa)</td></tr><tr><td>38 psi</td><td>262.0 kPa</td><td>2.62 bar</td><td>28.50 psi (196.5 kPa)</td></tr><tr><td>39 psi</td><td>268.9 kPa</td><td>2.69 bar</td><td>29.25 psi (201.7 kPa)</td></tr><tr><td>40 psi</td><td>275.8 kPa</td><td>2.76 bar</td><td>30.00 psi (206.8 kPa)</td></tr><tr><td>41 psi</td><td>282.7 kPa</td><td>2.83 bar</td><td>30.75 psi (212.0 kPa)</td></tr><tr><td>42 psi</td><td>289.6 kPa</td><td>2.90 bar</td><td>31.50 psi (217.2 kPa)</td></tr><tr><td>43 psi</td><td>296.5 kPa</td><td>2.96 bar</td><td>32.25 psi (222.4 kPa)</td></tr><tr><td>44 psi</td><td>303.4 kPa</td><td>3.03 bar</td><td>33.00 psi (227.5 kPa)</td></tr><tr><td>45 psi</td><td>310.3 kPa</td><td>3.10 bar</td><td>33.75 psi (232.7 kPa)</td></tr><tr><td>46 psi</td><td>317.2 kPa</td><td>3.17 bar</td><td>34.50 psi (237.9 kPa)</td></tr><tr><td>47 psi</td><td>324.1 kPa</td><td>3.24 bar</td><td>35.25 psi (243.0 kPa)</td></tr><tr><td>48 psi</td><td>330.9 kPa</td><td>3.31 bar</td><td>36.00 psi (248.2 kPa)</td></tr><tr><td>49 psi</td><td>337.8 kPa</td><td>3.38 bar</td><td>36.75 psi (253.4 kPa)</td></tr><tr><td>50 psi</td><td>344.7 kPa</td><td>3.45 bar</td><td>37.50 psi (258.6 kPa)</td></tr><tr><td>51 psi</td><td>351.6 kPa</td><td>3.52 bar</td><td>38.25 psi (263.7 kPa)</td></tr></tbody></table></div><p class=\"note\">Our arithmetic. kPa = psi × 6.894757; bar = kPa ÷ 100. Warning level: 25% below the placard pressure, for standard-load passenger tires (FMVSS 138 S4.2). * For 26 and 27 psi the 25% figure is below the rule's 140 kPa (20.31 psi) minimum, so the minimum applies.</p><p>To run the converter in this direction, pick psi in its \"From unit\" box. The \"To unit\" box switches to kPa on its own when the two would match. The tool keeps the number you typed, so 35 becomes 35 psi and the result reads 241.3 kPa.</p><p>In psi the 25% rule is easy to do in your head: multiply the placard pressure by 0.75. A 36 psi placard gives 27.00 psi, which is 186.2 kPa. The federal minimum does not round as neatly. The rule prints it as 140 kPa (20 psi), and 140 kPa is 20.31 psi by the NIST factor.</p>"
+    },
+    {
+      "heading": "Where do drivers see kPa instead of psi?",
+      "content": "<p>Drivers meet kPa on tire sidewalls, on vehicle labels, in owner's manuals and on dashboard tire pressure screens. The US federal rule for passenger car tires sets maximum pressures in kPa, with psi following in parentheses on the sidewall.</p><div class=\"scroll\"><table><thead><tr><th>Where</th><th>What the source says</th><th>Source</th></tr></thead><tbody><tr><td>Tire sidewall</td><td>A passenger car tire's maximum pressure of 240, 280, 300, 340 or 350 kPa is followed in parentheses by the equivalent psi</td><td>FMVSS 139 S5.5.4</td></tr><tr><td>Tire with a 420 kPa maximum</td><td>The sidewall reads \"Inflate to 60 psi\" or \"Inflate to 420 kPa (60 psi)\"</td><td>FMVSS 139 S5.5.5</td></tr><tr><td>Certification label, vehicles other than passenger cars</td><td>The rule's sample format gives the pressure as \"248 kPa (36 psi) cold single\"</td><td>FMVSS 110 S4.3.3</td></tr><tr><td>Owner's manual</td><td>Pressures are printed in both units, such as \"35 (240)\" under the heading \"psi (kPa)\"</td><td>Hyundai 2025 owner's manual (model code NX4)</td></tr><tr><td>Infotainment screen</td><td>Setup &gt; General &gt; Units &gt; Tire Pressure Unit &gt; psi, kPa, bar</td><td>Hyundai 2025 owner's manual (model code NX4)</td></tr><tr><td>Instrument cluster</td><td>Tire pressure units of psi, kPa and bar can be chosen in the user settings</td><td>Kia 2026 owner's manual (model code MQ4A)</td></tr></tbody></table></div><p>The door placard is the number that matters for filling. FMVSS 110 requires a placard on the driver's side B-pillar, with other listed locations allowed where that does not work, that shows the vehicle maker's recommended cold tire inflation pressure for the front, rear and spare tires. Hyundai's manual says its tire label sits on the driver's side center pillar. The same manual lists 60 psi (420 kPa) for its compact spare tire.</p><p>A dashboard reading is a second place the unit can change. If the screen shows 240 where you expect 35, the display is set to kPa, and the Hyundai and Kia menus in the table switch it back. Hyundai also warns that the displayed values may differ from those measured with a tire pressure gauge, so check with a gauge before adding air.</p><p>A unit mix-up can also look like a warning. If the light is on and the numbers confuse you, start with <a href=\"/how-to-reset-tire-pressure-light/\">what the tire pressure light means and how to reset it</a>. A light that flashes first and then stays on is a system fault, covered in <a href=\"/tire-pressure-light-flashing/\">why the tire pressure light flashes</a>.</p><p>An inflator with a digital display lets you fill to the placard number at home.</p>{{product:portable-tire-inflator}}"
+    },
+    {
+      "heading": "Why do the kPa and psi numbers on the same label not match exactly?",
+      "content": "<p>They are rounded. A label prints kPa in round tens and psi as a whole number, and the exact conversion never lands on both. The pair \"240 kPa (35 psi)\" is the clearest case: 240 kPa is 34.81 psi, and 35 psi is 241.3 kPa (our arithmetic).</p><p>The federal rules round in a set direction. For passenger car tires, FMVSS 139 says the kPa maximum on the sidewall must be followed by the equivalent psi \"rounded to the next higher whole number\". That turns 34.81 into 35, 43.51 into 44 and 50.76 into 51. The table compares pairs as they are printed in the rules and in one owner's manual with the exact figure.</p><div class=\"scroll\"><table><thead><tr><th>Pair as printed</th><th>Where it is printed</th><th>kPa figure in exact psi</th><th>Gap</th></tr></thead><tbody><tr><td>240 kPa (35 psi)</td><td>FMVSS 138 Table 1; Hyundai manual</td><td>34.81 psi</td><td>0.19 psi</td></tr><tr><td>280 kPa (41 psi)</td><td>FMVSS 138 Table 1</td><td>40.61 psi</td><td>0.39 psi</td></tr><tr><td>300 kPa (44 psi)</td><td>FMVSS 138 Table 1</td><td>43.51 psi</td><td>0.49 psi</td></tr><tr><td>340 kPa (49 psi)</td><td>FMVSS 138 Table 1</td><td>49.31 psi</td><td>0.31 psi</td></tr><tr><td>350 kPa (51 psi)</td><td>FMVSS 138 Table 1</td><td>50.76 psi</td><td>0.24 psi</td></tr><tr><td>420 kPa (60 psi)</td><td>FMVSS 139 S5.5.5; Hyundai manual</td><td>60.92 psi</td><td>0.92 psi</td></tr><tr><td>450 kPa (65 psi)</td><td>FMVSS 138 Table 1</td><td>65.27 psi</td><td>0.27 psi</td></tr><tr><td>550 kPa (80 psi)</td><td>FMVSS 138 Table 1</td><td>79.77 psi</td><td>0.23 psi</td></tr><tr><td>248 kPa (36 psi)</td><td>FMVSS 110 S4.3.3</td><td>35.97 psi</td><td>0.03 psi</td></tr><tr><td>7 kPa (1 psi)</td><td>FMVSS 138 S6(e); Hyundai manual</td><td>1.02 psi</td><td>0.02 psi</td></tr></tbody></table></div><p class=\"note\">Exact psi = kPa ÷ 6.894757 (our arithmetic). Gap = the difference between the printed psi and the exact psi.</p><p>Three things stand out in our arithmetic:</p><ul><li><b>The gaps are small for normal tires.</b> From 240 to 350 kPa, the printed psi is within 0.49 psi of the exact figure.</li><li><b>The 420 kPa pair has the largest gap.</b> 420 kPa is 60.92 psi, and 60 psi is 413.7 kPa. The two numbers printed together differ by 0.92 psi, or 6.3 kPa.</li><li><b>One pair is rounded down.</b> FMVSS 138 Table 1 lists 340 kPa beside 49 psi. The exact figure is 49.31 psi, and the \"next higher whole number\" in the sidewall rule would be 50.</li></ul><p>Some pairs in the rules are almost exact. FMVSS 139 lets a light-truck tire show a pressure up to \"10 psi (69 kPa)\" above the one for its maximum load, and 10 psi is 68.9 kPa. FMVSS 110 writes a sample label pressure as \"248 kPa (36 psi)\", and 36 psi is 248.2 kPa (our arithmetic). The rounding grows only when the kPa figure is held to a round ten.</p><p>Owner's manuals round too. The Hyundai manual prints \"3 psi (20 kPa)\" where 3 psi is 20.7 kPa, and \"4 to 6 psi (28 to 41 kPa)\" where the exact range is 27.6 to 41.4 kPa.</p><p>None of these gaps changes how you fill a tire. Fill to the number on the placard in the unit your gauge shows, and treat the second unit as a rounded copy. A gauge that reads to 0.1 psi shows the difference if you want to see it.</p>{{product:jaco-elitepro-digital-tire-gauge}}"
+    },
+    {
+      "heading": "What mistakes do drivers make when converting kPa to psi?",
+      "content": "<p>The common mistakes are rough shortcuts, mixing up bar and kPa, and converting the wrong number. Each one is small on paper and can leave a tire off its placard pressure.</p><ul><li><b>Dividing by 7.</b> It gives 34.29 psi for 240 kPa, 0.52 psi under the exact 34.81. The shortcut is always 1.5% low, and at 350 kPa it is 0.76 psi low. Multiplying by 0.145 gives 34.80 psi, within 0.01 psi (our arithmetic).</li><li><b>Reading bar as kPa.</b> 2.4 bar is 240 kPa, because NIST lists 1 bar as 100 kPa. A gauge set to bar shows 2.4 for the same tire that reads 240 in kPa and 34.81 in psi.</li><li><b>Treating kgf/cm² as bar.</b> NIST lists 1 kgf/cm² as 98.0665 kPa. So 2.4 kgf/cm² is 235.4 kPa, or 34.14 psi, not 34.81 (our arithmetic).</li><li><b>Converting the sidewall number.</b> Bridgestone notes the sidewall figure is the tire's maximum inflation pressure. Convert the door-placard number instead.</li><li><b>Converting a warm reading.</b> The Hyundai manual says warm tires normally exceed the recommended cold pressure by 4 to 6 psi (28 to 41 kPa), and that you should not release air from warm tires. It defines cold tires as not driven for at least three hours, or driven less than 1 mile.</li><li><b>Expecting the label pair to match.</b> The two numbers are rounded copies of each other, as the table in the section before this one shows.</li></ul><p>A safe order for working from a metric label:</p><ol><li>Read the cold pressure on the door placard, front and rear, in the unit it gives.</li><li>Check the tires cold. Bridgestone defines that as not driven for at least three hours.</li><li>Convert the placard number, not the gauge reading, so you know the target in your gauge's unit.</li><li>Fill to that target. The Hyundai manual says not to exceed the maximum inflation pressure on the tire sidewall.</li><li>Repeat monthly. Bridgestone says tires lose approximately 1 psi a month on average, which is about 6.9 kPa (our arithmetic).</li></ol><p>Temperature moves the reading in either unit. Bridgestone says tire pressure changes by approximately 1 psi for every 10°F change in ambient temperature. In metric terms that is about 6.9 kPa per 10°F (our arithmetic). The Hyundai manual gives a slightly smaller figure: 1 psi (7 kPa) for every 12°F (7°C) drop.</p><p>For a 30°F drop, Bridgestone's rule gives about 3.0 psi, or 20.7 kPa. Hyundai's figure gives about 2.5 psi, or 17.2 kPa (our arithmetic). A 240 kPa tire would read roughly 219 to 223 kPa. The converter's temperature box uses Bridgestone's rule and labels the result as an estimate. For a gas-law answer from two exact temperatures, use the <a href=\"/hot-vs-cold-tire-pressure-calculator/\">hot vs cold tire pressure calculator</a>, and see <a href=\"/does-cold-weather-reduce-tire-pressure/\">how cold weather lowers tire pressure</a> for winter checks.</p><p>Low pressure also costs fuel. fueleconomy.gov says under-inflated tires can lower gas mileage by about 0.2% for every 1 psi drop in the average pressure of all tires. That is about 0.29% for every 10 kPa (our arithmetic). The full numbers are in <a href=\"/how-much-does-tire-pressure-affect-mpg/\">how much tire pressure affects MPG</a>. Correct pressure costs nothing on any car, including the ones in our list of <a href=\"/most-fuel-efficient-cars/\">the most fuel-efficient cars</a>.</p><p>If you fill from a shop compressor, an inflator with its own gauge sets the number in one step.</p>{{product:milton-mil507kit-digital-inflator-gauge}}"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>Every conversion on this page is our arithmetic from one published factor: 1 psi = 6.894757 kPa, from NIST Special Publication 811, Appendix B.8. The bar and kgf/cm² figures use the same table: 1 bar = 100 kPa and 1 kgf/cm² = 98.0665 kPa.</p><ul><li><b>Charts.</b> The kPa chart divides each 10 kPa step from 180 to 350 by 6.894757. The psi chart multiplies each whole psi from 26 to 51 by it. psi is rounded to two decimals, kPa to one and bar to two.</li><li><b>Warning levels.</b> Each one is 75% of the chart pressure, or 140 kPa if that is higher. The 25% rule and the 140 kPa minimum for standard-load passenger tires come from FMVSS 138, S4.2 and Table 1, as published on the Cornell Legal Information Institute site in December 2026. Extra-load and light-truck tires have higher minimums (160, 200 and 240 kPa in Table 1), which the converter applies when you pick the tire type.</li><li><b>Printed pairs.</b> The kPa and psi pairs are quoted from FMVSS 110, 138 and 139 and from a 2025 Hyundai owner's manual. We computed the gap for each pair.</li><li><b>Temperature.</b> The converter uses Bridgestone's rule of about 1 psi per 10°F. It is a rule of thumb, so the result is an estimate, not a measurement.</li></ul><p>What is left out: this page reports no measurements of any tire, gauge or vehicle. The warning level is the pressure at which the rule requires the light, and the rule text does not say how a given car behaves above it. FMVSS 138 applies to vehicles with a gross vehicle weight rating of 10,000 pounds or less, except those with dual wheels on an axle. We did not survey door placards, so the page does not say how many vehicles list 240 kPa or any other value.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/kpa-to-psi-infographic.webp",
+    "width": 1200,
+    "height": 3808,
+    "alt": "Infographic: kPa to psi in one division. 1 psi is 6.894757 kPa (NIST), so 240 kPa is 34.81 psi. Quick chart: 200 kPa is 29.01 psi, 220 is 31.91, 240 is 34.81, 250 is 36.26, 280 is 40.61, 300 is 43.51 and 350 is 50.76, with the TPMS light at 25% below each placard value, 180 kPa for 240 kPa. Pairs printed in federal rules against the exact value: 240 kPa (35 psi) is 34.81 psi and 420 kPa (60 psi) is 60.92 psi. Dividing 240 kPa by 7 gives 34.29 psi; multiplying by 0.145 gives 34.80 psi.",
+    "caption": "kPa to psi both ways, a quick chart with the warning-light level, and how far printed label pairs sit from the exact value."
+  },
+  "faqs": [
+    {
+      "question": "Is 240 kPa the same as 35 psi?",
+      "answer": "Not exactly. 240 kPa is 34.81 psi, and 35 psi is 241.3 kPa, using the NIST factor of 6.894757 kPa per psi. Labels print the two as a pair because psi is rounded to a whole number. The gap is 0.19 psi."
+    },
+    {
+      "question": "How many kPa is 32 psi?",
+      "answer": "32 psi is 220.6 kPa. Multiply psi by 6.894757 to get kPa: 32 × 6.894757 = 220.6. In the other direction, 220 kPa is 31.91 psi, so a label reading 220 kPa means about 32 psi."
+    },
+    {
+      "question": "What is 1 psi in kPa?",
+      "answer": "1 psi is 6.894757 kPa, according to NIST Special Publication 811. One kPa is 0.1450377 psi. Federal tire rules round the pair to \"7 kPa (1 psi)\" in their own text."
+    },
+    {
+      "question": "Is kPa the same as bar?",
+      "answer": "No. One bar is 100 kPa, so move the decimal point two places: 240 kPa is 2.4 bar, and both equal 34.81 psi. A gauge set to bar shows 2.4 where a gauge set to kPa shows 240."
+    },
+    {
+      "question": "At what kPa does the tire pressure light come on?",
+      "answer": "FMVSS 138 requires the light at 25% below the door-placard cold pressure. That is 180 kPa (26.11 psi) for a 240 kPa placard. The rule also sets a minimum of 140 kPa for standard-load passenger tires, which applies when the 25% figure would be lower."
+    }
+  ],
+  "sources": [
+    {
+      "name": "NIST Special Publication 811, Appendix B.8: conversion factors (psi, bar and kgf/cm² to kPa)",
+      "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+    },
+    {
+      "name": "FMVSS No. 138, Tire pressure monitoring systems (49 CFR 571.138), S2, S4.2, S6 and Table 1",
+      "url": "https://www.law.cornell.edu/cfr/text/49/571.138"
+    },
+    {
+      "name": "FMVSS No. 139, New pneumatic radial tires for light vehicles (49 CFR 571.139), S5.2 and S5.5.4 to S5.5.6",
+      "url": "https://www.law.cornell.edu/cfr/text/49/571.139"
+    },
+    {
+      "name": "FMVSS No. 110, Tire selection and rims (49 CFR 571.110), S4.3 placard and S4.3.3 label format",
+      "url": "https://www.law.cornell.edu/cfr/text/49/571.110"
+    },
+    {
+      "name": "Hyundai 2025 owner's manual (model code NX4): Tires and wheels, inflation pressure in psi (kPa)",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/NX4/2025/en_US/idd3cc6aba339.html"
+    },
+    {
+      "name": "Hyundai 2025 owner's manual (model code NX4): Check tire pressure, tire pressure unit setting",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/NX4/2025/en_US/id85ea715ad57.html"
+    },
+    {
+      "name": "Kia 2026 owner's manual (model code MQ4A): Tire Pressure Monitoring System, tire pressure units",
+      "url": "https://ownersmanual.kia.com/full_webhelp/MQ4A/2026/en_US/topics/t00764.html"
+    },
+    {
+      "name": "Bridgestone Americas: Proper tire inflation (about 1 psi per 10°F; sidewall maximum)",
+      "url": "https://www.bridgestoneamericas.com/en/company/safety/maintaining-tires/tire-inflation"
+    },
+    {
+      "name": "fueleconomy.gov: Keeping your vehicle in shape (0.2% per 1 psi)",
+      "url": "https://www.fueleconomy.gov/feg/maintain.jsp"
+    },
+    {
+      "name": "Conversion charts, warning levels and label gaps: Get Eco Driver arithmetic from the NIST factor (1 psi = 6.894757 kPa)"
+    }
+  ]
+}
