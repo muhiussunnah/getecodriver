@@ -1,0 +1,194 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/does-lexus-require-premium-gas-infographic.webp",
+  "slug": "does-lexus-require-premium-gas",
+  "kicker": "EPA data as of November 2026",
+  "title": "Does Lexus require premium gas?",
+  "subtitle": "Every current Lexus gas and hybrid model in EPA data, priced at AAA averages on December 12, 2026.",
+  "hero": {
+    "value": "14 of 15",
+    "label": "current Lexus gas and hybrid models are rated on premium; the UX 300h is the one on regular",
+    "note": "Newest rated model year of each model (2026 or 2027). Lexus.com footnotes horsepower on 8 model pages: required premium, 91 octane or higher."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "What premium adds per year",
+      "icon": "dollar",
+      "unit": "",
+      "max": 900,
+      "items": [
+        {
+          "label": "GX 550 (17 MPG)",
+          "value": 817.06,
+          "text": "$817",
+          "tone": "amber"
+        },
+        {
+          "label": "LC 500 (18 MPG)",
+          "value": 771.67,
+          "text": "$772",
+          "tone": "amber"
+        },
+        {
+          "label": "LX 600 (19 MPG)",
+          "value": 731.05,
+          "text": "$731",
+          "tone": "amber"
+        },
+        {
+          "label": "TX 350 (23 MPG)",
+          "value": 603.91,
+          "text": "$604",
+          "tone": "blue"
+        },
+        {
+          "label": "NX 350 (24 MPG)",
+          "value": 578.75,
+          "text": "$579",
+          "tone": "blue"
+        },
+        {
+          "label": "RX 350 (25 MPG)",
+          "value": 555.6,
+          "text": "$556",
+          "tone": "blue"
+        },
+        {
+          "label": "RX 350h (36 MPG)",
+          "value": 385.83,
+          "text": "$386",
+          "tone": "blue"
+        },
+        {
+          "label": "NX 350h (40 MPG)",
+          "value": 347.25,
+          "text": "$347",
+          "tone": "blue"
+        },
+        {
+          "label": "ES 350h (46 MPG)",
+          "value": 301.96,
+          "text": "$302",
+          "tone": "blue"
+        }
+      ],
+      "note": "15,000 miles at the US averages: premium $4.360, regular $3.434 a gallon (our arithmetic). Best version of each model."
+    },
+    {
+      "type": "compare",
+      "title": "Your state changes the bill",
+      "icon": "layers",
+      "left": {
+        "title": "Michigan",
+        "value": "+$792",
+        "icon": "dollar",
+        "tone": "red",
+        "caption": "a year for an RX 350 AWD on premium",
+        "points": [
+          "Premium costs $1.267 more a gallon",
+          "The widest gap of the 50 states and DC"
+        ]
+      },
+      "right": {
+        "title": "California",
+        "value": "+$276",
+        "icon": "dollar",
+        "tone": "green",
+        "caption": "a year for the same RX 350 AWD",
+        "points": [
+          "Premium costs $0.441 more a gallon",
+          "The narrowest gap, though regular costs $5.222"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Models that changed grade",
+      "icon": "clock",
+      "columns": [
+        "Model",
+        "On regular",
+        "On premium"
+      ],
+      "rows": [
+        [
+          "RX 350",
+          "2012-2022",
+          "2007-2011, 2023-2027"
+        ],
+        [
+          "ES 350 (3.5L)",
+          "2011-2025",
+          "2007-2010"
+        ],
+        [
+          "ES hybrid",
+          "ES 300h, 2013-2025",
+          "ES 350h, 2026-2027"
+        ],
+        [
+          "NX hybrid",
+          "NX 300h, 2015-2021",
+          "NX 350h, 2022-2026"
+        ],
+        [
+          "GX 470",
+          "2003-2005",
+          "2006-2009"
+        ],
+        [
+          "LX 470",
+          "1998-2006",
+          "2007"
+        ]
+      ],
+      "note": "Our analysis of EPA data: model years in which each listing name was rated on each grade."
+    },
+    {
+      "type": "stats",
+      "title": "What the data shows",
+      "icon": "percent",
+      "items": [
+        {
+          "value": "+$251",
+          "label": "a year: ES 350h (46 MPG, premium) vs ES 300h (44 MPG, regular)",
+          "icon": "alert",
+          "tone": "red"
+        },
+        {
+          "value": "+$376",
+          "label": "a year: 2027 RX 350 (25 MPG, premium) vs 2022 (23 MPG, regular)",
+          "icon": "car",
+          "tone": "amber"
+        },
+        {
+          "value": "$1,198",
+          "label": "a year for the UX 300h, the cheapest Lexus to fuel, on regular",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "27.0%",
+          "label": "MPG gain premium would need to pay for itself at US prices",
+          "icon": "percent",
+          "tone": "blue"
+        }
+      ],
+      "note": "Our arithmetic: 15,000 miles / combined MPG x the AAA US price of each grade."
+    },
+    {
+      "type": "fact",
+      "title": "How we built these numbers",
+      "icon": "info",
+      "tone": "blue",
+      "text": "EPA fuel field (fuelType1) for all 787 Lexus rows, 1990-2027. A listing is one model name in one model year. Owner's manuals were not checked."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov, copy of November 29, 2026)",
+    "AAA gas price averages, December 12, 2026",
+    "Lexus.com model pages and Lexus support, read December 18, 2026",
+    "Shares and costs: Get Eco Driver arithmetic"
+  ]
+}

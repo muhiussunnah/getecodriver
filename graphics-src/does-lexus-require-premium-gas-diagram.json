@@ -1,0 +1,122 @@
+{
+  "file": "../assets/images/does-lexus-require-premium-gas-share-by-year.webp",
+  "slug": "does-lexus-require-premium-gas",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "EPA data as of November 2026",
+  "title": "Lexus gas and hybrid listings on premium: 64% in 2022, 91% in 2026",
+  "subtitle": "Share of listings (one model name in one model year) that EPA rates on premium gasoline.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Share rated on premium, by model year",
+          "type": "bars",
+          "unit": "%",
+          "max": 100,
+          "items": [
+            {
+              "label": "2020",
+              "value": 70.3,
+              "text": "70% (26 of 37)",
+              "tone": "teal"
+            },
+            {
+              "label": "2021",
+              "value": 65.7,
+              "text": "66% (23 of 35)",
+              "tone": "teal"
+            },
+            {
+              "label": "2022",
+              "value": 63.9,
+              "text": "64% (23 of 36)",
+              "tone": "teal"
+            },
+            {
+              "label": "2023",
+              "value": 76.5,
+              "text": "76% (26 of 34)",
+              "tone": "teal"
+            },
+            {
+              "label": "2024",
+              "value": 78.4,
+              "text": "78% (29 of 37)",
+              "tone": "teal"
+            },
+            {
+              "label": "2025",
+              "value": 80.0,
+              "text": "80% (32 of 40)",
+              "tone": "teal"
+            },
+            {
+              "label": "2026",
+              "value": 91.3,
+              "text": "91% (21 of 23)",
+              "tone": "warn"
+            },
+            {
+              "label": "2027 so far",
+              "value": 100.0,
+              "text": "100% (14 of 14)",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "title": "Regular-fuel models and what replaced them",
+          "type": "table",
+          "size": 20,
+          "columns": [
+            "Model",
+            "Last year on regular",
+            "Next listing (EPA fuel)"
+          ],
+          "rows": [
+            [
+              "RX 350",
+              "2022 (3.5L 6-cyl)",
+              "2023 RX 350 (2.4L): premium"
+            ],
+            [
+              "ES 300h",
+              "2025",
+              "2026 ES 350h: premium"
+            ],
+            [
+              "ES 350 (3.5L)",
+              "2025",
+              "none for 2026"
+            ],
+            [
+              "NX 300h",
+              "2021",
+              "2022 NX 350h: premium"
+            ],
+            [
+              "NX 250",
+              "2025",
+              "none for 2026"
+            ],
+            [
+              "UX 300h",
+              "2026",
+              "still on regular"
+            ]
+          ],
+          "highlight": [
+            5
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1.15
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of Nov 29, 2026). EVs left out. Shares: our analysis of EPA data"
+}
