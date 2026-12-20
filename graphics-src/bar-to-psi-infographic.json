@@ -1,0 +1,171 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/bar-to-psi-infographic.webp",
+  "slug": "bar-to-psi",
+  "kicker": "Tire pressure units",
+  "title": "Bar to psi in one multiplication",
+  "subtitle": "The formula both ways, a quick chart with the warning-light level, boost gauges in bar, and the shortcut that reads high.",
+  "hero": {
+    "value": "14.50377",
+    "label": "psi in one bar: multiply bar by it, or divide psi by it",
+    "note": "From the NIST SP 811 factors. Example: 2.5 bar = 36.26 psi."
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Convert in either direction",
+      "icon": "layers",
+      "items": [
+        {
+          "title": "bar to psi",
+          "text": "Multiply bar by 14.50377, or by 14.5 for a quick answer.",
+          "icon": "check"
+        },
+        {
+          "title": "psi to bar",
+          "text": "Multiply psi by 0.06894757. So 35 psi is 2.413 bar.",
+          "icon": "check"
+        },
+        {
+          "title": "bar to kPa",
+          "text": "Multiply by 100. So 2.5 bar is 250 kPa.",
+          "icon": "info"
+        },
+        {
+          "title": "bar is not an atmosphere",
+          "text": "One standard atmosphere is 1.01325 bar, or 14.70 psi.",
+          "icon": "alert"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Quick chart with the TPMS warning level",
+      "icon": "layers",
+      "columns": [
+        "bar",
+        "psi",
+        "kPa",
+        "Light at"
+      ],
+      "rows": [
+        [
+          "2.0",
+          "29.01",
+          "200",
+          "1.500 bar"
+        ],
+        [
+          "2.2",
+          "31.91",
+          "220",
+          "1.650 bar"
+        ],
+        [
+          "2.4",
+          "34.81",
+          "240",
+          "1.800 bar"
+        ],
+        [
+          "2.5",
+          "36.26",
+          "250",
+          "1.875 bar"
+        ],
+        [
+          "2.8",
+          "40.61",
+          "280",
+          "2.100 bar"
+        ],
+        [
+          "3.0",
+          "43.51",
+          "300",
+          "2.250 bar"
+        ]
+      ],
+      "note": "psi = bar × 14.50377. Light at 25% below the placard pressure (FMVSS 138, standard load)."
+    },
+    {
+      "type": "table",
+      "title": "Boost gauges read bar above the outside air",
+      "icon": "info",
+      "columns": [
+        "Porsche model",
+        "Max boost",
+        "In psi",
+        "Absolute"
+      ],
+      "rows": [
+        [
+          "911 Turbo (930)",
+          "0.8 bar",
+          "11.60 psi",
+          "26.30 psi"
+        ],
+        [
+          "959",
+          "1.0 bar",
+          "14.50 psi",
+          "29.20 psi"
+        ],
+        [
+          "911 Turbo S (996)",
+          "0.9 bar",
+          "13.05 psi",
+          "27.75 psi"
+        ],
+        [
+          "911 Turbo S (992)",
+          "1.4 bar",
+          "20.31 psi",
+          "35.00 psi"
+        ]
+      ],
+      "note": "Boost figures from Porsche Christophorus. Absolute adds one standard atmosphere, 14.70 psi (our arithmetic)."
+    },
+    {
+      "type": "compare",
+      "title": "Two shortcuts for 2.5 bar",
+      "icon": "info",
+      "left": {
+        "title": "Multiply by 14.7",
+        "icon": "alert",
+        "tone": "amber",
+        "value": "36.75 psi",
+        "caption": "0.49 psi over the exact value",
+        "points": [
+          "14.7 psi is an atmosphere, not a bar",
+          "Always 1.35% high"
+        ]
+      },
+      "right": {
+        "title": "Multiply by 14.5",
+        "icon": "check",
+        "tone": "green",
+        "value": "36.25 psi",
+        "caption": "0.01 psi under the exact value",
+        "points": [
+          "Close enough for a tire gauge",
+          "Exact answer: 36.26 psi"
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "title": "When the warning light must come on",
+      "icon": "law",
+      "tone": "red",
+      "text": "FMVSS 138 requires the TPMS light at 25% below the placard pressure: 1.875 bar (27.19 psi) for a 2.5 bar placard. UN Regulation 141 uses a 20% loss, or 1.5 bar if that is higher."
+    }
+  ],
+  "sources": [
+    "NIST SP 811 Appendix B.8: conversion factors",
+    "FMVSS No. 138, 49 CFR 571.138 S4.2 and Table 1",
+    "UN Regulation No 141, paragraph 5.2.1",
+    "Porsche Christophorus: Under Pressure (boost figures)",
+    "Conversions: Get Eco Driver arithmetic"
+  ]
+}

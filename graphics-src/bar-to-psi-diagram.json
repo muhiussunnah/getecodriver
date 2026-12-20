@@ -1,0 +1,92 @@
+{
+  "file": "../assets/images/bar-to-psi-common-tire-pressures.webp",
+  "slug": "bar-to-psi",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "bar to psi",
+  "title": "2.5 bar on a tire label is 36.26 psi",
+  "subtitle": "Common tire pressures in bar, converted with factors from NIST: psi = bar × 14.50377 (our arithmetic).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "The same pressure in psi",
+          "type": "bars",
+          "unit": " psi",
+          "max": 58,
+          "items": [
+            {
+              "label": "2.0 bar",
+              "value": 29.01,
+              "tone": "teal",
+              "text": "29.01 psi"
+            },
+            {
+              "label": "2.2 bar",
+              "value": 31.91,
+              "tone": "teal",
+              "text": "31.91 psi"
+            },
+            {
+              "label": "2.4 bar",
+              "value": 34.81,
+              "tone": "teal",
+              "text": "34.81 psi"
+            },
+            {
+              "label": "2.5 bar",
+              "value": 36.26,
+              "tone": "ok",
+              "text": "36.26 psi"
+            },
+            {
+              "label": "2.8 bar",
+              "value": 40.61,
+              "tone": "warn",
+              "text": "40.61 psi"
+            },
+            {
+              "label": "3.0 bar",
+              "value": 43.51,
+              "tone": "warn",
+              "text": "43.51 psi"
+            }
+          ]
+        },
+        {
+          "title": "The numbers behind it",
+          "type": "stats",
+          "items": [
+            {
+              "value": "14.50377",
+              "label": "psi in one bar (from NIST SP 811)",
+              "tone": "teal"
+            },
+            {
+              "value": "1.45 psi",
+              "label": "in every 0.1 bar step on a gauge",
+              "tone": "warn"
+            },
+            {
+              "value": "1.875 bar",
+              "label": "TPMS light for a 2.5 bar placard",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Rule:",
+      "text": "Set tires cold, to the door-placard pressure. Never go above the sidewall maximum.",
+      "tone": "gray"
+    }
+  ],
+  "source": "NIST SP 811 Appendix B.8 (1 bar = 100 kPa; 1 psi = 6.894757 kPa); FMVSS No. 138 S4.2; conversions are our arithmetic"
+}
