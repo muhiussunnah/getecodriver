@@ -1,0 +1,57 @@
+{
+  "file": "../assets/images/mustang-mach-e-range-by-year.webp",
+  "slug": "mustang-mach-e-range",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Ford Mustang Mach-E, EPA range by model year",
+  "title": "Mach-E range rose 10 to 30 miles from 2021 to 2026",
+  "subtitle": "EPA label range of the five versions rated in every model year: the 2021 rating at the left end of each bar, the 2026 rating at the right end.",
+  "blocks": [
+    {
+      "title": "EPA range in miles: 2021 (left end) to 2026 (right end)",
+      "type": "ranges",
+      "unit": "",
+      "min": 180,
+      "max": 340,
+      "items": [
+        {
+          "label": "Extended Range RWD",
+          "lo": 300,
+          "hi": 320,
+          "text": "300 to 320, +20",
+          "tone": "ok"
+        },
+        {
+          "label": "Extended Range AWD",
+          "lo": 270,
+          "hi": 300,
+          "text": "270 to 300, +30",
+          "tone": "ok"
+        },
+        {
+          "label": "GT AWD",
+          "lo": 270,
+          "hi": 280,
+          "text": "270 to 280, +10",
+          "tone": "ok"
+        },
+        {
+          "label": "Standard Range RWD",
+          "lo": 230,
+          "hi": 260,
+          "text": "230 to 260, +30",
+          "tone": "ok"
+        },
+        {
+          "label": "Standard Range AWD",
+          "lo": 211,
+          "hi": 240,
+          "text": "211 to 240, +29",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, Nov 29, 2026 copy); our analysis"
+}

@@ -1,0 +1,266 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/mustang-mach-e-range-infographic.webp",
+  "slug": "mustang-mach-e-range",
+  "kicker": "Ford Mustang Mach-E range",
+  "title": "Mustang Mach-E range by version, speed and cold",
+  "subtitle": "EPA ratings for the 2025-2026 Mach-E, what a full charge takes and costs against a Ford Escape, and estimates for fast highway driving and winter.",
+  "hero": {
+    "value": "320 miles",
+    "label": "Longest EPA range of any Mach-E: the 2024-2026 Premium with the extended-range battery and RWD",
+    "note": "Extended-range AWD 300 miles, GT 280, standard-range RWD 260, 2026 Rally 255 and standard-range AWD 240 (EPA data as of November 2026)."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "2025-2026 EPA range in miles, and Ford's usable battery",
+      "icon": "layers",
+      "columns": [
+        "Version",
+        "Combined",
+        "City",
+        "Highway",
+        "Battery"
+      ],
+      "rows": [
+        [
+          "Extended Range RWD",
+          "320",
+          "335",
+          "302",
+          "88 kWh"
+        ],
+        [
+          "Extended Range AWD",
+          "300",
+          "315",
+          "281",
+          "88 kWh"
+        ],
+        [
+          "GT AWD",
+          "280",
+          "294",
+          "263",
+          "91 kWh"
+        ],
+        [
+          "Standard Range RWD",
+          "260",
+          "269",
+          "249",
+          "73 kWh"
+        ],
+        [
+          "Rally AWD (2026)",
+          "255",
+          "270",
+          "236",
+          "91 kWh"
+        ],
+        [
+          "Standard Range AWD",
+          "240",
+          "249",
+          "228",
+          "73 kWh"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026; the 2025 Rally is rated 265. Usable battery from Ford's 2025 specifications and 2026 Mach-E page."
+    },
+    {
+      "type": "stats",
+      "title": "One full charge, extended-range AWD",
+      "icon": "spark",
+      "items": [
+        {
+          "value": "96.9 kWh",
+          "label": "from the wall, for an 88 kWh usable battery (Ford)",
+          "icon": "spark",
+          "tone": "blue"
+        },
+        {
+          "value": "$17.63",
+          "label": "at the 18.19-cent average home price",
+          "icon": "dollar",
+          "tone": "green"
+        },
+        {
+          "value": "5.9¢",
+          "label": "per mile on electricity, against 12.3 for a gas Escape AWD",
+          "icon": "car",
+          "tone": "green"
+        }
+      ],
+      "note": "300 miles x 32.3 kWh per 100 miles; the EPA figure is metered at the wall, so charging losses are included (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Extended-range AWD range by condition (miles)",
+      "icon": "thermo",
+      "unit": "",
+      "max": 340,
+      "items": [
+        {
+          "label": "EPA city range",
+          "value": 315,
+          "text": "315",
+          "tone": "green"
+        },
+        {
+          "label": "EPA combined, the label",
+          "value": 300,
+          "text": "300",
+          "tone": "green"
+        },
+        {
+          "label": "EPA highway range",
+          "value": 281,
+          "text": "281",
+          "tone": "blue"
+        },
+        {
+          "label": "Steady 75 mph, estimate",
+          "value": 255,
+          "text": "255",
+          "tone": "blue"
+        },
+        {
+          "label": "At 32°F, estimate",
+          "value": 231,
+          "text": "231",
+          "tone": "amber"
+        },
+        {
+          "label": "At 20°F, estimate",
+          "value": 204,
+          "text": "204",
+          "tone": "red"
+        }
+      ],
+      "note": "Estimates are our arithmetic: 15% less per 10 mph above 65 (ORNL median); 77% of range kept at 32°F and 68% at 20°F (Recurrent's Mach-E data). Not test results."
+    },
+    {
+      "type": "compare",
+      "title": "A year of driving: 15,000 miles at US average prices",
+      "icon": "dollar",
+      "left": {
+        "title": "Mach-E extended-range AWD on electricity",
+        "icon": "spark",
+        "value": "$881",
+        "points": [
+          "4,845 kWh of home charging",
+          "Saves $958 over a gas Escape AWD",
+          "Saves $439 over an Escape Hybrid AWD"
+        ]
+      },
+      "right": {
+        "title": "Ford Escape AWD on gas",
+        "icon": "drop",
+        "value": "$1,840",
+        "points": [
+          "536 gallons at $3.434 (28 MPG)",
+          "Escape Hybrid AWD at 39 MPG: $1,321",
+          "The hybrid costs less in 4 states"
+        ]
+      },
+      "note": "EIA residential electricity, Jan-Sep 2026; AAA regular, Dec 12, 2026 (our arithmetic). The four states: Hawaii, Maine, Massachusetts and Rhode Island."
+    },
+    {
+      "type": "stats",
+      "title": "Charging figures",
+      "icon": "clock",
+      "items": [
+        {
+          "value": "30 miles",
+          "label": "of range per hour on a 48-amp home station (Ford)",
+          "icon": "clock",
+          "tone": "blue"
+        },
+        {
+          "value": "150 kW",
+          "label": "Ford's peak rate at a DC fast charger",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "32 min",
+          "label": "10% to 80%, standard-range battery (Ford, 2025)",
+          "icon": "clock",
+          "tone": "amber"
+        }
+      ],
+      "note": "EPA lists 10.2 hours for a full 240-volt charge of the extended-range AWD. 10% to 80% of its 300 miles is 210 miles of rated range (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Range against compact electric SUVs (EPA miles, 2026)",
+      "icon": "car",
+      "unit": "",
+      "max": 380,
+      "items": [
+        {
+          "label": "Tesla Model Y LR RWD",
+          "value": 357,
+          "text": "357",
+          "tone": "blue"
+        },
+        {
+          "label": "Cadillac Lyriq RWD",
+          "value": 326,
+          "text": "326",
+          "tone": "blue"
+        },
+        {
+          "label": "Mach-E Extended RWD",
+          "value": 320,
+          "text": "320",
+          "tone": "green"
+        },
+        {
+          "label": "Chevrolet Equinox EV FWD",
+          "value": 319,
+          "text": "319",
+          "tone": "blue"
+        },
+        {
+          "label": "Kia EV6 Long Range RWD",
+          "value": 319,
+          "text": "319",
+          "tone": "blue"
+        },
+        {
+          "label": "Hyundai Ioniq 5 RWD",
+          "value": 318,
+          "text": "318",
+          "tone": "blue"
+        },
+        {
+          "label": "Toyota bZ FWD",
+          "value": 314,
+          "text": "314",
+          "tone": "blue"
+        },
+        {
+          "label": "Volkswagen ID.4",
+          "value": 291,
+          "text": "291",
+          "tone": "amber"
+        },
+        {
+          "label": "Nissan Ariya FWD 87 kWh",
+          "value": 289,
+          "text": "289",
+          "tone": "amber"
+        }
+      ],
+      "note": "Longest-range version of each model, EPA and DOE data as of November 2026. On EPA highway range the Mach-E goes 302 miles, the Equinox EV 291, the EV6 278 and the Ioniq 5 272."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "Ford: 2025 Mach-E technical specifications, 2026 Mach-E page, EV range page and charger comparison table",
+    "EIA Electric Power Monthly, table 5.6.B (residential, Jan-Sep 2026); AAA state gas prices, December 12, 2026",
+    "Recurrent 2026 winter range study (via InsideEVs); ORNL, SAE paper 2024-01-2596"
+  ]
+}
