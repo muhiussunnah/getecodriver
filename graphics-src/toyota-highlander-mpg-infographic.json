@@ -1,0 +1,294 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/toyota-highlander-mpg-infographic.webp",
+  "slug": "toyota-highlander-mpg",
+  "kicker": "Toyota Highlander MPG",
+  "title": "Toyota Highlander miles per gallon, 2001 to 2026",
+  "subtitle": "EPA ratings by generation, what the hybrid and AWD cost in gas, owner-reported MPG and rival three-row SUVs.",
+  "hero": {
+    "value": "24 / 35 MPG",
+    "label": "EPA combined rating of the 2026 Highlander AWD: 24 gas, 35 hybrid",
+    "note": "Gas: 21 city, 28 highway. Hybrid: 35 city, 35 highway (34 on the Limited and Platinum). EPA and DOE data as of November 2026; no 2027 rows yet."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by generation",
+      "icon": "layers",
+      "columns": [
+        "Generation",
+        "Gas FWD",
+        "Gas AWD",
+        "Hybrid"
+      ],
+      "rows": [
+        [
+          "1st, 2001-2007",
+          "18-22",
+          "18-21",
+          "26-27"
+        ],
+        [
+          "2nd, 2008-2013",
+          "20-22",
+          "19",
+          "26-28"
+        ],
+        [
+          "3rd, 2014-2019",
+          "21-23",
+          "20-23",
+          "28-29"
+        ],
+        [
+          "4th, 2020-2026",
+          "23-25",
+          "23-24",
+          "35-36"
+        ]
+      ],
+      "note": "132 EPA rows, 41 of them hybrids, all on regular gasoline. Pre-2008 figures are fueleconomy.gov's adjusted ratings."
+    },
+    {
+      "type": "bars",
+      "title": "The AWD Highlander over the years",
+      "icon": "car",
+      "unit": "",
+      "max": 37,
+      "items": [
+        {
+          "label": "2001 gas, 3.0L V6",
+          "value": 18,
+          "text": "18 MPG",
+          "tone": "red"
+        },
+        {
+          "label": "2014 gas, 3.5L V6",
+          "value": 20,
+          "text": "20 MPG",
+          "tone": "amber"
+        },
+        {
+          "label": "2017 gas, 3.5L V6",
+          "value": 22,
+          "text": "22 MPG",
+          "tone": "amber"
+        },
+        {
+          "label": "2026 gas, 2.4L turbo",
+          "value": 24,
+          "text": "24 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2006 hybrid, 3.3L V6",
+          "value": 26,
+          "text": "26 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2011 hybrid, 3.5L V6",
+          "value": 28,
+          "text": "28 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2026 hybrid, 2.5L four",
+          "value": 35,
+          "text": "35 MPG",
+          "tone": "green"
+        }
+      ],
+      "note": "Combined label MPG. Every step is backed by the lab results. The 2020 hybrid jumped from 28 to 35 MPG, 19.7% in the lab: 107.1 fewer gallons, $368 a year at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "Highlander Hybrid vs gas AWD: the payback",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "$675",
+          "label": "gas saved a year by the hybrid at 35 MPG",
+          "icon": "drop",
+          "tone": "green"
+        },
+        {
+          "value": "$1,750",
+          "label": "Toyota MSRP gap, same 2026 grade",
+          "icon": "dollar",
+          "tone": "amber"
+        },
+        {
+          "value": "2 yr 7 mo",
+          "label": "to repay the gap from gas savings alone",
+          "icon": "clock",
+          "tone": "green"
+        }
+      ],
+      "note": "15,000 miles at AAA's $3.434 average on Dec 12, 2026; Toyota price list of Dec 15, 2026 (our arithmetic). From 1.6 years in Hawaii to 3.1 in Ohio."
+    },
+    {
+      "type": "compare",
+      "title": "City vs highway: the hybrid wins both",
+      "icon": "spark",
+      "left": {
+        "title": "Gas AWD, 2.4L turbo",
+        "icon": "drop",
+        "value": "21 / 28",
+        "points": [
+          "City / highway MPG",
+          "All-city year: $2,453 of gas",
+          "All-highway year: $1,840"
+        ]
+      },
+      "right": {
+        "title": "Hybrid AWD, 2.5L four",
+        "icon": "spark",
+        "value": "35 / 35",
+        "points": [
+          "City / highway MPG",
+          "All-city year: $1,472, saves $981",
+          "All-highway year: $1,472, saves $368"
+        ]
+      },
+      "note": "15,000 miles at $3.434 (our arithmetic). In the lab the hybrid is 76.3% ahead on the city cycle and 18.1% on the highway cycle."
+    },
+    {
+      "type": "stats",
+      "title": "What AWD costs on a Highlander",
+      "icon": "alert",
+      "items": [
+        {
+          "value": "1 MPG",
+          "label": "every FWD vs AWD pair, 2020-2025",
+          "icon": "car",
+          "tone": "amber"
+        },
+        {
+          "value": "$86",
+          "label": "a year on the 2025 turbo four (25 vs 24 MPG)",
+          "icon": "drop",
+          "tone": "red"
+        },
+        {
+          "value": "0.95",
+          "label": "MPG average gap over 39 pairs since 2001",
+          "icon": "layers",
+          "tone": "blue"
+        }
+      ],
+      "note": "AWD is standard on every 2026 Highlander. fueleconomy.gov says 4WD vehicles are tested in 2-wheel drive."
+    },
+    {
+      "type": "bars",
+      "title": "Owners' average MPG (Fuelly, user-reported)",
+      "icon": "eye",
+      "unit": "",
+      "max": 31,
+      "items": [
+        {
+          "label": "2001 models (gas only)",
+          "value": 18.7,
+          "text": "18.7",
+          "tone": "amber"
+        },
+        {
+          "label": "2005 models (gas only)",
+          "value": 19.3,
+          "text": "19.3",
+          "tone": "amber"
+        },
+        {
+          "label": "2016 models (13% hybrid)",
+          "value": 19.8,
+          "text": "19.8",
+          "tone": "blue"
+        },
+        {
+          "label": "2017 models (26% hybrid)",
+          "value": 21.8,
+          "text": "21.8",
+          "tone": "blue"
+        },
+        {
+          "label": "2021 models (60% hybrid)",
+          "value": 26.8,
+          "text": "26.8",
+          "tone": "green"
+        },
+        {
+          "label": "2023 models (62% hybrid)",
+          "value": 29.0,
+          "text": "29.0",
+          "tone": "green"
+        }
+      ],
+      "note": "Fuelly Highlander page archived April 22, 2025: 3,606 SUVs, 102.6 million miles. Fuelly mixes gas and hybrid SUVs; hybrid share from each year page's engine list."
+    },
+    {
+      "type": "bars",
+      "title": "AWD three-row SUVs, newest EPA rating (combined MPG)",
+      "icon": "car",
+      "unit": "",
+      "max": 37,
+      "items": [
+        {
+          "label": "Toyota Highlander Hybrid",
+          "value": 35,
+          "text": "35",
+          "tone": "green"
+        },
+        {
+          "label": "Grand Highlander Hybrid",
+          "value": 34,
+          "text": "34",
+          "tone": "green"
+        },
+        {
+          "label": "Kia Telluride Hybrid",
+          "value": 31,
+          "text": "31",
+          "tone": "blue"
+        },
+        {
+          "label": "Hyundai Palisade Hybrid",
+          "value": 30,
+          "text": "30",
+          "tone": "blue"
+        },
+        {
+          "label": "Toyota Highlander gas",
+          "value": 24,
+          "text": "24",
+          "tone": "amber"
+        },
+        {
+          "label": "Atlas, Explorer, Pathfinder",
+          "value": 23,
+          "text": "23",
+          "tone": "amber"
+        },
+        {
+          "label": "Honda Pilot",
+          "value": 21,
+          "text": "21",
+          "tone": "red"
+        },
+        {
+          "label": "Telluride, Palisade gas",
+          "value": 20,
+          "text": "20",
+          "tone": "red"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026, best-rated AWD row per SUV: 2026 models for the Highlander and Pilot, 2027 for the others. EV and plug-in rows left out."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026",
+    "Toyota Full-Line Pricing (December 15, 2026) and 2026 Highlander release",
+    "fueleconomy.gov: Ratings Changes; Factors That Affect Fuel Economy",
+    "Fuelly Toyota Highlander pages, user-reported (Wayback copies, 2024-2025)"
+  ]
+}
