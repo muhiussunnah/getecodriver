@@ -1,0 +1,223 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/jeep-wrangler-mpg-infographic.webp",
+  "slug": "jeep-wrangler-mpg",
+  "kicker": "Jeep Wrangler MPG",
+  "title": "Jeep Wrangler MPG, 1987-2027: every rating and what it costs",
+  "subtitle": "All 204 EPA ratings by generation, the diesel and premium math, gas cost by state, owner-reported MPG and six rival off-roaders.",
+  "hero": {
+    "value": "21 MPG",
+    "label": "EPA combined rating of the 2027 Jeep Wrangler 2.0L turbo: 20 city, 22 to 23 highway",
+    "note": "18 to 19 with the V6, 14 with the 392 V8. At 15,000 miles and AAA's $3.434 average on Dec 12, 2026: 714.3 gallons and $2,453 of gas a year (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Best EPA combined MPG by period",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Engines",
+        "Best"
+      ],
+      "rows": [
+        [
+          "1987-1995",
+          "2.5L four, 4.2L or 4.0L six",
+          "17"
+        ],
+        [
+          "1997-2006",
+          "2.5L or 2.4L four, 4.0L six",
+          "18"
+        ],
+        [
+          "2007-2017",
+          "3.8L V6, then 3.6L V6",
+          "18"
+        ],
+        [
+          "2018-2023",
+          "2.0L turbo, 3.6L V6",
+          "24"
+        ],
+        [
+          "2020-2023",
+          "3.0L EcoDiesel",
+          "25"
+        ],
+        [
+          "2024-2027",
+          "2.0L turbo, 3.6L V6",
+          "21"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026, best rating in each period. No 1996 Wrangler is rated. 392 V8 (2021-2027): 14. 4xe plug-in (2021-2026): 20 on gas, 49 MPGe, 22 electric miles."
+    },
+    {
+      "type": "compare",
+      "title": "2027 Wrangler 4-door: 2.0L turbo vs V6",
+      "icon": "car",
+      "left": {
+        "title": "2.0L turbo",
+        "icon": "check",
+        "value": "20 / 22 / 21",
+        "points": [
+          "City / highway / combined MPG",
+          "$2,453 a year on regular",
+          "$3,114 on premium, as Jeep recommends",
+          "15,000 city miles: $2,576"
+        ]
+      },
+      "right": {
+        "title": "3.6L V6 automatic",
+        "icon": "drop",
+        "value": "17 / 22 / 19",
+        "points": [
+          "No stop-start in the 2027 data",
+          "$2,711 a year on regular",
+          "Same 22 MPG on the highway",
+          "15,000 city miles: $3,030"
+        ]
+      },
+      "note": "The turbo saves $258 a year on regular but costs $403 more than the V6 when filled with premium at $4.360. EPA rates both on regular; 15,000 miles (our arithmetic)."
+    },
+    {
+      "type": "fact",
+      "title": "The EcoDiesel: best MPG, bigger fuel bill",
+      "icon": "dollar",
+      "tone": "amber",
+      "text": "A 2020-2023 Wrangler EcoDiesel at 25 MPG costs $3,182 a year at AAA's $5.303 diesel average, $606 more than a 20 MPG V6 on regular. It ties only if diesel costs $4.29 or less while regular is $3.434 (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Gas per year, V6 Wrangler at 19 MPG, by state",
+      "icon": "dollar",
+      "unit": "",
+      "max": 4800,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 4376,
+          "text": "$4,376",
+          "tone": "red"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 4122,
+          "text": "$4,122",
+          "tone": "red"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 3458,
+          "text": "$3,458",
+          "tone": "amber"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 2711,
+          "text": "$2,711",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 2321,
+          "text": "$2,321",
+          "tone": "green"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 2296,
+          "text": "$2,296",
+          "tone": "green"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 2279,
+          "text": "$2,279",
+          "tone": "green"
+        }
+      ],
+      "note": "15,000 miles, 789.5 gallons, AAA regular on Dec 12, 2026 (our arithmetic). The same Wrangler costs $2,097 more a year in Hawaii than in Ohio."
+    },
+    {
+      "type": "bars",
+      "title": "Off-roaders with 4WD: newest EPA combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 26,
+      "items": [
+        {
+          "label": "4Runner Hybrid, Land Cruiser*",
+          "value": 23,
+          "text": "23",
+          "tone": "green"
+        },
+        {
+          "label": "Toyota 4Runner",
+          "value": 21,
+          "text": "21",
+          "tone": "cyan"
+        },
+        {
+          "label": "Jeep Wrangler 2.0L turbo",
+          "value": 21,
+          "text": "21",
+          "tone": "blue"
+        },
+        {
+          "label": "Ford Bronco, best version",
+          "value": 20,
+          "text": "20",
+          "tone": "amber"
+        },
+        {
+          "label": "Defender*, Gladiator",
+          "value": 19,
+          "text": "19",
+          "tone": "amber"
+        },
+        {
+          "label": "INEOS Grenadier*",
+          "value": 15,
+          "text": "15",
+          "tone": "red"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026, best 4WD version in the newest rated model year. *Listed on premium: a 23 MPG Land Cruiser costs $391 a year more than a 21 MPG Wrangler on regular (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "What owners report (Fuelly, user-reported)",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "14.5 MPG",
+          "label": "1997-2006 Wranglers, 20.0 million miles",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "16.1 MPG",
+          "label": "2012-2017 Wranglers, 57.6 million miles",
+          "icon": "car",
+          "tone": "blue"
+        },
+        {
+          "value": "19.0 MPG",
+          "label": "2019-2024 Wranglers, 16.8 million miles",
+          "icon": "check",
+          "tone": "green"
+        }
+      ],
+      "note": "Fuelly page as archived April 30, 2025; model years pooled by miles tracked (our arithmetic). Fuelly mixes engines, including diesels and plug-ins."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA gas price averages, regular, premium and diesel, December 12, 2026",
+    "Stellantis media: 2026 Jeep Wrangler specifications",
+    "Fuelly Jeep Wrangler page, user-reported (Wayback copy of April 30, 2025)"
+  ]
+}

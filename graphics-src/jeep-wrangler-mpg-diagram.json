@@ -1,0 +1,69 @@
+{
+  "file": "../assets/images/jeep-wrangler-mpg-by-version.webp",
+  "slug": "jeep-wrangler-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Jeep Wrangler, 2012-2027",
+  "title": "The highest-MPG Wrangler is not the cheapest to fuel",
+  "subtitle": "EPA combined MPG of the main Wrangler versions, with yearly fuel cost for 15,000 miles at AAA's Dec 12, 2026 averages: $3.434 regular, $4.360 premium, $5.303 diesel.",
+  "blocks": [
+    {
+      "title": "EPA combined MPG and fuel per year (each version on the fuel EPA lists)",
+      "type": "bars",
+      "unit": "",
+      "max": 34,
+      "items": [
+        {
+          "label": "2020-2023 EcoDiesel 4-door",
+          "value": 25,
+          "text": "25 MPG, $3,182 on diesel",
+          "tone": "warn"
+        },
+        {
+          "label": "2019 2.0L turbo eTorque 2-door",
+          "value": 24,
+          "text": "24 MPG, $2,146",
+          "tone": "ok"
+        },
+        {
+          "label": "2021-2023 2.0L turbo 2-door",
+          "value": 23,
+          "text": "23 MPG, $2,240",
+          "tone": "ok"
+        },
+        {
+          "label": "2027 2.0L turbo",
+          "value": 21,
+          "text": "21 MPG, $2,453",
+          "tone": "teal"
+        },
+        {
+          "label": "2027 V6 4-door automatic",
+          "value": 19,
+          "text": "19 MPG, $2,711",
+          "tone": "teal"
+        },
+        {
+          "label": "2012-2017 V6",
+          "value": 18,
+          "text": "18 MPG, $2,862",
+          "tone": "gray"
+        },
+        {
+          "label": "2024 Rubicon 4-door",
+          "value": 17,
+          "text": "17 MPG, $3,030",
+          "tone": "bad"
+        },
+        {
+          "label": "2027 392 V8",
+          "value": 14,
+          "text": "14 MPG, $4,671 on premium",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA regular, premium and diesel, Dec 12, 2026. Costs: our arithmetic"
+}
