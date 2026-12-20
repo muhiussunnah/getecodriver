@@ -1,0 +1,172 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/does-acura-require-premium-gas-infographic.webp",
+  "slug": "does-acura-require-premium-gas",
+  "kicker": "EPA data as of November 2026",
+  "title": "Does Acura take premium gas?",
+  "subtitle": "Every Acura in the EPA file, priced at AAA averages on December 12, 2026.",
+  "hero": {
+    "value": "210 of 210",
+    "label": "Acura gas and hybrid listings rated on premium, model years 2007 to 2026",
+    "note": "The last Acura rated on regular was the base 2006 RSX. Acura spec sheets list premium as the recommended fuel: 91 octane, 93 for the Integra Type S."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "What premium adds per year",
+      "icon": "dollar",
+      "unit": "",
+      "max": 800,
+      "items": [
+        {
+          "label": "MDX Type S (19 MPG)",
+          "value": 731.05,
+          "text": "$731",
+          "tone": "amber"
+        },
+        {
+          "label": "MDX SH-AWD (21 MPG)",
+          "value": 661.43,
+          "text": "$661",
+          "tone": "amber"
+        },
+        {
+          "label": "RDX (23 MPG)",
+          "value": 603.91,
+          "text": "$604",
+          "tone": "blue"
+        },
+        {
+          "label": "Integra Type S (24 MPG)",
+          "value": 578.75,
+          "text": "$579",
+          "tone": "blue"
+        },
+        {
+          "label": "2025 TLX FWD (25 MPG)",
+          "value": 555.6,
+          "text": "$556",
+          "tone": "blue"
+        },
+        {
+          "label": "ADX FWD (28 MPG)",
+          "value": 496.07,
+          "text": "$496",
+          "tone": "blue"
+        },
+        {
+          "label": "Integra CVT (32 MPG)",
+          "value": 434.06,
+          "text": "$434",
+          "tone": "blue"
+        }
+      ],
+      "note": "15,000 miles at US averages: premium $4.360, regular $3.434 a gallon (our arithmetic). 2026 models unless marked."
+    },
+    {
+      "type": "compare",
+      "title": "Your state changes the bill",
+      "icon": "layers",
+      "left": {
+        "title": "Michigan",
+        "value": "+$905",
+        "icon": "dollar",
+        "tone": "red",
+        "caption": "a year for an MDX SH-AWD on premium",
+        "points": [
+          "Premium costs $1.267 more a gallon",
+          "The widest gap of the 50 states and DC"
+        ]
+      },
+      "right": {
+        "title": "California",
+        "value": "+$315",
+        "icon": "dollar",
+        "tone": "green",
+        "caption": "a year for the same MDX",
+        "points": [
+          "Premium costs $0.441 more a gallon",
+          "The narrowest gap, though regular costs $5.222"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Acura vs Honda at the same MPG",
+      "icon": "car",
+      "columns": [
+        "Acura (EPA fuel)",
+        "Honda (EPA fuel)",
+        "Acura pays more"
+      ],
+      "rows": [
+        [
+          "MDX FWD, 22 MPG (premium)",
+          "Pilot FWD, 22 MPG (regular)",
+          "+$631 a year"
+        ],
+        [
+          "MDX SH-AWD, 21 MPG (premium)",
+          "Pilot AWD, 21 MPG (regular)",
+          "+$661 a year"
+        ],
+        [
+          "ADX FWD, 28 MPG (premium)",
+          "HR-V FWD, 28 MPG (regular)",
+          "+$496 a year"
+        ],
+        [
+          "Integra Type S, 24 MPG (premium)",
+          "Civic Type R, 24 MPG (premium)",
+          "nothing"
+        ]
+      ],
+      "note": "2026 models. MDX and Pilot: both 3.5L 6-cylinder with a 10-speed automatic in EPA data. Our arithmetic at US averages."
+    },
+    {
+      "type": "stats",
+      "title": "What the data shows",
+      "icon": "percent",
+      "items": [
+        {
+          "value": "18 of 18",
+          "label": "Acura hybrid rows on premium: no Acura hybrid has been rated on regular",
+          "icon": "alert",
+          "tone": "red"
+        },
+        {
+          "value": "+$550",
+          "label": "a year: 2013 ILX Hybrid (38 MPG, premium) vs Civic Hybrid (44 MPG, regular)",
+          "icon": "car",
+          "tone": "amber"
+        },
+        {
+          "value": "-$196",
+          "label": "a year: 2026 Integra (32 MPG, premium) vs 2001 Integra automatic (23 MPG, regular)",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "27.0%",
+          "label": "MPG gain premium would need to pay for itself at US prices",
+          "icon": "percent",
+          "tone": "blue"
+        }
+      ],
+      "note": "Our arithmetic: 15,000 miles / combined MPG x the AAA US price of each grade."
+    },
+    {
+      "type": "fact",
+      "title": "How we built these numbers",
+      "icon": "info",
+      "tone": "blue",
+      "text": "EPA fuel field (fuelType1) for all 441 Acura rows, model years 1986-2026. Acura wording from its spec sheets and owner's manuals."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov, copy of November 29, 2026)",
+    "AAA gas price averages, December 12, 2026",
+    "Acura spec sheets (hondanews.com) and owner's manuals",
+    "Shares and costs: Get Eco Driver arithmetic"
+  ]
+}

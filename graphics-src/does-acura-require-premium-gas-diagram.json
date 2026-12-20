@@ -1,0 +1,122 @@
+{
+  "file": "../assets/images/does-acura-require-premium-gas-share-by-year.webp",
+  "slug": "does-acura-require-premium-gas",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "EPA data as of November 2026",
+  "title": "Acura on premium: every gas and hybrid listing since 2007",
+  "subtitle": "Share of Acura listings (one model name and grade in one model year) that EPA rates on premium gasoline.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Share rated on premium, selected model years",
+          "type": "bars",
+          "unit": "%",
+          "max": 100,
+          "items": [
+            {
+              "label": "1990",
+              "value": 0.0,
+              "text": "0% (0 of 2)",
+              "tone": "teal"
+            },
+            {
+              "label": "1993",
+              "value": 80.0,
+              "text": "80% (4 of 5)",
+              "tone": "teal"
+            },
+            {
+              "label": "1997",
+              "value": 50.0,
+              "text": "50% (3 of 6)",
+              "tone": "teal"
+            },
+            {
+              "label": "2000",
+              "value": 80.0,
+              "text": "80% (4 of 5)",
+              "tone": "teal"
+            },
+            {
+              "label": "2003",
+              "value": 85.7,
+              "text": "86% (6 of 7)",
+              "tone": "teal"
+            },
+            {
+              "label": "2006",
+              "value": 83.3,
+              "text": "83% (5 of 6)",
+              "tone": "teal"
+            },
+            {
+              "label": "2007",
+              "value": 100.0,
+              "text": "100% (5 of 5)",
+              "tone": "warn"
+            },
+            {
+              "label": "2026",
+              "value": 100.0,
+              "text": "100% (9 of 9)",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "title": "The Acura lines that had regular-fuel versions",
+          "type": "table",
+          "size": 20,
+          "columns": [
+            "Model line",
+            "Years on regular",
+            "Engines on regular (EPA)"
+          ],
+          "rows": [
+            [
+              "Legend",
+              "1986-1990",
+              "2.5L and 2.7L 6-cyl"
+            ],
+            [
+              "Integra (base)",
+              "1986-2001",
+              "1.6L and 1.8L 4-cyl"
+            ],
+            [
+              "SLX",
+              "1996-1999",
+              "3.2L and 3.5L 6-cyl"
+            ],
+            [
+              "CL",
+              "1997-1999",
+              "2.2L, 2.3L, 3.0L"
+            ],
+            [
+              "RSX (base)",
+              "2002-2006",
+              "2.0L 4-cyl"
+            ],
+            [
+              "All models",
+              "none since 2007",
+              "210 of 210 listings on premium"
+            ]
+          ],
+          "highlight": [
+            5
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1.15
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of Nov 29, 2026). EVs left out. Shares: our analysis of EPA data"
+}
