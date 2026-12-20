@@ -1,0 +1,109 @@
+{
+  "file": "../assets/images/hyundai-kona-mpg-by-version.webp",
+  "slug": "hyundai-kona-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Hyundai Kona, gas versions, 2018-2027",
+  "title": "The 2022-2023 Kona rates best; the 2024 turbo fell 4 MPG",
+  "subtitle": "EPA combined MPG by engine and drive. The 2022-2023 Kona N, FWD only, is rated 23 on premium.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Front-wheel drive, combined MPG",
+          "type": "bars",
+          "unit": "",
+          "max": 36,
+          "items": [
+            {
+              "label": "2018-2021 2.0L",
+              "value": 30,
+              "text": "30",
+              "tone": "gray"
+            },
+            {
+              "label": "2018-2021 1.6L turbo",
+              "value": 30,
+              "text": "30",
+              "tone": "gray"
+            },
+            {
+              "label": "2022-2023 2.0L",
+              "value": 32,
+              "text": "32",
+              "tone": "ok"
+            },
+            {
+              "label": "2022-2023 1.6L turbo",
+              "value": 32,
+              "text": "32",
+              "tone": "ok"
+            },
+            {
+              "label": "2024-2027 2.0L",
+              "value": 31,
+              "text": "31",
+              "tone": "gray"
+            },
+            {
+              "label": "2024-2027 1.6L turbo",
+              "value": 28,
+              "text": "28",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "All-wheel drive, combined MPG",
+          "type": "bars",
+          "unit": "",
+          "max": 36,
+          "items": [
+            {
+              "label": "2018-2021 2.0L",
+              "value": 27,
+              "text": "27-28",
+              "tone": "gray"
+            },
+            {
+              "label": "2018-2021 1.6L turbo",
+              "value": 27,
+              "text": "27",
+              "tone": "gray"
+            },
+            {
+              "label": "2022-2023 2.0L",
+              "value": 30,
+              "text": "30",
+              "tone": "ok"
+            },
+            {
+              "label": "2022-2023 1.6L turbo",
+              "value": 29,
+              "text": "29",
+              "tone": "gray"
+            },
+            {
+              "label": "2024-2027 2.0L",
+              "value": 27,
+              "text": "27-28",
+              "tone": "gray"
+            },
+            {
+              "label": "2024-2027 1.6L turbo",
+              "value": 26,
+              "text": "26",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of Nov 29, 2026); our analysis"
+}

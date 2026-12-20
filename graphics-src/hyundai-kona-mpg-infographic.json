@@ -1,0 +1,287 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/hyundai-kona-mpg-infographic.webp",
+  "slug": "hyundai-kona-mpg",
+  "kicker": "Hyundai Kona MPG",
+  "title": "Hyundai Kona MPG, 2018-2027: every rating and what it costs",
+  "subtitle": "All 58 EPA ratings by version, the AWD penalty, gas cost by state, the Kona Electric, small SUV rivals and owner-reported MPG.",
+  "hero": {
+    "value": "31 MPG",
+    "label": "EPA combined rating of the 2027 Hyundai Kona 2.0L with FWD: 28 city, 35 highway; 27 with AWD",
+    "note": "15,000 miles at AAA's $3.434 average, Dec 12, 2026: 483.9 gallons and $1,662 a year (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by version",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Engine",
+        "FWD",
+        "AWD"
+      ],
+      "rows": [
+        [
+          "2018-2021",
+          "2.0L four",
+          "30",
+          "27-28"
+        ],
+        [
+          "2018-2021",
+          "1.6L turbo four",
+          "30",
+          "27"
+        ],
+        [
+          "2022-2023",
+          "2.0L four",
+          "32",
+          "30"
+        ],
+        [
+          "2022-2023",
+          "1.6L turbo four",
+          "32",
+          "29"
+        ],
+        [
+          "2022-2023",
+          "Kona N, 2.0L turbo, premium",
+          "23",
+          "-"
+        ],
+        [
+          "2024-2027",
+          "2.0L four",
+          "31",
+          "27-28"
+        ],
+        [
+          "2024-2027",
+          "1.6L turbo four",
+          "28",
+          "26"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026. AWD 28 for 2024-2026: the 2.0L with stop-start. Every Kona except the N uses regular gas."
+    },
+    {
+      "type": "compare",
+      "title": "2027 Kona 2.0L: FWD against AWD",
+      "icon": "car",
+      "left": {
+        "title": "Front-wheel drive",
+        "icon": "check",
+        "value": "28 / 35 / 31",
+        "points": [
+          "City / highway / combined MPG",
+          "Lab city / highway: 36.9 / 53.9",
+          "15,000 city miles: $1,840",
+          "15,000 highway miles: $1,472"
+        ]
+      },
+      "right": {
+        "title": "All-wheel drive",
+        "icon": "drop",
+        "value": "26 / 29 / 27",
+        "points": [
+          "City / highway / combined MPG",
+          "Lab city / highway: 34.1 / 48.6",
+          "15,000 city miles: $1,981",
+          "15,000 highway miles: $1,776"
+        ]
+      },
+      "note": "AWD costs $246 a year on mixed driving and $304 on highway miles at $3.434. In 2022-2023 the 2.0L lost only 2 MPG with AWD (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Gas per year, 2027 Kona 2.0L FWD at 31 MPG, by state",
+      "icon": "dollar",
+      "unit": "",
+      "max": 3000,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 2682,
+          "text": "$2,682",
+          "tone": "red"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 2527,
+          "text": "$2,527",
+          "tone": "red"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 2119,
+          "text": "$2,119",
+          "tone": "amber"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 1662,
+          "text": "$1,662",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 1423,
+          "text": "$1,423",
+          "tone": "green"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 1407,
+          "text": "$1,407",
+          "tone": "green"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 1397,
+          "text": "$1,397",
+          "tone": "green"
+        }
+      ],
+      "note": "15,000 miles, 483.9 gallons, AAA regular on Dec 12, 2026 (our arithmetic). The same Kona costs $1,286 more a year in Hawaii than in Ohio."
+    },
+    {
+      "type": "bars",
+      "title": "Kona Electric vs a 31 MPG gas Kona: yearly saving",
+      "icon": "spark",
+      "unit": "",
+      "max": 1800,
+      "items": [
+        {
+          "label": "Nevada",
+          "value": 1537,
+          "text": "$1,537",
+          "tone": "green"
+        },
+        {
+          "label": "Washington",
+          "value": 1421,
+          "text": "$1,421",
+          "tone": "green"
+        },
+        {
+          "label": "California",
+          "value": 1115,
+          "text": "$1,115",
+          "tone": "green"
+        },
+        {
+          "label": "US average",
+          "value": 868,
+          "text": "$868",
+          "tone": "blue"
+        },
+        {
+          "label": "Hawaii",
+          "value": 648,
+          "text": "$648",
+          "tone": "amber"
+        },
+        {
+          "label": "Massachusetts",
+          "value": 376,
+          "text": "$376",
+          "tone": "amber"
+        },
+        {
+          "label": "Maine",
+          "value": 368,
+          "text": "$368",
+          "tone": "amber"
+        }
+      ],
+      "note": "2025 Kona Electric, 17-inch wheels, 29.1 kWh per 100 mi, home charging at EIA prices for Jan-Sep 2026 (US 18.19 cents); gas at AAA regular, Dec 12, 2026; 15,000 miles (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "2027 small SUVs with FWD: EPA combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 54,
+      "items": [
+        {
+          "label": "Kia Niro (hybrid)",
+          "value": 50,
+          "text": "50",
+          "tone": "green"
+        },
+        {
+          "label": "Kia Seltos Hybrid",
+          "value": 43,
+          "text": "43",
+          "tone": "green"
+        },
+        {
+          "label": "Hyundai Kona 2.0L",
+          "value": 31,
+          "text": "31",
+          "tone": "blue"
+        },
+        {
+          "label": "Corolla Cross, Kicks, Venue, Trailblazer",
+          "value": 31,
+          "text": "31",
+          "tone": "cyan"
+        },
+        {
+          "label": "Seltos, Taos, Encore GX",
+          "value": 30,
+          "text": "30",
+          "tone": "cyan"
+        },
+        {
+          "label": "Hyundai Kona 1.6L turbo",
+          "value": 28,
+          "text": "28",
+          "tone": "blue"
+        },
+        {
+          "label": "Honda HR-V",
+          "value": 28,
+          "text": "28",
+          "tone": "amber"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026, best FWD version. With AWD the Kona is rated 26 to 27, the Corolla Cross and Kicks 30."
+    },
+    {
+      "type": "stats",
+      "title": "What owners report (Fuelly, user-reported)",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "27.7 MPG",
+          "label": "2018-2021 Kona, 4.41 million miles",
+          "icon": "car",
+          "tone": "blue"
+        },
+        {
+          "value": "27.7 MPG",
+          "label": "2022-2023 Kona, 0.86 million miles",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "27.0 MPG",
+          "label": "2024 Kona, 16 vehicles",
+          "icon": "check",
+          "tone": "blue"
+        }
+      ],
+      "note": "Fuelly page as archived Jan 20, 2026; years pooled by miles tracked (our arithmetic). The 2022-2023 labels are 2 MPG higher, but owners report the same."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA gas price averages, December 12, 2026",
+    "EIA Electric Power Monthly table 5.6.B, residential, January-September 2026",
+    "Fuelly Hyundai Kona page, user-reported (Wayback copy of January 20, 2026)"
+  ]
+}
