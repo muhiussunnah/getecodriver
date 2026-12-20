@@ -1,0 +1,231 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/honda-ridgeline-mpg-infographic.webp",
+  "slug": "honda-ridgeline-mpg",
+  "kicker": "Honda Ridgeline MPG",
+  "title": "Honda Ridgeline MPG, 2006-2026: every rating and what it costs",
+  "subtitle": "All 26 EPA ratings by generation, the TrailSport and AWD penalty, gas cost by state, owner-reported MPG and eight rival pickups.",
+  "hero": {
+    "value": "21 MPG",
+    "label": "EPA combined rating of the 2021-2026 Honda Ridgeline with all-wheel drive: 18 city, 24 highway",
+    "note": "20 as the TrailSport. At 15,000 miles and AAA's $3.434 average on Dec 12, 2026: 714.3 gallons and $2,453 of gas a year (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by period",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Automatic",
+        "Front-drive",
+        "AWD"
+      ],
+      "rows": [
+        [
+          "2006-2014",
+          "5-speed",
+          "-",
+          "17"
+        ],
+        [
+          "2017-2019",
+          "6-speed",
+          "22",
+          "21"
+        ],
+        [
+          "2020",
+          "9-speed",
+          "22",
+          "21"
+        ],
+        [
+          "2021-2026",
+          "9-speed",
+          "-",
+          "20-21"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026. Every Ridgeline is a 3.5L V6 on regular gas; the 20 is the TrailSport. No 2015, 2016 or 2027 Ridgeline is rated."
+    },
+    {
+      "type": "compare",
+      "title": "2026 Ridgeline: AWD trims vs TrailSport",
+      "icon": "car",
+      "left": {
+        "title": "Sport, RTL, Black Edition",
+        "icon": "check",
+        "value": "18 / 24 / 21",
+        "points": [
+          "City / highway / combined MPG",
+          "Lab city / highway: 23.6 / 33.3",
+          "$2,453 of gas a year",
+          "15,000 highway miles: $2,146"
+        ]
+      },
+      "right": {
+        "title": "TrailSport",
+        "icon": "drop",
+        "value": "18 / 23 / 20",
+        "points": [
+          "Same city rating, 1 lower on highway",
+          "Lab city / highway: 23.5 / 32.3",
+          "$2,576 of gas a year, $123 more",
+          "15,000 highway miles: $2,240"
+        ]
+      },
+      "note": "2017-2020 front-wheel drive: 19 / 26 / 22, $2,341 a year. EPA label and unadjusted lab results; 15,000 miles at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Gas per year, Ridgeline AWD at 21 MPG, by state",
+      "icon": "dollar",
+      "unit": "",
+      "max": 4400,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 3960,
+          "text": "$3,960",
+          "tone": "red"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 3730,
+          "text": "$3,730",
+          "tone": "red"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 3129,
+          "text": "$3,129",
+          "tone": "amber"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 2453,
+          "text": "$2,453",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 2100,
+          "text": "$2,100",
+          "tone": "green"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 2078,
+          "text": "$2,078",
+          "tone": "green"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 2062,
+          "text": "$2,062",
+          "tone": "green"
+        }
+      ],
+      "note": "15,000 miles, 714.3 gallons, AAA regular on Dec 12, 2026 (our arithmetic). The same Ridgeline costs $1,898 more a year in Hawaii than in Ohio."
+    },
+    {
+      "type": "bars",
+      "title": "4WD and AWD pickups: newest EPA combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 40,
+      "items": [
+        {
+          "label": "Ford Maverick Hybrid",
+          "value": 37,
+          "text": "37",
+          "tone": "green"
+        },
+        {
+          "label": "Hyundai Santa Cruz",
+          "value": 24,
+          "text": "24",
+          "tone": "cyan"
+        },
+        {
+          "label": "Ford Maverick 2.0L",
+          "value": 24,
+          "text": "24",
+          "tone": "cyan"
+        },
+        {
+          "label": "Toyota Tacoma Hybrid",
+          "value": 23,
+          "text": "23",
+          "tone": "cyan"
+        },
+        {
+          "label": "Honda Ridgeline",
+          "value": 21,
+          "text": "21",
+          "tone": "blue"
+        },
+        {
+          "label": "Toyota Tacoma, Ford Ranger",
+          "value": 21,
+          "text": "21",
+          "tone": "amber"
+        },
+        {
+          "label": "Colorado, Canyon",
+          "value": 19,
+          "text": "19",
+          "tone": "red"
+        },
+        {
+          "label": "Frontier, Gladiator",
+          "value": 19,
+          "text": "19",
+          "tone": "red"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026: model year 2027, except the 2026 Ridgeline, Ranger and Tacoma Hybrid; best 4WD or AWD trim. A 37 MPG Maverick Hybrid AWD burns 308.9 fewer gallons a year than a Ridgeline: $1,061 at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "What owners report (Fuelly, user-reported)",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "16.8 MPG",
+          "label": "2006-2014 trucks, 99% of the 17 MPG label",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "20.4 MPG",
+          "label": "2017-2020 trucks, 19.2 million miles",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "20.4 MPG",
+          "label": "2021-2024 trucks, 97% of the 21 MPG label",
+          "icon": "car",
+          "tone": "blue"
+        }
+      ],
+      "note": "Fuelly page as archived April 12, 2025; model years pooled by miles tracked (our arithmetic). Fuelly mixes front-wheel drive and AWD."
+    },
+    {
+      "type": "fact",
+      "title": "Cold short trips: 18 MPG in town can fall to about 14",
+      "icon": "thermo",
+      "tone": "amber",
+      "text": "fueleconomy.gov says a gas car's city MPG is roughly 15% lower at 20°F and as much as 24% lower on 3- to 4-mile trips. On the 2021-2026 Ridgeline's 18 MPG city rating that is about 15 and about 14 MPG; on a 2006-2011 Ridgeline's 15 MPG it is about 13 and about 11 (our estimate)."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026",
+    "Honda newsroom: 2026 Ridgeline Specifications & Features; 2017 Ridgeline press kit",
+    "Fuelly Honda Ridgeline page, user-reported (Wayback copy of April 12, 2025)",
+    "fueleconomy.gov: Fuel Economy in Cold Weather"
+  ]
+}

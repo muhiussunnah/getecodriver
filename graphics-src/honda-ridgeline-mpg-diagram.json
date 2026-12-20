@@ -1,0 +1,51 @@
+{
+  "file": "../assets/images/honda-ridgeline-mpg-by-generation.webp",
+  "slug": "honda-ridgeline-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Honda Ridgeline, 2006-2026",
+  "title": "Ridgeline MPG peaked at 22 with 2017-2020 front drive",
+  "subtitle": "EPA combined MPG of every Honda Ridgeline version, with yearly gas cost for 15,000 miles at AAA's $3.434 average (Dec 12, 2026).",
+  "blocks": [
+    {
+      "title": "EPA combined MPG (no 2015 or 2016 model; front-wheel drive sold 2017-2020 only)",
+      "type": "bars",
+      "unit": "",
+      "max": 30,
+      "items": [
+        {
+          "label": "2006-2014 AWD, 5-speed",
+          "value": 17,
+          "text": "17 MPG, $3,030 a year",
+          "tone": "bad"
+        },
+        {
+          "label": "2017-2020 front-wheel drive",
+          "value": 22,
+          "text": "22 MPG, $2,341 a year",
+          "tone": "ok"
+        },
+        {
+          "label": "2017-2020 AWD, 6- or 9-speed",
+          "value": 21,
+          "text": "21 MPG, $2,453 a year",
+          "tone": "teal"
+        },
+        {
+          "label": "2021-2026 AWD, 9-speed",
+          "value": 21,
+          "text": "21 MPG, $2,453 a year",
+          "tone": "teal"
+        },
+        {
+          "label": "2024-2026 TrailSport",
+          "value": 20,
+          "text": "20 MPG, $2,576 a year",
+          "tone": "gray"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA regular, Dec 12, 2026. Costs: our arithmetic"
+}
