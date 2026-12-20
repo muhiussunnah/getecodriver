@@ -1,0 +1,297 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/nissan-altima-mpg-infographic.webp",
+  "slug": "nissan-altima-mpg",
+  "kicker": "Nissan Altima MPG",
+  "title": "Nissan Altima MPG, 1993-2027: every rating and what it costs",
+  "subtitle": "All 137 EPA ratings by generation, the AWD penalty by state, the best and worst years, rivals and owner-reported MPG.",
+  "hero": {
+    "value": "30 MPG",
+    "label": "2027 Altima with front-wheel drive, EPA combined: 26 city and 36 highway. With AWD: 28",
+    "note": "Best gas Altima: the 2019-2022 front-drive 2.5, rated 32. Best of all: the 2007-2010 Altima Hybrid, 34. At 15,000 miles and AAA's $3.434 on Dec 12, 2026: $1,717 of gas a year for the 2027 FWD, $1,840 for the AWD (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by generation",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "4-cylinder",
+        "V6 or turbo",
+        "AWD or hybrid"
+      ],
+      "rows": [
+        [
+          "1993-1997",
+          "21-24",
+          "-",
+          "-"
+        ],
+        [
+          "1998-2001",
+          "21-24",
+          "-",
+          "-"
+        ],
+        [
+          "2002-2006",
+          "23-24",
+          "V6 19-21",
+          "-"
+        ],
+        [
+          "2007-2012",
+          "26-27",
+          "V6 21-23",
+          "Hybrid 33-34"
+        ],
+        [
+          "2013-2018",
+          "30-31",
+          "V6 25-26",
+          "-"
+        ],
+        [
+          "2019-2027",
+          "30-32",
+          "VC-Turbo 29",
+          "AWD 28-30"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026, front-wheel-drive sedans unless named. The 2008-2013 Coupe: 26 with the 4-cylinder. Ratings before 2008 are adjusted to EPA's 2008 method."
+    },
+    {
+      "type": "bars",
+      "title": "Extra gas cost of AWD per year, 2027 (28 vs 30 MPG)",
+      "icon": "dollar",
+      "unit": "",
+      "max": 220,
+      "items": [
+        {
+          "label": "Hawaii, $5.543",
+          "value": 198,
+          "text": "$198",
+          "tone": "amber"
+        },
+        {
+          "label": "California, $5.222",
+          "value": 186,
+          "text": "$186",
+          "tone": "amber"
+        },
+        {
+          "label": "Nevada, $4.380",
+          "value": 156,
+          "text": "$156",
+          "tone": "amber"
+        },
+        {
+          "label": "US average, $3.434",
+          "value": 123,
+          "text": "$123",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940",
+          "value": 105,
+          "text": "$105",
+          "tone": "green"
+        },
+        {
+          "label": "Oklahoma, $2.909",
+          "value": 104,
+          "text": "$104",
+          "tone": "green"
+        },
+        {
+          "label": "Ohio, $2.887",
+          "value": 103,
+          "text": "$103",
+          "tone": "green"
+        }
+      ],
+      "note": "15,000 miles: 535.7 gallons with AWD against 500.0, so 35.7 gallons more, at AAA regular on Dec 12, 2026 (our arithmetic). Nissan's AWD price gap: $1,500 (2027 SR)."
+    },
+    {
+      "type": "stats",
+      "title": "Best and worst Altima ratings since 1993",
+      "icon": "info",
+      "items": [
+        {
+          "value": "34 MPG",
+          "label": "Best of all: 2007-2010 Altima Hybrid",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "32 MPG",
+          "label": "Best gas Altima: 2019-2022 FWD 2.5L",
+          "icon": "drop",
+          "tone": "blue"
+        },
+        {
+          "value": "19 MPG",
+          "label": "Worst: 2002-2003 3.5L V6 with an automatic",
+          "icon": "alert",
+          "tone": "amber"
+        }
+      ],
+      "note": "EPA combined ratings (our analysis of EPA data). At $3.434 and 15,000 miles, 19 MPG costs $1,101 a year more than 32 (our arithmetic)."
+    },
+    {
+      "type": "compare",
+      "title": "Why the 2027 rates below the 2019",
+      "icon": "tool",
+      "left": {
+        "title": "2019-2020 FWD",
+        "icon": "layers",
+        "value": "32 MPG",
+        "points": [
+          "Label 28 city, 39 highway",
+          "Lab test 38.5 city, 57.1 highway"
+        ]
+      },
+      "right": {
+        "title": "2026-2027 FWD",
+        "icon": "spark",
+        "value": "30 MPG",
+        "points": [
+          "Label 26 city, 36 highway",
+          "Lab test 34.2 city, 53.0 highway (2027)"
+        ]
+      },
+      "note": "Unadjusted lab results in EPA data fell 9.9% on a combined basis between the 2019 and 2027 front-drive rows, under the same rating method, so the lower label is not a paperwork change (our analysis of EPA data)."
+    },
+    {
+      "type": "bars",
+      "title": "Altima and rivals, newest EPA rating (combined MPG)",
+      "icon": "car",
+      "unit": "",
+      "max": 60,
+      "items": [
+        {
+          "label": "Camry Hybrid LE FWD (2027)",
+          "value": 51,
+          "text": "51",
+          "tone": "cyan"
+        },
+        {
+          "label": "Sonata Hybrid Blue (2027)",
+          "value": 51,
+          "text": "51",
+          "tone": "cyan"
+        },
+        {
+          "label": "Accord Hybrid (2026)",
+          "value": 48,
+          "text": "48",
+          "tone": "cyan"
+        },
+        {
+          "label": "Accord 1.5T (2026)",
+          "value": 32,
+          "text": "32",
+          "tone": "blue"
+        },
+        {
+          "label": "Sonata with stop-start (2027)",
+          "value": 31,
+          "text": "31",
+          "tone": "blue"
+        },
+        {
+          "label": "Altima FWD (2027)",
+          "value": 30,
+          "text": "30",
+          "tone": "green"
+        },
+        {
+          "label": "Kia K5 with stop-start (2027)",
+          "value": 30,
+          "text": "30",
+          "tone": "blue"
+        },
+        {
+          "label": "Altima AWD (2027)",
+          "value": 28,
+          "text": "28",
+          "tone": "green"
+        },
+        {
+          "label": "Kia K5 AWD (2027)",
+          "value": 27,
+          "text": "27",
+          "tone": "amber"
+        },
+        {
+          "label": "Sonata AWD (2027)",
+          "value": 26,
+          "text": "26",
+          "tone": "amber"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026; best gas, hybrid and AWD rows of each model in its newest model year. Every 2027 Camry row is a hybrid."
+    },
+    {
+      "type": "bars",
+      "title": "What owners report, by generation (MPG)",
+      "icon": "eye",
+      "unit": "",
+      "max": 35,
+      "items": [
+        {
+          "label": "1994-1997 (57 cars)",
+          "value": 23.7,
+          "text": "23.7",
+          "tone": "blue"
+        },
+        {
+          "label": "1998-2001 (202 cars)",
+          "value": 23.9,
+          "text": "23.9",
+          "tone": "blue"
+        },
+        {
+          "label": "2002-2006 (516 cars)",
+          "value": 23.5,
+          "text": "23.5",
+          "tone": "blue"
+        },
+        {
+          "label": "2007-2012 (1,026 cars)",
+          "value": 24.2,
+          "text": "24.2",
+          "tone": "blue"
+        },
+        {
+          "label": "2013-2018 (1,081 cars)",
+          "value": 28.0,
+          "text": "28.0",
+          "tone": "green"
+        },
+        {
+          "label": "2019-2024 (205 cars)",
+          "value": 29.8,
+          "text": "29.8",
+          "tone": "green"
+        }
+      ],
+      "note": "User-reported: Fuelly's Nissan Altima page as archived January 14, 2026, 3,088 cars and 79.7 million miles, averaged by number of cars (our arithmetic). All engines and markets mixed."
+    },
+    {
+      "type": "fact",
+      "title": "Winter: about 15% lower city MPG at 20°F",
+      "icon": "thermo",
+      "tone": "amber",
+      "text": "fueleconomy.gov says a gasoline car's city MPG is roughly 15% lower at 20°F than at 77°F, and up to 24% lower on 3- to 4-mile trips. On that basis the 2027 Altima's 26 MPG city rating drops to about 22.1 in winter town driving, and to 19.8 on short trips (our arithmetic)."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026",
+    "Nissan news releases: 2027 Altima pricing and specifications (October 14, 2026)",
+    "fueleconomy.gov: cold weather, ratings changes",
+    "Fuelly Nissan Altima page, user-reported (Wayback copy of January 14, 2026)"
+  ]
+}

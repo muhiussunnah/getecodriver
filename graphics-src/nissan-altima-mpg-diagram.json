@@ -1,0 +1,94 @@
+{
+  "file": "../assets/images/nissan-altima-mpg-awd-vs-fwd.webp",
+  "slug": "nissan-altima-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "2027 Nissan Altima SR: front-wheel drive vs Intelligent AWD",
+  "title": "AWD costs the 2027 Altima 2 MPG and $123 a year in gas",
+  "subtitle": "EPA ratings, Nissan specs and gas cost per 15,000 miles at AAA regular prices, Dec 12, 2026.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "compare",
+          "left": {
+            "title": "Front-wheel drive",
+            "tone": "ok",
+            "points": [
+              "26 city, 36 hwy, 30 combined",
+              "$1,717 of gas a year",
+              "188 hp, 3,341 lb",
+              "16.2 gal tank, about 486 mi"
+            ]
+          },
+          "right": {
+            "title": "Intelligent AWD",
+            "tone": "warn",
+            "points": [
+              "25 city, 33 hwy, 28 combined",
+              "$1,840 of gas a year",
+              "182 hp, 3,459 lb",
+              "16.0 gal tank, about 448 mi"
+            ]
+          }
+        },
+        {
+          "title": "Extra gas cost of AWD per year",
+          "type": "bars",
+          "unit": "",
+          "max": 220,
+          "items": [
+            {
+              "label": "Hawaii, $5.543",
+              "value": 197.98,
+              "text": "$198",
+              "tone": "warn"
+            },
+            {
+              "label": "California, $5.222",
+              "value": 186.49,
+              "text": "$186",
+              "tone": "warn"
+            },
+            {
+              "label": "Nevada, $4.380",
+              "value": 156.43,
+              "text": "$156",
+              "tone": "warn"
+            },
+            {
+              "label": "US average, $3.434",
+              "value": 122.64,
+              "text": "$123",
+              "tone": "teal"
+            },
+            {
+              "label": "Arkansas, $2.940",
+              "value": 105.01,
+              "text": "$105",
+              "tone": "ok"
+            },
+            {
+              "label": "Ohio, $2.887",
+              "value": 103.1,
+              "text": "$103",
+              "tone": "ok"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Price gap:",
+      "text": "Nissan lists the 2027 Altima SR AWD at $30,690, $1,500 over the SR with front-wheel drive. Five years of the AWD gas gap at $3.434 add $613.",
+      "tone": "gray"
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (Nov 29, 2026 copy); Nissan 2027 Altima pricing and specifications (Oct 14, 2026); AAA, Dec 12, 2026. Costs: our arithmetic"
+}
