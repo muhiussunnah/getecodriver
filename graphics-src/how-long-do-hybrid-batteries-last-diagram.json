@@ -1,0 +1,81 @@
+{
+  "file": "../assets/images/how-long-do-hybrid-batteries-last-capacity.webp",
+  "slug": "how-long-do-hybrid-batteries-last",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Hybrid battery life",
+  "title": "Hybrid test packs kept 72% to 101% of their capacity",
+  "subtitle": "Capacity kept at the end of 116,000 to 160,000 test miles, one or two cars per model.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "ranges",
+          "unit": "%",
+          "min": 70,
+          "max": 102,
+          "items": [
+            {
+              "label": "Honda Insight (2010)",
+              "lo": 100.5,
+              "hi": 100.9,
+              "text": "100%-101%",
+              "tone": "ok"
+            },
+            {
+              "label": "Nissan Altima Hybrid (2007)",
+              "lo": 97.9,
+              "hi": 98.8,
+              "text": "98%-99%",
+              "tone": "ok"
+            },
+            {
+              "label": "Ford Fusion Hybrid (2010)",
+              "lo": 96.2,
+              "hi": 96.2,
+              "text": "96%",
+              "tone": "ok"
+            },
+            {
+              "label": "Toyota Camry Hybrid (2007)",
+              "lo": 78,
+              "hi": 94.4,
+              "text": "78%-94%",
+              "tone": "teal"
+            },
+            {
+              "label": "Hyundai Sonata Hybrid (2011)",
+              "lo": 78,
+              "hi": 86,
+              "text": "78%-86%",
+              "tone": "teal"
+            },
+            {
+              "label": "Toyota Highlander Hybrid (2006)",
+              "lo": 83,
+              "hi": 83,
+              "text": "83%",
+              "tone": "teal"
+            },
+            {
+              "label": "Toyota Prius (2010)",
+              "lo": 80,
+              "hi": 81,
+              "text": "80%-81%",
+              "tone": "warn"
+            },
+            {
+              "label": "Lexus RX 400h (2006)",
+              "lo": 72,
+              "hi": 80,
+              "text": "72%-80%",
+              "tone": "warn"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": "Idaho National Laboratory battery test reports for the U.S. Department of Energy (2010-2014)"
+}

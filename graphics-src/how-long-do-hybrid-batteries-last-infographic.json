@@ -1,0 +1,172 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-long-do-hybrid-batteries-last-infographic.webp",
+  "slug": "how-long-do-hybrid-batteries-last",
+  "kicker": "Hybrid battery life",
+  "title": "How long hybrid batteries last: complaint ages and lab tests",
+  "subtitle": "NHTSA complaints pulled December 20, 2026 (our analysis) and Idaho National Laboratory tests for DOE.",
+  "hero": {
+    "value": "8 years",
+    "label": "median vehicle age at a hybrid battery complaint, model years 2001-2011",
+    "note": "215 complaints, 2006-2011 Civic Hybrid excluded"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Vehicle age when the battery problem was reported",
+      "icon": "clock",
+      "unit": "%",
+      "max": 30,
+      "items": [
+        {
+          "label": "0–2 years",
+          "value": 9.8,
+          "text": "10%",
+          "tone": "blue"
+        },
+        {
+          "label": "3–5 years",
+          "value": 18.1,
+          "text": "18%",
+          "tone": "blue"
+        },
+        {
+          "label": "6–7 years",
+          "value": 15.8,
+          "text": "16%",
+          "tone": "blue"
+        },
+        {
+          "label": "8–9 years",
+          "value": 25.6,
+          "text": "26%",
+          "tone": "green"
+        },
+        {
+          "label": "10–12 years",
+          "value": 19.1,
+          "text": "19%",
+          "tone": "green"
+        },
+        {
+          "label": "13+ years",
+          "value": 11.6,
+          "text": "12%",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Model years 2001-2011, no Civic cluster",
+      "icon": "percent",
+      "items": [
+        {
+          "value": "56%",
+          "label": "were 8 years old or older",
+          "icon": "clock",
+          "tone": "navy"
+        },
+        {
+          "value": "31%",
+          "label": "were 10 years old or older",
+          "icon": "clock",
+          "tone": "green"
+        },
+        {
+          "value": "104,000",
+          "label": "median miles, where the text states it",
+          "icon": "car",
+          "tone": "blue"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Median age at a battery complaint, by model",
+      "icon": "car",
+      "columns": [
+        "Model and years",
+        "Complaints",
+        "Median age"
+      ],
+      "rows": [
+        [
+          "Prius 2004-2009",
+          "40",
+          "10 yr"
+        ],
+        [
+          "Prius 2010-2015",
+          "34",
+          "8 yr"
+        ],
+        [
+          "Camry Hybrid 2007-2011",
+          "18",
+          "8.5 yr"
+        ],
+        [
+          "Escape Hybrid 2005-2012",
+          "48",
+          "8 yr"
+        ],
+        [
+          "Fusion Hybrid 2010-2012",
+          "13",
+          "8 yr"
+        ],
+        [
+          "Sonata Hybrid 2011-2015",
+          "44",
+          "6.5 yr"
+        ],
+        [
+          "Civic Hybrid 2006-2011",
+          "137",
+          "3 yr"
+        ]
+      ],
+      "note": "63% of the 2006-2011 Civic Hybrid complaints mention a software update."
+    },
+    {
+      "type": "compare",
+      "title": "Two kinds of evidence",
+      "icon": "layers",
+      "left": {
+        "title": "Lab tests (DOE)",
+        "value": "72%–101%",
+        "caption": "capacity kept after up to 160,000 miles",
+        "tone": "blue",
+        "points": [
+          "14 packs from 8 models",
+          "Median loss 17% at 160,000 miles",
+          "Wear from miles, not years"
+        ]
+      },
+      "right": {
+        "title": "Owner complaints (NHTSA)",
+        "value": "512",
+        "caption": "hybrid battery complaints matched",
+        "tone": "navy",
+        "points": [
+          "Median age 8 years (2001-2011)",
+          "38% mention stalling or power loss",
+          "Not a failure rate"
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "title": "What these numbers are not",
+      "icon": "info",
+      "tone": "green",
+      "text": "Complaints are not failure rates. The NHTSA data has no sales count or odometer field, and owners who complain are not a random sample."
+    }
+  ],
+  "sources": [
+    "NHTSA complaints API, pulled December 20, 2026 (Get Eco Driver analysis)",
+    "Idaho National Laboratory hybrid battery test reports for the U.S. Department of Energy",
+    "Get Eco Driver arithmetic"
+  ]
+}

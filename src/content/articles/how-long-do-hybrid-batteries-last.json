@@ -1,0 +1,500 @@
+{
+  "slug": "how-long-do-hybrid-batteries-last",
+  "title": "How Long Do Hybrid Batteries Last? What DOE Tests and NHTSA Data Show",
+  "categorySlug": "hybrid-powertrains",
+  "categoryName": "Hybrid Powertrains",
+  "type": "info",
+  "calculator": "hybrid-warranty",
+  "calculatorOptions": {
+    "title": "Hybrid battery warranty left: years and miles",
+    "carbStates": [
+      "California",
+      "Colorado",
+      "Connecticut",
+      "Delaware",
+      "Maine",
+      "Maryland",
+      "Massachusetts",
+      "Minnesota",
+      "Nevada",
+      "New Jersey",
+      "New Mexico",
+      "New York",
+      "Oregon",
+      "Pennsylvania",
+      "Rhode Island",
+      "Vermont",
+      "Virginia",
+      "Washington"
+    ],
+    "brand": "Toyota",
+    "modelYear": 2021,
+    "soldYear": 2021,
+    "soldMonth": 4,
+    "odometer": 68000,
+    "state": "",
+    "owner": "first",
+    "terms": [
+      {
+        "make": "Toyota",
+        "from": 2020,
+        "to": 2027,
+        "years": 10,
+        "miles": 150000,
+        "label": "Toyota press release of October 10, 2019; 2022 RAV4 Hybrid, 2023 Prius and 2025 Camry booklets; toyota.com."
+      },
+      {
+        "make": "Toyota",
+        "models": "Prius",
+        "from": 2012,
+        "to": 2019,
+        "years": 8,
+        "miles": 100000,
+        "caYears": 10,
+        "caMiles": 150000,
+        "caStates": [
+          "California",
+          "Connecticut",
+          "Maine",
+          "Maryland",
+          "Massachusetts",
+          "New Jersey",
+          "New York",
+          "Oregon",
+          "Rhode Island",
+          "Vermont"
+        ],
+        "label": "2012 and 2019 Prius booklets. The 2012 booklet also lists Arizona. Applies to cars built with a California Certified Emission Control System."
+      },
+      {
+        "make": "Toyota",
+        "models": "Camry Hybrid, RAV4 Hybrid",
+        "from": 2019,
+        "to": 2019,
+        "years": 8,
+        "miles": 100000,
+        "label": "2019 Camry Hybrid and RAV4 Hybrid booklets."
+      },
+      {
+        "make": "Toyota",
+        "from": 2012,
+        "to": 2019,
+        "years": 8,
+        "miles": 100000,
+        "label": "2012 and 2019 booklets and Toyota's 2019 release. Some models, such as the Prius, had a longer term in California-rule states: pick the model if it is listed."
+      },
+      {
+        "make": "Lexus",
+        "from": 2020,
+        "to": 2024,
+        "years": 10,
+        "miles": 150000,
+        "label": "Lexus press release of October 10, 2019; 2020 RX 450h and 2024 ES 300h booklets."
+      },
+      {
+        "make": "Lexus",
+        "from": 2019,
+        "to": 2019,
+        "years": 8,
+        "miles": 100000,
+        "label": "Lexus press release of October 10, 2019 (term before model year 2020)."
+      },
+      {
+        "make": "Honda",
+        "from": 2025,
+        "to": 2025,
+        "years": 8,
+        "miles": 100000,
+        "caYears": 10,
+        "caMiles": 150000,
+        "caStates": [
+          "California",
+          "Colorado",
+          "Connecticut",
+          "Delaware",
+          "Maine",
+          "Maryland",
+          "Massachusetts",
+          "Minnesota",
+          "Nevada",
+          "New Jersey",
+          "New York",
+          "Oregon",
+          "Pennsylvania",
+          "Rhode Island",
+          "Vermont",
+          "Virginia",
+          "Washington"
+        ],
+        "label": "2025 Civic Hybrid parts list and 2025 hybrid warranty booklet."
+      },
+      {
+        "make": "Honda",
+        "from": 2022,
+        "to": 2024,
+        "years": 8,
+        "miles": 100000,
+        "caYears": 10,
+        "caMiles": 150000,
+        "caStates": [
+          "California",
+          "Colorado",
+          "Connecticut",
+          "Delaware",
+          "Maine",
+          "Maryland",
+          "Massachusetts",
+          "New Jersey",
+          "New York",
+          "Oregon",
+          "Pennsylvania",
+          "Rhode Island",
+          "Vermont",
+          "Washington"
+        ],
+        "label": "2022 CR-V Hybrid parts list; 2023-2024 assumed equal to 2022 and 2025."
+      },
+      {
+        "make": "Honda",
+        "from": 2020,
+        "to": 2021,
+        "years": 8,
+        "miles": 100000,
+        "caYears": 10,
+        "caMiles": 150000,
+        "caStates": [
+          "California",
+          "Connecticut",
+          "Delaware",
+          "Maine",
+          "Maryland",
+          "Massachusetts",
+          "New Jersey",
+          "New York",
+          "Oregon",
+          "Pennsylvania",
+          "Rhode Island",
+          "Vermont",
+          "Washington"
+        ],
+        "label": "2020 Accord Hybrid parts list; 2021 assumed equal to 2020 and 2022."
+      },
+      {
+        "make": "Acura",
+        "models": "MDX Sport Hybrid",
+        "from": 2017,
+        "to": 2017,
+        "years": 8,
+        "miles": 100000,
+        "label": "2017 MDX Sport Hybrid parts list."
+      },
+      {
+        "make": "Hyundai",
+        "from": 2025,
+        "to": 2026,
+        "years": 10,
+        "miles": 100000,
+        "label": "2025 and 2026 Hyundai owner's handbooks."
+      },
+      {
+        "make": "Hyundai",
+        "from": 2019,
+        "to": 2019,
+        "years": 0,
+        "miles": 0,
+        "laterYears": 10,
+        "laterMiles": 100000,
+        "label": "2019 Hyundai handbook: lifetime for the original owner only."
+      },
+      {
+        "make": "Kia",
+        "from": 2017,
+        "to": 2017,
+        "years": 10,
+        "miles": 100000,
+        "caYears": 10,
+        "caMiles": 150000,
+        "caStates": [
+          "California",
+          "Connecticut",
+          "Maine",
+          "Massachusetts",
+          "Maryland",
+          "New Jersey",
+          "New York",
+          "Oregon",
+          "Rhode Island",
+          "Vermont"
+        ],
+        "label": "2017 Niro and Optima Hybrid manuals; the longer term excludes Pennsylvania and Washington."
+      },
+      {
+        "make": "Kia",
+        "models": "Niro, Sportage Hybrid",
+        "from": 2027,
+        "to": 2027,
+        "years": 10,
+        "miles": 100000,
+        "label": "kia.com model pages, December 2026; state and owner terms not stated there."
+      },
+      {
+        "make": "Ford",
+        "from": 2019,
+        "to": 2026,
+        "years": 8,
+        "miles": 100000,
+        "label": "2019 hybrid and 2026 Ford warranty guides. Only TZEV-certified plug-ins get 10 yr / 150,000 mi."
+      },
+      {
+        "make": "Lincoln",
+        "from": 2021,
+        "to": 2026,
+        "years": 8,
+        "miles": 100000,
+        "label": "2021 and 2026 Lincoln warranty guides."
+      },
+      {
+        "make": "Subaru",
+        "models": "Forester Hybrid, Crosstrek Hybrid",
+        "from": 2025,
+        "to": 2026,
+        "years": 8,
+        "miles": 100000,
+        "label": "2025 and 2026 Subaru hybrid warranty booklets."
+      },
+      {
+        "make": "Subaru",
+        "models": "Crosstrek Hybrid plug-in",
+        "from": 2023,
+        "to": 2023,
+        "years": 8,
+        "miles": 100000,
+        "caYears": 10,
+        "caMiles": 150000,
+        "caStates": [
+          "California",
+          "Colorado",
+          "Connecticut",
+          "Maine",
+          "Maryland",
+          "Massachusetts",
+          "New Jersey",
+          "New York",
+          "Oregon",
+          "Rhode Island",
+          "Vermont"
+        ],
+        "label": "2023 booklet; TZEV-certified cars only."
+      },
+      {
+        "make": "Subaru",
+        "models": "Crosstrek Hybrid plug-in",
+        "from": 2019,
+        "to": 2022,
+        "years": 8,
+        "miles": 100000,
+        "caYears": 10,
+        "caMiles": 150000,
+        "caStates": [
+          "California",
+          "Connecticut",
+          "Maine",
+          "Maryland",
+          "Massachusetts",
+          "New Jersey",
+          "New York",
+          "Oregon",
+          "Rhode Island",
+          "Vermont"
+        ],
+        "label": "2019 and 2022 booklets; TZEV-certified cars only."
+      },
+      {
+        "make": "Mazda",
+        "models": "CX-50 Hybrid",
+        "from": 2025,
+        "to": 2026,
+        "years": 8,
+        "miles": 100000,
+        "label": "2025 and 2026 Mazda warranty booklets: 96 months or 100,000 miles."
+      },
+      {
+        "make": "Chevrolet",
+        "models": "Malibu Hybrid",
+        "from": 2018,
+        "to": 2018,
+        "years": 8,
+        "miles": 100000,
+        "label": "2018 Chevrolet warranty booklet."
+      },
+      {
+        "make": "Chevrolet",
+        "models": "Volt plug-in",
+        "from": 2018,
+        "to": 2018,
+        "years": 8,
+        "miles": 100000,
+        "caYears": 10,
+        "caMiles": 150000,
+        "caStates": [
+          "California",
+          "Connecticut",
+          "Maine",
+          "Maryland",
+          "Massachusetts",
+          "New Jersey",
+          "New York",
+          "Oregon",
+          "Rhode Island",
+          "Vermont"
+        ],
+        "label": "2018 Chevrolet warranty booklet; TZEV coverage."
+      },
+      {
+        "make": "Nissan",
+        "models": "Rogue Hybrid",
+        "from": 2018,
+        "to": 2018,
+        "years": 8,
+        "miles": 100000,
+        "label": "2018 Nissan hybrid warranty booklet: 96 months or 100,000 miles."
+      },
+      {
+        "make": "Nissan",
+        "models": "Pathfinder Hybrid",
+        "from": 2014,
+        "to": 2014,
+        "years": 8,
+        "miles": 100000,
+        "label": "2014 Nissan hybrid warranty booklet: 96 months or 100,000 miles."
+      }
+    ],
+    "help": "Battery life and battery coverage are not the same thing. Enter your hybrid's brand or model, model year, the month and year it was first sold, the odometer and your state to see how much of the maker's battery warranty is left.",
+    "note": "Battery terms are from each maker's warranty booklet or warranty page: Toyota, Lexus, Honda, Acura, Hyundai, Kia, Ford, Lincoln, Subaru, Mazda, Chevrolet and Nissan (the rows and quotes behind our hybrid battery warranty table). A longer term in California-rule states applies only to cars certified to those rules. The tool counts from the first day of the month you enter, so a result close to a limit is an estimate; confirm the in-service date with a dealer. The example is a 2021 Toyota hybrid first sold in April 2021 with 68,000 miles."
+  },
+  "description": "Hybrid batteries often outlast the warranty: DOE-tested packs kept 72%-101% of capacity after up to 160,000 miles; NHTSA complaints peak near 8 years.",
+  "datePublished": "2026-12-30T11:08:00+00:00",
+  "dateModified": "2026-12-30T11:08:00+00:00",
+  "readTime": "13 min read",
+  "products": [
+    {
+      "key": "innova-7111",
+      "score": 9.3,
+      "bestFor": "Reading block voltages on an aging hybrid pack"
+    },
+    {
+      "key": "obdeleven-3",
+      "score": 9.1,
+      "bestFor": "A plain-language battery check on Toyota and Lexus hybrids"
+    },
+    {
+      "key": "black-decker-dustbuster-chv1410l",
+      "score": 8.7
+    },
+    {
+      "key": "panlong-bluetooth-obd2",
+      "score": 8.5
+    }
+  ],
+  "intro": "<p>Hybrid batteries often outlast their warranty. In Department of Energy fleet tests, 14 hybrid packs kept 72% to 101% of their capacity after 116,000 to 160,000 miles, and in NHTSA complaints about model-year 2001-2011 hybrids the median car was 8 years old when a battery problem was reported (our analysis of NHTSA data). The checker on this page shows how much of your own battery warranty is left, in years and miles.</p><p>We put three public sources side by side: what the makers say, what federal lab tests measured, and the ages of 512 hybrid battery complaints we pulled from NHTSA on December 20, 2026. None of them is a failure rate, and each section says what its numbers can and cannot show. If you want to see your own pack's condition before it fails, a scan tool that reads the battery block voltages, such as the {{link:innova-7111|Innova 7111 hybrid-capable scan tool}}, gives you numbers to take to a shop.</p>",
+  "directAnswer": "Public data shows hybrid batteries often last beyond their 8- to 10-year warranty. Toyota Canada says its hybrid batteries are designed to last the life of the vehicle. Idaho National Laboratory tests for the U.S. Department of Energy found 14 packs kept 72% to 101% of their capacity after 116,000 to 160,000 miles. In our analysis of NHTSA complaints, the median model-year 2001-2011 hybrid was 8 years old when a battery problem was reported.",
+  "keyTakeaways": [
+    "<b>Lab tests:</b> 14 hybrid packs from 8 models kept 72% to 101% of their capacity after 116,000 to 160,000 miles (Idaho National Laboratory).",
+    "<b>Complaint age:</b> the median model-year 2001-2011 hybrid was 8 years old at a battery complaint, and 31% were 10 or older (our analysis of NHTSA data).",
+    "<b>Prius:</b> 2004-2009 Prius battery complaints came at a median age of 10 years, and battery complaints are 0.7% of all Prius complaints.",
+    "<b>Outlier:</b> 137 complaints on 2006-2011 Civic Hybrids came at a median age of 3 years; 63% mention a software update.",
+    "<b>Warranty:</b> Toyota covers 2020 and newer hybrid batteries for 10 years or 150,000 miles, up from 8 years or 100,000 miles (Toyota)."
+  ],
+  "sections": [
+    {
+      "heading": "How long do hybrid batteries last?",
+      "content": "<p>Hybrid batteries commonly run 8 years or more before an owner reports a problem, and lab-tested packs kept most of their capacity at 160,000 miles. No public source gives a single lifespan, because none tracks every battery until it fails. Three kinds of data come close, and they agree on the direction.</p><div class=\"scroll\"><table><thead><tr><th>Source</th><th>What it measures</th><th>What it shows</th><th>What it cannot show</th></tr></thead><tbody><tr><td>Makers (Toyota Canada, warranty booklets)</td><td>Design intent and the term they will pay for</td><td>Toyota: \"designed to last the life of the vehicle\"; 8 to 10 years of coverage</td><td>How long a real pack lasts</td></tr><tr><td>Idaho National Laboratory (DOE)</td><td>Capacity of 14 packs before and after fleet driving</td><td>72% to 101% of capacity kept after 116,000 to 160,000 miles</td><td>Aging over many years; most models</td></tr><tr><td>NHTSA complaints (512 matched)</td><td>Vehicle age when an owner reported a battery problem</td><td>Median 8 years for model years 2001-2011, outside one Honda cluster</td><td>Failure rates, mileage, sales</td></tr></tbody></table></div><p>Toyota Canada says its hybrid batteries \"are designed to last the life of the vehicle,\" and adds that time and travel take their toll, so a battery may eventually need replacing. On its U.S. warranty page for electrified cars, Toyota says the batteries are typically designed to last the average life of the vehicle, if properly maintained.</p><p>The warranty is the part of a battery's life you can count on. Toyota extended its hybrid battery warranty from 8 years or 100,000 miles to 10 years or 150,000 miles for model year 2020, whichever comes first. The checker below this section uses each maker's booklet terms to show how many years and miles of battery coverage your car has left, and which limit you will reach first at your yearly mileage.</p>"
+    },
+    {
+      "heading": "How much capacity does a hybrid battery lose by 160,000 miles?",
+      "content": "<p>A hybrid battery loses some capacity with use, but in federal tests most packs lost less than a quarter by 160,000 miles. Idaho National Laboratory measured 14 packs from 8 hybrid models when new and again after 116,000 to 160,000 miles of fleet driving. Every pack kept at least 72% of its starting capacity.</p><figure class=\"diagram\"><img src=\"/assets/images/how-long-do-hybrid-batteries-last-capacity.webp\" alt=\"Diagram: hybrid battery capacity kept after about 160,000 miles in Idaho National Laboratory tests. Honda Insight 100% to 101%, Nissan Altima Hybrid 98% to 99%, Ford Fusion Hybrid 96%, Toyota Camry Hybrid 78% to 94%, Hyundai Sonata Hybrid 78% to 86%, Toyota Highlander Hybrid 83%, Toyota Prius 80% to 81%, Lexus RX 400h 72% to 80%.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Capacity kept by each test pack, from the Idaho National Laboratory battery reports for the U.S. Department of Energy.</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>Test car</th><th>INL number</th><th>Miles between tests</th><th>Capacity change</th><th>Capacity kept</th></tr></thead><tbody><tr><td>2006 Toyota Highlander Hybrid</td><td>5681</td><td>160,416</td><td>&minus;17%</td><td>83%</td></tr><tr><td>2006 Lexus RX 400h</td><td>2575</td><td>160,221</td><td>&minus;20%</td><td>80%</td></tr><tr><td>2006 Lexus RX 400h</td><td>4807</td><td>160,422</td><td>&minus;28%</td><td>72%</td></tr><tr><td>2007 Toyota Camry Hybrid</td><td>6330</td><td>160,018</td><td>&minus;5.6%</td><td>94.4%</td></tr><tr><td>2007 Toyota Camry Hybrid</td><td>7129</td><td>159,837</td><td>&minus;22%</td><td>78%</td></tr><tr><td>2007 Nissan Altima Hybrid</td><td>7982</td><td>160,396</td><td>&minus;1.2%</td><td>98.8%</td></tr><tr><td>2007 Nissan Altima Hybrid</td><td>2351</td><td>160,698</td><td>&minus;2.1%</td><td>97.9%</td></tr><tr><td>2010 Toyota Prius</td><td>6063</td><td>160,005</td><td>&minus;19%</td><td>81%</td></tr><tr><td>2010 Toyota Prius</td><td>0462</td><td>160,115</td><td>&minus;20%</td><td>80%</td></tr><tr><td>2010 Ford Fusion Hybrid</td><td>4757</td><td>158,548</td><td>&minus;3.8%</td><td>96.2%</td></tr><tr><td>2010 Honda Insight</td><td>0141</td><td>159,847</td><td>+0.5%</td><td>100.5%</td></tr><tr><td>2010 Honda Insight</td><td>1748</td><td>159,992</td><td>+0.9%</td><td>100.9%</td></tr><tr><td>2011 Hyundai Sonata Hybrid</td><td>3539</td><td>154,386</td><td>&minus;22%</td><td>78%</td></tr><tr><td>2011 Hyundai Sonata Hybrid</td><td>4932</td><td>116,384</td><td>&minus;14%</td><td>86%</td></tr></tbody></table></div><p>Across the 13 packs tested at about 160,000 miles, the median loss was 17% (our arithmetic). Five of the 14 packs lost less than 4% or gained a little: both Honda Insights, both Nissan Altima Hybrids and the Ford Fusion Hybrid. The two Lexus RX 400h packs lost the most, 20% and 28%.</p><p>Two cars of the same model can differ a lot. One 2007 Camry Hybrid lost 5.6% and the other lost 22% over the same distance. That spread is why a single owner story, good or bad, says little about your own pack.</p><p>These were accelerated tests. Camry Hybrid number 6330 covered its 160,018 test miles in under a year, from September 2007 to September 2008. The tests therefore measure wear from miles, not aging from years in heat and cold. INL measured the starting values for the 2006 Highlander Hybrid and RX 400h on a surrogate pack used for only 8.5 miles, so those starting values come from a different pack. The second Sonata Hybrid ended at 116,384 test miles.</p><p>Capacity loss alone does not stop a hybrid. A pack with weak blocks starts to show the <a href=\"/signs-hybrid-battery-is-dying/\">signs of a dying hybrid battery</a>, such as a charge gauge that swings quickly and more engine running, well before the car will not move.</p>"
+    },
+    {
+      "heading": "How old are hybrids when owners report battery problems?",
+      "content": "<p>Hybrid battery problems are usually reported late in a car's life. For model years 2001-2011, outside the 2006-2011 Civic Hybrid cluster, the median car was 8 years old when its owner filed a battery complaint with NHTSA, and the middle half were 5 to 10 years old (our analysis of NHTSA data).</p><p>We matched 512 complaints that describe the hybrid battery, across 14 hybrid model lines. Age is the year of the incident minus the model year. Only model years 2001-2011 have had 15 or more years in which a complaint could be filed, so they give the fairest age picture. Newer model years can only show young complaints, which drags any all-years figure down.</p><div class=\"scroll\"><table><thead><tr><th>Vehicle age at the incident</th><th>Model years 2001-2011, no Civic cluster</th><th>Share</th><th>All matched complaints</th><th>Share</th></tr></thead><tbody><tr><td>0-2 years</td><td>21</td><td>10%</td><td>102</td><td>20%</td></tr><tr><td>3-5 years</td><td>39</td><td>18%</td><td>164</td><td>32%</td></tr><tr><td>6-7 years</td><td>34</td><td>16%</td><td>72</td><td>14%</td></tr><tr><td>8-9 years</td><td>55</td><td>26%</td><td>78</td><td>15%</td></tr><tr><td>10-12 years</td><td>41</td><td>19%</td><td>67</td><td>13%</td></tr><tr><td>13+ years</td><td>25</td><td>12%</td><td>29</td><td>6%</td></tr><tr><td>Total</td><td>215</td><td>100%</td><td>512</td><td>100%</td></tr></tbody></table></div><p>Of those 215 older-model complaints, 121 (56%) came at 8 years or more, when an 8-year battery warranty has usually run out. 66 (31%) came at 10 years or more. Toyota and Lexus hybrids skew older still: 61% of their 125 model-year 2001-2011 battery complaints came at 8 years or more, and 38% at 10 or more.</p><p>The NHTSA complaint data we used has no odometer field. 92 of the complaints outside the Civic cluster state a mileage in the text, and their median was 104,000 miles; the middle half ran from 50,000 to 125,000 miles. The 48 Toyota and Lexus complaints that state a mileage had a median of about 114,000 miles. Treat these as rough: owners write the mileage of the complaint, which may not be the mileage when the problem started.</p><p>If your hybrid is near the age where complaints cluster, compare its in-service date and odometer with your maker's term in our <a href=\"/hybrid-battery-warranty/\">hybrid battery warranty table by brand</a>. A battery defect found inside the term is a warranty claim; the same fault after it is usually your bill. An 8-year term on a hybrid first sold in January 2019 runs to January 2027 (our arithmetic), so for most hybrids built before Toyota's 2020 change the time limit has already passed.</p>{{product:innova-7111}}"
+    },
+    {
+      "heading": "How long does a Prius battery last?",
+      "content": "<p>A Prius battery typically runs past 8 years: the median 2004-2009 Prius was 10 years old when an owner reported a battery problem, and the median 2010-2015 Prius was 8 (our analysis of NHTSA data). Federal tests of two 2010 Prius packs found 19% and 20% capacity loss after about 160,000 miles.</p><div class=\"scroll\"><table><thead><tr><th>Prius generation</th><th>Model years</th><th>Battery type (EPA data)</th><th>Battery complaints</th><th>Median age (years)</th><th>Middle half (years)</th></tr></thead><tbody><tr><td>1st gen</td><td>2001-2003</td><td>Not stated in EPA data</td><td>11</td><td>7</td><td>3.5-8.5</td></tr><tr><td>2nd gen</td><td>2004-2009</td><td>Nickel-metal hydride</td><td>40</td><td>10</td><td>5.75-12</td></tr><tr><td>3rd gen</td><td>2010-2015</td><td>Nickel-metal hydride</td><td>34</td><td>8</td><td>4.5-11</td></tr><tr><td>4th gen</td><td>2016-2022</td><td>Lithium-ion or nickel-metal hydride, by trim</td><td>2</td><td>Too few</td><td>-</td></tr><tr><td>Prius c and Prius v</td><td>2012-2019</td><td>Not shown</td><td>23</td><td>7</td><td>5-9</td></tr></tbody></table></div><p>Battery complaints are a small part of the Prius record. The 87 we matched are 0.7% of the 12,892 complaints NHTSA lists for the Prius name (our arithmetic). Other systems draw far more: the exterior lighting component is named in 3,512 Prius complaints and the service brakes component in 2,196. Older generations have had more years to collect late complaints, so compare generations with that in mind.</p><p>The battery type column comes from the EPA fuel economy dataset (EPA data as of November 2026): the 2008 Prius is listed with a 202-volt nickel-metal hydride pack, and the 2017 Prius with a 207-volt lithium-ion pack. The 4th generation has only 2 matched complaints so far, too few to give an age.</p><p>Your own tank average is the simplest running record of how the car is doing; compare it with the label figures in our <a href=\"/prius-mpg/\">Prius MPG by model year</a> and note any lasting drop. A clogged battery cooling fan is one cause Toyota names for Prius battery codes, covered below.</p>{{product:obdeleven-3}}"
+    },
+    {
+      "heading": "How long do Camry, Ford, Honda and Hyundai hybrid batteries last?",
+      "content": "<p>Most of the big-selling first-generation hybrids show the same pattern as the Prius: battery complaints at a median age of about 8 years. The 2007-2011 Camry Hybrid came in at 8.5 years, the 2005-2012 Escape Hybrid at 8 and the 2010-2012 Fusion Hybrid at 8 (our analysis of NHTSA data).</p><div class=\"scroll\"><table><thead><tr><th>Model and years</th><th>Battery complaints</th><th>Median age (years)</th><th>Middle half (years)</th></tr></thead><tbody><tr><td>Toyota Camry Hybrid, 2007-2011</td><td>18</td><td>8.5</td><td>7-10.75</td></tr><tr><td>Toyota Highlander Hybrid, all years</td><td>16</td><td>7.5</td><td>4.75-9.5</td></tr><tr><td>Lexus RX 400h and RX 450h</td><td>14</td><td>7.5</td><td>6-8.75</td></tr><tr><td>Ford Escape Hybrid, 2005-2012</td><td>48</td><td>8</td><td>6-9</td></tr><tr><td>Ford Fusion Hybrid, 2010-2012</td><td>13</td><td>8</td><td>8-10</td></tr><tr><td>Ford Fusion Hybrid, 2013-2020</td><td>10</td><td>5.5</td><td>2.5-7.5</td></tr><tr><td>Hyundai Sonata Hybrid, 2011-2015</td><td>44</td><td>6.5</td><td>4-9</td></tr><tr><td>Honda Civic Hybrid, 2003-2005</td><td>17</td><td>6</td><td>5-7</td></tr><tr><td>Honda Civic Hybrid, 2006-2011</td><td>137</td><td>3</td><td>2-4</td></tr><tr><td>Honda Accord Hybrid, all years</td><td>13</td><td>2</td><td>1-6</td></tr><tr><td>Toyota RAV4 Hybrid, all years</td><td>9</td><td>0</td><td>0-3</td></tr></tbody></table></div><p>The 2006-2011 Honda Civic Hybrid is the exception. It drew 137 battery complaints, more than any other group, at a median age of only 3 years. 99 of them were filed in 2010-2012, and 63% mention a software update. Many owners describe a weaker battery assist after a dealer update, so these complaints track a campaign as much as worn-out packs. We kept them in the data but show the other numbers without them.</p><p>By model year, the most battery complaints are on the 2007, 2006 and 2008 Civic Hybrid (48, 39 and 27), then the 2010 Prius (22), the 2012 Sonata Hybrid (19) and the 2006 Escape Hybrid (18). These are counts of complaints, so they also reflect how many of each car were sold, which the NHTSA data does not include.</p><p>Owners often file under the gas model's name. Half of the Sonata Hybrid battery complaints, 32 of 64, appear only under plain \"Sonata\", and 64 of all 512 matched complaints appear only under a base name such as Camry, Civic or Fusion. A search that stops at the hybrid name misses them.</p><p>Newer models are too young to judge. The RAV4 Hybrid (9 complaints) and the 2020 and newer Escape and Sonata hybrids show low median ages only because their oldest cars are 6 to 10 years old. Their lithium-ion and newer nickel packs may age differently, and the complaint record cannot say yet. For the Camry, fuel economy by year is a useful health check: our <a href=\"/camry-hybrid-mpg/\">Camry Hybrid MPG by model year</a> gives the label figures to compare against.</p>"
+    },
+    {
+      "heading": "What do owners report when a hybrid battery fails?",
+      "content": "<p>When owners do report a hybrid battery problem, a warning light and a loss of power are the most common descriptions. Of the 512 matched complaints, 38% mention stalling, a loss of power or a car that will not start, and 43% mention a warning light or message (our analysis of NHTSA data).</p><div class=\"scroll\"><table><thead><tr><th>What the complaint text mentions</th><th>Complaints</th><th>Share of 512</th></tr></thead><tbody><tr><td>Stalling, loss of power, or no start</td><td>197</td><td>38%</td></tr><tr><td>A warning light or message</td><td>218</td><td>43%</td></tr><tr><td>A software update or reprogramming</td><td>134</td><td>26%</td></tr><tr><td>A replaced or new hybrid battery</td><td>77</td><td>15%</td></tr><tr><td>A fan, overheating or cooling</td><td>47</td><td>9%</td></tr><tr><td>Fire, smoke or flames</td><td>38</td><td>7%</td></tr></tbody></table></div><p>Each row counts complaints whose text contains those words, so one complaint can sit in several rows, and a mention is not proof of the cause. Loss of power is the safety part: a hybrid that drops into a weak or no-drive mode in traffic needs a safe place to stop, so get a lit hybrid warning checked before a long trip.</p><p>Battery cooling is one cause owners can act on. Toyota service bulletin T-SB-0074-20 says 2003-2020 Prius, Camry Hybrid, Highlander Hybrid, Avalon Hybrid and other models can set battery codes P0A80 and P0A7F because of dust or debris in the battery cooling fan or filter, and its procedure starts by cleaning them. Our guide to <a href=\"/toyota-hybrid-battery-fan-cleaning-symptoms/\">Toyota hybrid battery fan cleaning symptoms</a> covers the warning message and the fix. Vacuuming the vent grille is a job you can do yourself.</p>{{product:black-decker-dustbuster-chv1410l}}<p>Do not open the battery case. The packs in our EPA rows run from 101 volts (2010 Insight) to 330 volts (2008 Escape Hybrid), and the orange cables are high voltage. Block testing, module work and pack replacement belong to a qualified hybrid technician.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We pulled the complaints NHTSA lists for 14 hybrid model lines, year by year, from the public NHTSA complaints API on December 20, 2026: 396 make, model and year requests, each saved as raw JSON. We pulled the hybrid name and, for the same years, the base model name, because owners often file a hybrid complaint under the gas model. We also pulled the other names NHTSA's own model lists show for those hybrids, such as Camry HV, Fusion HEV and RX450h.</p><ul><li><b>Filter:</b> the complaint text names the hybrid battery (hybrid battery, HV battery, high-voltage battery, traction battery, IMA battery, hybrid pack, or codes P0A80 and P0A7F). For hybrid-only names such as Prius and Insight we also accepted \"battery pack\" and \"main battery\". Complaints that mention a plug-in, PHEV, Prime or Energi model were dropped.</li><li><b>Components:</b> we did not filter on NHTSA's component field. Only 22 of the 512 matched complaints (4%) carry the \"Hybrid Propulsion System\" component. Component names also contain commas (\"SERVICE BRAKES, HYDRAULIC\"), so the field was split only on commas not followed by a space.</li><li><b>Duplicates:</b> one complaint can appear under several names; we counted each NHTSA ID number once, which left 512.</li><li><b>Age:</b> incident year minus model year (511 complaints had a usable incident date; the other used the filing date).</li><li><b>Check:</b> we read a random sample of 20 matches. 14 describe a fault, warning, loss of assist or replacement of the hybrid battery; 6 mention the battery while complaining about something else.</li></ul><p>What this measures: complaints filed with NHTSA, not failure rates. There is no sales count behind each model, no odometer field, and owners who complain are not a random sample. Campaigns such as the Civic Hybrid software update pull many complaints into a few years. The lab figures come from the Idaho National Laboratory battery reports for the U.S. Department of Energy, one or two cars per model, driven on accelerated schedules. Battery types come from the EPA and DOE fuel economy dataset (copy of November 29, 2026). Our scripts and the list of matched NHTSA ID numbers are kept, so every figure can be rebuilt. To check a Prius pack yourself, see our guide on <a href=\"/how-to-test-prius-hybrid-battery-with-multimeter/\">how to test a Prius hybrid battery safely</a>.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/how-long-do-hybrid-batteries-last-infographic.webp",
+    "width": 1200,
+    "height": 3642,
+    "alt": "Infographic: how long hybrid batteries last. Median vehicle age at a hybrid battery complaint is 8 years for model years 2001-2011 outside the Civic Hybrid cluster; 56% of complaints came at 8 years or more and 31% at 10 or more; Idaho National Laboratory test packs kept 72% to 101% of capacity after up to 160,000 miles; Prius 2004-2009 median 10 years.",
+    "caption": "NHTSA complaints pulled December 20, 2026 (our analysis) and Idaho National Laboratory battery tests for the U.S. Department of Energy."
+  },
+  "faqs": [
+    {
+      "question": "Can a hybrid battery last 20 years?",
+      "answer": "Public data cannot say how many reach 20 years. In NHTSA complaints on model-year 2001-2011 hybrids, outside the Civic Hybrid cluster, 25 battery problems were reported at 13 years or older, and the oldest matched cars were 18. The median car was 8 years old (our analysis of NHTSA data)."
+    },
+    {
+      "question": "How many miles does a hybrid battery last?",
+      "answer": "In Idaho National Laboratory tests, 14 hybrid packs kept 72% to 101% of their capacity after 116,000 to 160,000 miles. In NHTSA battery complaints that state a mileage, the median was 104,000 miles outside the 2006-2011 Civic Hybrid cluster (our analysis of NHTSA data)."
+    },
+    {
+      "question": "Does a hybrid battery fail suddenly or wear out slowly?",
+      "answer": "Both happen. Lab tests show slow capacity loss, about 17% at the median by 160,000 miles. Owner complaints often describe a sudden event: 38% mention stalling, a loss of power or no start. Honda, Hyundai and Ford warranties cover defects, not gradual capacity loss."
+    },
+    {
+      "question": "Does a 10-year battery warranty mean the battery lasts 10 years?",
+      "answer": "No. The warranty is the period the maker pays for a defect, 10 years or 150,000 miles for 2020 and newer Toyota hybrids. Toyota Canada says its hybrid batteries are designed to last the life of the vehicle, and many reported problems came after 8 years."
+    },
+    {
+      "question": "How do I know how much life my hybrid battery has left?",
+      "answer": "Read the battery block voltages and stored codes with a hybrid-capable OBD2 scan tool, and track fuel economy over time. A wide spread between blocks or a falling average points to a weakening pack. A hybrid shop can run a full capacity test."
+    }
+  ],
+  "sources": [
+    {
+      "name": "NHTSA complaints API, complaints by vehicle (396 make, model and year requests pulled December 20, 2026)",
+      "url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=TOYOTA&model=PRIUS&modelYear=2010"
+    },
+    {
+      "name": "Idaho National Laboratory: 2010 Toyota Prius VIN 6063 and VIN 0462 hybrid battery test results (INL/EXT-13-28026 and -28025)",
+      "url": "https://www.energy.gov/sites/default/files/2014/02/f8/batterygenIIIprius6063.pdf"
+    },
+    {
+      "name": "Idaho National Laboratory hybrid battery test results for DOE: 2006 Highlander Hybrid and RX 400h, 2007 Camry Hybrid and Altima Hybrid, 2010 Fusion Hybrid and Insight, 2011 Sonata Hybrid (OSTI; one report per car)",
+      "url": "https://www.osti.gov/servlets/purl/974796"
+    },
+    {
+      "name": "Toyota T-SB-0074-20: battery codes P0A80 and P0A7F due to dust or debris in the HV battery cooling fan or filter (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10179698-9999.pdf"
+    },
+    {
+      "name": "Toyota Canada: Hybrid electric batteries, what to know",
+      "url": "https://www.toyota.ca/en/connect/2022/hybrid-electric-batteries/"
+    },
+    {
+      "name": "Toyota pressroom: Toyota extends battery warranty for model year 2020 hybrid, plug-in and fuel cell vehicles (October 10, 2019)",
+      "url": "https://pressroom.toyota.com/toyota-extends-battery-warranty-for-model-year-2020-hybrid-plug-in-and-fuel-cell-electric-vehicles/"
+    },
+    {
+      "name": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026): hybrid battery type (evMotor)",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "Get Eco Driver analysis and arithmetic: complaint ages, shares and medians from the NHTSA pulls; INL medians"
+    }
+  ]
+}
