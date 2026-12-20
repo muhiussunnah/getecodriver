@@ -1,0 +1,78 @@
+{
+  "file": "../assets/images/honda-cr-v-gas-tank-size-range.webp",
+  "slug": "honda-cr-v-gas-tank-size",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Honda CR-V, 2001-2027: miles per full tank",
+  "title": "A Honda CR-V goes 321 to 560 miles on one tank",
+  "subtitle": "Honda tank size x EPA city and highway MPG (bar ends), with combined miles. EPA data as of Nov 2026.",
+  "blocks": [
+    {
+      "title": "Miles per full tank, city to highway, with the combined figure",
+      "type": "ranges",
+      "unit": "",
+      "min": 250,
+      "max": 650,
+      "items": [
+        {
+          "label": "2023-2027 Hybrid FWD, 14.0 gal",
+          "lo": 504,
+          "hi": 602,
+          "text": "560 combined",
+          "tone": "ok"
+        },
+        {
+          "label": "2020-2022 Hybrid AWD, 14.0 gal",
+          "lo": 490,
+          "hi": 560,
+          "text": "532 combined",
+          "tone": "ok"
+        },
+        {
+          "label": "2023-2027 Hybrid AWD, 14.0 gal",
+          "lo": 476,
+          "hi": 560,
+          "text": "518 combined",
+          "tone": "ok"
+        },
+        {
+          "label": "2026-2027 Hybrid TrailSport, 14.0 gal",
+          "lo": 462,
+          "hi": 532,
+          "text": "490 combined",
+          "tone": "teal"
+        },
+        {
+          "label": "2015 2.4L 2WD, 15.3 gal",
+          "lo": 413.1,
+          "hi": 504.9,
+          "text": "444 combined",
+          "tone": "teal"
+        },
+        {
+          "label": "2026-2027 1.5L Turbo FWD, 14.0 gal",
+          "lo": 392,
+          "hi": 462,
+          "text": "420 combined",
+          "tone": "warn"
+        },
+        {
+          "label": "2026-2027 1.5L Turbo AWD, 14.0 gal",
+          "lo": 378,
+          "hi": 434,
+          "text": "406 combined",
+          "tone": "warn"
+        },
+        {
+          "label": "2001 2.0L 4WD, 15.3 gal",
+          "lo": 290.7,
+          "hi": 351.9,
+          "text": "321 combined",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "Honda CR-V spec sheets 2001-2027 (hondanews.com); EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy). Miles: our arithmetic"
+}

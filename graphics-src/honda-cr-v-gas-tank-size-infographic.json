@@ -1,0 +1,184 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/honda-cr-v-gas-tank-size-infographic.webp",
+  "slug": "honda-cr-v-gas-tank-size",
+  "kicker": "Honda CR-V gas tank size",
+  "title": "Honda CR-V fuel tank, range and fill-up cost",
+  "subtitle": "Honda's tank figure for every model year, miles per tank for gas and Hybrid versions and what a full tank costs by state.",
+  "hero": {
+    "value": "14.0 gallons",
+    "label": "the tank on every 2017-2027 Honda CR-V, gas and Hybrid, in Honda's spec sheets",
+    "note": "2001-2016: 15.3 gallons (58 L) on every CR-V. Honda lists one figure per year for every trim and drive."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Tank size by model year",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Gas",
+        "Hybrid"
+      ],
+      "rows": [
+        [
+          "2001-2016",
+          "15.3 gal",
+          "None"
+        ],
+        [
+          "2017-2019",
+          "14.0 gal",
+          "None"
+        ],
+        [
+          "2020-2022",
+          "14.0 gal",
+          "14.0 gal"
+        ],
+        [
+          "2023-2027",
+          "14.0 gal",
+          "14.0 gal"
+        ]
+      ],
+      "note": "Honda CR-V spec sheets, hondanews.com, 2001-2027. EPA data lists the Hybrid from 2020."
+    },
+    {
+      "type": "bars",
+      "title": "Miles per full tank, EPA combined",
+      "icon": "car",
+      "unit": "",
+      "max": 600,
+      "items": [
+        {
+          "label": "2023-2027 Hybrid FWD",
+          "value": 560,
+          "text": "560",
+          "tone": "green"
+        },
+        {
+          "label": "2023-2027 Hybrid AWD",
+          "value": 518,
+          "text": "518",
+          "tone": "green"
+        },
+        {
+          "label": "2015-2016 2.4L 2WD (15.3 gal)",
+          "value": 443.7,
+          "text": "444",
+          "tone": "blue"
+        },
+        {
+          "label": "2026-2027 1.5L Turbo FWD",
+          "value": 420,
+          "text": "420",
+          "tone": "blue"
+        },
+        {
+          "label": "2026-2027 1.5L Turbo AWD",
+          "value": 406,
+          "text": "406",
+          "tone": "amber"
+        },
+        {
+          "label": "2001 2.0L (15.3 gal)",
+          "value": 321.3,
+          "text": "321",
+          "tone": "red"
+        }
+      ],
+      "note": "Tank gallons x EPA combined MPG (our arithmetic). Same 14.0-gallon tank: the Hybrid FWD goes 140 miles farther than the gas FWD."
+    },
+    {
+      "type": "bars",
+      "title": "Cost to fill 14.0 gallons of regular",
+      "icon": "dollar",
+      "unit": "",
+      "max": 80,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 77.61,
+          "text": "$77.61",
+          "tone": "red"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 73.11,
+          "text": "$73.11",
+          "tone": "red"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 61.32,
+          "text": "$61.32",
+          "tone": "amber"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 48.08,
+          "text": "$48.08",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 41.16,
+          "text": "$41.16",
+          "tone": "green"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 40.72,
+          "text": "$40.72",
+          "tone": "green"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 40.41,
+          "text": "$40.41",
+          "tone": "green"
+        }
+      ],
+      "note": "AAA state averages on December 12, 2026 (our arithmetic). The 15.3-gallon tank of 2001-2016: $52.54 at the US average."
+    },
+    {
+      "type": "stats",
+      "title": "What a quarter tank leaves, 2026-2027",
+      "icon": "drop",
+      "items": [
+        {
+          "value": "105 mi",
+          "label": "Gas 1.5L Turbo FWD: 3.5 gallons at 30 MPG",
+          "icon": "car",
+          "tone": "blue"
+        },
+        {
+          "value": "140 mi",
+          "label": "Hybrid FWD: 3.5 gallons at 40 MPG",
+          "icon": "car",
+          "tone": "green"
+        },
+        {
+          "value": "36 vs 48",
+          "label": "Fill-ups a year at 15,000 miles, Hybrid FWD against gas FWD",
+          "icon": "clock",
+          "tone": "green"
+        }
+      ],
+      "note": "Our arithmetic at EPA combined MPG, refuelling at a quarter tank."
+    },
+    {
+      "type": "fact",
+      "title": "Refuel by a quarter tank",
+      "icon": "alert",
+      "tone": "amber",
+      "text": "Range per tank is an estimate from label MPG. Cold weather, speed and roof loads cut real MPG, and the last quarter is where that matters most. Do not plan on the last gallons, and do not run the tank dry."
+    }
+  ],
+  "sources": [
+    "Honda newsroom: CR-V spec sheets, 2001-2027",
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026"
+  ]
+}
