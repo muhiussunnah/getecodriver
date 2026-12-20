@@ -1,0 +1,237 @@
+{
+  "slug": "kia-ev9-range",
+  "title": "Kia EV9 Range: 230 to 305 Miles by Trim, Highway and Winter",
+  "categorySlug": "ev-charging-and-range",
+  "categoryName": "EV Charging & Range",
+  "type": "info",
+  "calculator": "ev-range-cost",
+  "calculatorOptions": {
+    "title": "Kia EV9 range and charging cost calculator",
+    "trims": [
+      {
+        "name": "2026-2027 EV9 Wind or Land AWD",
+        "range": 283,
+        "kwh100": 40.0,
+        "battery": 99.8,
+        "selected": true
+      },
+      {
+        "name": "2026-2027 EV9 Light Long Range RWD",
+        "range": 305,
+        "kwh100": 38.0,
+        "battery": 99.8
+      },
+      {
+        "name": "2026-2027 EV9 GT-Line AWD",
+        "range": 280,
+        "kwh100": 41.0,
+        "battery": 99.8
+      },
+      {
+        "name": "2024-2027 EV9 Light RWD (Standard Range)",
+        "range": 230,
+        "kwh100": 38.0,
+        "battery": 76.1
+      },
+      {
+        "name": "2026 EV9 GT AWD",
+        "range": 260,
+        "kwh100": 43.0
+      },
+      {
+        "name": "2024-2025 EV9 Wind or Land AWD",
+        "range": 280,
+        "kwh100": 41.0,
+        "battery": 99.8
+      },
+      {
+        "name": "2024-2025 EV9 Light Long Range RWD",
+        "range": 304,
+        "kwh100": 38.0,
+        "battery": 99.8
+      },
+      {
+        "name": "2024-2025 EV9 GT-Line AWD",
+        "range": 270,
+        "kwh100": 42.0,
+        "battery": 99.8
+      }
+    ],
+    "miles": 15000,
+    "gasMpg": 20,
+    "gasName": "Kia Telluride AWD",
+    "coldLoss": [
+      {
+        "label": "at 32°F",
+        "loss": 24
+      },
+      {
+        "label": "at 20°F",
+        "loss": 34
+      }
+    ],
+    "help": "Pick your EV9, then your state, or type the price per kWh from your power bill. Set the miles you drive a year. If you charge at public fast chargers, enter the share of your charging done there and the price per kWh you pay. The gas car starts as a 20 MPG 2027 Kia Telluride AWD with the gas engine: type 22 for the front-wheel-drive Telluride, 31 for the Telluride Hybrid AWD or 33 for the Hybrid FWD.",
+    "note": "Estimate, not a quote. Range and kWh per 100 miles are EPA ratings (EPA data as of November 2026); the 76.1 and 99.8 kWh battery sizes are Kia's figures. A full charge = EPA range x kWh per 100 miles; the EPA figure is measured at the wall, so charging losses are included. Electricity: EIA average residential price by state, January to September 2026 (Electric Power Monthly, table 5.6.B); US average 18.19 cents per kWh. Gas: AAA state averages for regular on December 12, 2026; US average $3.434. 20 MPG is the EPA combined rating of the 2027 Kia Telluride AWD with the gas engine. 15,000 miles a year is the basis of fueleconomy.gov's annual fuel cost. Fast charging is priced at the same kWh per mile, a simplification, and has no default price because networks set their own. Cold-weather range applies Recurrent's 2026 owner data for the EV9 (76% of range kept at 32°F, 66% at 20°F) to the EPA range; it is an estimate, not a measurement. Towing and a full load of passengers and cargo are not modeled. A minus sign on the saving means electricity costs more than gas."
+  },
+  "description": "The 2026-2027 Kia EV9 is rated 230 to 305 miles, the 2024-2025 up to 304. Highway and winter range, cost per charge against a Telluride, and charge times.",
+  "datePublished": "2026-12-31T11:12:00+00:00",
+  "dateModified": "2026-12-31T11:12:00+00:00",
+  "readTime": "21 min read",
+  "products": [
+    {
+      "key": "chargepoint-home-flex",
+      "score": 9.5,
+      "bestFor": "A 48-amp setting, the current behind Kia's Level 2 time"
+    },
+    {
+      "key": "emporia-level-2-charger",
+      "score": 9.3,
+      "bestFor": "Overnight charging on a schedule"
+    },
+    {
+      "key": "emporia-vue-3-energy-monitor",
+      "score": 9.0
+    },
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>The calculator on this page turns any Kia EV9 into the cost of a full charge, a mile and a year at your state's electricity price, next to a gas or hybrid Kia Telluride from the same EPA size class. It also estimates winter range from Recurrent's owner data for the EV9, so the answer goes beyond the 230 to 305 miles on the window sticker.</p><p>The tables below cover every EPA rating from 2024 to 2027 with the city and highway range behind it, Kia's battery and charging figures, and rival large electric SUVs. Prices are EIA's home electricity averages for January to September 2026 and AAA's gas prices on December 12, 2026. For home charging, a {{link:chargepoint-home-flex|48-amp Level 2 charger}} matches the rate behind Kia's 8 hour 45 minute figure.</p>",
+  "directAnswer": "The EPA rates the 2026 and 2027 Kia EV9 at 305 miles of range as the rear-drive Light Long Range, 283 miles as the all-wheel-drive Wind and Land, 280 as the GT-Line and 230 as the Light with the 76.1 kWh battery; the 2026 GT is rated 260. The 2024 and 2025 EV9 is rated 230 to 304 miles (EPA data as of November 2026).",
+  "keyTakeaways": [
+    "<b>By trim:</b> 305 miles (Light Long Range RWD), 283 (Wind, Land AWD), 280 (GT-Line), 260 (2026 GT) and 230 (Light) for 2026-2027; 304, 280, 270 and 230 for 2024-2025 (EPA data as of November 2026).",
+    "<b>Highway:</b> the Wind and Land are rated 311 miles in the city and 249 on the highway; every 2026 EV9 but the GT loses 20% to 23% from city to highway, against a 14.6% median for 2026 electric SUVs (our analysis of EPA data).",
+    "<b>Full charge:</b> 113.2 kWh from the wall for the Wind or Land, $20.59 at the 18.19-cent US home average, or 7.3 cents a mile (our arithmetic).",
+    "<b>Against a Telluride:</b> over 15,000 miles the Wind or Land costs $1,091 to charge at home, $1,484 less than a 20 MPG gas Telluride AWD and $570 less than the 31 MPG hybrid, which costs less in 4 states (our arithmetic).",
+    "<b>Winter:</b> Recurrent's owner data has the EV9 keeping 76% of its range at 32&deg;F and 66% at 20&deg;F, about 215 and 187 miles for the Wind or Land (our estimate)."
+  ],
+  "sections": [
+    {
+      "heading": "What is the Kia EV9 range for each trim and model year?",
+      "content": "<p>The 2026 and 2027 Kia EV9 range is 305 miles for the rear-wheel-drive Light Long Range, 283 miles for the all-wheel-drive Wind and Land, 280 miles for the GT-Line and 230 miles for the Light with the smaller battery. The 2026-only EV9 GT is rated 260 miles, and the 2024 and 2025 Kia EV9 range runs from 230 to 304 miles (EPA data as of November 2026).</p><p>Kia EV9 miles per charge depend on two things that the table keeps apart: the size of the battery and the energy each version uses per mile. The EPA and DOE file holds 17 EV9 rows for the 2024 to 2027 model years; versions with the same ratings in several years are shown once (our analysis of EPA data). City and highway range are the EPA's own columns, and the label is their blend at 55% city and 45% highway: 0.55 &times; 311 + 0.45 &times; 249 = 283.1 miles for the Wind and Land.</p><div class=\"scroll\"><table><thead><tr><th>Model years</th><th>Trim</th><th>Drive</th><th>EPA range (label)</th><th>City range</th><th>Highway range</th><th>MPGe city / hwy / combined</th><th>kWh per 100 mi</th><th>kWh from the wall, full charge</th></tr></thead><tbody><tr><td>2026-2027</td><td>Light Long Range (EPA: Long Range RWD)</td><td>RWD</td><td>305 miles</td><td>337</td><td>266</td><td>100 / 78 / 89</td><td>38.0</td><td>115.9</td></tr><tr><td>2026-2027</td><td>Wind, Land (EPA: Long Range AWD)</td><td>AWD</td><td>283 miles</td><td>311</td><td>249</td><td>94 / 75 / 84</td><td>40.0</td><td>113.2</td></tr><tr><td>2026-2027</td><td>GT-Line (EPA: Long Range AWD GT-Line)</td><td>AWD</td><td>280 miles</td><td>310</td><td>244</td><td>92 / 72 / 82</td><td>41.0</td><td>114.8</td></tr><tr><td>2026</td><td>GT (EPA: EV9 GT)</td><td>AWD</td><td>260 miles</td><td>279</td><td>237</td><td>83 / 72 / 78</td><td>43.0</td><td>111.8</td></tr><tr><td>2026-2027</td><td>Light (EPA: Standard Range RWD)</td><td>RWD</td><td>230 miles</td><td>256</td><td>198</td><td>101 / 76 / 88</td><td>38.0</td><td>87.4</td></tr><tr><td>2024-2025</td><td>Light Long Range</td><td>RWD</td><td>304 miles</td><td>336</td><td>265</td><td>100 / 78 / 89</td><td>38.0</td><td>115.5</td></tr><tr><td>2024-2025</td><td>Wind, Land</td><td>AWD</td><td>280 miles</td><td>304</td><td>250</td><td>91 / 75 / 83</td><td>41.0</td><td>114.8</td></tr><tr><td>2024-2025</td><td>GT-Line</td><td>AWD</td><td>270 miles</td><td>295</td><td>239</td><td>88 / 72 / 80</td><td>42.0</td><td>113.4</td></tr><tr><td>2024-2025</td><td>Light</td><td>RWD</td><td>230 miles</td><td>256</td><td>198</td><td>99 / 77 / 88</td><td>38.0</td><td>87.4</td></tr></tbody></table></div><p>The 2027 rows repeat the 2026 label range and combined MPGe but list a different city and highway split (323 and 246 miles for the Wind and Land). Blended 55/45, the 2027 splits come to 3 to 5 miles more than their labels, while the 2026 splits match within 0.3 miles, so the table shows the 2026 split. The file does not say why the 2027 figures differ.</p><p>Three patterns stand out (our analysis of EPA data):</p><ul><li><b>The big battery adds 75 miles and changes nothing else.</b> The Light and the Light Long Range both use 38.0 kWh per 100 miles. Kia lists their batteries at 76.1 and 99.8 kWh, 31.1% more energy, and the range grows by 32.6%, from 230 to 305 miles.</li><li><b>All-wheel drive costs 22 miles.</b> The Wind and Land use 40.0 kWh per 100 miles, 5.3% more than the rear-drive Light Long Range, so the same 99.8 kWh battery carries them 283 miles instead of 305.</li><li><b>Highway driving costs the EV9 more than most electric SUVs.</b> Every 2026 EV9 except the GT is rated 20% to 23% lower on the highway than in the city (the GT 15%). Across the 191 electric SUV rows for 2026 whose city and highway figures match their label within a mile, the median gap is 14.6%, and only two rows, both Hyundai Ioniq 5 versions, lose more than the EV9 Light's 22.7%.</li></ul><p>How much energy is a full charge? The EPA measures kWh per 100 miles at the wall outlet, so its figure already includes the losses in the charging cable and the on-board charger. Label range times that figure gives the energy from the wall for a full charge (our arithmetic): 283 miles &times; 40.0 kWh &divide; 100 = 113.2 kWh for the Wind and Land. Kia's 99.8 kWh battery is 88% of that. The rest is charging loss plus any gap between the listed and the usable capacity, which neither source splits out.</p><p>At 18.19 cents per kWh, the average price US homes paid from January to September 2026 (EIA), those 113.2 kWh cost $20.59, or 7.3 cents a mile. A year of 15,000 miles takes 6,000 kWh, $1,091. A 2027 Kia Telluride AWD with the gas engine, rated 20 MPG combined, burns 14.15 gallons over the same 283 miles: $48.59 at AAA prices on December 12, 2026 ($3.434 a gallon). Its 750 gallons a year cost $2,576, so the EV9 saves $1,484, and a gas SUV would need 47.2 MPG to match the EV9's cost per mile. The calculator below starts from these figures; pick your EV9 and your state.</p>"
+    },
+    {
+      "heading": "How much does it cost to charge a Kia EV9, and is it cheaper than a Telluride?",
+      "content": "<p>A full charge of an EV9 Wind or Land costs $20.59 at the US average home price, from $14.29 in North Dakota to $52.80 in Hawaii. Over 15,000 miles that is $1,091 of electricity, against $2,576 of gas for a Kia Telluride AWD and $1,662 for a Telluride Hybrid AWD (our arithmetic from EIA and AAA prices).</p><figure class=\"diagram\"><img src=\"/assets/images/kia-ev9-range-charging-vs-gas.webp\" alt=\"Diagram: yearly energy cost over 15,000 miles of a Kia EV9 Wind or Land AWD charged at home (40.0 kWh per 100 miles, EIA residential electricity prices for January to September 2026) against a 20 MPG gas Kia Telluride AWD at AAA regular prices on December 12, 2026. Nevada $801 vs $3,285, saves $2,484; Washington $868 vs $3,181, saves $2,313; Oregon $929 vs $2,915, saves $1,986; US average $1,091 vs $2,576, saves $1,484; Massachusetts $1,816 vs $2,630, saves $814; Rhode Island $1,748 vs $2,558, saves $810; Maine $1,820 vs $2,621, saves $801.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Each bar runs from the EV9 Wind or Land's yearly home-charging cost (left) to the gas Telluride AWD's yearly fuel cost (right), for the three states with the biggest gap and the three with the smallest; our arithmetic from EPA ratings, EIA electricity and AAA gas prices.</figcaption></figure><p>Why compare it with a Telluride? Both are three-row Kia SUVs, and the 2027 Telluride rows sit in the same EPA size class as the EV9, Standard Sport Utility Vehicle, with two- and four-wheel-drive versions. Every 2027 Telluride in the file uses a 2.5-liter four-cylinder engine, with or without the hybrid system. The table sets the 2027 EV9 against each 2027 Telluride at 15,000 miles, 18.19 cents per kWh and $3.434 a gallon (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>2027 Kia, 15,000 miles at US average prices</th><th>EPA combined rating</th><th>Energy a year</th><th>Cost a year</th><th>Cents per mile</th></tr></thead><tbody><tr><td>EV9 Light or Light Long Range RWD</td><td>38.0 kWh per 100 mi</td><td>5,700 kWh</td><td>$1,037</td><td>6.9</td></tr><tr><td>EV9 Wind or Land AWD</td><td>40.0 kWh per 100 mi</td><td>6,000 kWh</td><td>$1,091</td><td>7.3</td></tr><tr><td>EV9 GT-Line AWD</td><td>41.0 kWh per 100 mi</td><td>6,150 kWh</td><td>$1,119</td><td>7.5</td></tr><tr><td>Telluride FE Hybrid FWD</td><td>35 MPG</td><td>428.6 gal</td><td>$1,472</td><td>9.8</td></tr><tr><td>Telluride Hybrid FWD</td><td>33 MPG</td><td>454.5 gal</td><td>$1,561</td><td>10.4</td></tr><tr><td>Telluride Hybrid AWD</td><td>31 MPG</td><td>483.9 gal</td><td>$1,662</td><td>11.1</td></tr><tr><td>Telluride FWD, gas engine</td><td>22 MPG</td><td>681.8 gal</td><td>$2,341</td><td>15.6</td></tr><tr><td>Telluride AWD, gas engine</td><td>20 MPG</td><td>750.0 gal</td><td>$2,576</td><td>17.2</td></tr><tr><td>Telluride X-Pro AWD, gas engine</td><td>19 MPG</td><td>789.5 gal</td><td>$2,711</td><td>18.1</td></tr></tbody></table></div><p>The rear-drive EV9s cost $1,037 a year to charge and the GT-Line $1,119. The thriftiest Telluride, the front-drive FE Hybrid at 35 MPG, still costs $1,472 to fuel. Local prices swing the result more than the choice of trim, so the next table prices the Wind or Land against both all-wheel-drive Tellurides in the states at either end and in the largest ones.</p><div class=\"scroll\"><table><thead><tr><th>State: home electricity per kWh, regular gas per gallon</th><th>Full charge at home</th><th>EV9 Wind or Land a year</th><th>Telluride AWD a year (20 MPG)</th><th>EV9 saves</th><th>Telluride Hybrid AWD a year (31 MPG)</th><th>EV9 against the hybrid</th></tr></thead><tbody><tr><td>Nevada: 13.35&cent;, $4.380</td><td>$15.11</td><td>$801</td><td>$3,285</td><td>$2,484</td><td>$2,119</td><td>$1,318 less</td></tr><tr><td>Washington: 14.47&cent;, $4.242</td><td>$16.38</td><td>$868</td><td>$3,181</td><td>$2,313</td><td>$2,053</td><td>$1,184 less</td></tr><tr><td>Oregon: 15.49&cent;, $3.887</td><td>$17.53</td><td>$929</td><td>$2,915</td><td>$1,986</td><td>$1,881</td><td>$952 less</td></tr><tr><td>California: 32.35&cent;, $5.222</td><td>$36.62</td><td>$1,941</td><td>$3,916</td><td>$1,975</td><td>$2,527</td><td>$586 less</td></tr><tr><td>Arizona: 15.30&cent;, $3.634</td><td>$17.32</td><td>$918</td><td>$2,725</td><td>$1,807</td><td>$1,758</td><td>$840 less</td></tr><tr><td>Texas: 16.01&cent;, $2.971</td><td>$18.12</td><td>$961</td><td>$2,228</td><td>$1,267</td><td>$1,437</td><td>$477 less</td></tr><tr><td>Florida: 15.25&cent;, $3.329</td><td>$17.26</td><td>$915</td><td>$2,497</td><td>$1,582</td><td>$1,611</td><td>$696 less</td></tr><tr><td><b>US average: 18.19&cent;, $3.434</b></td><td><b>$20.59</b></td><td><b>$1,091</b></td><td><b>$2,576</b></td><td><b>$1,484</b></td><td><b>$1,662</b></td><td><b>$570 less</b></td></tr><tr><td>New York: 29.17&cent;, $3.741</td><td>$33.02</td><td>$1,750</td><td>$2,806</td><td>$1,055</td><td>$1,810</td><td>$60 less</td></tr><tr><td>New Hampshire: 27.12&cent;, $3.486</td><td>$30.70</td><td>$1,627</td><td>$2,614</td><td>$987</td><td>$1,687</td><td>$59 less</td></tr><tr><td>Rhode Island: 29.14&cent;, $3.411</td><td>$32.99</td><td>$1,748</td><td>$2,558</td><td>$810</td><td>$1,650</td><td>$98 more</td></tr><tr><td>Massachusetts: 30.27&cent;, $3.506</td><td>$34.27</td><td>$1,816</td><td>$2,630</td><td>$814</td><td>$1,697</td><td>$120 more</td></tr><tr><td>Maine: 30.33&cent;, $3.495</td><td>$34.33</td><td>$1,820</td><td>$2,621</td><td>$801</td><td>$1,691</td><td>$129 more</td></tr><tr><td>Hawaii: 46.64&cent;, $5.543</td><td>$52.80</td><td>$2,798</td><td>$4,158</td><td>$1,359</td><td>$2,682</td><td>$116 more</td></tr></tbody></table></div><p><b>Where the EV9 saves most and least.</b> Home charging beats the gas Telluride AWD in all 50 states and the District of Columbia. The gap is widest in Nevada ($2,484 a year), Washington ($2,313) and Oregon ($1,986), and narrowest in Maine ($801), Rhode Island ($810) and Massachusetts ($814). California comes fourth, at $1,975, even though its homes pay 32.35 cents per kWh: its regular gas, at $5.222, is the dearest in AAA's list after Hawaii's (our arithmetic).</p><p><b>Against the hybrid, four states flip.</b> The 31 MPG Telluride Hybrid AWD costs less to fuel than a home-charged EV9 Wind or Land in Maine ($129 a year less), Massachusetts ($120), Hawaii ($116) and Rhode Island ($98). In New Hampshire and New York the EV9 stays ahead by only $59 and $60. Nationally it saves $570 over the hybrid. At $3.434 a gallon the EV9 Wind or Land is cheaper per mile than the gas Telluride AWD while electricity costs less than 42.9 cents per kWh, and cheaper than the hybrid below 27.7 cents (our arithmetic). Other three-row hybrids are rated on our <a href=\"/toyota-highlander-mpg/\">Toyota Highlander MPG</a> page.</p><p><b>The same thresholds apply at public chargers.</b> Fast-charging networks set their own prices per kWh. Paying more than about 43 cents makes a fast-charged EV9 mile dearer than a gas Telluride mile at the national average gas price; paying more than about 28 cents makes it dearer than a hybrid mile. Enter the share of your charging done in public and the price you pay in the calculator to see your own blend.</p><p>The figures above assume the EPA's energy per mile. What your EV9 really draws shows up on an energy monitor clamped to the charger circuit, session by session; any work inside the breaker panel is a job for a licensed electrician.</p>{{product:emporia-vue-3-energy-monitor}}"
+    },
+    {
+      "heading": "Which Kia EV9 has the longest range, and what separates the trims?",
+      "content": "<p>The 2026-2027 EV9 Light Long Range has the longest range, 305 miles, with one motor at the rear wheels and the 99.8 kWh battery. The Light, with the 76.1 kWh battery, has the shortest, 230 miles, and its rating has not changed since 2024 (EPA data as of November 2026).</p><p>The table pairs each 2027 trim's EPA rating with Kia's own figures for battery, power, wheels, weight and list price. Kia's prices exclude destination and handling charges.</p><div class=\"scroll\"><table><thead><tr><th>2027 trim (Kia)</th><th>Drive and power</th><th>Battery</th><th>Wheels</th><th>Curb weight</th><th>EPA range</th><th>kWh per 100 mi</th><th>MSRP (kia.com, Dec 20, 2026)</th></tr></thead><tbody><tr><td>Light</td><td>RWD, 215 hp</td><td>76.1 kWh</td><td>19-inch</td><td>5,106 lb</td><td>230 miles</td><td>38.0</td><td>$54,990</td></tr><tr><td>Light Long Range</td><td>RWD, 201 hp</td><td>99.8 kWh</td><td>19-inch</td><td>5,326-5,370 lb</td><td>305 miles</td><td>38.0</td><td>$57,990</td></tr><tr><td>Wind</td><td>AWD, 379 hp</td><td>99.8 kWh</td><td>19-inch</td><td>5,714 lb</td><td>283 miles</td><td>40.0</td><td>$64,090</td></tr><tr><td>Land</td><td>AWD, 379 hp</td><td>99.8 kWh</td><td>20-inch</td><td>5,776-5,818 lb</td><td>283 miles</td><td>40.0</td><td>$69,990</td></tr><tr><td>GT-Line</td><td>AWD, 379 hp</td><td>99.8 kWh</td><td>21-inch</td><td>5,811-5,851 lb</td><td>280 miles</td><td>41.0</td><td>$71,990</td></tr></tbody></table></div><p>Four differences explain the spread (our analysis of EPA data and Kia's specifications):</p><ul><li><b>Battery.</b> The Light Long Range carries a pack Kia lists at 1,248.9 lb against 1,021.4 lb in the Light, and the whole SUV weighs 220 lb more, yet both use 38.0 kWh per 100 miles. At 2027 list prices the extra 75 miles cost $3,000, or $40 per mile of rated range (our arithmetic).</li><li><b>Drive.</b> The second motor in the Wind, Land and GT-Line lifts output from 201 to 379 hp and adds 388 lb, Wind against the lightest Light Long Range. It also adds 2.0 kWh per 100 miles, worth $55 a year over 15,000 miles at the US average (our arithmetic).</li><li><b>Wheels.</b> The Wind on 19-inch wheels and the Land on 20-inch wheels share one EPA row and one rating, 283 miles. The GT-Line on 21-inch wheels is rated 280 miles and 41.0 kWh per 100 miles, 2.5% more energy per mile.</li><li><b>The GT.</b> The 2026 EV9 GT has its own motors in the EPA file (139 and 235 kW) and uses 43.0 kWh per 100 miles, 7.5% more than the Wind and Land, for 260 miles. Kia's 2027 lineup lists five trims without it, and the EPA file has no 2027 GT row.</li></ul><p><b>How the ratings changed by model year.</b> The 2024 and 2025 ratings are identical. For 2026 the Wind and Land gained 3 miles and the GT-Line 10, each using 1.0 kWh less per 100 miles, and the Light Long Range gained 1 mile. The 2027 ratings repeat 2026.</p><div class=\"scroll\"><table><thead><tr><th>Version</th><th>2024-2025 range</th><th>2026-2027 range</th><th>Change</th><th>2024-2025 kWh per 100 mi</th><th>2026-2027 kWh per 100 mi</th></tr></thead><tbody><tr><td>Light (Standard Range RWD)</td><td>230 miles</td><td>230 miles</td><td>none</td><td>38.0</td><td>38.0</td></tr><tr><td>Light Long Range RWD</td><td>304 miles</td><td>305 miles</td><td>+1 mile</td><td>38.0</td><td>38.0</td></tr><tr><td>Wind, Land AWD</td><td>280 miles</td><td>283 miles</td><td>+3 miles</td><td>41.0</td><td>40.0</td></tr><tr><td>GT-Line AWD</td><td>270 miles</td><td>280 miles</td><td>+10 miles</td><td>42.0</td><td>41.0</td></tr><tr><td>GT AWD</td><td>not offered</td><td>260 miles (2026 only)</td><td>new for 2026</td><td>-</td><td>43.0</td></tr></tbody></table></div><p>Kia's specification pages for 2025 and 2026 list the same battery sizes, the same 379 hp for the all-wheel-drive trims and 21-inch wheels on the GT-Line, so neither they nor the EPA file explain the 2026 gain. In running cost it is small: the GT-Line's 1.0 kWh less per 100 miles is worth $27 a year over 15,000 miles (our arithmetic). For a used 2024 EV9, Kia's own figures list 280 miles for the Wind and Land with 20-inch wheels, the same as the EPA row.</p>"
+    },
+    {
+      "heading": "How far does a Kia EV9 go on the highway and in winter?",
+      "content": "<p>On the EPA's highway figure a 2026-2027 EV9 Wind or Land goes 249 miles, 12% short of its 283-mile label. At a steady 75 mph we estimate about 241 miles, and Recurrent's owner data for the EV9 points to about 215 miles at 32&deg;F and about 187 at 20&deg;F (our estimates from published percentages).</p><p>The table applies the same published percentages to four versions. These are estimates, not test results; we did not drive an EV9. Oak Ridge National Laboratory found window-sticker range a reasonable value for steady 65 mph driving, with range falling by a median of about 15% for each 10 mph above that. Because the EV9 loses more between city and highway than most electric SUVs, the median may flatter it, so read the 75 mph row as an upper estimate.</p><div class=\"scroll\"><table><thead><tr><th>Condition</th><th>Published figure</th><th>Source</th><th>Light Long Range RWD</th><th>Wind, Land AWD</th><th>GT-Line AWD</th><th>Light RWD</th></tr></thead><tbody><tr><td>EPA label range (55% city, 45% highway)</td><td>Rating</td><td>EPA data</td><td>305 miles</td><td>283 miles</td><td>280 miles</td><td>230 miles</td></tr><tr><td>EPA city range</td><td>Rating</td><td>EPA data</td><td>337</td><td>311</td><td>310</td><td>256</td></tr><tr><td>EPA highway range</td><td>Rating</td><td>EPA data</td><td>266</td><td>249</td><td>244</td><td>198</td></tr><tr><td>Steady 65 mph, mild weather</td><td>Label range is a reasonable value</td><td>ORNL</td><td>about 305</td><td>about 283</td><td>about 280</td><td>about 230</td></tr><tr><td>Steady 75 mph, mild weather</td><td>About 15% less range per 10 mph</td><td>ORNL</td><td>about 259</td><td>about 241</td><td>about 238</td><td>about 196</td></tr><tr><td>32&deg;F, as owners drive</td><td>EV9 keeps 76% of its best range</td><td>Recurrent</td><td>about 232</td><td>about 215</td><td>about 213</td><td>about 175</td></tr><tr><td>20&deg;F, as owners drive</td><td>EV9 keeps 66% of its best range</td><td>Recurrent</td><td>about 201</td><td>about 187</td><td>about 185</td><td>about 152</td></tr><tr><td>0&deg;F highway, cabin at 72&deg;F</td><td>39% less range (lab, other EVs)</td><td>DOE and Argonne</td><td>about 186</td><td>about 173</td><td>about 171</td><td>about 140</td></tr><tr><td>0&deg;F city with idling, cabin at 72&deg;F</td><td>59% less range (lab, other EVs)</td><td>DOE and Argonne</td><td>about 125</td><td>about 116</td><td>about 115</td><td>about 94</td></tr></tbody></table></div><p>Recurrent's 2026 winter study uses driving data from more than 59,000 EVs and compares each model with its own best range, usually reached between 70&deg;F and 80&deg;F, not with the EPA label. The EV9 keeps 76% of that range at 32&deg;F and 66% at 20&deg;F, a little below the 43-model average of 78% and 69%. For deep cold, DOE and Argonne lab tests on other EVs found 39% less range on the highway at 0&deg;F and 59% less in city driving with idling, with the cabin heated to 72&deg;F. Our <a href=\"/how-much-does-cold-weather-reduce-ev-range/\">guide to how much cold weather reduces EV range</a> covers the causes and the full Recurrent ranking; fueleconomy.gov adds that preheating the cabin while plugged in can extend range.</p><p><b>Planning a winter trip.</b> Fast-charging stops usually run from about 10% to 80%, 70% of the battery. For the Wind or Land that window is about 198 miles of rated range, about 174 at the EPA highway rate and about 131 at 20&deg;F (our arithmetic). None of these estimates allows for towing, a roof box or a full load of passengers and cargo.</p><p>Cold air also lowers tire pressure, so check the tires against the pressure on the driver's door placard when the weather turns.</p>{{product:astroai-digital-tire-gauge}}"
+    },
+    {
+      "heading": "How long does it take to charge a Kia EV9?",
+      "content": "<p>On an 11 kW Level 2 station at 240 volts and 48 amps, Kia lists 8 hours 45 minutes from 10% to 100% for the long-range EV9s and 6 hours 45 minutes for the Light. At a 350 kW DC fast charger Kia lists 24 minutes from 10% to 80% for the long-range trims, with a 210 kW peak, and 20 minutes for the Light, with a 235 kW peak.</p><div class=\"scroll\"><table><thead><tr><th>Charging method</th><th>What it covers</th><th>Source</th><th>Light (76.1 kWh)</th><th>Long-range trims (99.8 kWh)</th></tr></thead><tbody><tr><td>Portable cable at 240 V, 30 A</td><td>10% to 100%</td><td>Kia</td><td>11 h 15 min</td><td>14 h 35 min</td></tr><tr><td>Level 2 station at 240 V, 48 A (11 kW)</td><td>10% to 100%</td><td>Kia</td><td>6 h 45 min</td><td>8 h 45 min</td></tr><tr><td>240 V, full charge (2026-2027 rows)</td><td>Rated full charge</td><td>EPA data</td><td>8.1 h</td><td>10.7 h (GT-Line 10.5, GT 10.8)</td></tr><tr><td>DC fast charger, 50 kW</td><td>10% to 80%</td><td>Kia</td><td>63 min</td><td>83 min</td></tr><tr><td>DC fast charger, 350 kW</td><td>10% to 80%</td><td>Kia</td><td>20 min, 235 kW peak</td><td>24 min, 210 kW peak</td></tr><tr><td>NACS fast charger</td><td>10% to 80%</td><td>Kia</td><td>about 27 min</td><td>about 34 min</td></tr></tbody></table></div><p>The EPA file adds its own 240-volt time for a full charge: 10.7 hours for the 2026-2027 Light Long Range, Wind and Land, 10.5 for the GT-Line, 10.8 for the GT and 8.1 for the Light. Those fit the arithmetic: 113.2 kWh from the wall in 10.7 hours is an average of 10.6 kW, just under the 10.9 kW on-board charger Kia lists for every trim. The 2024 and 2025 rows list 7.6 to 15.2 hours for the same batteries and the same 10.9 kW charger, a spread the file does not explain, so this page relies on the 2026-2027 times and Kia's.</p><p><b>What a fast-charging stop buys.</b> From 10% to 80% the long-range battery takes on 70% of 99.8 kWh, 69.9 kWh, in 24 minutes: an average of about 175 kW, 83% of the peak (our arithmetic). That is about 198 miles of rated range for the Wind or Land and 214 for the Light Long Range, while the Light adds about 161 miles in 20 minutes. Charging slows sharply near full, for reasons explained in <a href=\"/why-does-ev-charging-slow-down-after-80-percent/\">why EV charging slows down after 80 percent</a>. Kia's US site also lists about 34 minutes from 10% to 80% at a NACS charger for the long-range trims and about 27 for the Light.</p><p><b>Daily charging is short.</b> At 15,000 miles a year, about 41 miles a day, the Wind or Land needs 16.4 kWh, roughly an hour and a half on an 11 kW station (our arithmetic). The portable cable on a 240-volt, 30-amp circuit takes 14 hours 35 minutes from 10% to 100%. Our <a href=\"/level-1-vs-level-2-charger/\">Level 1 vs Level 2 charger</a> guide covers the trade-offs; have a licensed electrician size the circuit for any 48-amp station.</p>{{product:chargepoint-home-flex}}{{product:emporia-level-2-charger}}"
+    },
+    {
+      "heading": "How does the EV9 range compare with other large electric SUVs?",
+      "content": "<p>The EV9's best rating, 305 miles, is mid-pack among large electric SUVs. The longest-range versions of the Lucid Gravity (450 miles), Rivian R1S (410), Tesla Model X (352), Hyundai Ioniq 9 (335) and Mercedes-Benz EQS SUV (317) go further, and the Volvo EX90 and Cadillac Vistiq tie it at 305 (EPA data as of November 2026).</p><div class=\"scroll\"><table><thead><tr><th>Longest-range version, 2026 unless marked</th><th>EPA range</th><th>EPA highway range</th><th>kWh per 100 mi</th><th>Electricity, 15,000 mi at US average</th></tr></thead><tbody><tr><td>Lucid Gravity GT, 20/21-inch wheels</td><td>450 miles</td><td>426</td><td>31.1</td><td>$849</td></tr><tr><td>Rivian R1S Dual Max, 22-inch wheels</td><td>410 miles</td><td>373</td><td>39.9</td><td>$1,089</td></tr><tr><td>Tesla Model X</td><td>352 miles</td><td>332</td><td>32.2</td><td>$879</td></tr><tr><td>Hyundai Ioniq 9 RWD</td><td>335 miles</td><td>296</td><td>37.0</td><td>$1,010</td></tr><tr><td>Mercedes-Benz EQS 550 4MATIC SUV</td><td>317 miles</td><td>309</td><td>42.0</td><td>$1,146</td></tr><tr><td><b>Kia EV9 Light Long Range RWD</b></td><td><b>305 miles</b></td><td><b>266</b></td><td><b>38.0</b></td><td><b>$1,037</b></td></tr><tr><td>Volvo EX90 Twin Motor, 21-inch wheels</td><td>305 miles</td><td>289</td><td>38.3</td><td>$1,045</td></tr><tr><td>Cadillac Vistiq</td><td>305 miles</td><td>275</td><td>39.3</td><td>$1,072</td></tr><tr><td>VinFast VF 9 Plus (2027)</td><td>287 miles</td><td>274</td><td>49.8</td><td>$1,359</td></tr><tr><td>Lexus TZ 450e, 20-inch wheels (2027)</td><td>255 miles</td><td>235</td><td>31.8</td><td>$868</td></tr></tbody></table></div><p>On efficiency the EV9 sits in the middle of its class and below the middle overall (our analysis of EPA data). Among the 107 rows in the EPA's Standard SUV class for 2026, the 38.0 kWh per 100 miles of the rear-drive EV9s beats 58 and trails 45. Against all 200 electric SUV rows for 2026, small and standard, it trails 126, and the Wind and Land at 40.0 trail 153.</p><p>The highway column widens the gaps. Three SUVs share the 305-mile label, yet the EPA rates the EX90 at 289 highway miles, the Vistiq at 275 and the EV9 Light Long Range at 266. The Model X costs $879 a year to charge at the US average against $1,037 for the rear-drive EV9; every Tesla's full-charge cost by state is on our <a href=\"/tesla-charging-cost-calculator/\">Tesla charging cost calculator</a>. For a two-row electric SUV worked through the same way, see our <a href=\"/honda-prologue-range/\">Honda Prologue range</a> page.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>All ratings are from the EPA and DOE fuel economy file: the fueleconomy.gov vehicles dataset as the Wayback Machine copied it on November 29, 2026, since the live site resets connections. The dates behind the numbers are EPA data as of November 2026, EIA home electricity prices for January to September 2026 and AAA prices on December 12, 2026. No EV9 was driven or tested for this page.</p><ul><li><b>EV9 rows:</b> make Kia, base model EV9: 17 rows, model years 2024 to 2027 (ids in our data script). The EPA names them Standard Range RWD, Long Range RWD, Long Range AWD, Long Range AWD GT-Line and GT; we matched them to Kia's Light, Light Long Range, Wind and Land, GT-Line and GT by drive, battery and Kia's own range figures.</li><li><b>City and highway range:</b> the file's city and highway range columns. The EPA's data description defines these for a second fuel only, so each was verified against its label: 55% of city plus 45% of highway lands within 0.3 miles of the label for every 2024-2026 EV9 row, the weighting the EPA describes. The 2027 rows miss by 3.5 to 5.4 miles, so 2026-2027 versions show the 2026 split.</li><li><b>Energy per mile:</b> the combined kWh per 100 miles column, cut to one decimal first, so that the tables, the text and the calculator share one input.</li><li><b>Full charge:</b> EPA range multiplied by kWh per 100 miles. It is the energy drawn from the outlet over the rated range, which is more than the battery holds.</li><li><b>Electricity prices:</b> EIA's Electric Power Monthly table 5.6.B, residential, year to date through September 2026 (published November 24, 2026), 18.19 cents per kWh for the US. Time-of-use plans, fixed charges and rooftop solar are left out.</li><li><b>Gas prices:</b> AAA's regular-grade averages by state on December 12, 2026 ($3.434 nationally), applied to the combined MPG of the six 2027 Telluride rows in the same EPA file.</li><li><b>Annual miles:</b> 15,000, the distance fueleconomy.gov uses for its yearly fuel cost.</li><li><b>Highway gap ranking:</b> every 2026 row with the EV type and an SUV size class (200 rows from 25 makes); the 191 whose city and highway range blend to within 1 mile of their label are ranked by how far highway range falls below city range.</li><li><b>Speed and cold estimates:</b> EPA range multiplied by published shares: ORNL's speed finding, Recurrent's 2026 retention figures for the EV9 at 32&deg;F and 20&deg;F (as tabled by InsideEVs) and the DOE and Argonne lab results at 0&deg;F.</li><li><b>Kia figures:</b> battery, power, wheels, weights and charging times from Kia's media-site specifications for 2026 and 2027 (read December 20, 2026) and Wayback copies of the 2024 and 2025 pages; 2027 MSRPs and the NACS times from kia.com, read December 20, 2026, without destination.</li><li><b>Rivals:</b> the longest-range 2026 row of each model named (2027 for the Lexus TZ and VinFast VF 9, which have no 2026 row).</li><li><b>Left out:</b> tax credits, insurance, upkeep, battery wear and any future change in energy prices; list prices appear only in the trim table.</li></ul>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/kia-ev9-range-infographic.webp",
+    "width": 1200,
+    "height": 5072,
+    "alt": "Infographic: Kia EV9 range by trim, year, speed and cold. EPA range for 2026-2027: 305 miles for the Light Long Range RWD (337 city, 266 highway), 283 for the Wind and Land AWD (311, 249), 280 for the GT-Line AWD (310, 244), 260 for the 2026 GT and 230 for the Light RWD (256, 198); 2024-2025 models 304, 280 and 270, and 230 for the Light. One full charge of the Wind or Land takes 113.2 kWh from the wall for a battery Kia lists at 99.8 kWh and costs $20.59 at the 18.19-cent US home average, 7.3 cents a mile against 17.2 for a gas Telluride AWD. Wind or Land range by condition: EPA city 311, combined 283, highway 249, an estimated 241 at a steady 75 mph, 215 at 32°F and 187 at 20°F. Over 15,000 miles the EV9 costs $1,091 in home electricity against $2,576 of gas for a Kia Telluride AWD and $1,662 for a Telluride Hybrid AWD, which costs less in 4 states. Charging, long-range trims: 8 hours 45 minutes from 10% to 100% on an 11 kW station, 210 kW peak and 24 minutes from 10% to 80% at a 350 kW charger (Kia). Rivals, longest-range version: Lucid Gravity 450 miles, Rivian R1S 410, Tesla Model X 352, Hyundai Ioniq 9 335, Mercedes-Benz EQS SUV 317, Kia EV9 305, Volvo EX90 305, Cadillac Vistiq 305, VinFast VF 9 287 and Lexus TZ 255.",
+    "caption": "Every EV9 rating since 2024, what a full charge takes and costs, range at speed and in the cold, charging times and rival electric SUVs."
+  },
+  "faqs": [
+    {
+      "question": "How many miles per charge does a Kia EV9 get?",
+      "answer": "The EPA rates the 2026 and 2027 Kia EV9 at 305 miles per charge as the Light Long Range RWD, 283 as the Wind or Land AWD, 280 as the GT-Line and 230 as the Light. The 2026 GT is rated 260 miles, and 2024-2025 models 230 to 304 (EPA data as of November 2026)."
+    },
+    {
+      "question": "Is the 2027 Kia EV9 range different from the 2026?",
+      "answer": "No. The 2027 EPA labels repeat the 2026 ones: 305, 283, 280 and 230 miles. The change came for 2026, when the Wind and Land gained 3 miles and the GT-Line 10 over the 2024-2025 ratings. The EPA file has no 2027 GT row."
+    },
+    {
+      "question": "What size battery does the Kia EV9 have?",
+      "answer": "Kia lists 76.1 kWh for the Light and 99.8 kWh for the Light Long Range, Wind, Land and GT-Line. A full charge of the Wind or Land takes about 113.2 kWh from the wall, because the EPA's 40.0 kWh per 100 miles is measured at the outlet and includes charging losses (our arithmetic)."
+    },
+    {
+      "question": "How much range does a Kia EV9 lose in winter?",
+      "answer": "Recurrent's 2026 data from more than 59,000 EVs shows the EV9 keeping 76% of its range at 32°F and 66% at 20°F, slightly below the 43-model average. For the 283-mile Wind or Land that is about 215 and 187 miles (our estimate)."
+    },
+    {
+      "question": "Is a Kia EV9 cheaper to run than a Telluride Hybrid?",
+      "answer": "In most states, yes. Over 15,000 miles at US average prices, the EV9 Wind or Land costs $1,091 to charge at home against $1,662 of gas for a 31 MPG Telluride Hybrid AWD. The hybrid costs less in Maine, Massachusetts, Hawaii and Rhode Island (our arithmetic)."
+    },
+    {
+      "question": "How fast does a Kia EV9 charge?",
+      "answer": "Kia lists 24 minutes from 10% to 80% at a 350 kW DC charger for the long-range trims, with a 210 kW peak, and 20 minutes for the Light. At home, an 11 kW Level 2 station takes 8 hours 45 minutes from 10% to 100% for the long-range trims."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026): range, city and highway range, kWh per 100 miles, MPGe and 240-volt charge time",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "fueleconomy.gov: Web services data description (field definitions; annual fuel cost based on 15,000 miles, 55% city)",
+      "url": "https://www.fueleconomy.gov/feg/ws/index.shtml"
+    },
+    {
+      "name": "EPA: Fuel economy and EV range testing (MPGe includes charging losses; city and highway range weighted 55% and 45%)",
+      "url": "https://www.epa.gov/greenvehicles/fuel-economy-and-ev-range-testing"
+    },
+    {
+      "name": "EIA Electric Power Monthly, table 5.6.B: average residential price of electricity by state, January to September 2026 (US 18.19 cents/kWh), released November 24, 2026",
+      "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b"
+    },
+    {
+      "name": "AAA: State gas price averages, as of December 12, 2026 (national average regular $3.434)",
+      "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+    },
+    {
+      "name": "Kia America media site: 2027 EV9 specifications (battery, power, wheels, curb weights, range, Level 2 and DC charging times, peak power), read December 20, 2026",
+      "url": "https://www.kiamedia.com/us/en/models/ev9/2027/specifications"
+    },
+    {
+      "name": "Kia America media site: 2026 EV9 specifications, read December 20, 2026",
+      "url": "https://www.kiamedia.com/us/en/models/ev9/2026/specifications"
+    },
+    {
+      "name": "Kia America media site: 2025 EV9 specifications (Wayback Machine copy of July 25, 2025)",
+      "url": "https://www.kiamedia.com/us/en/models/ev9/2025/specifications"
+    },
+    {
+      "name": "Kia America media site: 2024 EV9 specifications (Wayback Machine copy of June 22, 2024)",
+      "url": "https://www.kiamedia.com/us/en/models/ev9/2024/specifications"
+    },
+    {
+      "name": "Kia: 2027 EV9 trims and specs compared (starting MSRPs, 10% to 80% times including NACS), read December 20, 2026",
+      "url": "https://www.kia.com/us/en/ev9/specs-compare"
+    },
+    {
+      "name": "Recurrent: Best EV for winter and cold weather range (November 25, 2026): 59,000+ vehicles, 43 models, 78% of range kept at 32°F and 69% at 20°F on average",
+      "url": "https://www.recurrentauto.com/research/winter-ev-range-loss"
+    },
+    {
+      "name": "InsideEVs: EV range in cold weather, Recurrent data by model (November 25, 2026): Kia EV9 76% at 32°F and 66% at 20°F",
+      "url": "https://insideevs.com/news/816753/ev-winter-range-loss-2026-ranking/"
+    },
+    {
+      "name": "Oak Ridge National Laboratory: Consumer-oriented energy use and range metrics for battery electric vehicles, SAE paper 2024-01-2596 (about 15% less range per 10 mph; label range reasonable at 65 mph)",
+      "url": "https://www.ornl.gov/publication/consumer-oriented-energy-use-and-range-metrics-battery-electric-vehicles"
+    },
+    {
+      "name": "DOE Vehicle Technologies Office program record: Impact of cold ambient temperature and extreme conditions on electric vehicles (Argonne data, 2024): 39% to 59% range loss at 0°F",
+      "url": "https://www.energy.gov/sites/default/files/2024-10/Impact_of_Cold_Ambient_Temperature_on_BEV_Performance_v15_TechEditFinal_12Sep2024__0.pdf"
+    },
+    {
+      "name": "fueleconomy.gov: Fuel economy in cold weather (preheating the cabin while plugged in can extend range)",
+      "url": "https://www.fueleconomy.gov/feg/coldweather.shtml"
+    },
+    {
+      "name": "Wall energy per charge, costs by state, savings, break-even prices, rankings and the highway, cold-weather and charging estimates: Get Eco Driver arithmetic (EPA data as of November 2026, EIA prices for January to September 2026, AAA prices on December 12, 2026)"
+    }
+  ]
+}

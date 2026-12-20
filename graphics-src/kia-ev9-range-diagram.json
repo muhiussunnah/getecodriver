@@ -1,0 +1,71 @@
+{
+  "file": "../assets/images/kia-ev9-range-charging-vs-gas.webp",
+  "slug": "kia-ev9-range",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Kia EV9 Wind or Land AWD vs gas Kia Telluride AWD",
+  "title": "EV9 saves $801 to $2,484 a year over a gas Telluride",
+  "subtitle": "Yearly energy cost over 15,000 miles: EV9 AWD at 40.0 kWh per 100 miles on each state's home electricity price, against a 20 MPG gas Telluride AWD on its regular gas price.",
+  "blocks": [
+    {
+      "title": "Dollars per year: EV9 on home electricity (left end) to gas Telluride (right end)",
+      "type": "ranges",
+      "unit": "",
+      "min": 500,
+      "max": 3800,
+      "items": [
+        {
+          "label": "Nevada: 13.35¢/kWh, $4.380/gal",
+          "lo": 801.0,
+          "hi": 3285.0,
+          "text": "saves $2,484",
+          "tone": "ok"
+        },
+        {
+          "label": "Washington: 14.47¢, $4.242",
+          "lo": 868.2,
+          "hi": 3181.43,
+          "text": "saves $2,313",
+          "tone": "ok"
+        },
+        {
+          "label": "Oregon: 15.49¢, $3.887",
+          "lo": 929.4,
+          "hi": 2915.48,
+          "text": "saves $1,986",
+          "tone": "ok"
+        },
+        {
+          "label": "US average: 18.19¢, $3.434",
+          "lo": 1091.4,
+          "hi": 2575.5,
+          "text": "saves $1,484",
+          "tone": "ok"
+        },
+        {
+          "label": "Massachusetts: 30.27¢, $3.506",
+          "lo": 1816.2,
+          "hi": 2629.8,
+          "text": "saves $814",
+          "tone": "ok"
+        },
+        {
+          "label": "Rhode Island: 29.14¢, $3.411",
+          "lo": 1748.4,
+          "hi": 2557.95,
+          "text": "saves $810",
+          "tone": "ok"
+        },
+        {
+          "label": "Maine: 30.33¢, $3.495",
+          "lo": 1819.8,
+          "hi": 2621.25,
+          "text": "saves $801",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (Nov 29, 2026 copy); EIA table 5.6.B, Jan-Sep 2026; AAA regular, Dec 12, 2026. Costs: our arithmetic"
+}

@@ -1,0 +1,286 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/kia-ev9-range-infographic.webp",
+  "slug": "kia-ev9-range",
+  "kicker": "Kia EV9 range",
+  "title": "Kia EV9 range by trim, year, speed and cold",
+  "subtitle": "Every EPA rating for the 2024-2027 EV9, what a full charge takes and costs, and estimates for fast highway driving and winter.",
+  "hero": {
+    "value": "305 miles",
+    "label": "EPA range of the 2026-2027 Kia EV9 Light Long Range RWD, the longest of any EV9",
+    "note": "Wind and Land AWD are rated 283 miles, the GT-Line 280, the 2026 GT 260 and the Light 230 (EPA data as of November 2026)."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA range in miles: combined, city and highway",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Version",
+        "Combined",
+        "City",
+        "Highway"
+      ],
+      "rows": [
+        [
+          "2026-2027",
+          "Light Long Range RWD",
+          "305",
+          "337",
+          "266"
+        ],
+        [
+          "2026-2027",
+          "Wind, Land AWD",
+          "283",
+          "311",
+          "249"
+        ],
+        [
+          "2026-2027",
+          "GT-Line AWD",
+          "280",
+          "310",
+          "244"
+        ],
+        [
+          "2026",
+          "GT AWD",
+          "260",
+          "279",
+          "237"
+        ],
+        [
+          "2024-2027",
+          "Light RWD",
+          "230",
+          "256",
+          "198"
+        ],
+        [
+          "2024-2025",
+          "Light Long Range RWD",
+          "304",
+          "336",
+          "265"
+        ],
+        [
+          "2024-2025",
+          "Wind, Land AWD",
+          "280",
+          "304",
+          "250"
+        ],
+        [
+          "2024-2025",
+          "GT-Line AWD",
+          "270",
+          "295",
+          "239"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026; city and highway from the 2026 rows, which match the label at 55% city and 45% highway."
+    },
+    {
+      "type": "stats",
+      "title": "One full charge, Wind or Land AWD",
+      "icon": "spark",
+      "items": [
+        {
+          "value": "113.2 kWh",
+          "label": "from the wall, for a battery Kia lists at 99.8 kWh",
+          "icon": "spark",
+          "tone": "blue"
+        },
+        {
+          "value": "$20.59",
+          "label": "at the 18.19-cent average home price",
+          "icon": "dollar",
+          "tone": "green"
+        },
+        {
+          "value": "7.3¢",
+          "label": "per mile on electricity, against 17.2 for the gas Telluride AWD",
+          "icon": "car",
+          "tone": "green"
+        }
+      ],
+      "note": "283 miles x 40.0 kWh per 100 miles; the EPA figure is metered at the wall, so charging losses are included (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Wind or Land AWD range by condition (miles)",
+      "icon": "thermo",
+      "unit": "",
+      "max": 330,
+      "items": [
+        {
+          "label": "EPA city range",
+          "value": 311,
+          "text": "311",
+          "tone": "green"
+        },
+        {
+          "label": "EPA combined, the label",
+          "value": 283,
+          "text": "283",
+          "tone": "green"
+        },
+        {
+          "label": "EPA highway range",
+          "value": 249,
+          "text": "249",
+          "tone": "blue"
+        },
+        {
+          "label": "Steady 75 mph, estimate",
+          "value": 241,
+          "text": "241",
+          "tone": "blue"
+        },
+        {
+          "label": "At 32°F, estimate",
+          "value": 215,
+          "text": "215",
+          "tone": "amber"
+        },
+        {
+          "label": "At 20°F, estimate",
+          "value": 187,
+          "text": "187",
+          "tone": "red"
+        }
+      ],
+      "note": "Estimates are our arithmetic: 15% less per 10 mph above 65 (ORNL median); 76% of range kept at 32°F and 66% at 20°F (Recurrent's EV9 data). Not test results."
+    },
+    {
+      "type": "compare",
+      "title": "A year of driving: 15,000 miles at US average prices",
+      "icon": "dollar",
+      "left": {
+        "title": "EV9 Wind or Land on electricity",
+        "icon": "spark",
+        "value": "$1,091",
+        "points": [
+          "6,000 kWh of home charging",
+          "Saves $1,484 over a gas Telluride AWD",
+          "Saves $570 over a Telluride Hybrid AWD"
+        ]
+      },
+      "right": {
+        "title": "Kia Telluride AWD on gas",
+        "icon": "drop",
+        "value": "$2,576",
+        "points": [
+          "750 gallons at $3.434",
+          "Telluride Hybrid AWD at 31 MPG: $1,662",
+          "The hybrid costs less in 4 states"
+        ]
+      },
+      "note": "EIA residential electricity, Jan-Sep 2026; AAA regular, Dec 12, 2026 (our arithmetic). The four states: Maine, Massachusetts, Hawaii and Rhode Island."
+    },
+    {
+      "type": "stats",
+      "title": "Charging times, long-range trims",
+      "icon": "clock",
+      "items": [
+        {
+          "value": "8h 45m",
+          "label": "10% to 100% on an 11 kW, 48-amp home station (Kia)",
+          "icon": "clock",
+          "tone": "blue"
+        },
+        {
+          "value": "210 kW",
+          "label": "Kia's peak rate at a DC fast charger",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "24 min",
+          "label": "from 10% to 80% at a 350 kW charger (Kia)",
+          "icon": "clock",
+          "tone": "amber"
+        }
+      ],
+      "note": "10% to 80% of the Wind or Land's 283 miles is about 198 miles, or 174 at its EPA highway range (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Range against large electric SUVs (EPA miles)",
+      "icon": "car",
+      "unit": "",
+      "max": 470,
+      "items": [
+        {
+          "label": "Lucid Gravity GT",
+          "value": 450,
+          "text": "450",
+          "tone": "green"
+        },
+        {
+          "label": "Rivian R1S Dual Max",
+          "value": 410,
+          "text": "410",
+          "tone": "blue"
+        },
+        {
+          "label": "Tesla Model X",
+          "value": 352,
+          "text": "352",
+          "tone": "blue"
+        },
+        {
+          "label": "Hyundai Ioniq 9 RWD",
+          "value": 335,
+          "text": "335",
+          "tone": "blue"
+        },
+        {
+          "label": "Mercedes EQS 550 SUV",
+          "value": 317,
+          "text": "317",
+          "tone": "blue"
+        },
+        {
+          "label": "Kia EV9 Light Long Range",
+          "value": 305,
+          "text": "305",
+          "tone": "green"
+        },
+        {
+          "label": "Volvo EX90 Twin Motor",
+          "value": 305,
+          "text": "305",
+          "tone": "blue"
+        },
+        {
+          "label": "Cadillac Vistiq",
+          "value": 305,
+          "text": "305",
+          "tone": "blue"
+        },
+        {
+          "label": "VinFast VF 9 Plus (2027)",
+          "value": 287,
+          "text": "287",
+          "tone": "amber"
+        },
+        {
+          "label": "Lexus TZ 450e (2027)",
+          "value": 255,
+          "text": "255",
+          "tone": "amber"
+        }
+      ],
+      "note": "The longest-range version of each model in EPA and DOE data as of November 2026 (2026 model year unless marked). On EPA highway range the EX90 goes 289 miles, the Vistiq 275 and the EV9 266."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "Kia: EV9 specifications 2024-2027 (76.1 and 99.8 kWh, 210 kW, 10% to 80% in 24 minutes)",
+    "EIA Electric Power Monthly, table 5.6.B (residential, Jan-Sep 2026); AAA state gas prices, December 12, 2026",
+    "Recurrent 2026 winter range study (via InsideEVs); ORNL, SAE paper 2024-01-2596"
+  ]
+}
