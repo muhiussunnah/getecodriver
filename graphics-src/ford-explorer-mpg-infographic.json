@@ -1,0 +1,254 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ford-explorer-mpg-infographic.webp",
+  "slug": "ford-explorer-mpg",
+  "kicker": "Ford Explorer MPG",
+  "title": "Ford Explorer MPG, 1991-2027: every rating and what it costs",
+  "subtitle": "All 236 EPA ratings by engine era, the hybrid that was, the AWD, ST and Tremor penalty, gas cost by state, owner-reported MPG and ten rival SUVs.",
+  "hero": {
+    "value": "23 MPG",
+    "label": "EPA combined rating of the 2027 Ford Explorer 2.3L turbo four with RWD or AWD: 20 city, 27 to 28 highway",
+    "note": "3.0L turbo V6: 20 to 21. Tremor: 19 to 20. At 15,000 miles and AAA's $3.434 average on Dec 12, 2026: 652.2 gallons and $2,240 of gas a year (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by engine era",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Engines",
+        "2WD",
+        "4WD or AWD"
+      ],
+      "rows": [
+        [
+          "1991-2001",
+          "4.0L V6, 5.0L V8",
+          "14-18",
+          "14-17"
+        ],
+        [
+          "2002-2010",
+          "4.0L V6, 4.6L V8",
+          "15-17",
+          "14-16"
+        ],
+        [
+          "2011-2019",
+          "3.5L V6, turbo fours, 3.5L turbo V6",
+          "20-23",
+          "18-21"
+        ],
+        [
+          "2020-2027",
+          "2.3L turbo four, 3.0L turbo V6",
+          "20-24",
+          "19-23"
+        ],
+        [
+          "2020-2023",
+          "3.3L V6 hybrid",
+          "26-28",
+          "23-25"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026; every Explorer runs on regular gas. 2WD was rear-drive to 2010, front-drive 2011-2019 and rear-drive again from 2020."
+    },
+    {
+      "type": "compare",
+      "title": "2023 Explorer: 2.3L turbo four vs Hybrid, both AWD",
+      "icon": "car",
+      "left": {
+        "title": "2.3L turbo four",
+        "icon": "drop",
+        "value": "20 / 27 / 23",
+        "points": [
+          "City / highway / combined MPG",
+          "Lab city / highway: 25.8 / 38.5",
+          "$2,240 of gas a year",
+          "15,000 highway miles: $1,908"
+        ]
+      },
+      "right": {
+        "title": "3.3L V6 Hybrid",
+        "icon": "check",
+        "value": "23 / 26 / 25",
+        "points": [
+          "3 better in town, 1 worse on highway",
+          "Lab city / highway: 30.0 / 36.8",
+          "$2,060 of gas a year, $179 less",
+          "15,000 highway miles: $1,981"
+        ]
+      },
+      "note": "Platinum Hybrid AWD: 23 / 24 / 23, no better than the 2.3L. No Explorer Hybrid is rated after 2023. 15,000 miles at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Gas per year, Explorer 2.3L at 23 MPG, by state",
+      "icon": "dollar",
+      "unit": "",
+      "max": 4000,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 3615,
+          "text": "$3,615",
+          "tone": "red"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 3406,
+          "text": "$3,406",
+          "tone": "red"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 2857,
+          "text": "$2,857",
+          "tone": "amber"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 2240,
+          "text": "$2,240",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 1918,
+          "text": "$1,918",
+          "tone": "green"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 1897,
+          "text": "$1,897",
+          "tone": "green"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 1883,
+          "text": "$1,883",
+          "tone": "green"
+        }
+      ],
+      "note": "15,000 miles, 652.2 gallons, AAA regular on Dec 12, 2026 (our arithmetic). The same Explorer costs $1,733 more a year in Hawaii than in Ohio."
+    },
+    {
+      "type": "bars",
+      "title": "Three-row AWD SUVs: newest EPA combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 40,
+      "items": [
+        {
+          "label": "Toyota Highlander Hybrid",
+          "value": 35,
+          "text": "35",
+          "tone": "green"
+        },
+        {
+          "label": "Grand Highlander Hybrid",
+          "value": 34,
+          "text": "34",
+          "tone": "green"
+        },
+        {
+          "label": "Kia Telluride Hybrid",
+          "value": 31,
+          "text": "31",
+          "tone": "green"
+        },
+        {
+          "label": "Hyundai Palisade Hybrid",
+          "value": 30,
+          "text": "30",
+          "tone": "green"
+        },
+        {
+          "label": "Toyota Highlander, gas",
+          "value": 24,
+          "text": "24",
+          "tone": "cyan"
+        },
+        {
+          "label": "Ford Explorer 2.3L",
+          "value": 23,
+          "text": "23",
+          "tone": "blue"
+        },
+        {
+          "label": "Grand Highlander, gas",
+          "value": 23,
+          "text": "23",
+          "tone": "cyan"
+        },
+        {
+          "label": "VW Atlas, Nissan Pathfinder",
+          "value": 23,
+          "text": "23",
+          "tone": "cyan"
+        },
+        {
+          "label": "Honda Pilot, Chevrolet Traverse",
+          "value": 21,
+          "text": "21",
+          "tone": "amber"
+        },
+        {
+          "label": "Ford Explorer 3.0L",
+          "value": 20,
+          "text": "20",
+          "tone": "amber"
+        },
+        {
+          "label": "Telluride and Palisade, gas",
+          "value": 20,
+          "text": "20",
+          "tone": "red"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026: model year 2027, except the 2026 Highlander and Pilot; standard AWD trims. A 35 MPG Highlander Hybrid AWD burns 223.6 fewer gallons a year than a 23 MPG Explorer: $768 at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "What owners report (Fuelly, user-reported)",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "20.0 MPG",
+          "label": "2020-2025 Explorers, 11.4 million miles",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "17.9 MPG",
+          "label": "2011-2019 Explorers, 43.2 million miles",
+          "icon": "car",
+          "tone": "blue"
+        },
+        {
+          "value": "15.4 MPG",
+          "label": "2002-2010 Explorers, 15.1 million miles",
+          "icon": "drop",
+          "tone": "amber"
+        }
+      ],
+      "note": "Fuelly page as archived September 28, 2025; model years pooled by miles tracked (our arithmetic). Fuelly mixes engines and drives. Labels: 19-28, 18-23 and 14-17."
+    },
+    {
+      "type": "fact",
+      "title": "Cold short trips: 20 MPG in town can fall to about 15",
+      "icon": "thermo",
+      "tone": "amber",
+      "text": "fueleconomy.gov says a gas car's city MPG is roughly 15% lower at 20°F and as much as 24% lower on 3- to 4-mile trips. On the 2027 2.3L Explorer's 20 MPG city rating that is about 17 and about 15 MPG; on a 2006-2010 4WD V6's 13 MPG it is about 11 and about 10 (our estimate)."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026",
+    "Fuelly Ford Explorer page, user-reported (Wayback copy of September 28, 2025)",
+    "fueleconomy.gov: Fuel Economy in Cold Weather"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "file": "../assets/images/ford-explorer-mpg-awd-by-engine.webp",
+  "slug": "ford-explorer-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Ford Explorer 4WD and AWD, 2006-2027",
+  "title": "Explorer AWD: from 15 MPG in 2010 to 23 today",
+  "subtitle": "EPA combined MPG of each four-wheel or all-wheel-drive Explorer engine, with yearly gas cost for 15,000 miles at AAA's $3.434 average (Dec 12, 2026).",
+  "blocks": [
+    {
+      "title": "EPA combined MPG, 4WD or AWD (2WD versions of the same engine are rated 0 to 3 MPG higher)",
+      "type": "bars",
+      "unit": "",
+      "max": 30,
+      "items": [
+        {
+          "label": "2006-2010 4WD, 4.0L V6",
+          "value": 15,
+          "text": "15 MPG, $3,434 a year",
+          "tone": "bad"
+        },
+        {
+          "label": "2013-2019 AWD, 3.5L turbo V6",
+          "value": 18,
+          "text": "18 MPG, $2,862 a year",
+          "tone": "warn"
+        },
+        {
+          "label": "2011-2019 AWD, 3.5L V6",
+          "value": 19,
+          "text": "19 MPG, $2,711 a year",
+          "tone": "warn"
+        },
+        {
+          "label": "2016-2019 AWD, 2.3L turbo four",
+          "value": 21,
+          "text": "21 MPG, $2,453 a year",
+          "tone": "teal"
+        },
+        {
+          "label": "2020-2027 AWD, 2.3L turbo four",
+          "value": 23,
+          "text": "23 MPG, $2,240 a year",
+          "tone": "ok"
+        },
+        {
+          "label": "2020-2023 AWD Hybrid, 3.3L V6",
+          "value": 25,
+          "text": "25 MPG, $2,060 a year",
+          "tone": "ok"
+        },
+        {
+          "label": "2027 AWD, 3.0L turbo V6",
+          "value": 20,
+          "text": "20 MPG, $2,576 a year",
+          "tone": "gray"
+        },
+        {
+          "label": "2027 Tremor, 3.0L turbo V6",
+          "value": 19,
+          "text": "19 MPG, $2,711 a year",
+          "tone": "gray"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA regular, Dec 12, 2026. Costs: our arithmetic"
+}
