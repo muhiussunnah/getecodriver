@@ -1,0 +1,185 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/hybrid-battery-warranty-infographic.webp",
+  "slug": "hybrid-battery-warranty",
+  "kicker": "Hybrid battery warranty",
+  "title": "Hybrid battery warranty by brand: terms, state rules and resale",
+  "subtitle": "From each maker's own warranty booklet or page, December 2026.",
+  "hero": {
+    "value": "10 years",
+    "label": "or 150,000 miles: the Toyota hybrid battery warranty from model year 2020 on",
+    "note": "Toyota press release, October 10, 2019; 8 years or 100,000 miles before"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Battery term by brand",
+      "icon": "shield",
+      "columns": [
+        "Brand",
+        "Battery term",
+        "California-rule states"
+      ],
+      "rows": [
+        [
+          "Toyota, Lexus (2020 on)",
+          "10 yr / 150,000 mi",
+          "Same"
+        ],
+        [
+          "Hyundai (2025-2026)",
+          "10 yr / 100,000 mi",
+          "Same"
+        ],
+        [
+          "Kia (2017)",
+          "10 yr / 100,000 mi",
+          "10 yr / 150,000 mi"
+        ],
+        [
+          "Honda (2020-2025)",
+          "8 yr / 100,000 mi",
+          "10 yr / 150,000 mi"
+        ],
+        [
+          "Ford, Lincoln",
+          "8 yr / 100,000 mi",
+          "Same"
+        ],
+        [
+          "Subaru (2025-2026)",
+          "8 yr / 100,000 mi",
+          "Same"
+        ],
+        [
+          "Mazda CX-50 Hybrid",
+          "96 mo / 100,000 mi",
+          "Same"
+        ],
+        [
+          "Chevrolet, Nissan",
+          "8 yr / 100,000 mi",
+          "Same"
+        ]
+      ],
+      "note": "Model years read for each brand are listed in the article table."
+    },
+    {
+      "type": "compare",
+      "title": "Toyota before and after model year 2020",
+      "icon": "car",
+      "left": {
+        "title": "2019 and earlier",
+        "value": "8 yr",
+        "caption": "or 100,000 miles",
+        "tone": "blue",
+        "points": [
+          "Prius: 10 yr / 150,000 mi in 10 states",
+          "Camry, RAV4 Hybrid (2019): 8 yr",
+          "Transfers at no cost"
+        ]
+      },
+      "right": {
+        "title": "2020 and later",
+        "value": "10 yr",
+        "caption": "or 150,000 miles",
+        "tone": "navy",
+        "points": [
+          "Same term in every state",
+          "50% more miles, 2 more years",
+          "Transfers at no cost"
+        ]
+      }
+    },
+    {
+      "type": "bars",
+      "title": "Miles a year above which miles end the term first",
+      "icon": "clock",
+      "unit": "",
+      "max": 16000,
+      "items": [
+        {
+          "label": "Toyota, Lexus (10 yr / 150k)",
+          "value": 15000,
+          "text": "15,000",
+          "tone": "green"
+        },
+        {
+          "label": "Most brands (8 yr / 100k)",
+          "value": 12500,
+          "text": "12,500",
+          "tone": "blue"
+        },
+        {
+          "label": "Hyundai, Kia (10 yr / 100k)",
+          "value": 10000,
+          "text": "10,000",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Model year 2026 hybrids in EPA data",
+      "icon": "layers",
+      "items": [
+        {
+          "value": "27",
+          "label": "hybrid base models from brands with a 2026 term",
+          "icon": "car",
+          "tone": "navy"
+        },
+        {
+          "value": "74%",
+          "label": "have a 10-year battery term",
+          "icon": "clock",
+          "tone": "green"
+        },
+        {
+          "value": "56%",
+          "label": "have a 150,000-mile limit",
+          "icon": "shield",
+          "tone": "blue"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Before you buy or sell a used hybrid",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Get the in-service date",
+          "text": "The term counts from the first sale, not from your purchase.",
+          "icon": "clock"
+        },
+        {
+          "title": "Compare the odometer",
+          "text": "Whichever limit comes first ends the term.",
+          "icon": "eye"
+        },
+        {
+          "title": "Check the state rules",
+          "text": "Longer terms need California emission certification.",
+          "icon": "law"
+        },
+        {
+          "title": "Read the stored codes",
+          "text": "Claim a battery fault before the term ends.",
+          "icon": "tool"
+        },
+        {
+          "title": "Keep the records",
+          "text": "Note dates, miles and codes for the dealer.",
+          "icon": "check"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Toyota and Lexus press releases (October 10, 2019) and warranty guides",
+    "Honda, Acura, Hyundai, Kia, Ford, Lincoln, Subaru, Mazda, Chevrolet and Nissan warranty booklets and pages",
+    "EPA and DOE fuel economy data (fueleconomy.gov, November 2026)",
+    "Get Eco Driver arithmetic"
+  ]
+}

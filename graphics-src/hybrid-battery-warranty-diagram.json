@@ -1,0 +1,61 @@
+{
+  "file": "../assets/images/hybrid-battery-warranty-by-brand.webp",
+  "slug": "hybrid-battery-warranty",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Hybrid battery warranty",
+  "title": "Toyota and Lexus give the longest battery term every owner gets",
+  "subtitle": "Battery term in states without California emission rules, from each maker's booklet.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Battery term in years, with the mile limit",
+          "type": "bars",
+          "unit": "",
+          "max": 10,
+          "items": [
+            {
+              "label": "Toyota, Lexus (2020 on)",
+              "value": 10,
+              "text": "10 yr / 150,000 mi",
+              "tone": "ok"
+            },
+            {
+              "label": "Hyundai (2025-2026), Kia",
+              "value": 10,
+              "text": "10 yr / 100,000 mi",
+              "tone": "teal"
+            },
+            {
+              "label": "Honda, Acura, Ford, Lincoln",
+              "value": 8,
+              "text": "8 yr / 100,000 mi",
+              "tone": "gray"
+            },
+            {
+              "label": "Subaru, Mazda, Chevrolet, Nissan",
+              "value": 8,
+              "text": "8 yr / 100,000 mi",
+              "tone": "gray"
+            },
+            {
+              "label": "Toyota before 2020",
+              "value": 8,
+              "text": "8 yr / 100,000 mi",
+              "tone": "warn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Longer in California-rule states:",
+      "tone": "teal",
+      "text": "Honda hybrids get 10 yr / 150,000 mi, as did the Prius before 2020 and Kia's 2017 hybrids."
+    }
+  ],
+  "source": "Warranty booklets and pages of Toyota, Lexus, Honda, Acura, Hyundai, Kia, Ford, Lincoln, Subaru, Mazda, Chevrolet and Nissan (read December 2026)"
+}
