@@ -1,0 +1,373 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/honda-civic-mpg-infographic.webp",
+  "slug": "honda-civic-mpg",
+  "kicker": "Honda Civic MPG",
+  "title": "Honda Civic MPG, 1984-2027: every rating and what it costs",
+  "subtitle": "All 433 EPA ratings by generation, what the hybrid saves over the gas Civic by state, the best and worst years, rivals and owner-reported MPG.",
+  "hero": {
+    "value": "49 MPG",
+    "label": "2025-2027 Civic hybrid sedan, EPA combined: 50 city, 47 highway. The highest-rated Civic in 44 model years of data",
+    "note": "Gas 2027 Civic: 36 MPG as the LX sedan, 34 as the Sport. At 15,000 miles and AAA's $3.434 average on Dec 12, 2026: $1,051 of gas a year for the hybrid, $1,431 for the LX and $1,515 for the Sport (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by generation",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Gas automatic",
+        "Gas manual",
+        "Hybrid"
+      ],
+      "rows": [
+        [
+          "1984-1987",
+          "24-28",
+          "24-46",
+          "-"
+        ],
+        [
+          "1988-1991",
+          "22-29",
+          "22-44",
+          "-"
+        ],
+        [
+          "1992-1995",
+          "26-29",
+          "24-43",
+          "-"
+        ],
+        [
+          "1996-2000",
+          "27-32",
+          "25-36",
+          "-"
+        ],
+        [
+          "2001-2005",
+          "29-32",
+          "25-34",
+          "40-41"
+        ],
+        [
+          "2006-2011",
+          "29-30",
+          "23-29",
+          "41-42"
+        ],
+        [
+          "2012-2015",
+          "31-34",
+          "25-31",
+          "44"
+        ],
+        [
+          "2016-2021",
+          "32-36",
+          "25-35",
+          "-"
+        ],
+        [
+          "2022-2027",
+          "32-36",
+          "24-31",
+          "47-49"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026, every body style. Ratings for 1984-2007 are adjusted to EPA's 2008 method, so they sit below the original window stickers."
+    },
+    {
+      "type": "bars",
+      "title": "Saved per year, Sport (34 MPG) to Sport Hybrid (49)",
+      "icon": "dollar",
+      "unit": "",
+      "max": 900,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 749,
+          "text": "$749",
+          "tone": "green"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 705,
+          "text": "$705",
+          "tone": "green"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 592,
+          "text": "$592",
+          "tone": "green"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 464,
+          "text": "$464",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 397,
+          "text": "$397",
+          "tone": "amber"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 393,
+          "text": "$393",
+          "tone": "amber"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 390,
+          "text": "$390",
+          "tone": "amber"
+        }
+      ],
+      "note": "15,000 miles: 441.2 gallons against 306.1, so 135.05 gallons saved, at AAA regular on Dec 12, 2026 (our arithmetic)."
+    },
+    {
+      "type": "table",
+      "title": "2027 price gap and fuel payback",
+      "icon": "clock",
+      "columns": [
+        "From gas trim",
+        "To hybrid",
+        "Price gap",
+        "Payback"
+      ],
+      "rows": [
+        [
+          "Sport sedan, 34 MPG",
+          "Sport Hybrid, 49",
+          "$2,700",
+          "5 yr 10 mo"
+        ],
+        [
+          "Sport-L sedan, 34 MPG",
+          "Sport Hybrid, 49",
+          "$1,200",
+          "2 yr 7 mo"
+        ],
+        [
+          "LX sedan, 36 MPG",
+          "Sport Hybrid, 49",
+          "$4,700",
+          "12 yr 5 mo"
+        ],
+        [
+          "Sport hatchback, 34 MPG",
+          "Sport Hybrid, 47",
+          "$2,700",
+          "6 yr 5 mo"
+        ]
+      ],
+      "note": "Honda MSRPs of October 8, 2026, without destination; fuel only, 15,000 miles at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "Best and worst Civic ratings since 1984",
+      "icon": "info",
+      "items": [
+        {
+          "value": "49 MPG",
+          "label": "Best of all: 2025-2027 hybrid sedan",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "46 MPG",
+          "label": "Best gas: 1986-1987 CRX HF, 5-speed manual",
+          "icon": "drop",
+          "tone": "blue"
+        },
+        {
+          "value": "22 MPG",
+          "label": "Worst: 1990-1991 Civic Wagon 4WD",
+          "icon": "alert",
+          "tone": "amber"
+        }
+      ],
+      "note": "EPA combined ratings (our analysis of EPA data). Today's best gas Civic, the 36 MPG LX, is the highest-rated non-hybrid gasoline model in the 2026 and 2027 data."
+    },
+    {
+      "type": "compare",
+      "title": "Manual vs automatic: the lead flipped",
+      "icon": "tool",
+      "left": {
+        "title": "1984-2005",
+        "icon": "layers",
+        "value": "Manual ahead",
+        "points": [
+          "56 of 59 pairs, by up to 10 MPG",
+          "1984 1.5L: 29 manual, 25 automatic",
+          "2005 1.7L: 34 manual, 32 CVT"
+        ]
+      },
+      "right": {
+        "title": "2006-2024",
+        "icon": "spark",
+        "value": "Automatic ahead",
+        "points": [
+          "24 of 37 pairs, by up to 4 MPG; 10 ties",
+          "2006 1.8L: 30 automatic, 29 manual",
+          "2024 hatchback 2.0L: 33 CVT, 29 manual"
+        ]
+      },
+      "note": "Best manual against best automatic of the same model name, engine size and fuel in each model year, EPA combined MPG (our analysis of EPA data)."
+    },
+    {
+      "type": "bars",
+      "title": "Civic and rivals, newest EPA rating (combined MPG)",
+      "icon": "car",
+      "unit": "",
+      "max": 60,
+      "items": [
+        {
+          "label": "Toyota Prius FWD (2027)",
+          "value": 55,
+          "text": "55",
+          "tone": "cyan"
+        },
+        {
+          "label": "Elantra Hybrid Blue (2026)",
+          "value": 54,
+          "text": "54",
+          "tone": "cyan"
+        },
+        {
+          "label": "Corolla Hybrid FWD (2027)",
+          "value": 50,
+          "text": "50",
+          "tone": "cyan"
+        },
+        {
+          "label": "Civic hybrid sedan (2027)",
+          "value": 49,
+          "text": "49",
+          "tone": "green"
+        },
+        {
+          "label": "Civic hybrid hatchback (2027)",
+          "value": 47,
+          "text": "47",
+          "tone": "green"
+        },
+        {
+          "label": "Civic LX sedan (2027)",
+          "value": 36,
+          "text": "36",
+          "tone": "green"
+        },
+        {
+          "label": "Corolla, Elantra (gas)",
+          "value": 35,
+          "text": "35",
+          "tone": "blue"
+        },
+        {
+          "label": "Civic Sport, VW Jetta",
+          "value": 34,
+          "text": "34",
+          "tone": "blue"
+        },
+        {
+          "label": "Nissan Sentra, Kia K4",
+          "value": 33,
+          "text": "33",
+          "tone": "blue"
+        },
+        {
+          "label": "Mazda3 sedan FWD (2027)",
+          "value": 30,
+          "text": "30",
+          "tone": "amber"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026; each car's highest-rated row in its newest model year."
+    },
+    {
+      "type": "bars",
+      "title": "What owners report, by generation (MPG)",
+      "icon": "eye",
+      "unit": "",
+      "max": 40,
+      "items": [
+        {
+          "label": "1984-1987 (43 cars)",
+          "value": 29.5,
+          "text": "29.5",
+          "tone": "blue"
+        },
+        {
+          "label": "1988-1991 (223 cars)",
+          "value": 31.2,
+          "text": "31.2",
+          "tone": "blue"
+        },
+        {
+          "label": "1992-1995 (607 cars)",
+          "value": 32.9,
+          "text": "32.9",
+          "tone": "blue"
+        },
+        {
+          "label": "1996-2000 (1,875 cars)",
+          "value": 30.5,
+          "text": "30.5",
+          "tone": "blue"
+        },
+        {
+          "label": "2001-2005 (3,059 cars)",
+          "value": 31.1,
+          "text": "31.1",
+          "tone": "blue"
+        },
+        {
+          "label": "2006-2011 (4,930 cars)",
+          "value": 30.1,
+          "text": "30.1",
+          "tone": "blue"
+        },
+        {
+          "label": "2012-2015 (2,603 cars)",
+          "value": 31.2,
+          "text": "31.2",
+          "tone": "blue"
+        },
+        {
+          "label": "2016-2021 (2,983 cars)",
+          "value": 32.8,
+          "text": "32.8",
+          "tone": "green"
+        },
+        {
+          "label": "2022-2026 (571 cars)",
+          "value": 34.2,
+          "text": "34.2",
+          "tone": "green"
+        }
+      ],
+      "note": "User-reported: Fuelly's Honda Civic page as archived March 4, 2026, 16,909 cars and 399.6 million miles, averaged by number of cars (our arithmetic). All trims and countries mixed; 2022-2026 includes 2025-2026 hybrids."
+    },
+    {
+      "type": "fact",
+      "title": "Winter: a gas Civic loses about 15% in town at 20°F",
+      "icon": "thermo",
+      "tone": "amber",
+      "text": "fueleconomy.gov says a gasoline car's city MPG is roughly 15% lower at 20°F than at 77°F, and a hybrid's 30% to 34% lower. With winter gasoline and cold tires, the 2027 LX's 32 MPG city rating lands near 26.5, and the hybrid's 50 near 32.1 to 34.1 (our estimate)."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026",
+    "Honda news releases: 2027 Civic pricing, EPA ratings and specifications (October 8, 2026)",
+    "fueleconomy.gov: cold weather, ratings changes",
+    "Fuelly Honda Civic page, user-reported (Wayback copy of March 4, 2026)"
+  ]
+}

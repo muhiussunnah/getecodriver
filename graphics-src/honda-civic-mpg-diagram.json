@@ -1,0 +1,71 @@
+{
+  "file": "../assets/images/honda-civic-mpg-hybrid-vs-sport.webp",
+  "slug": "honda-civic-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "2027 Civic Sport (34 MPG) vs Civic Sport Hybrid sedan (49 MPG)",
+  "title": "Civic hybrid saves $390 to $749 a year on gas",
+  "subtitle": "Yearly gas cost over 15,000 miles for the 34 MPG Civic Sport and the 49 MPG Civic Sport Hybrid sedan (2025-2027), at AAA regular prices on Dec 12, 2026.",
+  "blocks": [
+    {
+      "title": "Dollars of gas per year: Civic Sport Hybrid (left end) to Civic Sport (right end)",
+      "type": "ranges",
+      "unit": "",
+      "min": 600,
+      "max": 2700,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "lo": 1696.96,
+          "hi": 2445.62,
+          "text": "saves $749",
+          "tone": "ok"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "lo": 1598.51,
+          "hi": 2303.74,
+          "text": "saves $705",
+          "tone": "ok"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "lo": 1340.82,
+          "hi": 1932.35,
+          "text": "saves $592",
+          "tone": "ok"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "lo": 1051.22,
+          "hi": 1515.0,
+          "text": "saves $464",
+          "tone": "ok"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "lo": 900.06,
+          "hi": 1297.15,
+          "text": "saves $397",
+          "tone": "ok"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "lo": 890.36,
+          "hi": 1283.16,
+          "text": "saves $393",
+          "tone": "ok"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "lo": 883.68,
+          "hi": 1273.54,
+          "text": "saves $390",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA regular, Dec 12, 2026. Costs: our arithmetic"
+}

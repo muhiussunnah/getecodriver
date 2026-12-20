@@ -23,48 +23,50 @@ Requested 2026-12-18: find 40 hidden non-commodity gems and schedule 2 a day. Th
 
 ## Schedule (2 a day, UTC; Bangladesh time is UTC+6)
 
+Rescheduled 2026-12-20: a usage limit stopped the builders on Dec 18, so Civic (Dec 19) and Lexus (Dec 20) missed their slots. Pages already committed keep their dates; the other 35 moved to Dec 21 - Jan 7.
+
 | # | Publish (UTC) | Slug | Primary keyword | Vol | SD | Format | Tool |
 |---|---|---|---|---|---|---|---|
 | 1 | 2026-12-18 12:42 | toyota-tacoma-mpg | toyota tacoma miles per gallon | 14,800 | 11 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
 | 2 | 2026-12-18 20:17 | honda-pilot-mpg | honda pilot mpg | 8,100 | 15 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
 | 3 | 2026-12-19 11:45 | kpa-to-psi | kpa to psi | 27,100 | 12 | Converter tool with our own chart | pressure-converter (new) |
-| 4 | 2026-12-19 19:13 | honda-civic-mpg | honda civic mpg | 5,400 | 9 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
-| 5 | 2026-12-20 11:20 | most-fuel-efficient-trucks | what is the most fuel efficient truck | 4,400 | 10 | Ranking from the EPA file | state-fuel-cost |
-| 6 | 2026-12-20 20:06 | does-lexus-require-premium-gas | do lexus require premium gas | 1,600 | 12 | Premium gas by model (EPA fuel grade + AAA prices) | premium-gas-cost (new) |
-| 7 | 2026-12-21 12:50 | honda-ridgeline-mpg | honda ridgeline mpg | 5,400 | 10 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
-| 8 | 2026-12-21 19:08 | ford-f-150-gas-tank-size | ford f150 gas tank size | 1,000 | 8 | Tank size and range (maker specs x EPA MPG) | tank-range (new) |
-| 9 | 2026-12-22 12:15 | chevy-equinox-mpg | chevy equinox mpg | 5,400 | 10 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
-| 10 | 2026-12-22 20:08 | honda-prologue-range | honda prologue range | 2,400 | 13 | EV range and cost by state (EPA + EIA) | ev-range-cost (new) |
-| 11 | 2026-12-23 10:53 | bar-to-psi | bar to psi | 33,100 | 14 | Converter tool with our own chart | pressure-converter |
-| 12 | 2026-12-23 20:12 | toyota-4runner-mpg | toyota 4 runner mpg | 3,600 | 10 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
-| 13 | 2026-12-24 11:23 | hybrid-battery-warranty | toyota hybrid battery warranty | 1,600 | 13 | Hybrid battery data (maker warranties, NHTSA) | hybrid-warranty (new) |
-| 14 | 2026-12-24 19:55 | chevy-trax-mpg | chevrolet trax mpg | 5,400 | 10 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
-| 15 | 2026-12-25 12:46 | honda-odyssey-mpg | honda odyssey mpg | 4,400 | 14 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
-| 16 | 2026-12-25 19:31 | tesla-charging-cost-calculator | tesla charging calculator | 8,100 | 14 | EV range and cost by state (EPA + EIA) | ev-range-cost |
-| 17 | 2026-12-26 10:56 | toyota-highlander-mpg | toyota highlander mpg | 4,400 | 13 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
-| 18 | 2026-12-26 20:51 | most-fuel-efficient-used-cars | used cars with good gas mileage | 2,400 | 10 | Ranking from the EPA file | state-fuel-cost |
-| 19 | 2026-12-27 11:17 | kw-to-hp | kw to hp | 18,100 | 11 | Converter tool with our own chart | power-converter (new) |
-| 20 | 2026-12-27 19:24 | ford-explorer-mpg | ford explorer mpg | 3,600 | 12 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
-| 21 | 2026-12-28 10:36 | mazda-cx-5-mpg | mazda cx 5 mpg | 3,600 | 10 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
-| 22 | 2026-12-28 20:49 | does-acura-require-premium-gas | does acura take premium gas | 1,000 | 12 | Premium gas by model (EPA fuel grade + AAA prices) | premium-gas-cost |
-| 23 | 2026-12-29 11:32 | how-long-do-hybrid-batteries-last | how long do hybrid batteries last | 4,400 | 15 | Hybrid battery data (maker warranties, NHTSA) | hybrid-warranty |
-| 24 | 2026-12-29 19:42 | hyundai-kona-mpg | hyundai kona mpg | 2,900 | 11 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
-| 25 | 2026-12-30 10:34 | kia-ev9-range | kia ev9 range | 2,900 | 15 | EV range and cost by state (EPA + EIA) | ev-range-cost |
-| 26 | 2026-12-30 20:38 | toyota-tacoma-gas-tank-size | gas tank size toyota tacoma | 880 | 12 | Tank size and range (maker specs x EPA MPG) | tank-range |
-| 27 | 2026-12-31 10:13 | chevy-colorado-mpg | chevy colorado mpg | 2,900 | 15 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
-| 28 | 2026-12-31 19:43 | which-toyota-gets-the-best-gas-mileage | best gas mileage toyota | 720 | 11 | Ranking from the EPA file | state-fuel-cost |
-| 29 | 2027-01-01 12:03 | volkswagen-atlas-mpg | volkswagen atlas mpg | 2,400 | 12 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
-| 30 | 2027-01-01 19:34 | mustang-mach-e-range | mustang mach e range | 2,400 | 14 | EV range and cost by state (EPA + EIA) | ev-range-cost |
-| 31 | 2027-01-02 12:22 | jeep-wrangler-mpg | jeep wrangler gas mileage | 2,400 | 11 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
-| 32 | 2027-01-02 19:17 | mazda-cx-5-gas-tank-size | mazda cx 5 fuel capacity | 1,000 | 10 | Tank size and range (maker specs x EPA MPG) | tank-range |
-| 33 | 2027-01-03 10:32 | honda-hr-v-mpg | honda hr v mpg | 1,900 | 10 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
-| 34 | 2027-01-03 20:11 | does-bmw-require-premium-gas | do bmw require premium gas | 720 | 12 | Premium gas by model (EPA fuel grade + AAA prices) | premium-gas-cost |
-| 35 | 2027-01-04 11:43 | nissan-altima-mpg | nissan altima mpg | 1,900 | 11 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
-| 36 | 2027-01-04 20:44 | subaru-mpg | subaru best gas mileage | 880 | 9 | Ranking from the EPA file | state-fuel-cost |
-| 37 | 2027-01-05 11:21 | f150-lightning-range | f150 lightning range | 1,900 | 15 | EV range and cost by state (EPA + EIA) | ev-range-cost |
-| 38 | 2027-01-05 19:09 | honda-cr-v-gas-tank-size | honda crv gas tank size | 720 | 6 | Tank size and range (maker specs x EPA MPG) | tank-range |
-| 39 | 2027-01-06 10:54 | hyundai-elantra-mpg | hyundai elantra mpg | 1,600 | 9 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
-| 40 | 2027-01-06 19:43 | which-honda-gets-the-best-gas-mileage | best gas mileage honda | 590 | 12 | Ranking from the EPA file | state-fuel-cost |
+| 4 | 2026-12-20 11:20 | most-fuel-efficient-trucks | what is the most fuel efficient truck | 4,400 | 10 | Ranking from the EPA file | state-fuel-cost |
+| 5 | 2026-12-21 10:23 | honda-civic-mpg | honda civic mpg | 5,400 | 9 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
+| 6 | 2026-12-21 19:19 | does-lexus-require-premium-gas | do lexus require premium gas | 1,600 | 12 | Premium gas by model (EPA fuel grade + AAA prices) | premium-gas-cost (new) |
+| 7 | 2026-12-22 12:42 | honda-ridgeline-mpg | honda ridgeline mpg | 5,400 | 10 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
+| 8 | 2026-12-22 20:08 | honda-prologue-range | honda prologue range | 2,400 | 13 | EV range and cost by state (EPA + EIA) | ev-range-cost (new) |
+| 9 | 2026-12-23 12:29 | ford-f-150-gas-tank-size | ford f150 gas tank size | 1,000 | 8 | Tank size and range (maker specs x EPA MPG) | tank-range (new) |
+| 10 | 2026-12-23 20:53 | chevy-equinox-mpg | chevy equinox mpg | 5,400 | 10 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
+| 11 | 2026-12-24 12:31 | bar-to-psi | bar to psi | 33,100 | 14 | Converter tool with our own chart | pressure-converter |
+| 12 | 2026-12-24 19:05 | toyota-4runner-mpg | toyota 4 runner mpg | 3,600 | 10 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
+| 13 | 2026-12-25 12:08 | hybrid-battery-warranty | toyota hybrid battery warranty | 1,600 | 13 | Hybrid battery data (maker warranties, NHTSA) | hybrid-warranty (new) |
+| 14 | 2026-12-25 19:23 | chevy-trax-mpg | chevrolet trax mpg | 5,400 | 10 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
+| 15 | 2026-12-26 10:31 | honda-odyssey-mpg | honda odyssey mpg | 4,400 | 14 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
+| 16 | 2026-12-26 19:48 | tesla-charging-cost-calculator | tesla charging calculator | 8,100 | 14 | EV range and cost by state (EPA + EIA) | ev-range-cost |
+| 17 | 2026-12-27 11:46 | toyota-highlander-mpg | toyota highlander mpg | 4,400 | 13 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
+| 18 | 2026-12-27 20:18 | most-fuel-efficient-used-cars | used cars with good gas mileage | 2,400 | 10 | Ranking from the EPA file | state-fuel-cost |
+| 19 | 2026-12-28 11:19 | kw-to-hp | kw to hp | 18,100 | 11 | Converter tool with our own chart | power-converter (new) |
+| 20 | 2026-12-28 20:27 | ford-explorer-mpg | ford explorer mpg | 3,600 | 12 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
+| 21 | 2026-12-29 11:50 | mazda-cx-5-mpg | mazda cx 5 mpg | 3,600 | 10 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
+| 22 | 2026-12-29 19:51 | does-acura-require-premium-gas | does acura take premium gas | 1,000 | 12 | Premium gas by model (EPA fuel grade + AAA prices) | premium-gas-cost |
+| 23 | 2026-12-30 11:08 | how-long-do-hybrid-batteries-last | how long do hybrid batteries last | 4,400 | 15 | Hybrid battery data (maker warranties, NHTSA) | hybrid-warranty |
+| 24 | 2026-12-30 20:23 | hyundai-kona-mpg | hyundai kona mpg | 2,900 | 11 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
+| 25 | 2026-12-31 11:12 | kia-ev9-range | kia ev9 range | 2,900 | 15 | EV range and cost by state (EPA + EIA) | ev-range-cost |
+| 26 | 2026-12-31 20:06 | toyota-tacoma-gas-tank-size | gas tank size toyota tacoma | 880 | 12 | Tank size and range (maker specs x EPA MPG) | tank-range |
+| 27 | 2027-01-01 12:26 | chevy-colorado-mpg | chevy colorado mpg | 2,900 | 15 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
+| 28 | 2027-01-01 20:34 | which-toyota-gets-the-best-gas-mileage | best gas mileage toyota | 720 | 11 | Ranking from the EPA file | state-fuel-cost |
+| 29 | 2027-01-02 11:08 | volkswagen-atlas-mpg | volkswagen atlas mpg | 2,400 | 12 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
+| 30 | 2027-01-02 20:42 | mustang-mach-e-range | mustang mach e range | 2,400 | 14 | EV range and cost by state (EPA + EIA) | ev-range-cost |
+| 31 | 2027-01-03 12:34 | jeep-wrangler-mpg | jeep wrangler gas mileage | 2,400 | 11 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
+| 32 | 2027-01-03 19:32 | mazda-cx-5-gas-tank-size | mazda cx 5 fuel capacity | 1,000 | 10 | Tank size and range (maker specs x EPA MPG) | tank-range |
+| 33 | 2027-01-04 12:54 | honda-hr-v-mpg | honda hr v mpg | 1,900 | 10 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
+| 34 | 2027-01-04 20:30 | does-bmw-require-premium-gas | do bmw require premium gas | 720 | 12 | Premium gas by model (EPA fuel grade + AAA prices) | premium-gas-cost |
+| 35 | 2027-01-05 12:19 | nissan-altima-mpg | nissan altima mpg | 1,900 | 11 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
+| 36 | 2027-01-05 20:41 | subaru-mpg | subaru best gas mileage | 880 | 9 | Ranking from the EPA file | state-fuel-cost |
+| 37 | 2027-01-06 11:35 | f150-lightning-range | f150 lightning range | 1,900 | 15 | EV range and cost by state (EPA + EIA) | ev-range-cost |
+| 38 | 2027-01-06 19:41 | honda-cr-v-gas-tank-size | honda crv gas tank size | 720 | 6 | Tank size and range (maker specs x EPA MPG) | tank-range |
+| 39 | 2027-01-07 10:52 | hyundai-elantra-mpg | hyundai elantra mpg | 1,600 | 9 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
+| 40 | 2027-01-07 19:08 | which-honda-gets-the-best-gas-mileage | best gas mileage honda | 590 | 12 | Ranking from the EPA file | state-fuel-cost |
 
 ## Pipeline
 - Assignment per page: scratchpad `g40/<slug>/assignment.md`; common rules: scratchpad `gems40/build-brief.md`.
