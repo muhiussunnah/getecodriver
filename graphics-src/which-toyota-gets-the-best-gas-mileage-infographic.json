@@ -1,0 +1,281 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/which-toyota-gets-the-best-gas-mileage-infographic.webp",
+  "slug": "which-toyota-gets-the-best-gas-mileage",
+  "kicker": "EPA data as of November 2026",
+  "title": "Which Toyota gets the best gas mileage?",
+  "subtitle": "All 17 Toyota models in EPA's 2026-2027 data ranked by their best version, then priced at AAA averages on December 12, 2026.",
+  "hero": {
+    "value": "55 MPG",
+    "label": "combined for the 2027 Prius with front-wheel drive, the top Toyota without a plug",
+    "note": "$937 of gas a year over 15,000 miles at the AAA average of $3.434 a gallon (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Best version of each Toyota, combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 60,
+      "items": [
+        {
+          "label": "2027 Prius",
+          "value": 55,
+          "text": "55 MPG",
+          "tone": "green"
+        },
+        {
+          "label": "2027 Camry",
+          "value": 51,
+          "text": "51 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 Corolla",
+          "value": 50,
+          "text": "50 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2026 RAV4",
+          "value": 43,
+          "text": "43 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 Corolla Cross",
+          "value": 42,
+          "text": "42 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 Crown",
+          "value": 40,
+          "text": "40 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2026 Crown Signia",
+          "value": 38,
+          "text": "38 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 Grand Highlander",
+          "value": 36,
+          "text": "36 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2026 Sienna",
+          "value": 36,
+          "text": "36 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2026 Highlander",
+          "value": 35,
+          "text": "35 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2026 GR Supra",
+          "value": 27,
+          "text": "27 MPG",
+          "tone": "amber"
+        },
+        {
+          "label": "2027 GR86",
+          "value": 24,
+          "text": "24 MPG",
+          "tone": "amber"
+        },
+        {
+          "label": "2026 4Runner",
+          "value": 23,
+          "text": "23 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2026 Tacoma",
+          "value": 23,
+          "text": "23 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 Land Cruiser",
+          "value": 23,
+          "text": "23 MPG",
+          "tone": "amber"
+        },
+        {
+          "label": "2026 Sequoia",
+          "value": 22,
+          "text": "22 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2026 Tundra",
+          "value": 22,
+          "text": "22 MPG",
+          "tone": "blue"
+        }
+      ],
+      "note": "Newest rated model year of each version. Amber bars are listed for premium gas ($4.360 a gallon)."
+    },
+    {
+      "type": "stats",
+      "title": "What the data shows",
+      "icon": "percent",
+      "items": [
+        {
+          "value": "$494",
+          "label": "more gas a year for the median 36 MPG Toyota: $416 in Ohio, $798 in Hawaii",
+          "icon": "dollar",
+          "tone": "amber"
+        },
+        {
+          "value": "15 of 17",
+          "label": "best versions are hybrids; only the GR86 and GR Supra have no hybrid",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "1 to 2 MPG",
+          "label": "what AWD or 4WD costs on every matched Toyota: $20 to $234 a year",
+          "icon": "drop",
+          "tone": "blue"
+        },
+        {
+          "value": "6 of 28",
+          "label": "listings rated in both years lost 1 or 2 MPG for 2027, and none gained",
+          "icon": "alert",
+          "tone": "red"
+        }
+      ],
+      "note": "Our analysis of EPA data and AAA prices on December 12, 2026."
+    },
+    {
+      "type": "compare",
+      "title": "Not every Toyota hybrid is a big gain",
+      "icon": "layers",
+      "left": {
+        "title": "Corolla Hybrid",
+        "value": "+15 MPG",
+        "icon": "car",
+        "tone": "green",
+        "caption": "50 vs 35 MPG, 1.8L hybrid vs 2.0L gas",
+        "points": [
+          "Saves 128.6 gallons a year",
+          "Worth $442 a year at $3.434"
+        ]
+      },
+      "right": {
+        "title": "Tundra 4WD hybrid",
+        "value": "+1 MPG",
+        "icon": "car",
+        "tone": "navy",
+        "caption": "20 vs 19 MPG, same 3.4L turbo engine",
+        "points": [
+          "Saves 39.5 gallons a year",
+          "Worth $136 a year at $3.434"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "What AWD costs: 1 to 2 MPG",
+      "icon": "dollar",
+      "columns": [
+        "Toyota",
+        "2WD MPG",
+        "AWD/4WD MPG",
+        "Extra gas a year"
+      ],
+      "rows": [
+        [
+          "Camry Hybrid",
+          "51",
+          "50",
+          "$20"
+        ],
+        [
+          "RAV4 Hybrid",
+          "43",
+          "42",
+          "$29"
+        ],
+        [
+          "Prius",
+          "55",
+          "53",
+          "$35"
+        ],
+        [
+          "Grand Highlander Hybrid",
+          "36",
+          "34",
+          "$84"
+        ],
+        [
+          "Tacoma, gas",
+          "23",
+          "21",
+          "$213"
+        ],
+        [
+          "Tundra Hybrid",
+          "22",
+          "20",
+          "$234"
+        ]
+      ],
+      "note": "13 matched pairs, same year, engine and fuel. Median extra gas: $84 a year (our arithmetic)."
+    },
+    {
+      "type": "table",
+      "title": "Most efficient electric Toyotas",
+      "icon": "spark",
+      "columns": [
+        "Electric Toyota",
+        "kWh/100 mi",
+        "MPGe",
+        "Range"
+      ],
+      "rows": [
+        [
+          "2027 bZ FWD (191 Ah)",
+          "25.5",
+          "131",
+          "314 mi"
+        ],
+        [
+          "2027 bZ AWD",
+          "28.0",
+          "120",
+          "288 mi"
+        ],
+        [
+          "2027 C-HR AWD",
+          "29.0",
+          "117",
+          "287 mi"
+        ]
+      ],
+      "note": "At 18.19 cents per kWh at home, the bZ FWD uses $696 of electricity a year, $241 less than the Prius burns in gas."
+    },
+    {
+      "type": "fact",
+      "title": "How we built these numbers",
+      "icon": "info",
+      "tone": "blue",
+      "text": "Every Toyota row for model years 2026 and 2027. Newest rated year of each version, best version of each model, ties share a rank. Gas per year = 15,000 miles / combined MPG x the AAA national price of the fuel EPA lists."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov, copy of November 29, 2026)",
+    "AAA gas price averages, December 12, 2026",
+    "EIA Electric Power Monthly, table 5.6.B (residential, Jan-Sep 2026)",
+    "Ranks, gaps and costs: Get Eco Driver arithmetic"
+  ]
+}

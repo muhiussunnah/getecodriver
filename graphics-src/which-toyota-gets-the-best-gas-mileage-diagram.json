@@ -1,0 +1,69 @@
+{
+  "file": "../assets/images/which-toyota-gets-the-best-gas-mileage-gas-cost-by-model.webp",
+  "slug": "which-toyota-gets-the-best-gas-mileage",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Gas per year by Toyota",
+  "title": "$937 a year for a Prius, $2,843 for a Land Cruiser",
+  "subtitle": "Yearly gas cost of 2026-2027 Toyotas over 15,000 miles at AAA national averages on December 12, 2026: regular $3.434, premium $4.360 a gallon.",
+  "blocks": [
+    {
+      "title": "Dollars of gas per year, with each Toyota's EPA combined MPG",
+      "type": "bars",
+      "unit": "",
+      "max": 3000,
+      "items": [
+        {
+          "label": "Prius FWD (2027), 55 MPG",
+          "value": 936.55,
+          "text": "$937",
+          "tone": "ok"
+        },
+        {
+          "label": "Corolla Hybrid FWD (2027), 50 MPG",
+          "value": 1030.2,
+          "text": "$1,030",
+          "tone": "ok"
+        },
+        {
+          "label": "RAV4 FWD hybrid (2026), 43 MPG",
+          "value": 1197.91,
+          "text": "$1,198",
+          "tone": "teal"
+        },
+        {
+          "label": "Sienna FWD hybrid (2026), 36 MPG",
+          "value": 1430.83,
+          "text": "$1,431",
+          "tone": "teal"
+        },
+        {
+          "label": "Corolla gas-only (2027), 35 MPG",
+          "value": 1471.71,
+          "text": "$1,472",
+          "tone": "gray"
+        },
+        {
+          "label": "Tacoma Hybrid 4WD (2026), 23 MPG",
+          "value": 2239.57,
+          "text": "$2,240",
+          "tone": "warn"
+        },
+        {
+          "label": "Land Cruiser on premium (2027), 23 MPG",
+          "value": 2843.48,
+          "text": "$2,843",
+          "tone": "bad"
+        },
+        {
+          "label": "Tundra 4WD gas (2027), 19 MPG",
+          "value": 2711.05,
+          "text": "$2,711",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA averages, Dec 12, 2026. Costs: our arithmetic"
+}
