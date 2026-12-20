@@ -1,0 +1,69 @@
+{
+  "file": "../assets/images/chevy-colorado-mpg-by-version.webp",
+  "slug": "chevy-colorado-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Chevy Colorado, 2015-2027",
+  "title": "The highest-MPG Colorado is not the cheapest to fuel",
+  "subtitle": "EPA combined MPG of the main Colorado versions, with yearly fuel cost for 15,000 miles at AAA's Dec 12, 2026 averages: $3.434 regular, $5.303 diesel.",
+  "blocks": [
+    {
+      "title": "EPA combined MPG and fuel per year (diesel versions priced at the diesel average)",
+      "type": "bars",
+      "unit": "",
+      "max": 34,
+      "items": [
+        {
+          "label": "2016-2018 diesel 2WD",
+          "value": 25,
+          "text": "25 MPG, $3,182 on diesel",
+          "tone": "warn"
+        },
+        {
+          "label": "2015-2022 2.5L four 2WD",
+          "value": 22,
+          "text": "22 MPG, $2,341",
+          "tone": "ok"
+        },
+        {
+          "label": "2019-2022 diesel 4WD",
+          "value": 22,
+          "text": "22 MPG, $3,616 on diesel",
+          "tone": "warn"
+        },
+        {
+          "label": "2027 2.7L turbo 2WD",
+          "value": 21,
+          "text": "21 MPG, $2,453",
+          "tone": "teal"
+        },
+        {
+          "label": "2017-2022 V6 4WD",
+          "value": 19,
+          "text": "19 MPG, $2,711",
+          "tone": "gray"
+        },
+        {
+          "label": "2027 2.7L turbo 4WD",
+          "value": 19,
+          "text": "19 MPG, $2,711",
+          "tone": "teal"
+        },
+        {
+          "label": "2027 ZR2",
+          "value": 17,
+          "text": "17 MPG, $3,030",
+          "tone": "bad"
+        },
+        {
+          "label": "2027 ZR2 Bison",
+          "value": 15,
+          "text": "15 MPG, $3,434",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA regular and diesel, Dec 12, 2026. Costs: our arithmetic"
+}

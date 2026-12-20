@@ -1,0 +1,218 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/chevy-colorado-mpg-infographic.webp",
+  "slug": "chevy-colorado-mpg",
+  "kicker": "Chevy Colorado MPG",
+  "title": "Chevy Colorado MPG, 2004-2027: every rating and what it costs",
+  "subtitle": "All 227 EPA ratings by generation, the diesel and off-road costs, gas cost by state, owner-reported MPG and eight rival pickups.",
+  "hero": {
+    "value": "19 MPG",
+    "label": "EPA combined rating of the 2027 Chevy Colorado with 4WD: 18 city, 20 highway",
+    "note": "21 with 2WD, 17 as the ZR2, 15 as the ZR2 Bison. At 15,000 miles and AAA's $3.434 average on Dec 12, 2026: 789.5 gallons and $2,711 of gas a year (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Best EPA combined MPG by period",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Engines",
+        "2WD",
+        "4WD"
+      ],
+      "rows": [
+        [
+          "2004-2012",
+          "2.8L to 5.3L gas",
+          "21",
+          "20"
+        ],
+        [
+          "2015-2022",
+          "2.5L I4, 3.6L V6",
+          "22",
+          "21"
+        ],
+        [
+          "2016-2022",
+          "2.8L diesel",
+          "25",
+          "23"
+        ],
+        [
+          "2023-2027",
+          "2.7L turbo",
+          "22",
+          "21"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026, best standard 4WD or 2WD rating in each period. No 2013 or 2014 Colorado is rated. Off-road gas trims: 15 to 18; ZR2 diesel: 19 to 20."
+    },
+    {
+      "type": "compare",
+      "title": "2027 Colorado: 4WD vs ZR2 Bison",
+      "icon": "car",
+      "left": {
+        "title": "Colorado 4WD",
+        "icon": "check",
+        "value": "18 / 20 / 19",
+        "points": [
+          "City / highway / combined MPG",
+          "Lab city / highway: 22.6 / 32.1",
+          "$2,711 of gas a year",
+          "15,000 highway miles: $2,576"
+        ]
+      },
+      "right": {
+        "title": "ZR2 Bison",
+        "icon": "drop",
+        "value": "16 / 14 / 15",
+        "points": [
+          "Highway rated below city",
+          "Lab city / highway: 19.8 / 25.0",
+          "$3,434 of gas a year, $723 more",
+          "15,000 highway miles: $3,679"
+        ]
+      },
+      "note": "2027 ZR2: 16 / 17 / 17, $3,030 a year. 2027 2WD: 20 / 24 / 21, $2,453. EPA label and unadjusted lab results; 15,000 miles at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "fact",
+      "title": "The diesel: best MPG, bigger fuel bill",
+      "icon": "dollar",
+      "tone": "amber",
+      "text": "A 2019-2022 Colorado diesel 4WD at 22 MPG costs $3,616 a year at AAA's $5.303 diesel average, $905 more than a 19 MPG V6 4WD on regular. It ties only if diesel costs $3.98 or less while regular is $3.434 (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Gas per year, Colorado 4WD at 19 MPG, by state",
+      "icon": "dollar",
+      "unit": "",
+      "max": 4800,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 4376,
+          "text": "$4,376",
+          "tone": "red"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 4122,
+          "text": "$4,122",
+          "tone": "red"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 3458,
+          "text": "$3,458",
+          "tone": "amber"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 2711,
+          "text": "$2,711",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 2321,
+          "text": "$2,321",
+          "tone": "green"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 2296,
+          "text": "$2,296",
+          "tone": "green"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 2279,
+          "text": "$2,279",
+          "tone": "green"
+        }
+      ],
+      "note": "15,000 miles, 789.5 gallons, AAA regular on Dec 12, 2026 (our arithmetic). The same Colorado costs $2,097 more a year in Hawaii than in Ohio."
+    },
+    {
+      "type": "bars",
+      "title": "4WD and AWD pickups: newest EPA combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 40,
+      "items": [
+        {
+          "label": "Ford Maverick Hybrid",
+          "value": 37,
+          "text": "37",
+          "tone": "green"
+        },
+        {
+          "label": "Santa Cruz, Maverick 2.0L",
+          "value": 24,
+          "text": "24",
+          "tone": "cyan"
+        },
+        {
+          "label": "Toyota Tacoma Hybrid",
+          "value": 23,
+          "text": "23",
+          "tone": "cyan"
+        },
+        {
+          "label": "Tacoma, Ranger, Ridgeline",
+          "value": 21,
+          "text": "21",
+          "tone": "amber"
+        },
+        {
+          "label": "Chevrolet Colorado",
+          "value": 19,
+          "text": "19",
+          "tone": "blue"
+        },
+        {
+          "label": "Canyon, Frontier, Gladiator",
+          "value": 19,
+          "text": "19",
+          "tone": "red"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026: model year 2027, except the 2026 Ranger, Ridgeline and Tacoma Hybrid; best 4WD or AWD trim. A 23 MPG Tacoma Hybrid saves $471 a year against a 19 MPG Colorado at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "What owners report (Fuelly, user-reported)",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "17.9 MPG",
+          "label": "2004-2012 trucks, 12.7 million miles",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "20.0 MPG",
+          "label": "2015-2022 trucks, 37.1 million miles",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "19.0 MPG",
+          "label": "2023-2025 trucks, 1.3 million miles",
+          "icon": "car",
+          "tone": "blue"
+        }
+      ],
+      "note": "Fuelly page as archived February 27, 2026; model years pooled by miles tracked (our arithmetic). Fuelly mixes engines, drives and trims."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA gas price averages, regular and diesel, December 12, 2026",
+    "Chevrolet: 2023 Colorado launch release (July 28, 2022); 2026 Colorado owner's manual",
+    "Fuelly Chevrolet Colorado page, user-reported (Wayback copy of February 27, 2026)"
+  ]
+}
