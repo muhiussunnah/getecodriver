@@ -1,0 +1,240 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/mazda-cx-5-mpg-infographic.webp",
+  "slug": "mazda-cx-5-mpg",
+  "kicker": "Mazda CX-5 MPG",
+  "title": "Mazda CX-5 MPG, 2013-2027: every rating and what it costs",
+  "subtitle": "All 47 EPA ratings by engine, the new generation against the old, gas cost by state, compact SUV rivals and owner-reported MPG.",
+  "hero": {
+    "value": "26 MPG",
+    "label": "EPA combined rating of the 2027 Mazda CX-5, all-wheel drive standard: 24 city, 30 highway",
+    "note": "At 15,000 miles and AAA's $3.434 average on Dec 12, 2026: 576.9 gallons and $1,981 of gas a year (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by engine",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Engine",
+        "FWD",
+        "AWD"
+      ],
+      "rows": [
+        [
+          "2013-2016",
+          "2.0L four",
+          "28-29",
+          "27"
+        ],
+        [
+          "2014-2016",
+          "2.5L four",
+          "27-29",
+          "26"
+        ],
+        [
+          "2017-2023",
+          "2.5L four",
+          "27-28",
+          "26"
+        ],
+        [
+          "2018-2019",
+          "2.2L diesel",
+          "29",
+          "28"
+        ],
+        [
+          "2019-2025",
+          "2.5L turbo",
+          "25",
+          "24"
+        ],
+        [
+          "2024-2025",
+          "2.5L four",
+          "-",
+          "25 or 28"
+        ],
+        [
+          "2026-2027",
+          "2.5L four",
+          "-",
+          "26"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026. No FWD CX-5 after 2021. The 2.0L with a manual (2013-2016) is rated 29."
+    },
+    {
+      "type": "compare",
+      "title": "Old generation vs new: 2025 vs 2027 CX-5 AWD",
+      "icon": "car",
+      "left": {
+        "title": "2025, 2.5L with start-stop",
+        "icon": "check",
+        "value": "26 / 30 / 28",
+        "points": [
+          "City / highway / combined MPG",
+          "Lab city / highway: 33.5 / 43.7",
+          "$1,840 of gas a year"
+        ]
+      },
+      "right": {
+        "title": "2027, new generation",
+        "icon": "drop",
+        "value": "24 / 30 / 26",
+        "points": [
+          "Same highway label, 2 MPG lower in town",
+          "Lab city / highway: 30.9 / 42.6",
+          "$1,981 of gas a year, $142 more"
+        ]
+      },
+      "note": "The 2025 version without start-stop is rated 23 / 29 / 25. EPA label and unadjusted lab results; 15,000 miles at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Gas per year, 2027 CX-5 at 26 MPG, by state",
+      "icon": "dollar",
+      "unit": "",
+      "max": 3600,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 3198,
+          "text": "$3,198",
+          "tone": "red"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 3013,
+          "text": "$3,013",
+          "tone": "red"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 2527,
+          "text": "$2,527",
+          "tone": "amber"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 1981,
+          "text": "$1,981",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 1696,
+          "text": "$1,696",
+          "tone": "green"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 1678,
+          "text": "$1,678",
+          "tone": "green"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 1665,
+          "text": "$1,665",
+          "tone": "green"
+        }
+      ],
+      "note": "15,000 miles, 576.9 gallons, AAA regular on Dec 12, 2026 (our arithmetic). The same CX-5 costs $1,533 more a year in Hawaii than in Ohio."
+    },
+    {
+      "type": "bars",
+      "title": "Compact AWD SUVs: newest EPA combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 46,
+      "items": [
+        {
+          "label": "Toyota RAV4 (hybrid only)",
+          "value": 42,
+          "text": "42",
+          "tone": "green"
+        },
+        {
+          "label": "Mazda CX-50 Hybrid",
+          "value": 38,
+          "text": "38",
+          "tone": "green"
+        },
+        {
+          "label": "Hyundai Tucson Hybrid",
+          "value": 38,
+          "text": "38",
+          "tone": "green"
+        },
+        {
+          "label": "Honda CR-V Hybrid",
+          "value": 37,
+          "text": "37",
+          "tone": "green"
+        },
+        {
+          "label": "CR-V, Rogue, Forester, gas",
+          "value": 29,
+          "text": "29",
+          "tone": "cyan"
+        },
+        {
+          "label": "Mazda CX-5",
+          "value": 26,
+          "text": "26",
+          "tone": "blue"
+        },
+        {
+          "label": "Tucson, Sportage, Equinox, gas",
+          "value": 26,
+          "text": "26",
+          "tone": "amber"
+        },
+        {
+          "label": "GMC Terrain",
+          "value": 25,
+          "text": "25",
+          "tone": "red"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026: model year 2027, except the 2026 RAV4, CX-50 and Tucson; best AWD trim. The 38 MPG CX-50 Hybrid burns 182.2 fewer gallons a year than a CX-5: $626 at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "What owners report (Fuelly, user-reported)",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "26.3 MPG",
+          "label": "2013-2016 CX-5, 60.2 million miles",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "25.0 MPG",
+          "label": "2017-2025 CX-5, 32.3 million miles",
+          "icon": "car",
+          "tone": "blue"
+        }
+      ],
+      "note": "Fuelly page as archived January 13, 2026; model years pooled by miles tracked (our arithmetic). Fuelly mixes engines and drives."
+    },
+    {
+      "type": "fact",
+      "title": "The diesel's catch: 28 MPG, but the highest fuel cost",
+      "icon": "drop",
+      "tone": "amber",
+      "text": "The 2018-2019 CX-5 diesel AWD is rated 28 MPG. At AAA's $5.303 diesel average on Dec 12, 2026, 15,000 miles cost $2,841, $860 more than a 26 MPG gas CX-5 at $3.434. Diesel would have to fall to $3.698 a gallon to break even (our arithmetic)."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA gas price averages, December 12, 2026",
+    "Fuelly Mazda CX-5 page, user-reported (Wayback copy of January 13, 2026)",
+    "Mazda newsroom: 2025 CX-5 release (July 2024) and 2026 CX-5 release (January 13, 2026)"
+  ]
+}

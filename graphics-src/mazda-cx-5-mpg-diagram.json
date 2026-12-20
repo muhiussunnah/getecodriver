@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/mazda-cx-5-mpg-awd-by-engine.webp",
+  "slug": "mazda-cx-5-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Mazda CX-5 AWD, 2013-2027",
+  "title": "The 28 MPG diesel costs the most to fuel",
+  "subtitle": "EPA combined MPG of every all-wheel-drive CX-5 engine, with fuel cost for 15,000 miles at AAA's Dec 12, 2026 averages for the fuel EPA lists.",
+  "blocks": [
+    {
+      "title": "EPA combined MPG, AWD (front-wheel drive, sold through 2021, is rated 1 to 3 MPG higher)",
+      "type": "bars",
+      "unit": "",
+      "max": 34,
+      "items": [
+        {
+          "label": "2013-2015 2.0L",
+          "value": 27,
+          "text": "27 MPG, $1,908",
+          "tone": "ok"
+        },
+        {
+          "label": "2014-2023 2.5L",
+          "value": 26,
+          "text": "26 MPG, $1,981",
+          "tone": "gray"
+        },
+        {
+          "label": "2019-2025 2.5L turbo",
+          "value": 24,
+          "text": "24 MPG, $2,146",
+          "tone": "bad"
+        },
+        {
+          "label": "2018-2019 2.2L diesel",
+          "value": 28,
+          "text": "28 MPG, $2,841 on diesel",
+          "tone": "warn"
+        },
+        {
+          "label": "2024-2025 2.5L, start-stop",
+          "value": 28,
+          "text": "28 MPG, $1,840",
+          "tone": "ok"
+        },
+        {
+          "label": "2024-2025 2.5L, no start-stop",
+          "value": 25,
+          "text": "25 MPG, $2,060",
+          "tone": "gray"
+        },
+        {
+          "label": "2026-2027 2.5L (new generation)",
+          "value": 26,
+          "text": "26 MPG, $1,981",
+          "tone": "gray"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA regular $3.434, diesel $5.303, Dec 12, 2026. Costs: our arithmetic"
+}
