@@ -1,0 +1,71 @@
+{
+  "file": "../assets/images/hyundai-elantra-mpg-hybrid-vs-se.webp",
+  "slug": "hyundai-elantra-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "2026 Elantra SE (35 MPG) vs Elantra Hybrid Blue (54 MPG)",
+  "title": "Elantra Hybrid Blue saves $435 to $836 a year on gas",
+  "subtitle": "Yearly gas cost over 15,000 miles for the 35 MPG Elantra SE and the 54 MPG Elantra Hybrid Blue (2026), at AAA regular prices on Dec 12, 2026.",
+  "blocks": [
+    {
+      "title": "Dollars of gas per year: Hybrid Blue (left end) to gas SE (right end)",
+      "type": "ranges",
+      "unit": "",
+      "min": 600,
+      "max": 2600,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "lo": 1539.83,
+          "hi": 2375.74,
+          "text": "saves $836",
+          "tone": "ok"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "lo": 1450.5,
+          "hi": 2237.91,
+          "text": "saves $787",
+          "tone": "ok"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "lo": 1216.67,
+          "hi": 1877.14,
+          "text": "saves $660",
+          "tone": "ok"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "lo": 953.89,
+          "hi": 1471.71,
+          "text": "saves $518",
+          "tone": "ok"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "lo": 816.72,
+          "hi": 1260.09,
+          "text": "saves $443",
+          "tone": "ok"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "lo": 807.92,
+          "hi": 1246.5,
+          "text": "saves $439",
+          "tone": "ok"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "lo": 801.86,
+          "hi": 1237.16,
+          "text": "saves $435",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA regular, Dec 12, 2026. Costs: our arithmetic"
+}

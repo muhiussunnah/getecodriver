@@ -1,0 +1,343 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/hyundai-elantra-mpg-infographic.webp",
+  "slug": "hyundai-elantra-mpg",
+  "kicker": "Hyundai Elantra MPG",
+  "title": "Hyundai Elantra MPG, 1992-2026: every rating and what it costs",
+  "subtitle": "All 179 EPA ratings by generation, the hybrid's savings by state, Hyundai's price gaps, the best and worst years, rivals and owner MPG.",
+  "hero": {
+    "value": "54 MPG",
+    "label": "2021-2026 Elantra Hybrid Blue, EPA combined: 51 city, 58 highway for 2024-2026. The highest-rated Elantra in 35 model years of data",
+    "note": "2026 gas Elantra: 35 MPG as the SE, 34 as the SEL Sport to Limited, 31 as the N Line. At 15,000 miles and AAA's $3.434 average on Dec 12, 2026: $954 of gas a year for the Blue, $1,472 for the SE (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by generation",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Gas automatic",
+        "Gas manual",
+        "Hybrid"
+      ],
+      "rows": [
+        [
+          "1992-1995",
+          "22",
+          "21-22",
+          "-"
+        ],
+        [
+          "1996-2000",
+          "22-23",
+          "24",
+          "-"
+        ],
+        [
+          "2001-2006",
+          "24-25",
+          "25-26",
+          "-"
+        ],
+        [
+          "2007-2010",
+          "26-29",
+          "26-29",
+          "-"
+        ],
+        [
+          "2011-2016",
+          "26-32",
+          "26-32",
+          "-"
+        ],
+        [
+          "2017-2020",
+          "27-36",
+          "25-30",
+          "-"
+        ],
+        [
+          "2021-2026",
+          "31-37",
+          "28",
+          "50-54"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026, every body style; the Elantra N (23-25 MPG, premium) is left out. Ratings for 1992-2007 are adjusted to EPA's 2008 method."
+    },
+    {
+      "type": "bars",
+      "title": "Saved per year, SE (35 MPG) to Hybrid Blue (54)",
+      "icon": "dollar",
+      "unit": "",
+      "max": 900,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 836,
+          "text": "$836",
+          "tone": "green"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 787,
+          "text": "$787",
+          "tone": "green"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 660,
+          "text": "$660",
+          "tone": "green"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 518,
+          "text": "$518",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 443,
+          "text": "$443",
+          "tone": "amber"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 439,
+          "text": "$439",
+          "tone": "amber"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 435,
+          "text": "$435",
+          "tone": "amber"
+        }
+      ],
+      "note": "15,000 miles: 428.6 gallons against 277.8, so 150.8 gallons saved, at AAA regular on Dec 12, 2026 (our arithmetic)."
+    },
+    {
+      "type": "table",
+      "title": "2026 price gap and fuel payback",
+      "icon": "clock",
+      "columns": [
+        "From gas trim",
+        "To hybrid",
+        "Price gap",
+        "Payback"
+      ],
+      "rows": [
+        [
+          "SE, 35 MPG",
+          "Blue, 54",
+          "$2,825",
+          "5 yr 5 mo"
+        ],
+        [
+          "SEL Sport, 34 MPG",
+          "SEL Sport, 50",
+          "$3,675",
+          "7 yr 7 mo"
+        ],
+        [
+          "SEL Sport Plus, 34 MPG",
+          "SEL Sport Plus, 50",
+          "$2,850",
+          "5 yr 11 mo"
+        ],
+        [
+          "Limited, 34 MPG",
+          "Limited, 50",
+          "$2,625",
+          "5 yr 5 mo"
+        ]
+      ],
+      "note": "Hyundai MSRPs on hyundaiusa.com, Dec 20, 2026, without freight; fuel only, 15,000 miles at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "Best and worst Elantra ratings since 1992",
+      "icon": "info",
+      "items": [
+        {
+          "value": "54 MPG",
+          "label": "Best of all: 2021-2026 Hybrid Blue",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "37 MPG",
+          "label": "Best gas: 2021-2023 2.0L with stop-start",
+          "icon": "drop",
+          "tone": "blue"
+        },
+        {
+          "value": "21 MPG",
+          "label": "Worst: 1993-1995 1.8L, 5-speed manual",
+          "icon": "alert",
+          "tone": "amber"
+        }
+      ],
+      "note": "EPA combined ratings (our analysis of EPA data). The best gas rating slipped to 36 for 2024-2025 and 35 for 2026, and the lab results fell with it."
+    },
+    {
+      "type": "compare",
+      "title": "Manual vs automatic: the lead flipped",
+      "icon": "tool",
+      "left": {
+        "title": "1992-2000",
+        "icon": "layers",
+        "value": "Manual ahead",
+        "points": [
+          "10 of 14 pairs, by up to 2 MPG",
+          "1996-1997 1.8L: 24 manual, 23 automatic",
+          "1998-2000: 24 manual, 22 automatic"
+        ]
+      },
+      "right": {
+        "title": "2017-2026",
+        "icon": "spark",
+        "value": "Automatic ahead",
+        "points": [
+          "13 of 19 pairs, by up to 4 MPG",
+          "2017-2019 1.6T: 29 DCT, 25 manual",
+          "Last regular manual: 2022 1.6L turbo"
+        ]
+      },
+      "note": "Best manual against best automatic of the same EPA model name, engine and fuel in each model year, EPA combined MPG (our analysis of EPA data)."
+    },
+    {
+      "type": "bars",
+      "title": "Elantra and rivals, newest EPA rating (combined MPG)",
+      "icon": "car",
+      "unit": "",
+      "max": 60,
+      "items": [
+        {
+          "label": "Toyota Prius FWD (2027)",
+          "value": 55,
+          "text": "55",
+          "tone": "cyan"
+        },
+        {
+          "label": "Elantra Hybrid Blue (2026)",
+          "value": 54,
+          "text": "54",
+          "tone": "green"
+        },
+        {
+          "label": "Corolla Hybrid FWD (2027)",
+          "value": 50,
+          "text": "50",
+          "tone": "cyan"
+        },
+        {
+          "label": "Elantra Hybrid (2026)",
+          "value": 50,
+          "text": "50",
+          "tone": "green"
+        },
+        {
+          "label": "Civic hybrid sedan (2027)",
+          "value": 49,
+          "text": "49",
+          "tone": "cyan"
+        },
+        {
+          "label": "Civic LX sedan (2027)",
+          "value": 36,
+          "text": "36",
+          "tone": "blue"
+        },
+        {
+          "label": "Elantra SE (2026), Corolla",
+          "value": 35,
+          "text": "35",
+          "tone": "green"
+        },
+        {
+          "label": "Elantra SEL Sport (2026)",
+          "value": 34,
+          "text": "34",
+          "tone": "green"
+        },
+        {
+          "label": "Nissan Sentra, Kia K4",
+          "value": 33,
+          "text": "33",
+          "tone": "blue"
+        },
+        {
+          "label": "Mazda3 sedan FWD (2027)",
+          "value": 30,
+          "text": "30",
+          "tone": "amber"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026; each car's highest-rated row in its newest model year. The Blue's 58 MPG highway rating is the top highway figure of any gas or hybrid model in the 2026 data."
+    },
+    {
+      "type": "bars",
+      "title": "What owners report, by generation (MPG)",
+      "icon": "eye",
+      "unit": "",
+      "max": 40,
+      "items": [
+        {
+          "label": "1996-2000 (58 cars)",
+          "value": 26.8,
+          "text": "26.8",
+          "tone": "blue"
+        },
+        {
+          "label": "2001-2006 (543 cars)",
+          "value": 26.4,
+          "text": "26.4",
+          "tone": "blue"
+        },
+        {
+          "label": "2007-2010 (529 cars)",
+          "value": 28.2,
+          "text": "28.2",
+          "tone": "blue"
+        },
+        {
+          "label": "2011-2016 (1,654 cars)",
+          "value": 29.2,
+          "text": "29.2",
+          "tone": "blue"
+        },
+        {
+          "label": "2017-2020 (643 cars)",
+          "value": 31.0,
+          "text": "31.0",
+          "tone": "blue"
+        },
+        {
+          "label": "2021-2024 (230 cars)",
+          "value": 37.5,
+          "text": "37.5",
+          "tone": "green"
+        }
+      ],
+      "note": "User-reported: Fuelly's Hyundai Elantra page as archived September 11, 2025, 3,659 cars and 85.6 million miles, averaged by number of cars (our arithmetic). All trims mixed; 2021-2024 includes hybrids."
+    },
+    {
+      "type": "fact",
+      "title": "Winter: a gas Elantra loses about 15% in town at 20°F",
+      "icon": "thermo",
+      "tone": "amber",
+      "text": "fueleconomy.gov says a gasoline car's city MPG is roughly 15% lower at 20°F than at 77°F, and a hybrid's 30% to 34% lower. With winter gasoline and cold tires, the 2026 SE's 31 MPG city rating lands near 25.7, and the Hybrid Blue's 51 near 32.8 to 34.8 (our estimate)."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026",
+    "Hyundai: 2026 Elantra, Elantra Hybrid and Elantra N specifications and MSRPs (hyundaiusa.com, December 20, 2026)",
+    "fueleconomy.gov: cold weather, ratings changes",
+    "Fuelly Hyundai Elantra page, user-reported (Wayback copy of September 11, 2025)"
+  ]
+}
