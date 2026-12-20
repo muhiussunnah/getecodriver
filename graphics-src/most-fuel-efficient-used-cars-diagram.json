@@ -1,0 +1,69 @@
+{
+  "file": "../assets/images/most-fuel-efficient-used-cars-model-year-steps.webp",
+  "slug": "most-fuel-efficient-used-cars",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "One model year apart",
+  "title": "A newer generation can cut the gas bill by hundreds",
+  "subtitle": "Gas per year for the best version of four used hybrids, the model year before and after a new rating: 15,000 miles at the AAA average of $3.434 a gallon (December 12, 2026).",
+  "blocks": [
+    {
+      "title": "Dollars of gas per year, with each car's EPA combined MPG",
+      "type": "bars",
+      "unit": "",
+      "max": 2000,
+      "items": [
+        {
+          "label": "2017 Toyota Camry Hybrid, 40 MPG",
+          "value": 1287.75,
+          "text": "$1,288",
+          "tone": "gray"
+        },
+        {
+          "label": "2018 Toyota Camry Hybrid, 52 MPG",
+          "value": 990.58,
+          "text": "$991",
+          "tone": "ok"
+        },
+        {
+          "label": "2018 Toyota RAV4 Hybrid, 32 MPG",
+          "value": 1609.69,
+          "text": "$1,610",
+          "tone": "gray"
+        },
+        {
+          "label": "2019 Toyota RAV4 Hybrid, 40 MPG",
+          "value": 1287.75,
+          "text": "$1,288",
+          "tone": "ok"
+        },
+        {
+          "label": "2019 Toyota Highlander Hybrid, 29 MPG",
+          "value": 1776.21,
+          "text": "$1,776",
+          "tone": "gray"
+        },
+        {
+          "label": "2020 Toyota Highlander Hybrid, 36 MPG",
+          "value": 1430.83,
+          "text": "$1,431",
+          "tone": "ok"
+        },
+        {
+          "label": "2019 Hyundai Sonata Hybrid, 42 MPG",
+          "value": 1226.43,
+          "text": "$1,226",
+          "tone": "gray"
+        },
+        {
+          "label": "2020 Hyundai Sonata Hybrid, 52 MPG",
+          "value": 990.58,
+          "text": "$991",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA average, Dec 12, 2026. Costs: our arithmetic"
+}

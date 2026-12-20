@@ -1,0 +1,249 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/most-fuel-efficient-used-cars-infographic.webp",
+  "slug": "most-fuel-efficient-used-cars",
+  "kicker": "EPA data as of November 2026",
+  "title": "Used cars with good gas mileage, 2015-2024",
+  "subtitle": "All 656 car, SUV and minivan models of model years 2015-2024 ranked by their best version, then priced at AAA averages on December 12, 2026.",
+  "hero": {
+    "value": "59 MPG",
+    "label": "combined for the 2021-2022 Hyundai Ioniq Hybrid Blue, the top used car without a plug",
+    "note": "$873 of gas a year over 15,000 miles at the AAA average of $3.434 a gallon (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Best used cars by combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 60,
+      "items": [
+        {
+          "label": "Ioniq Hybrid Blue, 2021-22",
+          "value": 59,
+          "text": "59 MPG",
+          "tone": "green"
+        },
+        {
+          "label": "Prius, 2023-24",
+          "value": 57,
+          "text": "57 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "Elantra Hybrid Blue, 2021-24",
+          "value": 54,
+          "text": "54 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "Niro FE, 2023-24",
+          "value": 53,
+          "text": "53 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "Corolla Hybrid, 2020-22",
+          "value": 52,
+          "text": "52 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "Insight, 2019-22",
+          "value": 52,
+          "text": "52 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "Sonata Hybrid Blue, 2020-23",
+          "value": 52,
+          "text": "52 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "Camry Hybrid LE, 2018-24",
+          "value": 52,
+          "text": "52 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "Prius c, 2015-16",
+          "value": 50,
+          "text": "50 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "Accord Hybrid, 2023-24",
+          "value": 48,
+          "text": "48 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "Malibu Hybrid, 2016-19",
+          "value": 46,
+          "text": "46 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "Mirage (gas), 2017-24",
+          "value": 39,
+          "text": "39 MPG",
+          "tone": "amber"
+        }
+      ],
+      "note": "Newest model years at each rating. All 28 models above 39 MPG are hybrids; the amber bar is the best gas car."
+    },
+    {
+      "type": "stats",
+      "title": "What the data shows",
+      "icon": "percent",
+      "items": [
+        {
+          "value": "$1,273",
+          "label": "more gas a year for the median 24 MPG model: $1,070 in Ohio, $2,055 in Hawaii",
+          "icon": "dollar",
+          "tone": "amber"
+        },
+        {
+          "value": "+10 MPG",
+          "label": "median gain of a full hybrid over the gas version of the same car (45 nameplates)",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "0 MPG",
+          "label": "median gain of a mild hybrid; 18 of 31 rate no higher than the gas version",
+          "icon": "alert",
+          "tone": "red"
+        },
+        {
+          "value": "1 MPG",
+          "label": "median cost of AWD across 1,704 matched pairs, about $115 of gas a year",
+          "icon": "drop",
+          "tone": "blue"
+        }
+      ],
+      "note": "Our analysis of EPA data and AAA prices on December 12, 2026."
+    },
+    {
+      "type": "compare",
+      "title": "One model year can be worth 12 MPG",
+      "icon": "layers",
+      "left": {
+        "title": "2017 Camry Hybrid LE",
+        "value": "40 MPG",
+        "icon": "car",
+        "tone": "navy",
+        "caption": "Last year of the older generation",
+        "points": [
+          "375.0 gallons a year",
+          "$1,288 of gas a year"
+        ]
+      },
+      "right": {
+        "title": "2018 Camry Hybrid LE",
+        "value": "52 MPG",
+        "icon": "car",
+        "tone": "green",
+        "caption": "First year of the newer generation",
+        "points": [
+          "288.5 gallons a year",
+          "$991 of gas a year"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Best hybrid and best gas car in each class",
+      "icon": "layers",
+      "columns": [
+        "Class",
+        "Best hybrid, MPG",
+        "Best gas, MPG"
+      ],
+      "rows": [
+        [
+          "Compact car",
+          "Corolla Hybrid 52",
+          "Mirage 39"
+        ],
+        [
+          "Midsize car",
+          "Prius 57",
+          "Elantra 37"
+        ],
+        [
+          "Large car",
+          "Ioniq Hybrid Blue 59",
+          "Civic hatchback 35"
+        ],
+        [
+          "Small SUV",
+          "Niro FE 53",
+          "Rogue 33"
+        ],
+        [
+          "Standard SUV",
+          "Grand Highlander Hybrid 36",
+          "Acadia 25"
+        ],
+        [
+          "Minivan",
+          "Sienna 36",
+          "Mazda5 24"
+        ]
+      ],
+      "note": "Best version of each model, model years 2015-2024, EPA size classes."
+    },
+    {
+      "type": "table",
+      "title": "Each 10 MPG is worth less than the last",
+      "icon": "dollar",
+      "columns": [
+        "Step",
+        "US average",
+        "Ohio",
+        "Hawaii"
+      ],
+      "rows": [
+        [
+          "20 to 30 MPG",
+          "$859",
+          "$722",
+          "$1,386"
+        ],
+        [
+          "30 to 40 MPG",
+          "$429",
+          "$361",
+          "$693"
+        ],
+        [
+          "40 to 50 MPG",
+          "$258",
+          "$217",
+          "$416"
+        ],
+        [
+          "50 to 59 MPG",
+          "$157",
+          "$132",
+          "$254"
+        ]
+      ],
+      "note": "Gas saved per year over 15,000 miles at AAA regular prices, December 12, 2026 (our arithmetic)."
+    },
+    {
+      "type": "fact",
+      "title": "How we built these numbers",
+      "icon": "info",
+      "tone": "blue",
+      "text": "EPA classes for cars, SUVs and minivans, model years 2015-2024; pickups and vans left out. Each model ranked once at its best version; ties share a rank. Gas per year = 15,000 miles / combined MPG x the AAA national price of the fuel the car uses."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov, copy of November 29, 2026)",
+    "AAA gas price averages, December 12, 2026",
+    "Ranks, gaps and costs: Get Eco Driver arithmetic"
+  ]
+}
