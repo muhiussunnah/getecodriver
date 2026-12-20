@@ -1,0 +1,172 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/does-bmw-require-premium-gas-infographic.webp",
+  "slug": "does-bmw-require-premium-gas",
+  "kicker": "EPA data as of November 2026",
+  "title": "Does BMW take premium gas?",
+  "subtitle": "Every BMW in the EPA file, priced at AAA averages on December 12, 2026.",
+  "hero": {
+    "value": "1,671 of 1,671",
+    "label": "BMW gasoline listings rated on premium, model years 2000 to 2027",
+    "note": "Hybrids and plug-ins included. BMW's US warranty booklet points to the owner's manual and the fuel filler flap for the recommended grade."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "What premium adds per year",
+      "icon": "dollar",
+      "unit": "",
+      "max": 1000,
+      "items": [
+        {
+          "label": "2026 X5 M Comp. (15 MPG)",
+          "value": 926.0,
+          "text": "$926",
+          "tone": "amber"
+        },
+        {
+          "label": "M3 Comp. xDrive (18 MPG)",
+          "value": 771.67,
+          "text": "$772",
+          "tone": "amber"
+        },
+        {
+          "label": "X7 xDrive40i (22 MPG)",
+          "value": 631.36,
+          "text": "$631",
+          "tone": "amber"
+        },
+        {
+          "label": "X5 40 xDrive (26 MPG)",
+          "value": 534.23,
+          "text": "$534",
+          "tone": "blue"
+        },
+        {
+          "label": "X3 30 xDrive (29 MPG)",
+          "value": 478.97,
+          "text": "$479",
+          "tone": "blue"
+        },
+        {
+          "label": "530i xDrive (30 MPG)",
+          "value": 463.0,
+          "text": "$463",
+          "tone": "blue"
+        },
+        {
+          "label": "330 Sedan (32 MPG)",
+          "value": 434.06,
+          "text": "$434",
+          "tone": "blue"
+        }
+      ],
+      "note": "15,000 miles at US averages: premium $4.360, regular $3.434 a gallon (our arithmetic). 2027 models unless marked; Comp. = Competition."
+    },
+    {
+      "type": "compare",
+      "title": "Your state changes the bill",
+      "icon": "layers",
+      "left": {
+        "title": "Michigan",
+        "value": "+$655",
+        "icon": "dollar",
+        "tone": "red",
+        "caption": "a year for an X3 30 xDrive on premium",
+        "points": [
+          "Premium costs $1.267 more a gallon",
+          "The widest gap of the 50 states and DC"
+        ]
+      },
+      "right": {
+        "title": "California",
+        "value": "+$228",
+        "icon": "dollar",
+        "tone": "green",
+        "caption": "a year for the same X3",
+        "points": [
+          "Premium costs $0.441 more a gallon",
+          "The narrowest gap, though regular costs $5.222"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Same model, 2026 vs 2027",
+      "icon": "car",
+      "columns": [
+        "Model",
+        "MPG 2026 / 2027",
+        "Premium per year"
+      ],
+      "rows": [
+        [
+          "M240i Coupe",
+          "26 / 30",
+          "$335 less"
+        ],
+        [
+          "X5 40 (rear drive)",
+          "25 / 27",
+          "$194 less"
+        ],
+        [
+          "330 Sedan",
+          "31 / 32",
+          "$66 less"
+        ],
+        [
+          "740 Sedan",
+          "28 / 26",
+          "$180 more"
+        ]
+      ],
+      "note": "EPA flags the 2027 M240i as a hybrid; the 2026 M240i has no hybrid flag. Our arithmetic at the US premium average."
+    },
+    {
+      "type": "stats",
+      "title": "What the data shows",
+      "icon": "percent",
+      "items": [
+        {
+          "value": "264 of 264",
+          "label": "BMW hybrid and plug-in hybrid rows on premium: none on regular",
+          "icon": "alert",
+          "tone": "red"
+        },
+        {
+          "value": "65",
+          "label": "1998-1999 rows the file lists on regular, between all-premium 1997 and 2000",
+          "icon": "info",
+          "tone": "amber"
+        },
+        {
+          "value": "35 of 86",
+          "label": "2027 BMW rows that are electric and burn no gasoline",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "27.0%",
+          "label": "MPG gain premium would need to pay for itself at US prices",
+          "icon": "percent",
+          "tone": "blue"
+        }
+      ],
+      "note": "Our analysis of EPA data and our arithmetic at AAA US prices."
+    },
+    {
+      "type": "fact",
+      "title": "How we built these numbers",
+      "icon": "info",
+      "tone": "blue",
+      "text": "EPA fuel field (fuelType1) for all 2,739 BMW rows, model years 1984-2027. BMW wording from its 2026 US warranty booklet; tank sizes from bmwusa.com."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov, copy of November 29, 2026)",
+    "AAA gas price averages, December 12, 2026",
+    "BMW USA: 2026 New Vehicle Limited Warranty booklet and technical data pages",
+    "Shares and costs: Get Eco Driver arithmetic"
+  ]
+}

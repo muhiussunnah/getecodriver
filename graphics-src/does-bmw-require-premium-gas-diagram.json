@@ -1,0 +1,147 @@
+{
+  "file": "../assets/images/does-bmw-require-premium-gas-share-by-year.webp",
+  "slug": "does-bmw-require-premium-gas",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "EPA data as of November 2026",
+  "title": "BMW on premium: every gas listing since 2000",
+  "subtitle": "Share of BMW gasoline listings (one model name and grade in one model year) that EPA rates on premium.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Share rated on premium, selected model years",
+          "type": "bars",
+          "unit": "%",
+          "max": 100,
+          "items": [
+            {
+              "label": "1986",
+              "value": 0.0,
+              "text": "0% (0 of 4)",
+              "tone": "teal"
+            },
+            {
+              "label": "1988",
+              "value": 37.5,
+              "text": "38% (3 of 8)",
+              "tone": "teal"
+            },
+            {
+              "label": "1991",
+              "value": 55.0,
+              "text": "55% (11 of 20)",
+              "tone": "teal"
+            },
+            {
+              "label": "1994",
+              "value": 86.7,
+              "text": "87% (13 of 15)",
+              "tone": "teal"
+            },
+            {
+              "label": "1997",
+              "value": 100.0,
+              "text": "100% (13 of 13)",
+              "tone": "warn"
+            },
+            {
+              "label": "1998",
+              "value": 0.0,
+              "text": "0% (0 of 15)",
+              "tone": "teal"
+            },
+            {
+              "label": "1999",
+              "value": 0.0,
+              "text": "0% (0 of 20)",
+              "tone": "teal"
+            },
+            {
+              "label": "2000",
+              "value": 100.0,
+              "text": "100% (20 of 20)",
+              "tone": "warn"
+            },
+            {
+              "label": "2027",
+              "value": 100.0,
+              "text": "100% (50 of 50)",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "title": "BMW gas listings by period",
+          "type": "table",
+          "size": 20,
+          "columns": [
+            "Model years",
+            "Listings",
+            "On premium",
+            "On regular"
+          ],
+          "rows": [
+            [
+              "1984-1986",
+              "12",
+              "0",
+              "12"
+            ],
+            [
+              "1987-1990",
+              "33",
+              "7",
+              "26"
+            ],
+            [
+              "1991-1994",
+              "58",
+              "37",
+              "21"
+            ],
+            [
+              "1995-1997",
+              "41",
+              "41",
+              "0"
+            ],
+            [
+              "1998-1999",
+              "35",
+              "0",
+              "35"
+            ],
+            [
+              "2000-2009",
+              "296",
+              "296",
+              "0"
+            ],
+            [
+              "2010-2019",
+              "735",
+              "735",
+              "0"
+            ],
+            [
+              "2020-2027",
+              "640",
+              "640",
+              "0"
+            ]
+          ],
+          "highlight": [
+            4
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of Nov 29, 2026). EVs and diesels left out. Shares: our analysis of EPA data"
+}
