@@ -1,0 +1,234 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/f150-lightning-range-infographic.webp",
+  "slug": "f150-lightning-range",
+  "kicker": "Ford F-150 Lightning range",
+  "title": "F-150 Lightning range by version, speed and cold",
+  "subtitle": "EPA ratings for the 2025 Lightning, what a full charge takes and costs against a gas F-150, and estimates for fast highway driving and winter.",
+  "hero": {
+    "value": "320 miles",
+    "label": "Longest EPA range of any Lightning: the extended-range 131 kWh truck, every year from 2022 to 2025",
+    "note": "Flash and Platinum 300 miles, standard range 240 (230 for 2022). The newest Lightning rows in the EPA file are 2025 models (EPA data as of November 2026)."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "2025 EPA range in miles, and Ford's usable battery",
+      "icon": "layers",
+      "columns": [
+        "Version",
+        "Combined",
+        "City",
+        "Highway",
+        "Battery"
+      ],
+      "rows": [
+        [
+          "Lariat, extended range",
+          "320",
+          "350",
+          "283",
+          "131 kWh"
+        ],
+        [
+          "Flash, extended range",
+          "300",
+          "326",
+          "268",
+          "123 kWh"
+        ],
+        [
+          "Platinum, 22-inch wheels",
+          "300",
+          "326",
+          "268",
+          "131 kWh"
+        ],
+        [
+          "Pro or XLT, standard range",
+          "240",
+          "264",
+          "210",
+          "98 kWh"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026. Usable battery and wheels from Ford's 2025 technical specifications; the Pro takes either extended battery for fleets."
+    },
+    {
+      "type": "stats",
+      "title": "One full charge, 2025 Lariat extended range",
+      "icon": "spark",
+      "items": [
+        {
+          "value": "153.3 kWh",
+          "label": "from the wall, for a 131 kWh usable battery (Ford)",
+          "icon": "spark",
+          "tone": "blue"
+        },
+        {
+          "value": "$27.88",
+          "label": "at the 18.19-cent average home price",
+          "icon": "dollar",
+          "tone": "green"
+        },
+        {
+          "value": "8.7¢",
+          "label": "per mile on electricity, against 17.2 for a gas F-150 2.7L 4WD",
+          "icon": "car",
+          "tone": "green"
+        }
+      ],
+      "note": "320 miles x 47.9 kWh per 100 miles; the EPA figure is metered at the wall, so charging losses are included (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Lariat extended range by condition (miles)",
+      "icon": "thermo",
+      "unit": "",
+      "max": 370,
+      "items": [
+        {
+          "label": "EPA city range",
+          "value": 350,
+          "text": "350",
+          "tone": "green"
+        },
+        {
+          "label": "EPA combined, the label",
+          "value": 320,
+          "text": "320",
+          "tone": "green"
+        },
+        {
+          "label": "EPA highway range",
+          "value": 283,
+          "text": "283",
+          "tone": "blue"
+        },
+        {
+          "label": "Steady 75 mph, estimate",
+          "value": 272,
+          "text": "272",
+          "tone": "blue"
+        },
+        {
+          "label": "At 32°F, estimate",
+          "value": 253,
+          "text": "253",
+          "tone": "amber"
+        },
+        {
+          "label": "At 20°F, estimate",
+          "value": 224,
+          "text": "224",
+          "tone": "red"
+        }
+      ],
+      "note": "Estimates are our arithmetic: 15% less per 10 mph above 65 (ORNL median); 79% of range kept at 32°F and 70% at 20°F (Recurrent's Lightning data). Not test results. Towing is not included."
+    },
+    {
+      "type": "compare",
+      "title": "A year of driving: 15,000 miles at US average prices",
+      "icon": "dollar",
+      "left": {
+        "title": "Lightning Lariat on home electricity",
+        "icon": "spark",
+        "value": "$1,307",
+        "points": [
+          "7,185 kWh of home charging",
+          "Saves $1,269 over a gas F-150 2.7L 4WD",
+          "Saves $933 over the F-150 hybrid 4WD"
+        ]
+      },
+      "right": {
+        "title": "F-150 2.7L 4WD on gas",
+        "icon": "drop",
+        "value": "$2,576",
+        "points": [
+          "750 gallons at $3.434 (20 MPG)",
+          "F-150 hybrid 4WD at 23 MPG: $2,240",
+          "The Lightning costs less in every state"
+        ]
+      },
+      "note": "2025 models in the same EPA class. EIA residential electricity, Jan-Sep 2026; AAA regular, Dec 12, 2026 (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "Charging figures",
+      "icon": "clock",
+      "items": [
+        {
+          "value": "20 miles",
+          "label": "of range per hour on a 48-amp home station (Ford, 2025)",
+          "icon": "clock",
+          "tone": "blue"
+        },
+        {
+          "value": "38 min",
+          "label": "15% to 80% at a 150 kW DC charger, extended range (Ford)",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "14.6 h",
+          "label": "EPA full 240-volt charge, 2025 Lariat and Platinum",
+          "icon": "clock",
+          "tone": "amber"
+        }
+      ],
+      "note": "Standard range: 32 minutes from 15% to 80% (Ford). 15% to 80% of the Lariat's 320 miles is 208 miles of rated range (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Range against 4WD electric pickups (EPA miles, 2025)",
+      "icon": "car",
+      "unit": "",
+      "max": 520,
+      "items": [
+        {
+          "label": "Chevrolet Silverado EV",
+          "value": 492,
+          "text": "492",
+          "tone": "blue"
+        },
+        {
+          "label": "Rivian R1T",
+          "value": 420,
+          "text": "420",
+          "tone": "blue"
+        },
+        {
+          "label": "GMC Sierra EV",
+          "value": 390,
+          "text": "390",
+          "tone": "blue"
+        },
+        {
+          "label": "Tesla Cybertruck AWD",
+          "value": 325,
+          "text": "325",
+          "tone": "blue"
+        },
+        {
+          "label": "Ford F-150 Lightning",
+          "value": 320,
+          "text": "320",
+          "tone": "green"
+        },
+        {
+          "label": "GMC Hummer EV Pickup",
+          "value": 318,
+          "text": "318",
+          "tone": "amber"
+        }
+      ],
+      "note": "Longest-range 2025 version of each model in the EPA's 4WD standard pickup class, EPA and DOE data as of November 2026."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "Ford: F-150 Lightning technical specifications for 2025 and 2022, and Ford's charger comparison table",
+    "EIA Electric Power Monthly, table 5.6.B (residential, Jan-Sep 2026); AAA state gas prices, December 12, 2026",
+    "ORNL, SAE paper 2024-01-2596; Recurrent 2026 winter study (InsideEVs)"
+  ]
+}

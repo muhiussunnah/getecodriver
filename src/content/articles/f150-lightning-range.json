@@ -1,0 +1,246 @@
+{
+  "slug": "f150-lightning-range",
+  "title": "F150 Lightning Range: 230 to 320 Miles by Battery, Trim and Winter",
+  "categorySlug": "ev-charging-and-range",
+  "categoryName": "EV Charging & Range",
+  "type": "info",
+  "calculator": "ev-range-cost",
+  "calculatorOptions": {
+    "title": "Ford F-150 Lightning range and charging cost calculator",
+    "trims": [
+      {
+        "name": "2025 Lightning Lariat, extended range (also the Pro with 131 kWh)",
+        "range": 320,
+        "kwh100": 47.9,
+        "battery": 131,
+        "selected": true
+      },
+      {
+        "name": "2025 Lightning Flash, extended range (also the Pro with 123 kWh)",
+        "range": 300,
+        "kwh100": 47.0,
+        "battery": 123
+      },
+      {
+        "name": "2025 Lightning Platinum, extended range, 22-inch wheels",
+        "range": 300,
+        "kwh100": 50.7,
+        "battery": 131
+      },
+      {
+        "name": "2025 Lightning Pro or XLT, standard range",
+        "range": 240,
+        "kwh100": 49.4,
+        "battery": 98
+      },
+      {
+        "name": "2022-2024 Lightning extended range, except Platinum",
+        "range": 320,
+        "kwh100": 47.9
+      },
+      {
+        "name": "2022-2024 Lightning Platinum",
+        "range": 300,
+        "kwh100": 50.7
+      },
+      {
+        "name": "2023-2024 Lightning standard range",
+        "range": 240,
+        "kwh100": 49.4
+      },
+      {
+        "name": "2022 Lightning standard range",
+        "range": 230,
+        "kwh100": 49.4
+      }
+    ],
+    "miles": 15000,
+    "gasMpg": 20,
+    "gasName": "Ford F-150 2.7L 4WD",
+    "coldLoss": [
+      {
+        "label": "at 32°F",
+        "loss": 21
+      },
+      {
+        "label": "at 20°F",
+        "loss": 30
+      }
+    ],
+    "help": "Pick your Lightning, then your state, or type the price per kWh on your power bill. If part of your charging happens at public fast chargers, enter that share and the price per kWh you pay there. The gas truck starts as a 20 MPG 2025 F-150 4WD with the 2.7-liter EcoBoost V6: type 19 for the 3.5-liter EcoBoost or the 5.0-liter V8, or 23 for the PowerBoost hybrid 4WD.",
+    "note": "Estimate, not a quote. Range and kWh per 100 miles are EPA ratings (EPA data as of November 2026; the newest Lightning rows in the file are 2025 models). Battery sizes are Ford's usable capacities from its 2025 specifications: 98, 123 and 131 kWh. A full charge = EPA range x kWh per 100 miles, measured at the wall, so charging losses are included. Electricity: EIA average residential price by state, January to September 2026 (Electric Power Monthly, table 5.6.B); US average 18.19 cents per kWh. Gas: AAA state averages for regular on December 12, 2026; US average $3.434. 20 MPG is the EPA combined rating of the 2025 Ford F-150 4WD with the 2.7-liter V6, in the same EPA size class as the Lightning. 15,000 miles a year is the basis of fueleconomy.gov's annual fuel cost. Fast charging is priced at the same kWh per mile, a simplification, and has no default price because networks set their own. Cold-weather range applies Recurrent's 2026 owner data for the F-150 Lightning (79% of range kept at 32°F, 70% at 20°F) to the EPA range; it is an estimate, not a measurement. Towing and payload are not modeled; Ford notes that a trailer reduces range. A minus sign on the saving means electricity costs more than gas."
+  },
+  "description": "The 2025 F-150 Lightning is rated 240 to 320 miles. Every EPA rating since 2022, battery sizes, highway and winter range, and charging cost against a gas F-150.",
+  "datePublished": "2027-01-06T11:35:00+00:00",
+  "dateModified": "2027-01-06T11:35:00+00:00",
+  "readTime": "22 min read",
+  "products": [
+    {
+      "key": "chargepoint-home-flex",
+      "score": 9.4,
+      "bestFor": "A 48-amp setting, the most a 2025 retail Lightning takes"
+    },
+    {
+      "key": "lectron-portable-level-2-charger",
+      "score": 9.0,
+      "bestFor": "Plugging into an existing 240-volt outlet"
+    },
+    {
+      "key": "emporia-vue-3-energy-monitor",
+      "score": 9.0
+    },
+    {
+      "key": "portable-tire-inflator",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>Choose any F-150 Lightning built for 2022 to 2025, add your state, and the calculator below works out what one charge, one mile and one year of home charging cost, set against a gas or hybrid F-150 4WD that the EPA files in the same pickup class. It also turns Recurrent's owner data for this truck into winter range figures, something the 240-to-320-mile window sticker never shows.</p><p>Below that sit all 15 Lightning ratings the EPA has published since 2022, Ford's battery and charging specifications, and a range comparison with five rival electric pickups. Home electricity is priced with EIA averages for January to September 2026, and gasoline with AAA state averages from December 12, 2026. A {{link:chargepoint-home-flex|Level 2 charger set to 48 amps}} is all the onboard charger of a 2025 retail truck can use.</p>",
+  "directAnswer": "The EPA rates the 2025 Ford F-150 Lightning at 320 miles with the 131 kWh extended-range battery (Lariat), 300 miles with the 123 kWh battery (Flash) and as the Platinum, and 240 miles with the 98 kWh standard-range battery (Pro, XLT). The 2022-2024 trucks are rated 230 to 320 miles; the EPA file has no 2026 Lightning yet (EPA data as of November 2026).",
+  "keyTakeaways": [
+    "<b>By battery, 2025:</b> 320 miles with 131 kWh (Lariat), 300 with 123 kWh (Flash), 300 for the Platinum on 22-inch wheels and 240 with 98 kWh (Pro, XLT); the newest Lightning rows in the EPA file are 2025 (EPA data as of November 2026).",
+    "<b>Across model years:</b> the ratings barely moved from 2022 to 2025; only the standard-range truck rose, from 230 to 240 miles for 2023 (our analysis of EPA data).",
+    "<b>City vs highway:</b> the 131 kWh truck is rated 350 miles in the city and 283 on the highway, 19.1% less; only 21 of 326 electric rows for 2025 lose a larger share (our analysis of EPA data).",
+    "<b>Running cost:</b> one full charge pulls 153.3 kWh from the wall, $27.88 at the 18.19-cent US home price; 15,000 miles cost $1,307, which is $1,269 less than a 20 MPG F-150 2.7L 4WD and $933 less than the 23 MPG hybrid, and cheaper than both in every state (our arithmetic).",
+    "<b>Winter:</b> owners' trucks keep 79% of their range at 32&deg;F and 70% at 20&deg;F in Recurrent's data, so the 131 kWh truck drops to about 253 and 224 miles (our estimate)."
+  ],
+  "sections": [
+    {
+      "heading": "What is the F-150 Lightning range for each battery and model year?",
+      "content": "<p>The F-150 Lightning range for 2025 is 320 miles with the 131 kWh extended-range battery (Lariat), 300 miles with the 123 kWh battery (Flash), 300 miles for the Platinum on 22-inch wheels and 240 miles with the 98 kWh standard-range battery (Pro and XLT). Those are EPA ratings, and the 2025 trucks are the newest Lightning rows in the EPA file (EPA data as of November 2026).</p><p>In all, the EPA and DOE dataset holds 15 Lightning rows covering model years 2022 through 2025, with nothing yet for 2026 or 2027. The first table puts every Ford Lightning range rating in one grid, so a used 2022 or 2023 truck can be read beside a 2025 (our analysis of EPA data). Where the EPA names trucks by battery, Ford sold the 2025 models as the Pro, XLT, Flash, Lariat and Platinum. Ford's 2022 and 2025 sheets both list 98 kWh of usable energy for the standard-range battery and 131 kWh for the extended range.</p><div class=\"scroll\"><table><thead><tr><th>EPA range in miles, by version</th><th>2022</th><th>2023</th><th>2024</th><th>2025</th></tr></thead><tbody><tr><td>Standard range</td><td>230</td><td>240</td><td>240</td><td>240</td></tr><tr><td>Extended range, except Platinum</td><td>320</td><td>320</td><td>320</td><td>320</td></tr><tr><td>Pro, extended range (separate EPA row)</td><td>-</td><td>-</td><td>320</td><td>320</td></tr><tr><td>Platinum, extended range</td><td>300</td><td>300</td><td>300</td><td>300</td></tr><tr><td>Extended range, 123 kWh (2025 Flash)</td><td>-</td><td>-</td><td>-</td><td>300</td></tr></tbody></table></div><p>The 2025 rows also split range into city and highway figures. Weight them 55% city and 45% highway, as the EPA does, and you land on the sticker number: 0.55 &times; 350 + 0.45 &times; 283 = 319.85 miles for the 131 kWh truck. The right-hand column adds Ford's usable battery for each version, from its 2025 technical specifications.</p><div class=\"scroll\"><table><thead><tr><th>2025 version</th><th>Ford trims</th><th>EPA range</th><th>City range</th><th>Highway range</th><th>MPGe city / hwy / combined</th><th>kWh per 100 mi</th><th>kWh from the wall, full charge</th><th>Ford usable battery</th></tr></thead><tbody><tr><td>Extended range, 131 kWh</td><td>Lariat (Pro for fleets)</td><td>320 miles</td><td>350</td><td>283</td><td>78 / 63 / 70</td><td>47.9</td><td>153.3</td><td>131 kWh</td></tr><tr><td>Extended range, 123 kWh</td><td>Flash (Pro for fleets)</td><td>300 miles</td><td>326</td><td>268</td><td>79 / 65 / 72</td><td>47.0</td><td>141.0</td><td>123 kWh</td></tr><tr><td>Platinum, 131 kWh, 22-inch wheels</td><td>Platinum</td><td>300 miles</td><td>326</td><td>268</td><td>73 / 60 / 66</td><td>50.7</td><td>152.1</td><td>131 kWh</td></tr><tr><td>Standard range, 98 kWh</td><td>Pro, XLT</td><td>240 miles</td><td>264</td><td>210</td><td>76 / 61 / 68</td><td>49.4</td><td>118.6</td><td>98 kWh</td></tr></tbody></table></div><p>What the grid shows (our analysis of EPA data):</p><ul><li><b>The ratings barely moved in four model years.</b> Only the standard-range truck changed, from 230 miles for 2022 to 240 from 2023, with its energy use unchanged at 49.4 kWh per 100 miles. The 320- and 300-mile ratings are the same from 2022 to 2025. The one addition is the 2025 truck with the 123 kWh battery, the most efficient Lightning in the file at 47.0 kWh per 100 miles (72 MPGe).</li><li><b>A Lightning gives up more range on the highway than almost any EV.</b> The 2025 truck with the 131 kWh battery is rated 350 miles in the city and 283 on the highway, 19.1% less; the standard-range truck loses 20.5%, and the Flash and the Platinum 17.8%. Across all 326 electric rows for 2025 the median gap is 11.8%, and only 21 rows lose a larger share than the 131 kWh truck. The 41 electric pickup rows have a median gap of 15.5%, so the Lightning sits at the steep end even among pickups.</li><li><b>Filling the truck takes more than 131 kWh.</b> Because the EPA measures kWh per 100 miles at the wall socket, charging losses are already inside the figure, and range times consumption gives the energy a full charge pulls from the grid (our arithmetic): 320 &times; 47.9 &divide; 100 = 153.3 kWh. The 131 kWh Ford quotes as usable is 85.5% of it.</li></ul><p>Priced at 18.19 cents per kWh, EIA's US residential average for January to September 2026, those 153.3 kWh come to $27.88, roughly 8.7 cents per mile, and a year of 15,000 miles takes 7,185 kWh, or $1,307. The gas truck in the same EPA class, a 2025 F-150 4WD with the 2.7-liter EcoBoost V6, is rated 20 MPG combined: 320 miles burn 16.0 gallons, $54.94 at AAA prices on December 12, 2026, when regular averaged $3.434, and a year burns 750 gallons for $2,576. That leaves the Lightning $1,269 ahead, and a gas pickup would have to reach 39.4 MPG to cost as little per mile (our arithmetic). These are the calculator's opening values; change the truck or the state and it recalculates.</p>"
+    },
+    {
+      "heading": "Which Ford Lightning has the longest range, and what do the battery sizes change?",
+      "content": "<p>The longest-range F-150 Lightning is the extended-range truck with the 131 kWh battery: 320 miles in every model year from 2022 to 2025, sold as the Lariat for 2025 and as the XLT or Lariat for 2022. Ford's EV range page names it, together with one Mustang Mach-E version, as the longest-range EV Ford sells. At the other end, the 2022 standard-range truck has the lowest rating in the file, 230 miles; from 2023 to 2025 the standard range is 240 (EPA data as of November 2026).</p><figure class=\"diagram\"><img src=\"/assets/images/f150-lightning-range-city-highway.webp\" alt=\"Diagram: EPA highway and city range of the four 2025 Ford F-150 Lightning versions. Lariat with the 131 kWh battery 283 to 350 miles, label 320; Flash with the 123 kWh battery 268 to 326, label 300; Platinum with the 131 kWh battery 268 to 326, label 300; Pro or XLT with the 98 kWh battery 210 to 264, label 240.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Bars span the 2025 EPA highway range (left) to the city range (right); the sticker figure is a 55/45 blend of the two. Our analysis of the November 2026 EPA file; batteries from Ford.</figcaption></figure><p>The trim table pairs the 2025 EPA ratings with Ford's 2025 technical specifications. Ford quotes peak power and towing by battery; the towing figures need the Max Trailer Tow Package.</p><div class=\"scroll\"><table><thead><tr><th>2025 trim (Ford)</th><th>Usable battery</th><th>Standard wheels</th><th>Peak power</th><th>Max towing, Max Trailer Tow Package</th><th>EPA range</th></tr></thead><tbody><tr><td>Pro</td><td>98 kWh; 123 or 131 kWh for fleets</td><td>18-inch</td><td>452 hp (98 kWh)</td><td>7,700 lb (98 kWh); 10,000 lb (fleet batteries)</td><td>240 miles; 300 or 320 for fleets</td></tr><tr><td>XLT</td><td>98 kWh</td><td>18-inch</td><td>452 hp</td><td>7,700 lb</td><td>240 miles</td></tr><tr><td>Flash</td><td>123 kWh</td><td>20-inch</td><td>536 hp</td><td>10,000 lb</td><td>300 miles</td></tr><tr><td>Lariat</td><td>131 kWh</td><td>20-inch</td><td>580 hp</td><td>10,000 lb</td><td>320 miles</td></tr><tr><td>Platinum</td><td>131 kWh</td><td>22-inch</td><td>580 hp</td><td>8,600 lb</td><td>300 miles</td></tr></tbody></table></div><p>Why the four 2025 versions differ (our analysis of EPA data and Ford's specifications):</p><ul><li><b>Battery size does almost all the work.</b> The 131 kWh pack holds 33.7% more energy than the 98 kWh pack, and the truck goes 33.3% farther, 320 against 240 miles. Energy per mile hardly differs (47.9 against 49.4 kWh per 100 miles), so both get about 2.44 to 2.45 miles from each usable kWh.</li><li><b>The 123 kWh battery is the efficient middle.</b> Ford's 2025 order guide added it during the model year, optional on the Pro and standard on the Flash. It holds 6.5% less than the 131 kWh pack and is rated 20 miles shorter, but it uses 1.9% less energy per mile, worth about $25 of electricity per 15,000 miles at the national average price (our arithmetic).</li><li><b>The Platinum pays for its wheels and equipment.</b> It has the same 131 kWh battery as the Lariat but rides on 22-inch wheels, against 20-inch, and is rated 300 miles instead of 320. It uses 5.8% more energy per mile, about $76 more electricity per 15,000 miles at the national average. The EPA file does not split that between wheels, tires and weight.</li></ul><p><b>Model-year changes.</b> Ford's 2022 specifications list the same usable capacities, 98 and 131 kWh, and the same 230, 320 and 300 miles as the 2022 rows. The 2023 standard-range rating rose to 240 miles at the same energy per mile, and neither the EPA file nor the Ford documents we read explain the extra 10 miles. So for a used truck, the 2023 Ford F-150 Lightning range is the same as 2024 and 2025: 240, 300 or 320 miles by battery and trim.</p><p><b>Why no 2026 rating?</b> Ford's 2026 order guide, dated November 3, 2025, makes the 123 kWh battery standard on the Pro, a new STX trim and the Flash, and drops the 98 kWh standard-range battery. The EPA file as of November 2026 still has no 2026 Lightning rows, so this page cannot give a 2026 rating; the 2025 rows with the same battery are the nearest guide, and a 2026 truck's window sticker is the authority. Ford's Lightning page in December 2026 says the truck is no longer available to order in its current form and that the next generation will use extended-range electric (EREV) technology.</p>"
+    },
+    {
+      "heading": "How much does it cost to charge a Lightning, and is it cheaper than a gas F-150?",
+      "content": "<p>Charging a 2025 Lightning with the 131 kWh battery from empty to full costs $27.88 at the US average home price, $19.34 in North Dakota and $71.49 in Hawaii. Across 15,000 miles the electricity bill is $1,307; a 2025 F-150 4WD with the 2.7-liter V6 burns $2,576 of gas over the same distance and the PowerBoost hybrid 4WD $2,240 (our arithmetic with EIA and AAA prices).</p><p>Why those trucks? The EPA puts the Lightning and the four-wheel-drive gas F-150 in the same size class, Standard Pickup Trucks 4WD. The 2025 file rates the 4WD F-150 at 20 MPG with the 2.7-liter V6, 19 MPG with the 3.5-liter V6 or the 5.0-liter V8, and 23 MPG as the hybrid; the 2026 4WD rows carry the same combined ratings. The 2.7-liter is the smallest engine in that list, so using it as the default gives gas the benefit of the doubt.</p><div class=\"scroll\"><table><thead><tr><th>2025 model, 15,000 miles at US average prices</th><th>EPA combined rating</th><th>Energy a year</th><th>Cost a year</th><th>Cents per mile</th></tr></thead><tbody><tr><td>Lightning, 123 kWh (Flash)</td><td>47.0 kWh per 100 mi</td><td>7,050 kWh</td><td>$1,282</td><td>8.5</td></tr><tr><td>Lightning, 131 kWh (Lariat)</td><td>47.9 kWh per 100 mi</td><td>7,185 kWh</td><td>$1,307</td><td>8.7</td></tr><tr><td>Lightning, 98 kWh (Pro, XLT)</td><td>49.4 kWh per 100 mi</td><td>7,410 kWh</td><td>$1,348</td><td>9.0</td></tr><tr><td>Lightning Platinum</td><td>50.7 kWh per 100 mi</td><td>7,605 kWh</td><td>$1,383</td><td>9.2</td></tr><tr><td>F-150 PowerBoost hybrid 4WD</td><td>23 MPG</td><td>652.2 gal</td><td>$2,240</td><td>14.9</td></tr><tr><td>F-150 4WD, 2.7-liter V6</td><td>20 MPG</td><td>750.0 gal</td><td>$2,576</td><td>17.2</td></tr><tr><td>F-150 4WD, 3.5-liter V6 or 5.0-liter V8</td><td>19 MPG</td><td>789.5 gal</td><td>$2,711</td><td>18.1</td></tr></tbody></table></div><p>Every Lightning version costs less to run than every 4WD F-150, hybrid included, at US average prices. The 123 kWh truck is the cheapest, $1,282 a year, and the Platinum the dearest at $1,383. Location matters more than trim. The state table sets the 131 kWh truck against the 2.7-liter F-150 and the hybrid at local prices.</p><div class=\"scroll\"><table><thead><tr><th>State: home electricity per kWh, regular gas per gallon</th><th>Full charge at home</th><th>Lightning 131 kWh a year</th><th>F-150 2.7L 4WD a year (20 MPG)</th><th>Lightning saves</th><th>F-150 hybrid 4WD a year (23 MPG)</th><th>Lightning saves against the hybrid</th></tr></thead><tbody><tr><td>Nevada: 13.35&cent;, $4.380</td><td>$20.46</td><td>$959</td><td>$3,285</td><td>$2,326</td><td>$2,857</td><td>$1,897</td></tr><tr><td>Washington: 14.47&cent;, $4.242</td><td>$22.18</td><td>$1,040</td><td>$3,181</td><td>$2,142</td><td>$2,766</td><td>$1,727</td></tr><tr><td>Oregon: 15.49&cent;, $3.887</td><td>$23.74</td><td>$1,113</td><td>$2,915</td><td>$1,803</td><td>$2,535</td><td>$1,422</td></tr><tr><td>Arizona: 15.30&cent;, $3.634</td><td>$23.45</td><td>$1,099</td><td>$2,725</td><td>$1,626</td><td>$2,370</td><td>$1,270</td></tr><tr><td>California: 32.35&cent;, $5.222</td><td>$49.59</td><td>$2,324</td><td>$3,916</td><td>$1,592</td><td>$3,406</td><td>$1,081</td></tr><tr><td>Florida: 15.25&cent;, $3.329</td><td>$23.38</td><td>$1,096</td><td>$2,497</td><td>$1,401</td><td>$2,171</td><td>$1,076</td></tr><tr><td>North Dakota: 12.62&cent;, $3.131</td><td>$19.34</td><td>$907</td><td>$2,348</td><td>$1,442</td><td>$2,042</td><td>$1,135</td></tr><tr><td>Texas: 16.01&cent;, $2.971</td><td>$24.54</td><td>$1,150</td><td>$2,228</td><td>$1,078</td><td>$1,937</td><td>$787</td></tr><tr><td>Michigan: 21.88&cent;, $3.547</td><td>$33.54</td><td>$1,572</td><td>$2,661</td><td>$1,089</td><td>$2,314</td><td>$742</td></tr><tr><td><b>US average: 18.19&cent;, $3.434</b></td><td><b>$27.88</b></td><td><b>$1,307</b></td><td><b>$2,576</b></td><td><b>$1,269</b></td><td><b>$2,240</b></td><td><b>$933</b></td></tr><tr><td>New York: 29.17&cent;, $3.741</td><td>$44.71</td><td>$2,096</td><td>$2,806</td><td>$710</td><td>$2,440</td><td>$344</td></tr><tr><td>New Hampshire: 27.12&cent;, $3.486</td><td>$41.57</td><td>$1,949</td><td>$2,614</td><td>$666</td><td>$2,273</td><td>$325</td></tr><tr><td>Rhode Island: 29.14&cent;, $3.411</td><td>$44.67</td><td>$2,094</td><td>$2,558</td><td>$464</td><td>$2,224</td><td>$131</td></tr><tr><td>Massachusetts: 30.27&cent;, $3.506</td><td>$46.40</td><td>$2,175</td><td>$2,630</td><td>$455</td><td>$2,287</td><td>$112</td></tr><tr><td>Maine: 30.33&cent;, $3.495</td><td>$46.49</td><td>$2,179</td><td>$2,621</td><td>$442</td><td>$2,279</td><td>$100</td></tr><tr><td>Hawaii: 46.64&cent;, $5.543</td><td>$71.49</td><td>$3,351</td><td>$4,158</td><td>$806</td><td>$3,615</td><td>$264</td></tr></tbody></table></div><p><b>Where the Lightning saves most and least.</b> With home charging it undercuts the 2.7-liter F-150 4WD everywhere, every state plus DC. Nevada shows the largest yearly gap ($2,326), ahead of Washington ($2,142) and Oregon ($1,803); Maine ($442), Massachusetts ($455) and Rhode Island ($464) show the smallest. In Michigan, where the Lightning was built, it saves $1,089 (our arithmetic).</p><p><b>Against the hybrid, the margin gets thin in New England.</b> The 131 kWh truck still costs less than the 23 MPG hybrid 4WD everywhere, but only by $100 a year in Maine, $112 in Massachusetts, $131 in Rhode Island and $264 in Hawaii. The Platinum, which uses more energy per mile, costs more than the hybrid in Maine ($27 a year) and Massachusetts ($15). With gas at $3.434, the break-even for the 131 kWh truck sits at 35.8 cents per kWh against the 2.7-liter F-150 and at 31.2 cents against the hybrid (our arithmetic). A public charger priced above those figures makes a Lightning mile dearer than a gas or hybrid mile.</p><p><b>Range per fill against range per charge.</b> Ford's 2025 F-150 owner's manual lists a 26-gallon tank for the crew cab, the SuperCrew body the Lightning shares, and a 36-gallon tank as an option. At 20 MPG that is 520 miles, or 720 miles with the big tank, so the Lightning's 320 miles are 62% of the standard gas truck's reach (our arithmetic). Our <a href=\"/ford-f-150-gas-tank-size/\">Ford F-150 gas tank size</a> page has the tank for every year and engine.</p><p>All of this rests on the EPA rating. A home energy monitor clamped onto the charger circuit records what each session really draws; have a licensed electrician do any work inside the panel.</p>{{product:emporia-vue-3-energy-monitor}}"
+    },
+    {
+      "heading": "How far does a Ford F-150 Lightning go on the highway, in winter and when towing?",
+      "content": "<p>The EPA puts the highway range of a 2025 Lightning with the 131 kWh battery at 283 miles, 11.6% below its 320-mile label; the standard-range truck manages 210. Holding 75 mph, we estimate about 272 miles for the 131 kWh truck, and applying Recurrent's owner data for the Lightning gives about 253 miles at 32&deg;F and about 224 at 20&deg;F (estimates built on published percentages).</p><p>The table applies those percentages to each 2025 version; the Flash and the Platinum share a column because their EPA ranges are identical. Treat every row below the EPA figures as an estimate; no Lightning was driven for this page. The speed rows rest on Oak Ridge National Laboratory work showing that the sticker range holds up at a steady 65 mph and that each extra 10 mph costs about 15% of range at the median. That median covers many EVs. The Lightning's wide city-to-highway gap suggests it could do worse at speed, but we found no published test of this truck alone, so the 75 mph row is a rough guide.</p><div class=\"scroll\"><table><thead><tr><th>Condition</th><th>Published figure</th><th>Source</th><th>Lariat, 131 kWh</th><th>Flash or Platinum</th><th>Pro or XLT, 98 kWh</th></tr></thead><tbody><tr><td>EPA label range (55% city, 45% highway)</td><td>Rating</td><td>EPA data</td><td>320 miles</td><td>300 miles</td><td>240 miles</td></tr><tr><td>EPA city range</td><td>Rating</td><td>EPA data</td><td>350</td><td>326</td><td>264</td></tr><tr><td>EPA highway range</td><td>Rating</td><td>EPA data</td><td>283</td><td>268</td><td>210</td></tr><tr><td>Steady 65 mph, mild weather</td><td>Label range is a reasonable value</td><td>ORNL</td><td>about 320</td><td>about 300</td><td>about 240</td></tr><tr><td>Steady 75 mph, mild weather</td><td>About 15% less range per 10 mph</td><td>ORNL</td><td>about 272</td><td>about 255</td><td>about 204</td></tr><tr><td>32&deg;F, as owners drive</td><td>Lightning keeps 79% of its best range</td><td>Recurrent</td><td>about 253</td><td>about 237</td><td>about 190</td></tr><tr><td>20&deg;F, as owners drive</td><td>Lightning keeps 70% of its best range</td><td>Recurrent</td><td>about 224</td><td>about 210</td><td>about 168</td></tr><tr><td>0&deg;F highway, cabin at 72&deg;F</td><td>39% less range (lab, other EVs)</td><td>DOE and Argonne</td><td>about 195</td><td>about 183</td><td>about 146</td></tr><tr><td>0&deg;F city with idling, cabin at 72&deg;F</td><td>59% less range (lab, other EVs)</td><td>DOE and Argonne</td><td>about 131</td><td>about 123</td><td>about 98</td></tr></tbody></table></div><p>Recurrent's 2026 winter study, built on data from more than 59,000 EVs, measures each model against the best range it reaches in mild weather (typically 70&deg;F to 80&deg;F), not against the EPA number. In that study the Lightning holds 79% at 32&deg;F and 70% at 20&deg;F, a point better than the average across 43 models (78% and 69%). Colder still, Argonne's lab tests for DOE on other EVs at 0&deg;F, with the cabin set to 72&deg;F, found range down 39% on the highway and 59% in city driving with idling. For the reasons behind the loss and figures for every model, see <a href=\"/how-much-does-cold-weather-reduce-ev-range/\">how much cold weather reduces EV range</a>; fueleconomy.gov also notes that warming the cabin before unplugging can extend range.</p><p><b>Towing is the big unknown.</b> Ford rates the 2025 Lightning to tow up to 10,000 lb with the 123 or 131 kWh battery and the Max Trailer Tow Package, and its EV range page says towing will cut range because a trailer adds weight and aerodynamic drag. The EPA does not rate range with a trailer, Ford's pages that we read give no towing range, and neither this table nor the calculator includes a load. Plan a towing trip with generous charging margins.</p><p><b>The 2024 rows look different.</b> They put highway range just 5.0% to 5.8% below the label (302 miles against 320 for the extended-range truck, 5.6%), while the 2022, 2023 and 2025 rows sit 10.7% to 12.5% below. Their labels still equal the 55/45 blend and the file gives no reason for the tighter split, so the estimates here use the 2025 figures. The 2023 standard-range row carries no city or highway range at all.</p><p><b>Road-trip math.</b> Ford quotes fast-charging times from 15% to 80%, 65% of the battery. For the 131 kWh truck that is 208 miles of rated range, about 184 at the EPA highway rate and about 146 at 20&deg;F (our arithmetic).</p><p>Cold air also lowers tire pressure. Check the tires against the pressures on the driver's door placard when the temperature drops, and again before a loaded or towing trip.</p>{{product:portable-tire-inflator}}"
+    },
+    {
+      "heading": "How long does it take to charge an F-150 Lightning?",
+      "content": "<p>At a DC fast charger Ford lists 32 minutes from 15% to 80% for the 2025 standard-range Lightning and 38 minutes for both extended-range batteries, on chargers of 150 kW or more. At home, Ford's 48-amp station adds about 20 miles of range per hour, and a 15% to 100% charge on its 80-amp station takes 10, 12 or 13 hours by battery.</p><div class=\"scroll\"><table><thead><tr><th>Charging method</th><th>What it covers</th><th>Source</th><th>Standard range (98 kWh)</th><th>Extended range (123 kWh)</th><th>Extended range (131 kWh)</th></tr></thead><tbody><tr><td>DC fast charger, 150 kW or more</td><td>15% to 80%</td><td>Ford, 2025</td><td>32 min</td><td>38 min</td><td>38 min</td></tr><tr><td>DC fast charger, 150 kW</td><td>Miles added in 10 minutes</td><td>Ford, 2025</td><td>62 miles</td><td>65 miles</td><td>65 miles</td></tr><tr><td>DC fast charger, 150 kW</td><td>15% to 80%</td><td>Ford, 2022</td><td>44 min</td><td>not offered</td><td>41 min</td></tr><tr><td>48-amp Ford Connected Charge Station</td><td>Miles added per hour</td><td>Ford, 2025</td><td>about 20 miles</td><td>about 20 miles</td><td>about 20 miles</td></tr><tr><td>80-amp Ford Charge Station Pro</td><td>15% to 100%</td><td>Ford, 2025</td><td>10 h</td><td>12 h</td><td>13 h (8 h with the fleet-only 19.2 kW charger)</td></tr><tr><td>30-amp mobile charger, 240 V</td><td>15% to 100%</td><td>Ford, 2025</td><td>15 h</td><td>18 h</td><td>20 h</td></tr><tr><td>240 V, full charge (2025 rows)</td><td>Rated full charge</td><td>EPA data</td><td>11.9 h</td><td>13.7 h</td><td>14.6 h (Pro fleet row 10.1 h)</td></tr></tbody></table></div><p><b>An 80-amp home charger does not speed up a 2025 retail truck.</b> Ford's 2025 sheet gives every battery the same 11.3 kW (48-amp) onboard charger and lists the 19.2 kW unit as a fleet-only option, not for retail sale. The EPA times fit: 153.3 kWh from the wall in 14.6 hours averages 10.5 kW for the 131 kWh truck, close to the 11.5 kW a 48-amp charger delivers at 240 volts, while the Pro fleet row's 10.1 hours works out to 15.2 kW (our arithmetic). Ford's charger comparison table, based on 2025 testing, credits its 80-amp and 48-amp stations with the same 19 miles per hour for the Lightning and notes that the onboard charger may limit the rate.</p><p>Older trucks differ. The 2022 and 2023 extended-range rows carry a 10.1-hour EPA time (the Platinum 9.3 hours), against 14.6 hours for 2024 and 2025, and Ford's 2022 sheet lists 8 hours on the 80-amp station for the extended-range truck. The file does not say what changed, but a used 2022 or 2023 extended-range Lightning is the one most likely to use an 80-amp station's extra power. On Ford's 2025 figures, a charger set to 48 amps, on a circuit sized by a licensed electrician, gives a retail truck all it can take; the 2024 EPA times match the 2025 ones.</p><p><b>Fast charging got quicker on paper.</b> Ford's 15% to 80% time for the standard-range battery fell from 44 minutes in its 2022 sheet to 32 minutes in the 2025 sheet, 27% less, and from 41 to 38 minutes for the 131 kWh battery. Taking 15% to 80% as 65% of usable capacity, the 131 kWh truck adds about 85.2 kWh in 38 minutes, an average near 134 kW; the 98 kWh truck averages near 119 kW (our arithmetic). Ford notes that the rate drops as the battery fills, and Recurrent warns that fast charging takes longer when the battery is cold.</p><p><b>Daily charging is short.</b> 15,000 miles a year averages about 41 miles a day, or 19.7 kWh for the 131 kWh truck: about 2 hours at the 20 miles per hour Ford quotes for its 48-amp station (our arithmetic). Ford's battery warranty runs 8 years or 100,000 miles and guarantees at least 70% of the original capacity.</p>{{product:chargepoint-home-flex}}{{product:lectron-portable-level-2-charger}}"
+    },
+    {
+      "heading": "How does the Lightning range compare with other electric pickups?",
+      "content": "<p>At 320 miles, the Lightning trails four of the five other electric pickup models the EPA rates in the 2025 4WD standard pickup class: the Chevrolet Silverado EV (up to 492 miles), Rivian R1T (420), GMC Sierra EV (390) and Tesla Cybertruck AWD (325). Only the GMC Hummer EV Pickup, at 318, is shorter (EPA data as of November 2026).</p><div class=\"scroll\"><table><thead><tr><th>Longest-range 2025 version, 4WD class</th><th>EPA range</th><th>EPA highway range</th><th>kWh per 100 mi</th><th>Electricity, 15,000 mi at US average</th></tr></thead><tbody><tr><td>Chevrolet Silverado EV 8WT</td><td>492 miles</td><td>444</td><td>49.9</td><td>$1,362</td></tr><tr><td>Rivian R1T Dual Max, 22-inch wheels</td><td>420 miles</td><td>386</td><td>38.8</td><td>$1,059</td></tr><tr><td>GMC Sierra EV</td><td>390 miles</td><td>354</td><td>52.4</td><td>$1,430</td></tr><tr><td>Tesla Cybertruck AWD</td><td>325 miles</td><td>297</td><td>42.9</td><td>$1,171</td></tr><tr><td><b>Ford F-150 Lightning, 131 kWh</b></td><td><b>320 miles</b></td><td><b>283</b></td><td><b>47.9</b></td><td><b>$1,307</b></td></tr><tr><td>GMC Hummer EV Pickup 2X</td><td>318 miles</td><td>278</td><td>63.9</td><td>$1,744</td></tr></tbody></table></div><p>On the highway the order holds: the Lightning's 283 miles beat only the Hummer's 278. The rear-drive Cybertruck Long Range, rated 335 miles, sits in the EPA's two-wheel-drive pickup class and is left out of the table.</p><p>Efficiency puts the Lightning in the middle. Its 47.9 kWh per 100 miles is better than 14 of the 41 electric pickup rows for 2025, and 25 use less; the median is 44.4. The Rivian R1T Dual Max on 22-inch wheels needs 38.8, which is $1,059 a year against $1,307 at the US average; the Hummer needs 63.9, or $1,744. The Platinum, at 50.7, trails 33 of the 41 rows (our analysis of EPA data).</p><p>Against gas pickups the picture flips: the <a href=\"/most-fuel-efficient-trucks/\">most fuel-efficient trucks</a> ranking shows how far any gas or hybrid pickup sits from the Lightning's 8.7 cents a mile. Ford's electric SUV gets the same treatment on our <a href=\"/mustang-mach-e-range/\">Mustang Mach-E range</a> page, and Kia's and Honda's electric SUVs on the <a href=\"/kia-ev9-range/\">Kia EV9 range</a> and <a href=\"/honda-prologue-range/\">Honda Prologue range</a> pages.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>Every rating here comes from the EPA and DOE fuel economy dataset published on fueleconomy.gov. The live site was resetting connections, so we used the Wayback Machine's copy of November 29, 2026. The numbers carry three dates: EPA data as of November 2026, EIA residential prices for January through September 2026 and AAA prices on December 12, 2026. Nobody drove or tested a Lightning for this page.</p><ul><li><b>Lightning rows:</b> make Ford, base model \"F-150 Lightning\": 15 rows, model years 2022 to 2025, all in the Standard Pickup Trucks 4WD class (ids in our data script). The newest rows are 2025; there are no 2026 or 2027 rows. The 1994-2000 gas \"Lightning F150\" rows are excluded.</li><li><b>Matching EPA names to Ford trims:</b> the EPA names versions by battery (SR, ER1, ER2, Extended Range, PRO, Platinum). They were matched to Ford's batteries and trims by range: Ford's 2025 sheet lists 240 miles for the 98 kWh battery, 300 for the 123 kWh battery and 320 (300 for the Platinum) for the 131 kWh battery.</li><li><b>City and highway split:</b> taken from the dataset's own city and highway range fields. For every Lightning row that has them, 55% of city range plus 45% of highway range comes within half a mile of the label; the 2023 standard-range row has none.</li><li><b>Consumption:</b> combined kWh per 100 miles, rounded to one decimal first, so the text, the tables and the calculator all start from the same figure.</li><li><b>Energy per full charge:</b> EPA range multiplied by kWh per 100 miles. That is the grid energy behind the rated range, losses included, and it exceeds the usable battery.</li><li><b>Electricity:</b> EIA Electric Power Monthly, table 5.6.B, residential averages by state for January to September 2026 (released November 24, 2026); the US figure is 18.19 cents per kWh. Fixed fees, time-of-use plans and rooftop solar are not modeled.</li><li><b>Gasoline:</b> AAA's regular-grade averages by state on December 12, 2026 ($3.434 nationwide), divided by the combined MPG of the 2025 F-150 4WD rows in the Lightning's EPA class.</li><li><b>Yearly distance:</b> 15,000 miles, the figure fueleconomy.gov uses for its annual fuel cost.</li><li><b>Highway-gap comparison:</b> all 326 EV rows for 2025 from 30 makes; each blends to within a mile of its label, and they are ranked by the share of city range lost on the highway.</li><li><b>Speed and temperature estimates:</b> the EPA range multiplied by published shares from ORNL (speed), Recurrent via InsideEVs (the Lightning at 32&deg;F and 20&deg;F) and DOE with Argonne (0&deg;F).</li><li><b>Ford documents:</b> the 2025 technical specifications (usable battery, wheels, peak power, towing, charge times, onboard charger, warranty, assembly plant); the 2022 specifications; the 2025 order guide (the 123 kWh battery); the 2026 order guide (2026 changes); ford.com's Lightning page (ordering status); Ford's charger comparison table (miles per charging hour); and the 2025 F-150 owner's manual (crew-cab fuel tank). All are Wayback Machine copies, dated in the source list.</li><li><b>Rival pickups:</b> for each electric pickup model in the EPA's 2025 4WD standard pickup class, its longest-range row; the efficiency count covers all 41 electric pickup rows for 2025.</li><li><b>Not included:</b> towing and payload, tax credits, insurance, maintenance, battery aging and future price changes. Ford no longer takes orders for this truck, so no prices appear.</li></ul>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/f150-lightning-range-infographic.webp",
+    "width": 1200,
+    "height": 4712,
+    "alt": "Infographic: Ford F-150 Lightning range by version, speed and cold. EPA range for 2025: 320 miles for the Lariat with the 131 kWh battery (350 city, 283 highway), 300 for the Flash with the 123 kWh battery (326, 268), 300 for the Platinum with the 131 kWh battery (326, 268) and 240 for the Pro or XLT with the 98 kWh battery (264, 210); the newest Lightning rows in the EPA file are 2025. One full charge of the 131 kWh truck takes 153.3 kWh from the wall and costs $27.88 at the 18.19-cent US home average, 8.7 cents a mile against 17.2 for a gas F-150 2.7L 4WD. Range by condition: EPA city 350, combined 320, highway 283, an estimated 272 at a steady 75 mph, 253 at 32°F and 224 at 20°F. Over 15,000 miles the Lightning costs $1,307 in home electricity against $2,576 of gas for an F-150 2.7L 4WD and $2,240 for the F-150 hybrid 4WD; it costs less in every state. Charging: about 20 miles of range per hour on a 48-amp home station, 38 minutes from 15% to 80% for the extended-range batteries and 32 for the standard range at a 150 kW DC charger (Ford); 14.6 hours for a full 240-volt charge of the 2025 Lariat and Platinum (EPA). Rivals, longest-range 2025 4WD version: Chevrolet Silverado EV 492 miles, Rivian R1T 420, GMC Sierra EV 390, Tesla Cybertruck AWD 325, Ford F-150 Lightning 320 and GMC Hummer EV Pickup 318.",
+    "caption": "Every 2025 Lightning rating, what a full charge takes and costs, range at speed and in the cold, charging figures and rival electric pickups."
+  },
+  "faqs": [
+    {
+      "question": "How many miles per charge does a Ford Lightning get?",
+      "answer": "Between 240 and 320 miles on a full charge, by the EPA's 2025 ratings: 320 with the 131 kWh battery (Lariat), 300 with the 123 kWh battery (Flash) and for the Platinum, and 240 with the 98 kWh battery (Pro, XLT) (EPA data as of November 2026)."
+    },
+    {
+      "question": "What is the Ford Lightning range for 2025?",
+      "answer": "320 miles for the Lariat and the Pro with the 131 kWh battery, 300 miles for the Flash and the Pro with the 123 kWh battery, 300 for the Platinum and 240 for the Pro and XLT with the 98 kWh battery. The EPA file has no 2026 rating yet."
+    },
+    {
+      "question": "What is the 2023 Ford F-150 Lightning range?",
+      "answer": "The 2023 Lightning is rated 240 miles with the standard-range battery, 320 with the extended-range battery and 300 as the Platinum, the same as 2024 and 2025. The 2022 standard-range truck is rated 230 miles."
+    },
+    {
+      "question": "What battery sizes does the Ford Lightning have?",
+      "answer": "Ford's 2022 and 2025 specifications list 98 kWh of usable energy for the standard-range battery and 131 kWh for the extended-range battery, and a 123 kWh extended-range battery was added during the 2025 model year for the Flash and the Pro. The 2026 order guide drops the 98 kWh battery."
+    },
+    {
+      "question": "How much range does an F-150 Lightning lose in winter?",
+      "answer": "In Recurrent's 2026 study of more than 59,000 EVs, the Lightning kept 79% of its range at 32°F and 70% at 20°F, one point above the 43-model average. Applied to the 320-mile truck, that is about 253 and 224 miles (our estimate)."
+    },
+    {
+      "question": "Is an F-150 Lightning cheaper to run than a gas F-150?",
+      "answer": "Yes, in every state when charged at home. At US average prices, 15,000 miles in the 131 kWh truck cost $1,307 in home charging, against $2,576 of gas for a 20 MPG F-150 2.7L 4WD and $2,240 for the 23 MPG hybrid; in Maine the hybrid comes within $100 a year (our arithmetic)."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026): range, city and highway range, kWh per 100 miles, MPGe and 240-volt charge time",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "fueleconomy.gov: Web services data description (field definitions; annual fuel cost based on 15,000 miles, 55% city)",
+      "url": "https://www.fueleconomy.gov/feg/ws/index.shtml"
+    },
+    {
+      "name": "EPA: Fuel economy and EV range testing (MPGe includes charging losses; city and highway range weighted 55% and 45%)",
+      "url": "https://www.epa.gov/greenvehicles/fuel-economy-and-ev-range-testing"
+    },
+    {
+      "name": "EIA Electric Power Monthly, table 5.6.B: average residential price of electricity by state, January to September 2026 (US 18.19 cents/kWh), released November 24, 2026",
+      "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b"
+    },
+    {
+      "name": "AAA: State gas price averages, as of December 12, 2026 (national average regular $3.434)",
+      "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+    },
+    {
+      "name": "Ford: 2025 F-150 Lightning technical specifications (usable battery 98/123/131 kWh, wheels, peak power, towing, charge times, onboard charger, battery warranty), Wayback Machine copy of January 4, 2026",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Ford-F-150-Lightning-Technical-Specifications.pdf"
+    },
+    {
+      "name": "Ford: 2022 F-150 Lightning technical specifications (98 and 131 kWh, 2022 ranges and charge times), Wayback Machine copy of July 15, 2025",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2022/specs/F-150_Lightning_Tech_Specs.pdf"
+    },
+    {
+      "name": "Ford: 2025 F-150 Lightning order guide (123 kWh battery added for the Pro and Flash), Wayback Machine copy of January 4, 2026",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/order-guides/2025_F-150_Lightning_Order_Guide.pdf"
+    },
+    {
+      "name": "Ford: 2026 F-150 Lightning order guide, dated November 3, 2025 (123 kWh standard on Pro, STX and Flash; 98 kWh battery deleted), Wayback Machine copy of December 3, 2026",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/order-guides/2026_Ford_F-150_Lightning_Order_Guide.pdf"
+    },
+    {
+      "name": "Ford: F-150 Lightning page (no longer available to order in its current form; next generation EREV), Wayback Machine copy of December 14, 2026",
+      "url": "https://www.ford.com/trucks/f150-lightning/"
+    },
+    {
+      "name": "Ford: EV range and battery technology (longest-range Ford EVs; towing reduces range), Wayback Machine copy of October 6, 2026",
+      "url": "https://www.ford.com/electric/ev-range/"
+    },
+    {
+      "name": "Ford: Chargers comparison table (F-150 Lightning miles of range added per charging hour; onboard charger may limit the rate)",
+      "url": "https://www.ford.com/content/dam/brand_ford/en_us/brand/navigation/ev-chargers/ChargerComparisonTable.pdf"
+    },
+    {
+      "name": "Ford: 2025 F-150 owner's manual (fuel tank 26.0 gallons crew cab, 36.0 optional), Wayback Machine copy of October 10, 2026",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2025_Ford_F150_P702_OM_ENGLISH_V1.pdf"
+    },
+    {
+      "name": "Recurrent: Best EV for winter and cold weather range (November 25, 2026): 59,000+ vehicles, 43 models, 78% of range kept at 32°F and 69% at 20°F on average",
+      "url": "https://www.recurrentauto.com/research/winter-ev-range-loss"
+    },
+    {
+      "name": "InsideEVs: EV range in cold weather, Recurrent data by model (November 25, 2026): Ford F-150 Lightning 79% at 32°F and 70% at 20°F",
+      "url": "https://insideevs.com/news/816753/ev-winter-range-loss-2026-ranking/"
+    },
+    {
+      "name": "Oak Ridge National Laboratory: Consumer-oriented energy use and range metrics for battery electric vehicles, SAE paper 2024-01-2596 (about 15% less range per 10 mph; label range reasonable at 65 mph)",
+      "url": "https://www.ornl.gov/publication/consumer-oriented-energy-use-and-range-metrics-battery-electric-vehicles"
+    },
+    {
+      "name": "DOE Vehicle Technologies Office program record: Impact of cold ambient temperature and extreme conditions on electric vehicles (Argonne data, 2024): 39% to 59% range loss at 0°F",
+      "url": "https://www.energy.gov/sites/default/files/2024-10/Impact_of_Cold_Ambient_Temperature_on_BEV_Performance_v15_TechEditFinal_12Sep2024__0.pdf"
+    },
+    {
+      "name": "fueleconomy.gov: Fuel economy in cold weather (preheating the cabin while plugged in can extend range)",
+      "url": "https://www.fueleconomy.gov/feg/coldweather.shtml"
+    },
+    {
+      "name": "Wall energy per charge, costs by state, savings, break-even prices, rankings and the highway, cold-weather and charging estimates: Get Eco Driver arithmetic (EPA data as of November 2026, EIA prices for January to September 2026, AAA prices on December 12, 2026)"
+    }
+  ]
+}

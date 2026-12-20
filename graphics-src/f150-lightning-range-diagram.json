@@ -1,0 +1,50 @@
+{
+  "file": "../assets/images/f150-lightning-range-city-highway.webp",
+  "slug": "f150-lightning-range",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Ford F-150 Lightning, 2025 EPA range by version",
+  "title": "A Lightning loses 54 to 67 miles from city to highway",
+  "subtitle": "Each bar runs from the EPA highway range (left end) to the EPA city range (right end). The window-sticker figure blends the two, 55% city and 45% highway.",
+  "blocks": [
+    {
+      "title": "EPA range in miles: highway (left end) to city (right end)",
+      "type": "ranges",
+      "unit": "",
+      "min": 180,
+      "max": 370,
+      "items": [
+        {
+          "label": "Lariat, 131 kWh",
+          "lo": 283,
+          "hi": 350,
+          "text": "283 to 350, label 320",
+          "tone": "ok"
+        },
+        {
+          "label": "Flash, 123 kWh",
+          "lo": 268,
+          "hi": 326,
+          "text": "268 to 326, label 300",
+          "tone": "ok"
+        },
+        {
+          "label": "Platinum, 131 kWh",
+          "lo": 268,
+          "hi": 326,
+          "text": "268 to 326, label 300",
+          "tone": "ok"
+        },
+        {
+          "label": "Pro or XLT, 98 kWh",
+          "lo": 210,
+          "hi": 264,
+          "text": "210 to 264, label 240",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, Nov 29, 2026 copy); batteries from Ford's 2025 specifications; our analysis"
+}
