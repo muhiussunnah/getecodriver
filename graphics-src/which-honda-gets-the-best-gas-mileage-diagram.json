@@ -1,0 +1,69 @@
+{
+  "file": "../assets/images/which-honda-gets-the-best-gas-mileage-gas-cost-by-model.webp",
+  "slug": "which-honda-gets-the-best-gas-mileage",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Gas per year by Honda",
+  "title": "$1,051 a year for a Civic Hybrid, $2,725 for a Civic Type R",
+  "subtitle": "Yearly gas cost of 2026-2027 Hondas over 15,000 miles at AAA national averages on December 12, 2026: regular $3.434, premium $4.360 a gallon.",
+  "blocks": [
+    {
+      "title": "Dollars of gas per year, with each Honda's EPA combined MPG",
+      "type": "bars",
+      "unit": "",
+      "max": 3000,
+      "items": [
+        {
+          "label": "Civic Hybrid sedan (2027), 49 MPG",
+          "value": 1051.22,
+          "text": "$1,051",
+          "tone": "ok"
+        },
+        {
+          "label": "Accord Hybrid (2026), 48 MPG",
+          "value": 1073.12,
+          "text": "$1,073",
+          "tone": "ok"
+        },
+        {
+          "label": "CR-V Hybrid FWD (2027), 40 MPG",
+          "value": 1287.75,
+          "text": "$1,288",
+          "tone": "teal"
+        },
+        {
+          "label": "Civic gas sedan (2027), 36 MPG",
+          "value": 1430.83,
+          "text": "$1,431",
+          "tone": "gray"
+        },
+        {
+          "label": "HR-V FWD (2027), 28 MPG",
+          "value": 1839.64,
+          "text": "$1,840",
+          "tone": "gray"
+        },
+        {
+          "label": "Odyssey (2027), 22 MPG",
+          "value": 2341.36,
+          "text": "$2,341",
+          "tone": "warn"
+        },
+        {
+          "label": "TrailSport Pilot, Passport, Ridgeline, 20 MPG",
+          "value": 2575.5,
+          "text": "$2,576",
+          "tone": "bad"
+        },
+        {
+          "label": "Civic Type R on premium (2027), 24 MPG",
+          "value": 2725.0,
+          "text": "$2,725",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA averages, Dec 12, 2026. Costs: our arithmetic"
+}
