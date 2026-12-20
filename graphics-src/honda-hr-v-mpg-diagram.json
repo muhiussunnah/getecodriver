@@ -1,0 +1,109 @@
+{
+  "file": "../assets/images/honda-hr-v-mpg-label-vs-lab.webp",
+  "slug": "honda-hr-v-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Honda HR-V with the CVT, 2016-2027",
+  "title": "The 2023 redesign cut the lab results too",
+  "subtitle": "EPA combined label and unadjusted lab combined MPG, first and last year of each generation.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "EPA combined label MPG",
+          "type": "bars",
+          "unit": "",
+          "max": 34,
+          "items": [
+            {
+              "label": "2016 FWD",
+              "value": 31,
+              "text": "31",
+              "tone": "ok"
+            },
+            {
+              "label": "2022 FWD",
+              "value": 30,
+              "text": "30",
+              "tone": "gray"
+            },
+            {
+              "label": "2027 FWD",
+              "value": 28,
+              "text": "28",
+              "tone": "bad"
+            },
+            {
+              "label": "2016 AWD",
+              "value": 29,
+              "text": "29",
+              "tone": "gray"
+            },
+            {
+              "label": "2022 AWD",
+              "value": 29,
+              "text": "29",
+              "tone": "gray"
+            },
+            {
+              "label": "2027 AWD",
+              "value": 27,
+              "text": "27",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "Lab combined MPG (our arithmetic)",
+          "type": "bars",
+          "unit": "",
+          "max": 47,
+          "items": [
+            {
+              "label": "2016 FWD",
+              "value": 41.7,
+              "text": "41.7",
+              "tone": "ok"
+            },
+            {
+              "label": "2022 FWD",
+              "value": 41.2,
+              "text": "41.2",
+              "tone": "gray"
+            },
+            {
+              "label": "2027 FWD",
+              "value": 38.3,
+              "text": "38.3",
+              "tone": "bad"
+            },
+            {
+              "label": "2016 AWD",
+              "value": 38.9,
+              "text": "38.9",
+              "tone": "gray"
+            },
+            {
+              "label": "2022 AWD",
+              "value": 38.7,
+              "text": "38.7",
+              "tone": "gray"
+            },
+            {
+              "label": "2027 AWD",
+              "value": 36.2,
+              "text": "36.2",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of Nov 29, 2026); lab combined = 55% city, 45% highway; our analysis"
+}

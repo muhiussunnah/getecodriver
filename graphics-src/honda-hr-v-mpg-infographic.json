@@ -1,0 +1,224 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/honda-hr-v-mpg-infographic.webp",
+  "slug": "honda-hr-v-mpg",
+  "kicker": "Honda HR-V MPG",
+  "title": "Honda HR-V MPG, 2016-2027: every rating and what it costs",
+  "subtitle": "All 41 EPA ratings by version, the 2023 redesign, the HR-V against the CR-V, gas cost by state, rivals and owner-reported MPG.",
+  "hero": {
+    "value": "28 MPG",
+    "label": "EPA combined rating of the 2027 Honda HR-V with FWD: 26 city, 32 highway; 27 with AWD",
+    "note": "15,000 miles at AAA's $3.434 average, Dec 12, 2026: 535.7 gallons and $1,840 a year (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by version",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Engine and transmission",
+        "FWD",
+        "AWD"
+      ],
+      "rows": [
+        [
+          "2016-2018",
+          "1.8L four, CVT",
+          "31",
+          "29"
+        ],
+        [
+          "2016-2018",
+          "1.8L four, 6-speed manual",
+          "28",
+          "-"
+        ],
+        [
+          "2019-2022",
+          "1.8L four, CVT",
+          "30",
+          "29"
+        ],
+        [
+          "2019-2022",
+          "1.8L four, CVT (AV-S7 listing)",
+          "30",
+          "28"
+        ],
+        [
+          "2023-2027",
+          "2.0L four, CVT",
+          "28",
+          "27"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026. No hybrid HR-V in the data. Every HR-V uses regular gas."
+    },
+    {
+      "type": "compare",
+      "title": "2027 HR-V or 2027 CR-V: the bigger one is rated higher",
+      "icon": "car",
+      "left": {
+        "title": "2027 HR-V, 2.0L",
+        "icon": "drop",
+        "value": "26 / 32 / 28",
+        "points": [
+          "City / highway / combined MPG, FWD",
+          "AWD: 25 / 30 / 27",
+          "Lab combined, FWD: 38.3",
+          "Gas per year, FWD: $1,840"
+        ]
+      },
+      "right": {
+        "title": "2027 CR-V, 1.5L turbo",
+        "icon": "check",
+        "value": "28 / 33 / 30",
+        "points": [
+          "City / highway / combined MPG, FWD",
+          "AWD: 27 / 31 / 29",
+          "Lab combined, FWD: 41.4",
+          "Gas per year, FWD: $1,717"
+        ]
+      },
+      "note": "The CR-V saves $123 a year with FWD and $132 with AWD at $3.434 (our arithmetic). The CR-V Hybrid is rated 40 FWD and 37 AWD."
+    },
+    {
+      "type": "bars",
+      "title": "Gas per year, 2027 HR-V FWD at 28 MPG, by state",
+      "icon": "dollar",
+      "unit": "",
+      "max": 3200,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 2970,
+          "text": "$2,970",
+          "tone": "red"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 2797,
+          "text": "$2,797",
+          "tone": "red"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 2346,
+          "text": "$2,346",
+          "tone": "amber"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 1840,
+          "text": "$1,840",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 1575,
+          "text": "$1,575",
+          "tone": "green"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 1558,
+          "text": "$1,558",
+          "tone": "green"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 1546,
+          "text": "$1,546",
+          "tone": "green"
+        }
+      ],
+      "note": "15,000 miles, 535.7 gallons, AAA regular on Dec 12, 2026 (our arithmetic). The same HR-V costs $1,423 more a year in Hawaii than in Ohio."
+    },
+    {
+      "type": "bars",
+      "title": "2027 small SUVs with FWD: EPA combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 34,
+      "items": [
+        {
+          "label": "Corolla Cross, Kicks, Venue",
+          "value": 31,
+          "text": "31",
+          "tone": "green"
+        },
+        {
+          "label": "Kona 2.0L, Trailblazer",
+          "value": 31,
+          "text": "31",
+          "tone": "green"
+        },
+        {
+          "label": "Seltos, Taos, Encore GX",
+          "value": 30,
+          "text": "30",
+          "tone": "cyan"
+        },
+        {
+          "label": "Honda CR-V 1.5L turbo",
+          "value": 30,
+          "text": "30",
+          "tone": "cyan"
+        },
+        {
+          "label": "Honda HR-V",
+          "value": 28,
+          "text": "28",
+          "tone": "blue"
+        },
+        {
+          "label": "Mitsubishi Outlander Sport",
+          "value": 27,
+          "text": "27",
+          "tone": "amber"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026, best FWD version. A 31 MPG rival saves $178 a year against a 28 MPG HR-V at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "What owners report (Fuelly, user-reported)",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "28.9 MPG",
+          "label": "2016-2018 HR-V, 11.00 million miles",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "28.7 MPG",
+          "label": "2019-2022 HR-V, 2.90 million miles",
+          "icon": "car",
+          "tone": "blue"
+        },
+        {
+          "value": "27.3 MPG",
+          "label": "2023-2025 HR-V, 0.42 million miles",
+          "icon": "drop",
+          "tone": "amber"
+        }
+      ],
+      "note": "Fuelly page as archived Mar 8, 2025; years pooled by miles tracked (our arithmetic). Fuelly mixes versions and drives."
+    },
+    {
+      "type": "fact",
+      "title": "AWD costs twice: at the dealer and at the pump",
+      "icon": "dollar",
+      "tone": "amber",
+      "text": "On the 2027 LX, Sport and EX-L, Honda's MSRP is $1,500 higher with AWD. The AWD HR-V is rated 27 MPG against 28 for FWD: $68 a year more at $3.434, or about $94 on the unrounded ratings (our arithmetic)."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA gas price averages, December 12, 2026",
+    "Fuelly Honda HR-V page, user-reported (Wayback copy of March 8, 2025)",
+    "Honda: 2027 HR-V pricing and EPA ratings, September 9, 2026"
+  ]
+}
