@@ -1,0 +1,57 @@
+{
+  "file": "../assets/images/tesla-charging-cost-calculator-full-charge-by-state.webp",
+  "slug": "tesla-charging-cost-calculator",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Cost of one full Tesla charge at home",
+  "title": "$11.65 to $68.21 for one full charge, by model and state",
+  "subtitle": "Each bar runs from North Dakota's 12.62¢ per kWh (left end) to Hawaii's 46.64¢ (right end), the cheapest and dearest home electricity in the US. Longest-range version of each model.",
+  "blocks": [
+    {
+      "title": "Dollars per full charge, kWh from the wall in each label",
+      "type": "ranges",
+      "unit": "",
+      "min": 0,
+      "max": 75,
+      "items": [
+        {
+          "label": "Model 3 Premium RWD: 94.4 kWh",
+          "lo": 11.91,
+          "hi": 44.02,
+          "text": "US average $17.17",
+          "tone": "ok"
+        },
+        {
+          "label": "Model Y Premium RWD: 92.3 kWh",
+          "lo": 11.65,
+          "hi": 43.05,
+          "text": "US average $16.79",
+          "tone": "ok"
+        },
+        {
+          "label": "Model S AWD: 111.1 kWh",
+          "lo": 14.02,
+          "hi": 51.82,
+          "text": "US average $20.21",
+          "tone": "ok"
+        },
+        {
+          "label": "Model X AWD: 113.3 kWh",
+          "lo": 14.3,
+          "hi": 52.86,
+          "text": "US average $20.62",
+          "tone": "ok"
+        },
+        {
+          "label": "Cybertruck Dual Motor AWD: 146.3 kWh",
+          "lo": 18.46,
+          "hi": 68.21,
+          "text": "US average $26.60",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (Nov 29, 2026 copy): range x kWh per 100 mi; EIA table 5.6.B, Jan-Sep 2026. Costs: our arithmetic"
+}

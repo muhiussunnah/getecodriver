@@ -1,0 +1,273 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/tesla-charging-cost-calculator-infographic.webp",
+  "slug": "tesla-charging-cost-calculator",
+  "kicker": "Tesla charging cost",
+  "title": "What a Tesla costs to charge, model by model and state by state",
+  "subtitle": "EPA ratings for every current Tesla turned into dollars at each state's home electricity price, against gas.",
+  "hero": {
+    "value": "$16.79",
+    "label": "one full charge of a 2027 Model Y Premium RWD at the 18.19-cent US home average",
+    "note": "92.3 kWh from the wall for 355 miles of EPA range, or 4.7 cents a mile (EPA data as of November 2026; our arithmetic)."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "One full charge at home, longest-range version",
+      "icon": "spark",
+      "columns": [
+        "Model",
+        "kWh from the wall",
+        "North Dakota",
+        "US average",
+        "Hawaii"
+      ],
+      "rows": [
+        [
+          "Model 3 Premium RWD",
+          "94.4",
+          "$11.91",
+          "$17.17",
+          "$44.02"
+        ],
+        [
+          "Model Y Premium RWD",
+          "92.3",
+          "$11.65",
+          "$16.79",
+          "$43.05"
+        ],
+        [
+          "Model S AWD",
+          "111.1",
+          "$14.02",
+          "$20.21",
+          "$51.82"
+        ],
+        [
+          "Model X AWD",
+          "113.3",
+          "$14.30",
+          "$20.62",
+          "$52.86"
+        ],
+        [
+          "Cybertruck Dual Motor AWD",
+          "146.3",
+          "$18.46",
+          "$26.60",
+          "$68.21"
+        ]
+      ],
+      "note": "EPA range x EPA kWh per 100 miles, measured at the wall, so charging losses are included. Electricity: EIA residential prices, January to September 2026 (12.62¢, 18.19¢, 46.64¢)."
+    },
+    {
+      "type": "bars",
+      "title": "Cents per mile on home power, US average",
+      "icon": "car",
+      "unit": "",
+      "max": 9,
+      "items": [
+        {
+          "label": "Model 3 RWD",
+          "value": 4.55,
+          "text": "4.5¢",
+          "tone": "green"
+        },
+        {
+          "label": "Model Y Premium RWD",
+          "value": 4.73,
+          "text": "4.7¢",
+          "tone": "green"
+        },
+        {
+          "label": "Model S AWD",
+          "value": 4.93,
+          "text": "4.9¢",
+          "tone": "green"
+        },
+        {
+          "label": "Model Y Premium AWD",
+          "value": 5.0,
+          "text": "5.0¢",
+          "tone": "blue"
+        },
+        {
+          "label": "Model 3 Performance AWD",
+          "value": 5.49,
+          "text": "5.5¢",
+          "tone": "blue"
+        },
+        {
+          "label": "Model X AWD",
+          "value": 5.86,
+          "text": "5.9¢",
+          "tone": "blue"
+        },
+        {
+          "label": "Model S Plaid (21-inch wheels)",
+          "value": 6.58,
+          "text": "6.6¢",
+          "tone": "amber"
+        },
+        {
+          "label": "Cybertruck Dual Motor AWD",
+          "value": 8.19,
+          "text": "8.2¢",
+          "tone": "amber"
+        }
+      ],
+      "note": "A selection of the 17 versions; the full list is in the article. kWh per 100 miles from EPA data as of November 2026 (our arithmetic)."
+    },
+    {
+      "type": "compare",
+      "title": "15,000 miles at US average prices",
+      "icon": "dollar",
+      "left": {
+        "title": "Model Y Premium RWD, home charging",
+        "icon": "spark",
+        "value": "$709",
+        "points": [
+          "3,900 kWh at 18.19¢",
+          "Saves $1,198 a year",
+          "4.7¢ a mile"
+        ]
+      },
+      "right": {
+        "title": "Chevrolet Equinox FWD, gas",
+        "icon": "drop",
+        "value": "$1,908",
+        "points": [
+          "556 gallons at $3.434",
+          "27 MPG EPA combined",
+          "12.7¢ a mile"
+        ]
+      },
+      "note": "EIA residential electricity, Jan-Sep 2026; AAA regular, Dec 12, 2026. Both are 2027 small SUVs with two-wheel drive in EPA's size classes (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "MPG a gas car needs to match a Model Y Premium RWD",
+      "icon": "drop",
+      "unit": "",
+      "max": 135,
+      "items": [
+        {
+          "label": "Nevada",
+          "value": 126.2,
+          "text": "126 MPG",
+          "tone": "green"
+        },
+        {
+          "label": "Washington",
+          "value": 112.8,
+          "text": "113 MPG",
+          "tone": "green"
+        },
+        {
+          "label": "US average",
+          "value": 72.6,
+          "text": "73 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "California",
+          "value": 62.1,
+          "text": "62 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "Ohio",
+          "value": 58.9,
+          "text": "59 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "Hawaii",
+          "value": 45.7,
+          "text": "46 MPG",
+          "tone": "amber"
+        },
+        {
+          "label": "Maine",
+          "value": 44.3,
+          "text": "44 MPG",
+          "tone": "amber"
+        }
+      ],
+      "note": "Each state's regular gas price divided by the Model Y's cost per mile on that state's home electricity. In six states a 50 MPG hybrid matches or beats it (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "Supercharging, in Tesla's words and our arithmetic",
+      "icon": "clock",
+      "items": [
+        {
+          "value": "162 miles",
+          "label": "Tesla's figure for a Model Y in 15 minutes, at most",
+          "icon": "clock",
+          "tone": "blue"
+        },
+        {
+          "value": "250 kW",
+          "label": "V3 peak; Cybertruck up to 325 kW at V4 (Tesla)",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "49¢/kWh",
+          "label": "price at which the Model Y costs the same per mile as the gas Equinox",
+          "icon": "dollar",
+          "tone": "amber"
+        }
+      ],
+      "note": "Tesla prices each Supercharger site separately; the price shows on the site's pin in the car and the Tesla app. The break-even uses EPA wall kWh, a simplification."
+    },
+    {
+      "type": "bars",
+      "title": "Cents per mile at 32°F, longest-range version (estimate)",
+      "icon": "thermo",
+      "unit": "",
+      "max": 10,
+      "items": [
+        {
+          "label": "Model 3 (85% kept)",
+          "value": 5.56,
+          "text": "5.6¢",
+          "tone": "blue"
+        },
+        {
+          "label": "Model Y (84% kept)",
+          "value": 5.63,
+          "text": "5.6¢",
+          "tone": "blue"
+        },
+        {
+          "label": "Model S (90% kept)",
+          "value": 5.48,
+          "text": "5.5¢",
+          "tone": "blue"
+        },
+        {
+          "label": "Model X (87% kept)",
+          "value": 6.73,
+          "text": "6.7¢",
+          "tone": "blue"
+        },
+        {
+          "label": "Cybertruck (89% kept)",
+          "value": 9.2,
+          "text": "9.2¢",
+          "tone": "amber"
+        }
+      ],
+      "note": "Recurrent's 2026 owner data (range kept at 32°F against each model's best) applied to EPA range at the US average price; assumes a full charge takes the same energy (our estimate)."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "EIA Electric Power Monthly, table 5.6.B (residential, Jan-Sep 2026); AAA state gas prices, December 12, 2026",
+    "Tesla Support: Supercharging and Charging pages (Wayback copies, August 13 and February 7, 2026)",
+    "Recurrent 2026 winter range study (via InsideEVs)"
+  ]
+}
