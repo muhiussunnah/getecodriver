@@ -1,13 +1,16 @@
 {
   "slug": "gas-cost-calculator",
-  "title": "Gas Cost Calculator: Trip Fuel Cost Adjusted for Speed and Load",
+  "title": "Trip Gas Calculator: Gas Cost of a Road Trip, Adjusted for Speed",
   "categorySlug": "fuel-economy-and-hypermiling",
   "categoryName": "Fuel Economy & Hypermiling",
   "type": "info",
   "calculator": "trip-gas-cost",
-  "description": "Trip gas cost calculator: miles / MPG x price, adjusted for speed, roof box, A/C, cold and cargo. 500 miles at 30 MPG and $3.10 costs $51.67.",
+  "calculatorOptions": {
+    "title": "Trip gas calculator"
+  },
+  "description": "Trip gas calculator: estimate gas for a road trip from miles, MPG and price, adjusted for speed, roof box, A/C and cold. 500 miles at 30 MPG and $3.10: $51.67.",
   "datePublished": "2026-12-09T17:20:00+00:00",
-  "dateModified": "2026-12-09T17:20:00+00:00",
+  "dateModified": "2026-12-20T07:02:00+00:00",
   "readTime": "10 min read",
   "products": [
     {
@@ -33,8 +36,8 @@
       "score": 8.8
     }
   ],
-  "intro": "<p>This gas cost calculator works out the fuel cost of a trip from the distance, your car's MPG and the gas price, then splits it per person. Unlike plain miles-times-price tools, it also adjusts your MPG for highway speed, roof or hitch loads, A/C, cold weather and cargo weight, using published averages from ORNL, fueleconomy.gov and Consumer Reports.</p><p>The extra-cost line shows what those choices add compared with driving at 55 mph or less with nothing on the car. The adjustments are estimates; to see your car's real trip MPG as you drive, a {{link:scangauge-ii|plug-in MPG gauge}} reads it live from the engine computer.</p>",
-  "directAnswer": "Trip gas cost equals miles divided by MPG, times the price per gallon. A 500-mile trip in a 30 MPG car at $3.10 a gallon, the 2025 EIA average, costs about $51.67. Real driving costs more: cruising at 70 mph instead of 55 uses about 24% more gas by ORNL's 7%-per-5-mph rule, and fueleconomy.gov says a rooftop cargo box cuts MPG 10% to 25% at 65 to 75 mph.",
+  "intro": "<p>This trip gas calculator estimates the gas a road trip needs and what it costs, from the distance, your car's MPG and the gas price, then splits the cost per person. Unlike plain miles-times-price tools, it also adjusts your MPG for highway speed, roof or hitch loads, A/C, cold weather and cargo weight, using published averages from ORNL, fueleconomy.gov and Consumer Reports.</p><p>The extra-cost line shows what those choices add compared with driving at 55 mph or less with nothing on the car. The adjustments are estimates; to see your car's real trip MPG as you drive, a {{link:scangauge-ii|plug-in MPG gauge}} reads it live from the engine computer.</p>",
+  "directAnswer": "To calculate the fuel cost of a trip, divide the miles by your MPG and multiply by the price per gallon. A 500-mile trip in a 30 MPG car at $3.10 a gallon, the 2025 EIA average, costs about $51.67. Real driving costs more: cruising at 70 mph instead of 55 uses about 24% more gas by ORNL's 7%-per-5-mph rule, and fueleconomy.gov says a rooftop cargo box cuts MPG 10% to 25% at 65 to 75 mph.",
   "keyTakeaways": [
     "<b>Formula:</b> gas cost = miles / MPG x price per gallon. 500 miles at 30 MPG and $3.10 a gallon costs $51.67.",
     "<b>Speed:</b> ORNL says fuel economy drops about 7% for every 5 mph over 50 mph; 70 mph instead of 55 uses about 24% more gas (our arithmetic).",
@@ -44,7 +47,7 @@
   ],
   "sections": [
     {
-      "heading": "What is the formula for trip gas cost?",
+      "heading": "How do you calculate the fuel cost of a trip?",
       "content": "<p>Trip gas cost equals the miles you drive divided by your MPG, multiplied by the price per gallon. The division gives the gallons you need, and the multiplication turns gallons into dollars.</p><ol><li><b>Total miles:</b> the one-way distance, times 2 for a round trip.</li><li><b>Gallons:</b> total miles / MPG.</li><li><b>Fuel cost:</b> gallons x price per gallon.</li><li><b>Cost per person:</b> fuel cost / people sharing it.</li><li><b>Cost per mile:</b> price per gallon / MPG.</li></ol><p>Worked example (our arithmetic): a 250-mile drive each way is 500 miles round trip. A car rated 30 MPG needs 500 / 30 = 16.67 gallons. At $3.10 a gallon, the 2025 US average for regular gasoline according to the EIA, the trip costs $51.67. Two people pay $25.83 each, and each mile costs $3.10 / 30 = $0.103.</p><p>The same trip costs more in real summer driving. At 70 mph with a rooftop cargo box, the A/C on and 150 lb of luggage, the calculator estimates 17.6 MPG. That is 28.4 gallons and $88.13, or $22.03 each for four people. It is $36.47 more than the 55 mph, no-load figure (our arithmetic, using the effects in the next section).</p><p>For a monthly gas cost, enter your monthly miles as a one-way trip.</p>"
     },
     {
