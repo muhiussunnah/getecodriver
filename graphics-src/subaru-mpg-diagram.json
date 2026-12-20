@@ -1,0 +1,69 @@
+{
+  "file": "../assets/images/subaru-mpg-gas-cost-by-model.webp",
+  "slug": "subaru-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Gas per year by Subaru",
+  "title": "$1,356 a year for a Crosstrek Hybrid, $3,114 for a WRX",
+  "subtitle": "Yearly gas cost of 2026-2027 Subarus over 15,000 miles at AAA national averages on December 12, 2026: regular $3.434, premium $4.360 a gallon.",
+  "blocks": [
+    {
+      "title": "Dollars of gas per year, with each Subaru's EPA combined MPG",
+      "type": "bars",
+      "unit": "",
+      "max": 3500,
+      "items": [
+        {
+          "label": "Crosstrek Hybrid (2027), 38 MPG",
+          "value": 1355.53,
+          "text": "$1,356",
+          "tone": "ok"
+        },
+        {
+          "label": "Forester Hybrid (2027), 36 MPG",
+          "value": 1430.83,
+          "text": "$1,431",
+          "tone": "ok"
+        },
+        {
+          "label": "Crosstrek, Forester, Impreza gas, 29 MPG",
+          "value": 1776.21,
+          "text": "$1,776",
+          "tone": "teal"
+        },
+        {
+          "label": "Outback 2.5L (2027), 27 MPG",
+          "value": 1907.78,
+          "text": "$1,908",
+          "tone": "teal"
+        },
+        {
+          "label": "Outback 2.4L turbo (2027), 24 MPG",
+          "value": 2146.25,
+          "text": "$2,146",
+          "tone": "gray"
+        },
+        {
+          "label": "Ascent (2027), 22 MPG",
+          "value": 2341.36,
+          "text": "$2,341",
+          "tone": "warn"
+        },
+        {
+          "label": "BRZ automatic, premium (2027), 25 MPG",
+          "value": 2616.0,
+          "text": "$2,616",
+          "tone": "bad"
+        },
+        {
+          "label": "WRX CVT, premium (2026), 21 MPG",
+          "value": 3114.29,
+          "text": "$3,114",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA averages, Dec 12, 2026. Costs: our arithmetic"
+}
