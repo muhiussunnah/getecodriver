@@ -1,0 +1,159 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/kw-to-hp-infographic.webp",
+  "slug": "kw-to-hp",
+  "kicker": "EV motor power",
+  "title": "kW to hp for the EVs EPA lists",
+  "subtitle": "The formula both ways, the motor figures in EPA data, and what a second motor costs in efficiency.",
+  "hero": {
+    "value": "1.341022",
+    "label": "hp in one kW: multiply kW by it, or divide by 0.7456999",
+    "note": "NIST SP 811. Example: 150 kW = 201.2 hp."
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Convert in either direction",
+      "icon": "layers",
+      "items": [
+        {
+          "title": "kW to hp",
+          "text": "Multiply kW by 1.341022. So 150 kW is 201.2 hp.",
+          "icon": "check"
+        },
+        {
+          "title": "hp to kW",
+          "text": "Multiply hp by 0.7456999. So 300 hp is 223.7 kW.",
+          "icon": "check"
+        },
+        {
+          "title": "kW to PS",
+          "text": "Multiply kW by 1.359622. So 160 kW is 217.5 PS.",
+          "icon": "info"
+        },
+        {
+          "title": "Do not add the figures",
+          "text": "EPA lists one figure for some dual-motor cars and two for some single-motor cars.",
+          "icon": "alert"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Top EPA motor figure, 2025-2027 EVs",
+      "icon": "spark",
+      "unit": " hp",
+      "max": 820,
+      "items": [
+        {
+          "label": "Cayenne Electric, 600 kW",
+          "value": 804.6,
+          "text": "804.6 hp",
+          "tone": "red"
+        },
+        {
+          "label": "Porsche Taycan, 554 kW",
+          "value": 742.9,
+          "text": "742.9 hp",
+          "tone": "red"
+        },
+        {
+          "label": "Bugatti Rimac Nevera, 550 kW",
+          "value": 737.6,
+          "text": "737.6 hp",
+          "tone": "red"
+        },
+        {
+          "label": "Median of 99 models, 250 kW",
+          "value": 335.3,
+          "text": "335.3 hp",
+          "tone": "amber"
+        },
+        {
+          "label": "Fiat 500e, 87 kW",
+          "value": 116.7,
+          "text": "116.7 hp",
+          "tone": "green"
+        }
+      ],
+      "note": "Highest figure in each model's EPA motor field; hp is our arithmetic. Our analysis of EPA data."
+    },
+    {
+      "type": "table",
+      "title": "The kW figures used by the most models",
+      "icon": "layers",
+      "columns": [
+        "Motor figure",
+        "In hp",
+        "Models listing it"
+      ],
+      "rows": [
+        [
+          "200 kW",
+          "268.2 hp",
+          "12"
+        ],
+        [
+          "210 kW",
+          "281.6 hp",
+          "11"
+        ],
+        [
+          "220 kW",
+          "295.0 hp",
+          "11"
+        ],
+        [
+          "150 kW",
+          "201.2 hp",
+          "10"
+        ],
+        [
+          "190 kW",
+          "254.8 hp",
+          "9"
+        ]
+      ],
+      "note": "2025-2027 EVs in EPA data as of November 2026, counted by model. Our analysis of EPA data."
+    },
+    {
+      "type": "stats",
+      "title": "What the AWD version costs",
+      "icon": "percent",
+      "note": "76 pairs, same model and year: best one-figure 2WD version against best AWD version.",
+      "items": [
+        {
+          "value": "+2.6 kWh",
+          "label": "median extra energy per 100 miles",
+          "icon": "spark",
+          "tone": "amber"
+        },
+        {
+          "value": "75 of 76",
+          "label": "pairs where the AWD version used more",
+          "icon": "check",
+          "tone": "cyan"
+        },
+        {
+          "value": "+8.8%",
+          "label": "median increase in kWh per 100 miles",
+          "icon": "percent",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "A motor figure is not the advertised output",
+      "icon": "info",
+      "tone": "red",
+      "text": "EPA lists 180 kW (241.4 hp) for the Honda Prologue FWD. Honda quotes 220 hp for the 2025 two-wheel-drive model."
+    }
+  ],
+  "sources": [
+    "NIST SP 811 Appendix B.8: horsepower factors",
+    "EPA and DOE fuel economy data (fueleconomy.gov), copy of November 29, 2026",
+    "Honda news release on the 2025 Prologue",
+    "Rankings, pairs and conversions: Get Eco Driver analysis"
+  ]
+}

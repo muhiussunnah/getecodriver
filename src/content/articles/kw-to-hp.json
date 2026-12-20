@@ -1,0 +1,375 @@
+{
+  "slug": "kw-to-hp",
+  "title": "kW to hp Converter: Formula, Chart and Every EV Motor in hp",
+  "categorySlug": "ev-charging-and-range",
+  "categoryName": "EV Charging & Range",
+  "type": "info",
+  "calculator": "power-converter",
+  "calculatorOptions": {
+    "title": "kW to hp converter",
+    "from": "kw",
+    "to": "hp",
+    "value": 150,
+    "evs": [
+      {
+        "name": "2026 Acura ZDX RWD",
+        "kw": 255
+      },
+      {
+        "name": "2026 Audi Q4 45 e-tron",
+        "kw": 170
+      },
+      {
+        "name": "2025 Audi Q6 e-tron (19 inch wheels)",
+        "kw": 225
+      },
+      {
+        "name": "2026 BMW i4 eDrive35 Gran Coupe (19 inch Wheels)",
+        "kw": 210
+      },
+      {
+        "name": "2026 BMW i4 eDrive40 Gran Coupe (18 inch wheels)",
+        "kw": 250
+      },
+      {
+        "name": "2027 BMW i5 eDrive40 Sedan (19 inch Wheels)",
+        "kw": 250
+      },
+      {
+        "name": "2026 BMW i7 eDrive50 Sedan (19 inch Wheels)",
+        "kw": 335
+      },
+      {
+        "name": "2026 Cadillac LYRIQ (11 kW Charger)",
+        "kw": 255
+      },
+      {
+        "name": "2027 Chevrolet BOLT",
+        "kw": 180
+      },
+      {
+        "name": "2027 Chevrolet Blazer EV FWD",
+        "kw": 150
+      },
+      {
+        "name": "2027 Chevrolet Equinox EV FWD",
+        "kw": 150
+      },
+      {
+        "name": "2026 Fiat 500e",
+        "kw": 87
+      },
+      {
+        "name": "2026 Ford Mustang Mach-E RWD",
+        "kw": 197
+      },
+      {
+        "name": "2026 Ford Mustang Mach-E RWD Extended",
+        "kw": 207
+      },
+      {
+        "name": "2027 Genesis GV60 RWD",
+        "kw": 168
+      },
+      {
+        "name": "2026 Honda Prologue FWD",
+        "kw": 180
+      },
+      {
+        "name": "2027 Hyundai Ioniq 5 RWD",
+        "kw": 168
+      },
+      {
+        "name": "2027 Hyundai Ioniq 5 Standard range",
+        "kw": 125
+      },
+      {
+        "name": "2025 Hyundai Ioniq 6 RWD (18 inch Wheels)",
+        "kw": 168
+      },
+      {
+        "name": "2025 Hyundai Ioniq 6 Standard Range",
+        "kw": 111
+      },
+      {
+        "name": "2027 Hyundai Ioniq 9 RWD",
+        "kw": 160
+      },
+      {
+        "name": "2025 Hyundai Kona Electric (17 inch Wheels)",
+        "kw": 150
+      },
+      {
+        "name": "2025 Hyundai Kona Electric Standard Range",
+        "kw": 99
+      },
+      {
+        "name": "2027 Kia EV3 Long Range FWD",
+        "kw": 150
+      },
+      {
+        "name": "2027 Kia EV6 Long Range RWD",
+        "kw": 168
+      },
+      {
+        "name": "2027 Kia EV6 Standard Range RWD",
+        "kw": 125
+      },
+      {
+        "name": "2027 Kia EV9 Long Range RWD",
+        "kw": 160
+      },
+      {
+        "name": "2026 Kia Niro Electric",
+        "kw": 150
+      },
+      {
+        "name": "2027 Lexus ES 350e (19 inch Wheels)",
+        "kw": 167
+      },
+      {
+        "name": "2026 Lexus RZ 350e FWD (18 inch wheels)",
+        "kw": 167
+      },
+      {
+        "name": "2027 Lucid Air Pure RWD with 19 inch wheels",
+        "kw": 330
+      },
+      {
+        "name": "2027 Mercedes-Benz CLA250 Plus with EQ Tech",
+        "kw": 200
+      },
+      {
+        "name": "2025 Mercedes-Benz EQB 250 Plus",
+        "kw": 140
+      },
+      {
+        "name": "2027 Mercedes-Benz EQE 320 Plus (SUV)",
+        "kw": 235
+      },
+      {
+        "name": "2026 Mercedes-Benz EQS 450 Plus",
+        "kw": 265
+      },
+      {
+        "name": "2027 Mercedes-Benz GLB 250 Plus electric",
+        "kw": 200
+      },
+      {
+        "name": "2027 Mitsubishi Eclipse Sportback",
+        "kw": 160
+      },
+      {
+        "name": "2026 Nissan ARIYA FWD 63kWh",
+        "kw": 160
+      },
+      {
+        "name": "2026 Nissan ARIYA FWD 87kWh",
+        "kw": 178
+      },
+      {
+        "name": "2026 Nissan LEAF 75kWh (18 inch alloy Wheels)",
+        "kw": 160
+      },
+      {
+        "name": "2026 Polestar 3 Long Range Single Motor (20 Inch Wheels)",
+        "kw": 245
+      },
+      {
+        "name": "2026 Polestar 4 Long Range Single Motor",
+        "kw": 200
+      },
+      {
+        "name": "2027 Porsche Macan Electric",
+        "kw": 250
+      },
+      {
+        "name": "2027 Subaru Uncharted",
+        "kw": 167
+      },
+      {
+        "name": "2026 Tesla Cybertruck Long Range (20in Cyber wheels)",
+        "kw": 240
+      },
+      {
+        "name": "2027 Tesla Model 3 Premium RWD",
+        "kw": 225
+      },
+      {
+        "name": "2027 Tesla Model Y Premium RWD",
+        "kw": 243
+      },
+      {
+        "name": "2027 Tesla Model Y RWD",
+        "kw": 232
+      },
+      {
+        "name": "2027 Toyota bZ (energy capacity 191 Ah)",
+        "kw": 167
+      },
+      {
+        "name": "2027 Toyota bZ (energy capacity 200 Ah)",
+        "kw": 124
+      },
+      {
+        "name": "2025 Toyota bZ4X",
+        "kw": 150
+      },
+      {
+        "name": "2025 Vinfast VF 6 Plus",
+        "kw": 150
+      },
+      {
+        "name": "2025 Volkswagen ID. Buzz",
+        "kw": 210
+      },
+      {
+        "name": "2026 Volkswagen ID.4",
+        "kw": 210
+      },
+      {
+        "name": "2026 Volvo EC40",
+        "kw": 185
+      },
+      {
+        "name": "2026 Volvo EX30 Single motor extended range",
+        "kw": 200
+      },
+      {
+        "name": "2026 Volvo EX40",
+        "kw": 185
+      },
+      {
+        "name": "2027 Volvo EX60 P6 electric",
+        "kw": 275
+      },
+      {
+        "name": "2027 Volvo EX90",
+        "kw": 245
+      },
+      {
+        "name": "2027 Volvo EX90 (21 Inch Wheels)",
+        "kw": 275
+      }
+    ],
+    "help": "Type a power in kW and read it in hp as you type, or pick an EV to load its EPA motor figure. Pick hp in the \"From unit\" box to convert hp to kW.",
+    "note": "Factors from NIST Special Publication 811, Appendix B.8: 1 hp (550 ft·lbf/s) = 745.6999 W, 1 metric horsepower (PS) = 735.4988 W and 1 electric horsepower = 746 W. The starting value of 150 kW is a motor figure EPA lists for 10 of the 2025-2027 EV models, from 8 makers (our analysis of EPA data as of November 2026). The EV list holds 60 front- or rear-drive versions that list one motor figure, latest model year of each, from the EPA and DOE fuel economy data (copy of November 29, 2026). A motor figure converts exactly, but it can differ from the output a maker advertises: Honda quotes 220 hp for the 2025 Prologue FWD, whose EPA figure is 180 kW (241.4 hp)."
+  },
+  "description": "Convert kW to hp by multiplying by 1.341022: 150 kW is 201.2 hp. Charts both ways, PS, and the EPA motor figure of every 2025-2027 EV in hp.",
+  "datePublished": "2026-12-28T11:19:00+00:00",
+  "dateModified": "2026-12-28T11:19:00+00:00",
+  "readTime": "14 min read",
+  "products": [
+    {
+      "key": "chargepoint-home-flex",
+      "score": 9.4,
+      "bestFor": "Matching a home charger's kW to your circuit"
+    },
+    {
+      "key": "emporia-vue-3-energy-monitor",
+      "score": 9.1,
+      "bestFor": "Seeing the kWh your EV draws from the wall"
+    },
+    {
+      "key": "emporia-level-2-charger",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>This converter turns kW into horsepower and horsepower back into kW as you type, in mechanical hp, metric PS and electric horsepower. It also loads the motor figure EPA lists for 60 EV versions from model years 2025 to 2027, so you see a car's motor rating in hp without looking anything up.</p><p>The formula is one multiplication: hp = kW × 1.341022, so 150 kW is 201.2 hp. Below the tool are charts in both directions and the motor figure of every 2025-2027 EV model in EPA data, converted to hp. A {{link:chargepoint-home-flex|Level 2 home charger}} is rated in kW too, but that number is charging power, not motor power.</p>",
+  "directAnswer": "To convert kW to hp, multiply the kW figure by 1.341022, or divide it by 0.7456999. NIST lists one mechanical horsepower as 745.6999 watts. So 100 kW is 134.1 hp, 150 kW is 201.2 hp and 200 kW is 268.2 hp. To convert hp to kW, multiply by 0.7456999: 300 hp is 223.7 kW. Metric horsepower (PS) is a smaller unit, so 150 kW is 203.9 PS.",
+  "keyTakeaways": [
+    "<b>Formula:</b> hp = kW × 1.341022, and kW = hp × 0.7456999 (NIST SP 811 factor).",
+    "<b>Example:</b> 150 kW is 201.2 hp and 203.9 PS; 300 hp is 223.7 kW (our arithmetic).",
+    "<b>EV range:</b> the highest motor figure per 2025-2027 EV model runs from 87 kW (116.7 hp) to 600 kW (804.6 hp), with a median of 250 kW, 335.3 hp (our analysis of EPA data).",
+    "<b>Not advertised hp:</b> EPA lists 180 kW (241.4 hp) for the Honda Prologue FWD; Honda quotes 220 horsepower for the 2025 model.",
+    "<b>Second motor:</b> in 76 same-year pairs, the AWD version used a median 2.6 kWh/100 mi more than the 2WD version (our analysis of EPA data)."
+  ],
+  "sections": [
+    {
+      "heading": "How do you convert kW to hp?",
+      "content": "<p>Multiply the kW figure by 1.341022 to get mechanical horsepower. NIST, the US measurement agency, lists one horsepower (550 foot-pounds per second) as 745.6999 watts in Special Publication 811, so one kilowatt is 1,000 ÷ 745.6999 = 1.341022 hp (our arithmetic).</p><p><b>Formula:</b> hp = kW × 1.341022, or hp = kW ÷ 0.7456999</p><p><b>Worked example (our arithmetic):</b> an EV spec lists a 150 kW motor.</p><ol><li>Take the kW figure: 150.</li><li>Multiply it by 1.341022: 150 × 1.341022 = 201.153.</li><li>Round to one decimal: 201.2 hp. A spec sheet that rounds to whole numbers prints 201 hp.</li></ol><p>The conversion is one multiplication, so it scales evenly. Every 10 kW is 13.41 hp, and every 100 kW is 134.1 hp (our arithmetic).</p><p>Two other horsepower units sit in the same NIST table. Metric horsepower, written PS in Europe, is 735.4988 W, so 1 kW is 1.359622 PS. Electric horsepower is 746 W, so 1 kW is 1.340483 hp of that kind (our arithmetic). Mechanical and electric horsepower differ by 0.04%, which does not change a rounded answer. PS differs by 1.4%, which does.</p><p>The converter below starts at 150 kW and works in every direction between kW, hp, PS and electric horsepower. Its EV list loads the motor figure EPA lists for 60 front- or rear-drive EV versions, so you can read your car's figure in hp without looking it up.</p>"
+    },
+    {
+      "heading": "What is 100, 150 or 200 kW in hp?",
+      "content": "<p>100 kW is 134.1 hp, 150 kW is 201.2 hp and 200 kW is 268.2 hp. Each value is the kW figure multiplied by 1.341022 (our arithmetic from the NIST factor).</p><figure class=\"diagram\"><img src=\"/assets/images/kw-to-hp-ev-motor-figures.webp\" alt=\"Diagram: EV motor figures converted from kW to hp with the NIST factor. 87 kW is 116.7 hp, 150 kW is 201.2 hp, 180 kW is 241.4 hp, 200 kW is 268.2 hp, 250 kW is 335.3 hp and 600 kW is 804.6 hp. One kW is 1.341022 hp, one horsepower is 0.7457 kW, and a PS figure reads 1.4% higher than hp.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Six motor figures from EPA data in kW and hp (our arithmetic from the NIST factor, 1 hp = 745.6999 W).</figcaption></figure><p>The chart covers the values people look up most, from 1 kW to 600 kW. The top row matches the largest motor figure in EPA data for any 2025-2027 EV, 600 kW for the 2026 Porsche Cayenne Electric. The last column uses electric horsepower, the 746 W unit, for readers who see it on electric motor nameplates.</p><div class=\"scroll\"><table><thead><tr><th>kW</th><th>Mechanical hp</th><th>Metric hp (PS)</th><th>Electric hp (746 W)</th></tr></thead><tbody><tr><td>1 kW</td><td>1.3 hp</td><td>1.4 PS</td><td>1.3 hp</td></tr><tr><td>10 kW</td><td>13.4 hp</td><td>13.6 PS</td><td>13.4 hp</td></tr><tr><td>50 kW</td><td>67.1 hp</td><td>68.0 PS</td><td>67.0 hp</td></tr><tr><td>75 kW</td><td>100.6 hp</td><td>102.0 PS</td><td>100.5 hp</td></tr><tr><td>100 kW</td><td>134.1 hp</td><td>136.0 PS</td><td>134.0 hp</td></tr><tr><td>110 kW</td><td>147.5 hp</td><td>149.6 PS</td><td>147.5 hp</td></tr><tr><td>120 kW</td><td>160.9 hp</td><td>163.2 PS</td><td>160.9 hp</td></tr><tr><td>125 kW</td><td>167.6 hp</td><td>170.0 PS</td><td>167.6 hp</td></tr><tr><td>150 kW</td><td>201.2 hp</td><td>203.9 PS</td><td>201.1 hp</td></tr><tr><td>160 kW</td><td>214.6 hp</td><td>217.5 PS</td><td>214.5 hp</td></tr><tr><td>180 kW</td><td>241.4 hp</td><td>244.7 PS</td><td>241.3 hp</td></tr><tr><td>200 kW</td><td>268.2 hp</td><td>271.9 PS</td><td>268.1 hp</td></tr><tr><td>220 kW</td><td>295.0 hp</td><td>299.1 PS</td><td>294.9 hp</td></tr><tr><td>250 kW</td><td>335.3 hp</td><td>339.9 PS</td><td>335.1 hp</td></tr><tr><td>300 kW</td><td>402.3 hp</td><td>407.9 PS</td><td>402.1 hp</td></tr><tr><td>350 kW</td><td>469.4 hp</td><td>475.9 PS</td><td>469.2 hp</td></tr><tr><td>400 kW</td><td>536.4 hp</td><td>543.8 PS</td><td>536.2 hp</td></tr><tr><td>450 kW</td><td>603.5 hp</td><td>611.8 PS</td><td>603.2 hp</td></tr><tr><td>500 kW</td><td>670.5 hp</td><td>679.8 PS</td><td>670.2 hp</td></tr><tr><td>600 kW</td><td>804.6 hp</td><td>815.8 PS</td><td>804.3 hp</td></tr></tbody></table></div><p class=\"note\">Our arithmetic. hp = kW ÷ 0.7456999; PS = kW ÷ 0.7354988; electric hp = kW ÷ 0.746. Factors: NIST SP 811, Appendix B.8.</p><p>Four rows answer common lookups. 180 kW is 241.4 hp, 220 kW is 295.0 hp, 250 kW is 335.3 hp and 300 kW is 402.3 hp. Very few kW figures land on a whole horsepower, which is why spec sheets round the hp figure.</p><p>The PS column always reads higher than the hp column. A PS is a smaller unit, so the same power takes more of them: 150 kW is 203.9 PS but 201.2 hp. At 600 kW the gap is 11.2 units (815.8 PS against 804.6 hp, our arithmetic).</p>"
+    },
+    {
+      "heading": "How do you convert hp to kW?",
+      "content": "<p>Multiply the horsepower figure by 0.7456999 to get kW. It is the same NIST factor used the other way. So 300 hp is 223.7 kW, and 200 hp is 149.1 kW (our arithmetic).</p><p><b>Formula:</b> kW = hp × 0.7456999</p><p><b>Worked example (our arithmetic):</b> a maker quotes 300 hp and you want kW.</p><ol><li>Take the hp figure: 300.</li><li>Multiply it by 0.7456999: 300 × 0.7456999 = 223.70997.</li><li>Round to one decimal: 223.7 kW.</li></ol><p>The hp to kW chart runs from 1 hp to 1,000 hp. The PS column shows the same power in metric horsepower, which European spec sheets use.</p><div class=\"scroll\"><table><thead><tr><th>Mechanical hp</th><th>kW</th><th>Metric hp (PS)</th></tr></thead><tbody><tr><td>1 hp</td><td>0.7 kW</td><td>1.0 PS</td></tr><tr><td>50 hp</td><td>37.3 kW</td><td>50.7 PS</td></tr><tr><td>100 hp</td><td>74.6 kW</td><td>101.4 PS</td></tr><tr><td>150 hp</td><td>111.9 kW</td><td>152.1 PS</td></tr><tr><td>200 hp</td><td>149.1 kW</td><td>202.8 PS</td></tr><tr><td>250 hp</td><td>186.4 kW</td><td>253.5 PS</td></tr><tr><td>300 hp</td><td>223.7 kW</td><td>304.2 PS</td></tr><tr><td>350 hp</td><td>261.0 kW</td><td>354.9 PS</td></tr><tr><td>400 hp</td><td>298.3 kW</td><td>405.5 PS</td></tr><tr><td>450 hp</td><td>335.6 kW</td><td>456.2 PS</td></tr><tr><td>500 hp</td><td>372.8 kW</td><td>506.9 PS</td></tr><tr><td>600 hp</td><td>447.4 kW</td><td>608.3 PS</td></tr><tr><td>700 hp</td><td>522.0 kW</td><td>709.7 PS</td></tr><tr><td>800 hp</td><td>596.6 kW</td><td>811.1 PS</td></tr><tr><td>1000 hp</td><td>745.7 kW</td><td>1,013.9 PS</td></tr></tbody></table></div><p class=\"note\">Our arithmetic. kW = hp × 0.7456999; PS = kW ÷ 0.7354988. Factors: NIST SP 811, Appendix B.8.</p><p>To run the converter in this direction, pick hp in its \"From unit\" box. The \"To unit\" box switches to kW on its own when the two would match, and the number you typed stays in place, so 200 becomes 200 hp and the result reads 149.1 kW.</p><p>A quick mental check: horsepower is about three quarters of a kilowatt. Multiplying hp by 0.75 gives 225.0 kW for 300 hp, 1.3 kW above the exact 223.7 kW (our arithmetic). Use the full factor when the answer goes into a spec table or a comparison.</p>"
+    },
+    {
+      "heading": "How much horsepower does each 2025-2027 EV motor have?",
+      "content": "<p>In EPA data as of November 2026, the highest motor figure for each 2025-2027 EV model runs from 87 kW (116.7 hp) for the Fiat 500e to 600 kW (804.6 hp) for the 2026 Porsche Cayenne Electric. The median across 99 models is 250 kW, or 335.3 hp (our analysis of EPA data).</p><p>The table lists every model once. For each one we picked the version with the highest motor figure, then converted each figure EPA lists for it. The figures appear exactly as EPA lists them: a version with two or three figures shows all of them, and we did not add them together. The next section explains why a sum would mislead.</p><div class=\"scroll\"><table><thead><tr><th>#</th><th>Model: most powerful version (EPA name)</th><th>Motor figure(s) EPA lists</th><th>Same in hp (our arithmetic)</th><th>EPA kWh/100 mi</th></tr></thead><tbody><tr><td>1</td><td>2026 Porsche Cayenne Coupe Electric Range Setup</td><td>175, 388 and 600 kW</td><td>234.7, 520.3 and 804.6 hp</td><td>35.0</td></tr><tr><td>2</td><td>2026 Porsche Taycan Turbo</td><td>234 and 554 kW</td><td>313.8 and 742.9 hp</td><td>39.3</td></tr><tr><td>3</td><td>2026 Bugatti Rimac Nevera R</td><td>226 and 550 kW</td><td>303.1 and 737.6 hp</td><td>66.5</td></tr><tr><td>4</td><td>2027 Porsche Macan 4 Electric 20in Wheels</td><td>175, 280 and 495 kW</td><td>234.7, 375.5 and 663.8 hp</td><td>33.1</td></tr><tr><td>5</td><td>2027 Lucid Gravity Touring w/20F21R wheels</td><td>170 and 448 kW</td><td>228.0 and 600.8 hp</td><td>30.3</td></tr><tr><td>6</td><td>2027 Lucid Air Touring AWD with 19 inch wheels</td><td>178 and 433 kW</td><td>238.7 and 580.7 hp</td><td>25.2</td></tr><tr><td>7</td><td>2027 Audi RS e-tron GT Performance</td><td>176, 252 and 415 kW</td><td>236.0, 337.9 and 556.5 hp</td><td>40.2</td></tr><tr><td>8</td><td>2027 Audi S e-tron GT (20 inch wheels)</td><td>176, 252 and 415 kW</td><td>236.0, 337.9 and 556.5 hp</td><td>37.6</td></tr><tr><td>9</td><td>2026 BMW i7 M70 xDrive Sedan (21 inch Wheels)</td><td>190 and 360 kW</td><td>254.8 and 482.8 hp</td><td>42.5</td></tr><tr><td>10</td><td>2026 BMW iX M70 (21 inch Wheels)</td><td>190 and 360 kW</td><td>254.8 and 482.8 hp</td><td>42.0</td></tr><tr><td>11</td><td>2027 Rolls-Royce Spectre (22 inch wheels)</td><td>190 and 360 kW</td><td>254.8 and 482.8 hp</td><td>41.1</td></tr><tr><td>12</td><td>2025 Ford F-150 Lightning 4WD SR</td><td>358 and 358 kW</td><td>480.1 and 480.1 hp</td><td>49.4</td></tr><tr><td>13</td><td>2027 Mercedes-Benz AMG GT 55 4dr Coupe</td><td>225 and 350 kW</td><td>301.7 and 469.4 hp</td><td>33.6</td></tr><tr><td>14</td><td>2026 Mercedes-Benz EQS 680 4matic Maybach (SUV)</td><td>174 and 310 kW</td><td>233.3 and 415.7 hp</td><td>39.8</td></tr><tr><td>15</td><td>2026 Kia EV6 AWD GT</td><td>175 and 303 kW</td><td>234.7 and 406.3 hp</td><td>41.0</td></tr><tr><td>16</td><td>2027 Mercedes-Benz GLC400 4matic electric (ST)</td><td>163 and 300 kW</td><td>218.6 and 402.3 hp</td><td>28.2</td></tr><tr><td>17</td><td>2027 Rivian R2 Performance AWD (21in)</td><td>300 kW</td><td>402.3 hp</td><td>32.2</td></tr><tr><td>18</td><td>2027 Vinfast VF 8 Plus</td><td>260 and 300 kW</td><td>348.7 and 402.3 hp</td><td>46.0</td></tr><tr><td>19</td><td>2027 Vinfast VF 9 Plus</td><td>300 kW</td><td>402.3 hp</td><td>49.8</td></tr><tr><td>20</td><td>2027 Chevrolet Silverado EV Ext Range WT (19kW Chgr)</td><td>290 and 295 kW</td><td>388.9 and 395.6 hp</td><td>47.8</td></tr><tr><td>21</td><td>2027 GMC Sierra EV Ext Range (11kW Chgr)</td><td>290 and 295 kW</td><td>388.9 and 395.6 hp</td><td>51.1</td></tr><tr><td>22</td><td>2026 Mercedes-Benz AMG EQE 4matic Plus (SUV)</td><td>165 and 295 kW</td><td>221.3 and 395.6 hp</td><td>45.5</td></tr><tr><td>23</td><td>2027 Genesis GV60 Magma</td><td>166 and 282 kW</td><td>222.6 and 378.2 hp</td><td>43.0</td></tr><tr><td>24</td><td>2026 Hyundai Ioniq 5 N</td><td>166 and 282 kW</td><td>222.6 and 378.2 hp</td><td>43.0</td></tr><tr><td>25</td><td>2027 Hyundai Ioniq 6 N</td><td>166 and 282 kW</td><td>222.6 and 378.2 hp</td><td>37.9</td></tr><tr><td>26</td><td>2025 Audi Q6 Sportback e-tron quattro (19 inch wheels)</td><td>140 and 280 kW</td><td>187.7 and 375.5 hp</td><td>32.7</td></tr><tr><td>27</td><td>2025 Audi SQ6 Sportback e-tron</td><td>280 and 280 kW</td><td>375.5 and 375.5 hp</td><td>36.9</td></tr><tr><td>28</td><td>2026 Polestar 3 Long Range Dual Motor (21 Inch Wheels)</td><td>150 and 280 kW</td><td>201.2 and 375.5 hp</td><td>37.5</td></tr><tr><td>29</td><td>2027 Volvo EX90 Twin Motor (21 Inch Wheels)</td><td>130, 220 and 280 kW</td><td>174.3, 295.0 and 375.5 hp</td><td>37.0</td></tr><tr><td>30</td><td>2027 Maserati Grancabrio Folgore</td><td>275 kW</td><td>368.8 hp</td><td>37.8</td></tr><tr><td>31</td><td>2027 Maserati Granturismo Folgore</td><td>275 kW</td><td>368.8 hp</td><td>38.3</td></tr><tr><td>32</td><td>2027 Volvo EX60 P6 electric</td><td>275 kW</td><td>368.8 hp</td><td>28.6</td></tr><tr><td>33</td><td>2027 Audi A6 e-tron ultra</td><td>225 and 270 kW</td><td>301.7 and 362.1 hp</td><td>26.5</td></tr><tr><td>34</td><td>2027 Audi S6 e-tron (20 inch wheels)</td><td>225 and 270 kW</td><td>301.7 and 362.1 hp</td><td>32.7</td></tr><tr><td>35</td><td>2027 Rivian R1S Premium (22in)</td><td>264 kW</td><td>354.0 hp</td><td>39.5</td></tr><tr><td>36</td><td>2027 Rivian R1T Premium Long Range (22in)</td><td>264 kW</td><td>354.0 hp</td><td>38.8</td></tr><tr><td>37</td><td>2026 Cadillac CELESTIQ</td><td>205 and 260 kW</td><td>274.9 and 348.7 hp</td><td>41.7</td></tr><tr><td>38</td><td>2027 Cadillac LYRIQ 11kW Charger</td><td>210 and 260 kW</td><td>281.6 and 348.7 hp</td><td>36.8</td></tr><tr><td>39</td><td>2027 Cadillac OPTIQ RWD 11kW Charger</td><td>210 and 260 kW</td><td>281.6 and 348.7 hp</td><td>32.1</td></tr><tr><td>40</td><td>2027 Cadillac VISTIQ 11kW Charger</td><td>140, 220 and 260 kW</td><td>187.7, 295.0 and 348.7 hp</td><td>39.3</td></tr><tr><td>41</td><td>2027 Chevrolet Blazer EV AWD SS</td><td>140, 220 and 260 kW</td><td>187.7, 295.0 and 348.7 hp</td><td>39.7</td></tr><tr><td>42</td><td>2025 Vinfast VF 7 Plus</td><td>260 kW</td><td>348.7 hp</td><td>44.4</td></tr><tr><td>43</td><td>2026 Ford Mustang Mach-E AWD Extended</td><td>258 kW</td><td>346.0 hp</td><td>32.3</td></tr><tr><td>44</td><td>2026 Acura ZDX RWD</td><td>255 kW</td><td>342.0 hp</td><td>36.9</td></tr><tr><td>45</td><td>2026 Tesla Model X</td><td>246 and 251 kW</td><td>329.9 and 336.6 hp</td><td>32.2</td></tr><tr><td>46</td><td>2026 BMW i4 eDrive40 Gran Coupe (18 inch wheels)</td><td>250 kW</td><td>335.3 hp</td><td>28.5</td></tr><tr><td>47</td><td>2027 BMW i5 eDrive40 Sedan (19 inch Wheels)</td><td>250 kW</td><td>335.3 hp</td><td>28.9</td></tr><tr><td>48</td><td>2027 Dodge Charger Daytona Scat Pack AWD 305/35ZR20</td><td>250 and 250 kW</td><td>335.3 and 335.3 hp</td><td>39.1</td></tr><tr><td>49</td><td>2026 Jeep Recon MOAB 4WD</td><td>250 kW</td><td>335.3 hp</td><td>47.6</td></tr><tr><td>50</td><td>2026 Jeep Wagoneer S AWD (Falken tire)</td><td>250 kW</td><td>335.3 hp</td><td>36.2</td></tr><tr><td>51</td><td>2026 Tesla Model S Plaid</td><td>250 kW</td><td>335.3 hp</td><td>30.6</td></tr><tr><td>52</td><td>2027 Tesla Model Y RWD</td><td>243 kW</td><td>325.9 hp</td><td>25.0</td></tr><tr><td>53</td><td>2027 BMW iX5 60 xDrive (21 inch Summer Tires)</td><td>183 and 242 kW</td><td>245.4 and 324.5 hp</td><td>37.7</td></tr><tr><td>54</td><td>2027 BMW i3 50 xDrive Sedan (20 inch Summer Tires)</td><td>123 and 240 kW</td><td>164.9 and 321.8 hp</td><td>27.2</td></tr><tr><td>55</td><td>2027 BMW iX3 50 xDrive (20 inch Summer Tires)</td><td>123 and 240 kW</td><td>164.9 and 321.8 hp</td><td>28.6</td></tr><tr><td>56</td><td>2027 BMW iX4 50 xDrive (20 inch Summer Tires)</td><td>123 and 240 kW</td><td>164.9 and 321.8 hp</td><td>29.4</td></tr><tr><td>57</td><td>2026 Tesla Cybertruck Long Range (20in Cyber wheels)</td><td>240 kW</td><td>321.8 hp</td><td>43.4</td></tr><tr><td>58</td><td>2026 Kia EV9 GT</td><td>139 and 235 kW</td><td>186.4 and 315.1 hp</td><td>43.0</td></tr><tr><td>59</td><td>2027 Tesla Model 3 RWD</td><td>225 kW</td><td>301.7 hp</td><td>25.0</td></tr><tr><td>60</td><td>2025 Polestar 2 Single Motor (19 Inch Wheels)</td><td>185 and 220 kW</td><td>248.1 and 295.0 hp</td><td>29.6</td></tr><tr><td>61</td><td>2025 Volvo EC40</td><td>185 and 220 kW</td><td>248.1 and 295.0 hp</td><td>31.7</td></tr><tr><td>62</td><td>2025 Volvo EX40</td><td>185 and 220 kW</td><td>248.1 and 295.0 hp</td><td>31.7</td></tr><tr><td>63</td><td>2025 GMC Hummer EV Pickup 2X</td><td>195 and 215 kW</td><td>261.5 and 288.3 hp</td><td>63.9</td></tr><tr><td>64</td><td>2026 Audi Q4 55 e-tron quattro</td><td>80 and 210 kW</td><td>107.3 and 281.6 hp</td><td>34.6</td></tr><tr><td>65</td><td>2027 Mercedes-Benz CLA350 4matic with EQ Tech</td><td>81 and 210 kW</td><td>108.6 and 281.6 hp</td><td>29.0</td></tr><tr><td>66</td><td>2027 Mercedes-Benz GLB 350 4matic electric</td><td>80 and 210 kW</td><td>107.3 and 281.6 hp</td><td>35.7</td></tr><tr><td>67</td><td>2025 Volkswagen ID. Buzz</td><td>210 kW</td><td>281.6 hp</td><td>40.8</td></tr><tr><td>68</td><td>2026 Volkswagen ID.4</td><td>210 kW</td><td>281.6 hp</td><td>29.8</td></tr><tr><td>69</td><td>2027 Maserati Grecale Folgore (19 inch wheels)</td><td>205 kW</td><td>274.9 hp</td><td>41.7</td></tr><tr><td>70</td><td>2026 Polestar 4 Long Range Single Motor</td><td>200 kW</td><td>268.2 hp</td><td>35.0</td></tr><tr><td>71</td><td>2026 Volvo EX30 Single motor extended range</td><td>200 kW</td><td>268.2 hp</td><td>29.2</td></tr><tr><td>72</td><td>2027 Chevrolet BOLT</td><td>180 kW</td><td>241.4 hp</td><td>28.2</td></tr><tr><td>73</td><td>2026 Chevrolet Equinox EV FWD</td><td>180 kW</td><td>241.4 hp</td><td>31.1</td></tr><tr><td>74</td><td>2026 Honda Prologue FWD</td><td>180 kW</td><td>241.4 hp</td><td>32.5</td></tr><tr><td>75</td><td>2026 Mercedes-Benz G 580 with EQ Technology</td><td>180 kW</td><td>241.4 hp</td><td>54.0</td></tr><tr><td>76</td><td>2026 Nissan ARIYA FWD 87kWh</td><td>178 kW</td><td>238.7 hp</td><td>34.4</td></tr><tr><td>77</td><td>2025 Audi Q8 Sportback e-tron quattro (20 inch wheels)</td><td>141 and 172 kW</td><td>189.1 and 230.7 hp</td><td>43.2</td></tr><tr><td>78</td><td>2027 Lexus ES 350e (19 inch Wheels)</td><td>167 kW</td><td>224.0 hp</td><td>27.0</td></tr><tr><td>79</td><td>2026 Lexus RZ 350e FWD (18 inch wheels)</td><td>167 kW</td><td>224.0 hp</td><td>26.6</td></tr><tr><td>80</td><td>2027 Lexus TZ 450e 19kW (20 inch Wheels)</td><td>88 and 167 kW</td><td>118.0 and 224.0 hp</td><td>31.8</td></tr><tr><td>81</td><td>2027 Subaru Solterra AWD</td><td>87 and 167 kW</td><td>116.7 and 224.0 hp</td><td>28.0</td></tr><tr><td>82</td><td>2027 Subaru Trailseeker AWD</td><td>167 kW</td><td>224.0 hp</td><td>29.0</td></tr><tr><td>83</td><td>2027 Subaru Uncharted</td><td>167 kW</td><td>224.0 hp</td><td>25.7</td></tr><tr><td>84</td><td>2027 Toyota C-HR AWD 18inch</td><td>87 and 167 kW</td><td>116.7 and 224.0 hp</td><td>29.0</td></tr><tr><td>85</td><td>2027 Toyota bZ (energy capacity 191 Ah)</td><td>167 kW</td><td>224.0 hp</td><td>25.5</td></tr><tr><td>86</td><td>2027 Genesis Electrified GV70 AWD</td><td>160 kW</td><td>214.6 hp</td><td>37.3</td></tr><tr><td>87</td><td>2027 Hyundai Ioniq 9 RWD</td><td>160 kW</td><td>214.6 hp</td><td>37.0</td></tr><tr><td>88</td><td>2027 Mitsubishi Eclipse Sportback</td><td>160 kW</td><td>214.6 hp</td><td>29.9</td></tr><tr><td>89</td><td>2026 Nissan LEAF 75kWh (18 inch steel Wheels)</td><td>160 kW</td><td>214.6 hp</td><td>27.8</td></tr><tr><td>90</td><td>2025 Audi SQ8 Sportback e-tron (20 inch wheels)</td><td>138 and 157 kW</td><td>185.1 and 210.5 hp</td><td>48.1</td></tr><tr><td>91</td><td>2025 Hyundai Kona Electric (17 inch Wheels)</td><td>150 kW</td><td>201.2 hp</td><td>29.1</td></tr><tr><td>92</td><td>2027 Kia EV3 Standard Range FWD</td><td>150 kW</td><td>201.2 hp</td><td>28.8</td></tr><tr><td>93</td><td>2026 Kia Niro Electric</td><td>150 kW</td><td>201.2 hp</td><td>30.0</td></tr><tr><td>94</td><td>2025 Toyota bZ4X</td><td>150 kW</td><td>201.2 hp</td><td>28.3</td></tr><tr><td>95</td><td>2025 Vinfast VF 6 Plus</td><td>150 kW</td><td>201.2 hp</td><td>39.6</td></tr><tr><td>96</td><td>2027 MINI Countryman SE ALL4 (18 inch Wheels)</td><td>140 and 140 kW</td><td>187.7 and 187.7 hp</td><td>34.6</td></tr><tr><td>97</td><td>2025 Mercedes-Benz EQB 250 Plus</td><td>140 kW</td><td>187.7 hp</td><td>31.5</td></tr><tr><td>98</td><td>2026 Genesis Electrified G80</td><td>136 kW</td><td>182.4 hp</td><td>35.0</td></tr><tr><td>99</td><td>2026 Fiat 500e</td><td>87 kW</td><td>116.7 hp</td><td>29.2</td></tr></tbody></table></div><p class=\"note\">Our analysis of EPA and DOE fuel economy data (copy of November 29, 2026): 902 EV versions from model years 2025 to 2027, grouped by make and base model. hp = kW × 1.341022 (our arithmetic). kWh/100 mi is EPA's combined label value for the version shown.</p><p>Four findings stand out in our analysis of EPA data:</p><ul><li><b>The top three are all above 735 hp.</b> The 2026 Cayenne Electric lists 600 kW (804.6 hp), the 2026 Taycan Turbo lists 554 kW (742.9 hp) and the 2026 Bugatti Rimac Nevera R lists 550 kW (737.6 hp). These are the largest single figures in the field, not totals.</li><li><b>One string covers a whole family.</b> All 12 versions of the 2026 Cayenne Electric, from the base model to the Turbo, carry the same \"175, 388 and 600 kW\" entry. The field does not say which figure belongs to which trim.</li><li><b>Only 4 of 99 models stay under 150 kW.</b> They are the Fiat 500e (87 kW), the Genesis Electrified G80 (136 kW), the Mercedes-Benz EQB 250 Plus (140 kW) and the MINI Countryman SE ALL4 (140 and 140 kW). At the other end, 19 models list a figure of 300 kW (402.3 hp) or more, and 8 list 400 kW (536.4 hp) or more.</li><li><b>The smallest figure in the field is 66 kW.</b> It is one of two figures for the Hyundai Ioniq 9 AWD, beside 160 kW. 66 kW is 88.5 hp (our arithmetic).</li></ul><p>Makers reuse a small set of round kW figures. The field holds 126 distinct figures, and 53 of them are multiples of 5. The table shows the five figures listed by the most models.</p><div class=\"scroll\"><table><thead><tr><th>Motor figure</th><th>In hp</th><th>In PS</th><th>Models listing it</th><th>Makers</th></tr></thead><tbody><tr><td>200 kW</td><td>268.2 hp</td><td>271.9 PS</td><td>12</td><td>BMW, Mercedes-Benz, Polestar, Tesla, Volvo</td></tr><tr><td>210 kW</td><td>281.6 hp</td><td>285.5 PS</td><td>11</td><td>Audi, BMW, Cadillac, Ford, Mercedes-Benz, Volkswagen, Volvo</td></tr><tr><td>220 kW</td><td>295.0 hp</td><td>299.1 PS</td><td>11</td><td>Acura, Cadillac, Chevrolet, Polestar, Volvo</td></tr><tr><td>150 kW</td><td>201.2 hp</td><td>203.9 PS</td><td>10</td><td>Chevrolet, Hyundai, Kia, Lexus, Polestar, Porsche, Toyota, Vinfast</td></tr><tr><td>190 kW</td><td>254.8 hp</td><td>258.3 PS</td><td>9</td><td>BMW, Polestar, Porsche, Rolls-Royce, Volvo</td></tr></tbody></table></div><p class=\"note\">Our analysis of EPA data: a model counts once for a figure if any of its 2025-2027 versions lists it. hp and PS are our arithmetic.</p><p>The 150 kW figure is the most widely shared across makers: eight brands use it, from Chevrolet and Hyundai to Porsche and Vinfast. Converted, most of these round kW figures land on uneven horsepower numbers, such as 201.2 hp for 150 kW and 268.2 hp for 200 kW.</p>"
+    },
+    {
+      "heading": "Why does an EV's kW figure not match its advertised horsepower?",
+      "content": "<p>EPA lists motor ratings, and a maker advertises the output of the whole drive system. The two can differ. EPA lists 180 kW for the Honda Prologue FWD, which is 241.4 hp, while Honda quotes 220 horsepower for the 2025 two-wheel-drive model (our arithmetic).</p><p>Drivers meet power figures in several places, and each one uses a different unit or meaning:</p><div class=\"scroll\"><table><thead><tr><th>Where</th><th>What it shows</th><th>Source</th></tr></thead><tbody><tr><td>EPA and DOE fuel economy data</td><td>Each EV's motor in kW, in a field the documentation calls \"electric motor (kW)\"</td><td>fueleconomy.gov web services field list</td></tr><tr><td>A US maker news release</td><td>Horsepower only: 220 horsepower for the 2025 Prologue two-wheel-drive models and 300 for AWD</td><td>Honda news release, 2025 Prologue</td></tr><tr><td>A UK maker spec sheet</td><td>The motor as \"218PS/160kW\", the battery as 65.4 kWh, and wallbox charging at 7.4kW and 11kW</td><td>Hyundai Kona Electric, Model Year 27 sheet</td></tr><tr><td>EPA model names</td><td>Charger power inside the name, such as \"LYRIQ 11kW Charger\" and \"LYRIQ 19kW Charger\"</td><td>EPA and DOE fuel economy data</td></tr></tbody></table></div><p>The Honda gap runs both ways. 220 hp is 164.1 kW, 15.9 kW below the EPA figure. For the AWD Prologue, EPA lists 67 and 180 kW. Adding them gives 247 kW, or 331.2 hp, but Honda quotes 300 horsepower, which is 223.7 kW (our arithmetic). Our <a href=\"/honda-prologue-range/\">Honda Prologue range page</a> covers the same car's EPA range by trim.</p><p>The EPA field also mixes formats, so the number of figures is not the number of motors. In our analysis of EPA data, 325 of the 902 versions list one figure, 493 list two, 78 list three and 6 list four. Two counts show why a sum would mislead:</p><ul><li><b>147 all-wheel-drive versions list one figure.</b> Examples are the Toyota bZ4X AWD at 80 kW and the Rivian R1S and R1T Dual versions, which appear in some rows as \"264 kW\" and in others as \"264 and 264 kW\".</li><li><b>22 front- or rear-drive versions list two or three figures.</b> The 2026 Tesla Model Y Standard RWD lists 228 and 243 kW, and the 2025 Model 3 Long Range RWD lists 192, 213 and 225 kW.</li></ul><p>The documentation does not explain these patterns. The field list calls the column \"electric motor (kW)\" and says nothing about axles, peak or continuous ratings, or which trim a figure belongs to. Read a single figure on a front- or rear-drive car as that motor's rating, and read several figures as a list, not a total.</p><p>Units add a second layer. Hyundai's UK specification sheet for the Model Year 27 Kona Electric prints the motor as \"218PS/160kW\". 160 kW is 217.5 PS, which rounds to the printed 218, but it is 214.6 hp (our arithmetic). A US buyer comparing that sheet with a US horsepower figure would see a 3.0-unit gap that is only a unit change.</p><p>The same Hyundai sheet shows how many kinds of kW sit on one page: a 160 kW motor, a 65.4 kWh battery and home charging at 7.4kW and 11kW. Only the first one converts to horsepower.</p>{{product:emporia-level-2-charger}}"
+    },
+    {
+      "heading": "Does a more powerful EV use more energy?",
+      "content": "<p>Usually, yes, when a second motor is added. In 76 same-year pairs, the all-wheel-drive version used a median 2.6 kWh/100 mi more than the most efficient one-figure front- or rear-drive version of the same model, an 8.8% increase (our analysis of EPA data).</p><p>The AWD version used more energy in 75 of the 76 pairs. The largest gap was the 2025 Mercedes-Benz EQB, at 7.2 kWh/100 mi. The one exception was the 2026 Tesla Cybertruck, where the AWD version was 0.4 kWh/100 mi better than the 20-inch-wheel Long Range RWD.</p><div class=\"scroll\"><table><thead><tr><th>Model and year</th><th>2WD version (motor figure)</th><th>AWD version (motor figures)</th><th>Extra kWh/100 mi</th></tr></thead><tbody><tr><td>2027 Tesla Model Y</td><td>Model Y RWD (243 kW): 25.0</td><td>Model Y AWD (91 and 200 kW): 27.0</td><td>+2.0 (+8.0%)</td></tr><tr><td>2027 Hyundai Ioniq 5</td><td>Standard range (125 kW): 29.0</td><td>AWD, 19-inch wheels (74 and 165 kW): 31.7</td><td>+2.7 (+9.2%)</td></tr><tr><td>2027 Kia EV6</td><td>Standard Range RWD (125 kW): 29.2</td><td>Long Range AWD, 19-inch wheels (74 and 165 kW): 31.6</td><td>+2.4 (+8.1%)</td></tr><tr><td>2027 Chevrolet Equinox EV</td><td>FWD (150 kW): 31.1</td><td>AWD (70 and 150 kW): 32.6</td><td>+1.5 (+5.0%)</td></tr><tr><td>2026 Honda Prologue</td><td>FWD (180 kW): 32.5</td><td>AWD Touring (67 and 180 kW): 34.1</td><td>+1.5 (+4.7%)</td></tr><tr><td>2025 Mercedes-Benz EQB</td><td>EQB 250 Plus (140 kW): 31.5</td><td>EQB 300 4matic (72 and 96 kW): 38.7</td><td>+7.2 (+22.9%)</td></tr><tr><td>2026 Tesla Cybertruck</td><td>Long Range RWD, 20-inch wheels (240 kW): 43.4</td><td>AWD (223 and 226 kW): 42.9</td><td>−0.4 (−1.0%)</td></tr></tbody></table></div><p class=\"note\">Our analysis of EPA data: EPA combined kWh/100 mi, rounded to one decimal; differences and percentages use the unrounded EPA values.</p><p>Raw power alone is a weaker guide. Among one-figure front- or rear-drive versions, the median rises from 29.2 kWh/100 mi under 150 kW to 33.9 at 250-299 kW, then falls to 32.1 at 300-399 kW. Across all versions, the 400 kW and up group has a lower median (36.6) than the 200-399 kW groups (37.7 to 39.8), so the most powerful versions are not the thirstiest.</p><div class=\"scroll\"><table><thead><tr><th>Highest motor figure</th><th>Median kWh/100 mi, all versions (count)</th><th>Median kWh/100 mi, one-figure 2WD versions (count)</th></tr></thead><tbody><tr><td>under 150 kW</td><td>33.8 (48)</td><td>29.2 (16)</td></tr><tr><td>150-199 kW</td><td>32.6 (200)</td><td>30.0 (73)</td></tr><tr><td>200-249 kW</td><td>37.7 (254)</td><td>32.0 (46)</td></tr><tr><td>250-299 kW</td><td>39.7 (242)</td><td>33.9 (31)</td></tr><tr><td>300-399 kW</td><td>39.8 (74)</td><td>32.1 (12)</td></tr><tr><td>400 kW and up</td><td>36.6 (84)</td><td>none listed</td></tr></tbody></table></div><p class=\"note\">Our analysis of EPA data, 902 versions. Groups use each version's highest listed figure. \"One-figure 2WD\" means a front- or rear-drive version that lists one figure.</p><p>EPA's dataset has no vehicle weight, so this page cannot separate motor power from size and weight. What it can show is the price of a second motor in the same body, which is the choice most buyers face. To compare consumption with gas cars, see <a href=\"/mpg-vs-mpge/\">how MPGe compares with MPG</a>, and the habits that cut it are in <a href=\"/how-to-maximize-ev-range/\">how to maximize EV range</a>.</p><p>A circuit-level energy monitor shows what a car actually draws from the wall in kWh, the number the cost math uses.</p>{{product:emporia-vue-3-energy-monitor}}"
+    },
+    {
+      "heading": "What mistakes do people make when converting kW to hp?",
+      "content": "<p>The common mistakes are using the PS factor for hp, adding an EV's motor figures, and mixing up kW with kWh or with charger power. Each one moves the answer more than any rounding does.</p><ul><li><b>Using 1.36 instead of 1.34.</b> 1.359622 converts kW to PS, not hp. For 160 kW it gives 217.5 instead of 214.6 hp, about 3.0 units or 1.4% too high (our arithmetic).</li><li><b>Adding the figures EPA lists.</b> The Honda Prologue AWD's 67 and 180 kW add up to 331.2 hp, while Honda quotes 300. The two 2027 Tesla Model Y RWD rows list 232 and 243 kW, both more than the larger 200 kW figure of the AWD version, so the figures do not stack by motor count.</li><li><b>Reading kWh as kW.</b> A kWh is energy, a kW is power. NIST lists 1 kWh as 3.6 million joules. Hyundai's Kona Electric sheet lists a 65.4 kWh battery and a 160 kW motor: the battery number is not a power figure and has no horsepower.</li><li><b>Reading charger kW as motor kW.</b> EPA's own model names include \"11kW Charger\" and \"19kW Charger\" for the 2027 Cadillac LYRIQ. Those versions list 210 and 260 kW in the motor field. The charger number sets charging speed, as our <a href=\"/level-1-vs-level-2-charger/\">Level 1 vs Level 2 charger guide</a> explains.</li><li><b>Rounding too early.</b> Multiplying by 1.34 gives 201.0 hp for 150 kW, 0.15 hp under the exact 201.2, an error under 0.1%. Multiplying by 4/3 gives 200.0 hp, which is 0.6% low (our arithmetic). Both are fine for a rough check, not for a spec comparison.</li><li><b>Worrying about electric horsepower.</b> At 746 W it is 0.04% larger than mechanical horsepower. 150 kW is 201.1 electric hp and 201.2 mechanical hp.</li></ul><p>A safe order for comparing two EVs:</p><ol><li>Find each car's figure in the same unit, from the same kind of source: both EPA motor figures, or both maker system outputs.</li><li>Convert with the full factor: hp = kW × 1.341022.</li><li>Check whether the figure is hp or PS before you compare a European sheet with a US one.</li><li>Never add the figures from the EPA field; compare the largest figure, or use the maker's stated total.</li><li>Compare energy use in kWh/100 mi, not power, if running cost is the question.</li></ol><p>Power does not set charging cost. A car's cost per mile comes from its kWh/100 mi and your electricity rate, which our <a href=\"/tesla-charging-cost-calculator/\">Tesla charging cost calculator</a> works out by state. For the most efficient cars of every type, see <a href=\"/most-fuel-efficient-cars/\">the most fuel-efficient cars</a>.</p><p>A home charger is rated in kW too. Its number is charging power, set by the circuit, and it has nothing to do with the motor.</p>{{product:chargepoint-home-flex}}"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>Every conversion on this page is our arithmetic from three published factors in NIST Special Publication 811, Appendix B.8: one horsepower (550 ft·lbf/s) is 745.6999 W, one metric horsepower is 735.4988 W and one electric horsepower is 746 W.</p><ul><li><b>Dataset.</b> EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026), all 903 EV versions from model years 2025 to 2027. The field list describes the evMotor column as \"electric motor (kW)\".</li><li><b>Parsing.</b> We read every number before \"kW\" in each entry. The 903 versions use 254 different strings, with motor labels such as ACPM, PMSM, EESM, DCPM and AC induction, and 17 strings have a doubled or missing space. They parse the same way.</li><li><b>Excluded.</b> One version: the 2025 Ford Mustang Mach-E AWD, whose entry reads \"1 and 242 kW ACPM\". A 1 kW motor is not plausible, so we left the row out. That leaves 902 versions in 99 models (make plus EPA base model).</li><li><b>Model table.</b> For each model we show the version with the highest single figure; ties go to the latest year, then the lowest kWh/100 mi. We never add figures, because the count of figures does not match the count of motors.</li><li><b>Pairs.</b> For each model and year with both kinds, we compared the most efficient one-figure front- or rear-drive version with the most efficient AWD version that lists two or more figures. That gave 76 pairs.</li><li><b>Converter list.</b> The 60 EVs in the tool are front- or rear-drive versions that list one figure, latest model year per model. We left out the 2025 Toyota bZ4X Limited FWD: it lists 80 kW, the figure of the AWD versions, while the other front-drive bZ4X lists 150 kW.</li></ul><p>What is left out: we did not drive or measure any car. EPA motor figures are the maker's ratings as reported in the dataset, and they can differ from advertised output, as the Honda example shows. We compared maker figures only where we read the maker's own page: Honda's 2025 Prologue release and Hyundai's Model Year 27 Kona Electric sheet.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/kw-to-hp-infographic.webp",
+    "width": 1200,
+    "height": 3559,
+    "alt": "Infographic: kW to hp for the EVs EPA lists. One kW is 1.341022 hp (NIST), so 150 kW is 201.2 hp; 300 hp is 223.7 kW and 160 kW is 217.5 PS. Top EPA motor figure for 2025-2027 EVs: Porsche Cayenne Electric 600 kW (804.6 hp), Porsche Taycan 554 kW (742.9 hp), Bugatti Rimac Nevera 550 kW (737.6 hp), median of 99 models 250 kW (335.3 hp), Fiat 500e 87 kW (116.7 hp). Most-used figures: 200, 210, 220, 150 and 190 kW. In 76 pairs the AWD version used a median 2.6 kWh/100 mi (8.8%) more. EPA lists 180 kW (241.4 hp) for the Honda Prologue FWD; Honda quotes 220 hp.",
+    "caption": "kW to hp both ways, the motor figures in EPA data for 2025-2027 EVs, and what a second motor costs in energy."
+  },
+  "faqs": [
+    {
+      "question": "How many horsepower is 1 kW?",
+      "answer": "1 kW is 1.341022 mechanical horsepower, because NIST lists one horsepower as 745.6999 watts. The same kilowatt is 1.359622 metric horsepower (PS). In the other direction, 1 hp is 0.7456999 kW."
+    },
+    {
+      "question": "How much horsepower is a 150 kW electric motor?",
+      "answer": "A 150 kW motor is 201.2 hp: 150 × 1.341022 = 201.2. In metric horsepower it is 203.9 PS. In EPA data, 150 kW is the motor figure for 10 of the 2025-2027 EV models, from 8 makers."
+    },
+    {
+      "question": "Is PS the same as hp?",
+      "answer": "No. PS, or metric horsepower, is 735.4988 W, and mechanical horsepower is 745.6999 W, so a PS figure reads about 1.4% higher. A 160 kW motor is 217.5 PS but 214.6 hp."
+    },
+    {
+      "question": "Why does EPA list two kW numbers for my EV?",
+      "answer": "Most two-figure entries are all-wheel-drive cars, but the field mixes formats: 147 AWD versions list one figure and 22 front- or rear-drive versions list two or three. EPA does not label them, so do not add them up."
+    },
+    {
+      "question": "Is kW the same as kWh?",
+      "answer": "No. kW measures power and kWh measures energy; NIST lists 1 kWh as 3.6 million joules. Hyundai's Kona Electric sheet lists a 160 kW motor and a 65.4 kWh battery. Only the kW figure converts to horsepower."
+    }
+  ],
+  "sources": [
+    {
+      "name": "NIST Special Publication 811, Appendix B.8: conversion factors (horsepower, metric horsepower, electric horsepower, kilowatt hour)",
+      "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+    },
+    {
+      "name": "EPA and DOE fuel economy data: vehicles dataset download (copy of November 29, 2026)",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "fueleconomy.gov web services: field list (\"evMotor - electric motor (kW)\")",
+      "url": "https://www.fueleconomy.gov/feg/ws/index.shtml"
+    },
+    {
+      "name": "Honda news release: Building on success, 2025 Honda Prologue goes farther (220 and 300 horsepower)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-28556cec8c60d45354dbdd1404014728-building-on-success-2025-honda-prologue-goes-farther"
+    },
+    {
+      "name": "Hyundai UK: KONA Electric technical specifications and pricing, Model Year 27 (218PS/160kW motor, 65.4 kWh battery)",
+      "url": "https://dmassets.hyundai.com/is/content/hyundaiautoever/KONA_EV_Tech_Specpdf"
+    },
+    {
+      "name": "Conversion charts, EV motor table, pairs and rankings: Get Eco Driver arithmetic and analysis of EPA data"
+    }
+  ]
+}

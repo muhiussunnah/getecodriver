@@ -1,0 +1,92 @@
+{
+  "file": "../assets/images/kw-to-hp-ev-motor-figures.webp",
+  "slug": "kw-to-hp",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "kW to hp",
+  "title": "150 kW is 201.2 hp: multiply kilowatts by 1.341022",
+  "subtitle": "EV motor figures from EPA data, converted with the NIST factor: hp = kW ÷ 0.7456999 (our arithmetic).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "The same power in hp",
+          "type": "bars",
+          "unit": " hp",
+          "max": 820,
+          "items": [
+            {
+              "label": "87 kW",
+              "value": 116.7,
+              "tone": "teal",
+              "text": "116.7 hp"
+            },
+            {
+              "label": "150 kW",
+              "value": 201.2,
+              "tone": "ok",
+              "text": "201.2 hp"
+            },
+            {
+              "label": "180 kW",
+              "value": 241.4,
+              "tone": "teal",
+              "text": "241.4 hp"
+            },
+            {
+              "label": "200 kW",
+              "value": 268.2,
+              "tone": "teal",
+              "text": "268.2 hp"
+            },
+            {
+              "label": "250 kW",
+              "value": 335.3,
+              "tone": "teal",
+              "text": "335.3 hp"
+            },
+            {
+              "label": "600 kW",
+              "value": 804.6,
+              "tone": "warn",
+              "text": "804.6 hp"
+            }
+          ]
+        },
+        {
+          "title": "The numbers behind it",
+          "type": "stats",
+          "items": [
+            {
+              "value": "1.341022",
+              "label": "hp in one kW (NIST SP 811)",
+              "tone": "teal"
+            },
+            {
+              "value": "0.7457 kW",
+              "label": "in one mechanical horsepower",
+              "tone": "teal"
+            },
+            {
+              "value": "1.4%",
+              "label": "how much bigger a PS figure reads than hp",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Note:",
+      "text": "87 kW is the Fiat 500e and 600 kW the top Porsche Cayenne Electric figure in EPA data.",
+      "tone": "gray"
+    }
+  ],
+  "source": "NIST SP 811 Appendix B.8; EPA and DOE fuel economy data, copy of November 29, 2026; conversions are our arithmetic"
+}
