@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/volkswagen-atlas-mpg-by-engine-and-drive.webp",
+  "slug": "volkswagen-atlas-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Volkswagen Atlas, 2018-2027",
+  "title": "Atlas 4Motion: 19 MPG with the VR6, 23 for 2027",
+  "subtitle": "EPA combined MPG by engine and drive, and gas cost for 15,000 miles at $3.434 (AAA, Dec 12, 2026).",
+  "blocks": [
+    {
+      "title": "EPA combined MPG (most common rating in each group; the full range is in the text)",
+      "type": "bars",
+      "unit": "",
+      "max": 30,
+      "items": [
+        {
+          "label": "2018-2023 VR6 4Motion",
+          "value": 19,
+          "text": "19 MPG (18-20), $2,711 a year",
+          "tone": "bad"
+        },
+        {
+          "label": "2021-2023 2.0T 4Motion",
+          "value": 22,
+          "text": "22 MPG, $2,341 a year",
+          "tone": "teal"
+        },
+        {
+          "label": "2024-2026 Peak Edition",
+          "value": 20,
+          "text": "20 MPG (20-21), $2,576 a year",
+          "tone": "warn"
+        },
+        {
+          "label": "2024-2026 SEL 4Motion",
+          "value": 21,
+          "text": "21 MPG, $2,453 a year",
+          "tone": "gray"
+        },
+        {
+          "label": "2024-2026 SE 4Motion",
+          "value": 22,
+          "text": "22 MPG (21-22), $2,341 a year",
+          "tone": "teal"
+        },
+        {
+          "label": "2027 4Motion (new generation)",
+          "value": 23,
+          "text": "23 MPG, $2,240 a year",
+          "tone": "ok"
+        },
+        {
+          "label": "2027 front-wheel drive",
+          "value": 25,
+          "text": "25 MPG, $2,060 a year",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA regular, Dec 12, 2026. Costs: our arithmetic"
+}

@@ -1,0 +1,248 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/volkswagen-atlas-mpg-infographic.webp",
+  "slug": "volkswagen-atlas-mpg",
+  "kicker": "Volkswagen Atlas MPG",
+  "title": "VW Atlas MPG, 2018-2027: every rating and what it costs",
+  "subtitle": "All 35 EPA ratings by engine and drive, the 4Motion penalty, gas cost by state, the Cross Sport, owner-reported MPG and ten rival SUVs.",
+  "hero": {
+    "value": "25 MPG",
+    "label": "EPA combined rating of the 2027 Volkswagen Atlas with front-wheel drive: 22 city, 29 highway",
+    "note": "23 with 4Motion AWD (20 city, 27 highway). At 15,000 miles and AAA's $3.434 average on Dec 12, 2026: $2,060 and $2,240 of gas a year (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by engine",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Engine",
+        "FWD",
+        "4Motion"
+      ],
+      "rows": [
+        [
+          "2018-2023",
+          "3.6L VR6",
+          "19-20",
+          "18-20"
+        ],
+        [
+          "2018-2023",
+          "2.0L turbo",
+          "22-24",
+          "22 (2021 on)"
+        ],
+        [
+          "2024-2026",
+          "2.0L turbo",
+          "22-23",
+          "20-22"
+        ],
+        [
+          "2027",
+          "2.0L turbo, new",
+          "25",
+          "23"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026. The 2024-2026 4Motion range covers the SE, SEL and Peak Edition rows. Every Atlas is rated on regular gas; there is no hybrid Atlas."
+    },
+    {
+      "type": "compare",
+      "title": "2027 Atlas: front-wheel drive vs 4Motion",
+      "icon": "car",
+      "left": {
+        "title": "Front-wheel drive",
+        "icon": "check",
+        "value": "22 / 29 / 25",
+        "points": [
+          "City / highway / combined MPG",
+          "Lab city / highway: 27.9 / 40.9",
+          "$2,060 of gas a year",
+          "15,000 highway miles: $1,776"
+        ]
+      },
+      "right": {
+        "title": "4Motion AWD",
+        "icon": "drop",
+        "value": "20 / 27 / 23",
+        "points": [
+          "2 MPG lower in city and highway",
+          "Lab city / highway: 25.6 / 38.8",
+          "$2,240 a year, $179 more",
+          "15,000 highway miles: $1,908"
+        ]
+      },
+      "note": "EPA label and unadjusted lab results; 15,000 miles at $3.434 (our arithmetic). Before 2024 the 4Motion penalty was 0 to 1 MPG."
+    },
+    {
+      "type": "bars",
+      "title": "Gas per year, 2027 Atlas 4Motion at 23 MPG, by state",
+      "icon": "dollar",
+      "unit": "",
+      "max": 4100,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 3615,
+          "text": "$3,615",
+          "tone": "red"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 3406,
+          "text": "$3,406",
+          "tone": "red"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 2857,
+          "text": "$2,857",
+          "tone": "amber"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 2240,
+          "text": "$2,240",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 1918,
+          "text": "$1,918",
+          "tone": "green"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 1897,
+          "text": "$1,897",
+          "tone": "green"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 1883,
+          "text": "$1,883",
+          "tone": "green"
+        }
+      ],
+      "note": "15,000 miles, 652.2 gallons, AAA regular on Dec 12, 2026 (our arithmetic). The same Atlas costs $1,733 more a year in Hawaii than in Ohio."
+    },
+    {
+      "type": "bars",
+      "title": "Three-row AWD SUVs: newest EPA combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 40,
+      "items": [
+        {
+          "label": "Toyota Highlander Hybrid",
+          "value": 35,
+          "text": "35",
+          "tone": "green"
+        },
+        {
+          "label": "Grand Highlander Hybrid",
+          "value": 34,
+          "text": "34",
+          "tone": "green"
+        },
+        {
+          "label": "Kia Telluride Hybrid",
+          "value": 31,
+          "text": "31",
+          "tone": "green"
+        },
+        {
+          "label": "Hyundai Palisade Hybrid",
+          "value": 30,
+          "text": "30",
+          "tone": "green"
+        },
+        {
+          "label": "Mazda CX-90 (3.3L)",
+          "value": 25,
+          "text": "25",
+          "tone": "cyan"
+        },
+        {
+          "label": "Toyota Highlander, gas",
+          "value": 24,
+          "text": "24",
+          "tone": "cyan"
+        },
+        {
+          "label": "VW Atlas 4Motion",
+          "value": 23,
+          "text": "23",
+          "tone": "blue"
+        },
+        {
+          "label": "Grand Highlander, Explorer, Pathfinder",
+          "value": 23,
+          "text": "23",
+          "tone": "cyan"
+        },
+        {
+          "label": "Subaru Ascent",
+          "value": 22,
+          "text": "22",
+          "tone": "amber"
+        },
+        {
+          "label": "Honda Pilot, Chevrolet Traverse",
+          "value": 21,
+          "text": "21",
+          "tone": "amber"
+        },
+        {
+          "label": "Telluride and Palisade, gas",
+          "value": 20,
+          "text": "20",
+          "tone": "red"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026: model year 2027, except the 2026 Highlander and Pilot; best AWD trim of each. A 35 MPG Highlander Hybrid AWD saves $768 a year against a 23 MPG Atlas 4Motion at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "What owners report (Fuelly, user-reported)",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "19.6 MPG",
+          "label": "2018-2023 Atlases, 10.5 million miles, mostly VR6",
+          "icon": "car",
+          "tone": "blue"
+        },
+        {
+          "value": "20.6 MPG",
+          "label": "2024 Atlases, 45 tracked; labels 20 to 23",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "19.5 MPG",
+          "label": "2020-2024 Atlas Cross Sports, 65 tracked",
+          "icon": "drop",
+          "tone": "amber"
+        }
+      ],
+      "note": "Fuelly pages as archived Sept 17 and Nov 17, 2025; model years pooled by miles tracked (our arithmetic). Fuelly mixes FWD and 4Motion. VR6 labels: 18 to 20."
+    },
+    {
+      "type": "fact",
+      "title": "The two-row Cross Sport saves almost nothing",
+      "icon": "layers",
+      "tone": "amber",
+      "text": "In 23 matched configurations from 2020 to 2027, the Atlas Cross Sport has the same combined rating as the three-row Atlas in 17, 1 MPG more in 5 and 1 less in 1. Seven pairs list identical lab results. The 2027 Cross Sport 4Motion is rated 24, worth $93 a year over a 23 MPG Atlas (our analysis of EPA data)."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026",
+    "Volkswagen of America: vw.com Atlas pages; Atlas tech specs 2019 and 2022",
+    "Fuelly VW Atlas and Atlas Cross Sport pages, user-reported (Wayback copies, 2025)"
+  ]
+}
