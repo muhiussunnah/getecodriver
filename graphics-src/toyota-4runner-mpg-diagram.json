@@ -1,0 +1,87 @@
+{
+  "file": "../assets/images/toyota-4runner-mpg-hybrid-payback.webp",
+  "slug": "toyota-4runner-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "4Runner i-FORCE MAX hybrid vs gas 4WD",
+  "title": "The 4Runner Hybrid takes 8 to 16 years to repay $2,800",
+  "subtitle": "Fuel savings only: hybrid at 23 MPG against a gas 4WD 4Runner at 21 MPG, 15,000 miles a year, AAA regular prices on Dec 12, 2026.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Years to repay the $2,800 price gap from fuel savings alone",
+          "type": "bars",
+          "unit": "",
+          "max": 26,
+          "items": [
+            {
+              "label": "Hawaii, $5.543/gal",
+              "value": 8.1,
+              "text": "8.1 yr ($344/yr)",
+              "tone": "ok"
+            },
+            {
+              "label": "California, $5.222/gal",
+              "value": 8.6,
+              "text": "8.6 yr ($324/yr)",
+              "tone": "ok"
+            },
+            {
+              "label": "Nevada, $4.380/gal",
+              "value": 10.3,
+              "text": "10.3 yr ($272/yr)",
+              "tone": "warn"
+            },
+            {
+              "label": "US average, $3.434/gal",
+              "value": 13.1,
+              "text": "13.1 yr ($213/yr)",
+              "tone": "teal"
+            },
+            {
+              "label": "Arkansas, $2.940/gal",
+              "value": 15.3,
+              "text": "15.3 yr ($183/yr)",
+              "tone": "bad"
+            },
+            {
+              "label": "Oklahoma, $2.909/gal",
+              "value": 15.5,
+              "text": "15.5 yr ($181/yr)",
+              "tone": "bad"
+            },
+            {
+              "label": "Ohio, $2.887/gal",
+              "value": 15.6,
+              "text": "15.6 yr ($179/yr)",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "Where you drive matters more",
+          "type": "stats",
+          "items": [
+            {
+              "value": "5.9 yr",
+              "label": "all-town driving: saves $471 a year (23 vs 19 MPG city)",
+              "tone": "ok"
+            },
+            {
+              "value": "never",
+              "label": "all-highway driving: costs $86 more a year (24 vs 25 MPG)",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (Nov 29, 2026 copy); Toyota price list, Dec 15, 2026; AAA regular, Dec 12, 2026. Our arithmetic"
+}

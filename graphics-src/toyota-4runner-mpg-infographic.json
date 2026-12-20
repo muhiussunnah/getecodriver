@@ -1,0 +1,306 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/toyota-4runner-mpg-infographic.webp",
+  "slug": "toyota-4runner-mpg",
+  "kicker": "Toyota 4Runner MPG",
+  "title": "Toyota 4Runner miles per gallon, 1984 to 2026",
+  "subtitle": "EPA ratings by generation, what the hybrid and 4WD cost in gas, owner-reported MPG and rival SUVs.",
+  "hero": {
+    "value": "21⁠-⁠22 MPG",
+    "label": "EPA combined rating of the 2026 gas 4Runner: 22 with 2WD, 21 with 4WD",
+    "note": "The 4Runner Hybrid (i-FORCE MAX, 4WD only) is rated 23 combined. EPA and DOE data as of November 2026; no 2027 rows yet."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by generation",
+      "icon": "layers",
+      "columns": [
+        "Generation",
+        "Gas 2WD",
+        "Gas 4WD",
+        "Hybrid"
+      ],
+      "rows": [
+        [
+          "1st, 1984-1989",
+          "-",
+          "15-21",
+          "-"
+        ],
+        [
+          "2nd, 1990-1995",
+          "16-18",
+          "13-18",
+          "-"
+        ],
+        [
+          "3rd, 1996-2002",
+          "16-20",
+          "16-18",
+          "-"
+        ],
+        [
+          "4th, 2003-2009",
+          "16-18",
+          "15-17",
+          "-"
+        ],
+        [
+          "5th, 2010-2024",
+          "17-20",
+          "17-19",
+          "-"
+        ],
+        [
+          "6th, 2025-2026",
+          "22",
+          "21",
+          "23"
+        ]
+      ],
+      "note": "174 EPA rows, all on regular gasoline. Pre-2008 figures are fueleconomy.gov's adjusted ratings."
+    },
+    {
+      "type": "bars",
+      "title": "The 4WD automatic, six-cylinder then turbo four",
+      "icon": "car",
+      "unit": "",
+      "max": 24,
+      "items": [
+        {
+          "label": "1988, 3.0L V6",
+          "value": 15,
+          "text": "15 MPG",
+          "tone": "amber"
+        },
+        {
+          "label": "1995, 3.0L V6",
+          "value": 13,
+          "text": "13 MPG",
+          "tone": "red"
+        },
+        {
+          "label": "1996, 3.4L V6",
+          "value": 16,
+          "text": "16 MPG",
+          "tone": "amber"
+        },
+        {
+          "label": "2003, 4.0L V6",
+          "value": 17,
+          "text": "17 MPG",
+          "tone": "amber"
+        },
+        {
+          "label": "2010, 4.0L V6",
+          "value": 19,
+          "text": "19 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "2024, 4.0L V6",
+          "value": 17,
+          "text": "17 MPG",
+          "tone": "amber"
+        },
+        {
+          "label": "2026, 2.4L turbo four",
+          "value": 21,
+          "text": "21 MPG",
+          "tone": "green"
+        }
+      ],
+      "note": "Combined label MPG. From 1996 to 2024 the lab result rose only 7.9%; the 2025 turbo four added 22.0% in one step: 168.1 fewer gallons, $577 a year at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "4Runner Hybrid vs gas 4WD: the payback",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "$213",
+          "label": "gas saved a year by the hybrid at 23 MPG",
+          "icon": "drop",
+          "tone": "green"
+        },
+        {
+          "value": "$2,800",
+          "label": "Toyota MSRP gap, same 2027 grade",
+          "icon": "dollar",
+          "tone": "amber"
+        },
+        {
+          "value": "13 yr 2 mo",
+          "label": "to repay the gap from gas savings alone",
+          "icon": "clock",
+          "tone": "red"
+        }
+      ],
+      "note": "15,000 miles at AAA's $3.434 average on Dec 12, 2026; Toyota price list of Dec 15, 2026 (our arithmetic). From 8.1 years in Hawaii to 15.6 in Ohio."
+    },
+    {
+      "type": "compare",
+      "title": "City vs highway: the hybrid gains only in town",
+      "icon": "spark",
+      "left": {
+        "title": "Gas 4WD, part-time",
+        "icon": "drop",
+        "value": "19 / 25",
+        "points": [
+          "City / highway MPG",
+          "All-city year: $2,711 of gas",
+          "All-highway year: $2,060"
+        ]
+      },
+      "right": {
+        "title": "Hybrid, part-time 4WD",
+        "icon": "spark",
+        "value": "23 / 24",
+        "points": [
+          "City / highway MPG",
+          "All-city year: $2,240, saves $471",
+          "All-highway year: $2,146, $86 more"
+        ]
+      },
+      "note": "15,000 miles at $3.434 (our arithmetic). In the lab the hybrid is 21.0% ahead on the city cycle and 1.4% behind on the highway cycle."
+    },
+    {
+      "type": "stats",
+      "title": "What 4WD costs on a 4Runner",
+      "icon": "alert",
+      "items": [
+        {
+          "value": "1 MPG",
+          "label": "2026: 22 combined with 2WD, 21 with 4WD",
+          "icon": "car",
+          "tone": "amber"
+        },
+        {
+          "value": "$111",
+          "label": "32.5 more gallons of gas a year",
+          "icon": "drop",
+          "tone": "red"
+        },
+        {
+          "value": "$2,000",
+          "label": "4x4 over 4x2 on Toyota's 2027 price list",
+          "icon": "dollar",
+          "tone": "blue"
+        }
+      ],
+      "note": "2010-2024: 2WD and 4WD share a combined rating in 11 of 15 years. fueleconomy.gov says 4WD vehicles are tested in 2-wheel drive."
+    },
+    {
+      "type": "bars",
+      "title": "Owners' average MPG (Fuelly, user-reported)",
+      "icon": "eye",
+      "unit": "",
+      "max": 22,
+      "items": [
+        {
+          "label": "2006 models (label 17)",
+          "value": 16.2,
+          "text": "16.20",
+          "tone": "amber"
+        },
+        {
+          "label": "2010 models (label 19)",
+          "value": 18.31,
+          "text": "18.31",
+          "tone": "blue"
+        },
+        {
+          "label": "2016 models (label 18)",
+          "value": 17.2,
+          "text": "17.20",
+          "tone": "blue"
+        },
+        {
+          "label": "2019 models (label 18)",
+          "value": 17.11,
+          "text": "17.11",
+          "tone": "blue"
+        },
+        {
+          "label": "2022 models (label 17)",
+          "value": 17.74,
+          "text": "17.74",
+          "tone": "green"
+        }
+      ],
+      "note": "Fuelly pages archived 2024-2025: 248, 107, 362, 234 and 93 SUVs. Label = EPA combined of the 4WD automatic. A 2020-2024 4Runner is rated 16 city, so 16 MPG in town is normal."
+    },
+    {
+      "type": "bars",
+      "title": "4WD and AWD SUVs, newest EPA rating (combined MPG)",
+      "icon": "car",
+      "unit": "",
+      "max": 36,
+      "items": [
+        {
+          "label": "Highlander Hybrid AWD (2026)",
+          "value": 35,
+          "text": "35",
+          "tone": "green"
+        },
+        {
+          "label": "Nissan Pathfinder 4WD (2027)",
+          "value": 23,
+          "text": "23",
+          "tone": "blue"
+        },
+        {
+          "label": "Toyota 4Runner Hybrid (2026)",
+          "value": 23,
+          "text": "23",
+          "tone": "blue"
+        },
+        {
+          "label": "Land Cruiser (2027, premium)",
+          "value": 23,
+          "text": "23",
+          "tone": "blue"
+        },
+        {
+          "label": "Grand Cherokee 4WD (2027)",
+          "value": 22,
+          "text": "22",
+          "tone": "blue"
+        },
+        {
+          "label": "Toyota 4Runner 4WD (2026)",
+          "value": 21,
+          "text": "21",
+          "tone": "amber"
+        },
+        {
+          "label": "Wrangler, Passport (2027)",
+          "value": 21,
+          "text": "21",
+          "tone": "amber"
+        },
+        {
+          "label": "Ford Bronco 4WD (2026)",
+          "value": 20,
+          "text": "20",
+          "tone": "red"
+        },
+        {
+          "label": "Lexus GX 550 (2027, premium)",
+          "value": 17,
+          "text": "17",
+          "tone": "red"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026, best-rated row per SUV; EV and plug-in rows left out."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026",
+    "Toyota Full-Line Pricing (December 15, 2026) and 2026 4Runner release",
+    "fueleconomy.gov: Ratings Changes; Factors That Affect Fuel Economy",
+    "Fuelly Toyota 4Runner pages, user-reported (Wayback copies, 2024-2025)"
+  ]
+}
