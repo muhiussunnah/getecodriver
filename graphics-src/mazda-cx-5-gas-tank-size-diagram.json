@@ -1,0 +1,71 @@
+{
+  "file": "../assets/images/mazda-cx-5-gas-tank-size-range.webp",
+  "slug": "mazda-cx-5-gas-tank-size",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Mazda CX-5, 2013-2027: miles per full tank",
+  "title": "A Mazda CX-5 goes 367 to 429 miles on one tank",
+  "subtitle": "Mazda tank size times EPA city (left end) and highway (right end) MPG; the label gives the combined figure. EPA data as of Nov 2026.",
+  "blocks": [
+    {
+      "title": "Miles per full tank, city to highway, with the combined figure",
+      "type": "ranges",
+      "unit": "",
+      "min": 300,
+      "max": 550,
+      "items": [
+        {
+          "label": "2013-2016 2.0L FWD manual, 14.8 gal",
+          "lo": 384.8,
+          "hi": 503.2,
+          "text": "429 combined",
+          "tone": "ok"
+        },
+        {
+          "label": "2016 2.5L FWD, 14.8 gal",
+          "lo": 384.8,
+          "hi": 488.4,
+          "text": "429 combined",
+          "tone": "ok"
+        },
+        {
+          "label": "2018-2021 2.5L FWD, 14.8 gal",
+          "lo": 370,
+          "hi": 458.8,
+          "text": "414 combined",
+          "tone": "teal"
+        },
+        {
+          "label": "2024 2.5L AWD start-stop, 15.3 gal",
+          "lo": 397.8,
+          "hi": 474.3,
+          "text": "428 combined",
+          "tone": "teal"
+        },
+        {
+          "label": "2019 2.2L diesel AWD, 15.3 gal",
+          "lo": 413.1,
+          "hi": 459,
+          "text": "428 combined",
+          "tone": "teal"
+        },
+        {
+          "label": "2026-2027 2.5L AWD, 15.3 gal",
+          "lo": 367.2,
+          "hi": 459,
+          "text": "398 combined",
+          "tone": "warn"
+        },
+        {
+          "label": "2019-2025 2.5L Turbo AWD, 15.3 gal",
+          "lo": 336.6,
+          "hi": 413.1,
+          "text": "367 combined",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "Mazda CX-5 spec decks 2013-2027; 2019 owner's manual (diesel); EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy). Miles: our arithmetic"
+}

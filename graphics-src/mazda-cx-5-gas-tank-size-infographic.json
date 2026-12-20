@@ -1,0 +1,191 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/mazda-cx-5-gas-tank-size-infographic.webp",
+  "slug": "mazda-cx-5-gas-tank-size",
+  "kicker": "Mazda CX-5 fuel capacity",
+  "title": "Mazda CX-5 gas tank size, range and fill-up cost",
+  "subtitle": "Mazda's tank figures for every model year, miles per tank at EPA ratings and what a full tank costs by state.",
+  "hero": {
+    "value": "15.3 gallons",
+    "label": "the tank on every 2022-2027 Mazda CX-5, in Mazda's spec decks",
+    "note": "2013-2021: 14.8 gallons (56 L) with front-wheel drive, 15.3 gallons (58 L) with AWD, whatever the engine."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Tank size by model year",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "FWD",
+        "AWD"
+      ],
+      "rows": [
+        [
+          "2013-2016",
+          "14.8 gal",
+          "15.3 gal"
+        ],
+        [
+          "2017-2021",
+          "14.8 gal",
+          "15.3 gal"
+        ],
+        [
+          "2022-2025",
+          "No FWD",
+          "15.3 gal"
+        ],
+        [
+          "2026-2027 (redesign)",
+          "No FWD",
+          "15.3 gal"
+        ]
+      ],
+      "note": "Mazda CX-5 spec decks for each model year, 2013-2027."
+    },
+    {
+      "type": "bars",
+      "title": "Miles per full tank, EPA combined",
+      "icon": "car",
+      "unit": "",
+      "max": 450,
+      "items": [
+        {
+          "label": "2013-2016 2.0L FWD manual",
+          "value": 429.2,
+          "text": "429",
+          "tone": "green"
+        },
+        {
+          "label": "2024-2025 2.5L AWD start-stop",
+          "value": 428.4,
+          "text": "428",
+          "tone": "green"
+        },
+        {
+          "label": "2018-2021 2.5L FWD",
+          "value": 414.4,
+          "text": "414",
+          "tone": "blue"
+        },
+        {
+          "label": "2018-2021 2.5L AWD",
+          "value": 397.8,
+          "text": "398",
+          "tone": "blue"
+        },
+        {
+          "label": "2026-2027 2.5L AWD",
+          "value": 397.8,
+          "text": "398",
+          "tone": "blue"
+        },
+        {
+          "label": "2024-2025 2.5L, no start-stop",
+          "value": 382.5,
+          "text": "383",
+          "tone": "amber"
+        },
+        {
+          "label": "2019-2025 2.5L Turbo AWD",
+          "value": 367.2,
+          "text": "367",
+          "tone": "red"
+        }
+      ],
+      "note": "Tank gallons x EPA combined MPG (our arithmetic). FWD goes 1 to 31 miles farther than AWD in every matching year."
+    },
+    {
+      "type": "bars",
+      "title": "Cost to fill 15.3 gallons of regular",
+      "icon": "dollar",
+      "unit": "",
+      "max": 90,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 84.81,
+          "text": "$84.81",
+          "tone": "red"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 79.89,
+          "text": "$79.89",
+          "tone": "red"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 67.01,
+          "text": "$67.01",
+          "tone": "amber"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 52.54,
+          "text": "$52.54",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 44.99,
+          "text": "$44.99",
+          "tone": "green"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 44.5,
+          "text": "$44.50",
+          "tone": "green"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 44.17,
+          "text": "$44.17",
+          "tone": "green"
+        }
+      ],
+      "note": "AAA state averages on December 12, 2026 (our arithmetic). 14.8 gallons: $50.82 at the US average."
+    },
+    {
+      "type": "stats",
+      "title": "Miles left in a 2026-2027 CX-5",
+      "icon": "drop",
+      "items": [
+        {
+          "value": "99 mi",
+          "label": "At a quarter tank: 3.8 gallons at 26 MPG",
+          "icon": "car",
+          "tone": "blue"
+        },
+        {
+          "value": "60 mi",
+          "label": "Low fuel light: about 2.3 gallons left",
+          "icon": "alert",
+          "tone": "amber"
+        },
+        {
+          "value": "50",
+          "label": "Fill-ups a year at 15,000 miles, refuelling at a quarter tank",
+          "icon": "clock",
+          "tone": "green"
+        }
+      ],
+      "note": "Our arithmetic at EPA combined MPG; low fuel figure from Mazda's 2020-2025 owner's manuals."
+    },
+    {
+      "type": "fact",
+      "title": "Keep it over a quarter tank",
+      "icon": "alert",
+      "tone": "amber",
+      "text": "Mazda's owner's manual recommends keeping the tank over 1/4 full and refuelling as soon as possible once the low fuel light is on. The light's timing varies as fuel moves in the tank. After a low-fuel stall, Mazda says to add at least 10 L (2.7 gallons)."
+    }
+  ],
+  "sources": [
+    "Mazda USA newsroom: CX-5 spec decks, 2013-2027",
+    "Mazda CX-5 owner's manuals, 2019-2025",
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026"
+  ]
+}
