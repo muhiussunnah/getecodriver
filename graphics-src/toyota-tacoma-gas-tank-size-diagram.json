@@ -1,0 +1,71 @@
+{
+  "file": "../assets/images/toyota-tacoma-gas-tank-size-range.webp",
+  "slug": "toyota-tacoma-gas-tank-size",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Toyota Tacoma: miles per full tank",
+  "title": "The 18.2-gallon Tacoma goes 364 to 419 miles on a tank",
+  "subtitle": "Toyota tank size times EPA city (left end) and highway (right end) MPG; the label gives the combined figure. EPA data as of Nov 2026.",
+  "blocks": [
+    {
+      "title": "Miles per full tank, city to highway, with the combined figure",
+      "type": "ranges",
+      "unit": "",
+      "min": 300,
+      "max": 550,
+      "items": [
+        {
+          "label": "2013 2WD 2.7L manual, 21.1 gal",
+          "lo": 443.1,
+          "hi": 527.5,
+          "text": "485 combined",
+          "tone": "ok"
+        },
+        {
+          "label": "2023 2WD 3.5L V6, 21.1 gal",
+          "lo": 400.9,
+          "hi": 506.4,
+          "text": "443 combined",
+          "tone": "ok"
+        },
+        {
+          "label": "2023 4WD 2.7L, 21.1 gal",
+          "lo": 400.9,
+          "hi": 464.2,
+          "text": "422 combined",
+          "tone": "ok"
+        },
+        {
+          "label": "2027 2WD automatic (SR5), 18.2 gal",
+          "lo": 382.2,
+          "hi": 473.2,
+          "text": "419 combined",
+          "tone": "teal"
+        },
+        {
+          "label": "i-FORCE MAX hybrid 4WD, 18.2 gal",
+          "lo": 400.4,
+          "hi": 436.8,
+          "text": "419 combined",
+          "tone": "teal"
+        },
+        {
+          "label": "2027 4WD automatic (SR, SR5), 18.2 gal",
+          "lo": 345.8,
+          "hi": 436.8,
+          "text": "382 combined",
+          "tone": "warn"
+        },
+        {
+          "label": "2027 4WD 6-speed manual, 18.2 gal",
+          "lo": 327.6,
+          "hi": 418.6,
+          "text": "364 combined",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "Toyota Tacoma product information and owner's manuals; EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy). Miles: our arithmetic"
+}

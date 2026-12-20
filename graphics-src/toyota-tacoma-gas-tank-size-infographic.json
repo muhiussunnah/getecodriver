@@ -1,0 +1,185 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/toyota-tacoma-gas-tank-size-infographic.webp",
+  "slug": "toyota-tacoma-gas-tank-size",
+  "kicker": "Toyota Tacoma gas tank size",
+  "title": "Toyota Tacoma gas tank size, range and fill-up cost",
+  "subtitle": "Toyota's tank figures by generation, miles per tank at EPA ratings, what a fill costs by state and what the low fuel light leaves.",
+  "hero": {
+    "value": "18.2 gallons",
+    "label": "the tank on the 2024, 2025 and 2027 Tacoma, gas and hybrid, in Toyota's sheets",
+    "note": "Every Toyota document we read for 2008-2023 lists 21.1 gallons: 2.9 gallons more."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Tank size by generation (Toyota documents)",
+      "icon": "layers",
+      "columns": [
+        "Years read",
+        "Tank (gal)",
+        "Best range"
+      ],
+      "rows": [
+        [
+          "2008, 2012-2015",
+          "21.1",
+          "485 mi"
+        ],
+        [
+          "2016, 2018-2023",
+          "21.1",
+          "443 mi"
+        ],
+        [
+          "2024, 2025, 2027 gas",
+          "18.2",
+          "419 mi"
+        ],
+        [
+          "i-FORCE MAX hybrid",
+          "18.2",
+          "437 mi"
+        ]
+      ],
+      "note": "Best range = best EPA combined MPG x tank (our arithmetic). Not quoted: 1995-2007, 2009-2011, 2017, 2026."
+    },
+    {
+      "type": "bars",
+      "title": "Miles per full tank, EPA combined",
+      "icon": "car",
+      "unit": "",
+      "max": 460,
+      "items": [
+        {
+          "label": "2023 2WD V6, 21.1 gal",
+          "value": 443.1,
+          "text": "443",
+          "tone": "blue"
+        },
+        {
+          "label": "2023 4WD 2.7L, 21.1 gal",
+          "value": 422.0,
+          "text": "422",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 2WD automatic, 18.2 gal",
+          "value": 418.6,
+          "text": "419",
+          "tone": "green"
+        },
+        {
+          "label": "Hybrid 4WD, 18.2 gal",
+          "value": 418.6,
+          "text": "419",
+          "tone": "green"
+        },
+        {
+          "label": "2027 4WD automatic, 18.2 gal",
+          "value": 382.2,
+          "text": "382",
+          "tone": "amber"
+        },
+        {
+          "label": "2027 4WD manual, 18.2 gal",
+          "value": 364.0,
+          "text": "364",
+          "tone": "red"
+        }
+      ],
+      "note": "Tank gallons x EPA combined MPG (our arithmetic). The smaller tank costs a 4WD automatic 40 miles per tank."
+    },
+    {
+      "type": "bars",
+      "title": "Cost to fill 18.2 gallons of regular",
+      "icon": "dollar",
+      "unit": "",
+      "max": 105,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 100.89,
+          "text": "$100.89",
+          "tone": "red"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 95.04,
+          "text": "$95.04",
+          "tone": "red"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 79.72,
+          "text": "$79.72",
+          "tone": "amber"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 62.5,
+          "text": "$62.50",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 53.51,
+          "text": "$53.51",
+          "tone": "green"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 52.93,
+          "text": "$52.93",
+          "tone": "green"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 52.54,
+          "text": "$52.54",
+          "tone": "green"
+        }
+      ],
+      "note": "AAA state averages on December 12, 2026 (our arithmetic). 21.1 gallons: $72.46 at the US average."
+    },
+    {
+      "type": "stats",
+      "title": "When the low fuel light comes on",
+      "icon": "drop",
+      "items": [
+        {
+          "value": "2.7 gal",
+          "label": "left on 2024-2027 trucks, Toyota says (3.2 on 2016-2023)",
+          "icon": "alert",
+          "tone": "amber"
+        },
+        {
+          "value": "15.5 gal",
+          "label": "the most an 18.2-gallon tank takes at the light",
+          "icon": "drop",
+          "tone": "blue"
+        },
+        {
+          "value": "96 mi",
+          "label": "a quarter tank in a 21 MPG 4WD automatic",
+          "icon": "car",
+          "tone": "green"
+        }
+      ],
+      "note": "Our arithmetic from Toyota's approximate figures and EPA combined MPG."
+    },
+    {
+      "type": "fact",
+      "title": "Refuel early; do not run it dry",
+      "icon": "alert",
+      "tone": "amber",
+      "text": "Toyota says distance to empty is computed from your average fuel use and may differ from what you can really drive. When the display shows Refuel, the range cannot be calculated: refuel immediately."
+    }
+  ],
+  "sources": [
+    "Toyota Tacoma product information, 2013-2027 (press room files, Wayback copies)",
+    "Toyota Tacoma owner's manuals, 2008-2022 and fourth generation (Toyota Canada copies)",
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026"
+  ]
+}
