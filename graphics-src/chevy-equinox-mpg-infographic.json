@@ -1,0 +1,254 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/chevy-equinox-mpg-infographic.webp",
+  "slug": "chevy-equinox-mpg",
+  "kicker": "Chevy Equinox MPG",
+  "title": "Chevy Equinox MPG, 2005-2027: every rating and what it costs",
+  "subtitle": "All 106 EPA ratings by engine, the AWD penalty, gas cost by state, owner-reported MPG, compact SUV rivals and the Equinox EV.",
+  "hero": {
+    "value": "26 MPG",
+    "label": "EPA combined rating of the 2027 Chevrolet Equinox with all-wheel drive: 25 city, 29 highway",
+    "note": "27 with front-wheel drive. At 15,000 miles and AAA's $3.434 average on Dec 12, 2026: 576.9 gallons and $1,981 of gas a year (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by engine",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Engine",
+        "FWD",
+        "AWD"
+      ],
+      "rows": [
+        [
+          "2005-2009",
+          "3.4L or 3.6L V6",
+          "19-20",
+          "18-20"
+        ],
+        [
+          "2010-2017",
+          "3.0L or 3.6L V6",
+          "19-20",
+          "18-20"
+        ],
+        [
+          "2010-2017",
+          "2.4L four",
+          "25-26",
+          "23"
+        ],
+        [
+          "2018-2020",
+          "2.0L turbo, premium",
+          "25",
+          "24"
+        ],
+        [
+          "2018-2019",
+          "1.6L turbo diesel",
+          "32",
+          "32"
+        ],
+        [
+          "2018-2024",
+          "1.5L turbo",
+          "28",
+          "26-27"
+        ],
+        [
+          "2025-2027",
+          "1.5L turbo",
+          "27",
+          "26"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026. The 2027 Equinox EV is rated 108 MPGe with FWD and 103 with AWD."
+    },
+    {
+      "type": "compare",
+      "title": "2027 Equinox: front-wheel drive vs all-wheel drive",
+      "icon": "car",
+      "left": {
+        "title": "Front-wheel drive",
+        "icon": "check",
+        "value": "25 / 29 / 27",
+        "points": [
+          "City / highway / combined MPG",
+          "Lab city / highway: 33.3 / 45.0",
+          "$1,908 of gas a year",
+          "Unrounded combined: 27.16"
+        ]
+      },
+      "right": {
+        "title": "All-wheel drive",
+        "icon": "drop",
+        "value": "25 / 29 / 26",
+        "points": [
+          "Same city and highway label",
+          "Lab city / highway: 32.1 / 43.9",
+          "$1,981 of gas a year, $73 more",
+          "Unrounded combined: 26.00"
+        ]
+      },
+      "note": "The 2010-2017 2.4L lost 3 MPG with AWD: $258 a year. EPA label and unadjusted lab results; 15,000 miles at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Gas per year, Equinox AWD at 26 MPG, by state",
+      "icon": "dollar",
+      "unit": "",
+      "max": 3600,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 3198,
+          "text": "$3,198",
+          "tone": "red"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 3013,
+          "text": "$3,013",
+          "tone": "red"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 2527,
+          "text": "$2,527",
+          "tone": "amber"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 1981,
+          "text": "$1,981",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 1696,
+          "text": "$1,696",
+          "tone": "green"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 1678,
+          "text": "$1,678",
+          "tone": "green"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 1665,
+          "text": "$1,665",
+          "tone": "green"
+        }
+      ],
+      "note": "15,000 miles, 576.9 gallons, AAA regular on Dec 12, 2026 (our arithmetic). The same Equinox costs $1,533 more a year in Hawaii than in Ohio."
+    },
+    {
+      "type": "bars",
+      "title": "Compact AWD SUVs: newest EPA combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 46,
+      "items": [
+        {
+          "label": "Toyota RAV4 (hybrid only)",
+          "value": 42,
+          "text": "42",
+          "tone": "green"
+        },
+        {
+          "label": "Hyundai Tucson Hybrid",
+          "value": 38,
+          "text": "38",
+          "tone": "green"
+        },
+        {
+          "label": "Honda CR-V Hybrid",
+          "value": 37,
+          "text": "37",
+          "tone": "green"
+        },
+        {
+          "label": "Subaru Forester Hybrid",
+          "value": 36,
+          "text": "36",
+          "tone": "green"
+        },
+        {
+          "label": "Kia Sportage Hybrid",
+          "value": 35,
+          "text": "35",
+          "tone": "green"
+        },
+        {
+          "label": "CR-V, Rogue, Forester, gas",
+          "value": 29,
+          "text": "29",
+          "tone": "cyan"
+        },
+        {
+          "label": "Chevy Equinox",
+          "value": 26,
+          "text": "26",
+          "tone": "blue"
+        },
+        {
+          "label": "Tucson, Sportage, CX-5, gas",
+          "value": 26,
+          "text": "26",
+          "tone": "amber"
+        },
+        {
+          "label": "GMC Terrain",
+          "value": 25,
+          "text": "25",
+          "tone": "red"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026: model year 2027, except the 2026 RAV4 and Tucson; best AWD trim. A 42 MPG RAV4 AWD burns 219.8 fewer gallons a year than an Equinox AWD: $755 at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "What owners report (Fuelly, user-reported)",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "18.8 MPG",
+          "label": "2005-2009 Equinox, 4.3 million miles",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "22.1 MPG",
+          "label": "2010-2017 Equinox, 29.1 million miles",
+          "icon": "car",
+          "tone": "blue"
+        },
+        {
+          "value": "26.4 MPG",
+          "label": "2018-2024 Equinox, 15.8 million miles",
+          "icon": "check",
+          "tone": "green"
+        }
+      ],
+      "note": "Fuelly page as archived December 5, 2025; model years pooled by miles tracked (our arithmetic). Fuelly mixes engines and drives."
+    },
+    {
+      "type": "fact",
+      "title": "Equinox EV: about $1,091 a year less than gas",
+      "icon": "spark",
+      "tone": "green",
+      "text": "The 2027 Equinox EV AWD uses 32.6 kWh per 100 miles (EPA). At the US average home electricity price of 18.19 cents/kWh (EIA, Jan-Sep 2026), 15,000 miles cost $890, against $1,981 of gas for the Equinox AWD (our arithmetic). The gap runs from $532 a year in Maine to $1,874 in Nevada."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA gas price averages, December 12, 2026; EIA Electric Power Monthly table 5.6.B (Jan-Sep 2026)",
+    "Fuelly Chevrolet Equinox page, user-reported (Wayback copy of December 5, 2025)",
+    "Chevrolet newsroom: 2025 Equinox release, January 23, 2024"
+  ]
+}

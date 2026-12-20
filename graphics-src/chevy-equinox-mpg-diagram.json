@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/chevy-equinox-mpg-awd-by-engine.webp",
+  "slug": "chevy-equinox-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Chevy Equinox AWD, 2005-2027",
+  "title": "Highest MPG is not cheapest: the 32 MPG diesel",
+  "subtitle": "EPA combined MPG of every all-wheel-drive Equinox engine, with fuel cost for 15,000 miles at AAA's Dec 12, 2026 averages for the fuel each one uses.",
+  "blocks": [
+    {
+      "title": "EPA combined MPG, AWD (front-wheel drive is rated 0 to 3 MPG higher)",
+      "type": "bars",
+      "unit": "",
+      "max": 38,
+      "items": [
+        {
+          "label": "2005-2009 V6",
+          "value": 19,
+          "text": "18-20 MPG, $2,576-$2,862",
+          "tone": "bad"
+        },
+        {
+          "label": "2010-2017 V6",
+          "value": 19,
+          "text": "18-20 MPG, $2,576-$2,862",
+          "tone": "bad"
+        },
+        {
+          "label": "2010-2017 2.4L four",
+          "value": 23,
+          "text": "23 MPG, $2,240",
+          "tone": "gray"
+        },
+        {
+          "label": "2018-2020 2.0L turbo",
+          "value": 24,
+          "text": "24 MPG, $2,725 on premium",
+          "tone": "warn"
+        },
+        {
+          "label": "2018-2019 1.6L diesel",
+          "value": 32,
+          "text": "32 MPG, $2,486 on diesel",
+          "tone": "warn"
+        },
+        {
+          "label": "2018-2024 1.5L turbo",
+          "value": 26,
+          "text": "26-27 MPG, $1,908-$1,981",
+          "tone": "ok"
+        },
+        {
+          "label": "2025-2027 1.5L turbo",
+          "value": 26,
+          "text": "26 MPG, $1,981",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA regular $3.434, premium $4.360, diesel $5.303, Dec 12, 2026. Costs: our arithmetic"
+}
