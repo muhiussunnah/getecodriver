@@ -1,0 +1,71 @@
+{
+  "file": "../assets/images/ford-f-150-gas-tank-size-range.webp",
+  "slug": "ford-f-150-gas-tank-size",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "2027 Ford F-150: miles per full tank",
+  "title": "A 2027 F-150 goes 391 to 704 miles on one tank",
+  "subtitle": "Ford tank size times EPA city (left end) and highway (right end) MPG; the label gives the combined figure. EPA data as of Nov 2026.",
+  "blocks": [
+    {
+      "title": "Miles per full tank, city to highway, with the combined figure",
+      "type": "ranges",
+      "unit": "",
+      "min": 300,
+      "max": 900,
+      "items": [
+        {
+          "label": "Hybrid 2WD, 30.6 gal",
+          "lo": 673.2,
+          "hi": 734.4,
+          "text": "704 combined",
+          "tone": "ok"
+        },
+        {
+          "label": "3.5L EcoBoost 2WD, 36 gal",
+          "lo": 576,
+          "hi": 828,
+          "text": "684 combined",
+          "tone": "teal"
+        },
+        {
+          "label": "3.5L EcoBoost 4WD, 36 gal",
+          "lo": 576,
+          "hi": 792,
+          "text": "648 combined",
+          "tone": "teal"
+        },
+        {
+          "label": "5.0L V8 4WD, 36 gal",
+          "lo": 540,
+          "hi": 756,
+          "text": "612 combined",
+          "tone": "teal"
+        },
+        {
+          "label": "Raptor 3.5L H.O., 36 gal",
+          "lo": 504,
+          "hi": 576,
+          "text": "540 combined",
+          "tone": "warn"
+        },
+        {
+          "label": "Raptor R 5.2L, 36 gal premium",
+          "lo": 360,
+          "hi": 540,
+          "text": "432 combined",
+          "tone": "warn"
+        },
+        {
+          "label": "5.0L V8 4WD Regular Cab 6.5-ft box, 23 gal",
+          "lo": 345,
+          "hi": 483,
+          "text": "391 combined",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "Ford 2027 F-150 technical specifications; EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy). Miles: our arithmetic"
+}

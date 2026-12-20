@@ -1,0 +1,244 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ford-f-150-gas-tank-size-infographic.webp",
+  "slug": "ford-f-150-gas-tank-size",
+  "kicker": "Ford F-150 gas tank size",
+  "title": "Ford F-150 gas tank size, range and fill-up cost",
+  "subtitle": "Ford's tank figures by engine and generation, miles per tank at EPA ratings and what a full tank costs by state.",
+  "hero": {
+    "value": "36 gallons",
+    "label": "the tank on most 2024-2027 gas F-150s, in Ford's spec sheets",
+    "note": "PowerBoost hybrid 30.6 gallons. Regular Cab with the 6.5-ft box 23 gallons (25.0 in the 2027 owner's manual)."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Tank size by engine, 2026 and 2027",
+      "icon": "layers",
+      "columns": [
+        "Engine",
+        "Tank (gal)",
+        "Fuel"
+      ],
+      "rows": [
+        [
+          "2.7L (2026) or 3.0L (2027) EcoBoost",
+          "36; 23 on Regular Cab 6.5-ft",
+          "Regular"
+        ],
+        [
+          "5.0L V8",
+          "36; 23 on Regular Cab 6.5-ft",
+          "Regular"
+        ],
+        [
+          "3.5L EcoBoost",
+          "36",
+          "Regular"
+        ],
+        [
+          "3.5L PowerBoost hybrid",
+          "30.6",
+          "Regular"
+        ],
+        [
+          "Raptor 3.5L EcoBoost H.O.",
+          "36",
+          "Regular"
+        ],
+        [
+          "Raptor R 5.2L supercharged V8",
+          "36",
+          "Premium"
+        ]
+      ],
+      "note": "Ford technical specifications for 2026 and 2027. Fuel grade: EPA data as of November 2026."
+    },
+    {
+      "type": "bars",
+      "title": "Miles per full tank, 2027, EPA combined",
+      "icon": "car",
+      "unit": "",
+      "max": 750,
+      "items": [
+        {
+          "label": "Hybrid 2WD, 30.6 gal",
+          "value": 703.8,
+          "text": "704",
+          "tone": "green"
+        },
+        {
+          "label": "3.5L EcoBoost 2WD, 36 gal",
+          "value": 684,
+          "text": "684",
+          "tone": "blue"
+        },
+        {
+          "label": "3.5L EcoBoost 4WD, 36 gal",
+          "value": 648,
+          "text": "648",
+          "tone": "blue"
+        },
+        {
+          "label": "5.0L V8 4WD, 36 gal",
+          "value": 612,
+          "text": "612",
+          "tone": "blue"
+        },
+        {
+          "label": "Raptor 3.5L H.O., 36 gal",
+          "value": 540,
+          "text": "540",
+          "tone": "amber"
+        },
+        {
+          "label": "Raptor R, 36 gal premium",
+          "value": 432,
+          "text": "432",
+          "tone": "amber"
+        },
+        {
+          "label": "5.0L V8 4WD, 23 gal",
+          "value": 391,
+          "text": "391",
+          "tone": "red"
+        }
+      ],
+      "note": "Tank gallons x EPA combined MPG: 23 hybrid, 19 and 18 EcoBoost, 17 V8, 15 Raptor, 12 Raptor R (our arithmetic). Highway: up to 828 miles."
+    },
+    {
+      "type": "bars",
+      "title": "Cost to fill 36 gallons of regular",
+      "icon": "dollar",
+      "unit": "",
+      "max": 210,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 199.56,
+          "text": "$199.56",
+          "tone": "red"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 187.98,
+          "text": "$187.98",
+          "tone": "red"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 157.68,
+          "text": "$157.68",
+          "tone": "amber"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 123.62,
+          "text": "$123.62",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 105.85,
+          "text": "$105.85",
+          "tone": "green"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 104.71,
+          "text": "$104.71",
+          "tone": "green"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 103.92,
+          "text": "$103.92",
+          "tone": "green"
+        }
+      ],
+      "note": "AAA state averages on December 12, 2026 (our arithmetic). Raptor R, 36 gallons of premium: $156.96 at the US average."
+    },
+    {
+      "type": "table",
+      "title": "Largest tank and best range by generation",
+      "icon": "clock",
+      "columns": [
+        "Years",
+        "Ford tank sizes (gal)",
+        "Best range"
+      ],
+      "rows": [
+        [
+          "2003",
+          "24.5, 25.0 or 30.0",
+          "480 mi"
+        ],
+        [
+          "2008",
+          "26.0 to 30.0; 35.7 optional",
+          "571 mi"
+        ],
+        [
+          "2009-2014",
+          "26.0; 36.0 optional",
+          "684 mi"
+        ],
+        [
+          "2015-2023",
+          "23.0 or 26.0; 36.0 optional",
+          "792 mi"
+        ],
+        [
+          "2024-2026",
+          "36; 23.0 short Regular Cab",
+          "756 mi"
+        ],
+        [
+          "2027",
+          "36; 23.0 or 25.0 short Regular Cab",
+          "684 mi"
+        ]
+      ],
+      "note": "Best range = best gas EPA combined MPG x largest tank (our arithmetic). Hybrid: 30.6 gallons since 2021."
+    },
+    {
+      "type": "stats",
+      "title": "Miles left at a quarter tank",
+      "icon": "drop",
+      "items": [
+        {
+          "value": "176 mi",
+          "label": "Hybrid 2WD: 7.65 gallons at 23 MPG",
+          "icon": "spark",
+          "tone": "green"
+        },
+        {
+          "value": "162 mi",
+          "label": "3.5L EcoBoost 4WD: 9 gallons at 18 MPG",
+          "icon": "car",
+          "tone": "blue"
+        },
+        {
+          "value": "98 mi",
+          "label": "5.0L V8 4WD: 5.75 gallons at 17 MPG",
+          "icon": "alert",
+          "tone": "amber"
+        }
+      ],
+      "note": "Our arithmetic at EPA combined MPG for 2027 trucks; real range falls with towing, cold and speed."
+    },
+    {
+      "type": "fact",
+      "title": "Refuel early; do not run it dry",
+      "icon": "alert",
+      "tone": "amber",
+      "text": "Ford's 2027 owner's manual sounds a low fuel reminder at 50, 25, 10 and 0 miles to empty. The tank's empty reserve varies and should not be relied upon, Ford says. If the truck runs out, add at least 1.0 gallon to restart."
+    }
+  ],
+  "sources": [
+    "Ford Media F-150 technical specifications, 2020-2027 (Wayback copies)",
+    "Ford F-150 owner's manuals and owner guides, 2003-2027 (Wayback copies)",
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026"
+  ]
+}
