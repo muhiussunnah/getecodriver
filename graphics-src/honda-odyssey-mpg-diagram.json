@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/honda-odyssey-mpg-by-generation.webp",
+  "slug": "honda-odyssey-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Honda Odyssey V6, 1999-2027",
+  "title": "Odyssey: 22 MPG since 2011; the Sienna Hybrid gets 36",
+  "subtitle": "EPA combined MPG of each Honda Odyssey V6 version, with yearly gas cost for 15,000 miles at AAA's $3.434 average (Dec 12, 2026).",
+  "blocks": [
+    {
+      "title": "EPA combined MPG (2005-2006: 19 without VCM, 20 with; 2001: 18)",
+      "type": "bars",
+      "unit": "",
+      "max": 52,
+      "items": [
+        {
+          "label": "1999-2004 V6, 4- or 5-speed",
+          "value": 19,
+          "text": "19 MPG, $2,711 a year",
+          "tone": "warn"
+        },
+        {
+          "label": "2007-2010 V6 without VCM",
+          "value": 18,
+          "text": "18 MPG, $2,862 a year",
+          "tone": "bad"
+        },
+        {
+          "label": "2008-2010 V6 with VCM",
+          "value": 20,
+          "text": "20 MPG, $2,576 a year",
+          "tone": "gray"
+        },
+        {
+          "label": "2011-2013 5-speed",
+          "value": 21,
+          "text": "21 MPG, $2,453 a year",
+          "tone": "gray"
+        },
+        {
+          "label": "2011-2017 6-speed",
+          "value": 22,
+          "text": "22 MPG, $2,341 a year",
+          "tone": "teal"
+        },
+        {
+          "label": "2018-2027 9- or 10-speed",
+          "value": 22,
+          "text": "22 MPG, $2,341 a year",
+          "tone": "teal"
+        },
+        {
+          "label": "Rival: 2026 Sienna Hybrid FWD",
+          "value": 36,
+          "text": "36 MPG, $1,431 a year",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA regular, Dec 12, 2026. Costs: our arithmetic"
+}
