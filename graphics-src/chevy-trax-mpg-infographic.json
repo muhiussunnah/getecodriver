@@ -1,0 +1,242 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/chevy-trax-mpg-infographic.webp",
+  "slug": "chevy-trax-mpg",
+  "kicker": "Chevrolet Trax MPG",
+  "title": "Chevy Trax MPG, 2015-2026: every rating and what it costs",
+  "subtitle": "All 23 EPA ratings by version, city against highway, the AWD penalty, gas cost by state, owner-reported MPG and small SUV rivals.",
+  "hero": {
+    "value": "29 MPG",
+    "label": "EPA combined rating of the 2026 Chevrolet Trax: 28 city, 31 highway; 30 for the flex-fuel version",
+    "note": "15,000 miles at AAA's $3.434 average, Dec 12, 2026: 517.2 gallons and $1,776 a year (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "EPA combined MPG by version",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Engine",
+        "FWD",
+        "AWD"
+      ],
+      "rows": [
+        [
+          "2015-2016",
+          "1.4L turbo four",
+          "29",
+          "27"
+        ],
+        [
+          "2017-2018",
+          "1.4L turbo four",
+          "28",
+          "27"
+        ],
+        [
+          "2019-2021",
+          "1.4L turbo four",
+          "28",
+          "26"
+        ],
+        [
+          "2021-2022",
+          "1.4L turbo, direct injection",
+          "27",
+          "26"
+        ],
+        [
+          "2024",
+          "1.2L turbo three",
+          "30",
+          "-"
+        ],
+        [
+          "2025-2026",
+          "1.2L turbo three, gas-only",
+          "29",
+          "-"
+        ],
+        [
+          "2025-2026",
+          "1.2L turbo three, flex-fuel",
+          "30",
+          "-"
+        ]
+      ],
+      "note": "EPA and DOE data as of November 2026. No 2023 model year; no AWD after 2022. Every Trax uses regular gas."
+    },
+    {
+      "type": "compare",
+      "title": "Same 29 MPG combined, 11 years apart",
+      "icon": "car",
+      "left": {
+        "title": "2015-2016 Trax FWD",
+        "icon": "check",
+        "value": "26 / 34 / 29",
+        "points": [
+          "City / highway / combined MPG",
+          "Lab city / highway: 33.3 / 53.4",
+          "15,000 city miles: $1,981",
+          "15,000 highway miles: $1,515"
+        ]
+      },
+      "right": {
+        "title": "2026 Trax, gas-only",
+        "icon": "drop",
+        "value": "28 / 31 / 29",
+        "points": [
+          "City / highway / combined MPG",
+          "Lab city / highway: 36.0 / 47.2",
+          "15,000 city miles: $1,840",
+          "15,000 highway miles: $1,662"
+        ]
+      },
+      "note": "The redesign favors town driving: $142 less a year on city miles, $147 more on highway miles. EPA label and lab results; $3.434 a gallon (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Gas per year, 2026 Trax at 29 MPG, by state",
+      "icon": "dollar",
+      "unit": "",
+      "max": 3200,
+      "items": [
+        {
+          "label": "Hawaii, $5.543/gal",
+          "value": 2867,
+          "text": "$2,867",
+          "tone": "red"
+        },
+        {
+          "label": "California, $5.222/gal",
+          "value": 2701,
+          "text": "$2,701",
+          "tone": "red"
+        },
+        {
+          "label": "Nevada, $4.380/gal",
+          "value": 2266,
+          "text": "$2,266",
+          "tone": "amber"
+        },
+        {
+          "label": "US average, $3.434/gal",
+          "value": 1776,
+          "text": "$1,776",
+          "tone": "blue"
+        },
+        {
+          "label": "Arkansas, $2.940/gal",
+          "value": 1521,
+          "text": "$1,521",
+          "tone": "green"
+        },
+        {
+          "label": "Oklahoma, $2.909/gal",
+          "value": 1504,
+          "text": "$1,504",
+          "tone": "green"
+        },
+        {
+          "label": "Ohio, $2.887/gal",
+          "value": 1493,
+          "text": "$1,493",
+          "tone": "green"
+        }
+      ],
+      "note": "15,000 miles, 517.2 gallons, AAA regular on Dec 12, 2026 (our arithmetic). The same Trax costs $1,374 more a year in Hawaii than in Ohio."
+    },
+    {
+      "type": "bars",
+      "title": "2026 small SUVs with FWD: EPA combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 36,
+      "items": [
+        {
+          "label": "Toyota Corolla Cross",
+          "value": 32,
+          "text": "32",
+          "tone": "green"
+        },
+        {
+          "label": "Kicks, Kona, Venue, Taos",
+          "value": 31,
+          "text": "31",
+          "tone": "green"
+        },
+        {
+          "label": "Chevy Trailblazer",
+          "value": 31,
+          "text": "31",
+          "tone": "cyan"
+        },
+        {
+          "label": "Buick Envista, Encore GX",
+          "value": 30,
+          "text": "30",
+          "tone": "cyan"
+        },
+        {
+          "label": "Chevy Trax, flex-fuel",
+          "value": 30,
+          "text": "30",
+          "tone": "blue"
+        },
+        {
+          "label": "Chevy Trax, gas-only",
+          "value": 29,
+          "text": "29",
+          "tone": "blue"
+        },
+        {
+          "label": "Honda HR-V",
+          "value": 28,
+          "text": "28",
+          "tone": "amber"
+        }
+      ],
+      "note": "EPA and DOE data as of November 2026, best FWD version. The Corolla Cross Hybrid AWD is rated 42: $550 a year less than a 29 MPG Trax at $3.434 (our arithmetic)."
+    },
+    {
+      "type": "stats",
+      "title": "What owners report (Fuelly, user-reported)",
+      "icon": "eye",
+      "items": [
+        {
+          "value": "26.3 MPG",
+          "label": "2015-2016 Trax, 2.25 million miles",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "27.3 MPG",
+          "label": "2017-2022 Trax, 2.95 million miles",
+          "icon": "car",
+          "tone": "blue"
+        },
+        {
+          "value": "28.8 MPG",
+          "label": "2024-2025 Trax, 0.59 million miles",
+          "icon": "check",
+          "tone": "green"
+        }
+      ],
+      "note": "Fuelly page as archived Sep 16, 2025; years pooled by miles tracked (our arithmetic). Fuelly mixes versions and drives."
+    },
+    {
+      "type": "fact",
+      "title": "E85 in a flex-fuel Trax: no saving today",
+      "icon": "drop",
+      "tone": "amber",
+      "text": "EPA rates the 2025-2026 flex-fuel Trax at 22 MPG on E85 and 30 on gasoline. At AAA's Dec 12, 2026 averages, 15,000 miles cost $1,738 on E85 ($2.549) and $1,717 on regular ($3.434). E85 breaks even at $2.518 a gallon (our arithmetic)."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA gas price averages, December 12, 2026",
+    "Fuelly Chevrolet Trax page, user-reported (Wayback copy of September 16, 2025)",
+    "Chevrolet newsroom: 2024 Trax release, October 12, 2022"
+  ]
+}

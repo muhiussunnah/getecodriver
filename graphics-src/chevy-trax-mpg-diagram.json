@@ -1,0 +1,121 @@
+{
+  "file": "../assets/images/chevy-trax-mpg-city-vs-highway.webp",
+  "slug": "chevy-trax-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Chevy Trax, front-wheel drive, 2015-2026",
+  "title": "The 2024 redesign gained in town, not on the highway",
+  "subtitle": "EPA city and highway MPG of every front-wheel-drive Trax; the 2015-2016 keeps the best highway rating.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "City MPG",
+          "type": "bars",
+          "unit": "",
+          "max": 36,
+          "items": [
+            {
+              "label": "2015-2016",
+              "value": 26,
+              "text": "26",
+              "tone": "gray"
+            },
+            {
+              "label": "2017-2018",
+              "value": 25,
+              "text": "25",
+              "tone": "gray"
+            },
+            {
+              "label": "2019-2021",
+              "value": 26,
+              "text": "26",
+              "tone": "gray"
+            },
+            {
+              "label": "2021-2022 direct inj.",
+              "value": 24,
+              "text": "24",
+              "tone": "bad"
+            },
+            {
+              "label": "2024",
+              "value": 28,
+              "text": "28",
+              "tone": "ok"
+            },
+            {
+              "label": "2025-2026 gas-only",
+              "value": 28,
+              "text": "28",
+              "tone": "ok"
+            },
+            {
+              "label": "2025-2026 flex-fuel",
+              "value": 28,
+              "text": "28",
+              "tone": "ok"
+            }
+          ]
+        },
+        {
+          "title": "Highway MPG",
+          "type": "bars",
+          "unit": "",
+          "max": 36,
+          "items": [
+            {
+              "label": "2015-2016",
+              "value": 34,
+              "text": "34",
+              "tone": "ok"
+            },
+            {
+              "label": "2017-2018",
+              "value": 33,
+              "text": "33",
+              "tone": "gray"
+            },
+            {
+              "label": "2019-2021",
+              "value": 31,
+              "text": "31",
+              "tone": "gray"
+            },
+            {
+              "label": "2021-2022 direct inj.",
+              "value": 32,
+              "text": "32",
+              "tone": "gray"
+            },
+            {
+              "label": "2024",
+              "value": 32,
+              "text": "32",
+              "tone": "gray"
+            },
+            {
+              "label": "2025-2026 gas-only",
+              "value": 31,
+              "text": "31",
+              "tone": "gray"
+            },
+            {
+              "label": "2025-2026 flex-fuel",
+              "value": 32,
+              "text": "32",
+              "tone": "gray"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of Nov 29, 2026); our analysis"
+}
