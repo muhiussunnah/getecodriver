@@ -1,0 +1,92 @@
+{
+  "file": "../assets/images/tire-tread-depth-chart-new-by-type.webp",
+  "slug": "tire-tread-depth-chart",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Tire tread depth",
+  "title": "New car tires start near 10/32 inch and end at 2/32",
+  "subtitle": "Median new tread depth in 1,692 sizes from three tire makers, and when to replace.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "New tread depth by type (median)",
+          "type": "bars",
+          "unit": "",
+          "max": 26,
+          "items": [
+            {
+              "label": "Summer, performance",
+              "value": 9.5,
+              "tone": "teal",
+              "text": "9.5/32"
+            },
+            {
+              "label": "All-season, all-weather",
+              "value": 10.0,
+              "tone": "teal",
+              "text": "10/32"
+            },
+            {
+              "label": "Winter",
+              "value": 10.5,
+              "tone": "teal",
+              "text": "10.5/32"
+            },
+            {
+              "label": "Highway truck",
+              "value": 12.5,
+              "tone": "teal",
+              "text": "12.5/32"
+            },
+            {
+              "label": "All-terrain",
+              "value": 15.9,
+              "tone": "teal",
+              "text": "15.9/32"
+            },
+            {
+              "label": "Mud-terrain",
+              "value": 21.0,
+              "tone": "teal",
+              "text": "21/32"
+            }
+          ]
+        },
+        {
+          "title": "As the tire wears",
+          "type": "stats",
+          "items": [
+            {
+              "value": "6/32",
+              "label": "4.8 mm. Good, says AAA.",
+              "tone": "ok"
+            },
+            {
+              "value": "4/32",
+              "label": "3.2 mm. AAA: shop for new tires.",
+              "tone": "warn"
+            },
+            {
+              "value": "2/32",
+              "label": "1.6 mm. Worn out. Limit in 21 of 23 states checked.",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1.25,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Tip:",
+      "text": "Look up the new depth for your own tire and size. It varies within one type.",
+      "tone": "gray"
+    }
+  ],
+  "source": "Maker size tables; AAA; state laws and agency pages. Read December 2026."
+}

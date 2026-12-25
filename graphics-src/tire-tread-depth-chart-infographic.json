@@ -1,0 +1,165 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/tire-tread-depth-chart-infographic.webp",
+  "slug": "tire-tread-depth-chart",
+  "kicker": "Tire tread depth",
+  "title": "Tire tread depth: from new to worn out",
+  "subtitle": "32nds in millimeters, new tires by type, state minimums and wet braking.",
+  "hero": {
+    "value": "2/32",
+    "label": "inch is the minimum for cars in 21 of the 23 states we could check",
+    "note": "California: 1/32 inch. West Virginia: 2 mm."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "What each depth means",
+      "icon": "layers",
+      "columns": [
+        "32nds",
+        "mm",
+        "What it marks"
+      ],
+      "rows": [
+        [
+          "10/32",
+          "7.9",
+          "New all-season tire (median)"
+        ],
+        [
+          "6/32",
+          "4.8",
+          "Good, says AAA"
+        ],
+        [
+          "5/32",
+          "4.0",
+          "Weak in snow below this, says Tesla"
+        ],
+        [
+          "4/32",
+          "3.2",
+          "AAA: shop for new tires"
+        ],
+        [
+          "2/32",
+          "1.6",
+          "Worn out. Wear bars show"
+        ]
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "New tread depth by tire type",
+      "icon": "tool",
+      "unit": "",
+      "max": 24,
+      "items": [
+        {
+          "label": "Summer, performance",
+          "value": 9.5,
+          "text": "9.5/32",
+          "tone": "teal"
+        },
+        {
+          "label": "All-season, all-weather",
+          "value": 10.0,
+          "text": "10/32",
+          "tone": "teal"
+        },
+        {
+          "label": "Winter",
+          "value": 10.5,
+          "text": "10.5/32",
+          "tone": "teal"
+        },
+        {
+          "label": "Highway truck",
+          "value": 12.5,
+          "text": "12.5/32",
+          "tone": "teal"
+        },
+        {
+          "label": "All-terrain",
+          "value": 15.9,
+          "text": "15.9/32",
+          "tone": "teal"
+        },
+        {
+          "label": "Mud-terrain",
+          "value": 21.0,
+          "text": "21/32",
+          "tone": "teal"
+        }
+      ],
+      "note": "Median of 1,692 sizes from Michelin, BFGoodrich and Nitto. Our count."
+    },
+    {
+      "type": "compare",
+      "title": "Wet stop from 60 mph, 2017 Camry",
+      "icon": "drop",
+      "left": {
+        "title": "New tires",
+        "icon": "check",
+        "tone": "green",
+        "value": "209.4 ft",
+        "caption": "Average of six tires",
+        "points": [
+          "1.0 mm of water",
+          "Asphalt"
+        ]
+      },
+      "right": {
+        "title": "Worn to 4/32",
+        "icon": "alert",
+        "tone": "red",
+        "value": "296.5 ft",
+        "caption": "87 ft longer",
+        "points": [
+          "Same six models",
+          "Legal in all 23 states checked"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Find the miles you have left",
+      "icon": "clock",
+      "items": [
+        {
+          "title": "Measure three grooves",
+          "text": "Inner, middle and outer, on each tire.",
+          "icon": "check"
+        },
+        {
+          "title": "Use the lowest",
+          "text": "Subtract it from the depth when new.",
+          "icon": "check"
+        },
+        {
+          "title": "Divide",
+          "text": "Miles driven ÷ 32nds worn = miles per 32nd.",
+          "icon": "check"
+        },
+        {
+          "title": "Multiply",
+          "text": "Miles per 32nd × the 32nds left above 4/32.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "No federal limit for private cars found",
+      "icon": "law",
+      "tone": "amber",
+      "text": "The federal 4/32 inch rule covers front wheels of commercial buses and trucks. State law covers your car."
+    }
+  ],
+  "sources": [
+    "AAA All-Season Tire Testing, 2018; AAA tread guide",
+    "Michelin, BFGoodrich and Nitto size tables",
+    "Statutes, rules and agency pages of 23 states",
+    "49 CFR 393.75; Tesla Model Y manual"
+  ]
+}
