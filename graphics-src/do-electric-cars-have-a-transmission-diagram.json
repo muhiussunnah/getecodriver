@@ -1,0 +1,75 @@
+{
+  "file": "../assets/images/do-electric-cars-have-a-transmission-motor-speed.webp",
+  "slug": "do-electric-cars-have-a-transmission",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "EV gears explained",
+  "title": "How fast the motor spins at 70 mph",
+  "subtitle": "One gear is enough for most EVs. A second gear is there for launches, highways or trails.",
+  "blocks": [
+    {
+      "title": "Motor speed at about 70 mph, by gear ratio",
+      "type": "bars",
+      "unit": "",
+      "max": 16500,
+      "items": [
+        {
+          "label": "Ford Mach-E, only gear",
+          "value": 8553,
+          "text": "8,553 rpm",
+          "tone": "blue"
+        },
+        {
+          "label": "Audi e-tron GT, 1st gear",
+          "value": 13693,
+          "text": "13,693 rpm",
+          "tone": "warn"
+        },
+        {
+          "label": "Audi e-tron GT, 2nd gear",
+          "value": 7181,
+          "text": "7,181 rpm",
+          "tone": "blue"
+        },
+        {
+          "label": "Mercedes CLA, 1st gear",
+          "value": 9680,
+          "text": "9,680 rpm",
+          "tone": "blue"
+        },
+        {
+          "label": "Mercedes CLA, 2nd gear",
+          "value": 4400,
+          "text": "4,400 rpm",
+          "tone": "ok"
+        }
+      ]
+    },
+    {
+      "title": "Three jobs for a second gear",
+      "type": "table",
+      "columns": [
+        "",
+        "Launch gear",
+        "Highway gear",
+        "Off-road gear"
+      ],
+      "rows": [
+        [
+          "Cars",
+          "Porsche Taycan, Audi e-tron GT",
+          "Mercedes CLA, GLB, GLC",
+          "Mercedes G 580"
+        ],
+        [
+          "Used for",
+          "Hard starts",
+          "Higher speeds",
+          "Rough ground"
+        ]
+      ]
+    }
+  ],
+  "source": "Gear ratios from Ford, Audi, Porsche and Mercedes-Benz. Speeds: our arithmetic, same 26.7-inch tire for all"
+}

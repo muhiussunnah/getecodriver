@@ -1,0 +1,170 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/do-electric-cars-have-a-transmission-infographic.webp",
+  "slug": "do-electric-cars-have-a-transmission",
+  "kicker": "Do electric cars have a transmission?",
+  "title": "Yes, but almost all of them have one gear",
+  "subtitle": "Counts from EPA's file, corrected where a maker's document disagrees.",
+  "hero": {
+    "value": "24 of 335",
+    "label": "electric listings for model year 2026 have two speeds",
+    "note": "EPA's file shows 20. The makers' documents add four more."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Two-speed electric listings by model year",
+      "icon": "clock",
+      "unit": "",
+      "max": 26,
+      "items": [
+        {
+          "label": "Model year 2020",
+          "value": 3,
+          "text": "3",
+          "tone": "blue"
+        },
+        {
+          "label": "Model year 2021",
+          "value": 10,
+          "text": "10",
+          "tone": "blue"
+        },
+        {
+          "label": "Model year 2022",
+          "value": 14,
+          "text": "14",
+          "tone": "blue"
+        },
+        {
+          "label": "Model year 2023",
+          "value": 16,
+          "text": "16",
+          "tone": "blue"
+        },
+        {
+          "label": "Model year 2024",
+          "value": 14,
+          "text": "14",
+          "tone": "blue"
+        },
+        {
+          "label": "Model year 2025",
+          "value": 21,
+          "text": "21",
+          "tone": "blue"
+        },
+        {
+          "label": "Model year 2026",
+          "value": 24,
+          "text": "24",
+          "tone": "green"
+        },
+        {
+          "label": "2027 so far",
+          "value": 22,
+          "text": "22",
+          "tone": "blue"
+        }
+      ],
+      "note": "After our maker check. Listings are versions of a car, not sales."
+    },
+    {
+      "type": "table",
+      "title": "Where EPA's code and the maker disagree",
+      "icon": "eye",
+      "columns": [
+        "Electric car",
+        "EPA's file",
+        "Maker"
+      ],
+      "rows": [
+        [
+          "Mercedes CLA 250+, 2026 and 2027",
+          "1 speed",
+          "2 speeds"
+        ],
+        [
+          "Mercedes GLC 400, 2027",
+          "1 speed",
+          "2 speeds"
+        ],
+        [
+          "Audi S e-tron GT, 2025 to 2027",
+          "1 speed",
+          "2 speeds"
+        ],
+        [
+          "Audi Q8 and SQ8 e-tron, 2024",
+          "2 speeds",
+          "1 speed"
+        ]
+      ],
+      "note": "The code is what the maker filed. It is not a look inside the car."
+    },
+    {
+      "type": "compare",
+      "title": "Two gears, two different ideas",
+      "icon": "car",
+      "left": {
+        "title": "A launch gear",
+        "icon": "spark",
+        "value": "15.56:1",
+        "points": [
+          "Audi e-tron GT, first gear",
+          "Second gear is 8.16:1",
+          "Normal driving uses second gear"
+        ]
+      },
+      "right": {
+        "title": "A highway gear",
+        "icon": "check",
+        "value": "5:1",
+        "points": [
+          "Mercedes CLA, second gear",
+          "First gear is 11:1",
+          "4,400 motor rpm at about 70 mph"
+        ]
+      },
+      "note": "A Ford Mustang Mach-E has one gear at 9.719:1."
+    },
+    {
+      "type": "stats",
+      "title": "What makers say about the gear fluid",
+      "icon": "drop",
+      "items": [
+        {
+          "value": "150,000 mi",
+          "label": "Ford Mustang Mach-E, 2026: replace, or at 10 years",
+          "icon": "wiper",
+          "tone": "blue"
+        },
+        {
+          "value": "32,000 mi",
+          "label": "Hyundai IONIQ 5, 2026: inspect in normal use",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "45,000 mi",
+          "label": "Chevrolet Equinox EV, 2026: change in severe use",
+          "icon": "alert",
+          "tone": "amber"
+        }
+      ],
+      "note": "Each maker sets its own schedule. Follow the manual for your own car."
+    },
+    {
+      "type": "fact",
+      "title": "More gears did not mean less energy",
+      "icon": "info",
+      "tone": "amber",
+      "text": "Two-speed EVs used more highway energy than one-speed EVs in 16 of 17 groups of the same class and year. Most of them are Porsche Taycans, so this does not prove that the gearbox is to blame."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (copy of November 29, 2026)",
+    "Porsche, Audi and Mercedes-Benz technical documents",
+    "Ford, Hyundai and Chevrolet owner's manuals, 2026"
+  ]
+}
