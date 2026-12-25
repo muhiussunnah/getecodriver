@@ -1,0 +1,170 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/diesel-vs-gas-truck-infographic.webp",
+  "slug": "diesel-vs-gas-truck",
+  "kicker": "EPA data and AAA prices",
+  "title": "Diesel vs gas truck: which costs less per mile?",
+  "subtitle": "Light-duty pickups with both engines, matched by truck, drive and model year, priced at AAA averages on December 12, 2026.",
+  "hero": {
+    "value": "+$284",
+    "label": "more a year to fuel a 24 MPG diesel pickup than the same truck with a 17 MPG gas V8",
+    "note": "15,000 miles at US averages: diesel $5.303, regular $3.434 a gallon (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "2026 Silverado 4WD: fuel per year by engine",
+      "icon": "dollar",
+      "unit": "",
+      "max": 4300,
+      "items": [
+        {
+          "label": "2.7L turbo, regular, 19 MPG",
+          "value": 2711,
+          "text": "$2,711",
+          "tone": "green"
+        },
+        {
+          "label": "5.3L V8, regular, 17 MPG",
+          "value": 3030,
+          "text": "$3,030",
+          "tone": "blue"
+        },
+        {
+          "label": "3.0L diesel, 24 MPG",
+          "value": 3314,
+          "text": "$3,314",
+          "tone": "amber"
+        },
+        {
+          "label": "6.2L V8, premium, 17 MPG",
+          "value": 3847,
+          "text": "$3,847",
+          "tone": "red"
+        }
+      ],
+      "note": "The highest MPG does not give the lowest bill. Premium: $4.360 a gallon."
+    },
+    {
+      "type": "stats",
+      "title": "What the matched pairs show",
+      "icon": "percent",
+      "items": [
+        {
+          "value": "2 of 174",
+          "label": "matches since 2014 where the diesel beats a regular-gas engine on fuel cost",
+          "icon": "drop",
+          "tone": "red"
+        },
+        {
+          "value": "16 of 16",
+          "label": "matches where the diesel beats an engine that EPA lists on premium gas",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "$4.85",
+          "label": "diesel price at which a 24 MPG diesel ties with a 17 MPG gas truck",
+          "icon": "dollar",
+          "tone": "amber"
+        },
+        {
+          "value": "37 of 89",
+          "label": "matches where the diesel emits more CO2 per mile than the best gas engine",
+          "icon": "alert",
+          "tone": "blue"
+        }
+      ],
+      "note": "Our analysis of EPA data and AAA prices on December 12, 2026."
+    },
+    {
+      "type": "table",
+      "title": "24 MPG diesel against 17 MPG gas, by state",
+      "icon": "layers",
+      "columns": [
+        "State",
+        "Diesel over regular",
+        "Diesel fuel bill, a year"
+      ],
+      "rows": [
+        [
+          "Hawaii",
+          "+29.9%",
+          "$389 less"
+        ],
+        [
+          "California",
+          "+36.7%",
+          "$147 less"
+        ],
+        [
+          "Nevada",
+          "+39.3%",
+          "$50 less"
+        ],
+        [
+          "Alaska",
+          "+41.7%",
+          "$12 more"
+        ],
+        [
+          "Texas",
+          "+59.4%",
+          "$338 more"
+        ],
+        [
+          "Ohio",
+          "+78.0%",
+          "$664 more"
+        ]
+      ],
+      "note": "The diesel costs less per mile in three states: Hawaii, California and Nevada."
+    },
+    {
+      "type": "table",
+      "title": "What the diesel engine adds to the price",
+      "icon": "car",
+      "columns": [
+        "Truck",
+        "Diesel adds",
+        "Payback on fuel, US prices"
+      ],
+      "rows": [
+        [
+          "2026 Silverado 1500 LTZ, over the 5.3L V8",
+          "$995",
+          "Never"
+        ],
+        [
+          "2026 Silverado 1500 LT, over the base engine",
+          "$2,390",
+          "Never"
+        ],
+        [
+          "2026 F-250 XL, over the base engine",
+          "$13,495",
+          "No EPA rating"
+        ],
+        [
+          "2027 Silverado HD, over the gas V8",
+          "$11,400",
+          "No EPA rating"
+        ]
+      ],
+      "note": "Prices as reported by Road Ethos, The Autopian and Motor1."
+    },
+    {
+      "type": "fact",
+      "title": "More MPG does not always mean less CO2",
+      "icon": "info",
+      "tone": "blue",
+      "text": "EPA counts 10,180 grams of CO2 per gallon of diesel and 8,887 per gallon of gasoline. A diesel truck needs 14.5% more MPG just to match a gas truck's CO2 per mile."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov, copy of November 29, 2026)",
+    "AAA state and national averages, December 12, 2026",
+    "EPA: greenhouse gas emissions from a typical passenger vehicle",
+    "Matches and costs: our arithmetic"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "file": "../assets/images/diesel-vs-gas-truck-price-gap-vs-mpg.webp",
+  "slug": "diesel-vs-gas-truck",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Diesel vs gas pickup",
+  "title": "Diesel costs 54% more a gallon but goes 41% farther",
+  "subtitle": "Green: extra MPG of the diesel Silverado (EPA combined). Amber and red: how much more diesel costs than regular.",
+  "blocks": [
+    {
+      "title": "Percent above the gas version, or above the price of regular",
+      "type": "bars",
+      "unit": "",
+      "max": 90,
+      "items": [
+        {
+          "label": "Farther per gallon than 2.7L turbo gas",
+          "value": 25.0,
+          "text": "25.0%: 25 vs 20 MPG",
+          "tone": "ok"
+        },
+        {
+          "label": "Price gap in Hawaii",
+          "value": 29.9,
+          "text": "29.9%",
+          "tone": "warn"
+        },
+        {
+          "label": "Price gap in California",
+          "value": 36.7,
+          "text": "36.7%",
+          "tone": "warn"
+        },
+        {
+          "label": "Price gap in Nevada",
+          "value": 39.3,
+          "text": "39.3%",
+          "tone": "warn"
+        },
+        {
+          "label": "Farther per gallon than 5.7L V8 gas",
+          "value": 41.2,
+          "text": "41.2%: 24 vs 17 MPG",
+          "tone": "ok"
+        },
+        {
+          "label": "Price gap in Alaska",
+          "value": 41.7,
+          "text": "41.7%",
+          "tone": "bad"
+        },
+        {
+          "label": "Price gap, US average",
+          "value": 54.4,
+          "text": "54.4%",
+          "tone": "bad"
+        },
+        {
+          "label": "Price gap in Ohio",
+          "value": 78.0,
+          "text": "78.0%",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (Nov 29, 2026 copy); AAA averages, Dec 12, 2026. Percentages: our arithmetic"
+}

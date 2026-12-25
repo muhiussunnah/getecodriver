@@ -1,0 +1,171 @@
+{
+  "slug": "diesel-vs-gas-truck",
+  "title": "Diesel vs Gas Truck: Fuel Cost per Mile Compared in Every State",
+  "categorySlug": "fuel-economy-and-hypermiling",
+  "categoryName": "Fuel Economy & Hypermiling",
+  "type": "info",
+  "calculator": "fuel-breakeven",
+  "calculatorOptions": {
+    "title": "Diesel vs gas truck break-even calculator",
+    "optionA": {
+      "name": "gas truck",
+      "mpg": 17,
+      "fuel": "regular"
+    },
+    "optionB": {
+      "name": "diesel truck",
+      "mpg": 24,
+      "fuel": "diesel"
+    },
+    "state": "US",
+    "miles": 15000,
+    "premium": 995,
+    "help": "Pick your state, then enter the MPG and fuel of the two trucks you are comparing. Choose premium for a V8 that needs it. Type the price at your own station to replace the state average.",
+    "note": "Prices: AAA state averages for regular, premium and diesel on December 12, 2026; the US averages that day were $3.434, $4.360 and $5.303 a gallon. Default trucks: the 2026 Chevrolet Silverado 1500 4WD with the 5.3-liter gas V8 (17 MPG combined) and the 3.0-liter diesel (24 MPG), per EPA data as of November 2026. Default extra price, $995: the diesel option over that V8 on the 2026 LTZ, as reported by Road Ethos. 15,000 miles a year is the distance fueleconomy.gov uses for its annual fuel cost. Cost per mile = price / MPG. Payback counts fuel only, not service, diesel exhaust fluid or resale value. This is an estimate: real-world MPG changes with speed, weather, load and towing, and pump prices change daily."
+  },
+  "description": "Diesel costs 54% more a gallon than regular, and the best diesel pickup goes 41% farther. See which states flip the result, plus payback miles.",
+  "datePublished": "2027-01-10T12:09:00+00:00",
+  "dateModified": "2027-01-10T12:09:00+00:00",
+  "readTime": "16 min read",
+  "products": [
+    {
+      "key": "scangauge-ii",
+      "score": 9.4,
+      "bestFor": "Seeing your truck's live MPG while you drive or tow"
+    },
+    {
+      "key": "rhino-usa-250-psi-digital-tire-gauge",
+      "score": 9.2,
+      "bestFor": "Checking truck tires before a load"
+    },
+    {
+      "key": "maxxhaul-70472-wheel-chocks",
+      "score": 9.0
+    },
+    {
+      "key": "obdlink-mx-plus",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>On fuel cost, the diesel vs gas truck question comes down to two percentages, and the calculator on this page works them out for your state and your two trucks. We matched every light-duty diesel pickup in EPA data since 2014 with the gas versions of the same truck, then priced both at AAA averages.</p><p>A diesel pickup wins on MPG every time, loses on cost per mile to nearly every engine that runs on regular, and beats every V8 that EPA lists on premium. If you already own one of the two, a {{link:scangauge-ii|live MPG gauge}} tells you whether your truck gets its rated number.</p>",
+  "directAnswer": "At December 12, 2026 prices, a gas truck on regular costs less to fuel than its diesel version in 47 states and the District of Columbia. AAA puts diesel 54.4% above regular, while the best 2026-2027 diesel pickup goes 41.2% farther per gallon in EPA ratings. Over 15,000 miles, a 24 MPG diesel costs $284 more than a 17 MPG gas V8 on regular, but $533 less than one on premium (our arithmetic).",
+  "keyTakeaways": [
+    "<b>The rule:</b> a diesel costs less per mile only if its MPG advantage beats the price gap, which is 54.4% over regular and 21.6% over premium at US averages.",
+    "<b>Current trucks:</b> the 2026-2027 Silverado and Sierra diesels cost $284 to $606 more a year to fuel than their regular-gas versions, and $533 to $773 less than their premium-gas V8s.",
+    "<b>States:</b> at 24 against 17 MPG, the diesel is cheaper per mile only in Hawaii, California and Nevada.",
+    "<b>Break-even:</b> diesel would have to fall to $4.85 a gallon to tie with a 17 MPG truck on $3.434 regular, or the diesel would need 26.3 MPG.",
+    "<b>CO2:</b> a gallon of diesel holds 14.5% more CO2, so in 37 of 89 matches since 2014 the diesel emits more per mile than the best gas version."
+  ],
+  "sections": [
+    {
+      "heading": "Is a diesel or a gas truck cheaper to fuel?",
+      "content": "<p>On regular gas, the gas truck is cheaper to fuel in 47 states and the District of Columbia. AAA's December 12, 2026 averages put diesel 54.4% above regular, and the best 2026-2027 diesel pickup goes 41.2% farther per gallon than a regular-gas version of the same truck (our analysis of EPA data).</p><p>That comparison is the whole decision on fuel. A diesel truck costs less per mile only when its MPG advantage, in percent, is larger than the price gap between the two fuels, in percent. Cost per mile is the price of a gallon divided by MPG.</p><p>Worked example with the 2027 Silverado 1500 2WD (our arithmetic): the diesel is rated 24 MPG combined, so a mile costs $5.303 &divide; 24 = $0.221. The 5.7-liter gas V8 is rated 17 MPG, so a mile costs $3.434 &divide; 17 = $0.202. Over 15,000 miles the diesel burns $3,314 of fuel and the gas truck $3,030. The diesel costs $284 more a year.</p><p>The rule works for any truck. Find your gas truck's MPG in the first column, then read the MPG a diesel would need to cost the same per mile.</p><div class=\"scroll\"><table><thead><tr><th>Gas truck's MPG</th><th>US average, against regular</th><th>Hawaii (smallest gap)</th><th>California</th><th>Ohio (largest gap)</th><th>US average, against premium</th></tr></thead><tbody><tr><td>14</td><td><b>21.6</b></td><td>18.2</td><td>19.1</td><td>24.9</td><td>17.0</td></tr><tr><td>15</td><td><b>23.2</b></td><td>19.5</td><td>20.5</td><td>26.7</td><td>18.2</td></tr><tr><td>16</td><td><b>24.7</b></td><td>20.8</td><td>21.9</td><td>28.5</td><td>19.5</td></tr><tr><td>17</td><td><b>26.3</b></td><td>22.1</td><td>23.2</td><td>30.3</td><td>20.7</td></tr><tr><td>18</td><td><b>27.8</b></td><td>23.4</td><td>24.6</td><td>32.0</td><td>21.9</td></tr><tr><td>19</td><td><b>29.3</b></td><td>24.7</td><td>26.0</td><td>33.8</td><td>23.1</td></tr><tr><td>20</td><td><b>30.9</b></td><td>26.0</td><td>27.3</td><td>35.6</td><td>24.3</td></tr><tr><td>21</td><td><b>32.4</b></td><td>27.3</td><td>28.7</td><td>37.4</td><td>25.5</td></tr><tr><td>22</td><td><b>34.0</b></td><td>28.6</td><td>30.1</td><td>39.2</td><td>26.8</td></tr></tbody></table></div><p>Engines that need premium change the answer. Diesel sits only 21.6% above premium, a gap every 2026-2027 diesel pickup clears. The calculator below does this for two trucks of your choice, with your state's prices.</p>"
+    },
+    {
+      "heading": "How does diesel vs gas fuel economy compare in the same truck?",
+      "content": "<p>A 2026-2027 diesel pickup is rated 5 to 8 MPG combined above a gas version of the same truck. In percent that is 25.0% to 33.3% more than the 2.7-liter turbo and 31.2% to 41.2% more than a V8 on regular (our analysis of EPA data as of November 2026).</p><figure class=\"diagram\"><img src=\"/assets/images/diesel-vs-gas-truck-price-gap-vs-mpg.webp\" alt=\"Diagram: how much farther a diesel Silverado goes per gallon against how much more diesel costs. 25.0% farther than the 2.7L turbo gas engine (25 vs 20 MPG) and 41.2% farther than the 5.7L V8 (24 vs 17 MPG). Price gap of diesel over regular: Hawaii 29.9%, California 36.7%, Nevada 39.3%, Alaska 41.7%, US average 54.4%, Ohio 78.0%.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>A diesel truck costs less per mile only where its MPG advantage is larger than the price gap between diesel and regular. EPA combined ratings and AAA prices on December 12, 2026 (our arithmetic).</figcaption></figure><p>Two pickups carry an EPA-rated diesel in these model years: the Chevrolet Silverado 1500 and the GMC Sierra 1500, both with the 3.0-liter six. Each row below matches the diesel with one gas engine of the same truck, drive and model year. Yearly fuel is 15,000 miles at AAA's national averages: $3.434 regular, $4.360 premium and $5.303 diesel.</p><div class=\"scroll\"><table><thead><tr><th>1500-series truck</th><th>Diesel 3.0L MPG</th><th>Gas engine and fuel</th><th>Gas MPG</th><th>Diesel goes farther by</th><th>Diesel fuel per year</th><th>Gas fuel per year</th><th>Diesel costs per year</th></tr></thead><tbody><tr><td>2027 Silverado and Sierra 2WD</td><td>24</td><td>5.7L, regular</td><td>17</td><td>+41.2%</td><td>$3,314</td><td>$3,030</td><td>$284 more</td></tr><tr><td>2027 Silverado 4WD</td><td>22</td><td>5.7L, regular</td><td>16</td><td>+37.5%</td><td>$3,616</td><td>$3,219</td><td>$396 more</td></tr><tr><td>2027 Sierra 4WD</td><td>21</td><td>5.7L, regular</td><td>16</td><td>+31.2%</td><td>$3,788</td><td>$3,219</td><td>$568 more</td></tr><tr><td>2027 Silverado 4WD</td><td>22</td><td>6.6L, premium</td><td>15</td><td>+46.7%</td><td>$3,616</td><td>$4,360</td><td><b>$744 less</b></td></tr><tr><td>2027 Sierra 4WD</td><td>21</td><td>6.6L, premium</td><td>15</td><td>+40.0%</td><td>$3,788</td><td>$4,360</td><td><b>$572 less</b></td></tr><tr><td>2026 Silverado and Sierra 2WD</td><td>25</td><td>2.7L, regular</td><td>20</td><td>+25.0%</td><td>$3,182</td><td>$2,576</td><td>$606 more</td></tr><tr><td>2026 Silverado and Sierra 2WD</td><td>25</td><td>5.3L, regular</td><td>18</td><td>+38.9%</td><td>$3,182</td><td>$2,862</td><td>$320 more</td></tr><tr><td>2026 Silverado 4WD</td><td>24</td><td>2.7L, regular</td><td>19</td><td>+26.3%</td><td>$3,314</td><td>$2,711</td><td>$603 more</td></tr><tr><td>2026 Sierra 4WD</td><td>24</td><td>2.7L, regular</td><td>18</td><td>+33.3%</td><td>$3,314</td><td>$2,862</td><td>$453 more</td></tr><tr><td>2026 Silverado and Sierra 4WD</td><td>24</td><td>5.3L, regular</td><td>17</td><td>+41.2%</td><td>$3,314</td><td>$3,030</td><td>$284 more</td></tr><tr><td>2026 Silverado 4WD</td><td>24</td><td>6.2L, premium</td><td>17</td><td>+41.2%</td><td>$3,314</td><td>$3,847</td><td><b>$533 less</b></td></tr><tr><td>2026 Sierra 4WD</td><td>24</td><td>6.2L, premium</td><td>16</td><td>+50.0%</td><td>$3,314</td><td>$4,088</td><td><b>$773 less</b></td></tr></tbody></table></div><p>Against the regular-gas engines the diesel costs $284 to $606 more a year, in every one of the 12 matches. Against the V8s that EPA lists on premium it costs $533 to $773 less, in all four. A higher MPG number does not settle the bill; the grade on the pump does.</p><p>The 2027 rows flatter the diesel. This copy of the data has no 2027 rating yet for the 2.7-liter turbo, the most efficient gas engine in both 2026 trucks, so the 2027 diesel is compared only with V8s. If that engine is your alternative, use the 2026 rows.</p><p>These are EPA combined ratings, a mix of city and highway driving. Speed, weather and load move both trucks away from them; see our guide to the <a href=\"/best-driving-speed-for-fuel-economy-in-pickup-trucks/\">best driving speed for a pickup</a>. For hybrids and smaller pickups, see the <a href=\"/most-fuel-efficient-trucks/\">ranking of the most fuel efficient trucks</a>.</p>"
+    },
+    {
+      "heading": "In which states does a diesel truck cost less per mile?",
+      "content": "<p>Three: Hawaii, California and Nevada. There, a 24 MPG diesel costs less per mile than a 17 MPG truck on regular, by $389, $147 and $50 over 15,000 miles. Everywhere else the gas truck is cheaper (our arithmetic from AAA prices on December 12, 2026).</p><p>What matters is the ratio of the two prices, not the level. Hawaii and California have the highest diesel prices in the country, yet the diesel wins there because regular is expensive too: the gap is 29.9% in Hawaii and 36.7% in California. Ohio has the cheapest regular in the table and the widest gap, 78.0%, so the same diesel costs $664 more a year there. Texas comes out at $338 more. Alaska is close to a tie at $12.</p><div class=\"scroll\"><table><thead><tr><th>State</th><th>Regular</th><th>Diesel</th><th>Diesel costs more per gallon by</th><th>24 MPG diesel against 17 MPG gas, per year</th></tr></thead><tbody><tr><td>Hawaii</td><td>$5.543</td><td>$7.203</td><td>29.9%</td><td><b>$389 less</b></td></tr><tr><td>California</td><td>$5.222</td><td>$7.137</td><td>36.7%</td><td><b>$147 less</b></td></tr><tr><td>Nevada</td><td>$4.380</td><td>$6.103</td><td>39.3%</td><td><b>$50 less</b></td></tr><tr><td>Alaska</td><td>$3.947</td><td>$5.592</td><td>41.7%</td><td>$12 more</td></tr><tr><td>Montana</td><td>$3.315</td><td>$4.725</td><td>42.5%</td><td>$28 more</td></tr><tr><td>Illinois</td><td>$3.635</td><td>$5.338</td><td>46.8%</td><td>$129 more</td></tr><tr><td>Washington</td><td>$4.242</td><td>$6.264</td><td>47.7%</td><td>$172 more</td></tr><tr><td>Oregon</td><td>$3.887</td><td>$5.804</td><td>49.3%</td><td>$198 more</td></tr><tr><td>New Mexico</td><td>$3.264</td><td>$4.901</td><td>50.1%</td><td>$183 more</td></tr><tr><td>Kansas</td><td>$3.054</td><td>$4.626</td><td>51.5%</td><td>$196 more</td></tr><tr><td>Arizona</td><td>$3.634</td><td>$5.504</td><td>51.5%</td><td>$234 more</td></tr><tr><td>Michigan</td><td>$3.547</td><td>$5.387</td><td>51.9%</td><td>$237 more</td></tr><tr><td>Nebraska</td><td>$3.152</td><td>$4.786</td><td>51.9%</td><td>$211 more</td></tr><tr><td>Vermont</td><td>$3.668</td><td>$5.589</td><td>52.4%</td><td>$257 more</td></tr><tr><td>Colorado</td><td>$3.124</td><td>$4.762</td><td>52.5%</td><td>$220 more</td></tr><tr><td>Oklahoma</td><td>$2.909</td><td>$4.442</td><td>52.7%</td><td>$210 more</td></tr><tr><td>Wyoming</td><td>$3.394</td><td>$5.203</td><td>53.3%</td><td>$257 more</td></tr><tr><td>South Carolina</td><td>$3.165</td><td>$4.855</td><td>53.4%</td><td>$242 more</td></tr><tr><td><b>US average</b></td><td>$3.434</td><td>$5.303</td><td>54.4%</td><td>$284 more</td></tr><tr><td>South Dakota</td><td>$3.054</td><td>$4.719</td><td>54.5%</td><td>$254 more</td></tr><tr><td>North Carolina</td><td>$3.211</td><td>$4.986</td><td>55.2%</td><td>$282 more</td></tr><tr><td>New Jersey</td><td>$3.529</td><td>$5.480</td><td>55.3%</td><td>$312 more</td></tr><tr><td>Utah</td><td>$3.322</td><td>$5.163</td><td>55.4%</td><td>$296 more</td></tr><tr><td>Mississippi</td><td>$3.164</td><td>$4.950</td><td>56.5%</td><td>$302 more</td></tr><tr><td>Florida</td><td>$3.329</td><td>$5.212</td><td>56.5%</td><td>$320 more</td></tr><tr><td>North Dakota</td><td>$3.131</td><td>$4.902</td><td>56.6%</td><td>$301 more</td></tr><tr><td>Iowa</td><td>$3.003</td><td>$4.715</td><td>57.0%</td><td>$297 more</td></tr><tr><td>Idaho</td><td>$3.307</td><td>$5.206</td><td>57.4%</td><td>$336 more</td></tr><tr><td>New York</td><td>$3.741</td><td>$5.928</td><td>58.5%</td><td>$404 more</td></tr><tr><td>Missouri</td><td>$3.006</td><td>$4.769</td><td>58.7%</td><td>$329 more</td></tr><tr><td>Minnesota</td><td>$3.118</td><td>$4.949</td><td>58.7%</td><td>$342 more</td></tr><tr><td>Pennsylvania</td><td>$3.764</td><td>$5.981</td><td>58.9%</td><td>$417 more</td></tr><tr><td>Texas</td><td>$2.971</td><td>$4.734</td><td>59.4%</td><td>$338 more</td></tr><tr><td>District of Columbia</td><td>$3.894</td><td>$6.206</td><td>59.4%</td><td>$443 more</td></tr><tr><td>New Hampshire</td><td>$3.486</td><td>$5.559</td><td>59.5%</td><td>$399 more</td></tr><tr><td>Indiana</td><td>$3.451</td><td>$5.505</td><td>59.5%</td><td>$396 more</td></tr><tr><td>Rhode Island</td><td>$3.411</td><td>$5.450</td><td>59.8%</td><td>$397 more</td></tr><tr><td>Louisiana</td><td>$3.066</td><td>$4.906</td><td>60.0%</td><td>$361 more</td></tr><tr><td>Connecticut</td><td>$3.618</td><td>$5.802</td><td>60.4%</td><td>$434 more</td></tr><tr><td>Maine</td><td>$3.495</td><td>$5.608</td><td>60.4%</td><td>$421 more</td></tr><tr><td>Massachusetts</td><td>$3.506</td><td>$5.641</td><td>60.9%</td><td>$432 more</td></tr><tr><td>Alabama</td><td>$3.129</td><td>$5.059</td><td>61.7%</td><td>$401 more</td></tr><tr><td>Maryland</td><td>$3.366</td><td>$5.484</td><td>62.9%</td><td>$458 more</td></tr><tr><td>Kentucky</td><td>$3.122</td><td>$5.090</td><td>63.0%</td><td>$427 more</td></tr><tr><td>Tennessee</td><td>$3.102</td><td>$5.065</td><td>63.3%</td><td>$429 more</td></tr><tr><td>Wisconsin</td><td>$3.076</td><td>$5.051</td><td>64.2%</td><td>$443 more</td></tr><tr><td>Arkansas</td><td>$2.940</td><td>$4.831</td><td>64.3%</td><td>$425 more</td></tr><tr><td>Virginia</td><td>$3.382</td><td>$5.565</td><td>64.6%</td><td>$494 more</td></tr><tr><td>West Virginia</td><td>$3.410</td><td>$5.613</td><td>64.6%</td><td>$499 more</td></tr><tr><td>Delaware</td><td>$3.300</td><td>$5.444</td><td>65.0%</td><td>$491 more</td></tr><tr><td>Georgia</td><td>$2.945</td><td>$4.905</td><td>66.5%</td><td>$467 more</td></tr><tr><td>Ohio</td><td>$2.887</td><td>$5.138</td><td>78.0%</td><td>$664 more</td></tr></tbody></table></div><p>The table uses the diesel's strongest regular-gas match, 24 against 17 MPG. Against the 2.7-liter turbo in the 2026 trucks the list shrinks to one case: the GMC Sierra 4WD, 24 against 18 MPG, in Hawaii. Against the premium-fuel V8s it covers all 50 states and the District of Columbia.</p><p>Pump prices move daily, and the gap between two fuels can move faster than either price. Before you decide, type your local prices into the calculator. For a single trip, our <a href=\"/gas-cost-calculator/\">trip gas calculator</a> adds the effect of speed.</p>"
+    },
+    {
+      "heading": "Did older diesel pickups beat their gas versions?",
+      "content": "<p>Rarely. Since 2014, EPA data holds 216 matches between a diesel pickup and a gas engine offered in the same truck, drive and model year. At today's prices the diesel costs less per mile in 33 of them, and 31 of those beat an engine that EPA lists on premium or midgrade (our analysis of EPA data).</p><div class=\"scroll\"><table><thead><tr><th>Fuel EPA lists for the gas engine</th><th>Matches, 2014-2027</th><th>Diesel costs less per mile at US prices</th></tr></thead><tbody><tr><td>Regular</td><td>174</td><td>2</td></tr><tr><td>Midgrade (Ram 1500 5.7-liter V8)</td><td>26</td><td>15</td></tr><tr><td>Premium (Silverado and Sierra V8s)</td><td>16</td><td>16</td></tr></tbody></table></div><p>The two wins over regular are the 2020 and 2021 Silverado 2WD, rated 27 MPG, against the old 4.3-liter V6, rated 17 MPG. The saving is $84 a year (our arithmetic). Used-truck shoppers who compare a diesel with the most efficient gas engine of the same truck find no match in which the diesel is cheaper at US prices.</p><div class=\"scroll\"><table><thead><tr><th>Pickup</th><th>Model years with a diesel</th><th>Diesel combined MPG</th><th>Best gas version, combined MPG</th><th>Diesel ahead by</th><th>Matches where the diesel emits more CO2</th></tr></thead><tbody><tr><td>Ram 1500</td><td>2014-2023</td><td>22 to 26</td><td>19 to 22</td><td>3 to 4 MPG</td><td>3 of 19</td></tr><tr><td>Ford F-150</td><td>2018-2021</td><td>23 to 25</td><td>20 to 22</td><td>2 to 4 MPG</td><td>6 of 7</td></tr><tr><td>Jeep Gladiator</td><td>2021-2023</td><td>24</td><td>19</td><td>5 MPG</td><td>0 of 3</td></tr><tr><td>Chevrolet Colorado</td><td>2016-2022</td><td>22 to 25</td><td>21 to 22</td><td>1 to 3 MPG</td><td>14 of 14</td></tr><tr><td>GMC Canyon</td><td>2016-2022</td><td>22 to 25</td><td>21 to 22</td><td>1 to 3 MPG</td><td>14 of 14</td></tr><tr><td>Chevrolet Silverado 1500</td><td>2020-2027</td><td>22 to 27</td><td>16 to 21</td><td>4 to 7 MPG</td><td>0 of 16</td></tr><tr><td>GMC Sierra 1500</td><td>2020-2027</td><td>21 to 26</td><td>16 to 21</td><td>4 to 7 MPG</td><td>0 of 16</td></tr></tbody></table></div><p>The choice has also narrowed. EPA rated a diesel in seven pickups for 2021 and in two for each year from 2024 to 2027. The 2016-2022 Colorado and Canyon diesels led their best gas versions by 1 to 3 MPG; our <a href=\"/chevy-colorado-mpg/\">Chevy Colorado MPG by year</a> covers that truck in detail.</p><p>The Silverado 2WD diesel itself has slipped from 27 MPG (2020-2021) to 26 (2022-2025), 25 (2026) and 24 (2027). The last step shows in the unadjusted lab results as well: city fell from 29.9 to 28.1 MPG and highway from 44.6 to 40.5 between 2026 and 2027. The data does not say why.</p>"
+    },
+    {
+      "heading": "How many miles until a diesel truck pays for itself?",
+      "content": "<p>At US average prices a light-duty diesel never pays back on fuel against a regular-gas engine, because it costs more per mile from the first mile. In Hawaii, a $995 diesel option over the 5.3-liter V8 pays back in about 38,300 miles; in California it takes about 101,500 miles (our arithmetic).</p><p>Payback miles are the extra purchase price divided by the fuel saving per mile. The engine prices below are the ones three publications report, not prices we read from Chevrolet or Ford directly. Check a current window sticker before you buy.</p><div class=\"scroll\"><table><thead><tr><th>Truck</th><th>What the diesel adds to the price</th><th>EPA combined MPG, diesel and gas</th><th>Payback on fuel at US prices</th><th>Payback in the cheapest-diesel states</th></tr></thead><tbody><tr><td>2026 Silverado 1500 LTZ, over the 5.3L V8</td><td>$995 (Road Ethos)</td><td>24 and 17 (4WD)</td><td>Never</td><td>Hawaii 38,300 miles, California 101,500 miles, Nevada 296,500 miles</td></tr><tr><td>2026 Silverado 1500 LT 2WD, over its standard engine</td><td>$2,390 (The Autopian)</td><td>25 and 20 (2.7L turbo)</td><td>Never</td><td>Never</td></tr></tbody></table></div><p>At 15,000 miles a year, that is 2.6 years in Hawaii and 6.8 years in California. The Autopian adds that the diesel on its 2026 LT also required a $655 seat upgrade, which our figure leaves out. For the $2,390 option to pay back within 100,000 miles at $3.434 regular, diesel would have to sell for $3.695, only 26.1 cents above regular (our arithmetic).</p><h3>Is a diesel F-250 or 2500 worth it over gas?</h3><p>EPA data cannot answer that one. EPA's pickup classes stop at 8,500 lb gross vehicle weight rating, and the dataset holds no F-250, F-350, 2500 or 3500 pickup after model year 2005. Any MPG you see for these trucks comes from owners or road tests, not from an EPA label.</p><p>You can still work out the target. If the gas truck gets 10 MPG on regular, a diesel needs 15.4 MPG just to match its fuel cost at US prices. To earn back its price over 150,000 miles as well, it needs far more (our arithmetic; 10 MPG and 150,000 miles are examples).</p><div class=\"scroll\"><table><thead><tr><th>Heavy-duty truck</th><th>What the diesel adds</th><th>Saving needed per mile</th><th>Diesel MPG needed if the gas truck gets 10 MPG</th></tr></thead><tbody><tr><td>2026 Silverado 2500 HD WT, regular cab 2WD</td><td>$9,990 (The Autopian)</td><td>6.7 cents</td><td>19.2</td></tr><tr><td>2027 Silverado HD, over the 6.6L gas V8</td><td>$11,400 (Motor1)</td><td>7.6 cents</td><td>19.8</td></tr><tr><td>2026 Ford F-250 XL, regular cab 2WD, 6.7L High Output</td><td>$13,495 (The Autopian)</td><td>9.0 cents</td><td>20.9</td></tr></tbody></table></div><p>Heavy-duty buyers usually have other reasons, such as towing weight, and those are fair reasons. Fuel savings alone do not cover the option at December 2026 prices within 150,000 miles unless your diesel gets about twice the MPG of your gas truck.</p><p>Use numbers from your own route. A live gauge on the OBD-II port shows what a truck really gets with your load.</p>{{product:scangauge-ii}}"
+    },
+    {
+      "heading": "What are the pros and cons of a diesel truck beyond fuel cost?",
+      "content": "<p>The diesel's pros are more miles per gallon, strong torque and a lower fuel bill than a V8 on premium. Its cons are the fuel price, the option price, one more fluid to refill and extra service items. On towing, the top rating of the 2027 Silverado 1500 belongs to a gas V8.</p><p>GM Canada's specifications for the 2027 Silverado 1500 give the 5.7-liter gas V8 the highest trailering rating, 13,700 lb against 12,000 lb for the diesel, although the diesel makes more torque than that V8.</p><div class=\"scroll\"><table><thead><tr><th>2027 Silverado 1500 engine</th><th>Horsepower</th><th>Torque</th><th>Maximum trailering</th><th>Maximum payload</th></tr></thead><tbody><tr><td>2.7L TurboMax gas</td><td>350</td><td>455 lb-ft</td><td>9,400 lb</td><td>2,340 lb</td></tr><tr><td>3.0L Duramax diesel</td><td>305</td><td>495 lb-ft</td><td>12,000 lb</td><td>1,870 lb</td></tr><tr><td>5.7L V8 gas</td><td>402</td><td>428 lb-ft</td><td>13,700 lb</td><td>2,170 lb</td></tr><tr><td>6.6L V8 gas</td><td>481</td><td>501 lb-ft</td><td>9,700 lb</td><td>1,510 lb</td></tr></tbody></table></div><p>Each maximum belongs to a different cab, bed and drive, so check the label on the exact truck. In the crew cab with 2WD and the 5-foot-6 bed, the diesel weighs 5,230 lb, 150 lb more than the 5.7-liter V8. See <a href=\"/how-much-weight-does-it-take-to-reduce-mpg/\">how much weight it takes to reduce MPG</a> for what extra pounds do to mileage.</p>{{product:maxxhaul-70472-wheel-chocks}}<ul><li><b>Diesel exhaust fluid.</b> A diesel pickup sprays DEF into the exhaust to cut nitrogen oxides. A GM service bulletin says use follows engine load, so it is better compared with fuel burned than with miles, and that towing raises it. A 2011 GM presentation put it at 1 to 1.25% of the diesel used by that year's Duramax. On 625 gallons of diesel a year that would be 6.25 to 7.81 gallons (our arithmetic), and GM says newer trucks use more.</li><li><b>Service.</b> Road Ethos, citing the Silverado owner's manual, lists a fuel filter every 30,000 miles or two years and an oil pump belt at 200,000 miles. It also reports the manual's warning that repeated short trips can stop the particulate filter from cleaning itself.</li><li><b>Fuel tax.</b> EIA puts the federal excise tax on highway diesel at 24.40 cents a gallon, 6 cents above gasoline. That is a small part of the $1.869 gap between the two national averages.</li></ul><h3>Does a diesel truck emit less CO2 than a gas truck?</h3><p>The current ones do, by 9.5% to 19.5% per mile against the best gas version, in EPA's 2026-2027 ratings. Older ones often did not: in 37 of 89 truck, drive and year matches since 2014, the diesel emits more CO2 per mile than the best gas version, including all 28 Colorado and Canyon matches (our analysis of EPA data).</p><p>The reason is carbon per gallon. EPA counts 10,180 grams of CO2 for a gallon of diesel and 8,887 grams for a gallon of gasoline, which is 14.5% more. A diesel truck therefore has to beat the gas truck by about 14.5% in MPG before it emits less.</p><h3>So which one fits you?</h3><ul><li><b>Your alternative is a V8 on premium:</b> the diesel costs less per mile in every state, at December 2026 prices.</li><li><b>Your alternative is a V8 on regular:</b> the diesel wins on fuel in Hawaii, in California for all but the 2027 Sierra 4WD, and in Nevada at 24 against 17 MPG. Nowhere else.</li><li><b>Your alternative is the 2.7-liter turbo:</b> the gas truck costs less to fuel almost everywhere, and it carries the highest payload rating in the table above.</li><li><b>You want the highest trailering rating in a 2027 Silverado 1500:</b> that is the 5.7-liter gas V8.</li></ul>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We matched diesel and gas versions of the same pickup in the EPA and DOE fuel economy data (copy of November 29, 2026) and priced them with AAA averages for December 12, 2026. Anyone can repeat it from those two sources.</p><ul><li><b>Trucks.</b> Rows in EPA's small and standard pickup classes with a diesel version, model years 2014 to 2027: seven nameplates, 89 combinations of truck, drive and model year.</li><li><b>Matching.</b> Same make, model, drive (2WD or 4WD) and model year, automatic transmissions only. EPA lists no cab style, so cabs are not matched. For each engine we took its best-rated listing and left out off-road and special-economy trims such as ZR2, AT4X, mud-terrain, HFE and Trail Boss.</li><li><b>Gas versions.</b> 216 matches cover every gas engine; 89 use only the best-rated one. Flex-fuel trucks count at their gasoline rating. Ram's eTorque engines, which EPA files as hybrids, count as gas versions, because the current-body Ram's V6 appears in the data only in that form. The Ford F-150 full hybrid does not count.</li><li><b>Fuel cost.</b> 15,000 miles &divide; combined MPG &times; price: $3.434 regular, $3.977 midgrade, $4.360 premium, $5.303 diesel. State figures use AAA's state averages. All model years are priced at the same December 2026 averages.</li><li><b>CO2.</b> EPA's tailpipe grams per mile for each listing. Fuel production is not included.</li><li><b>Limits.</b> EPA labels are standardized estimates, and we did not drive or tow with these trucks. Payback counts fuel only: no resale value, service, DEF, insurance or finance cost. Engine prices come from the publications named, not from the makers directly.</li></ul>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/diesel-vs-gas-truck-infographic.webp",
+    "width": 1200,
+    "height": 3856,
+    "alt": "Infographic: diesel vs gas truck cost per mile from EPA data and AAA prices on December 12, 2026. A 24 MPG diesel pickup costs $284 more a year to fuel than a 17 MPG gas V8 on regular. 2026 Silverado 4WD fuel per year: 2.7L turbo $2,711, 5.3L V8 $3,030, 3.0L diesel $3,314, 6.2L V8 on premium $3,847. The diesel beats a regular-gas engine in 2 of 174 matches and a premium one in 16 of 16. It is cheaper per mile in Hawaii, California and Nevada.",
+    "caption": "What a diesel pickup costs to fuel against the gas versions of the same truck, by engine and by state, and what the diesel engine adds to the price."
+  },
+  "faqs": [
+    {
+      "question": "How much better MPG does a diesel truck need to beat gas?",
+      "answer": "At AAA's December 12, 2026 averages, a diesel truck needs 54.4% more MPG than a truck on regular, or 21.6% more than a truck on premium, to cost the same per mile. For a 17 MPG gas truck on regular that means a diesel rated about 26.3 MPG (our arithmetic)."
+    },
+    {
+      "question": "What diesel price makes a diesel truck cheaper than gas?",
+      "answer": "With regular at $3.434, a 24 MPG diesel ties with a 17 MPG gas truck when diesel costs $4.85 a gallon. A 25 MPG diesel ties with a 20 MPG gas truck at $4.29. AAA's national diesel average on December 12, 2026 was $5.303 (our arithmetic)."
+    },
+    {
+      "question": "Which half-ton trucks still offer a diesel engine?",
+      "answer": "In EPA data for model years 2024 to 2027, only the Chevrolet Silverado 1500 and the GMC Sierra 1500 have a rated diesel, the 3.0-liter six-cylinder. In 2021 there were seven, including the Ram 1500, Ford F-150, Jeep Gladiator, Chevrolet Colorado and GMC Canyon."
+    },
+    {
+      "question": "Does the Ford F-250 have an EPA MPG rating?",
+      "answer": "No. EPA's pickup classes stop at 8,500 lb gross vehicle weight rating, and the fuel economy data holds no F-250 for recent model years, gas or diesel. The same goes for the Ram 2500 and Silverado 2500 HD. MPG figures for those trucks come from owners or road tests."
+    },
+    {
+      "question": "Why is diesel more expensive than gas?",
+      "answer": "EIA gives three reasons: high demand for diesel and other distillate fuels, the added cost of making lower-sulfur diesel, and a federal excise tax 6 cents a gallon above gasoline's. EIA says diesel has cost more than regular almost continuously since September 2004."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026): ratings, CO2 and fuel grade for every pickup, 1984-2027",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "fueleconomy.gov web services data description: pickup size classes by gross vehicle weight rating, up to 8,500 lb",
+      "url": "https://www.fueleconomy.gov/feg/ws/index.shtml"
+    },
+    {
+      "name": "AAA: state averages for regular, premium and diesel, December 12, 2026",
+      "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+    },
+    {
+      "name": "AAA: national averages on 12/12/26 (regular $3.4339, midgrade $3.9768, premium $4.3603, diesel $5.3025)",
+      "url": "https://gasprices.aaa.com/"
+    },
+    {
+      "name": "EPA: Greenhouse gas emissions from a typical passenger vehicle (8,887 g CO2 per gallon of gasoline, 10,180 g per gallon of diesel)",
+      "url": "https://www.epa.gov/greenvehicles/greenhouse-gas-emissions-typical-passenger-vehicle"
+    },
+    {
+      "name": "EIA: Why are diesel fuel prices higher than gasoline prices?",
+      "url": "https://www.eia.gov/tools/faqs/faq.php?id=9&t=9"
+    },
+    {
+      "name": "GM Canada: 2027 Chevrolet Silverado 1500 specifications (power, torque, trailering, payload, curb weight)",
+      "url": "https://news.gm.ca/en/home.detail.html/Pages/news/ca/en/2026/jun/0616_2027-silverado-1500-most-powerful-ever.html"
+    },
+    {
+      "name": "GM service bulletin 20-NA-082 (August 2023), filed with NHTSA: diesel exhaust fluid usage",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10241853-0001.pdf"
+    },
+    {
+      "name": "General Motors: 2011 diesel emissions update (DEF use of 1 to 1.25% of diesel fuel), on EPA's archive site",
+      "url": "https://archive.epa.gov/region5/midwestcleandiesel/web/pdf/gm_2011_diesel_emissions.pdf"
+    },
+    {
+      "name": "The Autopian: 2026 prices of the diesel engine in the Silverado 1500 LT, Silverado 2500 HD WT and Ford F-250 XL",
+      "url": "https://www.theautopian.com/the-cheapest-new-diesel-pickup-truck-in-america-gets-28-mpg-and-heres-what-you-get-when-you-buy-it/"
+    },
+    {
+      "name": "Road Ethos: 2026 Silverado 1500 LTZ, Duramax diesel against the 5.3L V8 (option price, service intervals from the owner's manual)",
+      "url": "https://roadethos.com/car-buying/2026-chevrolet-silverado-1500-duramax-diesel-vs-5-3l-v8-which-engine-makes-more-sense-for-the-long-haul"
+    },
+    {
+      "name": "Motor1: price of the diesel option in the 2027 Silverado HD",
+      "url": "https://motor1.com/news/811176/2027-silverado-hd-diesel-price"
+    },
+    {
+      "name": "Matches, costs per mile, state comparison and payback: Get Eco Driver analysis of the EPA data and AAA prices"
+    }
+  ]
+}
