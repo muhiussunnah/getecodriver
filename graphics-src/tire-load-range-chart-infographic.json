@@ -1,0 +1,158 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/tire-load-range-chart-infographic.webp",
+  "slug": "tire-load-range-chart",
+  "kicker": "Tire load range",
+  "title": "What load range C, D and E really mean",
+  "subtitle": "Pressure by tire type, pounds in one size, and what to match on a new tire.",
+  "hero": {
+    "value": "−24%",
+    "label": "load an LT tire carries at 35 psi, against a P tire of the same size",
+    "note": "Median of 57 sizes. Our analysis of Toyo load tables."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Pressure at maximum load",
+      "icon": "layers",
+      "columns": [
+        "Load range",
+        "Ply rating",
+        "LT to 295 mm",
+        "LT over 295 mm",
+        "ST trailer"
+      ],
+      "rows": [
+        [
+          "C",
+          "6",
+          "50 psi",
+          "35 psi",
+          "50 psi"
+        ],
+        [
+          "D",
+          "8",
+          "65 psi",
+          "50 psi",
+          "65 psi"
+        ],
+        [
+          "E",
+          "10",
+          "80 psi",
+          "65 psi",
+          "80 psi"
+        ]
+      ],
+      "note": "Not pressures to set. LT: Toyo tables. ST: Maxxis M8008 Plus. Passenger tires: 35 or 36 psi (SL), 41 or 42 psi (XL)."
+    },
+    {
+      "type": "bars",
+      "title": "One size, five load ranges: 245/75R16",
+      "icon": "drop",
+      "unit": "",
+      "max": 3500,
+      "items": [
+        {
+          "label": "SL, 35 psi",
+          "value": 2271,
+          "text": "2,271 lb",
+          "tone": "green"
+        },
+        {
+          "label": "XL, 41 psi",
+          "value": 2469,
+          "text": "2,469 lb",
+          "tone": "green"
+        },
+        {
+          "label": "C, 50 psi",
+          "value": 2205,
+          "text": "2,205 lb",
+          "tone": "teal"
+        },
+        {
+          "label": "D, 65 psi",
+          "value": 2623,
+          "text": "2,623 lb",
+          "tone": "teal"
+        },
+        {
+          "label": "E, 80 psi",
+          "value": 3042,
+          "text": "3,042 lb",
+          "tone": "teal"
+        }
+      ],
+      "note": "SL and XL are P tires. C, D and E are LT tires. Pounds per tire, single wheel."
+    },
+    {
+      "type": "compare",
+      "title": "Two F-150 versions, one axle rule",
+      "icon": "car",
+      "left": {
+        "title": "Hybrid, 2022",
+        "icon": "check",
+        "tone": "green",
+        "value": "+861 lb",
+        "caption": "Spare on the rear axle",
+        "points": [
+          "275/65R18 116T",
+          "7,350 lb GVWR"
+        ]
+      },
+      "right": {
+        "title": "Lightning, 2022",
+        "icon": "alert",
+        "tone": "amber",
+        "value": "+71 lb",
+        "caption": "Spare on the rear axle",
+        "points": [
+          "275/60R20 115T",
+          "8,250 lb GVWR"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Match these four when you replace a tire",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Type",
+          "text": "P, LT or ST. Each has its own load table.",
+          "icon": "check"
+        },
+        {
+          "title": "Size",
+          "text": "As printed on the door placard.",
+          "icon": "check"
+        },
+        {
+          "title": "Load index",
+          "text": "Equal to the original or higher.",
+          "icon": "check"
+        },
+        {
+          "title": "Load range",
+          "text": "The same letter or higher, never lower.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Stronger tires do not raise your limits",
+      "icon": "law",
+      "tone": "red",
+      "text": "The GVWR and axle ratings on the door label stay the same, whatever tires you fit."
+    }
+  ],
+  "sources": [
+    "Toyo Tires: load inflation tables (2017 edition)",
+    "Maxxis M8008 Plus ST load table",
+    "NHTSA crash test reports 14353 and 14307; FMVSS No. 110",
+    "Mazda and Kia owner's manuals; Les Schwab"
+  ]
+}

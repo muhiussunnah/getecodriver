@@ -1,0 +1,86 @@
+{
+  "file": "../assets/images/tire-load-range-chart-same-size.webp",
+  "slug": "tire-load-range-chart",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Tire load range",
+  "title": "Load range E needs 80 psi to carry its full load",
+  "subtitle": "Maximum load of one 245/75R16 tire in five load ranges, and at 35 psi (Toyo load tables, 2017 edition).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Pounds per tire at full rated pressure",
+          "type": "bars",
+          "unit": "",
+          "max": 3700,
+          "items": [
+            {
+              "label": "P tire, SL, 35 psi",
+              "value": 2271,
+              "tone": "ok",
+              "text": "2,271"
+            },
+            {
+              "label": "P tire, XL, 41 psi",
+              "value": 2469,
+              "tone": "ok",
+              "text": "2,469"
+            },
+            {
+              "label": "LT tire, C, 50 psi",
+              "value": 2205,
+              "tone": "teal",
+              "text": "2,205"
+            },
+            {
+              "label": "LT tire, D, 65 psi",
+              "value": 2623,
+              "tone": "teal",
+              "text": "2,623"
+            },
+            {
+              "label": "LT tire, E, 80 psi",
+              "value": 3042,
+              "tone": "teal",
+              "text": "3,042"
+            }
+          ]
+        },
+        {
+          "title": "The same size at 35 psi",
+          "type": "stats",
+          "items": [
+            {
+              "value": "2,271 lb",
+              "label": "P tire, standard load",
+              "tone": "ok"
+            },
+            {
+              "value": "1,700 lb",
+              "label": "LT tire, load range C, D or E",
+              "tone": "red"
+            },
+            {
+              "value": "571 lb",
+              "label": "less per LT tire at 35 psi",
+              "tone": "red"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Remember:",
+      "text": "The door placard and owner's manual decide your tire type and pressure.",
+      "tone": "gray"
+    }
+  ],
+  "source": "Toyo Tires, Application of Load Inflation Tables. P and LT tires use different load tables."
+}

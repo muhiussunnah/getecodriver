@@ -1,0 +1,205 @@
+{
+  "slug": "tire-load-range-chart",
+  "title": "Tire Load Range Chart: SL, XL, C, D and E in Pounds and PSI",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "calculator": "tire-code",
+  "calculatorOptions": {
+    "title": "Tire load range and load index reader",
+    "help": "Type the code from your sidewall, size first, then the load index, speed letter and load range, such as LT265/70R17 121/118Q E, P245/75R16 109S or ST225/75R15 113/108N D. Put a tire you are thinking of buying in the second box. The tool compares maximum loads and does not know your pressure. If you go from a P tire to an LT tire, it reminds you that the LT tire needs more air to carry the same load. The pressure it shows is where a tire reaches its maximum load, not one to set.",
+    "note": "The starting codes are the factory tire of a 2024 Chevrolet Silverado 2500 (NHTSA test report 15299) and a load range D tire in the same size. The loads are maximums, not the load at your placard pressure. The four-tire total does not check each axle, so compare two tires with each GAWR on the door label. Load indexes: UN Regulations 30 and 54, as published in Australian Design Rules 23/03 and 96/00. Pounds are kilograms × 2.20462, rounded, so a sidewall can differ. Load range letters: Toyo. Light truck pressures: FMVSS No. 138, which gives 51 psi for C where tire makers print 50, and Toyo's tables for LT tires wider than 295 mm. Trailer pressures: the Maxxis M8008 Plus table. On an SUV, van, pickup or trailer, passenger tires count at their rating divided by 1.10 (FMVSS No. 110). Your door placard, owner's manual and sidewall overrule this tool.",
+    "code": "LT265/70R17 121/118Q E",
+    "compare": "LT265/70R17 118/115S D",
+    "gvwr": 10000,
+    "vehicle": "truck",
+    "first": "load",
+    "trailerPsi": {
+      "B": 35,
+      "C": 50,
+      "D": 65,
+      "E": 80
+    }
+  },
+  "description": "Tire load range chart for P, LT and ST tires, with load index in lb and kg. At 35 psi, LT tires carry less than P tires in all 57 sizes compared.",
+  "datePublished": "2027-01-16T12:21:00+00:00",
+  "dateModified": "2027-01-16T12:21:00+00:00",
+  "readTime": "15 min read",
+  "products": [
+    {
+      "key": "rhino-usa-250-psi-digital-tire-gauge",
+      "score": 9.3,
+      "bestFor": "Load range D and E tires that run 65 to 80 psi"
+    },
+    {
+      "key": "jaco-elitepro-digital-tire-gauge",
+      "score": 9.1,
+      "bestFor": "Cars, SUVs and trailers up to 100 psi"
+    },
+    {
+      "key": "milton-mil507kit-digital-inflator-gauge",
+      "score": 8.9
+    }
+  ],
+  "intro": "<p>This page decodes the load range and load index on your sidewall, in pounds and psi, and checks a replacement tire against the original. It keeps passenger, light truck and trailer tires apart, because each has its own load table.</p><p>The finding that matters most: a load range E tire is not stronger at your old pressure. At 35 psi, LT tires carried less than P tires in all 57 sizes we compared, by 24% at the median. If your truck runs LT tires, you need a gauge that reads well past 80 psi, such as this {{link:rhino-usa-250-psi-digital-tire-gauge|250 psi digital tire gauge}}.</p>",
+  "directAnswer": "Tire load range letters show the pressure at which a tire reaches its maximum load. Most light truck (LT) tires reach it at 50 psi for C (6-ply rating), 65 psi for D (8-ply) and 80 psi for E (10-ply). Standard load passenger tires reach it at 35 or 36 psi and XL tires at 41 or 42 psi. LT tires wider than 295 mm peak lower. The door placard and owner's manual decide which tire and pressure you need.",
+  "keyTakeaways": [
+    "<b>Same size, 245/75R16:</b> SL carries 2,271 lb, XL 2,469, C 2,205, D 2,623 and E 3,042, each at its own pressure.",
+    "<b>At 35 psi:</b> an LT tire carries 18% to 33% less than a P tire of the same size.",
+    "<b>Same letter, different load:</b> two load range E tires in LT285/75R17 differ by 775 lb per tire.",
+    "<b>Tightest factory fit:</b> on a Silverado 2500, two rear tires carry 4 lb more than the axle rating.",
+    "<b>Limits stay put:</b> stronger tires do not raise the GVWR or GAWR on the door label."
+  ],
+  "sections": [
+    {
+      "heading": "What is load range on a tire?",
+      "content": "<p>Load range is a letter that shows how much air a tire takes to reach its maximum load. It replaced the old ply rating: C equals a 6-ply rating, D equals 8 and E equals 10. The letter does not give the pounds. The size and the load index do.</p><div class=\"scroll\"><table><thead><tr><th>Load range</th><th>Ply rating</th><th>Passenger tire (P or metric)</th><th>LT tire, up to 295 mm wide</th><th>LT tire, wider than 295 mm</th><th>ST trailer tire (Maxxis table)</th></tr></thead><tbody><tr><td><b>SL</b> (standard load)</td><td>-</td><td>35 or 36 psi</td><td>-</td><td>-</td><td>-</td></tr><tr><td><b>XL</b> (extra load)</td><td>-</td><td>41 or 42 psi</td><td>-</td><td>-</td><td>-</td></tr><tr><td><b>B</b></td><td>4</td><td>-</td><td>-</td><td>-</td><td>35 psi</td></tr><tr><td><b>C</b></td><td>6</td><td>-</td><td>50 psi</td><td>35 psi</td><td>50 psi</td></tr><tr><td><b>D</b></td><td>8</td><td>-</td><td>65 psi</td><td>50 psi</td><td>65 psi</td></tr><tr><td><b>E</b></td><td>10</td><td>-</td><td>80 psi</td><td>65 psi</td><td>80 psi</td></tr><tr><td><b>F</b></td><td>12</td><td>-</td><td>-</td><td>80 psi</td><td>-</td></tr></tbody></table></div><p class=\"note\">Cold pressure at which each type reaches its maximum load. These are not pressures to set. Passenger and LT columns: every size in Toyo's load tables (2017 edition; the F row is six sizes). Trailer column: the seven sizes in the Maxxis M8008 Plus table. Letters run on to G (14-ply rating), H (16), J (18), L (20), M (22) and N (24). A dash means the tables we read do not list it.</p><p><b>Find your column first.</b> P, LT and ST tires use different load tables. A code that starts with P, or with no letters, is a passenger tire. LT is a light truck tire, and the letters can also come last, as in 35x12.50R20LT. ST is a special trailer tire. A pressure from one column is wrong for the others.</p><p><b>Your passenger tire may say 44 or 51 psi.</b> That is the highest pressure allowed in the tire. Toyo's tables stop at 35 or 36 psi for a standard load tire, so the extra air is not listed as extra load.</p><p><b>No letter means standard load.</b> Ram's owner's manual says a tire without XL, LL or a letter from C to G is a standard load tire.</p><p><b>Ply rating is not a ply count.</b> The factory tires on a 2024 Silverado 2500 reach their maximum load at 80 psi, which is load range E in this size. Their data sheet lists two polyester, two steel and one nylon layer. That is five layers, not ten.</p><p><b>Wide light truck tires peak at lower pressure.</b> Federal test rules split LT tires at 295 mm, or 11.5 inches. In BFGoodrich's KO3 size list, 37 load range E sizes are rated at 80 psi and 9 at 65 psi (our count). So \"E means 80 psi\" is wrong for about one KO3 size in five. Read the pressure on the sidewall.</p><p>The reader below opens with that Silverado tire and a load range D tire in the same size. The D tire falls short on both load index and load range.</p><p>It compares maximum loads only and does not know your pressure. For a swap from a P tire to an LT tire it adds a warning, because the LT tire needs more air to carry the same load. The 35 psi section shows how much more.</p>"
+    },
+    {
+      "heading": "How much more weight can a tire carry at each load range?",
+      "content": "<p>In size 245/75R16, a standard load P tire carries 2,271 lb and a load range E tire carries 3,042 lb. That is 771 lb more per tire. The steps in between are uneven, and C is a step down.</p><figure class=\"diagram\"><img src=\"/assets/images/tire-load-range-chart-same-size.webp\" alt=\"Diagram: maximum load per tire in size 245/75R16. P tire, standard load, 2,271 lb at 35 psi. P tire, extra load, 2,469 lb at 41 psi. LT load range C, 2,205 lb at 50 psi. LT load range D, 2,623 lb at 65 psi. LT load range E, 3,042 lb at 80 psi. Any of the LT tires at 35 psi carries 1,700 lb, 571 lb less than the P tire.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>One size, five load ranges, and what an LT tire carries at 35 psi (our analysis of Toyo load tables).</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>Size</th><th>P tire, SL</th><th>P tire, XL</th><th>LT tire, C</th><th>LT tire, D</th><th>LT tire, E</th><th>SL to E</th></tr></thead><tbody><tr><td><b>235/75R15</b></td><td>2,028 lb</td><td>2,183 lb</td><td>1,985 lb</td><td>2,335 lb</td><td>2,755 lb</td><td>+727 lb</td></tr><tr><td><b>225/75R16</b></td><td>1,984 lb</td><td>2,094 lb</td><td>1,940 lb</td><td>2,335 lb</td><td>2,680 lb</td><td>+696 lb</td></tr><tr><td><b>245/75R16</b></td><td>2,271 lb</td><td>2,469 lb</td><td>2,205 lb</td><td>2,623 lb</td><td>3,042 lb</td><td>+771 lb</td></tr><tr><td><b>255/70R16</b></td><td>2,271 lb</td><td>2,469 lb</td><td>2,205 lb</td><td>2,680 lb</td><td>3,085 lb</td><td>+814 lb</td></tr></tbody></table></div><p class=\"note\">Maximum load per tire, single wheel. P tires at 35 psi (SL) and 41 psi (XL); LT tires at 50 psi (C), 65 psi (D) and 80 psi (E). These are the four sizes that Toyo's tables list in all five ranges. Differences are our arithmetic.</p><p><b>C carries less than you may expect.</b> Toyo's tables list 36 sizes both as a standard load P tire and as an LT tire in load range C. In 20 of them the C tire carries the same or less at its maximum, even with about 15 psi more air (our analysis).</p><p><b>Typical gain per step</b>, as the median across Toyo's sizes (our analysis):</p><ul><li>SL to XL: 154 lb per tire, in 43 P sizes.</li><li>C to D: 440 lb per tire, in 33 LT sizes.</li><li>D to E: 419 lb per tire, in 39 LT sizes.</li></ul><p>Every one of those loads needs its own pressure. A load range E tire carries its E load at its full rated pressure and at no other. With less air it carries less, whatever the letter says.</p>"
+    },
+    {
+      "heading": "Does an LT tire carry more than a P tire at 35 psi?",
+      "content": "<p>No. At 35 psi the LT tire carries less in all 57 sizes that Toyo's tables list both ways. The shortfall runs from 18% to 33%, with a median of 24% (our analysis).</p><p>Take 245/75R16 again. The P tire carries 2,271 lb at 35 psi. The LT tire carries 1,700 lb at 35 psi, and that holds for C, D and E alike. Four LT tires at that pressure give up 2,284 lb (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>Size</th><th>P tire at 35 psi</th><th>LT tire at 35 psi</th><th>LT difference</th><th>LT pressure that matches</th><th>Same, P tire on a truck or SUV</th></tr></thead><tbody><tr><td><b>225/65R17</b></td><td>1,764 lb</td><td>1,395 lb</td><td>−369 lb (−21%)</td><td>50 psi</td><td>45 psi</td></tr><tr><td><b>225/75R16</b></td><td>1,984 lb</td><td>1,500 lb</td><td>−484 lb (−24%)</td><td>55 psi</td><td>50 psi</td></tr><tr><td><b>245/75R16</b></td><td>2,271 lb</td><td>1,700 lb</td><td>−571 lb (−25%)</td><td>55 psi</td><td>50 psi</td></tr><tr><td><b>265/75R16</b></td><td>2,601 lb</td><td>1,910 lb</td><td>−691 lb (−27%)</td><td>55 psi</td><td>50 psi</td></tr><tr><td><b>245/70R17</b></td><td>2,205 lb</td><td>1,690 lb</td><td>−515 lb (−23%)</td><td>50 psi</td><td>45 psi</td></tr><tr><td><b>265/70R17</b></td><td>2,535 lb</td><td>1,890 lb</td><td>−645 lb (−25%)</td><td>55 psi</td><td>50 psi</td></tr><tr><td><b>265/70R18</b></td><td>2,601 lb</td><td>1,960 lb</td><td>−641 lb (−25%)</td><td>55 psi</td><td>50 psi</td></tr><tr><td><b>275/65R18</b></td><td>2,601 lb</td><td>1,940 lb</td><td>−661 lb (−25%)</td><td>55 psi</td><td>50 psi</td></tr></tbody></table></div><p class=\"note\">Toyo load tables, 2017 edition. The last two columns give the first pressure in the LT table (5 psi steps) that carries at least the P tire's 35 psi load, before and after the federal 1.10 reduction. They show the size of the gap. They are not settings for your vehicle.</p><p><b>Toyo warns about this swap.</b> Its bulletin for tire shops uses the same 245/75R16 example. It says a load range C, D or E tire must be at 50 psi to do the job the P tire did at 35 psi. That includes the 1.10 reduction, so it matches our last column.</p><p>An LT tire left at the old pressure runs hot, and Toyo says that ends in tire failure.</p><p><b>A real truck:</b> Toyo's guide replaces the P255/70R17 tires of a 2006 F-150 with LT265/70R17 load range E. The placard pressure is 35 psi. The new tires need 45 psi.</p><p><b>If you are thinking of changing tire type:</b></p><ol><li>The simplest safe choice is the size and type on your door placard, at the placard pressure.</li><li>For any other type, have the tire shop find the load of the original tire at its placard pressure. They then look up the pressure at which the new tire carries that load.</li><li>Never run less than the vehicle maker recommends. Never go above the pressure on the sidewall.</li><li>Ask for a label with the new size and pressure next to the placard, so the next person does not set 35 psi.</li></ol><p>Set pressures cold. Our <a href=\"/hot-vs-cold-tire-pressure-calculator/\">hot and cold tire pressure calculator</a> shows how much a warm tire misleads the gauge.</p><p>A gauge for load range E tires has to read past 80 psi with room to spare.</p>{{product:rhino-usa-250-psi-digital-tire-gauge}}"
+    },
+    {
+      "heading": "What do the numbers on a tire load index chart mean in pounds?",
+      "content": "<p>The load index is the number before the speed letter. It stands for the most one tire can carry at its rated pressure. Index 100 is 1,764 lb, 110 is 2,337 lb and 121 is 3,197 lb.</p><div class=\"scroll\"><table><thead><tr><th>Index</th><th>lb</th><th>kg</th><th>Index</th><th>lb</th><th>kg</th><th>Index</th><th>lb</th><th>kg</th></tr></thead><tbody><tr><td><b>80</b></td><td>992</td><td>450</td><td><b>97</b></td><td>1,609</td><td>730</td><td><b>114</b></td><td>2,601</td><td>1,180</td></tr><tr><td><b>81</b></td><td>1,019</td><td>462</td><td><b>98</b></td><td>1,653</td><td>750</td><td><b>115</b></td><td>2,679</td><td>1,215</td></tr><tr><td><b>82</b></td><td>1,047</td><td>475</td><td><b>99</b></td><td>1,709</td><td>775</td><td><b>116</b></td><td>2,756</td><td>1,250</td></tr><tr><td><b>83</b></td><td>1,074</td><td>487</td><td><b>100</b></td><td>1,764</td><td>800</td><td><b>117</b></td><td>2,833</td><td>1,285</td></tr><tr><td><b>84</b></td><td>1,102</td><td>500</td><td><b>101</b></td><td>1,819</td><td>825</td><td><b>118</b></td><td>2,910</td><td>1,320</td></tr><tr><td><b>85</b></td><td>1,135</td><td>515</td><td><b>102</b></td><td>1,874</td><td>850</td><td><b>119</b></td><td>2,998</td><td>1,360</td></tr><tr><td><b>86</b></td><td>1,168</td><td>530</td><td><b>103</b></td><td>1,929</td><td>875</td><td><b>120</b></td><td>3,086</td><td>1,400</td></tr><tr><td><b>87</b></td><td>1,201</td><td>545</td><td><b>104</b></td><td>1,984</td><td>900</td><td><b>121</b></td><td>3,197</td><td>1,450</td></tr><tr><td><b>88</b></td><td>1,235</td><td>560</td><td><b>105</b></td><td>2,039</td><td>925</td><td><b>122</b></td><td>3,307</td><td>1,500</td></tr><tr><td><b>89</b></td><td>1,279</td><td>580</td><td><b>106</b></td><td>2,094</td><td>950</td><td><b>123</b></td><td>3,417</td><td>1,550</td></tr><tr><td><b>90</b></td><td>1,323</td><td>600</td><td><b>107</b></td><td>2,149</td><td>975</td><td><b>124</b></td><td>3,527</td><td>1,600</td></tr><tr><td><b>91</b></td><td>1,356</td><td>615</td><td><b>108</b></td><td>2,205</td><td>1,000</td><td><b>125</b></td><td>3,638</td><td>1,650</td></tr><tr><td><b>92</b></td><td>1,389</td><td>630</td><td><b>109</b></td><td>2,271</td><td>1,030</td><td><b>126</b></td><td>3,748</td><td>1,700</td></tr><tr><td><b>93</b></td><td>1,433</td><td>650</td><td><b>110</b></td><td>2,337</td><td>1,060</td><td><b>127</b></td><td>3,858</td><td>1,750</td></tr><tr><td><b>94</b></td><td>1,477</td><td>670</td><td><b>111</b></td><td>2,403</td><td>1,090</td><td><b>128</b></td><td>3,968</td><td>1,800</td></tr><tr><td><b>95</b></td><td>1,521</td><td>690</td><td><b>112</b></td><td>2,469</td><td>1,120</td><td><b>129</b></td><td>4,079</td><td>1,850</td></tr><tr><td><b>96</b></td><td>1,565</td><td>710</td><td><b>113</b></td><td>2,535</td><td>1,150</td><td><b>130</b></td><td>4,189</td><td>1,900</td></tr></tbody></table></div><p class=\"note\">Maximum load of one tire at its rated pressure, for load index 80 to 130. Kilograms: UN Regulation 54, Annex 4. Pounds are kilograms × 2.20462, rounded, with the few values Les Schwab prints differently kept as printed.</p><p><b>Two numbers mean single and dual wheels.</b> In 121/118, each tire carries 3,197 lb alone and 2,910 lb next to a twin on a dual rear axle.</p><p><b>The sidewall pounds win.</b> Toyo's table gives LT245/75R16 load range E an index of 120 and a load of 3,042 lb. The index chart says 3,086 lb. That is a 44 lb gap, and the lower figure is the one to use.</p><p><b>The same letter can hide a big difference.</b> Nitto sells LT285/75R17 in load range E in two lines, both rated at 80 psi. The Ridge Grappler has index 121 and carries 3,195 lb. The Terra Grappler G3 has index 128 and carries 3,970 lb. That is 775 lb per tire between two \"10-ply\" tires in one size.</p><p>We compared 46 load range E sizes across at least two product lines from BFGoodrich and Nitto. The load index differed in 8 of them (our analysis). Match the index as well as the letter.</p><p>The letter after the index is a separate check. Our <a href=\"/tire-speed-rating/\">tire speed rating chart</a> covers it.</p>"
+    },
+    {
+      "heading": "How much spare load capacity do factory tires leave?",
+      "content": "<p>Less than the total suggests. On 47 vehicles, two factory tires could carry between 4 lb and 1,870 lb more than the heavier axle is rated for. The median margin was 23% (our analysis of NHTSA crash test reports).</p><p>We used the axle because the law does. FMVSS 110 says the maximum loads of the tires on an axle must add up to at least that axle's GAWR. Passenger-type tires on an SUV, van or truck count at their rating divided by 1.10.</p><p><b>The total weight rating hides the tight spot.</b> Four tires on the Silverado 2500 carry 2,788 lb more than its 10,000 lb GVWR. But two of them carry 2,900 kg on a rear axle rated at 2,898 kg. That truck has no room for a tire with a lower index.</p><div class=\"scroll\"><table><thead><tr><th>Vehicle and version tested</th><th>Factory tire</th><th>GVWR</th><th>Four tires above GVWR</th><th>Heavier axle rating</th><th>Two tires above that axle</th><th>Source</th></tr></thead><tbody><tr><td>Chevrolet Silverado 2500 (2024, Crew Cab)</td><td>LT265/70R17 121/118Q</td><td>10,000 lb</td><td>+2,788 lb</td><td>6,389 lb</td><td><b>+4 lb</b> (0.1%)</td><td><a href=\"https://nrd-static.nhtsa.dot.gov/reports/vehdb/v10000/v15200/v15299R001.pdf\">NHTSA 15299</a></td></tr><tr><td>Ford F-150 Lightning (2022, SuperCrew 4x4)</td><td>275/60R20 115T</td><td>8,250 lb</td><td>+1,492 lb</td><td>4,799 lb</td><td><b>+71 lb</b> (1.5%)</td><td><a href=\"https://nrd-static.nhtsa.dot.gov/reports/vehdb/v10000/v14300/v14307R001.pdf\">NHTSA 14307</a></td></tr><tr><td>Kia Niro EV (2023, Wave)</td><td>215/55R17 94V</td><td>4,784 lb</td><td>+587 lb</td><td>2,557 lb</td><td><b>+128 lb</b> (5.0%)</td><td><a href=\"https://nrd-static.nhtsa.dot.gov/reports/vehdb/v10000/v15300/v15363R001.pdf\">NHTSA 15363</a></td></tr><tr><td>Chevrolet Equinox EV (2024, 2LT AWD)</td><td>245/55R19 103H</td><td>6,283 lb</td><td>+732 lb</td><td>3,329 lb</td><td><b>+178 lb</b> (5.4%)</td><td><a href=\"https://nrd-static.nhtsa.dot.gov/reports/vehdb/v10000/v15000/v15092R001.pdf\">NHTSA 15092</a></td></tr><tr><td>Kia Telluride (2023, EX)</td><td>245/50R20 102V</td><td>5,776 lb</td><td>+1,039 lb</td><td>3,197 lb</td><td><b>+210 lb</b> (6.6%)</td><td><a href=\"https://nrd-static.nhtsa.dot.gov/reports/vehdb/v10000/v14300/v14388R001.pdf\">NHTSA 14388</a></td></tr><tr><td>Hyundai Palisade (2026)</td><td>235/65R18 106H</td><td>6,327 lb</td><td>+1,288 lb</td><td>3,527 lb</td><td><b>+281 lb</b> (8.0%)</td><td><a href=\"https://nrd-static.nhtsa.dot.gov/reports/vehdb/v10000/v15500/v15555R001.pdf\">NHTSA 15555</a></td></tr><tr><td>Subaru Forester (2025)</td><td>225/60R17 99H</td><td>4,901 lb</td><td>+1,314 lb</td><td>2,870 lb</td><td><b>+236 lb</b> (8.2%)</td><td><a href=\"https://nrd-static.nhtsa.dot.gov/reports/vehdb/v10000/v15300/v15307R001.pdf\">NHTSA 15307</a></td></tr><tr><td>Tesla Model Y (2026)</td><td>255/45R19 104W</td><td>5,536 lb</td><td>+1,679 lb</td><td>3,307 lb</td><td><b>+301 lb</b> (9.1%)</td><td><a href=\"https://nrd-static.nhtsa.dot.gov/vehdb/15534/reports/O20264500%202026%20Tesla%20Model%20Y%205-Door%20MPV%20NCAP%20Complete%20Report.pdf\">NHTSA 15534</a></td></tr><tr><td>Hyundai Ioniq 5 (2024)</td><td>235/55R19 101H</td><td>5,280 lb</td><td>+1,335 lb</td><td>3,020 lb</td><td><b>+287 lb</b> (9.5%)</td><td><a href=\"https://nrd-static.nhtsa.dot.gov/reports/vehdb/v10000/v15000/v15025R001.pdf\">NHTSA 15025</a></td></tr><tr><td>Toyota Camry Hybrid (2025)</td><td>205/65R16 95H</td><td>4,740 lb</td><td>+1,344 lb</td><td>2,626 lb</td><td><b>+417 lb</b> (15.9%)</td><td><a href=\"https://nrd-static.nhtsa.dot.gov/vehdb/15758/reports/C20255104%20-2025%20Toyota%20Camry%20Hybrid%204Dr%20Sedan-%20FMVSS%20214%20MDB%20-Final%20Report.pdf\">NHTSA 15758</a></td></tr><tr><td>Toyota Corolla (2025, LE)</td><td>205/55R16 91H</td><td>3,924 lb</td><td>+1,500 lb</td><td>2,315 lb</td><td><b>+397 lb</b> (17.1%)</td><td><a href=\"https://nrd-static.nhtsa.dot.gov/reports/vehdb/v10000/v15300/v15323R001.pdf\">NHTSA 15323</a></td></tr><tr><td>Ram 1500 (2025, Crew Cab 4x4)</td><td>275/65R18 116T</td><td>7,101 lb</td><td>+2,921 lb</td><td>4,101 lb</td><td><b>+910 lb</b> (22.2%)</td><td><a href=\"https://nrd-static.nhtsa.dot.gov/reports/vehdb/v10000/v15300/v15311R001.pdf\">NHTSA 15311</a></td></tr><tr><td>Ford Explorer (2025)</td><td>255/65R18 111H</td><td>5,939 lb</td><td>+2,799 lb</td><td>3,439 lb</td><td><b>+930 lb</b> (27.0%)</td><td><a href=\"https://nrd-static.nhtsa.dot.gov/reports/vehdb/v10000/v15300/v15335R001.pdf\">NHTSA 15335</a></td></tr><tr><td>Toyota Tacoma (2024, SR Double Cab)</td><td>245/70R17 110T</td><td>5,776 lb</td><td>+2,722 lb</td><td>3,318 lb</td><td><b>+931 lb</b> (28.1%)</td><td><a href=\"https://nrd-static.nhtsa.dot.gov/reports/vehdb/v10000/v15200/v15256R001.pdf\">NHTSA 15256</a></td></tr><tr><td>Chevrolet Silverado 1500 (2022)</td><td>275/60R20 115S</td><td>7,000 lb</td><td>+2,742 lb</td><td>3,800 lb</td><td><b>+1,069 lb</b> (28.1%)</td><td><a href=\"https://nrd-static.nhtsa.dot.gov/reports/vehdb/v10000/v14000/v14085R001.pdf\">NHTSA 14085</a></td></tr><tr><td>Hyundai Tucson Hybrid (2025)</td><td>235/65R17 104H</td><td>5,004 lb</td><td>+2,211 lb</td><td>2,778 lb</td><td><b>+830 lb</b> (29.9%)</td><td><a href=\"https://nrd-static.nhtsa.dot.gov/reports/vehdb/v10000/v15300/v15329R001.pdf\">NHTSA 15329</a></td></tr><tr><td>Chevrolet Equinox (2025)</td><td>235/65R17 104H</td><td>4,630 lb</td><td>+2,585 lb</td><td>2,646 lb</td><td><b>+962 lb</b> (36.4%)</td><td><a href=\"https://nrd-static.nhtsa.dot.gov/vehdb/15513/reports/Q20250106%202025%20Chevrolet%20Equinox%20SINCAP%20Final%20Report.pdf\">NHTSA 15513</a></td></tr><tr><td>Ford F-150 (2023, 4-door)</td><td>275/60R20 115T</td><td>6,601 lb</td><td>+3,141 lb</td><td>3,400 lb</td><td><b>+1,471 lb</b> (43.3%)</td><td><a href=\"https://nrd-static.nhtsa.dot.gov/reports/vehdb/v10000/v14400/v14477R002.pdf\">NHTSA 14477</a></td></tr><tr><td>Honda CR-V (2024, 1.5T)</td><td>235/65R17 104H</td><td>4,795 lb</td><td>+2,420 lb</td><td>2,469 lb</td><td><b>+1,138 lb</b> (46.1%)</td><td><a href=\"https://nrd-static.nhtsa.dot.gov/reports/vehdb/v10000/v15300/v15394R001.pdf\">NHTSA 15394</a></td></tr><tr><td>Nissan Rogue (2023)</td><td>235/65R17 104H</td><td>4,685 lb</td><td>+2,530 lb</td><td>2,458 lb</td><td><b>+1,149 lb</b> (46.8%)</td><td><a href=\"https://nrd-static.nhtsa.dot.gov/reports/vehdb/v10000/v15300/v15367R001.pdf\">NHTSA 15367</a></td></tr></tbody></table></div><p class=\"note\">20 of our 47 vehicles, tightest first: the 9 with less than 10% to spare, then the models on CarPro's list of 2025 best sellers down to rank 14. Ratings are from the certification label, converted from kilograms where the report prints no pounds. Passenger-type tires on SUVs and trucks are divided by 1.10; LT tires are not.</p><p><b>One step down is enough to fail.</b> A load index one lower would put two of the 47 below their axle rating: the Silverado 2500 and the F-150 Lightning. Two steps lower would catch 4. Three steps would catch 9.</p><p><b>Some family SUVs have little room.</b> Nine of the 47 vehicles had less than 10% to spare. They include the Kia Telluride, Hyundai Palisade, Subaru Forester and Tesla Model Y. A Honda CR-V had 46% and a gas F-150 had 43%.</p><p>These margins assume tires at the pressure that gives the maximum load. At a lower placard pressure the tire carries less, so the real margin can be smaller. The table is a reason to match the index, not a budget to spend.</p>"
+    },
+    {
+      "heading": "Do electric vehicles need a higher load index than gas versions?",
+      "content": "<p>Not always. In three of the four model names we compared, the electric version came on tires with a load index one step lower. Its weight rating was 573 to 1,653 lb higher (our analysis of NHTSA reports).</p><div class=\"scroll\"><table><thead><tr><th>Model name</th><th>Gas or hybrid version</th><th>Electric version</th><th>GVWR change</th><th>Load index change</th><th>Spare on the heavier axle</th></tr></thead><tbody><tr><td><b>Ford F-150</b></td><td>2022, XLT SuperCrew 4x4: 275/65R18 116T</td><td>2022, SuperCrew 4x4: 275/60R20 115T</td><td>+900 lb</td><td>−1</td><td>861 lb to 71 lb</td></tr><tr><td><b>Kia Niro</b></td><td>2023, EX Touring: 225/45R18 95V</td><td>2023, Wave: 215/55R17 94V</td><td>+573 lb</td><td>−1</td><td>418 lb to 128 lb</td></tr><tr><td><b>Chevrolet Equinox</b></td><td>2025: 235/65R17 104H</td><td>2024, 2LT AWD: 245/55R19 103H</td><td>+1,653 lb</td><td>−1</td><td>962 lb to 178 lb</td></tr><tr><td><b>Chevrolet Silverado</b></td><td>2022: 275/60R20 115S</td><td>2025: LT265/70R18 124/121S</td><td>+2,990 lb</td><td>+9</td><td>1,069 lb to 1,305 lb</td></tr></tbody></table></div><p class=\"note\">NHTSA crash test reports 14353, 14307, 14316, 15363, 15513, 15092, 14085 and 15451. The F-150 and Niro rows compare a hybrid with an electric version. The Equinox EV and Silverado EV share only a name with the gas model. Differences are our arithmetic.</p><p><b>The spare room paid for it.</b> The F-150 Lightning has a GVWR 900 lb above the hybrid F-150 we compared it with. Its tires leave 71 lb on the rear axle, where the hybrid's leave 861 lb.</p><p><b>One tire code, two very different trucks.</b> A 2023 gas F-150 and the 2022 Lightning both had 275/60R20 115T tires. The Lightning's GVWR is 1,649 lb higher. A used tire with index 114 would still pass the axle rule on that gas truck and fail it on the Lightning.</p><p><b>The Silverado EV went the other way.</b> It uses LT265/70R18 124/121S tires, with a 9,990 lb GVWR. The gas Silverado 1500 had passenger-type tires.</p><p><b>Check for HL too.</b> Les Schwab describes HL, for high load, as a marking that suits EVs. None of the seven electric models in our set had HL in the size on its data sheet. If your sidewall or door placard does show HL, XL or a load range letter, match it when you replace the tire.</p>"
+    },
+    {
+      "heading": "How do you read a trailer tire load range chart?",
+      "content": "<p>Use a chart made for ST tires and match the size, then the letter. In size ST225/75R15, Maxxis lists 2,150 lb at 50 psi for C, 2,540 lb at 65 psi for D and 2,830 lb at 80 psi for E.</p><div class=\"scroll\"><table><thead><tr><th>Trailer tire size</th><th>B, 35 psi</th><th>C, 50 psi</th><th>D, 65 psi</th><th>E, 80 psi</th></tr></thead><tbody><tr><td><b>ST175/80R13</b></td><td>1,100 lb</td><td>1,360 lb</td><td>-</td><td>-</td></tr><tr><td><b>ST185/80R13</b></td><td>1,200 lb</td><td>1,480 lb</td><td>-</td><td>-</td></tr><tr><td><b>ST205/75R14</b></td><td>1,430 lb</td><td>1,760 lb</td><td>2,040 lb</td><td>-</td></tr><tr><td><b>ST215/75R14</b></td><td>1,520 lb</td><td>1,870 lb</td><td>-</td><td>-</td></tr><tr><td><b>ST205/75R15</b></td><td>1,480 lb</td><td>1,820 lb</td><td>2,150 lb</td><td>-</td></tr><tr><td><b>ST225/75R15</b></td><td>1,760 lb</td><td>2,150 lb</td><td>2,540 lb</td><td>2,830 lb</td></tr><tr><td><b>ST235/80R16</b></td><td>2,090 lb</td><td>2,600 lb</td><td>3,000 lb</td><td>3,420 lb</td></tr></tbody></table></div><p class=\"note\">Special trailer (ST) tires only. Maximum load per tire from the Maxxis M8008 Plus load and inflation table. A dash means the table stops at a lower pressure. Other brands and bias-ply trailer tires can differ.</p><p><b>Do not borrow figures from a truck tire.</b> The digits 225/75R15 exist in all three families. A P tire carries 1,874 lb at 35 psi. An LT tire carries 1,875 lb at 50 psi. The ST tire carries 2,150 lb at 50 psi, which is 275 lb more than the LT tire at the same pressure.</p><p><b>Check each axle.</b> FMVSS 110 covers trailers up to 10,000 lb GVWR as well: the tires on an axle must carry at least its GAWR. A passenger tire fitted to a trailer is divided by 1.10 as well.</p><p><b>What one letter buys:</b> in ST225/75R15, moving from D to E adds 290 lb per tire, but only at 80 psi. The trailer's own weight rating stays where it was.</p><p>This gauge reads to 100 psi, so it covers the 80 psi of a load range E trailer tire.</p>{{product:jaco-elitepro-digital-tire-gauge}}"
+    },
+    {
+      "heading": "Can you go up or down a load range when you replace tires?",
+      "content": "<p>You can go up, not down. Les Schwab says the load range may be higher than the door placard or owner's manual asks for, but never lower. Toyo asks for a size and load range with equal or higher load capacity than the original tire.</p><p><b>Stronger tires do not raise your vehicle's limits.</b> Mazda's owner's manual says replacement tires with a higher limit \"do not increase the GVWR and GAWR limitations.\" Kia's manual makes the same point. Both also warn that weaker tires may lower those limits. Payload and axle limits stay as printed on the door label.</p><p><b>Wheels have limits as well.</b> Toyo warns never to exceed the load or pressure rating of the wheel. A wheel made for 35 psi tires may not be rated for 80 psi. Ask before you fit load range E tires on factory wheels.</p><p><b>Expect more weight.</b> We compared 42 pairs of Nitto truck tires: same line, same size, one passenger type and one load range E. The E tire was 8.1 lb heavier on average, or 18%. Four of them add about 32 lb (our analysis). Part of that is tread. Nitto lists 16.4/32 inch on most load range E Ridge Grapplers and 13.5/32 on the passenger sizes.</p><p><b>What it does to gas mileage:</b> the weight alone is minor, as our page on <a href=\"/how-much-weight-does-it-take-to-reduce-mpg/\">weight and MPG</a> shows. We found no test that compares the rolling resistance of the two types in one size, so we give no MPG figure. Low pressure does have a known cost, covered in <a href=\"/how-much-does-tire-pressure-affect-mpg/\">how tire pressure affects MPG</a>.</p><p><b>Changing the size too?</b> Run both sizes through our <a href=\"/tire-size-comparison-calculator/\">tire size comparison calculator</a> first, then come back and check the load index.</p><p>An E tire adds no payload to a half-ton truck on paper. The <a href=\"/ford-f-150-mpg/\">F-150 gas mileage data</a> shows what already separates those trucks at the pump.</p><p>If you fill LT tires from a home compressor, an inflator with a built-in gauge lets you add and bleed air in one step.</p>{{product:milton-mil507kit-digital-inflator-gauge}}"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We read published tables and test reports in December 2026. We did not load, inflate or test any tire.</p><p><b>Load by pressure:</b> we read all 311 P sizes and 158 LT sizes in Toyo's load table guide, which reprints Tire and Rim Association values. It is a 2017 edition, and some sizes now have higher ratings. We left out one row, LT355/60R20, because its printed values do not rise with pressure.</p><p><b>Same size, same letter:</b> 121 sizes of the BFGoodrich All-Terrain T/A KO3 and four Nitto Grappler lines, from the makers' size tables.</p><p><b>Factory tires and weight ratings:</b> NHTSA crash test reports on 47 vehicles from model years 2022 to 2026. Each has a data sheet with the tire code and the weight ratings on the certification label. NHTSA picks the vehicles and tests one version, so another trim can have other tires and other ratings. We treated crossovers, SUVs and pickups as vehicles that need the 1.10 reduction.</p><p><b>Left out of the EV comparison:</b> the Genesis G80, Volvo XC40 and Chevrolet Blazer, because the reports did not give a readable load index for both versions. Tire Rack refused our request, so nothing here comes from it.</p><p><b>What wins:</b> your door placard, your owner's manual and the load and pressure on the sidewall. If this page disagrees with any of them, follow them.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/tire-load-range-chart-infographic.webp",
+    "width": 1200,
+    "height": 3428,
+    "alt": "Infographic: tire load range chart. At 35 psi an LT tire carries 24% less than a P tire of the same size, the median of 57 sizes. LT tires up to 295 mm wide reach maximum load at 50 psi for C, 65 for D and 80 for E; wider ones at 35, 50 and 65 psi. In size 245/75R16, SL carries 2,271 lb, XL 2,469, C 2,205, D 2,623 and E 3,042. The hybrid F-150 has 861 lb to spare on its rear axle and the F-150 Lightning 71 lb. Match type, size, load index and load range when you replace a tire.",
+    "caption": "Load range letters, pounds in one size, two F-150 versions and the replacement check."
+  },
+  "faqs": [
+    {
+      "question": "What does load range SL mean on a tire?",
+      "answer": "SL means standard load. It is the normal passenger tire, and many have no marking at all. It reaches its maximum load at 35 or 36 psi. An XL tire in the same size carries more, but only at 41 or 42 psi."
+    },
+    {
+      "question": "Is load range E the same as a 10-ply tire?",
+      "answer": "It has a 10-ply rating, not ten plies. The rating is a strength class left over from older tires. One factory load range E tire in our set lists five layers: two polyester, two steel and one nylon."
+    },
+    {
+      "question": "What PSI should I run in load range E tires?",
+      "answer": "Run the pressure on your door placard if the truck came with LT tires. The 80 psi figure is where most E tires reach maximum load, not a daily setting. The 2024 Silverado 2500 we read lists about 70 psi front and 80 psi rear. If you switched from P tires, ask the tire shop for the matching pressure."
+    },
+    {
+      "question": "What does 121/118 mean on a tire?",
+      "answer": "It is a pair of load indexes for a light truck tire. The tire carries up to 3,197 lb on a single wheel (121) and up to 2,910 lb when it runs beside another tire on a dual axle (118)."
+    },
+    {
+      "question": "Do load range E tires increase towing capacity?",
+      "answer": "No. The towing and payload limits belong to the vehicle, not the tires. Mazda and Kia both state that tires with a higher limit do not raise the GVWR or GAWR. The lowest limit on the truck, hitch, trailer or tires still applies."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Toyo Tires: Application of Load Inflation Tables (P-metric, LT and flotation sizes, version 2017)",
+      "url": "https://www.toyotires.com/media/2125/application_of_load_inflation_tables_20170203.pdf"
+    },
+    {
+      "name": "Toyo Tires: bulletin TSD-12-011, Replacing Tires on Light Trucks",
+      "url": "https://www.toyo.com/media/1500/tsd-12-011_replacing_tires_on_light_trucks.pdf"
+    },
+    {
+      "name": "Toyo Tires: 2025 commercial data book, ply rating and load range letters",
+      "url": "https://www.toyotires.com/media/qcefxefu/2025-toyo-tires-commercial-tires-data-book.pdf"
+    },
+    {
+      "name": "Toyo Tires: RV load inflation tables and wheel warning",
+      "url": "https://www.toyotires.com/media/1475/rv_inflation_tables.pdf"
+    },
+    {
+      "name": "BFGoodrich: All-Terrain T/A KO3 size table",
+      "url": "https://www.bfgoodrichtires.com/auto/tires/all-terrain-t-a-ko3"
+    },
+    {
+      "name": "Nitto: Ridge Grappler sizes and specs",
+      "url": "https://www.nittotire.com/light-truck-tires/ridge-grappler-light-truck-tire/"
+    },
+    {
+      "name": "Nitto: Terra Grappler G3 sizes and specs",
+      "url": "https://www.nittotire.com/light-truck-tires/terra-grappler-g3-all-terrain-light-truck-tire/"
+    },
+    {
+      "name": "Nitto: Recon Grappler sizes and specs",
+      "url": "https://www.nittotire.com/light-truck-tires/recon-grappler-all-terrain-light-truck-tire/"
+    },
+    {
+      "name": "Maxxis: M8008 Plus ST Radial, load and inflation table for ST trailer tires",
+      "url": "https://www.maxxis.com/us/tire/m8008-plus-st-radial/"
+    },
+    {
+      "name": "NHTSA Vehicle Crash Test Database: test reports with tire and certification label data (linked in the table)",
+      "url": "https://nrd.api.nhtsa.dot.gov/nhtsa/vehicle/api/v1/vehicle-database-test-results"
+    },
+    {
+      "name": "UN Regulation 54 text in Australian Design Rule 96/00: load index table (Annex 4)",
+      "url": "https://www.legislation.gov.au/F2018L01517/asmade/2018-10-31/text/original/epub/OEBPS/document_1/document_1.html"
+    },
+    {
+      "name": "FMVSS No. 110 (49 CFR 571.110), S4.2.2 tire load limits",
+      "url": "https://www.law.cornell.edu/cfr/text/49/571.110"
+    },
+    {
+      "name": "FMVSS No. 139 (49 CFR 571.139), light truck tires above and below 295 mm",
+      "url": "https://www.law.cornell.edu/cfr/text/49/571.139"
+    },
+    {
+      "name": "FMVSS No. 138 (49 CFR 571.138), Table 1",
+      "url": "https://www.law.cornell.edu/cfr/text/49/571.138"
+    },
+    {
+      "name": "Ram 2500/3500 owner's manual: Tire Sizing Chart",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2022/2500_3500/om_html/GUID-62A47E01-2B15-4525-85BF-ABB940EF4B18.html"
+    },
+    {
+      "name": "Mazda CX-30 owner's manual (2026): Vehicle Loading",
+      "url": "https://www.mazdausa.com/static/manuals/2026/cx-30/contents/4803348107.html"
+    },
+    {
+      "name": "Kia EV9 owner's manual (2024): Vehicle weight",
+      "url": "https://ownersmanual.kia.com/full_webhelp/ON/2024/en_US/topics/t00380.html"
+    },
+    {
+      "name": "Les Schwab: Tire ply ratings and sidewall letters",
+      "url": "https://www.lesschwab.com/article/tires/tire-ply-ratings.html"
+    },
+    {
+      "name": "Les Schwab: Using load index and load range to pick the right tires",
+      "url": "https://www.lesschwab.com/article/tires/using-load-index-load-range-to-pick-right-tires.html"
+    },
+    {
+      "name": "CarPro: Top 25 best-selling models of 2025",
+      "url": "https://www.carpro.com/blog/top-25-best-selling-models-of-2025"
+    },
+    {
+      "name": "Differences, medians, counts and axle margins: Get Eco Driver arithmetic from the sources above"
+    }
+  ]
+}

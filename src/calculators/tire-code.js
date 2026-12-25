@@ -23,7 +23,10 @@
 //   mph values: Les Schwab speed rating chart; Continental's chart prints the same J to Y values.
 // - Load range letter to ply rating: Toyo Tires commercial data book; the California Highway
 //   Patrol tire guide HPG 83.2 lists the same letters.
-// - Load range pressures C, D and E (light truck): FMVSS No. 138 (49 CFR 571.138) Table 1.
+// - Load range pressures C, D and E (light truck, up to 295 mm wide): FMVSS No. 138 (49 CFR 571.138) Table 1.
+//   Wider light truck tires (FMVSS No. 139 splits them at 295 mm, or 11.5 in) reach maximum load at a lower
+//   pressure: Toyo's load tables print 35, 50, 65 and 80 psi for C, D, E and F in every wide size they list.
+// - A P to LT swap: Toyo bulletin TSD-12-011 says an LT tire needs more air to carry the P tire's load.
 // - Passenger tires on an SUV, van, truck or trailer: load rating divided by 1.10,
 //   FMVSS No. 110 (49 CFR 571.110) S4.2.2.2.
 // Diameter = rim x 25.4 + 2 x width x aspect / 100, in mm. It is the nominal size, not a measurement.
@@ -46,8 +49,9 @@ var SPEED = { F: [80, 50], G: [90, 56], J: [100, 62], K: [110, 68], L: [120, 75]
   P: [150, 93], Q: [160, 99], R: [170, 106], S: [180, 112], T: [190, 118], U: [200, 124], H: [210, 130],
   V: [240, 149], W: [270, 168], Y: [300, 186] };
 // letter: {ply rating, light-truck maximum-load pressure where a source gives one}
-var RANGE = { A: { ply: 2 }, B: { ply: 4 }, C: { ply: 6, psi: 51 }, D: { ply: 8, psi: 65 }, E: { ply: 10, psi: 80 },
-  F: { ply: 12 }, G: { ply: 14 }, H: { ply: 16 }, J: { ply: 18 }, L: { ply: 20 }, M: { ply: 22 }, N: { ply: 24 } };
+// wide = the same for light truck tires wider than 295 mm
+var RANGE = { A: { ply: 2 }, B: { ply: 4 }, C: { ply: 6, psi: 51, wide: 35 }, D: { ply: 8, psi: 65, wide: 50 }, E: { ply: 10, psi: 80, wide: 65 },
+  F: { ply: 12, wide: 80 }, G: { ply: 14 }, H: { ply: 16 }, J: { ply: 18 }, L: { ply: 20 }, M: { ply: 22 }, N: { ply: 24 } };
 
 // The pure math, in ES5. Its source text is copied into the page script (see render), so the
 // function tested in node is the one that runs in the browser.
@@ -123,15 +127,16 @@ function tcdParse(text, T) {
     if (r.liDual !== null) { r.kgDual = T.load[r.liDual]; r.lbDual = T.lb[r.liDual] || Math.round(r.kgDual * LB); }
   }
   if (r.sym) { r.kmh = T.speed[r.sym][0]; r.mph = T.speed[r.sym][1]; }
-  if (r.range) { r.ply = T.range[r.range].ply; r.psi = (r.prefix === 'LT' ? T.range[r.range].psi : (r.prefix === 'ST' ? T.range[r.range].st : null)) || null; }
+  if (r.range) { r.ply = T.range[r.range].ply; r.wide = r.prefix === 'LT' && r.width > 295; r.psi = (r.prefix === 'LT' ? (r.wide ? T.range[r.range].wide : T.range[r.range].psi) : (r.prefix === 'ST' ? T.range[r.range].st : null)) || null; }
   return r;
 }
 
 // Four-tire capacity against a GVWR, and original (a) against replacement (b).
 function tcdCheck(a, b, gvwr, vehicle) {
+  function passenger(t) { return t.prefix === 'P' || t.prefix === '' || t.prefix === 'HL'; }
   function cap(t) {
     if (!t || !t.ok || t.li === null) return null;
-    var derate = vehicle === 'truck' && (t.prefix === 'P' || t.prefix === '' || t.prefix === 'HL');
+    var derate = vehicle === 'truck' && passenger(t);
     var one = derate ? t.lb / 1.1 : t.lb;
     return { derated: derate, one: one, four: one * 4 };
   }
@@ -146,8 +151,11 @@ function tcdCheck(a, b, gvwr, vehicle) {
     var c = { load: null, speed: null, range: null, diaPct: (b.dia - a.dia) / a.dia * 100 };
     c.sameSize = a.kind === b.kind && a.width === b.width && a.aspect === b.aspect && a.rim === b.rim && a.dia === b.dia;
     c.sameRim = a.rim === b.rim;
+    c.toLT = passenger(a) && b.prefix === 'LT';
+    c.fromLT = a.prefix === 'LT' && passenger(b);
+    c.cut = c.fromLT && vehicle === 'truck';
     if (a.li !== null && b.li !== null) {
-      c.load = b.lb - a.lb;
+      c.load = c.cut ? Math.round(b.lb / 1.1) - a.lb : b.lb - a.lb;
       c.dual = a.liDual !== null ? (b.liDual !== null ? b.lbDual - a.lbDual : null) : 0;
     }
     if (a.sym && b.sym) c.speed = (b.kmh + (b.above ? 1 : 0)) - (a.kmh + (a.above ? 1 : 0));
@@ -218,7 +226,7 @@ module.exports = {
   </div>`;
     const help = opts.help || 'Type or paste the code from the sidewall, such as P225/65R17 102H or LT275/70R18 125/122S E. Add a second code to see whether a replacement tire meets the original.';
     const note = opts.note || 'Load index and speed symbols: the tables in UN Regulations 30 and 54, as published in Australian Design Rules 23/03 and 96/00. Pounds are kilograms × 2.20462, rounded, so a sidewall can differ by a few pounds. '
-      + 'Load range letters: Toyo Tires; pressures for C, D and E: FMVSS No. 138 Table 1. Passenger tires on an SUV, van, truck or trailer count at their load rating divided by 1.10 (FMVSS No. 110 S4.2.2.2). '
+      + 'Load range letters: Toyo Tires; pressures for C, D and E: FMVSS No. 138 Table 1, or Toyo load tables for tires wider than 295 mm. Passenger tires on an SUV, van, truck or trailer count at their load rating divided by 1.10 (FMVSS No. 110 S4.2.2.2). '
       + 'The diameter is worked out from the size code, not measured. The four-tire figure is a simple total; axle limits (GAWR) on the door label also apply. '
       + 'A speed symbol is a laboratory limit, not a recommended speed. Follow the tire size and ratings in your owner\'s manual and on the door placard.';
     return h.calcSection(title, help, inner, note) + `
@@ -246,7 +254,7 @@ module.exports = {
     s.push(t.rim+'-inch wheel');
     if(t.li!==null)s.push('load index '+t.li+(t.liDual!==null?' (single wheel) and '+t.liDual+' (dual wheels, '+grp(t.lbDual)+' lb each)':''));
     if(t.sym)s.push('speed symbol '+(t.above?'(Y), above 186 mph':t.sym));
-    if(t.range&&t.psi)s.push('load range '+t.range+': '+(t.prefix==='ST'?'trailer':'light-truck')+' tires reach maximum load at '+t.psi+' psi');
+    if(t.range&&t.psi)s.push('load range '+t.range+': '+(t.prefix==='ST'?'trailer':'light-truck')+' tires '+(t.wide?'wider than 295 mm ':'')+'reach maximum load at '+t.psi+' psi');
     var x=s.join('; ')+'.';
     if(t.li===null)x+=' This code has no load index, so read the maximum load on the sidewall itself.';
     else if(!t.sym)x+=' Add the letter after the load index to see the speed.';
@@ -279,7 +287,7 @@ module.exports = {
     if(!q)return;
     var yes='meets it',no='below the original',unk='-';
     set('tcd-c-la',load(a));set('tcd-c-lb',load(b));
-    set('tcd-c-lr',q.load===null?unk:(q.load<0||q.dual<0?no+(q.load<0?' ('+sgn(q.load,' lb')+')':' in dual use'):(q.load>0?'higher ('+sgn(q.load,' lb')+')':yes)));
+    set('tcd-c-lr',q.load===null?unk:(q.load<0||q.dual<0?no+(q.load<0?' ('+sgn(q.load,' lb')+(q.cut?' after the 1.10 reduction':'')+')':' in dual use'):(q.load>0?'higher ('+sgn(q.load,' lb')+')':yes)));
     set('tcd-c-sa',a.sym?(a.above?'(Y)':a.sym)+', '+speed(a):'-');set('tcd-c-sb',b.sym?(b.above?'(Y)':b.sym)+', '+speed(b):'-');
     set('tcd-c-sr',q.speed===null?unk:(q.speed<0?no+' ('+sgn(b.mph-a.mph,' mph')+')':(q.speed>0?'higher ('+sgn(b.mph-a.mph,' mph')+')':yes)));
     set('tcd-c-ra',range(a));set('tcd-c-rb',range(b));
@@ -288,7 +296,7 @@ module.exports = {
     set('tcd-c-dr',q.sameSize?'same size':(q.diaPct>=0?'+':'\\u2212')+Math.abs(q.diaPct).toFixed(1)+'%');
     var v;
     if(!q.known)v='Add the load index and speed letter to both codes to compare them.';
-    else if(q.meets)v='The replacement meets or exceeds the original on load and speed.';
+    else if(q.meets)v='The replacement meets or exceeds the original on '+(q.toLT?'maximum load':'load')+' and speed.';
     else {
       var low=[];
       if(q.load<0||q.dual<0||q.dual===null)low.push('load index');
@@ -296,6 +304,7 @@ module.exports = {
       if(a.range&&(q.range===null||q.range<0))low.push('load range');
       v='The replacement falls short of the original on '+low.join(' and ')+'.';
     }
+    if(q.toLT)v+=' But an LT tire carries less than a P tire at the same pressure. Do not keep the pressure on your door placard: have a tire shop work out the higher pressure this tire needs, and never exceed the one on its sidewall.';
     if(q.known&&!q.sameSize)v+=q.sameRim?' It is also a different size, so ask your vehicle or tire maker whether it is approved.':' It also needs a different wheel, so ask your vehicle or tire maker whether it is approved.';
     set('tcd-verdict',v);
   }
