@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/ford-escape-mpg-best-rating-by-era.webp",
+  "slug": "ford-escape-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Ford Escape fuel economy, 2001-2026",
+  "title": "The best Escape rating peaked with the 2020-2022 Hybrid",
+  "subtitle": "Highest EPA combined MPG of any Escape without a plug, by model years. For 2013-2019, EPA lists no Escape Hybrid.",
+  "blocks": [
+    {
+      "title": "Best combined rating (MPG)",
+      "type": "bars",
+      "unit": "",
+      "max": 50,
+      "items": [
+        {
+          "label": "2001-2004, gas",
+          "value": 23,
+          "text": "23",
+          "tone": "bad"
+        },
+        {
+          "label": "2005-2007 Hybrid",
+          "value": 30,
+          "text": "30",
+          "tone": "teal"
+        },
+        {
+          "label": "2008-2012 Hybrid",
+          "value": 32,
+          "text": "32",
+          "tone": "teal"
+        },
+        {
+          "label": "2013-2019, gas only",
+          "value": 26,
+          "text": "26",
+          "tone": "bad"
+        },
+        {
+          "label": "2020-2022 Hybrid",
+          "value": 41,
+          "text": "41",
+          "tone": "ok"
+        },
+        {
+          "label": "2023-2026 Hybrid",
+          "value": 39,
+          "text": "39",
+          "tone": "ok"
+        },
+        {
+          "label": "2026, best gas model",
+          "value": 30,
+          "text": "30",
+          "tone": "warn"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); our analysis"
+}

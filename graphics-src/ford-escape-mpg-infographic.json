@@ -1,0 +1,223 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ford-escape-mpg-infographic.webp",
+  "slug": "ford-escape-mpg",
+  "kicker": "Ford Escape fuel economy",
+  "title": "Ford Escape: the ratings, the savings and what replaces it",
+  "subtitle": "What 152 EPA ratings from 2001 to 2026 say about gas, hybrid and plug-in Escapes, new and used.",
+  "hero": {
+    "value": "41 MPG",
+    "label": "best combined rating of any Escape on gas: the front-drive 2020-2022 Hybrid",
+    "note": "The best 2026 gas model is rated 30. The gap is 134.1 gallons over 15,000 miles, worth $461 at AAA's $3.434 average on Dec 12, 2026 (our arithmetic)."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "2026 Escape versions, combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 46,
+      "items": [
+        {
+          "label": "Plug-in FWD, on gas",
+          "value": 40,
+          "text": "40",
+          "tone": "green"
+        },
+        {
+          "label": "Hybrid AWD",
+          "value": 39,
+          "text": "39",
+          "tone": "green"
+        },
+        {
+          "label": "1.5L gas FWD",
+          "value": 30,
+          "text": "30",
+          "tone": "blue"
+        },
+        {
+          "label": "1.5L gas AWD",
+          "value": 28,
+          "text": "28",
+          "tone": "amber"
+        },
+        {
+          "label": "2.0L gas AWD",
+          "value": 26,
+          "text": "26",
+          "tone": "red"
+        }
+      ],
+      "note": "The plug-in first covers 37 miles on electricity. For 2026 the hybrid comes only with AWD."
+    },
+    {
+      "type": "stats",
+      "title": "Same trim: hybrid instead of 2.0L",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "$1,013",
+          "label": "saved per year on 15,000 city miles",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "$660",
+          "label": "saved per year in the EPA combined mix",
+          "icon": "drop",
+          "tone": "green"
+        },
+        {
+          "value": "$231",
+          "label": "saved per year on 15,000 highway miles",
+          "icon": "clock",
+          "tone": "amber"
+        }
+      ],
+      "note": "ST-Line Select, ST-Line Elite and Platinum, 2026, AWD, 15,000 miles a year (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Years for the plug-in to repay $5,050",
+      "icon": "spark",
+      "unit": "",
+      "max": 20,
+      "items": [
+        {
+          "label": "Nevada",
+          "value": 4.0,
+          "text": "4.0",
+          "tone": "green"
+        },
+        {
+          "label": "Arizona",
+          "value": 5.6,
+          "text": "5.6",
+          "tone": "green"
+        },
+        {
+          "label": "US average",
+          "value": 7.1,
+          "text": "7.1",
+          "tone": "blue"
+        },
+        {
+          "label": "Texas",
+          "value": 8.3,
+          "text": "8.3",
+          "tone": "amber"
+        },
+        {
+          "label": "Ohio",
+          "value": 10.7,
+          "text": "10.7",
+          "tone": "amber"
+        },
+        {
+          "label": "Maine",
+          "value": 17.1,
+          "text": "17.1",
+          "tone": "red"
+        }
+      ],
+      "note": "Fuel savings over the front-drive gas Escape, charged at home on 300 days a year. The gap is between Ford's base MSRPs for the 2026 Active and Plug-in Hybrid, read December 25, 2026."
+    },
+    {
+      "type": "table",
+      "title": "Used Escapes by model years",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Best version",
+        "Combined",
+        "Gas per year"
+      ],
+      "rows": [
+        [
+          "2020-2022",
+          "Hybrid FWD",
+          "41 MPG",
+          "$1,256"
+        ],
+        [
+          "2023-2025",
+          "Hybrid FWD or AWD",
+          "39 MPG",
+          "$1,321"
+        ],
+        [
+          "2008-2012",
+          "Hybrid FWD",
+          "32 MPG",
+          "$1,610"
+        ],
+        [
+          "2005-2007",
+          "Hybrid FWD",
+          "29-30 MPG",
+          "$1,717-1,776"
+        ],
+        [
+          "2013-2019",
+          "1.6L or 1.5L FWD",
+          "26 MPG",
+          "$1,981"
+        ],
+        [
+          "2001-2004",
+          "2.0L manual FWD",
+          "22-23 MPG",
+          "$2,240-2,341"
+        ]
+      ],
+      "note": "Plug-in versions left out. 15,000 miles at $3.434 a gallon (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "What replaces a 39 MPG Escape Hybrid",
+      "icon": "eye",
+      "unit": "",
+      "max": 48,
+      "items": [
+        {
+          "label": "Toyota RAV4 AWD",
+          "value": 42,
+          "text": "42",
+          "tone": "green"
+        },
+        {
+          "label": "Ford Maverick Hybrid",
+          "value": 38,
+          "text": "38",
+          "tone": "cyan"
+        },
+        {
+          "label": "Honda CR-V Hybrid AWD",
+          "value": 37,
+          "text": "37",
+          "tone": "cyan"
+        },
+        {
+          "label": "Ford Bronco Sport 1.5L",
+          "value": 27,
+          "text": "27",
+          "tone": "red"
+        },
+        {
+          "label": "Ford Explorer 2.3L",
+          "value": 23,
+          "text": "23",
+          "tone": "red"
+        }
+      ],
+      "note": "Combined MPG: 2026 RAV4 SE and LE, 2027 for the others. The Maverick (front-wheel drive) is a pickup."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (copy of November 29, 2026)",
+    "AAA state gas prices, December 12, 2026",
+    "EIA table 5.6.B, residential, January-September 2026",
+    "Ford 2026 Escape Order Guide and ford.com Escape page data"
+  ]
+}
