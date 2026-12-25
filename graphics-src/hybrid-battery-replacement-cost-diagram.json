@@ -1,0 +1,57 @@
+{
+  "file": "../assets/images/hybrid-battery-replacement-cost-per-warranty-mile.webp",
+  "slug": "hybrid-battery-replacement-cost",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "2010-2015 Prius battery",
+  "title": "A short warranty makes a cheap battery expensive",
+  "subtitle": "Price divided by the miles its warranty covers when you drive 12,000 miles a year.",
+  "blocks": [
+    {
+      "title": "Cents per mile under warranty",
+      "type": "bars",
+      "unit": "¢",
+      "max": 15,
+      "items": [
+        {
+          "label": "Reconditioned, $1,599, 1 year",
+          "value": 13.3,
+          "text": "13.3¢",
+          "tone": "warn"
+        },
+        {
+          "label": "New Toyota pack (Volts), $2,700, 3 years",
+          "value": 7.5,
+          "text": "7.5¢",
+          "tone": "amber"
+        },
+        {
+          "label": "New cells, $1,949, 3 years",
+          "value": 5.4,
+          "text": "5.4¢",
+          "tone": "ok"
+        },
+        {
+          "label": "Genuine Toyota cells, $3,600, 6 years",
+          "value": 5.0,
+          "text": "5.0¢",
+          "tone": "ok"
+        },
+        {
+          "label": "Sodium-ion, $2,795, 5 years",
+          "value": 4.7,
+          "text": "4.7¢",
+          "tone": "ok"
+        },
+        {
+          "label": "Reconditioned (Volts), $1,499, 3 years",
+          "value": 4.2,
+          "text": "4.2¢",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "Prices: The Hybrid Geek (sale prices) and Volts Hybrid Batteries, installed, December 25, 2026. Our arithmetic"
+}

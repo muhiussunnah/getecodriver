@@ -1,0 +1,199 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/hybrid-battery-replacement-cost-infographic.webp",
+  "slug": "hybrid-battery-replacement-cost",
+  "kicker": "Hybrid battery cost",
+  "title": "What a new hybrid battery costs, and when gas savings pay for it",
+  "subtitle": "Prices we opened at the seller or the maker on December 25, 2026, set against EPA fuel economy ratings.",
+  "hero": {
+    "value": "$2,849",
+    "label": "median price of a pack with new cells, installed",
+    "note": "27 new-cell packs at The Hybrid Geek, sale prices. They run from $1,649 to $4,249."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "New-cell pack, installed, by car",
+      "icon": "car",
+      "unit": "",
+      "max": 3400,
+      "items": [
+        {
+          "label": "Prius c, 2012-2019",
+          "value": 1649,
+          "text": "$1,649",
+          "tone": "green"
+        },
+        {
+          "label": "Prius, 2004-2015",
+          "value": 1949,
+          "text": "$1,949",
+          "tone": "green"
+        },
+        {
+          "label": "Prius, 2016-2020",
+          "value": 2049,
+          "text": "$2,049",
+          "tone": "green"
+        },
+        {
+          "label": "Camry Hybrid, 2007-2017",
+          "value": 2149,
+          "text": "$2,149",
+          "tone": "blue"
+        },
+        {
+          "label": "ES 300h, 2012-2016",
+          "value": 2249,
+          "text": "$2,249",
+          "tone": "blue"
+        },
+        {
+          "label": "RAV4 Hybrid, 2015-2019",
+          "value": 2949,
+          "text": "$2,949",
+          "tone": "amber"
+        },
+        {
+          "label": "Highlander, 2011-2019",
+          "value": 2999,
+          "text": "$2,999",
+          "tone": "amber"
+        }
+      ],
+      "note": "The Hybrid Geek, 3-year or 36,000-mile warranty. Packs with genuine maker cells cost $1,551 to $1,851 more on the ten cars that have both."
+    },
+    {
+      "type": "compare",
+      "title": "Same size, two Ford prices",
+      "icon": "spark",
+      "left": {
+        "title": "C-MAX Energi, 2013-2018",
+        "icon": "spark",
+        "value": "$6,249",
+        "points": [
+          "7.6 kWh when new",
+          "$822 per kWh",
+          "Part alone, no labor"
+        ]
+      },
+      "right": {
+        "title": "Fusion Energi, 2013-2018",
+        "icon": "spark",
+        "value": "$11,321",
+        "points": [
+          "7.6 kWh when new",
+          "$1,490 per kWh",
+          "Part alone, no labor"
+        ]
+      },
+      "note": "Prices from the page data of Ford's own parts catalogue."
+    },
+    {
+      "type": "bars",
+      "title": "Miles until gas savings repay the pack",
+      "icon": "drop",
+      "unit": "",
+      "max": 112000,
+      "items": [
+        {
+          "label": "Avalon Hybrid, 2015-2016",
+          "value": 37500,
+          "text": "37,500",
+          "tone": "green"
+        },
+        {
+          "label": "ES 300h, 2013-2016",
+          "value": 39300,
+          "text": "39,300",
+          "tone": "green"
+        },
+        {
+          "label": "Highlander, 2011-2013",
+          "value": 51600,
+          "text": "51,600",
+          "tone": "blue"
+        },
+        {
+          "label": "Camry Hybrid LE, 2012-2016",
+          "value": 58400,
+          "text": "58,400",
+          "tone": "blue"
+        },
+        {
+          "label": "Altima Hybrid, 2007-2009",
+          "value": 69200,
+          "text": "69,200",
+          "tone": "blue"
+        },
+        {
+          "label": "RAV4 Hybrid, 2016-2018",
+          "value": 98100,
+          "text": "98,100",
+          "tone": "amber"
+        }
+      ],
+      "note": "Against the gas version of the same car at $3.434 a gallon. The warranty on these packs ends at 36,000 miles."
+    },
+    {
+      "type": "stats",
+      "title": "The same Camry pack in three states",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "69,500",
+          "label": "miles to repay it in Ohio",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "38,400",
+          "label": "miles in California",
+          "icon": "drop",
+          "tone": "blue"
+        },
+        {
+          "value": "36,200",
+          "label": "miles in Hawaii",
+          "icon": "drop",
+          "tone": "green"
+        }
+      ],
+      "note": "$2,149 pack, 2012-2016 Camry Hybrid LE, AAA state averages for regular on December 12, 2026."
+    },
+    {
+      "type": "table",
+      "title": "Before you pay",
+      "icon": "layers",
+      "columns": [
+        "Ask about",
+        "What we found"
+      ],
+      "rows": [
+        [
+          "Factory warranty",
+          "Check it first; the job may be free"
+        ],
+        [
+          "Installation",
+          "Included at two sources, extra at two"
+        ],
+        [
+          "Core deposit",
+          "$599, or $400 to $1,000 if none is returned"
+        ],
+        [
+          "Escape plug-in",
+          "Free for 10 years with code P0B24"
+        ]
+      ],
+      "note": "Ford program 26N15 covers 2020-2026 Escape and 2021-2026 Corsair plug-in hybrids, if the replacement is needed."
+    }
+  ],
+  "sources": [
+    "The Hybrid Geek, Electron Hybrid Solutions, Volts, ford.com, December 25, 2026",
+    "EPA and DOE fuel economy data (copy of November 29, 2026)",
+    "AAA gas prices, December 12, 2026",
+    "Idaho National Laboratory battery tests"
+  ]
+}

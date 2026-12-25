@@ -1,0 +1,326 @@
+{
+  "slug": "hybrid-battery-replacement-cost",
+  "title": "Hybrid Battery: How Much Does It Cost to Replace One?",
+  "categorySlug": "hybrid-powertrains",
+  "categoryName": "Hybrid Powertrains",
+  "type": "info",
+  "calculator": "battery-cost",
+  "calculatorOptions": {
+    "title": "Hybrid battery replacement cost calculator",
+    "packs": [
+      {
+        "name": "Prius 2004-2009, new cells",
+        "quote": 1949,
+        "includes": "The Hybrid Geek: sale price with mobile installation, read December 25, 2026",
+        "warrantyMonths": 36,
+        "warrantyMiles": 36000,
+        "hybridMpg": 46,
+        "mpgNote": "Toyota sold no gas version of this car, so type the MPG of the car you would drive instead. Hybrid MPG: 2004-2009 model years"
+      },
+      {
+        "name": "Prius 2010-2015, new cells",
+        "quote": 1949,
+        "includes": "The Hybrid Geek: sale price with mobile installation, read December 25, 2026",
+        "warrantyMonths": 36,
+        "warrantyMiles": 36000,
+        "hybridMpg": 48,
+        "mpgNote": "Toyota sold no gas version of this car, so type the MPG of the car you would drive instead. Hybrid MPG: 2011-2015 model years (the 2010 is rated 50)",
+        "kwh": 1.31
+      },
+      {
+        "name": "Prius 2016-2020, new cells",
+        "quote": 2049,
+        "includes": "The Hybrid Geek: sale price with mobile installation, read December 25, 2026",
+        "warrantyMonths": 36,
+        "warrantyMiles": 36000,
+        "hybridMpg": 52,
+        "mpgNote": "Toyota sold no gas version of this car, so type the MPG of the car you would drive instead. Hybrid MPG: standard Prius, 2016-2020"
+      },
+      {
+        "name": "Prius c 2012-2019, new cells",
+        "quote": 1649,
+        "includes": "The Hybrid Geek: sale price with mobile installation, read December 25, 2026",
+        "warrantyMonths": 36,
+        "warrantyMiles": 36000,
+        "hybridMpg": 50,
+        "mpgNote": "Toyota sold no gas version of this car, so type the MPG of the car you would drive instead. Hybrid MPG: 2012-2016 model years (2017-2019 are rated 46)"
+      },
+      {
+        "name": "Camry Hybrid 2007-2011, new cells",
+        "quote": 2149,
+        "includes": "The Hybrid Geek: sale price with mobile installation, read December 25, 2026",
+        "warrantyMonths": 36,
+        "warrantyMiles": 36000,
+        "hybridMpg": 34,
+        "gasMpg": 26,
+        "mpgNote": "MPG: 2010 Camry Hybrid and 2.5-liter automatic",
+        "kwh": 1.59
+      },
+      {
+        "name": "Camry Hybrid 2012-2017, new cells",
+        "quote": 2149,
+        "includes": "The Hybrid Geek: sale price with mobile installation, read December 25, 2026",
+        "warrantyMonths": 36,
+        "warrantyMiles": 36000,
+        "hybridMpg": 40,
+        "gasMpg": 28,
+        "mpgNote": "MPG: 2012-2016 Camry Hybrid LE and 2.5-liter Camry"
+      },
+      {
+        "name": "Avalon Hybrid 2012-2016, new cells",
+        "quote": 2149,
+        "includes": "The Hybrid Geek: sale price with mobile installation, read December 25, 2026",
+        "warrantyMonths": 36,
+        "warrantyMiles": 36000,
+        "hybridMpg": 40,
+        "gasMpg": 24,
+        "mpgNote": "MPG: 2015-2016 Avalon Hybrid and V6 Avalon"
+      },
+      {
+        "name": "Highlander Hybrid 2006-2010, new cells",
+        "quote": 2799,
+        "includes": "The Hybrid Geek: sale price with mobile installation, read December 25, 2026",
+        "warrantyMonths": 36,
+        "warrantyMiles": 36000,
+        "hybridMpg": 26,
+        "gasMpg": 19,
+        "mpgNote": "MPG: 2006-2010 four-wheel-drive versions",
+        "kwh": 1.87
+      },
+      {
+        "name": "Highlander Hybrid 2011-2013, new cells",
+        "quote": 2999,
+        "includes": "The Hybrid Geek: sale price with mobile installation, read December 25, 2026",
+        "warrantyMonths": 36,
+        "warrantyMiles": 36000,
+        "hybridMpg": 28,
+        "gasMpg": 19,
+        "mpgNote": "MPG: 2011-2013 four-wheel-drive versions, gas V6"
+      },
+      {
+        "name": "Highlander Hybrid 2014-2019, new cells",
+        "quote": 2999,
+        "includes": "The Hybrid Geek: sale price with mobile installation, read December 25, 2026",
+        "warrantyMonths": 36,
+        "warrantyMiles": 36000,
+        "hybridMpg": 28,
+        "gasMpg": 20,
+        "mpgNote": "MPG: 2014-2016 all-wheel-drive versions, gas V6 (the 2017-2019 gas version is rated 22)"
+      },
+      {
+        "name": "RAV4 Hybrid 2015-2019, new cells",
+        "quote": 2949,
+        "includes": "The Hybrid Geek: sale price with mobile installation, read December 25, 2026",
+        "warrantyMonths": 36,
+        "warrantyMiles": 36000,
+        "hybridMpg": 32,
+        "gasMpg": 25,
+        "mpgNote": "MPG: 2016-2018 all-wheel-drive versions"
+      },
+      {
+        "name": "Altima Hybrid 2007-2011, new cells",
+        "quote": 2149,
+        "includes": "The Hybrid Geek: sale price with mobile installation, read December 25, 2026",
+        "warrantyMonths": 36,
+        "warrantyMiles": 36000,
+        "hybridMpg": 34,
+        "gasMpg": 26,
+        "mpgNote": "MPG: 2007-2009 Altima Hybrid and 2.5-liter automatic",
+        "kwh": 1.59
+      },
+      {
+        "name": "Lexus ES 300h 2012-2016, new cells",
+        "quote": 2249,
+        "includes": "The Hybrid Geek: sale price with mobile installation, read December 25, 2026",
+        "warrantyMonths": 36,
+        "warrantyMiles": 36000,
+        "hybridMpg": 40,
+        "gasMpg": 24,
+        "mpgNote": "MPG: 2013-2016 ES 300h and ES 350"
+      },
+      {
+        "name": "Civic Hybrid 2006-2011, new cells, not installed",
+        "quote": 2138,
+        "includes": "Electron Hybrid Solutions: pack shipped, not installed, read December 25, 2026; a $599 core deposit comes on top until the old pack is returned",
+        "warrantyMonths": 36,
+        "warrantyMiles": 45000,
+        "hybridMpg": 42,
+        "gasMpg": 29,
+        "mpgNote": "MPG: 2007-2010 Civic Hybrid and 1.8-liter automatic"
+      },
+      {
+        "name": "Fusion Hybrid 2013-2020, Ford part only",
+        "quote": 3225,
+        "includes": "Ford's own parts catalogue, read December 25, 2026: the part alone, without labor or core charge",
+        "hybridMpg": 41,
+        "gasMpg": 26,
+        "mpgNote": "MPG: 2013-2016 Fusion Hybrid and 2.5-liter automatic"
+      },
+      {
+        "name": "C-MAX Energi 2013-2018, Ford part only",
+        "quote": 6249,
+        "includes": "Ford's own parts catalogue, read December 25, 2026: the part alone, without labor or core charge",
+        "kwh": 7.6,
+        "mpgNote": "A plug-in runs partly on electricity, so we list no fuel comparison"
+      },
+      {
+        "name": "Fusion Energi 2013-2018, Ford part only",
+        "quote": 11321,
+        "includes": "Ford's own parts catalogue, read December 25, 2026: the part alone, without labor or core charge",
+        "kwh": 7.6,
+        "mpgNote": "A plug-in runs partly on electricity, so we list no fuel comparison"
+      },
+      {
+        "name": "Escape plug-in 2020, Ford part only",
+        "quote": 6759,
+        "includes": "Ford's own parts catalogue, read December 25, 2026: the part alone, without labor or core charge",
+        "note": "Ask a Ford dealer about program 26N15 first; it may replace this battery free"
+      }
+    ],
+    "pack": 5,
+    "keep": 3,
+    "keepUnit": "years",
+    "milesPerYear": 12000,
+    "state": "US",
+    "help": "Pick a pack from our price table, or choose \"My car is not listed\" and type your own quote. Enter how much longer you will drive the car and your miles per year. If a figure is missing, the line under the results says so and asks you for it. Your state sets the gas price.",
+    "note": "Estimate, not a quote. Prices were read on December 25, 2026, from the seller or maker named under the results. They leave out taxes and diagnosis. MPG: EPA combined ratings (EPA data as of November 2026) of one model year, named under the results; type your own car's figures if they differ. Gas: AAA state averages for regular on December 12, 2026; US average $3.434. Battery sizes: the original pack in Idaho National Laboratory tests, as rated energy for the Ford plug-ins and volts x amp-hours for the others. Fuel saved = miles x gas price x (1 / gas MPG - 1 / hybrid MPG). The years you keep the car are your choice, not a forecast of battery life. Buying a different car is not priced in."
+  },
+  "description": "Hybrid battery: how much will you pay? New-cell packs run $1,649 to $4,249 installed at one seller. See prices by model, cost per mile and payback.",
+  "datePublished": "2027-01-20T19:54:00+00:00",
+  "dateModified": "2027-01-20T19:54:00+00:00",
+  "readTime": "13 min read",
+  "products": [
+    {
+      "key": "innova-7111",
+      "score": 9.3,
+      "bestFor": "Seeing the battery code and cell voltages before you pay"
+    },
+    {
+      "key": "obdeleven-3",
+      "score": 9.1,
+      "bestFor": "A simple battery verdict on Toyota and Lexus hybrids"
+    },
+    {
+      "key": "black-decker-dustbuster-chv1410l",
+      "score": 8.9
+    }
+  ],
+  "intro": "<p>This calculator turns a hybrid battery quote into a cost per mile, per month and per mile of warranty. It then compares the quote with the gas your hybrid saves in your state and shows the highest price that saving would cover.</p><p>We read the prices ourselves on December 25, 2026: 68 packs at one mobile installer, 14 Honda packs, a Chicago rebuilder and five parts in Ford's own catalogue. Every price below says what it includes. Before you spend anything, a {{link:innova-7111|scan tool that can read hybrid batteries}} helps confirm that the pack is the problem.</p>",
+  "directAnswer": "A hybrid battery with new cells costs $1,649 to $4,249 installed at The Hybrid Geek, a mobile installer. The same seller asks $3,400 to $4,100 for genuine maker cells and from $1,599 for a reconditioned pack. Ford lists its own hybrid and plug-in packs at $3,225 to $11,321 before labor. Check your warranty first, because the job may be free. Prices read December 25, 2026.",
+  "keyTakeaways": [
+    "<b>Typical price:</b> 26 of 27 new-cell packs at one installer cost $1,649 to $3,149 fitted. The median is $2,849.",
+    "<b>Cheap can cost more:</b> A $1,599 reconditioned Prius pack costs 13.3 cents per mile of warranty. A $1,949 new-cell pack costs 5.4 cents.",
+    "<b>Fuel payback:</b> At $3.434 gas, a new-cell pack takes 37,500 to 98,100 miles to earn back its price.",
+    "<b>Ford's odd pair:</b> Two 7.6 kWh plug-in packs in Ford's catalogue cost $6,249 and $11,321.",
+    "<b>Free for some:</b> Ford program 26N15 can replace the battery in 2020-2026 Escape plug-in hybrids at no cost for 10 years."
+  ],
+  "sections": [
+    {
+      "heading": "How much does it cost to replace a hybrid battery?",
+      "content": "<p>Maybe nothing. Hybrid batteries carry a longer warranty than most of the car, and the terms change with the brand, the model year and your state's emissions rules. Look yours up in our <a href=\"/hybrid-battery-warranty/\">hybrid battery warranty table</a> before you ask anyone for a price.</p><p>Out of warranty, expect about $1,650 to $3,150 for a pack with new cells, installed. That is the span of 26 of the 27 new-cell packs at The Hybrid Geek, a mobile installer. The 27th, for the Lexus LS 600h, costs $4,249. The median is $2,849.</p><div class=\"scroll\"><table><thead><tr><th>Car and model years</th><th>New cells, 3-year warranty</th><th>Genuine maker cells, 6-year warranty</th></tr></thead><tbody><tr><td>Toyota Prius c, 2012-2019</td><td>$1,649</td><td>$3,400</td></tr><tr><td>Toyota Prius, 2004-2009</td><td>$1,949</td><td>$3,600</td></tr><tr><td>Toyota Prius, 2010-2015</td><td>$1,949</td><td>$3,600 (out of stock)</td></tr><tr><td>Toyota Prius, 2016-2020</td><td>$2,049</td><td>$3,600</td></tr><tr><td>Lexus CT 200h, 2011-2017</td><td>$2,049</td><td>$3,700</td></tr><tr><td>Toyota Camry Hybrid, 2007-2017</td><td>$2,149</td><td>$4,000</td></tr><tr><td>Toyota Avalon Hybrid, 2012-2016</td><td>$2,149</td><td>$4,000</td></tr><tr><td>Nissan Altima Hybrid, 2007-2011</td><td>$2,149</td><td>$4,000</td></tr><tr><td>Lexus ES 300h, 2012-2016</td><td>$2,249</td><td>$4,100</td></tr><tr><td>Toyota Highlander Hybrid, 2006-2010</td><td>$2,799</td><td>Not listed</td></tr><tr><td>Toyota Highlander Hybrid, 2011-2019</td><td>$2,999</td><td>Not listed</td></tr><tr><td>Toyota RAV4 Hybrid, 2015-2019</td><td>$2,949</td><td>Not listed</td></tr><tr><td>Chevrolet Tahoe and GMC Yukon hybrids, 2008-2013</td><td>$2,849</td><td>Not listed</td></tr></tbody></table></div><p>These are The Hybrid Geek's sale prices on December 25, 2026, with mobile installation and recycling of the old pack included. Their regular prices are $100 to $400 higher. It lists 13 states and Washington, DC as its service area.</p><p>On all ten cars that have both, the genuine-cell pack costs $1,551 to $1,851 more than the new-cell pack. That is roughly double.</p><h3>What does a Honda hybrid battery cost?</h3><p>Electron Hybrid Solutions sells Honda packs from $1,588. The price covers a pack shipped free within the continental US. Fitting it is extra. You also pay a $599 core deposit, which comes back once your old battery arrives.</p><div class=\"scroll\"><table><thead><tr><th>Honda and model years</th><th>New cells, 36 months or 45,000 miles</th><th>Remanufactured, 12 months or 15,000 miles</th></tr></thead><tbody><tr><td>Civic Hybrid, 2003-2011</td><td>$2,138</td><td>$1,588</td></tr><tr><td>Accord Hybrid, 2005-2007</td><td>$2,599</td><td>$2,099</td></tr><tr><td>CR-Z, 2010-2012</td><td>$2,138</td><td>$1,888</td></tr><tr><td>Insight, 1999-2006</td><td>$2,138</td><td>$1,588</td></tr><tr><td>Insight, 2009-2015</td><td>$2,138</td><td>$1,688</td></tr></tbody></table></div><p>We print no Toyota, Lexus, Honda, Hyundai or Kia factory list prices. Their official parts sites did not open for us, and we do not repeat figures we cannot open. If you have a dealer quote, use that number.</p><p>The calculator below starts with a 2012-2017 Camry Hybrid: $2,149 installed, driven three more years at 12,000 miles a year. That uses up the 36,000-mile warranty exactly. The battery costs 6.0 cents a mile, and the hybrid saves $1,325 of gas over a regular Camry.</p>"
+    },
+    {
+      "heading": "Is a reconditioned hybrid battery cheaper in the long run?",
+      "content": "<p>Only when its warranty is long enough. For a 2010-2015 Prius, a $1,599 reconditioned pack costs 13.3 cents for every mile its warranty covers. A $1,949 pack with new cells costs 5.4 cents. The cheaper battery is 2.5 times as expensive per covered mile (our arithmetic).</p><figure class=\"diagram\"><img src=\"/assets/images/hybrid-battery-replacement-cost-per-warranty-mile.webp\" alt=\"Diagram: price per mile of warranty for six 2010-2015 Prius battery packs at 12,000 miles a year. Reconditioned with a 1-year warranty 13.3 cents, new Toyota pack from Volts with 3 years 7.5, new cells 5.4, genuine Toyota cells with 6 years 5.0, sodium-ion 4.7, reconditioned with a 3-year warranty 4.2.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Price divided by the miles the warranty covers at 12,000 miles a year. Seller prices read December 25, 2026 (our arithmetic).</figcaption></figure><p>The extra $350 buys three times the cover: three years or 36,000 miles instead of one year or 12,000.</p><p>The longest promises come with the highest bills. The $3,600 pack with genuine Toyota cells is covered for six years or 72,000 miles, which makes 5.0 cents a mile. The $2,795 sodium-ion pack is covered for five years or 60,000 miles, or 4.7 cents.</p><p>The lowest figure in the chart is also a reconditioned pack. Volts Hybrid Batteries in Chicago asks $1,499 for one with a three-year warranty, or 4.2 cents per covered mile. So the length of the promise matters more than the word \"reconditioned\".</p><p>Read the conditions, though. Volts honors its warranty only when its own team installs the pack, and it delivers only within 250 miles of Chicago. Fitting at its shop is free. A home visit costs $150 on average.</p><h3>Does it pay to compare two sellers?</h3><p>Yes, because the price and the warranty move separately. These prices were listed on the same day:</p><div class=\"scroll\"><table><thead><tr><th>Car</th><th>Offer one</th><th>Offer two</th><th>Difference</th></tr></thead><tbody><tr><td>Prius 2010-2015, reconditioned</td><td>The Hybrid Geek: $1,599, 1 year</td><td>Volts: $1,499, 3 years</td><td>Volts costs $100 less and covers 3 times as long</td></tr><tr><td>Prius 2010-2015, genuine Toyota</td><td>The Hybrid Geek: $3,600, 6 years (out of stock)</td><td>Volts: $2,700, 3 years</td><td>Volts costs $900 less for half the warranty: 7.5 cents a covered mile, against 5.0</td></tr><tr><td>Camry Hybrid 2012-2016</td><td>The Hybrid Geek: $2,149, new cells, 3 years</td><td>Volts: $2,099, reconditioned, 3 years</td><td>New cells cost $50 more</td></tr></tbody></table></div><p>Ask what \"new\" means as well. Volts lists its $2,700 Prius pack as new Toyota original equipment, under SKU G9510-76012. The same page also says its modules \"are restored using our proven reconditioning process\". Get the answer in writing.</p><h3>What changes if you drive less?</h3><p>The calendar runs out before the miles do. At 6,000 miles a year, a 36-month warranty covers 18,000 miles, and the $1,949 pack costs 10.8 cents per covered mile. Put your own yearly miles in the calculator before you compare two quotes.</p><p>Stock matters too. All 26 sodium-ion packs at The Hybrid Geek were on backorder on December 25, 2026.</p><p>A warranty is a promise to replace a pack, not a forecast of its life. For test results, see <a href=\"/how-long-do-hybrid-batteries-last/\">how long hybrid batteries last</a>. For the choice between a new pack and a repair of the old one, see <a href=\"/is-it-worth-replacing-cells-in-a-hybrid-battery/\">whether replacing single cells is worth it</a>.</p>"
+    },
+    {
+      "heading": "What does a hybrid battery cost from the carmaker?",
+      "content": "<p>Ford asks $3,225 to $11,321 for the five hybrid and plug-in packs we found in its own parts catalogue. That is for the part alone. The dealer's labor comes on top.</p><div class=\"scroll\"><table><thead><tr><th>Ford part number</th><th>Fits</th><th>Catalogue price</th><th>Stock</th></tr></thead><tbody><tr><td>EG9Z10B759FARM</td><td>Fusion Hybrid and Lincoln MKZ Hybrid, 2013-2020</td><td>$3,225</td><td>Backorder</td></tr><tr><td>JM5Z10B759EARM</td><td>C-MAX Energi plug-in, 2013-2018</td><td>$6,249</td><td>In stock</td></tr><tr><td>LX6Z10B759K</td><td>Escape plug-in 2020, Lincoln Corsair plug-in 2020-2021</td><td>$6,759</td><td>In stock</td></tr><tr><td>LX6Z10B759KS</td><td>Escape plug-in 2020-2022, Corsair plug-in 2021-2022</td><td>$7,188</td><td>In stock</td></tr><tr><td>KG9Z10B759EARM</td><td>Fusion Energi plug-in, 2013-2018</td><td>$11,321</td><td>Backorder</td></tr></tbody></table></div><p>We read these on December 25, 2026, and rounded them to the dollar. The prices sit in the data behind each page, not in its visible text. That data shows no core charge and does not say whether a pack is new or remanufactured. Ask the parts desk about both.</p><p>Two rows are hard to explain. The C-MAX Energi and the Fusion Energi both left the factory with a 7.6 kWh pack, according to Idaho National Laboratory. Yet the Fusion part costs $5,072 more, or 81%. Ford's pages give no reason.</p><h3>Is the Escape plug-in battery free to replace?</h3><p>It can be. Ford's Customer Satisfaction Program 26N15 offers \"a no-cost, one-time replacement (if needed)\" for 10 years from the warranty start date. It covers 2020-2026 Escape and 2021-2026 Corsair plug-in hybrids, 45,539 vehicles in the US.</p><p>The trigger is trouble code P0B24, which Ford ties to a defect from manufacturing. The cover passes to later owners. Recall 25SC4 has to be done first, and cars with a canceled warranty are not eligible. Give a Ford or Lincoln dealer your VIN before you pay for this battery.</p><p>A scan tool that covers all the car's systems can show stored codes before you book a diagnosis.</p>{{product:innova-7111}}"
+    },
+    {
+      "heading": "How much does a hybrid battery cost per kWh?",
+      "content": "<p>From $822 to $2,748 for the packs whose size we could confirm. A pure hybrid carries a small battery, about 1.3 to 1.9 kWh in the cars below, so a modest bill still works out to a high price per kWh.</p><div class=\"scroll\"><table><thead><tr><th>Pack</th><th>Rated size</th><th>Price</th><th>Price per kWh</th></tr></thead><tbody><tr><td>C-MAX Energi, Ford part</td><td>7.6 kWh</td><td>$6,249, not installed</td><td>$822</td></tr><tr><td>Prius 2010-2015, reconditioned</td><td>1.31 kWh</td><td>$1,599 installed</td><td>$1,221</td></tr><tr><td>Camry Hybrid 2007-2011, new cells</td><td>1.59 kWh</td><td>$2,149 installed</td><td>$1,352</td></tr><tr><td>Prius 2010-2015, new cells</td><td>1.31 kWh</td><td>$1,949 installed</td><td>$1,488</td></tr><tr><td>Fusion Energi, Ford part</td><td>7.6 kWh</td><td>$11,321, not installed</td><td>$1,490</td></tr><tr><td>Highlander Hybrid 2006-2010, new cells</td><td>1.87 kWh</td><td>$2,799 installed</td><td>$1,497</td></tr><tr><td>Camry Hybrid 2007-2011, genuine cells</td><td>1.59 kWh</td><td>$4,000 installed</td><td>$2,516</td></tr><tr><td>Prius 2010-2015, genuine cells</td><td>1.31 kWh</td><td>$3,600 installed</td><td>$2,748</td></tr></tbody></table></div><p>Sizes are those of the original pack in Idaho National Laboratory test sheets. The two Ford figures are the rated energy. For the others we multiplied rated volts by amp-hours: 201.6 volts and 6.5 amp-hours for the 2010 Prius. A replacement can use cells of another size, so ask the seller.</p><p>Use this number for one job only: comparing two quotes for the same car. If the dearer quote also has the bigger pack, its price per kWh shows whether you pay for capacity or for the name.</p><p>Do not use it to compare a hybrid with an electric car. Part of an installed price, such as the technician's visit, does not shrink with the pack, and a small pack has few kWh to spread it over.</p>"
+    },
+    {
+      "heading": "Do fuel savings pay for a new hybrid battery?",
+      "content": "<p>Yes, if you keep driving long enough. At the US average of $3.434 a gallon, a new-cell pack earns back its price in 37,500 to 98,100 miles, measured against the gas version of the same car (our analysis of EPA data).</p><div class=\"scroll\"><table><thead><tr><th>Hybrid</th><th>MPG, hybrid vs gas</th><th>Fuel saved per 10,000 miles</th><th>Battery price</th><th>Miles to repay it</th></tr></thead><tbody><tr><td>Toyota Avalon Hybrid, 2015-2016</td><td>40 vs 24</td><td>$572</td><td>$2,149</td><td>37,500</td></tr><tr><td>Lexus ES 300h, 2013-2016</td><td>40 vs 24</td><td>$572</td><td>$2,249</td><td>39,300</td></tr><tr><td>Highlander Hybrid 4WD, 2011-2013</td><td>28 vs 19</td><td>$581</td><td>$2,999</td><td>51,600</td></tr><tr><td>Highlander Hybrid 4WD, 2006-2010</td><td>26 vs 19</td><td>$487</td><td>$2,799</td><td>57,500</td></tr><tr><td>Honda Civic Hybrid, 2007-2010</td><td>42 vs 29</td><td>$367</td><td>$2,138, not installed</td><td>58,300</td></tr><tr><td>Toyota Camry Hybrid LE, 2012-2016</td><td>40 vs 28</td><td>$368</td><td>$2,149</td><td>58,400</td></tr><tr><td>Highlander Hybrid AWD, 2014-2016</td><td>28 vs 20</td><td>$491</td><td>$2,999</td><td>61,100</td></tr><tr><td>Ford Fusion Hybrid, 2013-2016</td><td>41 vs 26</td><td>$483</td><td>$3,225, part only</td><td>66,700</td></tr><tr><td>Nissan Altima Hybrid, 2007-2009</td><td>34 vs 26</td><td>$311</td><td>$2,149</td><td>69,200</td></tr><tr><td>Toyota Camry Hybrid, 2010</td><td>34 vs 26</td><td>$311</td><td>$2,149</td><td>69,200</td></tr><tr><td>Highlander Hybrid AWD, 2017-2019</td><td>28 vs 22</td><td>$334</td><td>$2,999</td><td>89,700</td></tr><tr><td>Toyota RAV4 Hybrid AWD, 2016-2018</td><td>32 vs 25</td><td>$300</td><td>$2,949</td><td>98,100</td></tr></tbody></table></div><p>No new-cell pack in this table repays itself inside its own warranty. The Hybrid Geek covers 36,000 miles and the best car, the Avalon Hybrid, needs 37,500. At 12,000 miles a year, the table runs from 3.1 to 8.2 years. Electron covers 45,000 miles and the Civic needs 58,300. Ford's page states no warranty for the part, so we did not test it.</p><p>That does not make replacement a bad deal. This test counts gas and nothing else. A failed pack also leaves you with a car that is hard to use or sell, and the alternative is another car with its own price, tax and repairs.</p><h3>How do you work it out for your own car?</h3><p>Divide 10,000 miles by each MPG figure. A Camry Hybrid LE burns 250 gallons and the regular Camry 357, so the hybrid saves about 107 gallons. At $3.434 a gallon that is $368.</p><p>Then divide the quote by that saving. A $2,149 quote is 5.8 times $368, so the pack needs about 58,400 miles. The calculator does the same sum with your state's gas price. Use the MPG you really get, if you track it, because hard driving and cold weather change both figures.</p><h3>How much does your state change the answer?</h3><p>By almost half. The same $2,149 Camry pack takes 69,500 miles to repay in Ohio, where regular gas averaged $2.887 on December 12, 2026. In Hawaii, at $5.543, it takes 36,200. In California, at $5.222, it takes 38,400.</p><p>Your gas version can matter more than the battery price. The Avalon and the 2012-2016 Camry use a pack with the same $2,149 price. The Avalon repays it 20,900 miles sooner, because its V6 gas version burns more fuel.</p>"
+    },
+    {
+      "heading": "When is a new hybrid battery not worth the money?",
+      "content": "<p>Fuel savings stop covering the battery when you will sell or scrap the car before the repay mileage. Drive a RAV4 Hybrid 30,000 more miles and it saves $901 of gas, against a $2,949 pack. A Camry Hybrid LE saves $1,104 against $2,149.</p><p>Two things can still justify the job. One is the price of the car you would buy instead. The other is resale: ask a dealer for two offers, one with the bad battery and one with a new one, and type the difference into the calculator.</p><h3>What should the quote include?</h3><p>Two quotes are only comparable when they cover the same items. Get these in writing:</p><ul><li><b>Installation.</b> The Hybrid Geek includes it. Electron and the Ford catalogue do not.</li><li><b>The core.</b> Electron holds a $599 deposit. Volts adds $400 to $1,000 if you do not hand over a complete old pack.</li><li><b>Travel.</b> The Hybrid Geek warns of an extended service area fee in some places. Volts charges $150 on average to come to you.</li><li><b>Warranty.</b> Ask for months and miles, whichever ends first, and who must install the pack for it to count.</li><li><b>Cells.</b> New, reconditioned or genuine, and whether the pack is in stock.</li></ul><p>Our comparison of <a href=\"/best-aftermarket-hybrid-battery-replacement-companies/\">hybrid battery replacement companies</a> covers the warranty small print.</p><h3>Could it be something cheaper than the battery?</h3><p>Sometimes. On Toyota hybrids, a battery cooling fan clogged with dust can lead to the same warning. Read our guide to <a href=\"/toyota-hybrid-battery-fan-cleaning-symptoms/\">battery fan cleaning and its symptoms</a> before you accept a quote for a pack. The vent in the cabin is the part you can safely vacuum yourself.</p>{{product:black-decker-dustbuster-chv1410l}}<p>Leave the pack itself to trained technicians. Ford's bulletin for its plug-in battery limits high-voltage work to qualified personnel and warns of serious injury or death.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We used only prices we could open at the seller or the maker on December 25, 2026, and we saved each page. A script then read the prices and recounted every total.</p><ul><li><b>The Hybrid Geek:</b> 68 packs in its online shop. 40 were in stock, 27 on backorder and 1 out of stock. The company says most replacements cost $1,500 to $3,500 installed. By our count, 40 of the 68 packs fall in that range and 28 cost more.</li><li><b>Electron Hybrid Solutions:</b> 14 complete Honda packs. We left out rebuild kits and single modules.</li><li><b>Volts Hybrid Batteries:</b> its FAQ and its Prius and Camry product pages. Its separate price list shows a different figure for the Prius c, so we took prices from the product pages only.</li><li><b>Ford:</b> five part pages on ford.com. We left out parts for fully electric models.</li></ul><p>MPG figures are EPA combined ratings (EPA data as of November 2026) for automatic cars with the same number of driven wheels. Some gas cars come with several engines or trims. We compared the Camry, Altima and Fusion with their 2.5-liter version and the Highlander with its V6. Another version can rate 1 to 4 MPG higher or lower, which moves the repay mileage. Gas prices are AAA prices on December 12, 2026. We rounded battery prices to the dollar first and did the sums with those.</p><p>Three limits. Sale prices change, so check the page before you book. Three small sellers and one carmaker are not the whole market, and other shops can be cheaper or dearer. And a rated battery size is the size when new.</p><p>The official parts sites for Toyota, Lexus, Honda, GM, Kia, Hyundai, Nissan, Subaru and Mopar did not open for us. Neither did Greentec Auto or Dorman. We left them out and did not fill the gap with estimates.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/hybrid-battery-replacement-cost-infographic.webp",
+    "width": 1200,
+    "height": 3861,
+    "alt": "Infographic: what a hybrid battery costs to replace. New-cell packs installed: Prius c $1,649, Prius 2004-2015 $1,949, Camry Hybrid $2,149, Highlander Hybrid $2,799 to $2,999, RAV4 Hybrid $2,949. Ford part prices: C-MAX Energi $6,249 and Fusion Energi $11,321, both 7.6 kWh. Miles of driving until fuel savings repay the pack: Avalon Hybrid 37,500, Camry Hybrid 58,400, RAV4 Hybrid 98,100.",
+    "caption": "Installed prices by model, Ford's own part prices, the miles until fuel savings repay a pack, and what to check before you pay."
+  },
+  "faqs": [
+    {
+      "question": "How much is a hybrid battery replacement for a Toyota Prius?",
+      "answer": "At The Hybrid Geek, a Prius pack with new cells costs $1,949 for 2004-2015 models and $2,049 for 2016-2020 models, installed. A reconditioned pack for 2004-2015 costs $1,599, and genuine Toyota cells cost $3,600. These were sale prices on December 25, 2026."
+    },
+    {
+      "question": "How much does a hybrid battery cost for a Toyota Camry?",
+      "answer": "A 2007-2017 Camry Hybrid pack costs $2,149 with new cells or $4,000 with genuine cells at The Hybrid Geek, installed. Volts in Chicago lists a reconditioned 2012-2016 pack with a three-year warranty at $2,099. All prices were read on December 25, 2026."
+    },
+    {
+      "question": "How much does a Honda Civic hybrid battery cost?",
+      "answer": "Electron Hybrid Solutions sells a 2003-2011 Civic Hybrid pack with new cells for $2,138 and a remanufactured one for $1,588. Shipping is free in the continental US, but installation is not included. A refundable $599 core deposit is added at checkout."
+    },
+    {
+      "question": "What does a new hybrid battery cost per month?",
+      "answer": "A $2,149 Camry Hybrid pack works out to $59.69 a month if you drive the car three more years, or $35.82 a month over five years (our arithmetic). The three-year figure matches the length of the warranty. Beyond that, a second failure is at your cost."
+    },
+    {
+      "question": "Can you replace a hybrid battery yourself?",
+      "answer": "We advise against it. Ford limits work on the high-voltage system of its plug-ins to qualified personnel and warns of serious injury or death. Who installs the pack can also decide your warranty. Volts, for one, honors its warranty only when its own team fits the pack."
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Hybrid Geek: hybrid battery shop, sale prices, installation terms and stock, read December 25, 2026",
+      "url": "https://thehybridgeek.com/hybrid-battery-replacement-for-sale/"
+    },
+    {
+      "name": "The Hybrid Geek: warranty terms by battery type, read December 25, 2026",
+      "url": "https://thehybridgeek.com/hybrid-battery-warranty/"
+    },
+    {
+      "name": "Electron Hybrid Solutions: Honda hybrid batteries, prices, core deposit and warranty, read December 25, 2026",
+      "url": "https://electronhybridsolution.com/product-category/honda/"
+    },
+    {
+      "name": "Volts Hybrid Batteries: FAQ (delivery area and fee), read December 25, 2026",
+      "url": "https://www.voltshybridbatteries.com/faq/"
+    },
+    {
+      "name": "Volts Hybrid Batteries: 2010-2015 Prius reconditioned pack, price and warranty conditions, read December 25, 2026",
+      "url": "https://www.voltshybridbatteries.com/product/toyota-prius-2010-2015-reconditioned-hybrid-battery-pack/"
+    },
+    {
+      "name": "Ford parts catalogue: Fusion Energi battery KG9Z10B759EARM and four other packs, prices in the page data, read December 25, 2026",
+      "url": "https://www.ford.com/product/battery-p4000090213"
+    },
+    {
+      "name": "Ford Customer Satisfaction Program 26N15, high voltage battery replacement (NHTSA document MC-11036550)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11036550-0001.pdf"
+    },
+    {
+      "name": "Idaho National Laboratory: 2010 Toyota Prius battery test (pack voltage and capacity)",
+      "url": "https://www.energy.gov/sites/prod/files/2014/02/f8/batterygenIIIprius0462.pdf"
+    },
+    {
+      "name": "Idaho National Laboratory: 2013 Ford Fusion Energi battery test (7.6 kWh rated pack)",
+      "url": "https://www.energy.gov/sites/default/files/2015/02/f19/fact2013fordfusionenergi.pdf"
+    },
+    {
+      "name": "Toyota T-SB-0074-20: battery codes caused by dust in the battery cooling fan or filter (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10179698-9999.pdf"
+    },
+    {
+      "name": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "AAA state average gas prices, December 12, 2026",
+      "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+    }
+  ]
+}
