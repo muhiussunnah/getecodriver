@@ -1,0 +1,215 @@
+{
+  "slug": "tire-size-comparison-calculator",
+  "title": "Tire Size Comparison Calculator and Chart, With Corrected MPG",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "calculator": "tire-size",
+  "calculatorOptions": {
+    "title": "Tire size comparison calculator",
+    "sizeA": "265/70R17",
+    "sizeB": "285/70R17",
+    "speed": 65,
+    "miles": 300,
+    "gallons": 15,
+    "before": 21.5,
+    "limitPct": 3,
+    "limitLabel": "Bridgestone's guideline",
+    "inchAllowance": 0.4,
+    "revsFactor": 1.03,
+    "help": "Type your original size and the new one. Metric sizes (265/70R17) and inch sizes (35x12.50R17) both work. Add the miles and gallons from a tank on the new tires to see your corrected MPG.",
+    "note": "Diameter of a metric size = wheel + 2 × width × height %. Inch sizes are counted 0.4 inch below the printed diameter, the average shortfall in 104 BFGoodrich and Nitto catalog listings; type the maker's diameter to replace any figure. Turns per mile as makers list them: circle math × 1.03, from 178 BFGoodrich and Michelin listings (our analysis, an estimate). The ±3% guideline is from Bridgestone's Replacement Tire Selection Manual, for vehicles whose maker gives no tolerance. The starting miles, gallons and MPG are examples. Results assume a speedometer that was exact on the original tires and has not been recalibrated. Safety: check the load index, wheel width and clearance too. Never go below the pressure on your door placard; some sizes need more."
+  },
+  "description": "Compare two tire sizes: diameter, true speed and corrected MPG. 265/70R17 to 285/70R17 is 3.5% taller, so 65 mph on the dash is really 67.3 mph.",
+  "datePublished": "2027-01-13T12:33:00+00:00",
+  "dateModified": "2027-01-13T12:33:00+00:00",
+  "readTime": "17 min read",
+  "products": [
+    {
+      "key": "scangauge-ii",
+      "score": 9.5,
+      "bestFor": "Live MPG you can adjust for a new tire size"
+    },
+    {
+      "key": "digital-tread-depth-gauge",
+      "score": 9.2,
+      "bestFor": "Seeing how much height a worn tire has lost"
+    },
+    {
+      "key": "click-torque-wrench",
+      "score": 9.1
+    },
+    {
+      "key": "astroai-pro-digital-tire-gauge",
+      "score": 8.9
+    }
+  ],
+  "intro": "<p>This tire size comparison calculator shows the change in diameter, the true speed behind your speedometer and the turns per mile for any two sizes. It also does what a plain size chart cannot: it corrects your MPG and shows how much of a drop is only the odometer.</p><p>That matters because a taller tire makes the odometer miss miles, so gas mileage looks worse than it is. Below are 32 commonly searched swaps, a size chart with makers' own figures, and a {{link:scangauge-ii|gauge that can be set for a new tire size}}.</p>",
+  "directAnswer": "To compare two tire sizes, find each overall diameter (wheel + 2 × width × height % ÷ 25.4) and divide the new one by the original. 265/70R17 is 31.6 inches and 285/70R17 is 32.7, so the new tire is 3.5% taller. At 65 mph on the speedometer you are doing 67.3 mph. Multiply your odometer miles and MPG by the same 1.035. Bridgestone's guideline is to stay within 3% if the vehicle maker gives no limit.",
+  "keyTakeaways": [
+    "<b>Over the line:</b> 17 of 32 commonly searched tire swaps change the diameter by more than 3% (our arithmetic).",
+    "<b>Speed:</b> 265/70R17 to 285/70R17 is 3.5% taller, so 65 mph on the dash is 67.3 mph.",
+    "<b>Fake MPG loss:</b> on Ford's Raptor, 35s to 37s, the odometer would explain 73% to 85% of the apparent MPG drop by EPA lab figures, and 46% or more by the label.",
+    "<b>Real height:</b> all 104 inch-size listings we checked are shorter than their name; 35s average 34.6 inches.",
+    "<b>Factory practice:</b> wheel options on four 2027 Hondas stay within 2.2% in diameter."
+  ],
+  "sections": [
+    {
+      "heading": "How do you compare two tire sizes?",
+      "content": "<p>Work out the overall diameter of each tire, then divide the new one by the original. That ratio tells you how far off the speedometer, the odometer and your MPG will be.</p><p><b>Formula for a metric size:</b> diameter in inches = wheel + (2 × width × height %) ÷ 25.4. The width is in millimeters, and the height is the number after the slash.</p><p><b>Worked example (our arithmetic):</b> 265/70R17 against 285/70R17.</p><ol><li>Sidewall of the 265: 265 × 0.70 = 185.5 mm. Two sidewalls are 371 mm, or 14.61 inches.</li><li>Add the wheel: 17 + 14.61 = 31.61 inches.</li><li>Do the same for the 285: 17 + 15.71 = 32.71 inches.</li><li>Divide: 32.71 ÷ 31.61 = 1.035. The new tire is 3.5% taller.</li></ol><p>The car does not know the tire changed. It counts wheel turns and multiplies by the original size. Jeep's Wrangler manual puts it plainly: tires of a different size \"may result in false speedometer and odometer readings.\"</p><p>One ratio fixes all three readings:</p><ul><li><b>True speed</b> = speedometer reading × ratio. At 65 mph shown, the truck is doing 67.3.</li><li><b>True miles</b> = odometer miles × ratio. A 300-mile trip meter means 310.5 miles.</li><li><b>True MPG</b> = your MPG figure × ratio. A calculated 20.0 MPG is 20.7.</li></ul><p>The calculator starts with that same pair. Its tank of 300 miles and 15 gallons is an example, so replace it with your own. Add your MPG from before the swap and it splits the drop into odometer error and real loss.</p>"
+    },
+    {
+      "heading": "Which tire swaps change the speedometer by more than 3%?",
+      "content": "<p>More than half of the ones drivers look up. We took 32 size pairs from US search data, and 17 change the overall diameter by more than 3% (our arithmetic). The most-searched pair, 265/70R17 to 285/70R17, is one of them.</p><figure class=\"diagram\"><img src=\"/assets/images/tire-size-comparison-calculator-speedometer-error.webp\" alt=\"Diagram: change in overall diameter for six common tire swaps against a 3% guideline. 285/70R17 to 35x12.50R17 is +5.8%, 285/70R17 to 315/70R17 +5.1%, 265/75R16 to 285/75R16 +3.7%, 265/70R17 to 285/70R17 +3.5%, 275/60R20 to 275/65R20 +3.3% and 225/65R17 to 235/65R17 +1.8%. At 65 mph shown, the true speeds run from 66.2 to 68.8 mph. 17 of 32 searched swaps go past 3%.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>How much six common swaps change the overall diameter, and so the speedometer and odometer (our arithmetic).</figcaption></figure><p>Why 3%? Bridgestone's replacement manual says to keep the diameter within the vehicle maker's tolerance. If there is none, it says to use \"a guideline of +/-3%\" from the tire on the door placard.</p><div class=\"scroll\"><table><thead><tr><th>Original size</th><th>New size</th><th>Diameter</th><th>Change</th><th>True speed at 65 shown</th><th>True miles at 300 shown</th></tr></thead><tbody><tr><td>265/70R17</td><td>285/70R17</td><td>31.6 to 32.7 in</td><td><b>+3.5%</b></td><td>67.3 mph</td><td>310 mi</td></tr><tr><td>265/70R17</td><td>275/70R17</td><td>31.6 to 32.2 in</td><td>+1.7%</td><td>66.1 mph</td><td>305 mi</td></tr><tr><td>265/70R17</td><td>245/75R17</td><td>31.6 to 31.5 in</td><td>−0.4%</td><td>64.7 mph</td><td>299 mi</td></tr><tr><td>265/70R17</td><td>255/70R17</td><td>31.6 to 31.1 in</td><td>−1.7%</td><td>63.9 mph</td><td>295 mi</td></tr><tr><td>265/70R17</td><td>245/70R17</td><td>31.6 to 30.5 in</td><td><b>−3.5%</b></td><td>62.7 mph</td><td>290 mi</td></tr><tr><td>285/70R17</td><td>35x12.50R17</td><td>32.7 to 34.6 in</td><td><b>+5.8%</b></td><td>68.8 mph</td><td>317 mi</td></tr><tr><td>285/70R17</td><td>315/70R17</td><td>32.7 to 34.4 in</td><td><b>+5.1%</b></td><td>68.3 mph</td><td>315 mi</td></tr><tr><td>285/70R17</td><td>285/75R17</td><td>32.7 to 33.8 in</td><td><b>+3.4%</b></td><td>67.2 mph</td><td>310 mi</td></tr><tr><td>285/70R17</td><td>305/70R17</td><td>32.7 to 33.8 in</td><td><b>+3.4%</b></td><td>67.2 mph</td><td>310 mi</td></tr><tr><td>285/70R17</td><td>295/70R17</td><td>32.7 to 33.3 in</td><td>+1.7%</td><td>66.1 mph</td><td>305 mi</td></tr><tr><td>285/70R17</td><td>285/75R16</td><td>32.7 to 32.8 in</td><td>+0.4%</td><td>65.2 mph</td><td>301 mi</td></tr><tr><td>285/70R17</td><td>33x12.50R17</td><td>32.7 to 32.6 in</td><td>−0.3%</td><td>64.8 mph</td><td>299 mi</td></tr><tr><td>285/70R17</td><td>255/75R17</td><td>32.7 to 32.1 in</td><td>−2.0%</td><td>63.7 mph</td><td>294 mi</td></tr><tr><td>275/60R20</td><td>35x12.50R20</td><td>33.0 to 34.6 in</td><td><b>+4.9%</b></td><td>68.2 mph</td><td>315 mi</td></tr><tr><td>275/60R20</td><td>285/65R20</td><td>33.0 to 34.6 in</td><td><b>+4.8%</b></td><td>68.1 mph</td><td>314 mi</td></tr><tr><td>275/60R20</td><td>275/65R20</td><td>33.0 to 34.1 in</td><td><b>+3.3%</b></td><td>67.1 mph</td><td>310 mi</td></tr><tr><td>275/60R20</td><td>285/60R20</td><td>33.0 to 33.5 in</td><td>+1.4%</td><td>65.9 mph</td><td>304 mi</td></tr><tr><td>275/60R20</td><td>305/55R20</td><td>33.0 to 33.2 in</td><td>+0.7%</td><td>65.4 mph</td><td>302 mi</td></tr><tr><td>275/60R20</td><td>33x12.50R20</td><td>33.0 to 32.6 in</td><td>−1.2%</td><td>64.2 mph</td><td>296 mi</td></tr><tr><td>275/60R20</td><td>265/60R20</td><td>33.0 to 32.5 in</td><td>−1.4%</td><td>64.1 mph</td><td>296 mi</td></tr><tr><td>275/60R20</td><td>285/55R20</td><td>33.0 to 32.3 in</td><td>−2.0%</td><td>63.7 mph</td><td>294 mi</td></tr><tr><td>265/75R16</td><td>255/85R16</td><td>31.6 to 33.1 in</td><td><b>+4.5%</b></td><td>67.9 mph</td><td>313 mi</td></tr><tr><td>265/75R16</td><td>285/75R16</td><td>31.6 to 32.8 in</td><td><b>+3.7%</b></td><td>67.4 mph</td><td>311 mi</td></tr><tr><td>265/75R16</td><td>285/70R17</td><td>31.6 to 32.7 in</td><td><b>+3.3%</b></td><td>67.2 mph</td><td>310 mi</td></tr><tr><td>265/75R16</td><td>285/70R16</td><td>31.6 to 31.7 in</td><td>+0.2%</td><td>65.1 mph</td><td>301 mi</td></tr><tr><td>265/75R16</td><td>265/70R17</td><td>31.6 to 31.6 in</td><td>−0.1%</td><td>64.9 mph</td><td>300 mi</td></tr><tr><td>265/75R16</td><td>265/70R16</td><td>31.6 to 30.6 in</td><td><b>−3.3%</b></td><td>62.9 mph</td><td>290 mi</td></tr><tr><td>265/75R16</td><td>245/75R16</td><td>31.6 to 30.5 in</td><td><b>−3.7%</b></td><td>62.6 mph</td><td>289 mi</td></tr><tr><td>265/75R16</td><td>245/70R16</td><td>31.6 to 29.5 in</td><td><b>−6.8%</b></td><td>60.6 mph</td><td>280 mi</td></tr><tr><td>225/65R17</td><td>235/65R17</td><td>28.5 to 29.0 in</td><td>+1.8%</td><td>66.2 mph</td><td>305 mi</td></tr><tr><td>225/65R17</td><td>225/60R17</td><td>28.5 to 27.6 in</td><td><b>−3.1%</b></td><td>63.0 mph</td><td>291 mi</td></tr><tr><td>205/55R16</td><td>205/60R16</td><td>24.9 to 25.7 in</td><td><b>+3.2%</b></td><td>67.1 mph</td><td>310 mi</td></tr></tbody></table></div><p class=\"note\">Our arithmetic from the size codes. Bold means a change above 3%. Inch sizes (33x12.50, 35x12.50) are counted 0.4 inch below the printed diameter, for the reason given further down. Speed and miles assume a speedometer that was exact on the original tires. A pair with two wheel sizes also needs new wheels.</p><p>Three patterns stand out:</p><ul><li><b>The classic step up lands just past the line.</b> 265/70R17 to 285/70R17 is +3.5%, 265/75R16 to 285/75R16 is +3.7% and 275/60R20 to 275/65R20 is +3.3%.</li><li><b>Ten millimeters of width stays inside it.</b> 225/65R17 to 235/65R17 is +1.8%, and both 265/70R17 to 275/70R17 and 285/70R17 to 295/70R17 are +1.7%.</li><li><b>Six pairs swap almost evenly.</b> They stay within 1%, including 265/70R17 and 245/75R17, and 265/75R16 and 265/70R17.</li></ul><p>A second yardstick comes from weights and measures. NIST Handbook 44 allows a 4% error on odometers used to charge for rental vehicles. Six of the 32 swaps would push a perfect odometer past it (our arithmetic).</p><p>The direction matters for tickets. A taller tire makes the speedometer read low, so you are going faster than it says. A shorter tire makes it read high.</p>"
+    },
+    {
+      "heading": "Why does gas mileage drop after bigger tires, and how much of it is the odometer?",
+      "content": "<p>Part of the drop is not real. A taller tire covers more road per turn, so the odometer counts too few miles, and fewer miles divided by the same gallons gives a lower MPG. On a 3.5% taller tire, a true 20 MPG shows as 19.3 (our arithmetic).</p><p>The Ford F-150 Raptor shows how large that part can be. EPA rated the 2021 to 2023 truck twice: once as the Raptor, and once as the \"Raptor 37\". BFGoodrich lists two original-equipment tires for the 2023 truck, an LT315/70R17 at 34.4 inches and a 37x12.50R17 at 36.5 inches. That is 6.1% taller.</p><p>EPA's test does not use the odometer. Federal rules measure its driving distance by counting the turns of the test rollers. So the gap between the two ratings is real fuel use. We then worked out what an uncorrected odometer would add.</p><div class=\"scroll\"><table><thead><tr><th>2021 to 2023 F-150 Raptor</th><th>EPA lab, stop-start version</th><th>EPA lab, no stop-start</th><th>EPA label, stop-start version</th></tr></thead><tbody><tr><td>35-inch tires, combined</td><td>20.7 MPG</td><td>20.4 MPG</td><td>16 MPG</td></tr><tr><td>37-inch tires, combined</td><td>20.5 MPG</td><td>20.0 MPG</td><td>15 MPG</td></tr><tr><td>Odometer would show on 37s</td><td>19.3 MPG</td><td>18.8 MPG</td><td>14.1 MPG</td></tr><tr><td>Apparent drop</td><td>1.4 MPG</td><td>1.6 MPG</td><td>1.9 MPG</td></tr><tr><td>Part that is odometer error</td><td><b>85%</b></td><td><b>73%</b></td><td><b>46%</b></td></tr></tbody></table></div><p class=\"note\">Our analysis of EPA data as of November 2026; the 2021, 2022 and 2023 ratings are identical. Lab figures are EPA's unadjusted test results, combined 55% city and 45% highway. The odometer rows assume an owner fits the 37s to a truck set up for the 35s and does not recalibrate it. Percentages use unrounded figures.</p><p>By the lab numbers, the odometer explains 73% to 85% of the apparent drop. By the window sticker it explains 46% on the stop-start truck. The truck without stop-start is rated 15 on either tire, so there the whole drop would be odometer. The label and the lab disagree because the label's highway figure falls from 18 to 16, while the lab highway result only moves from 24.5 to 24.3. The dataset does not say why. For the regular trucks, see our <a href=\"/ford-f-150-mpg/\">Ford F-150 MPG data by engine</a>.</p><p>The real part has several causes. Added weight is the one you can price from a catalog, and it is small. fueleconomy.gov says an extra 100 pounds could cut MPG by about 1%.</p><div class=\"scroll\"><table><thead><tr><th>Swap (same tire line)</th><th>Miles the odometer misses</th><th>Added weight, four tires</th><th>MPG cost of that weight</th></tr></thead><tbody><tr><td>225/65R17 to 235/65R17 (Michelin Defender2)</td><td>1.7%</td><td>4 lb</td><td>0.04%</td></tr><tr><td>LT265/70R17 to LT285/70R17, both load range E (BFGoodrich KO3)</td><td>3.4%</td><td>20 lb</td><td>0.20%</td></tr><tr><td>265/70R17 passenger type to LT285/70R17 E (Nitto Ridge Grappler)</td><td>3.4%</td><td>58 lb</td><td>0.58%</td></tr><tr><td>LT275/60R20 E to 35x12.50R20 E (Nitto Terra Grappler G3)</td><td>4.5%</td><td>32 lb</td><td>0.32%</td></tr><tr><td>LT285/70R17 C to 35x12.50R17 C (Nitto Terra Grappler G3)</td><td>5.1%</td><td>36 lb</td><td>0.36%</td></tr></tbody></table></div><p class=\"note\">Diameters and weights: maker catalogs, December 2026. MPG cost: weight ÷ 100 × 1%, our arithmetic. The rule covers weight carried, not the extra effort of spinning a heavier wheel, so treat it as a floor.</p><p>In all five swaps, the odometer error is at least five times the weight cost. The rest is rolling resistance, tread type and air drag, and a size code cannot tell you those. fueleconomy.gov says a 5% to 7% cut in a car tire's rolling resistance is worth 1% in fuel efficiency. Our page on <a href=\"/does-tire-width-affect-gas-mileage/\">tire width and gas mileage</a> has the EPA ratings for off-road tire packages, which lose 5% to 11%.</p><p>To measure your own loss, log a tank with the <a href=\"/how-to-calculate-real-mpg-without-trip-computer/\">pump-and-odometer method</a>, then multiply the result by the ratio. A plug-in gauge can do that step for you. The ScanGauge II manual says its speed setting can \"compensate for changes in tire size\" in 1% steps. It corrects the gauge only, not the dash or the odometer.</p>{{product:scangauge-ii}}<p>New tires can fake a drop without any size change. A 285/70R17 KO3 in load range C starts with 15/32 inch of tread. Worn to 2/32, it is 0.8 inch smaller across, or 2.5%. A 225/65R17 Defender2 loses 1.9% (our arithmetic). Fit fresh ones and the odometer counts that many fewer miles. The fuel side of wear is in <a href=\"/tire-tread-depth-effect-on-gas-mileage/\">tread depth and gas mileage</a>.</p>{{product:digital-tread-depth-gauge}}"
+    },
+    {
+      "heading": "What does the odometer error change over a year of driving?",
+      "content": "<p>It shifts every number that depends on miles. On 265/70R17 to 285/70R17, a year of 15,000 true miles shows as 14,494 on the odometer. The missing 506 miles also stretch your service intervals and inflate your apparent fuel cost (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>Swap</th><th>Diameter</th><th>Odometer after 15,000 true miles</th><th>Difference</th><th>True miles in a 5,000-mile interval</th></tr></thead><tbody><tr><td>225/65R17 to 235/65R17</td><td>+1.8%</td><td>14,736 mi</td><td>264 mi missing</td><td>5,090 mi</td></tr><tr><td>265/70R17 to 285/70R17</td><td>+3.5%</td><td>14,494 mi</td><td>506 mi missing</td><td>5,174 mi</td></tr><tr><td>285/70R17 to 35x12.50R17</td><td>+5.8%</td><td>14,180 mi</td><td>820 mi missing</td><td>5,289 mi</td></tr><tr><td>265/75R16 to 265/70R16</td><td>−3.3%</td><td>15,511 mi</td><td>511 mi extra</td><td>4,835 mi</td></tr></tbody></table></div><p class=\"note\">Our arithmetic from the size codes. It assumes the odometer was exact on the original tires. The 15,000 miles and the 5,000-mile interval are examples.</p><p>The last column is the one to act on. If you change oil by the odometer, a 5,000-mile interval on that swap is really 5,174 miles. On the shorter 265/70R16 it comes early, at 4,835.</p><p>The money side is smaller than the display suggests. Take the calculator's example: 21.5 MPG before, 20.0 on the odometer now, 20.7 after correction. At 15,000 miles a year and $3.434 a gallon (AAA prices on December 12, 2026), the display implies $180 of extra gas. The corrected figure gives $93. The other $87 was never burned.</p><p>You can measure your own ratio instead of trusting the size code. It takes a highway with mile markers and a passenger to read them:</p><ol><li>Set the tires to your normal pressure while they are cold.</li><li>Zero the trip meter as you pass a mile marker.</li><li>Hold a steady, legal speed for 10 markers.</li><li>Divide 10 by the trip meter reading. If it shows 9.7 miles, your factor is 10 ÷ 9.7 = 1.031.</li></ol><p>This road check includes the error your odometer had before the swap, as well as wear and pressure. Use that factor in place of the diameter ratio for miles and MPG. For speed, a GPS reading at a steady pace gives the same kind of check.</p>"
+    },
+    {
+      "heading": "Is a 35-inch tire really 35 inches tall?",
+      "content": "<p>No. In the catalogs we read, no inch-size tire was as tall as its name. All 104 listings came in 0.23 to 0.50 inch short, and the 35s averaged 34.6 inches (our analysis of BFGoodrich and Nitto size tables).</p><div class=\"scroll\"><table><thead><tr><th>Printed diameter</th><th>Catalog listings</th><th>Average real diameter</th><th>Range</th></tr></thead><tbody><tr><td>33 in</td><td>20</td><td>32.6 in</td><td>32.5 to 32.8 in</td></tr><tr><td>35 in</td><td>34</td><td>34.6 in</td><td>34.5 to 34.8 in</td></tr><tr><td>37 in</td><td>35</td><td>36.6 in</td><td>36.5 to 36.8 in</td></tr></tbody></table></div><p class=\"note\">Our analysis of BFGoodrich All-Terrain T/A KO2 and KO3 and Nitto Ridge, Terra, Dura and Recon Grappler listings, December 2026. The other 15 listings are 30, 31, 32, 34, 38, 39 and 40 inch sizes.</p><p>Metric sizes are different. Across 413 metric listings from the same makers and the Michelin Defender2, the catalog diameter was 0.04 inch from the arithmetic on average. All but one were within 0.3 inch. So the formula is safe for 285/70R17, and slightly generous for 35x12.50R17.</p><p>That changes two popular comparisons:</p><ul><li><b>285/70R17 against 33x12.50R17.</b> On paper the 33 is 0.9% taller. In the BFGoodrich KO3 it is 32.5 inches against 32.8, so the \"33\" is the shorter tire.</li><li><b>315/70R17 against 35x12.50R17.</b> On paper the 35 is 1.9% taller. In the KO3 the two are 34.4 and 34.5 inches, a 0.3% gap that you will not see on a speedometer.</li></ul><p>The calculator takes 0.4 inch off inch sizes for this reason. That is the average shortfall (0.41 inch). If you know the exact tire, type its catalog diameter in the maker's diameter boxes and the tool uses that instead.</p>"
+    },
+    {
+      "heading": "What does a tire size comparison chart show for common sizes?",
+      "content": "<p>It lists the height, width, sidewall and turns per mile of each size, so you can compare any two rows without the tool. Divide one diameter by the other, or one turns-per-mile figure by the other.</p><div class=\"scroll\"><table><thead><tr><th>Tire size</th><th>Diameter from the code</th><th>Maker's diameter</th><th>Width</th><th>Sidewall</th><th>Maker's turns per mile</th><th>Tire line</th></tr></thead><tbody><tr><td>205/55R16</td><td>24.9 in</td><td>24.8 in</td><td>8.1 in</td><td>4.4 in</td><td>836</td><td>Defender2</td></tr><tr><td>225/50R17</td><td>25.9 in</td><td>25.9 in</td><td>8.9 in</td><td>4.4 in</td><td>803</td><td>Defender2</td></tr><tr><td>225/60R17</td><td>27.6 in</td><td>27.6 in</td><td>8.9 in</td><td>5.3 in</td><td>753</td><td>Defender2</td></tr><tr><td>225/65R17</td><td>28.5 in</td><td>28.5 in</td><td>8.9 in</td><td>5.8 in</td><td>730</td><td>Defender2</td></tr><tr><td>235/65R17</td><td>29.0 in</td><td>29.0 in</td><td>9.3 in</td><td>6.0 in</td><td>716</td><td>Defender2</td></tr><tr><td>235/60R18</td><td>29.1 in</td><td>29.0 in</td><td>9.3 in</td><td>5.6 in</td><td>715</td><td>Defender2</td></tr><tr><td>245/75R16</td><td>30.5 in</td><td>30.5 in</td><td>9.6 in</td><td>7.2 in</td><td>683</td><td>KO3</td></tr><tr><td>255/70R16</td><td>30.1 in</td><td>30.1 in</td><td>10.0 in</td><td>7.0 in</td><td>691</td><td>KO3</td></tr><tr><td>265/70R16</td><td>30.6 in</td><td>30.6 in</td><td>10.4 in</td><td>7.3 in</td><td>679</td><td>KO3</td></tr><tr><td>265/75R16</td><td>31.6 in</td><td>31.6 in</td><td>10.4 in</td><td>7.8 in</td><td>657</td><td>KO3</td></tr><tr><td>285/75R16</td><td>32.8 in</td><td>32.8 in</td><td>11.2 in</td><td>8.4 in</td><td>634</td><td>KO3</td></tr><tr><td>245/70R17</td><td>30.5 in</td><td>30.5 in</td><td>9.6 in</td><td>6.8 in</td><td>681</td><td>KO3</td></tr><tr><td>245/75R17</td><td>31.5 in</td><td>31.5 in</td><td>9.6 in</td><td>7.2 in</td><td>660</td><td>KO3</td></tr><tr><td>255/75R17</td><td>32.1 in</td><td>32.0 in</td><td>10.0 in</td><td>7.5 in</td><td>649</td><td>KO3</td></tr><tr><td>265/70R17</td><td>31.6 in</td><td>31.7 in</td><td>10.4 in</td><td>7.3 in</td><td>657</td><td>KO3</td></tr><tr><td>275/70R17</td><td>32.2 in</td><td>32.2 in</td><td>10.8 in</td><td>7.6 in</td><td>646</td><td>KO3</td></tr><tr><td>285/70R17</td><td>32.7 in</td><td>32.8 in</td><td>11.2 in</td><td>7.9 in</td><td>635</td><td>KO3</td></tr><tr><td>315/70R17</td><td>34.4 in</td><td>34.4 in</td><td>12.4 in</td><td>8.7 in</td><td>604</td><td>KO3</td></tr><tr><td>265/65R18</td><td>31.6 in</td><td>31.5 in</td><td>10.4 in</td><td>6.8 in</td><td>659</td><td>KO3</td></tr><tr><td>275/65R18</td><td>32.1 in</td><td>32.1 in</td><td>10.8 in</td><td>7.0 in</td><td>648</td><td>KO3</td></tr><tr><td>275/70R18</td><td>33.2 in</td><td>33.2 in</td><td>10.8 in</td><td>7.6 in</td><td>627</td><td>KO3</td></tr><tr><td>275/55R20</td><td>31.9 in</td><td>31.9 in</td><td>10.8 in</td><td>6.0 in</td><td>652</td><td>KO3</td></tr><tr><td>275/60R20</td><td>33.0 in</td><td>33.0 in</td><td>10.8 in</td><td>6.5 in</td><td>630</td><td>KO3</td></tr><tr><td>275/65R20</td><td>34.1 in</td><td>34.1 in</td><td>10.8 in</td><td>7.0 in</td><td>610</td><td>KO3</td></tr><tr><td>285/60R20</td><td>33.5 in</td><td>33.5 in</td><td>11.2 in</td><td>6.7 in</td><td>622</td><td>KO3</td></tr><tr><td>33x12.50R17</td><td>33.0 in printed</td><td>32.5 in</td><td>12.5 in</td><td>7.8 in</td><td>640</td><td>KO3</td></tr><tr><td>35x12.50R17</td><td>35.0 in printed</td><td>34.5 in</td><td>12.5 in</td><td>8.8 in</td><td>602</td><td>KO3</td></tr><tr><td>37x12.50R17</td><td>37.0 in printed</td><td>36.5 in</td><td>12.5 in</td><td>9.8 in</td><td>569</td><td>KO3</td></tr></tbody></table></div><p class=\"note\">Diameter, width and sidewall from the size code (our arithmetic). Maker's figures: Michelin Defender2 and BFGoodrich All-Terrain T/A KO3 size tables, December 2026. For the three inch sizes, the sidewall uses the maker's diameter. Other tire lines differ slightly.</p><p>Try it with the turns: 265/70R17 is listed at 657 per mile and 285/70R17 at 635. 657 ÷ 635 = 1.035, the same 3.5% the size codes gave.</p><p>Do not mix catalog turns with circle math, though. The circle formula is 63,360 inches in a mile ÷ (3.1416 × diameter). It gives 638 for the 265/70R17, not 657.</p><p>The gap is steady. On 178 BFGoodrich and Michelin listings, the maker's figure was 2.8% to 3.3% above circle math, and 3.1% on average (our analysis). A likely reason is that a loaded tire flattens where it meets the road, but the catalogs do not explain it. Because the gap is almost the same for every size, comparisons still come out right. Only use the maker's figure if you are programming a speedometer.</p><p>A taller tire also acts like a taller axle gear. With a 3.73 axle ratio, the step from 265/70R17 to 285/70R17 drives like a 3.60 (3.73 ÷ 1.035, our arithmetic).</p>"
+    },
+    {
+      "heading": "What else has to match before you change tire size?",
+      "content": "<p>Diameter is only the first check. Load capacity, wheel width and clearance can each rule out a size that passes the 3% test. Bridgestone's manual lists these rules:</p><ol><li><b>Load.</b> Never choose a tire with less load capacity than the one on the placard. Compare the load index and the letter after it with our <a href=\"/tire-speed-rating/\">tire speed rating chart and code reader</a>.</li><li><b>Wheel width.</b> The wheel must be inside the approved rim width range for the new size. Nitto, for example, lists 7.5 to 9.5 inches for its 285/70R17 Ridge Grappler and 7.0 to 9.0 for the 265/70R17.</li><li><b>Clearance.</b> An acceptable load and diameter \"do not imply acceptable vehicle clearance.\" Check the body and chassis at both axles.</li><li><b>Pressure.</b> Never run the new tire below the placard pressure, or above the maximum on its sidewall. Some sizes need more air than the placard says to carry the same load, so ask the tire shop to check the load and inflation table.</li></ol><p>Carmakers keep the diameter close themselves. On the 2027 Honda Civic Sedan, Accord, CR-V and HR-V, the factory wheel sizes on each model stay within 2.2% of each other (our arithmetic from Honda's specifications). The CR-V's 17-, 18- and 19-inch tires are within 0.5%. If you want a bigger wheel, a size the maker already offers is the easy answer.</p><p>Every figure here assumes that all four tires change together. GM's Silverado 1500 manual warns that the wrong wheel can also cause problems with \"speedometer or odometer calibration, headlight aim, bumper height, vehicle ground clearance\". Ask your dealer whether your model's computer can be set to the new size before you buy.</p><p>Then tighten the wheel nuts to the figure in your manual. Our <a href=\"/nm-to-ft-lbs/\">Nm to ft-lbs converter</a> lists the wheel nut torque for popular models.</p>{{product:click-torque-wrench}}"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We combined size-code arithmetic, tire makers' own size tables and EPA test data. Nothing here was measured on a vehicle.</p><ul><li><b>Swaps.</b> We used Ubersuggest's US keyword data from December 25, 2026. We kept every pair with at least 140 searches a month whose phrase starts with one of six sizes: 265/70R17, 285/70R17, 275/60R20, 265/75R16, 225/65R17 or 205/55R16. That gave 32 pairs. Other starting sizes would add more.</li><li><b>Catalog dimensions.</b> 517 listings: 413 metric and 104 inch sizes. They come from BFGoodrich KO2 and KO3, Michelin Defender2 and four Nitto Grappler lines, read in December 2026. Most are truck and SUV tires. The KO2 page had only nine listings.</li><li><b>EPA data.</b> The fueleconomy.gov vehicles dataset, copy of November 29, 2026. The Raptor comparison uses all 12 rows for the 3.5L truck from 2021 to 2023.</li><li><b>MPG split.</b> The drop on the display is your old MPG minus the new figure. The odometer's part is the corrected MPG minus the displayed MPG. What remains is real loss.</li></ul><p>Limits: every result assumes the speedometer was exact on the original tires. We did not check how accurate factory speedometers are. EPA lists the Raptor's two tire packages as separate models but does not say what else differs between them. The turns-per-mile estimate in the tool uses a factor of 1.03, rounded from our 178 listings.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/tire-size-comparison-calculator-infographic.webp",
+    "width": 1200,
+    "height": 3360,
+    "alt": "Infographic: what a new tire size does to your dash. 17 of 32 searched swaps change the diameter by more than 3%. 265/70R17 to 285/70R17 is +3.5%, so 65 mph shown is 67.3 mph and 300 miles shown is 310 miles. 275/60R20 to 275/65R20 is +3.3%, 285/70R17 to 35x12.50R17 is +5.8% and 225/65R17 to 235/65R17 is +1.8%. On the Raptor, 35s to 37s, the odometer explains 85% or 73% of the apparent MPG drop by EPA lab figures and 46% by the label of the stop-start truck. Tires sold as 35 inch average 34.6 inches in maker catalogs.",
+    "caption": "Speed, distance and MPG after a tire swap, and why part of the MPG drop is only the odometer."
+  },
+  "faqs": [
+    {
+      "question": "Is a 285/70R17 the same as a 33-inch tire?",
+      "answer": "Very nearly. A 285/70R17 works out to 32.7 inches, and BFGoodrich lists its KO3 in that size at 32.8 inches. The 33x12.50R17 in the same line is listed at 32.5 inches, so the metric size is slightly taller than the tire sold as a 33."
+    },
+    {
+      "question": "Do bigger tires make your speedometer read faster or slower?",
+      "answer": "Slower. A taller tire covers more road per turn, so the speedometer and odometer both read low. With tires that are 3.5% taller, 65 mph on the dash is about 67.3 mph on the road. Shorter tires do the opposite and make the speedometer read high."
+    },
+    {
+      "question": "Can I use 235/65R17 instead of 225/65R17?",
+      "answer": "The diameter is close: 29.0 inches against 28.5, or 1.8% taller, which is inside Bridgestone's 3% guideline. At 65 mph shown you are doing 66.2 mph. You still need the same load index or higher, a wheel inside the approved width range and enough clearance."
+    },
+    {
+      "question": "Is 275/60R20 bigger than 275/55R20?",
+      "answer": "Yes. A 275/60R20 is 33.0 inches tall and a 275/55R20 is 31.9 inches, so the 60 is about 3.4% taller. The width and wheel are the same. Only the sidewall grows, from 6.0 to 6.5 inches. At 65 mph shown, the true speed is 67.2 mph."
+    },
+    {
+      "question": "How do I correct my MPG after fitting bigger tires?",
+      "answer": "Multiply your calculated MPG by the new diameter divided by the original one. From 265/70R17 to 285/70R17 the factor is 1.035, so 20.0 MPG becomes 20.7 MPG. The fuel figure needs no correction, because only the odometer miles are wrong."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "Bridgestone Americas: Replacement Tire Selection Manual (±3% guideline, load, wheel width, clearance)",
+      "url": "https://www.bridgestoneamericas.com/content/dam/corpcomm/americas/images/company/tire-safety/TireReplacementManual.pdf"
+    },
+    {
+      "name": "Jeep: 2026 Wrangler owner's manual (different tire size and false speedometer readings)",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Jeep/Wrangler/102316_26_JL_OM_EN_USC_DIGITAL_E1.pdf"
+    },
+    {
+      "name": "Chevrolet: 2026 Silverado 1500 owner's manual, US (wrong wheel and odometer calibration)",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/silverado_1500/26_CHEV_Silverado_1500_OM_en_US_U_86595939C_2026JUN15_3P.pdf"
+    },
+    {
+      "name": "BFGoodrich: All-Terrain T/A KO3 size table (diameter, weight, revolutions per mile)",
+      "url": "https://www.bfgoodrichtires.com/auto/tires/all-terrain-t-a-ko3"
+    },
+    {
+      "name": "BFGoodrich: All-Terrain T/A KO2 size table",
+      "url": "https://www.bfgoodrichtires.com/auto/tires/all-terrain-t-a-ko2"
+    },
+    {
+      "name": "BFGoodrich: tires for the 2023 Ford F-150 Raptor (37x12.50R17, original equipment for Ford)",
+      "url": "https://www.bfgoodrichtires.com/auto/browse-tires/by-vehicle/2023/ford/f-150/raptor/37x12.50R17---C-116S"
+    },
+    {
+      "name": "Michelin: Defender2 size table",
+      "url": "https://www.michelinman.com/auto/tires/michelin-defender2"
+    },
+    {
+      "name": "Nitto: Ridge Grappler size table",
+      "url": "https://www.nittotire.com/light-truck-tires/ridge-grappler-light-truck-tire/"
+    },
+    {
+      "name": "Nitto: Terra Grappler G3 size table",
+      "url": "https://www.nittotire.com/light-truck-tires/terra-grappler-g3-all-terrain-light-truck-tire/"
+    },
+    {
+      "name": "Nitto: Recon Grappler size table",
+      "url": "https://www.nittotire.com/light-truck-tires/recon-grappler-all-terrain-light-truck-tire/"
+    },
+    {
+      "name": "Nitto: Dura Grappler size table",
+      "url": "https://www.nittotire.com/light-truck-tires/dura-grappler-highway-terrain-light-truck-tire/"
+    },
+    {
+      "name": "40 CFR 86.135-12: EPA test distance is counted from dynamometer roll revolutions",
+      "url": "https://www.law.cornell.edu/cfr/text/40/86.135-12"
+    },
+    {
+      "name": "NIST Handbook 44 (2027), Section 5.53: Odometers, 4% tolerance",
+      "url": "https://www.nist.gov/document/2027-hb-44-section-553"
+    },
+    {
+      "name": "fueleconomy.gov: Driving more efficiently (100 pounds and about 1% of MPG)",
+      "url": "https://www.fueleconomy.gov/feg/driveHabits.jsp"
+    },
+    {
+      "name": "fueleconomy.gov: Where the energy goes (rolling resistance and fuel efficiency)",
+      "url": "https://www.fueleconomy.gov/feg/atv-hev.shtml"
+    },
+    {
+      "name": "Linear Logic: ScanGauge II user manual, version 6.0 (speed adjustment)",
+      "url": "https://www.scangauge.com/support/pdfs/SGIIManual.pdf"
+    },
+    {
+      "name": "AAA: average gas prices, December 12, 2026",
+      "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+    },
+    {
+      "name": "Honda: 2027 Civic Sedan specifications",
+      "url": "https://www.hondainfocenter.com/2027/Civic-Sedan/Feature-Guide/Civic-Sedan-Specifications/"
+    },
+    {
+      "name": "Honda: 2027 Accord specifications",
+      "url": "https://www.hondainfocenter.com/2027/Accord/Feature-Guide/Specifications/"
+    },
+    {
+      "name": "Honda: 2027 CR-V specifications",
+      "url": "https://www.hondainfocenter.com/2027/CR-V/Feature-Guide/Specifications/"
+    },
+    {
+      "name": "Honda: 2027 HR-V specifications",
+      "url": "https://www.hondainfocenter.com/2027/HR-V/Feature-Guide/Specifications/"
+    },
+    {
+      "name": "Ubersuggest US keyword data, December 25, 2026 (which size pairs drivers search for)"
+    },
+    {
+      "name": "Get Eco Driver arithmetic: diameters, ratios, corrected speed, miles and MPG"
+    }
+  ]
+}

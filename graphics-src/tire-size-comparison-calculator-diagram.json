@@ -1,0 +1,92 @@
+{
+  "file": "../assets/images/tire-size-comparison-calculator-speedometer-error.webp",
+  "slug": "tire-size-comparison-calculator",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Tire size comparison",
+  "title": "17 of 32 searched tire swaps go past the 3% guideline",
+  "subtitle": "Change in overall diameter. True speed and true miles rise by the same percentage (our arithmetic).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "How much taller the new tire is",
+          "type": "bars",
+          "unit": "%",
+          "max": 8,
+          "items": [
+            {
+              "label": "285/70R17 to 35x12.50R17",
+              "value": 5.78,
+              "tone": "warn",
+              "text": "+5.8%"
+            },
+            {
+              "label": "285/70R17 to 315/70R17",
+              "value": 5.06,
+              "tone": "warn",
+              "text": "+5.1%"
+            },
+            {
+              "label": "265/75R16 to 285/75R16",
+              "value": 3.73,
+              "tone": "warn",
+              "text": "+3.7%"
+            },
+            {
+              "label": "265/70R17 to 285/70R17",
+              "value": 3.49,
+              "tone": "warn",
+              "text": "+3.5%"
+            },
+            {
+              "label": "275/60R20 to 275/65R20",
+              "value": 3.28,
+              "tone": "warn",
+              "text": "+3.3%"
+            },
+            {
+              "label": "225/65R17 to 235/65R17",
+              "value": 1.79,
+              "tone": "ok",
+              "text": "+1.8%"
+            }
+          ]
+        },
+        {
+          "title": "At 65 mph on the dash",
+          "type": "stats",
+          "items": [
+            {
+              "value": "68.8 mph",
+              "label": "true speed, 285/70R17 to 35x12.50R17",
+              "tone": "warn"
+            },
+            {
+              "value": "67.3 mph",
+              "label": "true speed, 265/70R17 to 285/70R17",
+              "tone": "warn"
+            },
+            {
+              "value": "66.2 mph",
+              "label": "true speed, 225/65R17 to 235/65R17",
+              "tone": "ok"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Guideline:",
+      "text": "Bridgestone says to stay within 3% of the placard tire if the vehicle maker gives no limit.",
+      "tone": "gray"
+    }
+  ],
+  "source": "Size-code arithmetic; Bridgestone Replacement Tire Selection Manual; search pairs from Ubersuggest US data, December 2026"
+}

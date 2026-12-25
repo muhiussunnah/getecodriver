@@ -1,0 +1,145 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/tire-size-comparison-calculator-infographic.webp",
+  "slug": "tire-size-comparison-calculator",
+  "kicker": "Tire size comparison",
+  "title": "What a new tire size does to your dash",
+  "subtitle": "Speed, distance and MPG after a tire swap, and why part of the MPG drop is only the odometer.",
+  "hero": {
+    "value": "17 of 32",
+    "label": "searched tire swaps change the diameter by more than 3%",
+    "note": "Our arithmetic. The 3% figure is Bridgestone's guideline."
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Compare any two sizes",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Find each diameter",
+          "text": "Wheel + 2 × width × height % ÷ 25.4.",
+          "icon": "check"
+        },
+        {
+          "title": "Divide new by original",
+          "text": "32.71 ÷ 31.61 = 1.035 for 265/70R17 to 285/70R17.",
+          "icon": "check"
+        },
+        {
+          "title": "Multiply your readings",
+          "text": "Speed, odometer miles and MPG all use that same factor.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "What five swaps do",
+      "icon": "layers",
+      "columns": [
+        "Swap",
+        "Diameter",
+        "65 shown is",
+        "300 shown is"
+      ],
+      "rows": [
+        [
+          "225/65R17 to 235/65R17",
+          "+1.8%",
+          "66.2 mph",
+          "305 mi"
+        ],
+        [
+          "275/60R20 to 275/65R20",
+          "+3.3%",
+          "67.1 mph",
+          "310 mi"
+        ],
+        [
+          "265/70R17 to 285/70R17",
+          "+3.5%",
+          "67.3 mph",
+          "310 mi"
+        ],
+        [
+          "285/70R17 to 35x12.50R17",
+          "+5.8%",
+          "68.8 mph",
+          "317 mi"
+        ],
+        [
+          "265/75R16 to 265/70R16",
+          "−3.3%",
+          "62.9 mph",
+          "290 mi"
+        ]
+      ],
+      "note": "Assumes a speedometer that was exact on the original tires."
+    },
+    {
+      "type": "bars",
+      "title": "Odometer share of the MPG drop, Raptor 35s to 37s",
+      "icon": "percent",
+      "max": 100,
+      "items": [
+        {
+          "label": "EPA lab, with stop-start",
+          "value": 85,
+          "text": "85%"
+        },
+        {
+          "label": "EPA lab, no stop-start",
+          "value": 73,
+          "text": "73%"
+        },
+        {
+          "label": "EPA label, with stop-start",
+          "value": 46,
+          "text": "46%"
+        }
+      ],
+      "note": "If the truck is not recalibrated. 2021 to 2023 F-150 Raptor, our analysis of EPA data."
+    },
+    {
+      "type": "compare",
+      "title": "Printed size against real size",
+      "icon": "eye",
+      "left": {
+        "title": "Inch sizes",
+        "icon": "alert",
+        "tone": "amber",
+        "value": "34.6 in",
+        "caption": "average height of tires sold as 35s",
+        "points": [
+          "All 104 listings run short",
+          "The gap is 0.23 to 0.50 inch"
+        ]
+      },
+      "right": {
+        "title": "Metric sizes",
+        "icon": "check",
+        "tone": "green",
+        "value": "0.04 in",
+        "caption": "average gap from the size code",
+        "points": [
+          "413 catalog listings",
+          "All but one within 0.3 inch"
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "title": "The size check is only the first one",
+      "icon": "shield",
+      "tone": "green",
+      "text": "Check load index, wheel width and clearance too, and never run below the pressure on the door placard."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data, November 2026",
+    "BFGoodrich, Michelin and Nitto size tables, December 2026",
+    "Bridgestone Replacement Tire Selection Manual",
+    "Get Eco Driver arithmetic from the size codes"
+  ]
+}
