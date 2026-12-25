@@ -1,0 +1,188 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/diesel-vs-gasoline-infographic.webp",
+  "slug": "diesel-vs-gasoline",
+  "kicker": "EPA, EIA and AAA data",
+  "title": "Diesel vs gasoline: more miles, higher price",
+  "subtitle": "Diesel and gas versions of the same car or SUV in EPA ratings, set against 32 years of weekly pump prices.",
+  "hero": {
+    "value": "+26%",
+    "label": "median MPG lead of the diesel version of a car or SUV over its best gas version",
+    "note": "267 matched pairs, model years 2009 to 2027 (our analysis of EPA data)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "The two fuels side by side",
+      "icon": "drop",
+      "columns": [
+        "Per gallon",
+        "Gasoline",
+        "Diesel"
+      ],
+      "rows": [
+        [
+          "Energy, Btu",
+          "112,114 to 116,090",
+          "128,488"
+        ],
+        [
+          "Weight",
+          "6.1 lb",
+          "7.0 lb"
+        ],
+        [
+          "CO2 when burned",
+          "8,887 g",
+          "10,180 g"
+        ],
+        [
+          "How it ignites",
+          "Spark plug",
+          "Compression"
+        ],
+        [
+          "US price, Dec 12, 2026",
+          "$3.434",
+          "$5.303"
+        ]
+      ],
+      "note": "Sources: AFDC, NOAA CAMEO Chemicals, EPA, AAA. Weight: our arithmetic."
+    },
+    {
+      "type": "table",
+      "title": "Same model, two fuels: EPA combined MPG",
+      "icon": "car",
+      "columns": [
+        "Model",
+        "Diesel",
+        "Best gas version",
+        "Diesel ahead"
+      ],
+      "rows": [
+        [
+          "2017 Jaguar XF",
+          "35",
+          "23, premium",
+          "+52.2%"
+        ],
+        [
+          "2016 BMW X5 xDrive35d",
+          "25",
+          "20, premium",
+          "+25.0%"
+        ],
+        [
+          "2018 Chevrolet Equinox AWD",
+          "32",
+          "26, regular",
+          "+23.1%"
+        ],
+        [
+          "2015 Volkswagen Golf",
+          "35",
+          "29, regular",
+          "+20.7%"
+        ],
+        [
+          "2019 Chevrolet Cruze",
+          "37",
+          "33, regular",
+          "+12.1%"
+        ],
+        [
+          "2019 Mazda CX-5 2WD",
+          "29",
+          "28, regular",
+          "+3.6%"
+        ]
+      ],
+      "note": "Automatic versions. The fuel after the gas rating is the grade EPA lists."
+    },
+    {
+      "type": "bars",
+      "title": "How much more diesel costs than regular",
+      "icon": "dollar",
+      "unit": "",
+      "max": 62,
+      "items": [
+        {
+          "label": "Middle week since 1994",
+          "value": 7.7,
+          "text": "+7.7%",
+          "tone": "green"
+        },
+        {
+          "label": "2025 average",
+          "value": 18.2,
+          "text": "+18.2%",
+          "tone": "blue"
+        },
+        {
+          "label": "2026 average, to Dec 21",
+          "value": 35.5,
+          "text": "+35.5%",
+          "tone": "amber"
+        },
+        {
+          "label": "December 21, 2026",
+          "value": 44.0,
+          "text": "+44.0%",
+          "tone": "amber"
+        },
+        {
+          "label": "Record, November 23, 2026",
+          "value": 56.4,
+          "text": "+56.4%",
+          "tone": "red"
+        }
+      ],
+      "note": "EIA weekly US averages, March 21, 1994 to December 21, 2026."
+    },
+    {
+      "type": "stats",
+      "title": "The same 144 pairs at different price gaps",
+      "icon": "percent",
+      "items": [
+        {
+          "value": "137 of 144",
+          "label": "pairs where diesel costs less per mile at the middle gap since 1994",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "111 of 144",
+          "label": "pairs where diesel costs less per mile at the 2025 average gap",
+          "icon": "check",
+          "tone": "blue"
+        },
+        {
+          "value": "20 of 144",
+          "label": "pairs where diesel costs less per mile at the 2026 average gap",
+          "icon": "alert",
+          "tone": "amber"
+        },
+        {
+          "value": "0 of 144",
+          "label": "pairs where diesel costs less per mile at the December 2026 gap",
+          "icon": "alert",
+          "tone": "red"
+        }
+      ],
+      "note": "Pairs whose cheapest gas version runs on regular, model years 2009 to 2027."
+    },
+    {
+      "type": "fact",
+      "title": "Wrong fuel in the tank? Leave the engine off",
+      "icon": "alert",
+      "tone": "red",
+      "text": "Volkswagen tells its diesel owners not to start the engine after any amount of the wrong fuel. BMW replaces more parts if the car was driven, even for less than 5 miles."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov, copy of November 29, 2026)",
+    "EIA weekly retail prices, regular gasoline and on-highway diesel",
+    "AAA national averages, December 12, 2026; AFDC; EPA; NOAA",
+    "Pairs, gaps and counts: our arithmetic"
+  ]
+}

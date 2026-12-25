@@ -1,0 +1,57 @@
+{
+  "file": "../assets/images/diesel-vs-gasoline-per-gallon.webp",
+  "slug": "diesel-vs-gasoline",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Diesel fuel vs gasoline",
+  "title": "What a gallon of diesel gives you, and what it costs",
+  "subtitle": "Percent above a gallon of regular gasoline. Green is a gain for the driver; amber and red are the price.",
+  "blocks": [
+    {
+      "title": "Diesel compared with gasoline, per gallon",
+      "type": "bars",
+      "unit": "",
+      "max": 60,
+      "items": [
+        {
+          "label": "CO2 when burned",
+          "value": 14.5,
+          "text": "+14.5%",
+          "tone": "blue"
+        },
+        {
+          "label": "Energy (up to)",
+          "value": 14.6,
+          "text": "+14.6%",
+          "tone": "ok"
+        },
+        {
+          "label": "Weight",
+          "value": 14.9,
+          "text": "+14.9%",
+          "tone": "blue"
+        },
+        {
+          "label": "Price, 2025 average",
+          "value": 18.2,
+          "text": "+18.2%",
+          "tone": "warn"
+        },
+        {
+          "label": "MPG in the same model, median",
+          "value": 25.9,
+          "text": "+25.9%",
+          "tone": "ok"
+        },
+        {
+          "label": "Price, December 12, 2026",
+          "value": 54.4,
+          "text": "+54.4%",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "AFDC, EPA, NOAA, EIA; EPA ratings, 267 pairs since 2009; AAA, Dec 12, 2026. Percentages: our arithmetic"
+}

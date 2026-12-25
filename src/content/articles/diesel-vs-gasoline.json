@@ -1,0 +1,199 @@
+{
+  "slug": "diesel-vs-gasoline",
+  "title": "Diesel Fuel vs Gasoline: MPG, Energy, CO2 and Cost per Mile",
+  "categorySlug": "fuel-economy-and-hypermiling",
+  "categoryName": "Fuel Economy & Hypermiling",
+  "type": "info",
+  "calculator": "fuel-breakeven",
+  "calculatorOptions": {
+    "title": "Diesel vs gasoline cost calculator",
+    "optionA": {
+      "name": "gasoline car",
+      "mpg": 26,
+      "fuel": "regular"
+    },
+    "optionB": {
+      "name": "diesel car",
+      "mpg": 32,
+      "fuel": "diesel"
+    },
+    "state": "US",
+    "miles": 15000,
+    "showPremium": false,
+    "help": "Pick your state, then enter the combined MPG of the gasoline car and the diesel car. Change regular to premium if the gasoline car needs it. Type today's price at your station to replace the state average.",
+    "note": "Prices: AAA state averages for regular, premium and diesel on December 12, 2026; the US averages that day were $3.434, $4.360 and $5.303 a gallon. The gap between diesel and regular was close to a record that month, so type current prices for a current answer. Default cars: the 2018 Chevrolet Equinox AWD with the 1.5-liter gas engine (26 MPG combined) and the 1.6-liter diesel (32 MPG), per EPA data as of November 2026. 15,000 miles a year is the distance fueleconomy.gov uses for its annual fuel cost. Cost per mile = price / MPG. This is an estimate of fuel cost only: it leaves out purchase price, service and diesel exhaust fluid, and real-world MPG changes with speed, weather and load."
+  },
+  "description": "Diesel goes a median 26% farther per gallon in the same car but cost 54% more than regular in December 2026. See when diesel wins, by car, state and year.",
+  "datePublished": "2027-01-15T20:29:00+00:00",
+  "dateModified": "2027-01-15T20:29:00+00:00",
+  "readTime": "16 min read",
+  "products": [
+    {
+      "key": "scangauge-ii",
+      "score": 9.4,
+      "bestFor": "Seeing your car's live MPG on either fuel"
+    },
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 9.2,
+      "bestFor": "Reading codes on a used diesel before you buy"
+    },
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 9.0
+    },
+    {
+      "key": "portable-tire-inflator",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>Diesel fuel vs gasoline is two questions: how far a gallon takes you, and what that gallon costs. We answered the first with 267 diesel and gas pairs of the same car or SUV in EPA data, and the second with 32 years of weekly prices. The calculator on this page puts your car and your state into both.</p><p>The short version: since 2009 the diesel wins on MPG every time, and at December 2026 prices it still loses on cost to regular gas. At the average price gap of 2025, most of those results flip. If you drive a diesel now, a {{link:scangauge-ii|live MPG gauge}} shows whether yours reaches its rating.</p>",
+  "directAnswer": "Diesel holds 10.7% to 14.6% more energy per gallon than gasoline and is ignited by compression, not a spark. In EPA ratings since 2009, the diesel version of a car or SUV gets a median 25.9% more MPG than its best gas version. At AAA's December 12, 2026 prices, diesel cost 54.4% more than regular, so the regular-gas version was cheaper to fuel in all 144 such pairs (our arithmetic).",
+  "keyTakeaways": [
+    "<b>MPG:</b> the diesel leads in all 267 matched car and SUV pairs since 2009, by a median of 25.9% (our analysis of EPA data).",
+    "<b>Cost now:</b> with diesel 54.4% above regular, the diesel beats a regular-gas version in 0 of 144 pairs, and a premium one in 92 of 123.",
+    "<b>Cost at a normal gap:</b> at the middle price gap since 1994, 7.7%, the diesel would win 137 of those same 144 pairs.",
+    "<b>CO2:</b> diesel emits 14.5% more per gallon but a median 9.0% less per mile than the gas version.",
+    "<b>Wrong fuel:</b> do not start the engine. BMW's repair list gets longer once the car has been driven, even for less than 5 miles."
+  ],
+  "sections": [
+    {
+      "heading": "What is the difference between diesel fuel and gasoline?",
+      "content": "<p>Diesel is the denser fuel, and compression alone lights it. Gasoline is lighter and needs a spark. A gallon of diesel holds 10.7% to 14.6% more energy, weighs 14.9% more and releases 14.5% more CO2 when it burns (our arithmetic from the sources in the table).</p><div class=\"scroll\"><table><thead><tr><th>Property</th><th>Gasoline</th><th>Diesel</th><th>Source</th></tr></thead><tbody><tr><td>How the engine lights it</td><td>Spark plug</td><td>Heat of compression</td><td>AFDC</td></tr><tr><td>Energy per gallon</td><td>112,114 to 116,090 Btu (up to 10% ethanol)</td><td><b>128,488 Btu</b></td><td>AFDC</td></tr><tr><td>Weight per gallon</td><td>About 6.1 lb</td><td><b>About 7.0 lb</b></td><td>NOAA densities (our arithmetic)</td></tr><tr><td>CO2 from burning a gallon</td><td>8,887 g</td><td><b>10,180 g</b></td><td>EPA</td></tr><tr><td>Quality number on the pump or spec</td><td>Octane, 84 to 93</td><td>Cetane, 40 to 55</td><td>AFDC</td></tr><tr><td>Flash point</td><td>-45&deg;F</td><td>165&deg;F</td><td>AFDC</td></tr><tr><td>Made from a 42-gallon barrel of crude</td><td>19 to 20 gallons</td><td>11 to 12 gallons</td><td>EIA</td></tr><tr><td>US average price, December 12, 2026</td><td><b>$3.434</b> regular</td><td>$5.303</td><td>AAA</td></tr></tbody></table></div><p>Diesel is not a stronger fuel pound for pound. It works out to about 18,300 Btu a pound, against 18,400 to 19,000 for gasoline (our arithmetic). The extra energy is there because each gallon contains more fuel by weight. You buy by the gallon, so you still get the benefit.</p><p>The two quality numbers measure different things. AFDC lists octane for gasoline and cetane for diesel. A higher cetane number means easier starting and a shorter ignition delay. Neither number tells you how far a gallon goes.</p><p>For your budget, one rule decides: diesel is cheaper per mile only when the car's MPG lead, in percent, is larger than the price gap at your pump, in percent. The calculator below applies that rule. It starts with a 2018 Chevrolet Equinox AWD, which EPA rates with both fuels.</p>"
+    },
+    {
+      "heading": "Does diesel get better mileage than gasoline in the same car?",
+      "content": "<p>Yes. Since 2009, the diesel version of a car or SUV is rated a median 25.9% above its best gas version, or about 6 MPG combined. The diesel leads in all 267 matched pairs, by 3.6% to 52.2% (our analysis of EPA data as of November 2026).</p><figure class=\"diagram\"><img src=\"/assets/images/diesel-vs-gasoline-per-gallon.webp\" alt=\"Diagram: a gallon of diesel compared with a gallon of regular gasoline. CO2 when burned 14.5% more, energy up to 14.6% more, weight 14.9% more, price 18.2% more on the 2025 average, MPG in the same model 25.9% more (median of 267 pairs), price 54.4% more on December 12, 2026.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>The median diesel goes 25.9% farther per gallon than its gas version. That beat the 2025 price gap of 18.2% but not the December 2026 gap of 54.4% (our arithmetic).</figcaption></figure><p>A pair is the same make, model, model year, drive and transmission type, rated once on diesel and once on gasoline. The smallest lead belongs to the 2018 and 2019 Mazda CX-5 with 2WD, 29 against 28 MPG. The largest belongs to the 2017 Jaguar XF with 2WD, 35 against 23 MPG.</p><div class=\"scroll\"><table><thead><tr><th>Model years</th><th>Matched pairs</th><th>Diesel lead, median</th><th>In percent, median</th><th>CO2 per mile, median</th><th>Pairs where the diesel emits more CO2</th></tr></thead><tbody><tr><td>1984-1999</td><td>260</td><td>+4 MPG</td><td>+25.0%</td><td>8.4% less</td><td>52 of 260</td></tr><tr><td>2000-2008</td><td>74</td><td>+10 MPG</td><td>+43.5%</td><td>20.2% less</td><td>5 of 74</td></tr><tr><td>2009-2015</td><td>118</td><td>+6 MPG</td><td>+23.1%</td><td>6.7% less</td><td>10 of 118</td></tr><tr><td>2016-2019</td><td>76</td><td>+5 MPG</td><td>+25.0%</td><td>7.1% less</td><td>18 of 76</td></tr><tr><td>2020-2027 (SUVs only)</td><td>73</td><td>+6 MPG</td><td>+35.3%</td><td>16.1% less</td><td>4 of 73</td></tr><tr><td><b>All since 2009</b></td><td><b>267</b></td><td><b>+6 MPG</b></td><td><b>+25.9%</b></td><td><b>9.0% less</b></td><td><b>32 of 267</b></td></tr><tr><td>Cars since 2009</td><td>118</td><td>+6 MPG</td><td>+23.1%</td><td>7.2% less</td><td>14 of 118</td></tr><tr><td>SUVs since 2009</td><td>149</td><td>+5 MPG</td><td>+26.3%</td><td>12.0% less</td><td>18 of 149</td></tr></tbody></table></div><p>The lead is larger in the city than on the highway. Since 2009 the median diesel is rated 27.8% higher in the city and 23.8% higher on the highway. So the MPG case for diesel does not depend on long highway trips.</p><p>Older diesels were not always ahead. Among 334 pairs from 1984 to 2008, the diesel tied or trailed the gas version in 19.</p><h3>How much of the lead comes from the fuel, and how much from the engine?</h3><p>Roughly half and half. If the diesel engine turned energy into miles no better than the gas engine, its MPG lead would equal the energy difference, 10.7% to 14.6%. The median lead is 25.9%. That leaves 10% to 14% for the engine and the car around it (our arithmetic). EPA ratings do not show which part of the car makes the difference.</p><p>EPA ratings are a standard test, not a promise. An OBD2 adapter and a phone app can show what your own car gets on your own roads.</p>{{product:veepeak-obdcheck-ble-plus}}"
+    },
+    {
+      "heading": "Which fuel is cheaper per mile, diesel or gasoline?",
+      "content": "<p>Gasoline, if the gas version runs on regular. At AAA's December 12, 2026 averages, diesel costs 54.4% more a gallon than regular. In 144 pairs since 2009 where the cheapest gas version takes regular, the diesel costs less per mile in none.</p><p>Premium changes the result. Diesel costs only 21.6% more than premium, and the diesel wins 92 of the 123 pairs where the cheapest gas version is one EPA lists on premium. European brands make up 115 of those 123 pairs; see <a href=\"/does-bmw-require-premium-gas/\">which BMWs EPA rates on premium</a>.</p><div class=\"scroll\"><table><thead><tr><th>Diesel model</th><th>Diesel MPG</th><th>Best gas version</th><th>Diesel goes farther by</th><th>Diesel fuel per year</th><th>Gas fuel per year</th><th>Diesel costs per year</th></tr></thead><tbody><tr><td>2017 Jaguar XF</td><td>35</td><td>23 MPG, premium</td><td>52.2%</td><td>$2,273</td><td>$2,843</td><td><b>$571 less</b></td></tr><tr><td>2027 Chevrolet Suburban 2WD</td><td>23</td><td>17 MPG, regular</td><td>35.3%</td><td>$3,458</td><td>$3,030</td><td>$428 more</td></tr><tr><td>2027 Chevrolet Tahoe 4WD</td><td>22</td><td>17 MPG, regular</td><td>29.4%</td><td>$3,616</td><td>$3,030</td><td>$586 more</td></tr><tr><td>2018 BMW 328d xDrive</td><td>34</td><td>27 MPG, premium</td><td>25.9%</td><td>$2,340</td><td>$2,422</td><td><b>$83 less</b></td></tr><tr><td>2016 BMW X5 xDrive35d</td><td>25</td><td>20 MPG, premium</td><td>25.0%</td><td>$3,182</td><td>$3,270</td><td><b>$88 less</b></td></tr><tr><td>2018 Chevrolet Equinox AWD</td><td>32</td><td>26 MPG, regular</td><td>23.1%</td><td>$2,486</td><td>$1,981</td><td>$505 more</td></tr><tr><td>2015 Volkswagen Golf</td><td>35</td><td>29 MPG, regular</td><td>20.7%</td><td>$2,273</td><td>$1,776</td><td>$497 more</td></tr><tr><td>2019 Jeep Grand Cherokee 4WD</td><td>24</td><td>21 MPG, regular</td><td>14.3%</td><td>$3,314</td><td>$2,453</td><td>$862 more</td></tr><tr><td>2019 Chevrolet Cruze</td><td>37</td><td>33 MPG, regular</td><td>12.1%</td><td>$2,150</td><td>$1,561</td><td>$589 more</td></tr><tr><td>2019 Mazda CX-5 2WD</td><td>29</td><td>28 MPG, regular</td><td>3.6%</td><td>$2,743</td><td>$1,840</td><td>$903 more</td></tr></tbody></table></div><p>The table uses 15,000 miles a year and prices of $3.434 for regular, $4.360 for premium and $5.303 for diesel. In the 2018 Equinox AWD, a mile costs $5.303 &divide; 32 = $0.166 on diesel and $3.434 &divide; 26 = $0.132 on regular. That is $2,486 against $1,981 a year. The diesel would tie at $4.23 a gallon. All years of that model are in our <a href=\"/chevy-equinox-mpg/\">Chevy Equinox MPG by year</a> guide.</p><p>Another way to see it is energy per dollar. On December 12, a dollar bought about 24,200 Btu of diesel or 32,600 to 33,800 Btu of regular (our arithmetic). The diesel engine has to make up that shortfall before it saves anything.</p><h3>In which states does diesel cost less per mile?</h3><p>It depends on how much farther the diesel goes. No state had a gap below 29.9% between diesel and regular on December 12. A diesel with a smaller MPG lead than that loses to regular everywhere.</p><div class=\"scroll\"><table><thead><tr><th>The diesel goes farther by</th><th>Example</th><th>States where diesel beats a gas version on regular</th><th>States where diesel beats a gas version on premium</th></tr></thead><tbody><tr><td>14.3%</td><td>2018 Equinox FWD, 32 against 28 MPG</td><td>0</td><td>2: Illinois, Michigan</td></tr><tr><td>23.1%</td><td>2018 Equinox AWD, 32 against 26 MPG</td><td>0</td><td>24</td></tr><tr><td>25.0%</td><td>2015 Golf SportWagen, manual, 35 against 28 MPG</td><td>0</td><td>29</td></tr><tr><td>29.4%</td><td>2027 Tahoe 4WD, 22 against 17 MPG</td><td>0</td><td>44</td></tr><tr><td>35.3%</td><td>2027 Suburban 2WD, 23 against 17 MPG</td><td>1: Hawaii</td><td>All 51</td></tr><tr><td>37.5%</td><td>2027 Suburban 4WD, 22 against 16 MPG</td><td>2: California, Hawaii</td><td>All 51</td></tr><tr><td>50.0%</td><td>2017 Jaguar XE 2WD, 36 against 24 MPG</td><td>8</td><td>All 51</td></tr></tbody></table></div><p>Each example is a real pair with that MPG lead; the two counts apply the lead to both gas grades. They cover the 50 states and the District of Columbia. Pickups follow the same rule but add an engine price and towing to the question, so they have their own <a href=\"/diesel-vs-gas-truck/\">diesel vs gas truck comparison</a>.</p>{{product:scangauge-ii}}"
+    },
+    {
+      "heading": "Has diesel always cost more than gasoline?",
+      "content": "<p>No. In EIA's weekly US averages, diesel was cheaper than regular in 322 of 1,710 weeks from March 21, 1994 to December 21, 2026, or 18.8% of them. The last such week was August 24, 2015 (our analysis of EIA data).</p><div class=\"scroll\"><table><thead><tr><th>Period</th><th>Average diesel price</th><th>Average regular price</th><th>Diesel against regular</th><th>Weeks when diesel was cheaper</th></tr></thead><tbody><tr><td>1994-2004</td><td>$1.308</td><td>$1.316</td><td><b>0.6% less</b></td><td>270 of 563</td></tr><tr><td>2005-2014</td><td>$3.281</td><td>$3.003</td><td>9.3% more</td><td>45 of 522</td></tr><tr><td>2015-2024</td><td>$3.270</td><td>$2.827</td><td>15.7% more</td><td>7 of 522</td></tr><tr><td>2025</td><td>$3.660</td><td>$3.097</td><td>18.2% more</td><td>0 of 52</td></tr><tr><td>2026, to December 21</td><td>$5.196</td><td>$3.835</td><td>35.5% more</td><td>0 of 51</td></tr></tbody></table></div><p>The end of 2026 is the exception, not the rule. The gap reached 56.4% on November 23, 2026, the widest in the series. The earlier record was 48.0%, on December 8, 2008. Seven weekly readings in a row, from October 26 to December 7, beat it. By December 21 the gap was down to 44.0%.</p><p>This matters more than any single price. The median MPG lead over a regular-gas version is 25.0%. The price gap was below 25% in 1,566 of those 1,710 weeks, or 91.6%. A diesel with the median lead would have been cheaper to fuel than its regular-gas version through most of the last 32 years, but not in December 2026.</p><h3>How would the same cars compare at other price gaps?</h3><p>We ran the 144 regular-gas pairs again at five price gaps. Nothing changes except the price of diesel relative to regular.</p><div class=\"scroll\"><table><thead><tr><th>Price gap, diesel over regular</th><th>When</th><th>Pairs where the diesel costs less per mile</th></tr></thead><tbody><tr><td>7.7%</td><td>Middle week of the EIA series since 1994</td><td><b>137 of 144</b></td></tr><tr><td>18.2%</td><td>2025 average</td><td>111 of 144</td></tr><tr><td>35.5%</td><td>2026 average, to December 21</td><td>20 of 144</td></tr><tr><td>44.0%</td><td>EIA, December 21, 2026</td><td>0 of 144</td></tr><tr><td>54.4%</td><td>AAA, December 12, 2026</td><td>0 of 144</td></tr></tbody></table></div><p>So a December 2026 answer can expire. Check the current gap before you buy: divide the diesel price by the regular price and subtract 1. EIA updates both averages every week. EIA also notes that heating oil and diesel are made together, so higher heating oil demand can push diesel prices up.</p>"
+    },
+    {
+      "heading": "Which fuel emits more CO2, diesel or gasoline?",
+      "content": "<p>Per gallon, diesel: EPA counts 10,180 grams against 8,887 for gasoline, or 14.5% more. Per mile, usually gasoline. The median diesel since 2009 emits 9.0% less CO2 per mile than its best gas version, because it burns fewer gallons (our analysis of EPA data).</p><p>The two effects cancel when the diesel goes about 14.5% farther per gallon. Below that, the diesel tends to emit more. That happened in 32 of 267 pairs since 2009, among them the Mazda CX-5, most Chevrolet Cruze pairs and the four-door Jeep Wrangler.</p><div class=\"scroll\"><table><thead><tr><th>Model</th><th>Diesel, CO2 per mile</th><th>Best gas version, CO2 per mile</th><th>Diesel ahead in MPG by</th></tr></thead><tbody><tr><td>2017 Jaguar XF</td><td>289 g</td><td>377 g</td><td>52.2%</td></tr><tr><td>2027 Chevrolet Suburban 2WD</td><td>442 g</td><td>530 g</td><td>35.3%</td></tr><tr><td>2018 Chevrolet Equinox AWD</td><td>319 g</td><td>337 g</td><td>23.1%</td></tr><tr><td>2019 Jeep Grand Cherokee 4WD</td><td>432 g</td><td>427 g</td><td>14.3%</td></tr><tr><td>2019 Chevrolet Cruze</td><td>294 g</td><td>267 g</td><td>12.1%</td></tr><tr><td>2019 Mazda CX-5 2WD</td><td>348 g</td><td>322 g</td><td>3.6%</td></tr></tbody></table></div><p>The 2019 Cruze diesel sedan is rated 4 MPG higher than the gas car and still emits 10.1% more CO2 per mile. The 2019 CX-5 diesel emits 8.1% more. The 2017 Jaguar XF diesel emits 23.3% less. More model years are in our <a href=\"/mazda-cx-5-mpg/\">Mazda CX-5 ratings</a>.</p><p>These are tailpipe figures. They leave out drilling, refining and transport. They also cover CO2 only. AFDC notes that many diesels carry extra exhaust equipment to cut particulate matter and nitrogen oxides, including a tank of diesel exhaust fluid that gasoline cars do not have.</p>"
+    },
+    {
+      "heading": "Which cars and SUVs still come with a diesel engine?",
+      "content": "<p>For 2027, EPA rates a diesel in three car or SUV models: the Chevrolet Tahoe, the Chevrolet Suburban and the GMC Yukon, including the Yukon XL. EPA lists each of them with a 3.0-liter diesel. The last diesel cars in the data are the 2019 Chevrolet Cruze, Jaguar XE and Jaguar XF.</p><p>The choice was once far wider. EPA lists a diesel in 54 car and SUV models for 1984. The widest choice after 1986 came in 2015: 21 models, 12 cars and 9 SUVs. The count fell to 13 for 2016 and to three by 2025. The dataset records ratings, not reasons, so it does not say why makers stopped.</p><p>Everything else is a used car. This table lists all 36 car and SUV models with an EPA-rated diesel since 2009, newest first (our analysis of EPA data). The MPG columns cover our matched pairs. Pickups and full-size vans are left out.</p><div class=\"scroll\"><table><thead><tr><th>Model</th><th>Type</th><th>Diesel model years since 2009</th><th>Diesel combined MPG</th><th>Best gas version, MPG</th><th>Gas grade EPA lists</th></tr></thead><tbody><tr><td>Chevrolet Suburban</td><td>SUV</td><td>2021-2027</td><td>22-23</td><td>16-18</td><td>Regular</td></tr><tr><td>Chevrolet Tahoe</td><td>SUV</td><td>2021-2027</td><td>22-24</td><td>17-18</td><td>Regular</td></tr><tr><td>GMC Yukon</td><td>SUV</td><td>2021-2027</td><td>22-23</td><td>16-18</td><td>Regular</td></tr><tr><td>Cadillac Escalade</td><td>SUV</td><td>2021-2024</td><td>22-23</td><td>16-17</td><td>Premium</td></tr><tr><td>Jeep Wrangler</td><td>SUV</td><td>2020-2023</td><td>25</td><td>22-23</td><td>Regular</td></tr><tr><td>Land Rover Range Rover</td><td>SUV</td><td>2016-2021</td><td>24-28</td><td>18-23</td><td>Premium</td></tr><tr><td>Land Rover Discovery</td><td>SUV</td><td>2017-2020</td><td>23</td><td>18</td><td>Premium</td></tr><tr><td>Chevrolet Cruze</td><td>Car</td><td>2014-2015, 2017-2019</td><td>32-37</td><td>30-34</td><td>Regular</td></tr><tr><td>Chevrolet Equinox</td><td>SUV</td><td>2018-2019</td><td>32</td><td>26-28</td><td>Regular</td></tr><tr><td>GMC Terrain</td><td>SUV</td><td>2018-2019</td><td>32</td><td>26-28</td><td>Regular</td></tr><tr><td>Jaguar F-Pace</td><td>SUV</td><td>2017-2019</td><td>29</td><td>20-24</td><td>Premium</td></tr><tr><td>Jaguar XE</td><td>Car</td><td>2017-2019</td><td>34-36</td><td>23-28</td><td>Premium</td></tr><tr><td>Jaguar XF</td><td>Car</td><td>2017-2019</td><td>34-35</td><td>23-28</td><td>Premium</td></tr><tr><td>Jeep Grand Cherokee</td><td>SUV</td><td>2014-2016, 2018-2019</td><td>24-25</td><td>19-21</td><td>Regular</td></tr><tr><td>Mazda CX-5</td><td>SUV</td><td>2018-2019</td><td>28-29</td><td>26-28</td><td>Regular</td></tr><tr><td>BMW 3 Series</td><td>Car</td><td>2009-2011, 2014-2018</td><td>27-36</td><td>22-28</td><td>Premium</td></tr><tr><td>BMW 5 Series</td><td>Car</td><td>2014-2016, 2018</td><td>29-30</td><td>26-27</td><td>Premium</td></tr><tr><td>BMW X5</td><td>SUV</td><td>2009-2018</td><td>21-27</td><td>18-21</td><td>Premium</td></tr><tr><td>Audi A6</td><td>Car</td><td>2014-2016</td><td>29-30</td><td>23-25</td><td>Premium</td></tr><tr><td>Audi A7</td><td>Car</td><td>2014-2016</td><td>29-30</td><td>21-24</td><td>Premium</td></tr><tr><td>Audi A8</td><td>Car</td><td>2014-2016</td><td>28</td><td>21-22</td><td>Premium</td></tr><tr><td>Audi Q5</td><td>SUV</td><td>2014-2016</td><td>26</td><td>22</td><td>Premium</td></tr><tr><td>BMW X3</td><td>SUV</td><td>2015-2016</td><td>30</td><td>24</td><td>Premium</td></tr><tr><td>Mercedes-Benz GLE-Class</td><td>SUV</td><td>2016</td><td>25</td><td>20</td><td>Premium</td></tr><tr><td>Porsche Cayenne</td><td>SUV</td><td>2013-2016</td><td>23-24</td><td>19-20</td><td>Premium</td></tr><tr><td>Volkswagen Touareg</td><td>SUV</td><td>2009-2016</td><td>20-24</td><td>16-19</td><td>Regular or premium</td></tr><tr><td>Audi A3</td><td>Car</td><td>2010-2013, 2015</td><td>32-35</td><td>24-27</td><td>Premium</td></tr><tr><td>Audi Q7</td><td>SUV</td><td>2009-2015</td><td>20-22</td><td>16-18</td><td>Premium</td></tr><tr><td>BMW 7 Series</td><td>Car</td><td>2015</td><td>26</td><td>22</td><td>Premium</td></tr><tr><td>Mercedes-Benz GLK-Class</td><td>SUV</td><td>2013-2015</td><td>27</td><td>21</td><td>Premium</td></tr><tr><td>Mercedes-Benz ML-Class</td><td>SUV</td><td>2015</td><td>25</td><td>20</td><td>Premium</td></tr><tr><td>Volkswagen Beetle</td><td>Car</td><td>2013-2015</td><td>30-34</td><td>24-27</td><td>Regular or premium</td></tr><tr><td>Volkswagen Golf</td><td>Car</td><td>2010-2015</td><td>32-35</td><td>25-29</td><td>Regular</td></tr><tr><td>Volkswagen Jetta</td><td>Car</td><td>2009-2015</td><td>32-35</td><td>25-30</td><td>Regular or premium</td></tr><tr><td>Volkswagen Passat</td><td>Car</td><td>2012-2015</td><td>33-34</td><td>25-28</td><td>Regular</td></tr><tr><td>Mercedes-Benz E-Class</td><td>Car</td><td>2009</td><td>26</td><td>19</td><td>Premium</td></tr></tbody></table></div><p>One history check applies to Volkswagen, Audi and Porsche. EPA says Volkswagen software let diesel cars pass laboratory tests while emitting nitrogen oxides at up to 40 times the standard in normal driving. The settlements cover about 590,000 diesels from model years 2009 to 2016. EPA approved emissions modifications for many of the 2.0-liter models during 2017. Ask the seller for proof that the work was done.</p><h3>Should you pick diesel or gasoline?</h3><ul><li><b>The gas version runs on regular:</b> gasoline is cheaper to fuel at December 2026 prices. Diesel gets back in front when the price gap falls below its MPG lead.</li><li><b>The gas version is listed on premium:</b> compare the two in the calculator. Diesel won 92 of 123 such pairs at US averages.</li><li><b>You want the fewest gallons:</b> look at hybrids too. No diesel car or SUV since 2009 is rated above 37 MPG combined, and the 2027 <a href=\"/toyota-corolla-mpg/\">Corolla Hybrid</a> is rated up to 50 on regular. Our <a href=\"/most-fuel-efficient-used-cars/\">ranking of used cars with good gas mileage</a> covers hybrids, gas cars and diesels together.</li></ul>"
+    },
+    {
+      "heading": "What should you do if you put the wrong fuel in your car?",
+      "content": "<p>Leave the engine off and have the car towed. Volkswagen's notice for its diesel cars says that after any amount of the wrong fuel, \"do not start the engine under any circumstances.\" Running the engine moves the wrong fuel from the tank into the pump and injectors.</p><ol><li><b>Stop pumping.</b> Do not turn the key, not even to \"on\". Firestone warns that this alone can start moving fuel.</li><li><b>Tell the station staff,</b> so nobody asks you to drive the car off the pump.</li><li><b>Call roadside assistance or a dealer.</b> Volkswagen sends owners to an authorized dealer or service facility right away.</li><li><b>Report three facts:</b> which fuel went in, about how much, and whether the engine ran. A Mercedes-Benz service bulletin makes the last one the first thing its shops check.</li><li><b>Do not drain the tank yourself.</b> Gasoline has a flash point of -45&deg;F in AFDC's table, so its vapor can ignite even in freezing weather.</li></ol><p>What the shop does next depends on whether the engine ran. For its diesels, BMW of North America tells dealers this:</p><div class=\"scroll\"><table><thead><tr><th>Gasoline in a BMW diesel</th><th>Main steps in BMW's 2024 bulletin</th></tr></thead><tbody><tr><td>Engine not started</td><td>Drain the tank, check for metal particles, flush the lines with diesel, fit a new fuel filter</td></tr><tr><td>Driven less than 5 miles, no metal particles</td><td>The same steps, plus a new high-pressure fuel pump</td></tr><tr><td>Driven, metal particles in the fuel</td><td>Replace the complete fuel system, tank included; engine checks if the pump shaft is damaged</td></tr></tbody></table></div><p>Do not count on the warranty. BMW and Volkswagen both say damage from the wrong fuel is not covered, and the Mercedes-Benz bulletin says it may not be.</p><h3>Is diesel in a gas car less serious?</h3><p>Often, but it can still stop the car. Firestone says a gasoline engine cannot easily burn diesel, may knock or run rough, and can shut off once the good fuel in the lines is used up. It calls lasting damage to the injectors unlikely after a drain and clean. A January 2026 GM bulletin lists hard starting, rough idle, heavy smoke and a strong diesel smell as signs of diesel in the gasoline.</p><p>If the station sold bad fuel, GM says the repair is not a warranty matter and that owners may need to claim from the station, the distributor or their insurer. Keep the fuel receipt.</p><p>Read the label on the pump, not the color of the handle. Firestone says diesel handles are usually green but sometimes yellow. Nozzle size protects gas cars better than diesels. Federal rules cap a gasoline nozzle at 21.3 mm, and Firestone says diesel nozzles are bigger, so one is unlikely to fit a gas car. In 2013 Volkswagen began adding a guard to certain 2009-2012 diesels to keep gasoline nozzles out.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We matched diesel and gasoline versions of the same car or SUV in the EPA and DOE fuel economy data (copy of November 29, 2026) and compared them with AAA and EIA prices. The steps below let anyone repeat it.</p><ul><li><b>Vehicles.</b> The dataset holds 1,326 diesel rows. We used the 757 for cars and SUVs and left out pickups and vans.</li><li><b>Pairs.</b> Same make, base model, model year, drive (two-wheel or four-wheel), transmission type and EPA size class. Convertibles, wagons, hatchbacks and long versions are matched only with their own kind. That gives 601 pairs since 1984 and 267 since 2009.</li><li><b>Gas version.</b> For MPG and CO2 we took the best-rated gas engine. For cost we took the one that is cheapest to fuel. Hybrids and plug-ins are excluded. EPA's premium label covers both required and recommended premium.</li><li><b>Older ratings.</b> The dataset adjusts ratings from before model year 2008 to EPA's current method.</li><li><b>AAA prices.</b> National and state averages for December 12, 2026: $3.434 regular, $4.360 premium, $5.303 diesel. Every model year is priced at the same averages.</li><li><b>EIA prices.</b> Weekly US averages for regular gasoline and on-highway diesel, 1,710 weeks. EIA and AAA run separate surveys. EIA's gap was 52.6% on December 7 and 47.8% on December 14, against 54.4% from AAA on December 12.</li><li><b>Pairs at each gap.</b> We rounded the gap to one decimal and counted pairs with a larger MPG lead.</li><li><b>Limits.</b> We did not drive or fuel these cars. Costs cover fuel only, not purchase price, service, diesel exhaust fluid or resale value. A median describes the group, not your car.</li></ul>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/diesel-vs-gasoline-infographic.webp",
+    "width": 1200,
+    "height": 3957,
+    "alt": "Infographic: diesel vs gasoline in the same car, from EPA, EIA and AAA data. The diesel version leads by a median 26% in 267 matched pairs since 2009. Diesel cost 7.7% more than regular in the middle week since 1994, 18.2% more on average in 2025, 35.5% more in 2026 and a record 56.4% more on November 23, 2026. The diesel costs less per mile than a regular-gas version in 137 of 144 pairs at the middle gap, 111 at the 2025 gap, 20 at the 2026 average and none in December 2026.",
+    "caption": "The two fuels side by side, EPA ratings of the same models on each fuel, and how the price gap decides which one costs less per mile."
+  },
+  "faqs": [
+    {
+      "question": "Is diesel heavier than gasoline?",
+      "answer": "Yes. A gallon of diesel weighs about 7.0 pounds and a gallon of gasoline about 6.1 pounds, a difference of 14.9%. The figures come from the specific gravities in NOAA's CAMEO Chemicals database (0.841 and 0.7321), and real fuel varies a little by season and blend."
+    },
+    {
+      "question": "What MPG does a diesel car need to match a 30 MPG gas car?",
+      "answer": "At December 12, 2026 prices, a diesel needs 46.3 MPG to match the fuel cost of a 30 MPG car on regular. At the average prices of 2025 it needed only 35.5 MPG. Multiply the gas car's MPG by the diesel price and divide by the regular price (our arithmetic)."
+    },
+    {
+      "question": "When was diesel last cheaper than regular gas?",
+      "answer": "On August 24, 2015, in EIA's weekly US averages: $2.561 for diesel and $2.637 for regular. Diesel was cheaper in 322 of 1,710 weeks between March 1994 and December 2026, most of them before 2005."
+    },
+    {
+      "question": "Do diesel cars need anything that gas cars do not?",
+      "answer": "Many need diesel exhaust fluid, a urea and water mix kept in its own tank. AFDC explains that it is injected into the exhaust to turn nitrogen oxides into nitrogen and water. It never goes in the fuel tank. The refill interval is in the owner's manual."
+    },
+    {
+      "question": "What was the most fuel-efficient diesel car in recent years?",
+      "answer": "The Chevrolet Cruze sedan diesel, model years 2017 to 2019, at 37 MPG combined. No other diesel car or SUV since 2009 is rated as high (our analysis of EPA data). The manual version is rated 52 MPG on the highway for 2017 and 2018."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026): ratings, CO2 and fuel grade, 1984-2027",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "EIA: weekly US on-highway diesel prices, March 21, 1994 to December 21, 2026",
+      "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMD_EPD2D_PTE_NUS_DPG&f=W"
+    },
+    {
+      "name": "EIA: weekly US regular gasoline prices, same period",
+      "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_NUS_DPG&f=W"
+    },
+    {
+      "name": "AAA: state averages for regular, premium and diesel, December 12, 2026",
+      "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+    },
+    {
+      "name": "AFDC (US Department of Energy): fuel properties comparison (energy content, octane, cetane, flash point)",
+      "url": "https://afdc.energy.gov/fuels/properties"
+    },
+    {
+      "name": "AFDC: How do diesel vehicles work?",
+      "url": "https://afdc.energy.gov/vehicles/how-do-diesel-cars-work"
+    },
+    {
+      "name": "EPA: Greenhouse gas emissions from a typical passenger vehicle (CO2 per gallon)",
+      "url": "https://www.epa.gov/greenvehicles/greenhouse-gas-emissions-typical-passenger-vehicle"
+    },
+    {
+      "name": "NOAA CAMEO Chemicals: diesel fuel, specific gravity",
+      "url": "https://cameochemicals.noaa.gov/chemical/11452"
+    },
+    {
+      "name": "NOAA CAMEO Chemicals: gasoline, specific gravity",
+      "url": "https://cameochemicals.noaa.gov/chemical/11498"
+    },
+    {
+      "name": "EIA: Diesel fuel explained, and factors affecting diesel prices",
+      "url": "https://www.eia.gov/energyexplained/diesel-fuel/factors-affecting-diesel-prices.php"
+    },
+    {
+      "name": "EIA: Refining crude oil (gallons of gasoline per barrel)",
+      "url": "https://www.eia.gov/energyexplained/oil-and-petroleum-products/refining-crude-oil.php"
+    },
+    {
+      "name": "EPA: Volkswagen Clean Air Act civil settlement",
+      "url": "https://www.epa.gov/enforcement/volkswagen-clean-air-act-civil-settlement"
+    },
+    {
+      "name": "Volkswagen dealer notice on the diesel misfueling guard (2013), filed with NHTSA",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2013/MC-10125779-9999.pdf"
+    },
+    {
+      "name": "BMW of North America bulletin 13 11 10 (September 2024): diesel fuel contaminated with gasoline, filed with NHTSA",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11008105-0001.pdf"
+    },
+    {
+      "name": "Mercedes-Benz bulletin LI47.10-N-079010 (March 2025): diesel tank filled with the wrong fuel, filed with NHTSA",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11016427-0001.pdf"
+    },
+    {
+      "name": "GM bulletin PIP6098 (January 2026): diesel contamination in gasoline engines, filed with NHTSA",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11027701-0001.pdf"
+    },
+    {
+      "name": "Firestone Complete Auto Care: Why you should never put diesel in a gas car",
+      "url": "https://www.firestonecompleteautocare.com/blog/driving/diesel-in-gas-car/"
+    },
+    {
+      "name": "40 CFR 1090.1550: gasoline nozzle size",
+      "url": "https://www.law.cornell.edu/cfr/text/40/1090.1550"
+    },
+    {
+      "name": "Pairs, price gaps, costs per mile and counts: Get Eco Driver analysis of the EPA, EIA and AAA data"
+    }
+  ]
+}
