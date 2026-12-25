@@ -1,0 +1,235 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/is-the-nissan-rogue-awd-infographic.webp",
+  "slug": "is-the-nissan-rogue-awd",
+  "kicker": "EPA data as of November 2026",
+  "title": "Is that Nissan Rogue AWD, and what does it cost?",
+  "subtitle": "Trims, VIN codes and yearly gas for Rogues from 2008 to 2027.",
+  "hero": {
+    "value": "$1,696",
+    "label": "five years of AWD on a new 2027 Rogue: $1,400 in price plus $296 in gas",
+    "note": "Our arithmetic: 15,000 miles a year at $3.434 a gallon"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "2027 Rogue: who gets AWD?",
+      "icon": "car",
+      "columns": [
+        "Trim",
+        "Drive",
+        "AWD price",
+        "AWD MPG"
+      ],
+      "rows": [
+        [
+          "S",
+          "FWD or AWD",
+          "$31,090",
+          "29"
+        ],
+        [
+          "SV",
+          "FWD or AWD",
+          "$32,090",
+          "29"
+        ],
+        [
+          "Rock Creek",
+          "AWD only",
+          "$34,590",
+          "28"
+        ],
+        [
+          "Dark Armor",
+          "FWD or AWD",
+          "$34,940",
+          "29"
+        ],
+        [
+          "Platinum",
+          "AWD only",
+          "$39,790",
+          "29"
+        ]
+      ],
+      "note": "Nissan price list, September 21, 2026, before the $1,575 destination charge. MPG: EPA combined."
+    },
+    {
+      "type": "compare",
+      "title": "Read the 8th VIN character",
+      "icon": "eye",
+      "left": {
+        "title": "Front-wheel drive",
+        "value": "T, A, C",
+        "icon": "car",
+        "tone": "navy",
+        "caption": "Regular Rogue only",
+        "points": [
+          "T on 2008-2020 cars",
+          "A or C on 2021-2025 cars",
+          "A on 2026-2027 cars"
+        ]
+      },
+      "right": {
+        "title": "All-wheel drive",
+        "value": "V, B, D",
+        "icon": "check",
+        "tone": "green",
+        "caption": "Regular Rogue only",
+        "points": [
+          "V on 2008-2020 cars",
+          "B or D on 2021-2025 cars",
+          "B or D on 2026-2027 cars"
+        ]
+      }
+    },
+    {
+      "type": "bars",
+      "title": "Extra gas a year with AWD",
+      "icon": "dollar",
+      "unit": "",
+      "max": 210,
+      "items": [
+        {
+          "label": "2012: 25 vs 23",
+          "value": 179.2,
+          "text": "$179",
+          "tone": "red"
+        },
+        {
+          "label": "2017-2020: 29 vs 27",
+          "value": 131.6,
+          "text": "$132",
+          "tone": "red"
+        },
+        {
+          "label": "2022-2025 S, SV: 33 vs 31",
+          "value": 100.7,
+          "text": "$101",
+          "tone": "amber"
+        },
+        {
+          "label": "2008-2010: 24 vs 23",
+          "value": 93.3,
+          "text": "$93",
+          "tone": "amber"
+        },
+        {
+          "label": "2014-2016: 28 vs 27",
+          "value": 68.1,
+          "text": "$68",
+          "tone": "blue"
+        },
+        {
+          "label": "2027: 30 vs 29",
+          "value": 59.2,
+          "text": "$59",
+          "tone": "green"
+        },
+        {
+          "label": "2026: 32 vs 31",
+          "value": 51.9,
+          "text": "$52",
+          "tone": "green"
+        },
+        {
+          "label": "Old Rogue Hybrid: 34 vs 33",
+          "value": 45.9,
+          "text": "$46",
+          "tone": "green"
+        }
+      ],
+      "note": "FWD vs AWD combined MPG, 15,000 miles at AAA's $3.434 (December 12, 2026). Old Rogue Hybrid: 2017-2019."
+    },
+    {
+      "type": "stats",
+      "title": "Worth knowing before you buy",
+      "icon": "info",
+      "items": [
+        {
+          "value": "0 to 2",
+          "label": "combined MPG lost with AWD in all 40 Rogue pairs since 2008",
+          "icon": "drop",
+          "tone": "green"
+        },
+        {
+          "value": "2012",
+          "label": "the year the federal VIN decoder calls an AWD Rogue a 4x2",
+          "icon": "alert",
+          "tone": "red"
+        },
+        {
+          "value": "1,500 lb",
+          "label": "tow rating with either drive, when properly equipped",
+          "icon": "car",
+          "tone": "blue"
+        },
+        {
+          "value": "4 tires",
+          "label": "must match in size, brand and tread pattern on an AWD Rogue",
+          "icon": "tool",
+          "tone": "amber"
+        }
+      ],
+      "note": "EPA data; Nissan 2027 specifications and 2024 owner's manual; NHTSA vPIC."
+    },
+    {
+      "type": "table",
+      "title": "What off-road trims lose",
+      "icon": "layers",
+      "columns": [
+        "2027 AWD SUV",
+        "Regular",
+        "Off-road trim",
+        "MPG lost"
+      ],
+      "rows": [
+        [
+          "Rogue Rock Creek",
+          "29",
+          "28",
+          "1"
+        ],
+        [
+          "CR-V Hybrid TrailSport",
+          "37",
+          "35",
+          "2"
+        ],
+        [
+          "Sportage X-Pro",
+          "26",
+          "24",
+          "2"
+        ],
+        [
+          "Forester Wilderness",
+          "29",
+          "26",
+          "3"
+        ],
+        [
+          "Bronco Sport Sasquatch",
+          "27",
+          "24",
+          "3"
+        ]
+      ],
+      "note": "EPA combined ratings, gas engines except the CR-V Hybrid."
+    },
+    {
+      "type": "fact",
+      "title": "No VIN at hand?",
+      "icon": "eye",
+      "tone": "blue",
+      "text": "Look at the drive modes. In the 2021, 2024 and 2026 manuals only AWD Rogues have Snow and Off-Road. In the 2019 and 2020 manuals, look for an AWD LOCK switch."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov, copy of November 29, 2026)",
+    "Nissan 2027 Rogue pricing and specifications; owner's manuals",
+    "Nissan VIN charts filed with NHTSA; NHTSA vPIC decoder",
+    "AAA gas prices, December 12, 2026; costs are Get Eco Driver arithmetic"
+  ]
+}

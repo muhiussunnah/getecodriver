@@ -1,0 +1,59 @@
+{
+  "file": "../assets/images/is-the-nissan-rogue-awd-vin-check.webp",
+  "slug": "is-the-nissan-rogue-awd",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Nissan Rogue VIN check",
+  "title": "One VIN letter tells you if a Rogue is AWD",
+  "subtitle": "Count to the 8th character of the 17-character VIN, then find the model and year.",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Model and years",
+        "8th character: FWD",
+        "8th character: AWD"
+      ],
+      "rows": [
+        [
+          "Rogue, 2008-2020",
+          "T",
+          "V"
+        ],
+        [
+          "Rogue, 2021-2025",
+          "A or C",
+          "B or D"
+        ],
+        [
+          "Rogue, 2026-2027",
+          "A",
+          "B or D"
+        ],
+        [
+          "Rogue Sport, 2017-2022",
+          "P or V",
+          "R or W"
+        ],
+        [
+          "Rogue Hybrid, 2017-2019",
+          "T",
+          "V"
+        ],
+        [
+          "Rogue Hybrid, 2027",
+          "None: all are AWD",
+          "A or B"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Watch out:",
+      "text": "V is AWD on a Rogue but front-wheel drive on a Rogue Sport.",
+      "tone": "warn"
+    }
+  ],
+  "source": "Nissan VIN charts filed with NHTSA; NHTSA vPIC decoder, checked December 25, 2026"
+}
