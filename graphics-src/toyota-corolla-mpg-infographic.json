@@ -1,0 +1,200 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/toyota-corolla-mpg-infographic.webp",
+  "slug": "toyota-corolla-mpg",
+  "kicker": "Toyota Corolla fuel economy",
+  "title": "Toyota Corolla fuel economy: what trim, AWD and model year change",
+  "subtitle": "What 281 EPA ratings from 1984 to 2027 and Toyota's own price list say about picking a Corolla.",
+  "hero": {
+    "value": "50 MPG",
+    "label": "EPA combined rating of the 2027 Corolla Hybrid LE and XLE; the gas LE sedan is rated 35",
+    "note": "The Hybrid LE lists for $25,175. That is $590 less than the gas SE sedan, and it uses $531 less gas a year at 15,000 miles and $3.434 a gallon (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "2027 Corolla trims, combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 58,
+      "items": [
+        {
+          "label": "Hybrid LE and Hybrid XLE",
+          "value": 50,
+          "text": "50",
+          "tone": "green"
+        },
+        {
+          "label": "Hybrid LE AWD",
+          "value": 48,
+          "text": "48",
+          "tone": "green"
+        },
+        {
+          "label": "Hybrid SE",
+          "value": 47,
+          "text": "47",
+          "tone": "cyan"
+        },
+        {
+          "label": "Hybrid SE AWD",
+          "value": 44,
+          "text": "44",
+          "tone": "cyan"
+        },
+        {
+          "label": "Gas LE sedan, SE hatchback",
+          "value": 35,
+          "text": "35",
+          "tone": "amber"
+        },
+        {
+          "label": "Gas SE and XSE sedans",
+          "value": 33,
+          "text": "33",
+          "tone": "red"
+        }
+      ],
+      "note": "EPA data as of November 2026. Toyota's spec pages show the same figures by trim."
+    },
+    {
+      "type": "compare",
+      "title": "Two options, two fuel penalties",
+      "icon": "drop",
+      "left": {
+        "title": "Add AWD to a Hybrid LE",
+        "icon": "check",
+        "value": "2 MPG",
+        "points": [
+          "50 to 48 MPG combined",
+          "$43 more gas a year",
+          "230 pounds heavier"
+        ]
+      },
+      "right": {
+        "title": "Pick Hybrid SE over LE",
+        "icon": "alert",
+        "value": "3 MPG",
+        "points": [
+          "50 to 47 MPG combined",
+          "$66 more gas a year",
+          "290 pounds heavier"
+        ]
+      },
+      "note": "15,000 miles a year at AAA's $3.434 average on Dec 12, 2026. Weights from Toyota's 2027 spec pages."
+    },
+    {
+      "type": "table",
+      "title": "When the $1,850 hybrid price gap pays back",
+      "icon": "clock",
+      "columns": [
+        "Driving",
+        "Gas LE",
+        "Hybrid LE",
+        "Saved a year",
+        "Payback"
+      ],
+      "rows": [
+        [
+          "All city",
+          "31 MPG",
+          "53 MPG",
+          "$690",
+          "2 yr 8 mo"
+        ],
+        [
+          "EPA combined",
+          "35 MPG",
+          "50 MPG",
+          "$442",
+          "4 yr 2 mo"
+        ],
+        [
+          "All highway",
+          "41 MPG",
+          "46 MPG",
+          "$137",
+          "13 yr 7 mo"
+        ]
+      ],
+      "note": "Toyota list prices read on Dec 25, 2026. Fuel only, 15,000 miles a year (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Best gas automatic by model year",
+      "icon": "layers",
+      "unit": "",
+      "max": 42,
+      "items": [
+        {
+          "label": "1984",
+          "value": 27,
+          "text": "27",
+          "tone": "red"
+        },
+        {
+          "label": "1997",
+          "value": 26,
+          "text": "26",
+          "tone": "red"
+        },
+        {
+          "label": "2013",
+          "value": 29,
+          "text": "29",
+          "tone": "amber"
+        },
+        {
+          "label": "2014, LE Eco",
+          "value": 34,
+          "text": "34",
+          "tone": "cyan"
+        },
+        {
+          "label": "2019, hatchback",
+          "value": 36,
+          "text": "36",
+          "tone": "green"
+        },
+        {
+          "label": "2027, LE sedan",
+          "value": 35,
+          "text": "35",
+          "tone": "blue"
+        }
+      ],
+      "note": "EPA combined MPG of the highest-rated gas Corolla with an automatic that year."
+    },
+    {
+      "type": "compare",
+      "title": "The used hybrid that beats the new one",
+      "icon": "eye",
+      "left": {
+        "title": "2020-2022 Corolla Hybrid",
+        "icon": "check",
+        "value": "52 MPG",
+        "points": [
+          "53 city",
+          "52 highway",
+          "Front-wheel drive only"
+        ]
+      },
+      "right": {
+        "title": "2023-2027 Hybrid LE",
+        "icon": "car",
+        "value": "50 MPG",
+        "points": [
+          "53 city",
+          "46 highway",
+          "AWD available, rated 48"
+        ]
+      },
+      "note": "The highway label fell 11.5% in 2023, but EPA's unadjusted lab result fell 5.2% (our analysis of EPA data)."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "Toyota US spec pages and price lists, read December 25, 2026; AAA gas prices, December 12, 2026",
+    "Costs and payback times: Get Eco Driver arithmetic"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/toyota-corolla-mpg-awd-vs-trim.webp",
+  "slug": "toyota-corolla-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "2027 Toyota Corolla: trim and AWD",
+  "title": "The SE trim costs a Corolla Hybrid more MPG than AWD",
+  "subtitle": "EPA combined MPG. Extra gas a year is over the front-drive Hybrid LE, for 15,000 miles at $3.434.",
+  "blocks": [
+    {
+      "title": "Combined MPG (extra gas a year over the Hybrid LE)",
+      "type": "bars",
+      "unit": "",
+      "max": 62,
+      "items": [
+        {
+          "label": "Hybrid LE, FWD",
+          "value": 50,
+          "text": "50 MPG",
+          "tone": "ok"
+        },
+        {
+          "label": "Hybrid LE, AWD",
+          "value": 48,
+          "text": "48 (+$43)",
+          "tone": "ok"
+        },
+        {
+          "label": "Hybrid SE, FWD",
+          "value": 47,
+          "text": "47 (+$66)",
+          "tone": "warn"
+        },
+        {
+          "label": "Hybrid SE, AWD",
+          "value": 44,
+          "text": "44 (+$140)",
+          "tone": "warn"
+        },
+        {
+          "label": "Corolla Cross Hybrid, AWD",
+          "value": 42,
+          "text": "42 (+$196)",
+          "tone": "teal"
+        },
+        {
+          "label": "Gas LE sedan, FWD",
+          "value": 35,
+          "text": "35 (+$442)",
+          "tone": "bad"
+        },
+        {
+          "label": "Gas Corolla Cross, AWD",
+          "value": 30,
+          "text": "30 (+$687)",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA regular, Dec 12, 2026. Costs: our arithmetic"
+}
