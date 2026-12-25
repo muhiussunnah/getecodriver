@@ -1,0 +1,76 @@
+{
+  "file": "../assets/images/car-maintenance-schedule-interval-spread.webp",
+  "slug": "car-maintenance-schedule",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Car maintenance schedule",
+  "title": "Shortest and longest service interval, by item",
+  "subtitle": "Miles between services in normal driving, from the makers' US manuals.",
+  "blocks": [
+    {
+      "type": "ranges",
+      "unit": "k",
+      "min": 0,
+      "max": 200,
+      "items": [
+        {
+          "label": "Tire rotation",
+          "lo": 6,
+          "hi": 10,
+          "text": "6,000 Subaru to 10,000 Mazda CX-5",
+          "tone": "gray"
+        },
+        {
+          "label": "Cabin air filter",
+          "lo": 7.5,
+          "hi": 40,
+          "text": "7,500 Nissan Rogue to 40,000 Volkswagen",
+          "tone": "warn"
+        },
+        {
+          "label": "Engine air filter",
+          "lo": 24,
+          "hi": 60,
+          "text": "24,000 Hyundai to 60,000 Volkswagen",
+          "tone": "teal"
+        },
+        {
+          "label": "Spark plugs",
+          "lo": 40,
+          "hi": 120,
+          "text": "40,000 to 120,000, both Mazda",
+          "tone": "teal"
+        },
+        {
+          "label": "Coolant, first change",
+          "lo": 100,
+          "hi": 200,
+          "text": "100,000 Mazda CX-50 Hybrid to 200,000 Ford",
+          "tone": "teal"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "2 to 5 years",
+          "label": "brake fluid: Nissan to Chevrolet",
+          "tone": "teal"
+        },
+        {
+          "value": "32 of 42",
+          "label": "transmission lines set no change",
+          "tone": "gray"
+        },
+        {
+          "value": "5.3 times",
+          "label": "cabin filter: longest against shortest",
+          "tone": "warn"
+        }
+      ]
+    }
+  ],
+  "source": "US owner's manuals and schedules, model years 2025-2027 (read December 2026)"
+}

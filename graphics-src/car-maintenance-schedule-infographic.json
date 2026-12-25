@@ -1,0 +1,203 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/car-maintenance-schedule-infographic.webp",
+  "slug": "car-maintenance-schedule",
+  "kicker": "Car maintenance schedule",
+  "title": "Car maintenance schedule: what 15 cars' manuals ask for by 100,000 miles",
+  "subtitle": "Counted from the makers' own US manuals at 1,000 miles a month.",
+  "hero": {
+    "value": "7 to 50",
+    "label": "jobs to 100,000 miles, from a Volkswagen electric car to a Nissan Rogue",
+    "note": "Parts, fluids and rotations; checks not counted"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "First change due by",
+      "icon": "check",
+      "columns": [
+        "Job",
+        "30,000 mi",
+        "60,000 mi",
+        "100,000 mi"
+      ],
+      "rows": [
+        [
+          "Cabin air filter",
+          "All 15",
+          "All 15",
+          "All 15"
+        ],
+        [
+          "Engine air filter",
+          "10 of 12",
+          "11 of 12",
+          "11 of 12"
+        ],
+        [
+          "Brake fluid",
+          "5 of 15",
+          "All 15",
+          "All 15"
+        ],
+        [
+          "Spark plugs",
+          "0 of 12",
+          "4 of 12",
+          "10 of 12"
+        ],
+        [
+          "Transmission fluid",
+          "0 of 12",
+          "1 of 12",
+          "2 of 12"
+        ],
+        [
+          "Coolant",
+          "0 of 15",
+          "0 of 15",
+          "4 of 15"
+        ]
+      ],
+      "note": "Out of 12 where the item needs an engine. Oil and rotation come at nearly every visit."
+    },
+    {
+      "type": "bars",
+      "title": "Jobs to 100,000 miles",
+      "icon": "car",
+      "unit": "",
+      "max": 50,
+      "items": [
+        {
+          "label": "Nissan Rogue",
+          "value": 50,
+          "text": "50",
+          "tone": "amber"
+        },
+        {
+          "label": "Subaru (gas)",
+          "value": 47,
+          "text": "47",
+          "tone": "amber"
+        },
+        {
+          "label": "Tucson Hybrid",
+          "value": 40,
+          "text": "40",
+          "tone": "green"
+        },
+        {
+          "label": "Hyundai Tucson",
+          "value": 37,
+          "text": "37",
+          "tone": "amber"
+        },
+        {
+          "label": "Mazda CX-5",
+          "value": 33,
+          "text": "33",
+          "tone": "amber"
+        },
+        {
+          "label": "VW Tiguan",
+          "value": 20,
+          "text": "20",
+          "tone": "amber"
+        },
+        {
+          "label": "Hyundai Ioniq 5",
+          "value": 20,
+          "text": "20",
+          "tone": "blue"
+        },
+        {
+          "label": "VW electric",
+          "value": 7,
+          "text": "7",
+          "tone": "blue"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "When the big visit falls",
+      "icon": "clock",
+      "left": {
+        "title": "Hyundai and Kia",
+        "value": "48k + 96k",
+        "caption": "miles, in steps of 8,000",
+        "tone": "blue",
+        "points": [
+          "Nothing due at 30,000, 60,000 or 90,000",
+          "Same for gas, hybrid and EV"
+        ]
+      },
+      "right": {
+        "title": "Seven other gas cars",
+        "value": "60k",
+        "caption": "miles",
+        "tone": "navy",
+        "points": [
+          "3 to 6 jobs meet there",
+          "From six makers, Nissan to Ford"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "What changes the count",
+      "icon": "layers",
+      "items": [
+        {
+          "value": "+21",
+          "label": "more jobs for a Rogue in severe driving",
+          "icon": "alert",
+          "tone": "amber"
+        },
+        {
+          "value": "-17",
+          "label": "Kona Electric jobs against the gas Kona",
+          "icon": "car",
+          "tone": "green"
+        },
+        {
+          "value": "-28%",
+          "label": "median jobs in 5 years at half the miles",
+          "icon": "clock",
+          "tone": "blue"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Before you accept a service quote",
+      "icon": "eye",
+      "items": [
+        {
+          "title": "Pick the right table",
+          "text": "Normal or severe, for your engine and model year.",
+          "icon": "eye"
+        },
+        {
+          "title": "Match each job to a line",
+          "text": "Ask which line of the manual the job comes from.",
+          "icon": "check"
+        },
+        {
+          "title": "Check the months too",
+          "text": "Brake fluid and filters can fall due by date first.",
+          "icon": "clock"
+        },
+        {
+          "title": "Look one interval ahead",
+          "text": "Join a job due soon to the same appointment.",
+          "icon": "car"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "US owner's manuals and schedules of Hyundai, Kia, Nissan, Mazda, Subaru, Volkswagen, Ford and Chevrolet, model years 2025-2027",
+    "Get Eco Driver arithmetic"
+  ]
+}
