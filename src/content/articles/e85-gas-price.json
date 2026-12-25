@@ -1,0 +1,194 @@
+{
+  "slug": "e85-gas-price",
+  "title": "E85 Gas Price: How Cheap It Must Be to Beat Regular Gas",
+  "categorySlug": "fuel-economy-and-hypermiling",
+  "categoryName": "Fuel Economy & Hypermiling",
+  "type": "info",
+  "calculator": "fuel-breakeven",
+  "calculatorOptions": {
+    "title": "E85 vs regular gas calculator",
+    "optionA": {
+      "name": "vehicle on regular",
+      "mpg": 19,
+      "fuel": "regular"
+    },
+    "optionB": {
+      "name": "vehicle on E85",
+      "mpg": 14,
+      "fuel": "e85"
+    },
+    "state": "US",
+    "miles": 15000,
+    "showPremium": false, "showStates": false,
+    "prices": {
+      "e85": 2.549
+    },
+    "help": "Type the E85 and regular prices from your station, then your vehicle's combined MPG on each fuel. If you only know your state, pick it: the tool shows the E85 price to stay under, and the yearly difference once you type a local E85 price. Change regular to premium if your vehicle needs it. The break-even line shows the highest E85 price worth paying.",
+    "note": "Prices until you type yours: AAA averages for December 12, 2026. Regular and premium follow the state you pick. E85 is the national average, $2.549, and is used only with the US average, because AAA's state table has no E85 prices. Default vehicle: the 2023 Ford F-150 2WD FFV with the 5.0-liter V8, 19 MPG on gasoline and 14 on E85, one of its two EPA ratings (data as of November 2026). That is also the median ratio of 1,539 flex-fuel ratings. 15,000 miles a year is the distance fueleconomy.gov uses for its annual fuel cost. Cost per mile = price / MPG. This is an estimate: real MPG on E85 changes with the ethanol share in the tank, speed, weather and load. Use E85 only in a flex-fuel vehicle."
+  },
+  "description": "E85 has to cost at least 26.3% less than regular to save money. Get the break-even price for your car and state, recent averages and a flex-fuel list.",
+  "datePublished": "2027-01-18T11:43:00+00:00",
+  "dateModified": "2027-01-18T11:43:00+00:00",
+  "readTime": "16 min read",
+  "products": [
+    {
+      "key": "scangauge-3",
+      "score": 9.4,
+      "bestFor": "Watching your live MPG on E85 and on gasoline"
+    },
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 9.2,
+      "bestFor": "Reading fuel codes after a wrong fill-up"
+    },
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 9.0
+    },
+    {
+      "key": "portable-tire-inflator",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>E85 always looks like a bargain on the sign, but it takes you fewer miles per gallon. This page gives the E85 gas price at which the two fuels cost the same. The calculator works with your own MPG and the prices at your station.</p><p>We compared the gasoline and E85 ratings of 1,539 flex-fuel versions in EPA data with AAA and DOE prices. The short version: E85 needs to be about 26.3% cheaper than regular, and at the end of 2026 it was almost there. If you already use E85, a {{link:scangauge-3|live MPG gauge}} shows how much mileage you give up.</p>",
+  "directAnswer": "E85 averaged $2.476 a gallon in the US on December 24, 2026, against $3.354 for regular (AAA), or 26.2% less. A typical flex-fuel vehicle keeps only 73.7% of its MPG on E85, so E85 has to cost at least 26.3% less to save money (our analysis of EPA data). Quick check: multiply the regular price at your station by 0.737. In a flex-fuel vehicle, E85 is worth buying below that.",
+  "keyTakeaways": [
+    "<b>Break-even:</b> E85 must cost at least 26.3% less than regular for the median of 1,539 EPA flex-fuel ratings.",
+    "<b>National price:</b> E85 was 26.2% cheaper on December 24, 2026, so a mile cost a typical vehicle 0.2% more than on regular.",
+    "<b>Region:</b> only the West Coast cleared the bar in DOE's July 2026 report, with E85 37.7% below gasoline.",
+    "<b>Premium cars:</b> at December 12, 2026 prices, E85 beat premium per mile in all 128 ratings that list premium.",
+    "<b>Safety:</b> E85 is only for flex-fuel vehicles. GM and Ford say it can damage other engines."
+  ],
+  "sections": [
+    {
+      "heading": "How cheap does E85 have to be to beat regular gas?",
+      "content": "<p>E85 has to cost at least 26.3% less than regular gas. The middle flex-fuel vehicle in EPA's ratings goes from 19 MPG on gasoline to 14 MPG on E85, so it keeps 73.7% of its miles per gallon (our analysis of 1,539 ratings, EPA data as of November 2026).</p><p>The rule works with any pump price: <b>highest E85 price worth paying = regular price &times; E85 MPG &divide; gas MPG</b>. For the middle vehicle, multiply regular by 0.737. If regular is $3.20, E85 has to be under $3.20 &times; 14 &divide; 19 = $2.36 (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>Regular costs</th><th>Small loss: 20 to 15 MPG</th><th>Typical: 19 to 14 MPG</th><th>Large loss: 17 to 12 MPG</th></tr></thead><tbody><tr><td>$2.50</td><td>$1.88</td><td><b>$1.84</b></td><td>$1.76</td></tr><tr><td>$2.75</td><td>$2.06</td><td><b>$2.03</b></td><td>$1.94</td></tr><tr><td>$3.00</td><td>$2.25</td><td><b>$2.21</b></td><td>$2.12</td></tr><tr><td>$3.25</td><td>$2.44</td><td><b>$2.39</b></td><td>$2.29</td></tr><tr><td>$3.50</td><td>$2.63</td><td><b>$2.58</b></td><td>$2.47</td></tr><tr><td>$3.75</td><td>$2.81</td><td><b>$2.76</b></td><td>$2.65</td></tr><tr><td>$4.00</td><td>$3.00</td><td><b>$2.95</b></td><td>$2.82</td></tr><tr><td>$4.50</td><td>$3.38</td><td><b>$3.32</b></td><td>$3.18</td></tr><tr><td>$5.00</td><td>$3.75</td><td><b>$3.68</b></td><td>$3.53</td></tr><tr><td>$5.50</td><td>$4.13</td><td><b>$4.05</b></td><td>$3.88</td></tr></tbody></table></div><p>The three columns are real ratings. The first is the 2024 Ford Explorer FFV, the second the 2023 F-150 2WD with the 5.0-liter V8, the third the 2026 Chevrolet Silverado 1500 4WD FFV. FFV means flexible fuel vehicle, a car or truck built to run on gasoline, E85 or a mix. That F-150 has a second EPA rating, 20 and 15 MPG, so check which one is yours.</p><p>Use the calculator below for your own numbers. It starts with the F-150 and national average prices. Type both prices from your station and both combined MPG figures from your vehicle's EPA rating.</p>"
+    },
+    {
+      "heading": "What is the average E85 gas price, and is it low enough?",
+      "content": "<p>E85 averaged $2.476 a gallon in the US on December 24, 2026, against $3.354 for regular, according to AAA. That is 26.2% less. It fell just short of the 26.3% a typical flex-fuel vehicle needs.</p><figure class=\"diagram\"><img src=\"/assets/images/e85-gas-price-gap.webp\" alt=\"Diagram: how much cheaper than regular E85 was per gallon. January 2026 18.3%, April 2026 19.1% and July 2026 23.2% in DOE reports; November 24 25.1%, December 12 25.8% and December 24, 2026 26.2% in AAA averages. A typical flex-fuel vehicle needs 26.3% to break even.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>E85's discount grew through 2026 but stayed just under the 26.3% a typical flex-fuel vehicle needs (our arithmetic from DOE and AAA averages).</figcaption></figure><p>These are snapshots. Pump prices change daily, so treat the table as history and your station's sign as the answer. DOE figures come from its quarterly Clean Cities and Communities price report, which averages prices its coalitions send in. AAA updates its own averages daily, so the two series are not strictly comparable.</p><div class=\"scroll\"><table><thead><tr><th>Reading</th><th>Source</th><th>Regular</th><th>E85</th><th>E85 is cheaper per gallon by</th><th>E85 per mile, typical flex-fuel vehicle</th></tr></thead><tbody><tr><td>December 24, 2025</td><td>AAA</td><td>$2.854</td><td>$2.252</td><td><b>21.1%</b></td><td>7.1% more</td></tr><tr><td>January 2026</td><td>DOE</td><td>$2.89</td><td>$2.36</td><td><b>18.3%</b></td><td>10.8% more</td></tr><tr><td>April 2026</td><td>DOE</td><td>$4.09</td><td>$3.31</td><td><b>19.1%</b></td><td>9.8% more</td></tr><tr><td>July 2026</td><td>DOE</td><td>$3.84</td><td>$2.95</td><td><b>23.2%</b></td><td>4.3% more</td></tr><tr><td>November 24, 2026</td><td>AAA</td><td>$3.615</td><td>$2.706</td><td><b>25.1%</b></td><td>1.6% more</td></tr><tr><td>December 12, 2026</td><td>AAA</td><td>$3.434</td><td>$2.549</td><td><b>25.8%</b></td><td>0.7% more</td></tr><tr><td>December 24, 2026</td><td>AAA</td><td>$3.354</td><td>$2.476</td><td><b>26.2%</b></td><td>0.2% more</td></tr></tbody></table></div><p>For the typical vehicle, E85 was cheaper per gallon and dearer per mile in all seven readings. The gap has closed, though. In January 2026 a mile on E85 cost the typical vehicle 10.8% more; by December 24 the difference was 0.2%, which is close to a tie (our arithmetic).</p><h3>Has E85 ever been the cheaper fuel per mile?</h3><p>Almost never on national averages, if you go by energy. DOE converts each price to the energy in a gallon of gasoline. Across its 96 price reports from April 2000 to July 2026, E85 was cheaper than gasoline on that basis once: July 2026, at $3.83 against $3.84. In the middle report, E85 cost 16% more (our analysis of DOE data).</p><h3>How do you find the E85 price near you?</h3><ul><li><b>Find a station.</b> DOE's Alternative Fuels Data Center (AFDC) has an E85 station locator. It counts more than 4,200 public E85 stations in 44 states.</li><li><b>Get today's price from the station.</b> Read the pump sign or call. This page does not show live local prices.</li><li><b>Check the national average.</b> AAA's gas price home page lists E85 next to regular every day. Its state pages may not: the Iowa page we read in December 2026 listed regular, mid-grade, premium and diesel only.</li><li><b>Compare at the same station.</b> Multiply that station's regular price by 0.737, or by your own MPG ratio.</li></ul>"
+    },
+    {
+      "heading": "Where is E85 cheap enough to save money?",
+      "content": "<p>On the West Coast, in DOE's July 2026 report. E85 averaged $3.26 there against $5.23 for gasoline, 37.7% less. In the other five regions with E85 prices, the discount was too small for a typical flex-fuel vehicle (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>Region, July 2026</th><th>E85</th><th>Gasoline</th><th>E85 is cheaper per gallon by</th><th>E85 per mile, typical flex-fuel vehicle</th><th>E85 prices in the survey</th></tr></thead><tbody><tr><td>West Coast</td><td>$3.26</td><td>$5.23</td><td>37.7%</td><td><b>15.4% less</b></td><td>121</td></tr><tr><td>Midwest</td><td>$2.68</td><td>$3.50</td><td>23.4%</td><td>3.9% more</td><td>366</td></tr><tr><td>US average</td><td>$2.95</td><td>$3.84</td><td>23.2%</td><td>4.3% more</td><td>890</td></tr><tr><td>Central Atlantic</td><td>$3.10</td><td>$3.76</td><td>17.6%</td><td>11.9% more</td><td>36</td></tr><tr><td>Gulf Coast</td><td>$2.94</td><td>$3.47</td><td>15.3%</td><td>15.0% more</td><td>177</td></tr><tr><td>Rocky Mountain</td><td>$3.25</td><td>$3.78</td><td>14.0%</td><td>16.7% more</td><td>13</td></tr><tr><td>Lower Atlantic</td><td>$3.24</td><td>$3.72</td><td>12.9%</td><td>18.2% more</td><td>177</td></tr></tbody></table></div><p>The cheapest E85 was in the Midwest, at $2.68. It still did not pay there, because Midwest gasoline was cheap too. A low E85 price is not the signal; a wide gap is. New England had no E85 prices in the report.</p><p>DOE's own energy conversion is kinder to E85. On that basis E85 was 2 cents cheaper in the Midwest. DOE assumes E85 with about 70% ethanol, while our figure comes from EPA's MPG ratings.</p><h3>Which states had the widest E85 discount?</h3><p>Nebraska and California. DOE's July 2026 map prints a price gap for 35 states. E85 was cheaper in 33 of them. It was dearer in New Jersey, by 38 cents, and in Idaho, by 15. At the $3.84 national gasoline price, the typical vehicle needs a gap of about $1.01. Seven states beat that: Alabama, California, Indiana, Nebraska, New York, North Dakota and South Dakota.</p><p>State figures can rest on a few prices, so they show where to look, not what you will pay. The gap was $2.19 in California and 1 cent in Arizona.</p><h3>How low does E85 have to be in your state?</h3><p>This table multiplies AAA's average for regular in the 50 states and the District of Columbia by 14/19. It runs from $2.13 in Ohio to $4.08 in Hawaii. If prices have moved, use the regular price at your station instead.</p><div class=\"scroll\"><table><thead><tr><th>State</th><th>Regular, December 12, 2026 (AAA)</th><th>E85 saves money below</th><th>E85 against gasoline, July 2026 (DOE)</th></tr></thead><tbody><tr><td>Alabama</td><td>$3.1290</td><td><b>$2.31</b></td><td>$1.11 less</td></tr><tr><td>Alaska</td><td>$3.9469</td><td><b>$2.91</b></td><td>-</td></tr><tr><td>Arizona</td><td>$3.6337</td><td><b>$2.68</b></td><td>$0.01 less</td></tr><tr><td>Arkansas</td><td>$2.9402</td><td><b>$2.17</b></td><td>$0.92 less</td></tr><tr><td>California</td><td>$5.2218</td><td><b>$3.85</b></td><td>$2.19 less</td></tr><tr><td>Colorado</td><td>$3.1236</td><td><b>$2.30</b></td><td>$0.67 less</td></tr><tr><td>Connecticut</td><td>$3.6180</td><td><b>$2.67</b></td><td>-</td></tr><tr><td>Delaware</td><td>$3.2995</td><td><b>$2.43</b></td><td>-</td></tr><tr><td>District of Columbia</td><td>$3.8937</td><td><b>$2.87</b></td><td>-</td></tr><tr><td>Florida</td><td>$3.3292</td><td><b>$2.45</b></td><td>$0.58 less</td></tr><tr><td>Georgia</td><td>$2.9454</td><td><b>$2.17</b></td><td>$0.38 less</td></tr><tr><td>Hawaii</td><td>$5.5434</td><td><b>$4.08</b></td><td>-</td></tr><tr><td>Idaho</td><td>$3.3073</td><td><b>$2.44</b></td><td>$0.15 more</td></tr><tr><td>Illinois</td><td>$3.6349</td><td><b>$2.68</b></td><td>$0.52 less</td></tr><tr><td>Indiana</td><td>$3.4508</td><td><b>$2.54</b></td><td>$1.09 less</td></tr><tr><td>Iowa</td><td>$3.0031</td><td><b>$2.21</b></td><td>$0.76 less</td></tr><tr><td>Kansas</td><td>$3.0540</td><td><b>$2.25</b></td><td>$0.80 less</td></tr><tr><td>Kentucky</td><td>$3.1217</td><td><b>$2.30</b></td><td>$0.49 less</td></tr><tr><td>Louisiana</td><td>$3.0660</td><td><b>$2.26</b></td><td>$0.31 less</td></tr><tr><td>Maine</td><td>$3.4950</td><td><b>$2.58</b></td><td>-</td></tr><tr><td>Maryland</td><td>$3.3656</td><td><b>$2.48</b></td><td>$0.51 less</td></tr><tr><td>Massachusetts</td><td>$3.5064</td><td><b>$2.58</b></td><td>-</td></tr><tr><td>Michigan</td><td>$3.5475</td><td><b>$2.61</b></td><td>$0.71 less</td></tr><tr><td>Minnesota</td><td>$3.1181</td><td><b>$2.30</b></td><td>$0.86 less</td></tr><tr><td>Mississippi</td><td>$3.1640</td><td><b>$2.33</b></td><td>-</td></tr><tr><td>Missouri</td><td>$3.0058</td><td><b>$2.21</b></td><td>$0.69 less</td></tr><tr><td>Montana</td><td>$3.3146</td><td><b>$2.44</b></td><td>-</td></tr><tr><td>Nebraska</td><td>$3.1517</td><td><b>$2.32</b></td><td>$1.85 less</td></tr><tr><td>Nevada</td><td>$4.3800</td><td><b>$3.23</b></td><td>$0.47 less</td></tr><tr><td>New Hampshire</td><td>$3.4857</td><td><b>$2.57</b></td><td>-</td></tr><tr><td>New Jersey</td><td>$3.5287</td><td><b>$2.60</b></td><td>$0.38 more</td></tr><tr><td>New Mexico</td><td>$3.2644</td><td><b>$2.41</b></td><td>$0.24 less</td></tr><tr><td>New York</td><td>$3.7408</td><td><b>$2.76</b></td><td>$1.07 less</td></tr><tr><td>North Carolina</td><td>$3.2114</td><td><b>$2.37</b></td><td>$0.51 less</td></tr><tr><td>North Dakota</td><td>$3.1311</td><td><b>$2.31</b></td><td>$1.39 less</td></tr><tr><td>Ohio</td><td>$2.8867</td><td><b>$2.13</b></td><td>$0.58 less</td></tr><tr><td>Oklahoma</td><td>$2.9085</td><td><b>$2.14</b></td><td>$0.67 less</td></tr><tr><td>Oregon</td><td>$3.8873</td><td><b>$2.86</b></td><td>-</td></tr><tr><td>Pennsylvania</td><td>$3.7640</td><td><b>$2.77</b></td><td>$0.61 less</td></tr><tr><td>Rhode Island</td><td>$3.4106</td><td><b>$2.51</b></td><td>-</td></tr><tr><td>South Carolina</td><td>$3.1652</td><td><b>$2.33</b></td><td>$0.28 less</td></tr><tr><td>South Dakota</td><td>$3.0540</td><td><b>$2.25</b></td><td>$1.17 less</td></tr><tr><td>Tennessee</td><td>$3.1016</td><td><b>$2.29</b></td><td>$0.65 less</td></tr><tr><td>Texas</td><td>$2.9707</td><td><b>$2.19</b></td><td>$0.30 less</td></tr><tr><td>Utah</td><td>$3.3219</td><td><b>$2.45</b></td><td>-</td></tr><tr><td>Vermont</td><td>$3.6679</td><td><b>$2.70</b></td><td>-</td></tr><tr><td>Virginia</td><td>$3.3819</td><td><b>$2.49</b></td><td>$0.40 less</td></tr><tr><td>Washington</td><td>$4.2419</td><td><b>$3.13</b></td><td>-</td></tr><tr><td>West Virginia</td><td>$3.4103</td><td><b>$2.51</b></td><td>$0.54 less</td></tr><tr><td>Wisconsin</td><td>$3.0760</td><td><b>$2.27</b></td><td>$0.66 less</td></tr><tr><td>Wyoming</td><td>$3.3940</td><td><b>$2.50</b></td><td>-</td></tr></tbody></table></div><p>A dash means DOE's map prints no figure for that state. Our <a href=\"/diesel-vs-gasoline/\">diesel vs gasoline</a> guide applies the same test to diesel.</p>"
+    },
+    {
+      "heading": "What is E85 gas, and how much MPG do you lose?",
+      "content": "<p>E85, also called flex fuel, is gasoline with 51% to 83% ethanol, depending on place and season, according to AFDC. Ethanol holds less energy than gasoline. So the engine burns more gallons for the same trip, and EPA ratings drop by a median 26.3%.</p><p>The loss was 3 to 6 MPG in 1,410 of the 1,539 ratings (our analysis of EPA data). At $3.434 for regular, $4.360 for premium and $2.549 for E85, AAA's averages on December 12, 2026, here is what that does to a year of 15,000 miles:</p><div class=\"scroll\"><table><thead><tr><th>Flex-fuel vehicle</th><th>MPG on gas</th><th>MPG on E85</th><th>E85 saves money below</th><th>Year on gasoline</th><th>Year on E85</th><th>E85 costs per year</th></tr></thead><tbody><tr><td>2027 Chevrolet Trailblazer FFV, 1.2L turbo</td><td>30</td><td>23</td><td>$2.63</td><td>$1,717</td><td>$1,662</td><td><b>$55 less</b></td></tr><tr><td>2024 Ford Explorer FFV AWD, 3.3L</td><td>20</td><td>15</td><td>$2.58</td><td>$2,576</td><td>$2,549</td><td><b>$27 less</b></td></tr><tr><td>2023 Ford F-150 2WD FFV, 5.0L</td><td>19</td><td>14</td><td>$2.53</td><td>$2,711</td><td>$2,731</td><td>$20 more</td></tr><tr><td>2026 Chevrolet Silverado 1500 4WD FFV, 5.3L</td><td>17</td><td>12</td><td>$2.42</td><td>$3,030</td><td>$3,186</td><td>$156 more</td></tr><tr><td>2019 Toyota Tundra 4WD, 5.7L</td><td>15</td><td>10</td><td>$2.29</td><td>$3,434</td><td>$3,824</td><td>$390 more</td></tr><tr><td>2019 Ram 1500 Classic 4WD, 3.6L</td><td>19</td><td>13</td><td>$2.35</td><td>$2,711</td><td>$2,941</td><td>$230 more</td></tr><tr><td>2017 Chevrolet Equinox FWD, 2.4L</td><td>25</td><td>17</td><td>$2.34</td><td>$2,060</td><td>$2,249</td><td>$189 more</td></tr><tr><td>2019 Mercedes-Benz CLA 250 4MATIC, 2.0L turbo (premium)</td><td>27</td><td>20</td><td>$3.23</td><td>$2,422</td><td>$1,912</td><td><b>$510 less</b></td></tr></tbody></table></div><p>At those prices E85 was the cheaper fuel for 602 of the 1,411 ratings that use regular gas, or 42.7%. With the prices of December 24, 2025, it was 40. Small differences in MPG decide the result, so your own vehicle matters more than the average.</p><h3>Is E85 worth it if your car takes premium?</h3><p>Yes, on fuel cost, at December 2026 prices. E85 was 41.5% cheaper than premium on December 12. EPA lists 128 flex-fuel ratings with premium as the gasoline, mostly from Mercedes-Benz, Audi and Bentley. E85 cost less per mile in all 128 (our arithmetic). EPA's premium label covers both required and recommended premium.</p><h3>Which flex-fuel engines lose the least on E85?</h3><p>Ford's 2.0-liter and 5.0-liter engines and GM's 5.3-liter V8 lost about 26% in EPA's lab tests. GM's 2.4-liter four lost the most of the engines below. It powered flex-fuel versions of the Equinox; see <a href=\"/chevy-equinox-mpg/\">Equinox MPG by year</a> for that model.</p><div class=\"scroll\"><table><thead><tr><th>Engine, model years since 2015</th><th>Flex-fuel years</th><th>EPA ratings</th><th>Median MPG loss on E85, lab tests</th></tr></thead><tbody><tr><td>Ford 2.0L (Focus, Transit Connect)</td><td>2015-2022</td><td>15</td><td><b>26.0%</b></td></tr><tr><td>Ford 5.0L V8 (F-150)</td><td>2015-2023</td><td>39</td><td>26.1%</td></tr><tr><td>GM 5.3L V8 (Silverado, Sierra, Tahoe, Suburban, Yukon)</td><td>2015-2026</td><td>102</td><td>26.1%</td></tr><tr><td>Ford 3.3L V6 (F-150, Explorer)</td><td>2018-2024</td><td>18</td><td>26.6%</td></tr><tr><td>Chrysler 3.6L V6 (200, 300, Town and Country)</td><td>2015-2019</td><td>18</td><td>27.0%</td></tr><tr><td>GM 1.2L turbo (Trax, Trailblazer, Envista, Encore GX)</td><td>2025-2027</td><td>9</td><td>27.5%</td></tr><tr><td>Toyota 5.7L V8 (Tundra, Sequoia)</td><td>2015-2019</td><td>11</td><td>28.4%</td></tr><tr><td>Ram 3.6L V6 (1500, C/V van)</td><td>2015-2019</td><td>11</td><td>30.0%</td></tr><tr><td>GM 4.3L V6 (Silverado, Sierra)</td><td>2015-2018</td><td>20</td><td>30.4%</td></tr><tr><td>GM 2.4L (Equinox, Terrain, Captiva)</td><td>2015-2017</td><td>10</td><td><b>32.2%</b></td></tr></tbody></table></div><p>This table uses the lab results before rounding, because whole-number labels mislead. One 2020 F-150 is labeled 17 MPG on gas and 14 on E85, a loss of 17.6%. Its lab tests show 24.6%.</p><p>Your tank matters as well. AFDC says a gallon of E85 holds 73% to 83% of the energy in a gallon of gasoline. By energy alone, the discount you need runs from 17% to 27%. The lower the ethanol share, the smaller the loss. To settle it, <a href=\"/how-to-calculate-real-mpg-without-trip-computer/\">measure your real MPG</a> on two tanks of each fuel.</p><p>E85 also shortens your range. EPA puts the 2027 Trailblazer FFV at 301 miles on a tank of E85. At its gasoline rating the same tank would last about 393 miles (our arithmetic). A gauge that shows live MPG makes the change easy to follow.</p>{{product:scangauge-3}}"
+    },
+    {
+      "heading": "How do you know if your car can use E85?",
+      "content": "<p>Look for yellow at the fuel door, then confirm it in the owner's manual. Chevrolet and Ford both mark flex-fuel vehicles there. The model name is not proof: EPA lists the 2026 Silverado 4WD with the 5.3-liter V8 both with and without flex fuel.</p><div class=\"scroll\"><table><thead><tr><th>Vehicle</th><th>What marks a flex-fuel version</th><th>Source</th></tr></thead><tbody><tr><td>GM, model years 2006 to 2015</td><td>Yellow gas cap</td><td>GM bulletin, May 2015</td></tr><tr><td>GM, model years 2012 to 2015</td><td>Fuel code FHS means E85; FHO means 10% ethanol or less</td><td>GM bulletin, May 2015</td></tr><tr><td>2026 Chevrolet Silverado 1500</td><td>Yellow sticker on the fuel door</td><td>Owner's manual</td></tr><tr><td>2023 Ford F-150, 2024 Ford Explorer</td><td>Yellow filler cap, yellow ring around the filler, yellow filler housing, or a yellow E85 label on the fuel door</td><td>Owner's manuals</td></tr></tbody></table></div><p>The old tip to check for a yellow cap can miss newer trucks. Chevrolet's 2026 Silverado manual points to a sticker, not a cap. AFDC adds that many owners do not realize their car is a flex-fuel vehicle.</p><p>The 2026 Trax shows why the name is not enough. Chevrolet's site calls it E85 compatible, but EPA lists both a flex-fuel and a gas-only version. Our <a href=\"/chevy-trax-mpg/\">Chevy Trax MPG</a> page covers the difference.</p><h3>What happens if you put E85 in a car that is not flex fuel?</h3><p>It can damage the car. GM tells its dealers: \"Only FFVs designed for use with E85 should use E85 blended fuel.\" Its bulletin lists hesitation, stalling, a check-engine light, corrosion in the fuel system and engine damage as possible results.</p><ul><li><b>GM's limit for other gas vehicles:</b> 10% ethanol for model year 2011 and older, 15% from 2012.</li><li><b>Ford's limit:</b> the 2023 F-150 manual rules out E85 and anything above 15% ethanol in trucks that are not flex fuel. It warns that engine damage from the wrong fuel may not be covered by the warranty.</li><li><b>If it happened:</b> GM has its shops test the fuel. If the ethanol is above the limit, they drain the tank and refill it with gasoline.</li></ul><p>A code reader shows whether a warning light has stored a fuel code. GM names P0171 and P0174 as two that may appear.</p>{{product:veepeak-obdcheck-ble-plus}}<h3>Can you switch between E85 and regular?</h3><p>A flex-fuel vehicle can burn any blend, but makers add conditions. They matter if you plan to chase the cheaper fuel each week.</p><ul><li><b>Ford:</b> it does not recommend going back and forth repeatedly. When you switch, add at least half a tank and drive at least 5 miles right away.</li><li><b>Ford, E85 only:</b> fill up with regular at each scheduled oil change.</li><li><b>Chevrolet, 2026 Silverado:</b> fill up with gasoline after one or two tanks of E85.</li><li><b>Cold weather:</b> the same Chevrolet manual says E85 is not suitable below 0&deg;F. Use gasoline, or add some to the tank.</li></ul>"
+    },
+    {
+      "heading": "Which new cars and trucks are flex fuel?",
+      "content": "<p>For 2026, EPA rates flex-fuel versions of six models, all from GM: the Chevrolet Trax, Trailblazer and Silverado 1500, the Buick Envista and Encore GX, and the GMC Sierra 1500. For 2027 the November 2026 data has one so far, the Chevrolet Trailblazer with front-wheel drive.</p><div class=\"scroll\"><table><thead><tr><th>Flex-fuel model</th><th>Drive</th><th>Engine</th><th>Flex-fuel years, 2024-2027</th><th>MPG on gas</th><th>MPG on E85</th><th>Discount E85 needs</th></tr></thead><tbody><tr><td>Chevrolet Trailblazer</td><td>FWD</td><td>1.2L</td><td>2025-2027</td><td>30</td><td>23</td><td>23.3%</td></tr><tr><td>Buick Encore GX</td><td>FWD</td><td>1.2L</td><td>2025-2026</td><td>30</td><td>22</td><td>26.7%</td></tr><tr><td>Buick Envista</td><td>FWD</td><td>1.2L</td><td>2025-2026</td><td>30</td><td>22</td><td>26.7%</td></tr><tr><td>Chevrolet Trax</td><td>FWD</td><td>1.2L</td><td>2025-2026</td><td>30</td><td>22</td><td>26.7%</td></tr><tr><td>Chevrolet Silverado 1500</td><td>4WD</td><td>5.3L</td><td>2024-2026</td><td>17</td><td>12</td><td>29.4%</td></tr><tr><td>GMC Sierra 1500</td><td>4WD</td><td>5.3L</td><td>2024-2026</td><td>17</td><td>12</td><td>29.4%</td></tr><tr><td>Ford Explorer</td><td>AWD</td><td>3.3L</td><td>2024</td><td>20</td><td>15</td><td>25.0%</td></tr><tr><td>Chevrolet Silverado 1500</td><td>2WD</td><td>5.3L</td><td>2024</td><td>18</td><td>13</td><td>27.8%</td></tr><tr><td>GMC Sierra 1500</td><td>2WD</td><td>5.3L</td><td>2024</td><td>18</td><td>13</td><td>27.8%</td></tr></tbody></table></div><p>Each row is a version EPA has rated, not a promise that a dealer has one. Ask for the flex-fuel version by name and check the fuel door before you sign.</p><p>The choice used to be much wider. EPA rated 158 flex-fuel versions for 2013, the peak, and 8 for 2026. AFDC links the drop to changes in federal fuel-economy credits for these vehicles.</p><p>Used cars offer more. AFDC cites Experian: more than 20.9 million flex-fuel vehicles were on US roads in 2022. In EPA's data, Toyota, Nissan, Ram, Chrysler and Mercedes-Benz last had one for 2019, and Jeep for 2018.</p>"
+    },
+    {
+      "heading": "Which Ford vehicles are flex fuel?",
+      "content": "<p>Ford's newest flex-fuel model in EPA's data is the 2024 Explorer AWD with the 3.3-liter V6. The F-150's flex-fuel ratings end with 2023. EPA lists no Ford flex-fuel vehicle for 2025, 2026 or 2027.</p><div class=\"scroll\"><table><thead><tr><th>Ford model</th><th>Flex-fuel model years</th><th>Flex-fuel engines</th><th>MPG on gas, last year</th><th>MPG on E85, last year</th></tr></thead><tbody><tr><td>Explorer</td><td>2000-2005, 2013-2024</td><td>3.3L, 3.5L, 4.0L</td><td>20</td><td>15</td></tr><tr><td>F-150</td><td>2006-2023</td><td>3.3L, 3.5L, 3.7L, 5.0L, 5.4L</td><td>17-21</td><td>13-16</td></tr><tr><td>Transit 150 Wagon</td><td>2015-2022</td><td>3.5L, 3.7L</td><td>16-17</td><td>12</td></tr><tr><td>Transit Connect</td><td>2016-2022</td><td>2.0L, 2.5L</td><td>25-26</td><td>18-19</td></tr><tr><td>Escape</td><td>2010-2012, 2017-2019</td><td>2.5L, 3.0L</td><td>24</td><td>18</td></tr><tr><td>Taurus</td><td>2000-2006, 2013-2019</td><td>3.0L, 3.5L</td><td>19-21</td><td>15</td></tr><tr><td>Focus</td><td>2012-2017</td><td>2.0L</td><td>28-31</td><td>21-23</td></tr><tr><td>E-Series vans (E-150, E-250, E-350)</td><td>2011-2014</td><td>4.6L, 5.4L</td><td>13-15</td><td>10-11</td></tr><tr><td>Expedition</td><td>2009-2014</td><td>5.4L</td><td>15-16</td><td>11-12</td></tr><tr><td>Fusion</td><td>2010-2012</td><td>3.0L</td><td>20-23</td><td>15-16</td></tr><tr><td>Crown Victoria</td><td>2006-2011</td><td>4.6L</td><td>19</td><td>14</td></tr><tr><td>Ranger</td><td>2000-2003</td><td>3.0L</td><td>17</td><td>13</td></tr></tbody></table></div><p>The table covers all 292 Ford flex-fuel ratings since 2000. A listed year means Ford had a flex-fuel version that year. Your vehicle may be the gas-only twin, so check the fuel door.</p><p>On E85, the 2024 Explorer keeps 15 of its 20 MPG, one of the better results. See our <a href=\"/ford-explorer-mpg/\">Explorer ratings by year</a> for the gasoline side.</p><h3>Which F-150 engines can run on E85?</h3><p>Five engines have carried a flex-fuel rating, but not in every truck. The hybrid F-150 is not one of them: Ford's 2023 manual says it is not designed for E85.</p><div class=\"scroll\"><table><thead><tr><th>F-150 engine</th><th>Model years with a flex-fuel rating</th></tr></thead><tbody><tr><td>5.0L V8</td><td>2011-2023</td></tr><tr><td>3.3L V6</td><td>2018-2023</td></tr><tr><td>3.5L V6</td><td>2015-2017</td></tr><tr><td>3.7L V6</td><td>2011-2014</td></tr><tr><td>5.4L V8</td><td>2006-2010</td></tr></tbody></table></div><p>EPA's flex-fuel ratings of the 3.5-liter are for the V6 without a turbocharger. For the numbers on regular gas, see <a href=\"/ford-f-150-mpg/\">F-150 gas mileage by engine</a>.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We paired the gasoline and E85 ratings of every flex-fuel vehicle in EPA's fuel economy data and set the result against AAA and DOE prices. You can repeat each step from the sources below.</p><ul><li><b>Ratings.</b> All 1,539 rows with E85 as the second fuel in the EPA and DOE dataset (copy of November 29, 2026), model years 2000 to 2027. A row is one version of a model, so counts are versions, not cars sold.</li><li><b>Ratio.</b> E85 combined MPG divided by gasoline combined MPG. The median loss is 26.3% and the mean is 26.5%. The unrounded lab results, available for 1,497 rows, give a median of 26.6%.</li><li><b>Prices in the tool and cost tables.</b> AAA averages for December 12, 2026: $3.434 regular, $4.360 premium, $2.549 E85. AAA's home page shows only the current day, so we read these three from an archived copy of it. State prices for regular are from the same day.</li><li><b>Later prices.</b> AAA's home page on December 24, 2026, which also lists the averages of a month and a year earlier.</li><li><b>Regions.</b> DOE's July 2026 report, based on 890 E85 prices collected that month. The Rocky Mountain figure rests on only 13. We read the state gaps from the report's map.</li><li><b>DOE history.</b> The energy-equivalent series behind the 96-report count uses DOE's own conversion factors, which have changed over the years.</li><li><b>Limits.</b> We did not drive or fuel these vehicles. Costs cover fuel only. We found no official source with E85 averages by state for December 2026, so the tool starts with the national E85 price and asks for your own when you pick a state.</li></ul>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/e85-gas-price-infographic.webp",
+    "width": 1200,
+    "height": 3674,
+    "alt": "Infographic: when E85 saves money. E85 must cost at least 26.3% less than regular for a typical flex-fuel vehicle, which drops from 19 to 14 MPG. In DOE's July 2026 report E85 was 37.7% cheaper than gasoline on the West Coast, 23.4% in the Midwest and 23.2% nationally. With regular at $3.00, E85 should be under $2.21; at $4.00, under $2.95. Flex-fuel vehicles are marked in yellow at the fuel door.",
+    "caption": "The discount E85 needs, where it was deep enough in July 2026, and how to tell a flex-fuel vehicle."
+  },
+  "faqs": [
+    {
+      "question": "Is E85 cheaper than regular gas?",
+      "answer": "Per gallon, yes. AAA put E85 at $2.476 and regular at $3.354 on December 24, 2026. Per mile, about the same: a typical flex-fuel vehicle needs a discount of 26.3% and got 26.2%. Your result depends on your vehicle's two MPG ratings and your station."
+    },
+    {
+      "question": "Can you mix E85 and regular gas in the same tank?",
+      "answer": "Yes, in a flex-fuel vehicle. AFDC says these vehicles run on gasoline or any blend of gasoline and ethanol up to 83%. Do not add E85 to a car that is not flex fuel. GM limits its other gas vehicles to 10% ethanol through model year 2011 and 15% from 2012."
+    },
+    {
+      "question": "Can you convert a regular car to run on E85?",
+      "answer": "It is unusual. AFDC says EPA has certified only a few kits that convert gasoline cars to flex fuel, and it points to EPA's lists of certified systems. Check those lists for your exact model before you buy a kit."
+    },
+    {
+      "question": "How many gas stations sell E85?",
+      "answer": "AFDC counts more than 4,200 public E85 stations in 44 states. Its locator finds them in the United States and Canada. If the nearest one is out of your way, count the extra miles before you call E85 cheaper."
+    },
+    {
+      "question": "Can a diesel engine use E85?",
+      "answer": "No. GM states that diesel engines are not E85 compatible. E85 is made for flex-fuel vehicles, which have a spark-ignited gasoline engine and a fuel system built for ethanol."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026): gasoline and E85 ratings, 2000-2027",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "AAA: national average gas prices, including E85, December 12 and December 24, 2026",
+      "url": "https://gasprices.aaa.com/"
+    },
+    {
+      "name": "AAA: state averages for regular, December 12, 2026",
+      "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+    },
+    {
+      "name": "DOE Clean Cities and Communities Alternative Fuel Price Report, July 2026",
+      "url": "https://afdc.energy.gov/files/u/publication/alternative-fuel-price-report-july-2026"
+    },
+    {
+      "name": "DOE Clean Cities and Communities Alternative Fuel Price Report, April 2026",
+      "url": "https://afdc.energy.gov/files/u/publication/alternative-fuel-price-report-april-2026"
+    },
+    {
+      "name": "AFDC: Average retail fuel prices in the United States, 2000-2026 (data file)",
+      "url": "https://afdc.energy.gov/data/10326"
+    },
+    {
+      "name": "AFDC: E85 (flex fuel), ethanol content and stations",
+      "url": "https://afdc.energy.gov/fuels/ethanol-e85"
+    },
+    {
+      "name": "AFDC: E85 station locator",
+      "url": "https://afdc.energy.gov/fuels/ethanol-locations"
+    },
+    {
+      "name": "AFDC: Flexible fuel vehicles",
+      "url": "https://afdc.energy.gov/vehicles/flexible-fuel"
+    },
+    {
+      "name": "AFDC: Flexible fuel vehicle availability and conversions",
+      "url": "https://afdc.energy.gov/vehicles/flexible-fuel-availability"
+    },
+    {
+      "name": "AFDC: Fuel properties comparison (energy in a gallon of E85)",
+      "url": "https://afdc.energy.gov/fuels/properties"
+    },
+    {
+      "name": "GM bulletin 05-06-04-035E (May 2015): usage of E85 fuel in GM vehicles, filed with NHTSA",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10113662-9999.pdf"
+    },
+    {
+      "name": "Chevrolet: 2026 Silverado 1500 owner's manual (fuel section)",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/silverado_1500/26_CHEV_Silverado_1500_OM_en_US_U_86595939C_2026JUN15_3P.pdf"
+    },
+    {
+      "name": "Chevrolet: 2026 Trax",
+      "url": "https://www.chevrolet.com/suvs/trax"
+    },
+    {
+      "name": "Ford: 2023 F-150 owner's manual (fuel quality)",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2023_Ford_F-150_Owners_Manual_version_1_om_EN-US.pdf"
+    },
+    {
+      "name": "Ford: 2024 Explorer owner's manual (fuel quality, E85)",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2024_Ford_Explorer_Owners_Manual_version_1_om_EN-US.pdf"
+    },
+    {
+      "name": "MPG ratios, break-even prices, costs and counts: Get Eco Driver analysis of the EPA, AAA and DOE data"
+    }
+  ]
+}

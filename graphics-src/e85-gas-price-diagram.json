@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/e85-gas-price-gap.webp",
+  "slug": "e85-gas-price",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "E85 gas price",
+  "title": "E85 came close to paying off at the end of 2026",
+  "subtitle": "How much less a gallon of E85 cost than regular, US averages, and the discount a typical flex-fuel vehicle needs.",
+  "blocks": [
+    {
+      "title": "E85 cheaper than regular, per gallon",
+      "type": "bars",
+      "unit": "",
+      "max": 29,
+      "items": [
+        {
+          "label": "January 2026 (DOE)",
+          "value": 18.3,
+          "text": "18.3%",
+          "tone": "blue"
+        },
+        {
+          "label": "April 2026 (DOE)",
+          "value": 19.1,
+          "text": "19.1%",
+          "tone": "blue"
+        },
+        {
+          "label": "July 2026 (DOE)",
+          "value": 23.2,
+          "text": "23.2%",
+          "tone": "blue"
+        },
+        {
+          "label": "November 24, 2026 (AAA)",
+          "value": 25.1,
+          "text": "25.1%",
+          "tone": "warn"
+        },
+        {
+          "label": "December 12, 2026 (AAA)",
+          "value": 25.8,
+          "text": "25.8%",
+          "tone": "warn"
+        },
+        {
+          "label": "December 24, 2026 (AAA)",
+          "value": 26.2,
+          "text": "26.2%",
+          "tone": "warn"
+        },
+        {
+          "label": "Needed to break even",
+          "value": 26.3,
+          "text": "26.3%",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "DOE price reports; AAA; EPA ratings, 1,539 flex-fuel versions (19 to 14 MPG median). Percentages: our arithmetic"
+}

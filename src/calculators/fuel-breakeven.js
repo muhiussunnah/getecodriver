@@ -16,11 +16,14 @@
 //   "miles"        miles per year, default 15000
 //   "premium"      extra purchase price of option B in dollars; leave out for an empty field
 //   "showPremium"  false hides the purchase-price field and the two payback results (use it for one vehicle on two fuels)
+//   "showStates"   false hides the count of states (use it when option B's fuel has no state prices)
 //   "prices"       national prices that replace or add to the built-in ones, $/gal: {"e85": 2.55, "diesel": 5.30}
 //   "statePrices"  state prices that replace or add to the built-in ones: {"e85": {"Iowa": 2.10, "Ohio": 2.35}}
 // E85 has no built-in price: AAA's state table does not list it. Pass "prices.e85" (with its source in "note") or the
 // reader types it; until then every result that needs it shows "-". With a state picked, E85 uses statePrices.e85 for
-// that state, then prices.e85. The count of states uses state prices only, so for E85 it needs statePrices.e85.
+// that state only. It never falls back to the national prices.e85: a national E85 price next to a state gasoline price
+// invents savings (Hawaii) or losses (Ohio). Without a state price the tool still shows the first option's cost and the
+// break-even price, and asks for the price at the station. The count of states needs statePrices.e85 as well.
 //
 // Built-in prices: AAA state averages as of 12/12/26 (gasprices.aaa.com/state-gas-price-averages/), [regular, premium,
 // diesel]. US: AAA national averages that day, $3.4339, $4.3603 and $5.3025, used as $3.434, $4.360 and $5.303.
@@ -139,6 +142,7 @@ module.exports = {
     const state = FUB_PRICES[o.state] ? o.state : 'US';
     const miles = fubNum(o.miles, 15000);
     const showExtra = o.showPremium !== false;
+    const showStates = o.showStates !== false;
     const premium = fubNum(o.premium, '');
     // National and state prices by fuel: built-in values first, then the page's own.
     const us = { regular: FUB_US[0], premium: FUB_US[1], diesel: FUB_US[2] };
@@ -174,7 +178,7 @@ module.exports = {
     ${h.calcOut('fub-df', 'a year for the ' + bn + ' against the ' + an)}
     ${h.calcOut('fub-ep', 'price per gallon at which both cost the same')}
     ${h.calcOut('fub-em', 'MPG the ' + bn + ' needs to cost the same')}
-    ${h.calcOut('fub-sn', 'states (with DC) where the ' + bn + ' costs less per mile')}
+    ${showStates ? h.calcOut('fub-sn', 'states (with DC) where the ' + bn + ' costs less per mile') : ''}
     ${showExtra ? h.calcOut('fub-pm', 'miles to pay back the extra price') : ''}
     ${showExtra ? h.calcOut('fub-py', 'time to pay back the extra price') : ''}
   </div>
@@ -201,7 +205,7 @@ module.exports = {
   function blank(id){var e=el(id);return e.value===''&&!(e.validity&&e.validity.badInput);}
   function price(id,c,st){
     if(!blank(id))return {v:num(id),w:'your price'};
-    if(st!=='US')for(var i=0;i<T.length;i++)if(T[i][0]===st&&T[i][c+1])return {v:T[i][c+1],w:st};
+    if(st!=='US'){for(var i=0;i<T.length;i++)if(T[i][0]===st&&T[i][c+1])return {v:T[i][c+1],w:st};return {v:NaN,w:''};}
     return US[c]?{v:US[c],w:'US average'}:{v:NaN,w:''};
   }
   function time(y){
@@ -234,7 +238,16 @@ module.exports = {
       var miss=[];
       if(blank('fub-pa')&&!(pa.v>0))miss.push(F[fa]);
       if(blank('fub-pb')&&!(pb.v>0)&&fb!==fa)miss.push(F[fb]);
-      set('fub-used',miss.length?'Type the price you pay for '+miss.join(' and ')+' to see the result.':'');
+      var msg=miss.length?'Type the price you pay for '+miss.join(' and ')+' to see the result.':'';
+      var half=miss.length===1&&blank('fub-pb')&&!(pb.v>0)?fubCalc({mpg:num('fub-ma'),price:pa.v},{mpg:num('fub-mb'),price:pa.v},num('fub-miles'),NaN,[]):null;
+      if(half){
+        set('fub-ca','$'+half.perMileA.toFixed(3));
+        set('fub-ya',money(half.yearA));
+        set('fub-ep','$'+half.evenPrice.toFixed(2));
+        msg='The '+NB+' costs less per mile when '+F[fb]+' is below $'+half.evenPrice.toFixed(2)+' a gallon, with '+F[fa]+' at $'+pa.v.toFixed(3)+' ('+pa.w+').'
+          +(st!=='US'?' There is no built-in '+F[fb]+' price for '+st+'.':'')+' Type the '+F[fb]+' price at your station to see the yearly difference.';
+      }
+      set('fub-used',msg);
       return;
     }
     set('fub-ca','$'+r.perMileA.toFixed(3));

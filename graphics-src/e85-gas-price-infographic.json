@@ -1,0 +1,190 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/e85-gas-price-infographic.webp",
+  "slug": "e85-gas-price",
+  "kicker": "EPA, DOE and AAA data",
+  "title": "When is E85 worth buying?",
+  "subtitle": "E85 costs less per gallon but takes you fewer miles. These are the prices at which the two cancel out.",
+  "hero": {
+    "value": "-26.3%",
+    "label": "the discount E85 needs against regular gas in a typical flex-fuel vehicle",
+    "note": "Median of 1,539 EPA flex-fuel ratings: 19 MPG on gasoline, 14 MPG on E85 (our analysis)"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Highest E85 price worth paying",
+      "icon": "dollar",
+      "columns": [
+        "Regular costs",
+        "20 to 15 MPG",
+        "19 to 14 MPG, typical",
+        "17 to 12 MPG"
+      ],
+      "rows": [
+        [
+          "$2.50",
+          "$1.88",
+          "$1.84",
+          "$1.76"
+        ],
+        [
+          "$3.00",
+          "$2.25",
+          "$2.21",
+          "$2.12"
+        ],
+        [
+          "$3.50",
+          "$2.63",
+          "$2.58",
+          "$2.47"
+        ],
+        [
+          "$4.00",
+          "$3.00",
+          "$2.95",
+          "$2.82"
+        ],
+        [
+          "$5.00",
+          "$3.75",
+          "$3.68",
+          "$3.53"
+        ]
+      ],
+      "note": "Regular price x E85 MPG / gas MPG. Examples: 2024 Explorer, 2023 F-150 5.0L, 2026 Silverado 4WD."
+    },
+    {
+      "type": "bars",
+      "title": "E85 discount by region, July 2026",
+      "icon": "percent",
+      "unit": "",
+      "max": 42,
+      "items": [
+        {
+          "label": "West Coast",
+          "value": 37.7,
+          "text": "37.7%",
+          "tone": "green"
+        },
+        {
+          "label": "Midwest",
+          "value": 23.4,
+          "text": "23.4%",
+          "tone": "amber"
+        },
+        {
+          "label": "Central Atlantic",
+          "value": 17.6,
+          "text": "17.6%",
+          "tone": "amber"
+        },
+        {
+          "label": "Gulf Coast",
+          "value": 15.3,
+          "text": "15.3%",
+          "tone": "amber"
+        },
+        {
+          "label": "Rocky Mountain",
+          "value": 14.0,
+          "text": "14.0%",
+          "tone": "amber"
+        },
+        {
+          "label": "Lower Atlantic",
+          "value": 12.9,
+          "text": "12.9%",
+          "tone": "amber"
+        }
+      ],
+      "note": "DOE price report. Only the West Coast beat the 26.3% a typical vehicle needs."
+    },
+    {
+      "type": "table",
+      "title": "Same vehicle, two fuels: EPA combined MPG",
+      "icon": "car",
+      "columns": [
+        "Flex-fuel vehicle",
+        "Gas",
+        "E85",
+        "Discount needed"
+      ],
+      "rows": [
+        [
+          "2027 Trailblazer FWD",
+          "30",
+          "23",
+          "23.3%"
+        ],
+        [
+          "2024 Explorer AWD",
+          "20",
+          "15",
+          "25.0%"
+        ],
+        [
+          "2023 F-150 2WD, 5.0L",
+          "19",
+          "14",
+          "26.3%"
+        ],
+        [
+          "2026 Trax",
+          "30",
+          "22",
+          "26.7%"
+        ],
+        [
+          "2026 Silverado 4WD, 5.3L",
+          "17",
+          "12",
+          "29.4%"
+        ],
+        [
+          "2017 Equinox FWD, 2.4L",
+          "25",
+          "17",
+          "32.0%"
+        ]
+      ],
+      "note": "Flex-fuel versions only. This F-150 also has a second rating, 20 and 15 MPG."
+    },
+    {
+      "type": "steps",
+      "title": "Is your vehicle flex fuel?",
+      "icon": "eye",
+      "items": [
+        {
+          "title": "Look for yellow",
+          "icon": "eye",
+          "text": "Open the fuel door. Ford and Chevrolet use a yellow cap, ring, label or sticker."
+        },
+        {
+          "title": "Read the manual",
+          "icon": "check",
+          "text": "The fuel section says whether E85 is allowed in your engine."
+        },
+        {
+          "title": "No mark, no E85",
+          "icon": "alert",
+          "text": "GM says E85 can cause stalling, corrosion and engine damage in other vehicles."
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Premium cars are the exception",
+      "icon": "check",
+      "tone": "green",
+      "text": "At AAA prices of December 12, 2026, E85 cost less per mile than premium in all 128 flex-fuel ratings that list premium."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov, copy of November 29, 2026)",
+    "DOE Alternative Fuel Price Report, July 2026; AAA national averages",
+    "GM bulletin; Chevrolet and Ford manuals",
+    "Our arithmetic"
+  ]
+}
