@@ -1,0 +1,386 @@
+{
+  "slug": "fuel-weight-per-gallon",
+  "title": "Fuel Weight per Gallon: Gas 6.1 lb, Diesel 7.0 lb, E85 6.5 lb",
+  "categorySlug": "fuel-economy-and-hypermiling",
+  "categoryName": "Fuel Economy & Hypermiling",
+  "type": "info",
+  "calculator": "fuel-weight",
+  "calculatorOptions": {
+    "title": "Fuel weight calculator",
+    "value": 14,
+    "unit": "usgal",
+    "fuel": "gasoline",
+    "tempF": 68,
+    "mpg": 30,
+    "vehicleLb": 3200,
+    "miles": 15000,
+    "fuels": [
+      {
+        "key": "gasoline",
+        "name": "Gasoline",
+        "kgl": 0.7321,
+        "refF": 68,
+        "beta": 0.00069,
+        "low": 0.72,
+        "high": 0.78,
+        "rangeRefF": 60,
+        "price": 3.434,
+        "about": "Typical density from NOAA, range from DOE."
+      },
+      {
+        "key": "diesel",
+        "name": "Diesel",
+        "kgl": 0.841,
+        "refF": 60.8,
+        "beta": 0.0005,
+        "low": 0.8398,
+        "high": 0.8654,
+        "rangeRefF": 60,
+        "price": 5.303,
+        "about": "Typical density from NOAA, range from the EPA test fuel limits."
+      },
+      {
+        "key": "e85",
+        "name": "E85 (flex fuel)",
+        "kgl": 0.78,
+        "refF": 60,
+        "beta": 0.00065,
+        "low": 0.759,
+        "high": 0.794,
+        "rangeRefF": 60,
+        "price": 2.549,
+        "about": "Typical density from DOE, range for 51% to 83% ethanol. Type the MPG your car gets on E85."
+      }
+    ],
+    "tanks": [
+      {
+        "name": "Honda Civic Hybrid sedan (2027)",
+        "value": 10.6,
+        "fuel": "gasoline",
+        "mpg": 49,
+        "source": "Honda specifications and EPA"
+      },
+      {
+        "name": "Honda Civic sedan (2027)",
+        "value": 12.4,
+        "fuel": "gasoline",
+        "mpg": 36,
+        "source": "Honda specifications and EPA"
+      },
+      {
+        "name": "Honda CR-V FWD (2027)",
+        "value": 14.0,
+        "fuel": "gasoline",
+        "mpg": 30,
+        "source": "Honda specifications and EPA"
+      },
+      {
+        "name": "Nissan Rogue AWD (2026)",
+        "value": 14.5,
+        "fuel": "gasoline",
+        "mpg": 31,
+        "source": "Nissan owner's manual and EPA"
+      },
+      {
+        "name": "Chevrolet Equinox AWD (2026)",
+        "value": 15.6,
+        "fuel": "gasoline",
+        "mpg": 26,
+        "source": "Chevrolet owner's manual and EPA"
+      },
+      {
+        "name": "Ford Explorer 2.3L AWD (2026)",
+        "value": 17.9,
+        "fuel": "gasoline",
+        "mpg": 23,
+        "source": "Ford owner's manual and EPA"
+      },
+      {
+        "name": "Toyota Tacoma 4WD (2027)",
+        "value": 18.2,
+        "fuel": "gasoline",
+        "mpg": 21,
+        "source": "Toyota product information and EPA"
+      },
+      {
+        "name": "Chevrolet Tahoe 5.3L 4WD (2026)",
+        "value": 24.0,
+        "fuel": "gasoline",
+        "mpg": 17,
+        "source": "Chevrolet owner's manual and EPA"
+      },
+      {
+        "name": "Ram 1500 3.0L 4WD, larger tank (2026)",
+        "value": 33.0,
+        "fuel": "gasoline",
+        "mpg": 20,
+        "source": "Ram owner's manual and EPA"
+      },
+      {
+        "name": "Ford F-150 3.5L 4WD (2027)",
+        "value": 36.0,
+        "fuel": "gasoline",
+        "mpg": 18,
+        "source": "Ford owner's manual and EPA"
+      },
+      {
+        "name": "Chevrolet Silverado 1500 3.0L diesel 4WD (2026)",
+        "value": 24.0,
+        "fuel": "diesel",
+        "mpg": 23,
+        "source": "Chevrolet owner's manual and EPA"
+      },
+      {
+        "name": "Chevrolet Silverado 2500HD Crew Cab diesel (2026)",
+        "value": 36.0,
+        "fuel": "diesel",
+        "note": "The EPA data we use has no rating for this truck.",
+        "source": "Chevrolet owner's manual"
+      },
+      {
+        "name": "Ram 2500/3500 diesel, optional 50-gallon tank (2026)",
+        "value": 50.0,
+        "fuel": "diesel",
+        "note": "The EPA data we use has no rating for this truck.",
+        "source": "Ram owner's manual"
+      }
+    ],
+    "tanksLabel": "Full tank of a popular vehicle",
+    "tanksHelp": "Pick a vehicle to fill in its tank, fuel and EPA combined MPG, or type your own numbers below.",
+    "help": "Enter an amount of fuel and its temperature to get pounds and kilograms. The last two results treat the amount as a full tank and compare filling to the top with filling to half.",
+    "note": "Typical densities: NOAA CAMEO Chemicals (gasoline 0.7321 at 68&deg;F, diesel 0.841 at 60.8&deg;F) and the DOE ethanol handbook (E85 0.78 near 60&deg;F). Expansion with temperature: NIST. MPG effect: the DOE rule of about 1% per extra 100 pounds, scaled to the vehicle weight you type; 3,200 pounds is the weight behind that rule. Default car: 2027 Honda CR-V FWD (14 gallons, 30 MPG combined per EPA). Prices: AAA US averages on December 12, 2026. The half-tank result assumes you refuel at a quarter tank either way. MPG and dollar results are estimates."
+  },
+  "description": "Gasoline weighs about 6.1 pounds a gallon, diesel 7.0 and E85 6.5. Chart for 1 to 100 gallons, full-tank weights, and what half a tank really saves.",
+  "datePublished": "2027-01-21T11:07:00+00:00",
+  "dateModified": "2027-01-21T11:07:00+00:00",
+  "readTime": "12 min read",
+  "products": [
+    {
+      "key": "scepter-smartcontrol-2-gallon-gas-can",
+      "score": 9.4,
+      "bestFor": "Carrying 2 gallons, about 12 pounds of gas"
+    },
+    {
+      "key": "scangauge-3",
+      "score": 9.2,
+      "bestFor": "Watching live MPG with a load on board"
+    },
+    {
+      "key": "rhino-usa-250-psi-digital-tire-gauge",
+      "score": 9.0
+    }
+  ],
+  "intro": "<p>A gallon of gasoline weighs about 6.1 pounds and a gallon of diesel about 7.0. The calculator on this page gives the weight of any amount at any fuel temperature, then shows what carrying it does to the MPG of your own car.</p><p>Most weight charts stop at the pounds. We added the full tank of 74 US vehicle versions, the reason charts disagree, and an answer to an old tip: does driving on half a tank save money? It does, by about $1.70 to $15.71 a year in our ten examples. A {{link:scangauge-3|live MPG gauge}} is unlikely to show you a change that small.</p>",
+  "directAnswer": "Gasoline weighs about 6.1 pounds per US gallon, diesel about 7.0 and E85 about 6.5, from NOAA and DOE densities near 60 to 68&deg;F. So 5 gallons of gas is 30.5 pounds and 100 gallons of diesel is 700. The real figure moves with the blend, the season and the temperature: gasoline runs from about 6.0 to 6.5 pounds a gallon.",
+  "keyTakeaways": [
+    "<b>Gas, diesel, E85:</b> about 6.1, 7.0 and 6.5 pounds per US gallon. Diesel is 14.9% heavier than gasoline by NOAA's typical densities (our arithmetic).",
+    "<b>Full tanks:</b> 64.7 to 305.0 pounds of gasoline across 74 US tank sizes. The median car carries 79.3 pounds and the median pickup 158.6.",
+    "<b>Half a tank:</b> never filling past half saves a 30-MPG Honda CR-V about $3.67 a year, and a 0.3-mile detour per extra stop cancels it.",
+    "<b>Temperature:</b> the same gallon of gasoline goes from 6.41 pounds at 0&deg;F to 5.98 at 100&deg;F.",
+    "<b>Payload:</b> the fuel in the factory tank does not use up the load limit on your door sticker. Fuel in a bed tank or a can does."
+  ],
+  "sections": [
+    {
+      "heading": "How much does a gallon of fuel weigh?",
+      "content": "<p>One US gallon of gasoline weighs about 6.1 pounds (2.77 kg), diesel about 7.0 pounds (3.18 kg) and E85 about 6.5 pounds (2.95 kg). These come from NOAA and DOE densities, turned into pounds by our arithmetic.</p><p><b>Formula:</b> pounds = gallons × pounds per gallon</p><p>To get pounds per gallon from a density in kilograms per liter, multiply by 3.785412 (liters in a US gallon) and divide by 0.453592 (kilograms in a pound).</p><p><b>Worked example (our arithmetic):</b> a full 14-gallon tank in a 2027 Honda CR-V.</p><ol><li>NOAA lists gasoline at a specific gravity of 0.7321, which is 0.7321 kg per liter.</li><li>Pounds per gallon: 0.7321 × 3.785412 ÷ 0.453592 = 6.11, or about 6.1.</li><li>Full tank: 14 × 6.1 = 85.4 pounds.</li></ol><p>Diesel weighs more because it is the denser fuel, and that extra mass is also why it holds more energy per gallon. Our page on <a href=\"/diesel-vs-gasoline/\">diesel fuel vs gasoline</a> compares the two on energy, MPG and cost.</p><p>The calculator does this sum at any fuel temperature and shows the range your fuel could fall in. Pick a vehicle to load its tank, or type your own amount in gallons or liters.</p>"
+    },
+    {
+      "heading": "Why do published fuel weights disagree?",
+      "content": "<p>Because fuel is a blend, not one chemical, and it expands when it warms. Official US figures put gasoline between 6.01 and 6.51 pounds a gallon, and diesel between 7.01 and 7.22.</p><figure class=\"diagram\"><img src=\"/assets/images/fuel-weight-per-gallon-ranges.webp\" alt=\"Diagram: pounds per US gallon by fuel. Gasoline is typically 6.1, with a range of 6.0 to 6.5. E85 is typically 6.5, with a range of 6.3 to 6.6. Diesel is typically 7.0, with a range of 7.0 to 7.2. Gasoline weighs 6.41 pounds a gallon at 0 degrees F and 5.98 at 100 degrees F.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Typical weight and range for three fuels (NOAA, DOE and EPA densities; our arithmetic).</figcaption></figure><p>The table shows what each source prints. We use two decimals here so you can see the spread. Everywhere else, 6.1, 7.0 and 6.5 are close enough.</p><div class=\"scroll\"><table><thead><tr><th>Fuel</th><th>Figure in the source</th><th>Fuel temperature</th><th>What it is</th><th>Pounds per gallon</th></tr></thead><tbody><tr><td><b>Gasoline</b></td><td>NOAA: specific gravity 0.7321</td><td>68&deg;F</td><td>Typical value</td><td><b>6.11</b></td></tr><tr><td>Gasoline, winter regular</td><td>EPA: 0.1155 metric tons a barrel</td><td>Not stated</td><td>Default for reporting</td><td>6.06</td></tr><tr><td>Gasoline, summer regular</td><td>EPA: 0.1181 metric tons a barrel</td><td>Not stated</td><td>Default for reporting</td><td>6.20</td></tr><tr><td>Gasoline</td><td>DOE: specific gravity 0.72 to 0.78</td><td>About 60&deg;F</td><td>Range</td><td>6.01 to 6.51</td></tr><tr><td><b>Diesel</b></td><td>NOAA: specific gravity 0.841</td><td>60.8&deg;F</td><td>Typical value</td><td><b>7.02</b></td></tr><tr><td>Diesel No. 2, ultra low sulfur</td><td>EPA: 0.1342 metric tons a barrel</td><td>Not stated</td><td>Default for reporting</td><td>7.04</td></tr><tr><td>Diesel for EPA engine tests</td><td>EPA: 32 to 37 degrees API</td><td>60&deg;F</td><td>Specification limits</td><td>7.01 to 7.22</td></tr><tr><td><b>E85</b></td><td>DOE: specific gravity 0.78</td><td>About 60&deg;F</td><td>Typical value</td><td><b>6.51</b></td></tr><tr><td>E85, 51% to 83% ethanol</td><td>Our blend of DOE gasoline and EPA ethanol</td><td>About 60&deg;F</td><td>Calculated range</td><td>6.34 to 6.63</td></tr><tr><td>Biodiesel (B100)</td><td>EPA: 0.1396 metric tons a barrel</td><td>Not stated</td><td>Default for reporting</td><td>7.33</td></tr></tbody></table></div><p class=\"note\">Pounds per gallon are our arithmetic from each figure. A barrel is 42 US gallons. Specific gravity is read as kilograms per liter, which is within about 0.1%.</p><p>So a chart that says 6.0 and one that says 6.3 can both be right. On a 14-gallon tank, the whole DOE gasoline range is worth 7 pounds, from 84.1 to 91.1.</p><h3>Is winter gas lighter than summer gas?</h3><p>Yes, a little. EPA's default density for conventional regular works out to 6.06 pounds a gallon in winter and 6.20 in summer. That is 2.0 pounds on a 14-gallon tank (our arithmetic). It is not the temperature at work: the two seasons use different blends.</p><h3>How much does temperature change the weight?</h3><p>A gallon of gasoline loses about 1% of its weight for every 15&deg;F it warms, because the same fuel takes up more space. NIST gives the \"widely accepted\" expansion rate as 0.00069 per degree F for gasoline and 0.00050 for diesel.</p><div class=\"scroll\"><table><thead><tr><th>Fuel temperature</th><th>Gasoline, lb per gallon</th><th>Diesel, lb per gallon</th><th>E85, lb per gallon</th></tr></thead><tbody><tr><td>0&deg;F</td><td>6.41</td><td>7.24</td><td>6.77</td></tr><tr><td>20&deg;F</td><td>6.32</td><td>7.16</td><td>6.68</td></tr><tr><td>40&deg;F</td><td>6.23</td><td>7.09</td><td>6.60</td></tr><tr><td>60&deg;F</td><td>6.14</td><td>7.02</td><td>6.51</td></tr><tr><td>80&deg;F</td><td>6.06</td><td>6.95</td><td>6.43</td></tr><tr><td>100&deg;F</td><td>5.98</td><td>6.88</td><td>6.34</td></tr></tbody></table></div><p class=\"note\">Our arithmetic from the typical densities and the NIST rates. E85 uses 0.00065, our blend of the gasoline rate and EPA's formula for ethanol. The rates are treated as constant, so the ends of the table are approximate.</p><p>The weight of the fuel in your tank does not change when it warms up. Its volume does. Fourteen gallons of gasoline that warms by 40&deg;F takes up about 0.39 gallons more, which is a good reason not to top off a tank or a can on a hot day.</p><p>Buying cold fuel is not much of a trick. A fill that is 15&deg;F colder holds about 1% more fuel by weight, worth about 50 cents on a $48.08 fill. We have no data on how warm the fuel is at your station. The air temperature does not tell you, so the calculator asks for the temperature of the fuel itself.</p>"
+    },
+    {
+      "heading": "What do 5, 20, 50 or 100 gallons of fuel weigh?",
+      "content": "<p>Five gallons of gasoline weighs 30.5 pounds, 20 gallons weighs 122 and 100 gallons weighs 610. The same amounts of diesel weigh 35, 140 and 700 pounds (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>US gallons</th><th>Gasoline (6.1 lb)</th><th>Diesel (7.0 lb)</th><th>E85 (6.5 lb)</th></tr></thead><tbody><tr><td>1</td><td>6.1 lb</td><td>7.0 lb</td><td>6.5 lb</td></tr><tr><td>2</td><td>12.2 lb</td><td>14.0 lb</td><td>13.0 lb</td></tr><tr><td>3</td><td>18.3 lb</td><td>21.0 lb</td><td>19.5 lb</td></tr><tr><td>4</td><td>24.4 lb</td><td>28.0 lb</td><td>26.0 lb</td></tr><tr><td>5</td><td>30.5 lb</td><td>35.0 lb</td><td>32.5 lb</td></tr><tr><td>6</td><td>36.6 lb</td><td>42.0 lb</td><td>39.0 lb</td></tr><tr><td>7</td><td>42.7 lb</td><td>49.0 lb</td><td>45.5 lb</td></tr><tr><td>8</td><td>48.8 lb</td><td>56.0 lb</td><td>52.0 lb</td></tr><tr><td>9</td><td>54.9 lb</td><td>63.0 lb</td><td>58.5 lb</td></tr><tr><td>10</td><td>61.0 lb</td><td>70.0 lb</td><td>65.0 lb</td></tr><tr><td>12</td><td>73.2 lb</td><td>84.0 lb</td><td>78.0 lb</td></tr><tr><td>14</td><td>85.4 lb</td><td>98.0 lb</td><td>91.0 lb</td></tr><tr><td>15</td><td>91.5 lb</td><td>105.0 lb</td><td>97.5 lb</td></tr><tr><td>16</td><td>97.6 lb</td><td>112.0 lb</td><td>104.0 lb</td></tr><tr><td>18</td><td>109.8 lb</td><td>126.0 lb</td><td>117.0 lb</td></tr><tr><td>20</td><td>122.0 lb</td><td>140.0 lb</td><td>130.0 lb</td></tr><tr><td>25</td><td>152.5 lb</td><td>175.0 lb</td><td>162.5 lb</td></tr><tr><td>30</td><td>183.0 lb</td><td>210.0 lb</td><td>195.0 lb</td></tr><tr><td>35</td><td>213.5 lb</td><td>245.0 lb</td><td>227.5 lb</td></tr><tr><td>40</td><td>244.0 lb</td><td>280.0 lb</td><td>260.0 lb</td></tr><tr><td>50</td><td>305.0 lb</td><td>350.0 lb</td><td>325.0 lb</td></tr><tr><td>55</td><td>335.5 lb</td><td>385.0 lb</td><td>357.5 lb</td></tr><tr><td>60</td><td>366.0 lb</td><td>420.0 lb</td><td>390.0 lb</td></tr><tr><td>75</td><td>457.5 lb</td><td>525.0 lb</td><td>487.5 lb</td></tr><tr><td>100</td><td>610.0 lb</td><td>700.0 lb</td><td>650.0 lb</td></tr></tbody></table></div><p class=\"note\">Gallons × the rounded weight at the top of each column. The calculator keeps more decimals. At its starting temperature of 68&deg;F it stays within 0.4% of this chart.</p><p>The can, drum or tank adds its own weight on top. For amounts in liters, our <a href=\"/gallons-to-liters/\">gallons to liters converter</a> has the volume side of the sum.</p><h3>How do you turn pounds of fuel into gallons?</h3><p>Divide by the weight per gallon. One hundred pounds is 16.4 gallons of gasoline or 14.3 gallons of diesel.</p><div class=\"scroll\"><table><thead><tr><th>Pounds of fuel</th><th>Gasoline</th><th>Diesel</th><th>E85</th></tr></thead><tbody><tr><td>10 lb</td><td>1.6 gal</td><td>1.4 gal</td><td>1.5 gal</td></tr><tr><td>25 lb</td><td>4.1 gal</td><td>3.6 gal</td><td>3.8 gal</td></tr><tr><td>50 lb</td><td>8.2 gal</td><td>7.1 gal</td><td>7.7 gal</td></tr><tr><td>100 lb</td><td>16.4 gal</td><td>14.3 gal</td><td>15.4 gal</td></tr><tr><td>150 lb</td><td>24.6 gal</td><td>21.4 gal</td><td>23.1 gal</td></tr><tr><td>200 lb</td><td>32.8 gal</td><td>28.6 gal</td><td>30.8 gal</td></tr><tr><td>250 lb</td><td>41.0 gal</td><td>35.7 gal</td><td>38.5 gal</td></tr><tr><td>500 lb</td><td>82.0 gal</td><td>71.4 gal</td><td>76.9 gal</td></tr><tr><td>1,000 lb</td><td>163.9 gal</td><td>142.9 gal</td><td>153.8 gal</td></tr></tbody></table></div><p>Many fuel weight charts are written for aircraft, where loading is worked out in pounds. The FAA's standard weights at 59&deg;F are 6.01 pounds a gallon for aviation gasoline and 6.68 for Jet A. Do not use those for a car.</p>"
+    },
+    {
+      "heading": "How much weight does a full tank add to your car or truck?",
+      "content": "<p>A full tank of gasoline adds 64.7 to 305.0 pounds, depending on the vehicle. We multiplied 74 US tank sizes from ten brands by 6.1 pounds. The median car carries 79.3 pounds, the median pickup 158.6 (our analysis of maker specifications).</p><p>Of the 74 tanks, 36 hold less than 100 pounds of gas and 12 hold more than 150. Those 12 are ten full-size pickup versions, the Ford Expedition MAX and the Chevrolet Suburban.</p><div class=\"scroll\"><table><thead><tr><th>Vehicle</th><th>Tank, US gallons</th><th>Full tank of gasoline</th></tr></thead><tbody><tr><td>2027 Honda Civic Hybrid</td><td>10.6</td><td>64.7 lb</td></tr><tr><td>2027 Honda Civic Sedan</td><td>12.4</td><td>75.6 lb</td></tr><tr><td>2027 Honda CR-V</td><td>14.0</td><td>85.4 lb</td></tr><tr><td>2026 Hyundai Tucson</td><td>14.3</td><td>87.2 lb</td></tr><tr><td>2026 Nissan Rogue</td><td>14.5</td><td>88.5 lb</td></tr><tr><td>2026 Chevrolet Equinox AWD</td><td>15.6</td><td>95.2 lb</td></tr><tr><td>2026 Ford Explorer 2.3L</td><td>17.9</td><td>109.2 lb</td></tr><tr><td>2027 Toyota Tacoma</td><td>18.2</td><td>111.0 lb</td></tr><tr><td>2027 Kia Telluride</td><td>19.0</td><td>115.9 lb</td></tr><tr><td>2027 Honda Odyssey</td><td>19.5</td><td>119.0 lb</td></tr><tr><td>2026 Jeep Wrangler four-door</td><td>21.5</td><td>131.2 lb</td></tr><tr><td>2026 Chevrolet Colorado</td><td>21.5</td><td>131.2 lb</td></tr><tr><td>2026 Chevrolet Tahoe</td><td>24.0</td><td>146.4 lb</td></tr><tr><td>2026 Chevrolet Silverado 1500, short or standard bed</td><td>24.0</td><td>146.4 lb</td></tr><tr><td>2026 Chevrolet Suburban</td><td>28.0</td><td>170.8 lb</td></tr><tr><td>2026 Ram 1500 Crew Cab, larger tank</td><td>33.0</td><td>201.3 lb</td></tr><tr><td>2027 Ford F-150, most wheelbases</td><td>36.0</td><td>219.6 lb</td></tr><tr><td>2026 Ram 2500/3500 gas, Crew Cab long bed, optional tank</td><td>50.0</td><td>305.0 lb</td></tr></tbody></table></div><p class=\"note\">Tank sizes from each maker's owner's manual or specification page. Weight is tank size × 6.1 pounds (our arithmetic). Tank size can change by model year, bed and engine: see our <a href=\"/ford-f-150-gas-tank-size/\">F-150 gas tank sizes by year</a>.</p><h3>How much lighter does the car get as you drive?</h3><p>A 30-MPG car burns 20.3 pounds of gasoline every 100 miles. So the weight of a full tank is gone again within a few hundred miles.</p><div class=\"scroll\"><table><thead><tr><th>Your MPG</th><th>Gallons per 100 miles</th><th>Pounds of gasoline burned per 100 miles</th></tr></thead><tbody><tr><td>15</td><td>6.67</td><td>40.7 lb</td></tr><tr><td>20</td><td>5.00</td><td>30.5 lb</td></tr><tr><td>25</td><td>4.00</td><td>24.4 lb</td></tr><tr><td>30</td><td>3.33</td><td>20.3 lb</td></tr><tr><td>40</td><td>2.50</td><td>15.3 lb</td></tr><tr><td>50</td><td>2.00</td><td>12.2 lb</td></tr></tbody></table></div><p>The effect on MPG is tiny. In a CR-V, the difference between a full tank and an empty one is 85.4 pounds. By the 1% rule, that is about 0.26 MPG on a car rated at 30.</p><h3>How much heavier is a full tank of diesel?</h3><p>It adds 21.6 to 45.0 pounds in four trucks that offer the same tank size with either fuel.</p><div class=\"scroll\"><table><thead><tr><th>2026 truck</th><th>Tank</th><th>Gasoline version</th><th>Diesel version</th><th>Diesel is heavier by</th></tr></thead><tbody><tr><td>Chevrolet Silverado 1500 4WD, short or standard bed</td><td>24.0 gal</td><td>146.4 lb</td><td>168.0 lb</td><td>21.6 lb</td></tr><tr><td>Ram 2500/3500 Crew Cab long bed, standard tank</td><td>32.0 gal</td><td>195.2 lb</td><td>224.0 lb</td><td>28.8 lb</td></tr><tr><td>Chevrolet Silverado 2500HD Crew Cab</td><td>36.0 gal</td><td>219.6 lb</td><td>252.0 lb</td><td>32.4 lb</td></tr><tr><td>Ram 2500/3500 Crew Cab long bed, optional tank</td><td>50.0 gal</td><td>305.0 lb</td><td>350.0 lb</td><td>45.0 lb</td></tr></tbody></table></div><p>Yet the diesel can carry less fuel weight for the same trip. A 2026 Silverado 1500 4WD is rated at 17 MPG with the 5.3-liter gas V8 and 23 with the 3.0-liter diesel. The gas truck burns its 24 gallons, or 146.4 pounds, in 408 miles. The diesel covers 408 miles on 17.7 gallons, which weigh 123.9 pounds (our arithmetic from EPA ratings). Our <a href=\"/diesel-vs-gas-truck/\">diesel vs gas truck comparison</a> has the cost side.</p><h3>Does fuel count against your payload?</h3><p>Not the fuel in the factory tank. The federal tire and loading standard counts curb weight with \"the maximum capacity of fuel, oil, and coolant\". The limit on the door sticker, for people and cargo together, comes on top of that.</p><p>Fuel you add in the bed is cargo. A 100-gallon transfer tank full of diesel uses 700 pounds of the limit before you count the tank itself. If you weigh a truck that is not full, add the missing fuel: a 36-gallon F-150 at a quarter tank is short 27 gallons, or 164.7 pounds.</p>{{product:rhino-usa-250-psi-digital-tire-gauge}}"
+    },
+    {
+      "heading": "Does driving on half a tank save gas?",
+      "content": "<p>Yes, but only a few dollars a year, and an extra trip to the pump can cost more. Filling to half instead of full saves about $1.70 to $15.71 a year across ten popular vehicles (our arithmetic).</p><p>The reason is how little weight you really remove. Your tank empties as you drive, so a driver who fills up at a quarter tank carries five-eighths of a tank on average. One who stops at half carries three-eighths. The gap is a quarter of a tank, or 21.4 pounds in a CR-V. DOE says an extra 100 pounds could reduce fuel economy by around 1%.</p><p>The half-tank driver also stops three times as often, because each fill adds a quarter tank instead of three quarters. The last column shows how far out of your way each extra stop can take you before the saving is gone.</p><div class=\"scroll\"><table><thead><tr><th>Vehicle</th><th>MPG</th><th>Tank, gallons</th><th>Average weight saved</th><th>Fuel cost saved a year (estimate)</th><th>Extra fuel stops a year</th><th>Detour per stop that cancels it</th></tr></thead><tbody><tr><td>Honda Civic Hybrid sedan (2027)</td><td>49</td><td>10.6</td><td>16.2 lb</td><td>$1.70</td><td>77</td><td>0.3 mile</td></tr><tr><td>Honda Civic sedan (2027)</td><td>36</td><td>12.4</td><td>18.9 lb</td><td>$2.70</td><td>90</td><td>0.3 mile</td></tr><tr><td>Honda CR-V FWD (2027)</td><td>30</td><td>14.0</td><td>21.4 lb</td><td>$3.67</td><td>95</td><td>0.3 mile</td></tr><tr><td>Nissan Rogue AWD (2026)</td><td>31</td><td>14.5</td><td>22.1 lb</td><td>$3.67</td><td>89</td><td>0.4 mile</td></tr><tr><td>Chevrolet Equinox AWD (2026)</td><td>26</td><td>15.6</td><td>23.8 lb</td><td>$4.72</td><td>99</td><td>0.4 mile</td></tr><tr><td>Ford Explorer 2.3L AWD (2026)</td><td>23</td><td>17.9</td><td>27.3 lb</td><td>$6.11</td><td>97</td><td>0.4 mile</td></tr><tr><td>Toyota Tacoma 4WD (2027)</td><td>21</td><td>18.2</td><td>27.8 lb</td><td>$6.82</td><td>105</td><td>0.4 mile</td></tr><tr><td>Chevrolet Tahoe 5.3L 4WD (2026)</td><td>17</td><td>24.0</td><td>36.6 lb</td><td>$11.09</td><td>98</td><td>0.6 mile</td></tr><tr><td>Ram 1500 3.0L 4WD, larger tank (2026)</td><td>20</td><td>33.0</td><td>50.3 lb</td><td>$12.95</td><td>61</td><td>1.2 miles</td></tr><tr><td>Ford F-150 3.5L 4WD (2027)</td><td>18</td><td>36.0</td><td>54.9 lb</td><td>$15.71</td><td>62</td><td>1.3 miles</td></tr></tbody></table></div><p class=\"note\">15,000 miles a year, EPA combined MPG as of November 2026, and AAA's $3.434 average for regular on December 12, 2026. Both drivers refuel at a quarter tank. Saving = yearly fuel cost × 1% per 100 pounds. These are estimates, not measurements.</p><p>The truck figures are on the high side. DOE says the loss depends on the extra weight as a share of the vehicle's weight, so heavy vehicles lose less and light cars a little more. The 1% rule assumes a 3,200-pound vehicle, according to fueleconomy.gov. For a 5,500-pound truck, $15.71 would be nearer $9. Our page on <a href=\"/how-much-weight-does-it-take-to-reduce-mpg/\">how much weight it takes to reduce MPG</a> explains the method.</p><p>So buy fuel where it is cheap and on your way, and fill the tank. If you want to lose weight from the car, 21 pounds of junk in the trunk does the same job and costs no extra stops.</p>{{product:scangauge-3}}<h3>Is a full tank already in the MPG rating?</h3><p>For most cars and light trucks, its weight is. EPA's fuel economy test rules use a \"loaded vehicle weight\", which is curb weight plus 300 pounds. EPA defines curb weight with fuel at the nominal tank capacity. The rating on the window sticker therefore already carries the weight of a full tank. For heavier light trucks, EPA lets the maker choose a heavier test weight instead.</p>"
+    },
+    {
+      "heading": "How can a 6-pound gallon make almost 20 pounds of CO2?",
+      "content": "<p>The extra weight comes from the air. EPA puts the CO2 from one gallon of gasoline at 8,887 grams, or 19.6 pounds, and says most of that weight comes from \"the oxygen in the air\".</p><p>You can check it with the weight of the gallon (our arithmetic):</p><ol><li>EPA's fuel table puts summer regular at 86.66% carbon by mass. So 6.1 pounds of gasoline holds about 5.3 pounds of carbon.</li><li>A carbon atom weighs 12 units and a CO2 molecule weighs 44. So each pound of carbon makes 44 ÷ 12 = 3.67 pounds of CO2.</li><li>5.3 × 44 ÷ 12 = 19.4 pounds, close to EPA's 19.6.</li></ol><p>Diesel works the same way. EPA's 10,180 grams is 22.4 pounds of CO2 from a 7.0-pound gallon. In both cases the CO2 weighs 3.2 times as much as the fuel.</p><h3>What does a pound of fuel cost?</h3><p>At AAA's US averages for December 12, 2026, regular gas cost 56 cents a pound, diesel 76 cents and E85 39 cents (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>Fuel</th><th>Price per gallon</th><th>Weight per gallon</th><th>Price per pound</th></tr></thead><tbody><tr><td>Regular gasoline</td><td>$3.434</td><td>6.1 lb</td><td>$0.56</td></tr><tr><td>Diesel</td><td>$5.303</td><td>7.0 lb</td><td>$0.76</td></tr><tr><td>E85</td><td>$2.549</td><td>6.5 lb</td><td>$0.39</td></tr></tbody></table></div><p>The E85 figure looks like a bargain, but a pound of ethanol blend holds less energy, so a flex-fuel car uses more of it. Our <a href=\"/e85-gas-price/\">E85 price guide</a> shows how cheap it must be to win.</p>"
+    },
+    {
+      "heading": "How should you carry spare gas?",
+      "content": "<p>Use an approved gas can, keep it out of the passenger compartment and carry only what you need. Weight is the small worry here: a 2-gallon can holds 12.2 pounds of gasoline and a 5-gallon can 30.5. The vapor is the big one, because it can catch fire or explode.</p><p>The National Park Service passes on these steps for portable cans:</p><ol><li>Use only approved, properly labeled gasoline containers.</li><li>Turn the engine off, and put out cigarettes and open flames.</li><li>Place the can on the ground before you fill it. Never fill it inside a vehicle or a truck bed.</li><li>Wipe it clean, then secure it so it cannot slide.</li><li>\"Do not transport container in passenger compartment of vehicle.\"</li><li>Never leave a gas can in your vehicle for extended periods.</li></ol>{{product:scepter-smartcontrol-2-gallon-gas-can}}<h3>Is there a legal limit?</h3><p>It depends on why you carry the fuel and where you are:</p><ul><li><b>Personal use:</b> the federal hazardous materials rules do not cover an individual who carries fuel for non-commercial purposes in a private vehicle (49 CFR 171.1). State and local fire codes can still set limits, so ask your state fire marshal.</li><li><b>For work:</b> under the federal \"materials of trade\" rule, a container of gasoline may hold up to 8 gallons. It must be metal or plastic and meet DOT or OSHA requirements. All such materials on the vehicle together may weigh up to 440 pounds, containers included (49 CFR 173.6).</li></ul><p>We did not check every state's fire code, so this page gives no state limit.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>Every weight is our arithmetic from a published density. We used 3.785411784 liters per US gallon and 0.45359237 kilograms per pound.</p><ul><li><b>Rounded weights.</b> The charts, tanks and dollar figures use 6.1, 7.0 and 6.5 pounds a gallon. The calculator uses the unrounded densities and corrects them to the temperature you type. It starts at 68&deg;F, the temperature of NOAA's gasoline figure.</li><li><b>Mixed temperatures.</b> NOAA gives gasoline at 68&deg;F and diesel at 60.8&deg;F, and DOE gives E85 near 60&deg;F. At 60&deg;F gasoline works out to 6.14 pounds, which still rounds to 6.1.</li><li><b>EPA densities.</b> The metric tons per barrel are defaults that fuel suppliers may use in greenhouse gas reports (40 CFR part 98, subpart MM). The table gives no temperature for gasoline or diesel.</li><li><b>E85 range.</b> DOE says E85 holds 51% to 83% ethanol. We blended EPA's ethanol density with DOE's lightest and heaviest gasoline by volume, and ignored the small volume change on mixing.</li><li><b>Tanks.</b> The 74 sizes are for model years 2025 to 2027 and are the same set as on our gallons to liters page. The brands are Chevrolet, Ford, Honda, Hyundai, Jeep, Kia, Mazda, Nissan, Ram and Toyota. They are not a survey of every US model.</li><li><b>MPG.</b> Ratings are EPA combined figures as of November 2026 for the exact engine and drive in the table. Fuel prices are AAA averages for December 12, 2026.</li></ul><p>We did not weigh any fuel or drive any car. Your own fuel can sit anywhere in the ranges above. The 1% rule is quoted from two DOE publications. Its 3,200-pound basis comes from an earlier copy we saved of fueleconomy.gov's driving tips page.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/fuel-weight-per-gallon-infographic.webp",
+    "width": 1200,
+    "height": 3509,
+    "alt": "Infographic: fuel weight per US gallon. Gasoline is about 6.1 pounds, E85 6.5 and diesel 7.0. Five gallons of gas is 30.5 pounds and 100 gallons of diesel is 700. Full tanks of gas: Honda Civic Hybrid 64.7 pounds, Honda CR-V 85.4, Toyota Tacoma 111.0, Chevrolet Tahoe 146.4, Ford F-150 219.6. Filling only to half saves a CR-V driver about $3.67 a year and an F-150 driver up to $15.71.",
+    "caption": "Pounds per gallon, full tanks of five US vehicles, and what a half-tank habit saves in a year."
+  },
+  "faqs": [
+    {
+      "question": "How much does 1 gallon of gas weigh?",
+      "answer": "One US gallon of gasoline weighs about 6.1 pounds, or 2.77 kilograms, from the NOAA specific gravity of 0.7321 at 68°F. DOE lists a range that works out to 6.01 to 6.51 pounds, because blends differ."
+    },
+    {
+      "question": "How much does diesel fuel weigh per gallon?",
+      "answer": "Diesel weighs about 7.0 pounds per US gallon, or 3.18 kilograms, from the NOAA specific gravity of 0.841 at 60.8°F. The limits EPA sets for diesel test fuel work out to 7.01 to 7.22 pounds. That makes diesel about 0.9 pounds a gallon heavier than gasoline."
+    },
+    {
+      "question": "How much does a 5-gallon can of gas weigh?",
+      "answer": "The gasoline in a full 5-gallon can weighs about 30.5 pounds: 5 × 6.1. Five gallons of diesel weighs about 35 pounds. Add the empty weight of the can, which differs by model. Carry it outside the passenger compartment."
+    },
+    {
+      "question": "Is gasoline lighter than water?",
+      "answer": "Yes. FAA lists water at 8.33 pounds per US gallon at 59°F, against about 6.1 pounds for gasoline and 7.0 for diesel. Both fuels are less dense than water, so NOAA notes that they float on it."
+    },
+    {
+      "question": "Does premium gas weigh more than regular?",
+      "answer": "Barely. EPA's default densities for conventional summer gasoline work out to 6.22 pounds a gallon for premium and 6.20 for regular (our arithmetic). On a 14-gallon tank, that is 0.3 pounds. The season changes the weight more than the grade does."
+    }
+  ],
+  "sources": [
+    {
+      "name": "NOAA CAMEO Chemicals: gasoline, specific gravity 0.7321 at 68°F",
+      "url": "https://cameochemicals.noaa.gov/chemical/11498"
+    },
+    {
+      "name": "NOAA CAMEO Chemicals: diesel fuel, specific gravity 0.841 at 60.8°F",
+      "url": "https://cameochemicals.noaa.gov/chemical/11452"
+    },
+    {
+      "name": "DOE: Handbook for Handling, Storing, and Dispensing E85 and Other Ethanol-Gasoline Blends (specific gravity of gasoline, E85 and ethanol)",
+      "url": "https://afdc.energy.gov/files/u/publication/ethanol_handbook.pdf"
+    },
+    {
+      "name": "EPA, 40 CFR part 98, Table MM-1: default densities and carbon shares of petroleum products",
+      "url": "https://www.law.cornell.edu/cfr/text/40/appendix-Table_MM-1_to_subpart_MM_of_part_98"
+    },
+    {
+      "name": "EPA, 40 CFR part 98, Table MM-2: default densities of ethanol and biodiesel",
+      "url": "https://www.law.cornell.edu/cfr/text/40/appendix-Table_MM-2_to_subpart_MM_of_part_98"
+    },
+    {
+      "name": "EPA, 40 CFR 1065.703: diesel test fuel limits (32 to 37 degrees API)",
+      "url": "https://www.law.cornell.edu/cfr/text/40/1065.703"
+    },
+    {
+      "name": "EIA glossary: API gravity formula",
+      "url": "https://www.eia.gov/tools/glossary/index.php?id=A"
+    },
+    {
+      "name": "NIST: Meter Testing and Corrections (expansion of gasoline and diesel per degree F)",
+      "url": "https://www.nist.gov/system/files/documents/2017/05/09/B-015.pdf"
+    },
+    {
+      "name": "EPA, 40 CFR 80.1426: temperature correction for ethanol volume",
+      "url": "https://www.law.cornell.edu/cfr/text/40/80.1426"
+    },
+    {
+      "name": "AFDC: E85 (51% to 83% ethanol)",
+      "url": "https://afdc.energy.gov/fuels/ethanol-e85"
+    },
+    {
+      "name": "DOE: Gas-Saving Tips (an extra 100 pounds could reduce fuel economy by around 1%)",
+      "url": "https://afdc.energy.gov/files/u/publication/gas-saving_tips.pdf"
+    },
+    {
+      "name": "DOE: Consumer Guide to Fuel Economy (1% per 100 pounds)",
+      "url": "https://www.energy.gov/sites/default/files/2021-12/ES-ConsumerGuide-Fuel-Economy-Tips-508.pdf"
+    },
+    {
+      "name": "fueleconomy.gov: Driving More Efficiently (3,200-pound basis of the 1% rule)",
+      "url": "https://www.fueleconomy.gov/feg/driveHabits.jsp"
+    },
+    {
+      "name": "EPA, 40 CFR 86.129-94 and 86.1803-01: test weight, loaded vehicle weight and curb weight",
+      "url": "https://www.law.cornell.edu/cfr/text/40/86.1803-01"
+    },
+    {
+      "name": "NHTSA, 49 CFR 571.110: curb weight and the tire and loading placard",
+      "url": "https://www.law.cornell.edu/cfr/text/49/571.110"
+    },
+    {
+      "name": "EPA: Greenhouse gas emissions from a typical passenger vehicle (CO2 per gallon)",
+      "url": "https://www.epa.gov/greenvehicles/greenhouse-gas-emissions-typical-passenger-vehicle"
+    },
+    {
+      "name": "National Park Service: Gas cans, filling and transporting safely",
+      "url": "https://www.nps.gov/articles/fire-p52-gas-cans.htm"
+    },
+    {
+      "name": "DOT, 49 CFR 173.6: materials of trade",
+      "url": "https://www.law.cornell.edu/cfr/text/49/173.6"
+    },
+    {
+      "name": "DOT, 49 CFR 171.1: transport by an individual for non-commercial purposes",
+      "url": "https://www.law.cornell.edu/cfr/text/49/171.1"
+    },
+    {
+      "name": "FAA: Weight and Balance Handbook, FAA-H-8083-1 (standard weights of aviation fuel and water)",
+      "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-1.pdf"
+    },
+    {
+      "name": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "AAA: National average gas prices, December 12, 2026 (regular $3.434, diesel $5.303, E85 $2.549)",
+      "url": "https://gasprices.aaa.com/"
+    },
+    {
+      "name": "2027 Honda CR-V specifications: fuel tank capacity",
+      "url": "https://www.hondainfocenter.com/2027/CR-V/Feature-Guide/Specifications/"
+    },
+    {
+      "name": "2027 Honda Civic Sedan specifications (gas and hybrid): fuel tank capacity",
+      "url": "https://www.hondainfocenter.com/2027/Civic-Sedan/Feature-Guide/Civic-Sedan-Specifications/"
+    },
+    {
+      "name": "2027 Toyota Tacoma product information: fuel tank capacity",
+      "url": "https://toyota-cms-media.s3.amazonaws.com/wp-content/uploads/2026/12/2027_Toyota_Tacoma_Product_Information_121726.pdf"
+    },
+    {
+      "name": "2026 Chevrolet Tahoe and Suburban owner's manual: fuel tank capacity",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/26_CHEV_Tahoe_Suburban_OM_en_US_U_19431973C_2026JUN08_3P.pdf"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 owner's manual: fuel tank capacity",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/silverado_1500/26_CHEV_Silverado_1500_OM_en_US_U_86595939C_2026JUN15_3P.pdf"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 2500HD/3500HD owner's manual: fuel tank capacity",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/silverado_2500_3500_hd/26_CHEV_Silverado_2500_3500_HD_OM_en_US_U_86595931C_2026JUN15_3P.pdf"
+    },
+    {
+      "name": "2026 Chevrolet Equinox owner's manual: fuel tank capacity",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/equinox/26_CHEV_Equinox_OM_en_US_U_18951079B_2025JUN20_2P.pdf"
+    },
+    {
+      "name": "2027 Ford F-150 owner's manual: fuel tank capacity",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_F-150_OM_enUSA_V3.pdf"
+    },
+    {
+      "name": "2026 Ford Explorer owner's manual: fuel tank capacity",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2026-Explorer-OM-enUSA-V1.pdf"
+    },
+    {
+      "name": "2026 Nissan Rogue owner's manual: fuel tank capacity",
+      "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2026/2026-nissan-rogue-owner-manual.pdf"
+    },
+    {
+      "name": "2026 Ram 1500 owner's manual: fuel tank capacity",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Ram/1500/104308_26_DT_OM_EN_USC_DIGITAL_E2.pdf"
+    },
+    {
+      "name": "2026 Ram 2500/3500 owner's manual: fuel tank capacity",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Ram/2500_3500/105361_67_DJD2_OM_EN_USC_DIGITAL_E4.pdf"
+    },
+    {
+      "name": "Weights, half-tank savings and price per pound: Get Eco Driver arithmetic from the sources above. The other tank sources are listed on our gallons to liters page"
+    }
+  ]
+}

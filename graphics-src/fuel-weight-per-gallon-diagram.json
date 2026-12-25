@@ -1,0 +1,78 @@
+{
+  "file": "../assets/images/fuel-weight-per-gallon-ranges.webp",
+  "slug": "fuel-weight-per-gallon",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Fuel weight per gallon",
+  "title": "Gas is about 6.1 lb a gallon, diesel about 7.0",
+  "subtitle": "Typical weight and official range in pounds per US gallon. Blend, season and temperature move it.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Range by fuel, lb per gallon",
+          "type": "ranges",
+          "min": 5.8,
+          "max": 7.4,
+          "unit": " lb",
+          "items": [
+            {
+              "label": "Gasoline",
+              "lo": 6.0,
+              "hi": 6.5,
+              "tone": "teal",
+              "text": "6.0 to 6.5 lb"
+            },
+            {
+              "label": "E85",
+              "lo": 6.3,
+              "hi": 6.6,
+              "tone": "ok",
+              "text": "6.3 to 6.6 lb"
+            },
+            {
+              "label": "Diesel",
+              "lo": 7.0,
+              "hi": 7.2,
+              "tone": "warn",
+              "text": "7.0 to 7.2 lb"
+            }
+          ]
+        },
+        {
+          "title": "Typical weight",
+          "type": "stats",
+          "items": [
+            {
+              "value": "6.1 lb",
+              "label": "Gas, per gallon",
+              "tone": "teal"
+            },
+            {
+              "value": "6.5 lb",
+              "label": "E85, per gallon",
+              "tone": "ok"
+            },
+            {
+              "value": "7.0 lb",
+              "label": "Diesel, per gallon",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Temperature:",
+      "text": "a gallon of gasoline weighs 6.41 lb at 0°F and 5.98 lb at 100°F, because warm fuel takes up more space.",
+      "tone": "gray"
+    }
+  ],
+  "source": "NOAA CAMEO Chemicals; DOE ethanol handbook; EPA 40 CFR 1065.703 and Table MM-2; NIST expansion rates"
+}

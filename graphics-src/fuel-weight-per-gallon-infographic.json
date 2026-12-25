@@ -1,0 +1,169 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/fuel-weight-per-gallon-infographic.webp",
+  "slug": "fuel-weight-per-gallon",
+  "kicker": "Fuel weight per gallon",
+  "title": "What does your fuel weigh?",
+  "subtitle": "Pounds per gallon, full tanks, and what a half-tank habit really saves.",
+  "hero": {
+    "value": "6.1 lb",
+    "label": "is about what one US gallon of gasoline weighs",
+    "note": "Diesel is about 7.0 lb and E85 about 6.5 lb."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Pounds by the gallon",
+      "icon": "drop",
+      "columns": [
+        "Gallons",
+        "Gasoline",
+        "Diesel",
+        "E85"
+      ],
+      "rows": [
+        [
+          "1",
+          "6.1",
+          "7.0",
+          "6.5"
+        ],
+        [
+          "5",
+          "30.5",
+          "35.0",
+          "32.5"
+        ],
+        [
+          "10",
+          "61.0",
+          "70.0",
+          "65.0"
+        ],
+        [
+          "20",
+          "122.0",
+          "140.0",
+          "130.0"
+        ],
+        [
+          "50",
+          "305.0",
+          "350.0",
+          "325.0"
+        ],
+        [
+          "100",
+          "610.0",
+          "700.0",
+          "650.0"
+        ]
+      ],
+      "note": "Our arithmetic from NOAA and DOE densities, rounded to 6.1, 7.0 and 6.5 lb a gallon."
+    },
+    {
+      "type": "table",
+      "title": "A full tank of gasoline",
+      "icon": "car",
+      "columns": [
+        "Vehicle",
+        "Tank",
+        "Fuel weight"
+      ],
+      "rows": [
+        [
+          "Honda Civic Hybrid (2027)",
+          "10.6 gal",
+          "64.7 lb"
+        ],
+        [
+          "Honda CR-V (2027)",
+          "14.0 gal",
+          "85.4 lb"
+        ],
+        [
+          "Toyota Tacoma (2027)",
+          "18.2 gal",
+          "111.0 lb"
+        ],
+        [
+          "Chevrolet Tahoe (2026)",
+          "24.0 gal",
+          "146.4 lb"
+        ],
+        [
+          "Ford F-150, most trucks (2027)",
+          "36.0 gal",
+          "219.6 lb"
+        ]
+      ],
+      "note": "Tank sizes from each maker."
+    },
+    {
+      "type": "table",
+      "title": "Filling only to half",
+      "icon": "dollar",
+      "columns": [
+        "Vehicle",
+        "Saved a year (estimate)",
+        "Detour that cancels it"
+      ],
+      "rows": [
+        [
+          "Honda CR-V FWD",
+          "$3.67",
+          "0.3 mi"
+        ],
+        [
+          "Toyota Tacoma 4WD",
+          "$6.82",
+          "0.4 mi"
+        ],
+        [
+          "Ford F-150 3.5L 4WD",
+          "$15.71",
+          "1.3 mi"
+        ]
+      ],
+      "note": "15,000 miles a year, $3.434 gas, refueling at a quarter tank. Detour is per extra stop."
+    },
+    {
+      "type": "compare",
+      "title": "Why the weight moves",
+      "icon": "thermo",
+      "left": {
+        "title": "Fuel at 0°F",
+        "icon": "thermo",
+        "tone": "green",
+        "value": "6.41 lb",
+        "caption": "per gallon of gasoline",
+        "points": [
+          "Cold fuel is denser"
+        ]
+      },
+      "right": {
+        "title": "Fuel at 100°F",
+        "icon": "sun",
+        "tone": "amber",
+        "value": "5.98 lb",
+        "caption": "per gallon of gasoline",
+        "points": [
+          "Warm fuel expands"
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Your payload sticker assumes a full tank",
+      "icon": "info",
+      "tone": "green",
+      "text": "Fuel in the factory tank is part of curb weight. Fuel in a bed tank is cargo: 100 gallons of diesel uses 700 pounds of the limit."
+    }
+  ],
+  "sources": [
+    "NOAA CAMEO Chemicals, DOE and NIST: densities and expansion",
+    "Honda, Toyota, Chevrolet and Ford: tank sizes",
+    "EPA ratings and AAA prices, December 12, 2026",
+    "DOE: about 1% of MPG per extra 100 pounds"
+  ]
+}
