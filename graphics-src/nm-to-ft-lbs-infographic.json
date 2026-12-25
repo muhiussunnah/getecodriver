@@ -1,0 +1,151 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/nm-to-ft-lbs-infographic.webp",
+  "slug": "nm-to-ft-lbs",
+  "kicker": "Torque units and wheel nuts",
+  "title": "Nm to ft-lbs, with real wheel nut specs",
+  "subtitle": "The conversion both ways, wheel nut torque from US owner's manuals, and when each maker wants the nuts checked again.",
+  "hero": {
+    "value": "0.737562",
+    "label": "ft-lb in one Nm: multiply your Nm figure by it",
+    "note": "From the NIST SP 811 factor. Example: 140 Nm = 103.26 ft-lb."
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Convert in either direction",
+      "icon": "layers",
+      "items": [
+        {
+          "title": "Nm to ft-lb",
+          "text": "Multiply by 0.737562. So 108 Nm is 79.66 ft-lb.",
+          "icon": "check"
+        },
+        {
+          "title": "ft-lb to Nm",
+          "text": "Multiply by 1.355818. So 100 ft-lb is 135.58 Nm.",
+          "icon": "check"
+        },
+        {
+          "title": "ft-lb to in-lb",
+          "text": "Multiply by 12. So 10 Nm is 88.5 in-lb.",
+          "icon": "info"
+        },
+        {
+          "title": "Quick test",
+          "text": "The Nm number is always the larger one, by about a third.",
+          "icon": "alert"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Wheel nut torque in US owner's manuals",
+      "icon": "car",
+      "columns": [
+        "Vehicle",
+        "ft-lb",
+        "Nm"
+      ],
+      "rows": [
+        [
+          "Most Hyundai and Kia models",
+          "79–94",
+          "107–127"
+        ],
+        [
+          "Nissan Rogue",
+          "80",
+          "108"
+        ],
+        [
+          "Nissan Frontier",
+          "98",
+          "133"
+        ],
+        [
+          "Chevrolet Equinox (gas)",
+          "100",
+          "140"
+        ],
+        [
+          "Ram 1500",
+          "130",
+          "176"
+        ],
+        [
+          "Chevrolet Silverado 1500",
+          "140",
+          "190"
+        ],
+        [
+          "Ford F-150",
+          "150",
+          "204"
+        ]
+      ],
+      "note": "As printed, model years 2026 and 2027. Confirm the figure in your own manual."
+    },
+    {
+      "type": "compare",
+      "title": "Same name, different spec",
+      "icon": "info",
+      "left": {
+        "title": "Equinox (gas)",
+        "icon": "car",
+        "tone": "green",
+        "value": "100 ft-lb",
+        "caption": "140 Nm in the 2026 manual",
+        "points": [
+          "The two printed units are 3.26 ft-lb apart"
+        ]
+      },
+      "right": {
+        "title": "Equinox EV",
+        "icon": "car",
+        "tone": "amber",
+        "value": "140 ft-lb",
+        "caption": "190 Nm in the 2026 manual",
+        "points": [
+          "40% more than the gas model"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "When to check the nuts again",
+      "icon": "clock",
+      "columns": [
+        "Manual",
+        "Recheck after"
+      ],
+      "rows": [
+        [
+          "Ram and Jeep",
+          "25 miles"
+        ],
+        [
+          "Ford",
+          "100 miles"
+        ],
+        [
+          "Nissan",
+          "600 miles"
+        ]
+      ],
+      "note": "Ford says within 100 miles. Silverado HD with dual rear wheels: 100, 1,000 and 6,000 miles."
+    },
+    {
+      "type": "fact",
+      "title": "The wrong scale is the real risk",
+      "icon": "alert",
+      "tone": "red",
+      "text": "An Nm number set on the ft-lb scale over-tightens by 35.6%. A ft-lb number set on the Nm scale leaves the nuts 26.2% short of the spec."
+    }
+  ],
+  "sources": [
+    "NIST SP 811 Appendix B.8: conversion factors",
+    "US owner's manuals from Hyundai, Kia, Nissan, Chevrolet, Ram, Jeep and Ford",
+    "Conversions: Get Eco Driver arithmetic"
+  ]
+}

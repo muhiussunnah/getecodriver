@@ -1,0 +1,742 @@
+{
+  "slug": "nm-to-ft-lbs",
+  "title": "Nm to ft lbs Converter: Torque Chart and Lug Nut Specs by Car",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "calculator": "torque-converter",
+  "calculatorOptions": {
+    "title": "Nm to ft-lbs converter",
+    "from": "nm",
+    "to": "ftlb",
+    "value": 140,
+    "step": 1,
+    "help": "Type a torque in Nm and read it in ft-lb as you type. Pick ft-lb in the \"From unit\" box to go the other way.",
+    "note": "Factors from NIST Special Publication 811, Appendix B.8: 1 ft-lb = 1.355818 Nm, 1 in-lb = 0.1129848 Nm and 1 kgf·m = 9.80665 Nm. The starting value of 140 Nm is the wheel nut figure in the 2026 Chevrolet Equinox manual. Wheel nut figures are copied from US owner's manuals read on December 25, 2026. Always confirm them in your own manual, and use a calibrated torque wrench on clean, dry threads.",
+    "wheelsLabel": "Vehicle (US owner's manual)",
+    "wheelsHelp": "Pick a vehicle to fill the box with the wheel nut torque its manual prints. Check it against your own manual before you use it.",
+    "wheels": [
+      {
+        "vehicle": "Chevrolet Blazer (2026)",
+        "nm": 190,
+        "ftlb": 140,
+        "source": "2026 Chevrolet Blazer owner's manual"
+      },
+      {
+        "vehicle": "Chevrolet Colorado (2026)",
+        "nm": 190,
+        "ftlb": 140,
+        "source": "2026 Chevrolet Colorado owner's manual"
+      },
+      {
+        "vehicle": "Chevrolet Equinox (2026)",
+        "nm": 140,
+        "ftlb": 100,
+        "source": "2026 Chevrolet Equinox owner's manual",
+        "note": "The two printed figures are 3.26 ft-lb apart."
+      },
+      {
+        "vehicle": "Chevrolet Equinox EV (2026)",
+        "nm": 190,
+        "ftlb": 140,
+        "source": "2026 Chevrolet Equinox EV owner's manual"
+      },
+      {
+        "vehicle": "Chevrolet Silverado 1500 (2026)",
+        "nm": 190,
+        "ftlb": 140,
+        "source": "2026 Chevrolet Silverado 1500 owner's manual"
+      },
+      {
+        "vehicle": "Chevrolet Silverado 2500HD/3500HD (2026)",
+        "nm": 190,
+        "ftlb": 140,
+        "source": "2026 Chevrolet Silverado 2500HD/3500HD owner's manual"
+      },
+      {
+        "vehicle": "Chevrolet Tahoe and Suburban (2026)",
+        "nm": 190,
+        "ftlb": 140,
+        "source": "2026 Chevrolet Tahoe and Suburban owner's manual"
+      },
+      {
+        "vehicle": "Ford Bronco Sport (2027)",
+        "nm": 135,
+        "ftlb": 100,
+        "source": "2027 Ford Bronco Sport owner's manual"
+      },
+      {
+        "vehicle": "Ford Expedition (2026)",
+        "nm": 204,
+        "ftlb": 150,
+        "source": "2026 Ford Expedition owner's manual"
+      },
+      {
+        "vehicle": "Ford Explorer (2026)",
+        "nm": 204,
+        "ftlb": 150,
+        "source": "2026 Ford Explorer owner's manual"
+      },
+      {
+        "vehicle": "Ford F-150 (2027)",
+        "nm": 204,
+        "ftlb": 150,
+        "source": "2027 Ford F-150 owner's manual"
+      },
+      {
+        "vehicle": "Ford Maverick (2027)",
+        "nm": 200,
+        "ftlb": 148,
+        "source": "2027 Ford Maverick owner's manual"
+      },
+      {
+        "vehicle": "Ford Mustang (2026)",
+        "nm": 204,
+        "ftlb": 150,
+        "source": "2026 Ford Mustang owner's manual"
+      },
+      {
+        "vehicle": "Ford Mustang Mach-E (2026)",
+        "nm": 204,
+        "ftlb": 150,
+        "source": "2026 Ford Mustang Mach-E owner's manual"
+      },
+      {
+        "vehicle": "GMC Sierra 1500 (2026)",
+        "nm": 190,
+        "ftlb": 140,
+        "source": "2026 GMC Sierra 1500 owner's manual"
+      },
+      {
+        "vehicle": "Genesis G70 (2026)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Genesis G70 owner's manual"
+      },
+      {
+        "vehicle": "Genesis G80 (2026)",
+        "nm": [
+          137,
+          157
+        ],
+        "ftlb": [
+          101,
+          116
+        ],
+        "source": "2026 Genesis G80 owner's manual"
+      },
+      {
+        "vehicle": "Hyundai Elantra (2026)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Hyundai Elantra owner's manual"
+      },
+      {
+        "vehicle": "Hyundai Ioniq 5 (2026)",
+        "nm": [
+          108,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Hyundai Ioniq 5 owner's manual"
+      },
+      {
+        "vehicle": "Hyundai Kona (2026)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Hyundai Kona owner's manual"
+      },
+      {
+        "vehicle": "Hyundai Palisade (2026)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Hyundai Palisade owner's manual"
+      },
+      {
+        "vehicle": "Hyundai Palisade Hybrid (2026)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Hyundai Palisade Hybrid owner's manual"
+      },
+      {
+        "vehicle": "Hyundai Santa Fe (2026)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Hyundai Santa Fe owner's manual"
+      },
+      {
+        "vehicle": "Hyundai Santa Fe Hybrid (2026)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Hyundai Santa Fe Hybrid owner's manual"
+      },
+      {
+        "vehicle": "Hyundai Sonata (2026)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Hyundai Sonata owner's manual"
+      },
+      {
+        "vehicle": "Hyundai Sonata Hybrid (2026)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Hyundai Sonata Hybrid owner's manual"
+      },
+      {
+        "vehicle": "Hyundai Tucson (2026)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Hyundai Tucson owner's manual"
+      },
+      {
+        "vehicle": "Hyundai Tucson Hybrid and Plug-in Hybrid (2026)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Hyundai Tucson Hybrid and Plug-in Hybrid owner's manual"
+      },
+      {
+        "vehicle": "Jeep Wrangler (2026)",
+        "nm": 176,
+        "ftlb": 130,
+        "source": "2026 Jeep Wrangler owner's manual",
+        "note": "Road wheels only: the spare on the swing gate is 59 ft-lb (80 Nm)."
+      },
+      {
+        "vehicle": "Kia Carnival (2026)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Kia Carnival owner's manual"
+      },
+      {
+        "vehicle": "Kia Carnival Hybrid (2026)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Kia Carnival Hybrid owner's manual"
+      },
+      {
+        "vehicle": "Kia K4 (2026)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Kia K4 owner's manual"
+      },
+      {
+        "vehicle": "Kia K5 (2026)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Kia K5 owner's manual"
+      },
+      {
+        "vehicle": "Kia Niro Hybrid and Plug-in Hybrid (2026)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Kia Niro Hybrid and Plug-in Hybrid owner's manual"
+      },
+      {
+        "vehicle": "Kia Seltos (2026)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Kia Seltos owner's manual"
+      },
+      {
+        "vehicle": "Kia Sorento (2026)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Kia Sorento owner's manual"
+      },
+      {
+        "vehicle": "Kia Sorento Hybrid and Plug-in Hybrid (2026)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Kia Sorento Hybrid and Plug-in Hybrid owner's manual"
+      },
+      {
+        "vehicle": "Kia Sportage (2027)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2027 Kia Sportage owner's manual"
+      },
+      {
+        "vehicle": "Kia Sportage Hybrid and Plug-in Hybrid (2026)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2026 Kia Sportage Hybrid and Plug-in Hybrid owner's manual"
+      },
+      {
+        "vehicle": "Kia Telluride (2027)",
+        "nm": [
+          107,
+          127
+        ],
+        "ftlb": [
+          79,
+          94
+        ],
+        "source": "2027 Kia Telluride owner's manual"
+      },
+      {
+        "vehicle": "Mazda CX-30 (2026)",
+        "nm": [
+          108,
+          147
+        ],
+        "ftlb": [
+          80,
+          108
+        ],
+        "source": "2026 Mazda CX-30 owner's manual"
+      },
+      {
+        "vehicle": "Mazda CX-5 (2025)",
+        "nm": [
+          108,
+          147
+        ],
+        "ftlb": [
+          80,
+          108
+        ],
+        "source": "2025 Mazda CX-5 owner's manual"
+      },
+      {
+        "vehicle": "Mazda CX-50 (2026)",
+        "nm": [
+          108,
+          147
+        ],
+        "ftlb": [
+          80,
+          108
+        ],
+        "source": "2026 Mazda CX-50 owner's manual"
+      },
+      {
+        "vehicle": "Mazda CX-90 (2026)",
+        "nm": 127.5,
+        "ftlb": 93.95,
+        "source": "2026 Mazda CX-90 owner's manual"
+      },
+      {
+        "vehicle": "Mazda Mazda3 (2026)",
+        "nm": [
+          108,
+          147
+        ],
+        "ftlb": [
+          80,
+          108
+        ],
+        "source": "2026 Mazda Mazda3 owner's manual"
+      },
+      {
+        "vehicle": "Nissan Altima (2026)",
+        "nm": 113,
+        "ftlb": 83,
+        "source": "2026 Nissan Altima owner's manual"
+      },
+      {
+        "vehicle": "Nissan Armada (2026)",
+        "nm": 133,
+        "ftlb": 98,
+        "source": "2026 Nissan Armada owner's manual"
+      },
+      {
+        "vehicle": "Nissan Frontier (2026)",
+        "nm": 133,
+        "ftlb": 98,
+        "source": "2026 Nissan Frontier owner's manual"
+      },
+      {
+        "vehicle": "Nissan Kicks (2026)",
+        "nm": 113,
+        "ftlb": 83,
+        "source": "2026 Nissan Kicks owner's manual"
+      },
+      {
+        "vehicle": "Nissan Leaf (2026)",
+        "nm": 108,
+        "ftlb": 80,
+        "source": "2026 Nissan Leaf owner's manual"
+      },
+      {
+        "vehicle": "Nissan Murano (2026)",
+        "nm": 113,
+        "ftlb": 83,
+        "source": "2026 Nissan Murano owner's manual"
+      },
+      {
+        "vehicle": "Nissan Pathfinder (2026)",
+        "nm": 133,
+        "ftlb": 98,
+        "source": "2026 Nissan Pathfinder owner's manual",
+        "note": "The same manual prints 83 ft-lb (113 Nm) in its tire-rotation section, so confirm with a dealer."
+      },
+      {
+        "vehicle": "Nissan Rogue (2026)",
+        "nm": 108,
+        "ftlb": 80,
+        "source": "2026 Nissan Rogue owner's manual"
+      },
+      {
+        "vehicle": "Nissan Sentra (2026)",
+        "nm": 120,
+        "ftlb": 88.5,
+        "source": "2026 Nissan Sentra owner's manual"
+      },
+      {
+        "vehicle": "Ram 1500 (2026)",
+        "nm": 176,
+        "ftlb": 130,
+        "source": "2026 Ram 1500 owner's manual"
+      },
+      {
+        "vehicle": "Ram 2500/3500, single rear wheels, cone nuts (2026)",
+        "nm": 176,
+        "ftlb": 130,
+        "source": "2026 Ram 2500/3500 owner's manual"
+      },
+      {
+        "vehicle": "Ram 3500, dual rear wheels (2026)",
+        "nm": [
+          182,
+          202
+        ],
+        "ftlb": [
+          134,
+          149
+        ],
+        "source": "2026 Ram 3500 owner's manual",
+        "note": "The nominal figure is 142 ft-lb (192 Nm)."
+      }
+    ]
+  },
+  "description": "Convert Nm to ft-lbs: multiply by 0.737562, so 140 Nm is 103.26 ft-lb. Charts from 5 to 204 Nm, plus lug nut torque from 56 US owner's manuals.",
+  "datePublished": "2027-01-11T20:41:00+00:00",
+  "dateModified": "2027-01-11T20:41:00+00:00",
+  "readTime": "16 min read",
+  "products": [
+    {
+      "key": "click-torque-wrench",
+      "score": 9.5,
+      "bestFor": "Tightening wheel nuts to the printed figure"
+    },
+    {
+      "key": "big-red-jack-stands",
+      "score": 9.3,
+      "bestFor": "Holding the car while a wheel is off"
+    },
+    {
+      "key": "maxxhaul-70472-wheel-chocks",
+      "score": 9.0
+    }
+  ],
+  "intro": "<p>This converter turns Nm into ft-lbs as you type, and back again, with inch-pounds and kgf·m alongside. It also gives the nearest setting on your own torque wrench and can fill in the wheel nut figure for 57 US vehicle setups.</p><p>The sum is one multiplication: ft-lb = Nm × 0.737562. The part other charts skip is what the number is for, so we read the wheel nut torque in 56 US owner's manuals and list it in both units. A {{link:click-torque-wrench|click torque wrench with a dual scale}} lets you use either one.</p>",
+  "directAnswer": "To convert Nm to ft-lbs, multiply by 0.737562. NIST lists 1 ft-lb as 1.355818 Nm, so 10 Nm is 7.38 ft-lb, 25 Nm is 18.44 ft-lb, 140 Nm is 103.26 ft-lb and 200 Nm is 147.51 ft-lb. To go back, multiply ft-lb by 1.355818. Wheel nuts in 56 US owner's manuals we read take 79 to 150 ft-lb (107 to 204 Nm), so use the figure for your own vehicle.",
+  "keyTakeaways": [
+    "<b>Formula:</b> ft-lb = Nm × 0.737562, and Nm = ft-lb × 1.355818 (from the NIST SP 811 factor).",
+    "<b>Wheel nuts:</b> 79 to 150 ft-lb (107 to 204 Nm) across 57 specs from ten brands (our analysis of the manuals).",
+    "<b>Same name, different spec:</b> the gas Equinox takes 100 ft-lb and the Equinox EV takes 140 ft-lb, 40% more.",
+    "<b>Rounding is minor:</b> 55 of 57 printed pairs agree within half a ft-lb. The gas Equinox is 3.26 ft-lb apart.",
+    "<b>Wrong scale is not minor:</b> an Nm number set on the ft-lb scale over-tightens by 35.6% (our arithmetic)."
+  ],
+  "sections": [
+    {
+      "heading": "How do you convert Nm to ft-lbs?",
+      "content": "<p>Multiply the Nm figure by 0.737562, or divide it by 1.355818. NIST Special Publication 811 lists one pound-force foot as 1.355818 newton-meters, and 1 ÷ 1.355818 is 0.737562 (our arithmetic). So 100 Nm is 73.76 ft-lb.</p><p><b>Formula:</b> ft-lb = Nm × 0.737562</p><p><b>Worked example (our arithmetic):</b> a spec reads 140 Nm and your wrench is marked in ft-lb.</p><ol><li>Take the Nm figure: 140.</li><li>Multiply it: 140 × 0.737562 = 103.26.</li><li>Set the nearest mark on the wrench. On a scale with 1 ft-lb steps that is 103 ft-lb, 0.3% under.</li></ol><p>For a check in your head, take three quarters of the Nm number. That gives 105 for 140 Nm, which is 1.7% high at any torque. It is good enough to catch a slip, not to set the wrench.</p><p>The unit has several spellings. Ford prints lb.ft, Nissan, Ram and Jeep print ft-lb, Hyundai and Kia print lbf·ft, Mazda prints ft·lbf and GM prints lb ft. All five mean the same thing, and \"ft-lbs\" is the everyday plural.</p><p>The converter below starts at 140 Nm, the wheel nut figure in the 2026 Chevrolet Equinox manual. It works in all directions between Nm, ft-lb, in-lb and kgf·m. It also finds the nearest setting for the steps on your wrench, shows the error if the number goes on the wrong scale, and fills in the wheel nut figure for any vehicle in our table.</p>"
+    },
+    {
+      "heading": "What is 10, 25, 40, 60, 140 or 200 Nm in ft-lbs?",
+      "content": "<p>10 Nm is 7.38 ft-lb, 25 Nm is 18.44 ft-lb, 40 Nm is 29.50 ft-lb and 60 Nm is 44.25 ft-lb. Higher up, 140 Nm is 103.26 ft-lb and 200 Nm is 147.51 ft-lb. Each is the Nm figure times 0.737562 (our arithmetic).</p><figure class=\"diagram\"><img src=\"/assets/images/nm-to-ft-lbs-common-values.webp\" alt=\"Diagram: common torque values converted from Nm to ft-lb. 10 Nm is 7.38 ft-lb, 25 Nm is 18.44, 40 Nm is 29.50, 60 Nm is 44.25, 140 Nm is 103.26 and 200 Nm is 147.51 ft-lb. One Nm is 0.737562 ft-lb, and dialing an Nm number in on the ft-lb scale over-tightens by 35.6%.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Six common torque values in Nm and ft-lb (our arithmetic from the NIST factor, 1 ft-lb = 1.355818 Nm).</figcaption></figure><h3>Small fasteners: 5 to 30 Nm, with inch-pounds</h3><p>Below about 15 Nm, inch-pounds are easier to read than fractions of a foot-pound. 8 Nm is 5.90 ft-lb or 70.8 in-lb. 12 Nm is 8.85 ft-lb or 106.2 in-lb.</p><div class=\"scroll\"><table><thead><tr><th>Nm</th><th>ft-lb</th><th>in-lb</th><th>As printed in an owner's manual</th></tr></thead><tbody><tr><td>5 Nm</td><td>3.69 ft-lb</td><td>44.3 in-lb</td><td>3.69 ft-lb on the 2026 Ford Explorer's air filter housing; 3.7 on Jeep Wrangler Sunrider top clamp bolts</td></tr><tr><td>6 Nm</td><td>4.43 ft-lb</td><td>53.1 in-lb</td><td></td></tr><tr><td>8 Nm</td><td>5.90 ft-lb</td><td>70.8 in-lb</td><td>6 ft-lb on a Wrangler door-mirror bracket bolt</td></tr><tr><td>9 Nm</td><td>6.64 ft-lb</td><td>79.7 in-lb</td><td></td></tr><tr><td>10 Nm</td><td>7.38 ft-lb</td><td>88.5 in-lb</td><td>7 ft-lb on the 2027 F-150 tailgate screw; 7.5 on a Wrangler mirror hinge bolt</td></tr><tr><td>12 Nm</td><td>8.85 ft-lb</td><td>106.2 in-lb</td><td>8.8 ft-lb on Wrangler door rail bolts</td></tr><tr><td>15 Nm</td><td>11.06 ft-lb</td><td>132.8 in-lb</td><td>11 ft-lb on an F-150 tailgate block</td></tr><tr><td>18 Nm</td><td>13.28 ft-lb</td><td>159.3 in-lb</td><td></td></tr><tr><td>20 Nm</td><td>14.75 ft-lb</td><td>177.0 in-lb</td><td></td></tr><tr><td>22 Nm</td><td>16.23 ft-lb</td><td>194.7 in-lb</td><td></td></tr><tr><td>25 Nm</td><td>18.44 ft-lb</td><td>221.3 in-lb</td><td></td></tr><tr><td>30 Nm</td><td>22.13 ft-lb</td><td>265.5 in-lb</td><td></td></tr></tbody></table></div><p class=\"note\">Our arithmetic: ft-lb = Nm × 0.737562; in-lb = Nm ÷ 0.1129848. The last column quotes the rounded ft-lb figure beside the same Nm value in the 2026 Explorer, 2027 F-150 and 2026 Wrangler manuals.</p><p>The last column shows how rough rounding gets on small bolts. Ford prints 10 Nm as 7 ft-lb and Jeep prints 10 Nm as 7.5 ft-lb, while the exact figure is 7.38. Ford's rounding is 5.1% low and Jeep's is 1.7% high (our arithmetic). In all five of these specs the Nm figure is a whole number and the ft-lb figure is the rounded one, so work from Nm if your wrench has it.</p><h3>Larger fasteners: 35 to 204 Nm</h3><div class=\"scroll\"><table><thead><tr><th>Nm</th><th>ft-lb</th><th>Nearest whole ft-lb</th><th>Wheel nut figure for</th></tr></thead><tbody><tr><td>35 Nm</td><td>25.81 ft-lb</td><td>26</td><td></td></tr><tr><td>40 Nm</td><td>29.50 ft-lb</td><td>30</td><td></td></tr><tr><td>45 Nm</td><td>33.19 ft-lb</td><td>33</td><td></td></tr><tr><td>50 Nm</td><td>36.88 ft-lb</td><td>37</td><td></td></tr><tr><td>60 Nm</td><td>44.25 ft-lb</td><td>44</td><td></td></tr><tr><td>70 Nm</td><td>51.63 ft-lb</td><td>52</td><td></td></tr><tr><td>80 Nm</td><td>59.00 ft-lb</td><td>59</td><td></td></tr><tr><td>90 Nm</td><td>66.38 ft-lb</td><td>66</td><td></td></tr><tr><td>100 Nm</td><td>73.76 ft-lb</td><td>74</td><td></td></tr><tr><td>107 Nm</td><td>78.92 ft-lb</td><td>79</td><td>Low end, most Hyundai and Kia models</td></tr><tr><td>108 Nm</td><td>79.66 ft-lb</td><td>80</td><td>Nissan Rogue and Leaf</td></tr><tr><td>110 Nm</td><td>81.13 ft-lb</td><td>81</td><td></td></tr><tr><td>113 Nm</td><td>83.34 ft-lb</td><td>83</td><td>Nissan Altima, Kicks and Murano</td></tr><tr><td>120 Nm</td><td>88.51 ft-lb</td><td>89</td><td>Nissan Sentra</td></tr><tr><td>127 Nm</td><td>93.67 ft-lb</td><td>94</td><td>High end, most Hyundai and Kia models</td></tr><tr><td>130 Nm</td><td>95.88 ft-lb</td><td>96</td><td></td></tr><tr><td>133 Nm</td><td>98.10 ft-lb</td><td>98</td><td>Nissan Frontier, Pathfinder and Armada</td></tr><tr><td>135 Nm</td><td>99.57 ft-lb</td><td>100</td><td>Ford Bronco Sport</td></tr><tr><td>140 Nm</td><td>103.26 ft-lb</td><td>103</td><td>Chevrolet Equinox (gas)</td></tr><tr><td>147 Nm</td><td>108.42 ft-lb</td><td>108</td><td>High end, Mazda3 and three Mazda crossovers</td></tr><tr><td>150 Nm</td><td>110.63 ft-lb</td><td>111</td><td></td></tr><tr><td>160 Nm</td><td>118.01 ft-lb</td><td>118</td><td></td></tr><tr><td>170 Nm</td><td>125.39 ft-lb</td><td>125</td><td></td></tr><tr><td>176 Nm</td><td>129.81 ft-lb</td><td>130</td><td>Ram 1500, Jeep Wrangler</td></tr><tr><td>180 Nm</td><td>132.76 ft-lb</td><td>133</td><td></td></tr><tr><td>190 Nm</td><td>140.14 ft-lb</td><td>140</td><td>Chevrolet and GMC trucks, Blazer, Equinox EV</td></tr><tr><td>200 Nm</td><td>147.51 ft-lb</td><td>148</td><td>Ford Maverick</td></tr><tr><td>204 Nm</td><td>150.46 ft-lb</td><td>150</td><td>Ford F-150, Explorer, Mustang</td></tr></tbody></table></div><p class=\"note\">Our arithmetic. The last column names vehicles whose owner's manual (model years 2025 to 2027) prints that Nm value for the wheel nuts. The full table is in the next section.</p><p>Oil drain plugs sit between the two charts. Nissan's 2026 Altima manual gives 22 to 29 ft-lb (29.4 to 39.2 Nm) for the drain plug and 11 to 15 ft-lb (14.7 to 20.6 Nm) for the oil filter. The 2026 Rogue has a tighter window for its plug, 22 to 27 ft-lb (30.0 to 37.0 Nm), so the figure changes even inside one brand. See <a href=\"/oil-change-interval/\">how often each maker says to change the oil</a> before you reach for the wrench.</p>"
+    },
+    {
+      "heading": "What torque do wheel nuts need in Nm and ft-lbs?",
+      "content": "<p>Between 79 and 150 ft-lb (107 to 204 Nm), depending on the vehicle. That is the full spread in the 56 US owner's manuals we read, which cover ten brands and give 57 wheel nut specs. The highest figure is 1.9 times the lowest, so there is no safe universal number.</p><div class=\"scroll\"><table><thead><tr><th>Vehicle</th><th>ft-lb, as printed</th><th>Nm, as printed</th><th>That Nm figure in exact ft-lb</th></tr></thead><tbody><tr><td><b>Nissan</b> Rogue, Leaf</td><td>80</td><td>108</td><td>79.66</td></tr><tr><td><b>Nissan</b> Kicks, Murano, Altima</td><td>83</td><td>113</td><td>83.34</td></tr><tr><td><b>Nissan</b> Sentra</td><td>88.5</td><td>120</td><td>88.51</td></tr><tr><td><b>Mazda</b> CX-90</td><td>93.95</td><td>127.5</td><td>94.04</td></tr><tr><td><b>Hyundai</b> Elantra, Sonata, Sonata Hybrid, Kona, Tucson, Tucson Hybrid/PHEV, Santa Fe, Santa Fe Hybrid, Palisade, Palisade Hybrid; <b>Genesis</b> G70; <b>Kia</b> K4, K5, Seltos, Niro Hybrid/PHEV, Sportage, Sportage Hybrid/PHEV, Sorento, Sorento Hybrid/PHEV, Telluride, Carnival, Carnival Hybrid</td><td>79–94</td><td>107–127</td><td>78.92–93.67</td></tr><tr><td><b>Hyundai</b> Ioniq 5</td><td>79–94</td><td>108–127</td><td>79.66–93.67</td></tr><tr><td><b>Nissan</b> Pathfinder, Frontier, Armada</td><td>98</td><td>133</td><td>98.10</td></tr><tr><td><b>Ford</b> Bronco Sport</td><td>100</td><td>135</td><td>99.57</td></tr><tr><td><b>Chevrolet</b> Equinox</td><td>100</td><td>140</td><td>103.26</td></tr><tr><td><b>Mazda</b> Mazda3, CX-30, CX-50, CX-5</td><td>80–108</td><td>108–147</td><td>79.66–108.42</td></tr><tr><td><b>Genesis</b> G80</td><td>101–116</td><td>137–157</td><td>101.05–115.80</td></tr><tr><td><b>Ram</b> 1500, 2500 and 3500 with single rear wheels (cone nuts); <b>Jeep</b> Wrangler</td><td>130</td><td>176</td><td>129.81</td></tr><tr><td><b>Chevrolet</b> Equinox EV, Blazer, Colorado, Silverado 1500, Silverado 2500HD/3500HD, Tahoe, Suburban; <b>GMC</b> Sierra 1500</td><td>140</td><td>190</td><td>140.14</td></tr><tr><td><b>Ford</b> Maverick</td><td>148</td><td>200</td><td>147.51</td></tr><tr><td><b>Ram</b> 3500 with dual rear wheels</td><td>134–149</td><td>182–202</td><td>134.24–148.99</td></tr><tr><td><b>Ford</b> F-150, Explorer, Expedition, Mustang, Mustang Mach-E</td><td>150</td><td>204</td><td>150.46</td></tr></tbody></table></div><p class=\"note\">Figures as printed in each US owner's manual, read on December 25, 2026. Model year 2026, except the 2027 F-150, Maverick, Bronco Sport, Sportage (gas) and Telluride, and the 2025 CX-5. Last column: our arithmetic. The Ram 3500 dual-wheel row is the printed minimum and maximum; Ram's nominal figure is 142 ft-lb (192 Nm).</p><p>What the table shows (our analysis of the manuals):</p><ul><li><b>Hyundai, Kia and Genesis share one range.</b> 23 of their 24 manuals print 79–94 ft-lb, from the Elantra to the Telluride. The exception is the Genesis G80 at 101–116 ft-lb.</li><li><b>Nissan uses four figures.</b> The Rogue and Leaf take 80 ft-lb, the Altima, Kicks and Murano 83, the Sentra 88.5, and the Frontier, Pathfinder and Armada 98.</li><li><b>Ford is at the top.</b> The F-150, Explorer, Expedition, Mustang and Mustang Mach-E are all 150 ft-lb (204 Nm).</li><li><b>One manual can hold two answers.</b> The 2026 Pathfinder manual prints 98 ft-lb (133 Nm) in its spare-tire steps and 83 ft-lb (113 Nm) in its tire-rotation section. Ask a Nissan dealer which applies to your wheels.</li><li><b>A spare can have its own figure.</b> The 2026 Wrangler needs 130 ft-lb on the road wheels, but only 59 ft-lb (80 Nm) for the spare on the swing gate.</li></ul><p>A printed range is a window, not a choice between two targets. The middle of 79–94 ft-lb is 86.5 ft-lb, or 117.28 Nm. From there, a wrench could read 8.7% high or low before the nuts left the range (our arithmetic). Nissan, Ford and GM print a single figure instead, so set that figure.</p><p>Use the table to check a conversion, not to replace your manual. Wheels, nuts and model years change, and an aftermarket wheel can need different nuts and a different torque.</p><p>A click-type wrench with both scales on the handle removes the conversion step for most of these.</p>{{product:click-torque-wrench}}"
+    },
+    {
+      "heading": "Do trucks need more lug nut torque than cars?",
+      "content": "<p>Usually, but body type is a weak guide. Nine of the ten pickup specs we read are 130 ft-lb or more, against one of eleven car specs. Seven of 34 crossover and SUV specs are also that high (our analysis of the manuals).</p><div class=\"scroll\"><table><thead><tr><th>Body type</th><th>Rows</th><th>Lowest figure</th><th>Highest figure</th><th>Rows at 130 ft-lb or more</th></tr></thead><tbody><tr><td>Cars</td><td>11</td><td>79 ft-lb</td><td>150 ft-lb</td><td>1</td></tr><tr><td>Crossovers and SUVs</td><td>34</td><td>79 ft-lb</td><td>150 ft-lb</td><td>7</td></tr><tr><td>Minivans</td><td>2</td><td>79 ft-lb</td><td>94 ft-lb</td><td>0</td></tr><tr><td>Pickups</td><td>10</td><td>98 ft-lb</td><td>150 ft-lb</td><td>9</td></tr></tbody></table></div><p class=\"note\">Counts are rows in our table, not sales. Hyundai and Kia supply many of the crossover rows, which pulls that group toward 79–94 ft-lb.</p><p>The exceptions matter more than the rule:</p><ul><li><b>The Mustang is a car with a truck figure.</b> Its 150 ft-lb matches the F-150.</li><li><b>The Frontier is a truck with a crossover figure.</b> Its 98 ft-lb is the same as the Pathfinder's spare-tire figure.</li><li><b>The Equinox EV needs 40% more than the gas Equinox.</b> Chevrolet prints 140 ft-lb (190 Nm) for the EV and 100 ft-lb (140 Nm) for the gas model. The name on the tailgate is the same and the wheel nut spec is not.</li></ul><p>Stud size explains part of it. Ford prints it beside the torque. The Bronco Sport has M12 x 1.5 studs and takes 100 ft-lb (135 Nm). The Maverick, F-150, Explorer, Expedition, Mustang and Mach-E have M14 x 1.5 studs and take 148 or 150 ft-lb. Ram and Jeep also list M14 x 1.50 with their 130 ft-lb figure. So M14 does not fix the number either: Ford and Ram are 20 ft-lb apart on the same thread size.</p><p>Brand often says more than size. These pairs compete for the same buyers and still need different settings:</p><div class=\"scroll\"><table><thead><tr><th>Class</th><th>Lower figure</th><th>Higher figure</th><th>Gap between the tops</th></tr></thead><tbody><tr><td>Midsize pickup</td><td>Nissan Frontier, 98 ft-lb</td><td>Chevrolet Colorado, 140 ft-lb</td><td>42 ft-lb</td></tr><tr><td>Three-row SUV</td><td>Hyundai Palisade and Kia Telluride, 79–94 ft-lb</td><td>Ford Explorer, 150 ft-lb</td><td>56 ft-lb</td></tr><tr><td>Compact crossover</td><td>Nissan Rogue, 80 ft-lb</td><td>Mazda CX-5, 80–108 ft-lb</td><td>28 ft-lb</td></tr><tr><td>Compact crossover, one nameplate</td><td>Chevrolet Equinox, 100 ft-lb</td><td>Chevrolet Equinox EV, 140 ft-lb</td><td>40 ft-lb</td></tr></tbody></table></div><p class=\"note\">Our pairing and arithmetic, from the printed figures above.</p><p>A shop that sets one torque for a whole class would be wrong on several of these. Ask what figure was used after a tire change, and compare it with your manual.</p><p>Electric cars do not follow one pattern. The Leaf takes 80 ft-lb and the Ioniq 5 takes 79–94, while the Mach-E and Equinox EV take 150 and 140. The manuals do not explain the differences, so we do not guess at them.</p>"
+    },
+    {
+      "heading": "How far apart are the Nm and ft-lb figures makers print?",
+      "content": "<p>Very little in most manuals. In 55 of 57 specs, the printed ft-lb figure is within half a foot-pound of the exact conversion of the printed Nm figure (our arithmetic). That is ordinary rounding to a whole number.</p><p>Two specs fall outside it:</p><ul><li><b>Chevrolet Equinox (gas), 3.26 ft-lb apart.</b> The manual prints 140 Nm and 100 ft-lb. 140 Nm is 103.26 ft-lb, and 100 ft-lb is 135.58 Nm, so the ft-lb figure is 3.2% lower. Both numbers are GM's own.</li><li><b>Hyundai Ioniq 5, 0.66 ft-lb at the low end.</b> It prints 108 Nm beside 79 ft-lb. The other Hyundai manuals we read print 107 Nm beside the same 79.</li></ul><p>The Sentra is the closest single figure. Nissan prints 88.5 ft-lb with the half, and 120 Nm is 88.51.</p><p>Rounding is therefore not the risk. Reading the wrong column is. Three things in these manuals make that easy:</p><ul><li><b>The order of units changes.</b> Ford, Nissan, Ram and Jeep put ft-lb first. Mazda puts Nm first, and GM's table has the metric column on the left.</li><li><b>Kia mixes the order between models.</b> The K4, Telluride, Sorento and Carnival pages lead with kgf·m, so the first number you see is 11–13. The Seltos and Sportage pages lead with ft-lb.</li><li><b>A cell can disagree with its header.</b> In the 2026 Sonata Hybrid table the column header lists lbf·ft first, but the cell reads \"11-13, 107-127 (79-94)\". Read in the header's order, the numbers land under the wrong units. The gas Sonata page prints 79-94 ft-lb and 107-127 Nm, which settles it.</li></ul><p>A quick test catches all three: the Nm number is always the larger one, by about a third. If your \"ft-lb\" figure is bigger than your \"Nm\" figure, they are swapped.</p>"
+    },
+    {
+      "heading": "How do you convert ft-lbs to Nm or inch-pounds?",
+      "content": "<p>Multiply ft-lb by 1.355818 to get Nm, and by 12 to get inch-pounds. So 80 ft-lb is 108.47 Nm, 100 ft-lb is 135.58 Nm and 150 ft-lb is 203.37 Nm (our arithmetic).</p><p><b>Formula:</b> Nm = ft-lb × 1.355818</p><div class=\"scroll\"><table><thead><tr><th>ft-lb</th><th>Nm</th><th>in-lb</th></tr></thead><tbody><tr><td>5 ft-lb</td><td>6.78 Nm</td><td>60 in-lb</td></tr><tr><td>10 ft-lb</td><td>13.56 Nm</td><td>120 in-lb</td></tr><tr><td>15 ft-lb</td><td>20.34 Nm</td><td>180 in-lb</td></tr><tr><td>20 ft-lb</td><td>27.12 Nm</td><td>240 in-lb</td></tr><tr><td>25 ft-lb</td><td>33.90 Nm</td><td>300 in-lb</td></tr><tr><td>30 ft-lb</td><td>40.67 Nm</td><td>360 in-lb</td></tr><tr><td>35 ft-lb</td><td>47.45 Nm</td><td>420 in-lb</td></tr><tr><td>40 ft-lb</td><td>54.23 Nm</td><td>480 in-lb</td></tr><tr><td>50 ft-lb</td><td>67.79 Nm</td><td>600 in-lb</td></tr><tr><td>60 ft-lb</td><td>81.35 Nm</td><td>720 in-lb</td></tr><tr><td>70 ft-lb</td><td>94.91 Nm</td><td>840 in-lb</td></tr><tr><td>75 ft-lb</td><td>101.69 Nm</td><td>900 in-lb</td></tr><tr><td>80 ft-lb</td><td>108.47 Nm</td><td>960 in-lb</td></tr><tr><td>85 ft-lb</td><td>115.24 Nm</td><td>1,020 in-lb</td></tr><tr><td>90 ft-lb</td><td>122.02 Nm</td><td>1,080 in-lb</td></tr><tr><td>95 ft-lb</td><td>128.80 Nm</td><td>1,140 in-lb</td></tr><tr><td>100 ft-lb</td><td>135.58 Nm</td><td>1,200 in-lb</td></tr><tr><td>110 ft-lb</td><td>149.14 Nm</td><td>1,320 in-lb</td></tr><tr><td>120 ft-lb</td><td>162.70 Nm</td><td>1,440 in-lb</td></tr><tr><td>130 ft-lb</td><td>176.26 Nm</td><td>1,560 in-lb</td></tr><tr><td>140 ft-lb</td><td>189.81 Nm</td><td>1,680 in-lb</td></tr><tr><td>150 ft-lb</td><td>203.37 Nm</td><td>1,800 in-lb</td></tr></tbody></table></div><p class=\"note\">Our arithmetic from the NIST factor.</p><p>The head-math version is to add a third: 90 ft-lb plus 30 is 120 Nm. The exact answer is 122.02 Nm, so the shortcut reads 1.7% low.</p><p>Use an inch-pound wrench when the spec is small. A 10 Nm bolt is 88.5 in-lb, which is a clear mark on an inch-pound scale. On a large foot-pound wrench it is 7.38, a number that may be below the lowest mark. Mixing the two up is the largest slip on this page: 88 set in ft-lb instead of in-lb is twelve times too much.</p><p>Kgf·m still appears beside the other units in Hyundai, Kia and Mazda manuals. NIST lists 1 kgf·m as 9.80665 Nm, so it is 7.23 ft-lb. A printed 11 to 13 kgf·m is 107.87 to 127.49 Nm. Those match the 107 to 127 Nm that Hyundai and Kia print once the decimals are cut off.</p><p>Power is a different quantity from torque, with its own units. For that, use the <a href=\"/kw-to-hp/\">kW to hp converter</a>.</p>"
+    },
+    {
+      "heading": "How do you torque wheel nuts without over-tightening them?",
+      "content": "<p>Use the figure in your owner's manual, a calibrated torque wrench set on the matching scale, and clean, dry threads. Tighten in a star pattern, then check the nuts again after the distance your manual gives.</p><ol><li><b>Park on firm, level ground</b> and set the parking brake. Never rely on a jack alone while a wheel is off.</li><li><b>Clean the contact faces.</b> Ford warns that corrosion or dirt between wheel and hub can let the nuts loosen and the wheel come off.</li><li><b>Leave the studs dry.</b> Nissan says not to use oil or grease on the wheel studs or nuts, and Ram says not to oil wheel studs. Ford's figures are for threads free of dirt and rust.</li><li><b>Start every nut by hand</b>, then snug them in a star pattern.</li><li><b>Lower the car before the final torque.</b> Ram and Jeep warn that tightening fully on the jack can force the vehicle off it.</li><li><b>Torque in the star pattern.</b> Ram and Jeep say to go round until each nut has been tightened twice.</li><li><b>Recheck after driving</b>, using the distance in your manual.</li></ol><p>A pair of rated stands holds the car while the wheels are off.</p>{{product:big-red-jack-stands}}<h3>When should you check the nuts again?</h3><p>The recheck distance varies far more than the torque. It runs from 25 miles to 600 miles for ordinary wheels, a 24-fold spread between makers.</p><div class=\"scroll\"><table><thead><tr><th>Manual</th><th>When to check the nuts again</th></tr></thead><tbody><tr><td>Ram 1500, 2500 and 3500; Jeep Wrangler (2026)</td><td>After 25 miles (40 km)</td></tr><tr><td>Ford F-150, Maverick, Bronco Sport (2027); Explorer, Expedition, Mustang, Mustang Mach-E (2026)</td><td>Within 100 miles (160 km) of any wheel removal, rotation or flat</td></tr><tr><td>Chevrolet Silverado 2500HD/3500HD (2026), dual rear wheels</td><td>After 100, 1,000 and 6,000 miles (160, 1,600 and 10,000 km)</td></tr><tr><td>Nissan Rogue, Frontier and Altima (2026)</td><td>After 600 miles (1,000 km), and after a flat tire</td></tr></tbody></table></div><p>The Hyundai, Kia, Genesis and Mazda pages we read for the torque figures give no recheck distance. If yours is silent, ask the dealer instead of assuming that no check is needed.</p><h3>What does the wrong scale do?</h3><p>Setting an Nm number on the ft-lb scale over-tightens by 35.6%. The Silverado's 190 Nm dialed in as 190 ft-lb would be 257.61 Nm. The reverse leaves the nuts 26.2% short of the spec: an F-150 set to 150 Nm instead of 150 ft-lb gets 110.63 ft-lb (our arithmetic).</p><p>Both directions cause harm. GM's manual says improperly tightened wheel nuts can lead to brake pulsation and rotor damage. Nissan says they can let the wheel become loose or come off.</p><p>Wheels come off most often for rotation, so it helps to plan the two jobs together. See <a href=\"/how-often-to-rotate-tires/\">how often to rotate your tires</a> for the interval and pattern. While the wheel is off, you can read the <a href=\"/tire-speed-rating/\">speed rating on the sidewall</a>. Finish by setting the pressure cold, and use the <a href=\"/kpa-to-psi/\">kPa to psi chart</a> if your placard is metric.</p><p>Chocks on the wheels that stay on the ground stop the car from rolling while you work.</p>{{product:maxxhaul-70472-wheel-chocks}}"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>Every conversion is our arithmetic from NIST Special Publication 811, Appendix B.8: 1 lbf·ft = 1.355818 Nm, 1 lbf·in = 0.1129848 Nm and 1 kgf·m = 9.80665 Nm. We round ft-lb and Nm to two decimals and in-lb to one.</p><ul><li><b>Wheel nut figures.</b> We opened 56 US owner's manuals on the makers' own sites on December 25, 2026, and copied the wheel nut or wheel bolt torque in each unit it prints. The Ram 2500/3500 manual gives separate figures for single and dual rear wheels, which makes 57 rows. It also lists 129 ft-lb (175 Nm) for flanged nuts on single rear wheels; the table uses the 130 ft-lb cone-nut figure.</li><li><b>Rounding gaps.</b> We converted each printed Nm figure exactly and subtracted the printed ft-lb figure. For a range, we did this at both ends and kept the larger gap.</li><li><b>Body types.</b> The four groups are our own sorting. A nameplate with separate gas and hybrid manuals counts once for each manual.</li><li><b>What is left out.</b> Toyota, Honda and Tesla are not in the table, because their manual sites refused our requests. Subaru, Volkswagen, BMW and other brands are missing because we did not collect their manuals. Their absence says nothing about their torque.</li></ul><p>This is a sample of manuals we could open, not a survey of every US model. We did not test any wrench, wheel or vehicle. Makers can revise a manual after our read date, so the printed figure for your own car always wins.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/nm-to-ft-lbs-infographic.webp",
+    "width": 1200,
+    "height": 3661,
+    "alt": "Infographic: Nm to ft-lbs and wheel nut torque. 1 Nm is 0.737562 ft-lb. Wheel nut torque from US owner's manuals: Hyundai and Kia 79 to 94 ft-lb, Nissan Rogue 80, Chevrolet Equinox gas 100, Ram 1500 130, Chevrolet Silverado 140, Ford F-150 150 ft-lb. The gas Equinox takes 100 ft-lb and the Equinox EV 140. Recheck distances: Ram and Jeep 25 miles, Ford 100 miles, Nissan 600 miles. Setting an Nm number on the ft-lb scale over-tightens by 35.6%.",
+    "caption": "The conversion, wheel nut torque from US owner's manuals in both units, and how soon each maker wants the nuts checked again."
+  },
+  "faqs": [
+    {
+      "question": "Is Nm the same as ft-lbs?",
+      "answer": "No. Both measure torque, but one ft-lb is 1.355818 Nm. The Nm number for the same torque is always about a third larger, so 100 ft-lb is 135.58 Nm. Check which unit a spec uses before you set the wrench."
+    },
+    {
+      "question": "What is 140 Nm in ft-lbs?",
+      "answer": "140 Nm is 103.26 ft-lb: 140 × 0.737562 = 103.26. On a wrench with 1 ft-lb steps, set 103. The 2026 gas Chevrolet Equinox manual pairs 140 Nm with 100 ft-lb, which is 3.26 ft-lb lower than the exact conversion."
+    },
+    {
+      "question": "What is the lug nut torque for a Ram 1500?",
+      "answer": "The 2026 Ram 1500 owner's manual lists 130 ft-lb (176 Nm) for M14 x 1.50 cone-type lug nuts with a 22 mm socket. It says to check the torque again after 25 miles (40 km). Confirm the figure in the manual for your own model year."
+    },
+    {
+      "question": "What is the lug nut torque for a Ford F-150?",
+      "answer": "The 2027 Ford F-150 owner's manual lists 150 lb.ft (204 Nm) for its M14 x 1.5 wheel studs. Ford says to retighten the nuts to that torque within 100 miles (160 km) of any wheel removal, tire rotation or flat."
+    },
+    {
+      "question": "Is it lb-ft or ft-lb?",
+      "answer": "Both are used for torque and mean the same amount. NIST writes it as pound-force foot (lbf·ft). Ford manuals print lb.ft, Nissan and Ram print ft-lb, and Mazda prints ft·lbf. The number does not change with the spelling."
+    }
+  ],
+  "sources": [
+    {
+      "name": "NIST Special Publication 811, Appendix B.8: conversion factors (lbf·ft, lbf·in and kgf·m to N·m)",
+      "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+    },
+    {
+      "name": "2026 Hyundai Elantra owner's manual (US): wheel nut torque",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/CN7/2026/en_US/idd3cc6aba339.html"
+    },
+    {
+      "name": "2026 Hyundai Sonata Hybrid owner's manual (US): wheel nut torque",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/DN8HEV/2026/en_US/id1abb106d7d1.html"
+    },
+    {
+      "name": "2026 Hyundai Ioniq 5 owner's manual (US): wheel nut torque",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/NE1a/2026/en_US/id017ae1aab85.html"
+    },
+    {
+      "name": "2026 Genesis G80 owner's manual (US): wheel nut torque",
+      "url": "https://ownersmanual.genesis.com/full_webhelp/RG3/2026/en_US/ida33be23ee4b.html"
+    },
+    {
+      "name": "2027 Kia Telluride owner's manual (US): wheel nut torque",
+      "url": "https://ownersmanual.kia.com/full_webhelp/LQ2/2027/en_US/topics/t00021.html"
+    },
+    {
+      "name": "2027 Kia Sportage owner's manual (US): wheel nut torque",
+      "url": "https://ownersmanual.kia.com/full_webhelp/NQ5a/2027/en_US/topics/t00840.html"
+    },
+    {
+      "name": "2026 Mazda3 owner's manual (US): wheel nut torque",
+      "url": "https://www.mazdausa.com/static/manuals/2026/mazda3/contents/68080200.html"
+    },
+    {
+      "name": "2026 Mazda CX-90 owner's manual (US): wheel nut torque",
+      "url": "https://www.mazdausa.com/static/manuals/2026/cx-90/contents/70070800.html"
+    },
+    {
+      "name": "2026 Nissan Rogue owner's manual (US): wheel nut torque",
+      "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2026/2026-nissan-rogue-owner-manual.pdf"
+    },
+    {
+      "name": "2026 Nissan Altima owner's manual (US): wheel nut torque",
+      "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2026/2026-nissan-altima-owner-manual.pdf"
+    },
+    {
+      "name": "2026 Nissan Sentra owner's manual (US): wheel nut torque",
+      "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2026/2026-nissan-sentra-owner-manual.pdf"
+    },
+    {
+      "name": "2026 Nissan Pathfinder owner's manual (US): wheel nut torque",
+      "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2026/2026-nissan-pathfinder-owner-manual.pdf"
+    },
+    {
+      "name": "2026 Nissan Frontier owner's manual (US): wheel nut torque",
+      "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/frontier/2026/2026-nissan-frontier-owner-manual.pdf"
+    },
+    {
+      "name": "2027 Ford F-150 owner's manual (US): wheel nut torque",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_F-150_OM_enUSA_V3.pdf"
+    },
+    {
+      "name": "2027 Ford Maverick owner's manual (US): wheel nut torque",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Maverick-OM-EN-US-V1.pdf"
+    },
+    {
+      "name": "2027 Ford Bronco Sport owner's manual (US): wheel nut torque",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Bronco-Sport-OM-EN-US-v1.pdf"
+    },
+    {
+      "name": "2026 Ford Explorer owner's manual (US): wheel nut torque",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2026-Explorer-OM-enUSA-V1.pdf"
+    },
+    {
+      "name": "2026 Ford Mustang owner's manual (US): wheel nut torque",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2026-Mustang-OM-enUSA-V1.pdf"
+    },
+    {
+      "name": "2026 Chevrolet Equinox owner's manual (US): wheel nut torque",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/equinox/26_CHEV_Equinox_OM_en_US_U_18951079B_2025JUN20_2P.pdf"
+    },
+    {
+      "name": "2026 Chevrolet Equinox EV owner's manual (US): wheel nut torque",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/equinox_ev/26_CHEV_Equinox_EV_OM_en_US_U_19301060C_2026JUN10_3P.pdf"
+    },
+    {
+      "name": "2026 Chevrolet Tahoe and Suburban owner's manual (US): wheel nut torque",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/26_CHEV_Tahoe_Suburban_OM_en_US_U_19431973C_2026JUN08_3P.pdf"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 2500HD/3500HD owner's manual (US): wheel nut torque",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/silverado_2500_3500_hd/26_CHEV_Silverado_2500_3500_HD_OM_en_US_U_86595931C_2026JUN15_3P.pdf"
+    },
+    {
+      "name": "2026 Ram 1500 owner's manual (US): wheel nut torque",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Ram/1500/104308_26_DT_OM_EN_USC_DIGITAL_E2.pdf"
+    },
+    {
+      "name": "2026 Ram 2500/3500 owner's manual (US): wheel nut torque",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Ram/2500_3500/105361_67_DJD2_OM_EN_USC_DIGITAL_E4.pdf"
+    },
+    {
+      "name": "2026 Jeep Wrangler owner's manual (US): wheel nut torque",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Jeep/Wrangler/102316_26_JL_OM_EN_USC_DIGITAL_E1.pdf"
+    },
+    {
+      "name": "Conversions, counts and rounding gaps: Get Eco Driver arithmetic from the NIST factors and 56 US owner's manuals read on December 25, 2026"
+    }
+  ]
+}

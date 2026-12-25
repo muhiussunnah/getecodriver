@@ -1,0 +1,92 @@
+{
+  "file": "../assets/images/nm-to-ft-lbs-common-values.webp",
+  "slug": "nm-to-ft-lbs",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Nm to ft-lbs",
+  "title": "140 Nm is 103.26 ft-lb",
+  "subtitle": "Common torque values converted with the NIST factor: ft-lb = Nm × 0.737562 (our arithmetic).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "The same torque in ft-lb",
+          "type": "bars",
+          "unit": " ft-lb",
+          "max": 200,
+          "items": [
+            {
+              "label": "10 Nm",
+              "value": 7.38,
+              "tone": "teal",
+              "text": "7.38 ft-lb"
+            },
+            {
+              "label": "25 Nm",
+              "value": 18.44,
+              "tone": "teal",
+              "text": "18.44 ft-lb"
+            },
+            {
+              "label": "40 Nm",
+              "value": 29.5,
+              "tone": "teal",
+              "text": "29.50 ft-lb"
+            },
+            {
+              "label": "60 Nm",
+              "value": 44.25,
+              "tone": "teal",
+              "text": "44.25 ft-lb"
+            },
+            {
+              "label": "140 Nm",
+              "value": 103.26,
+              "tone": "ok",
+              "text": "103.26 ft-lb"
+            },
+            {
+              "label": "200 Nm",
+              "value": 147.51,
+              "tone": "warn",
+              "text": "147.51 ft-lb"
+            }
+          ]
+        },
+        {
+          "title": "The numbers behind it",
+          "type": "stats",
+          "items": [
+            {
+              "value": "0.737562",
+              "label": "ft-lb in one Nm (from NIST SP 811)",
+              "tone": "teal"
+            },
+            {
+              "value": "1.355818",
+              "label": "Nm in one ft-lb, going back",
+              "tone": "teal"
+            },
+            {
+              "value": "+35.6%",
+              "label": "too tight on the wrong scale",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Rule:",
+      "text": "Set wheel nuts to the figure in your owner's manual, on the matching scale.",
+      "tone": "gray"
+    }
+  ],
+  "source": "NIST SP 811 Appendix B.8 (1 lbf·ft = 1.355818 N·m); conversions are our arithmetic"
+}
