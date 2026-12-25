@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/honda-cr-v-mpg-city-vs-highway-savings.webp",
+  "slug": "honda-cr-v-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Honda CR-V Hybrid vs gas CR-V, 2026-2027",
+  "title": "The CR-V Hybrid saves $642 in town, $130 on highways",
+  "subtitle": "Yearly fuel savings over the gas CR-V with the same drive, for 15,000 miles at AAA's $3.434 average (Dec 12, 2026).",
+  "blocks": [
+    {
+      "title": "Saved per year, by where you drive (gas MPG to hybrid MPG)",
+      "type": "bars",
+      "unit": "",
+      "max": 860,
+      "items": [
+        {
+          "label": "FWD, all city",
+          "value": 642,
+          "text": "$642 (28 to 43 MPG)",
+          "tone": "ok"
+        },
+        {
+          "label": "FWD, EPA combined",
+          "value": 429,
+          "text": "$429 (30 to 40 MPG)",
+          "tone": "teal"
+        },
+        {
+          "label": "FWD, all highway",
+          "value": 130,
+          "text": "$130 (33 to 36 MPG)",
+          "tone": "warn"
+        },
+        {
+          "label": "AWD, all city",
+          "value": 620,
+          "text": "$620 (27 to 40 MPG)",
+          "tone": "ok"
+        },
+        {
+          "label": "AWD, EPA combined",
+          "value": 384,
+          "text": "$384 (29 to 37 MPG)",
+          "tone": "teal"
+        },
+        {
+          "label": "AWD, all highway",
+          "value": 147,
+          "text": "$147 (31 to 34 MPG)",
+          "tone": "warn"
+        },
+        {
+          "label": "TrailSport, all highway",
+          "value": 101,
+          "text": "$101 (31 to 33 MPG)",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); AAA regular, Dec 12, 2026. Savings: our arithmetic"
+}

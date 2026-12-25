@@ -1,0 +1,213 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/honda-cr-v-mpg-infographic.webp",
+  "slug": "honda-cr-v-mpg",
+  "kicker": "Honda CR-V gas mileage",
+  "title": "Honda CR-V gas mileage, 1997-2027: gas, hybrid and what the gap is worth",
+  "subtitle": "What 94 gasoline ratings show about model years, city and highway driving, rival hybrids and a fair price gap.",
+  "hero": {
+    "value": "40 MPG",
+    "label": "EPA combined rating of the 2026-2027 CR-V Hybrid with front-wheel drive; the gas CR-V is rated 30",
+    "note": "With AWD: 37 for the hybrid, 35 for the TrailSport and 29 for the gas model. Over 15,000 miles the front-drive hybrid uses 125 fewer gallons, worth $429 at AAA's $3.434 average on Dec 12, 2026 (our arithmetic)"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Best front-drive rating by model year",
+      "icon": "car",
+      "unit": "",
+      "max": 46,
+      "items": [
+        {
+          "label": "1998, 2.0L",
+          "value": 21,
+          "text": "21",
+          "tone": "red"
+        },
+        {
+          "label": "2002, 2.4L",
+          "value": 23,
+          "text": "23",
+          "tone": "red"
+        },
+        {
+          "label": "2010, 2.4L",
+          "value": 24,
+          "text": "24",
+          "tone": "amber"
+        },
+        {
+          "label": "2012, 2.4L",
+          "value": 26,
+          "text": "26",
+          "tone": "amber"
+        },
+        {
+          "label": "2015, 2.4L with CVT",
+          "value": 29,
+          "text": "29",
+          "tone": "cyan"
+        },
+        {
+          "label": "2017, 1.5L turbo",
+          "value": 30,
+          "text": "30",
+          "tone": "blue"
+        },
+        {
+          "label": "2027, 1.5L turbo",
+          "value": 30,
+          "text": "30",
+          "tone": "blue"
+        },
+        {
+          "label": "2023-2027 Hybrid",
+          "value": 40,
+          "text": "40",
+          "tone": "green"
+        }
+      ],
+      "note": "EPA combined MPG. A new gas CR-V saves only $59 of gas a year over a 2015 model: 29 against 30 MPG, 15,000 miles (our arithmetic)."
+    },
+    {
+      "type": "compare",
+      "title": "Same hybrid, two very different savings",
+      "icon": "dollar",
+      "left": {
+        "title": "15,000 city miles",
+        "icon": "check",
+        "value": "$642 saved",
+        "points": [
+          "Gas CR-V: 28 MPG city",
+          "CR-V Hybrid: 43 MPG city",
+          "186.9 gallons saved"
+        ]
+      },
+      "right": {
+        "title": "15,000 highway miles",
+        "icon": "clock",
+        "value": "$130 saved",
+        "points": [
+          "Gas CR-V: 33 MPG highway",
+          "CR-V Hybrid: 36 MPG highway",
+          "37.9 gallons saved"
+        ]
+      },
+      "note": "Front-wheel drive, 2026-2027. The TrailSport Hybrid is also rated 33 MPG on the highway."
+    },
+    {
+      "type": "bars",
+      "title": "Compact hybrid SUVs with AWD: best combined MPG",
+      "icon": "layers",
+      "unit": "",
+      "max": 48,
+      "items": [
+        {
+          "label": "Toyota RAV4 (2026)",
+          "value": 42,
+          "text": "42",
+          "tone": "green"
+        },
+        {
+          "label": "Ford Escape (2026)",
+          "value": 39,
+          "text": "39",
+          "tone": "green"
+        },
+        {
+          "label": "Mazda CX-50 (2026)",
+          "value": 38,
+          "text": "38",
+          "tone": "cyan"
+        },
+        {
+          "label": "Hyundai Tucson (2026)",
+          "value": 38,
+          "text": "38",
+          "tone": "cyan"
+        },
+        {
+          "label": "Honda CR-V (2027)",
+          "value": 37,
+          "text": "37",
+          "tone": "blue"
+        },
+        {
+          "label": "Jeep Cherokee (2026)",
+          "value": 37,
+          "text": "37",
+          "tone": "cyan"
+        },
+        {
+          "label": "Subaru Forester (2027)",
+          "value": 36,
+          "text": "36",
+          "tone": "amber"
+        },
+        {
+          "label": "Kia Sportage (2027)",
+          "value": 35,
+          "text": "35",
+          "tone": "amber"
+        }
+      ],
+      "note": "Newest rated model year; plug-in hybrids left out. Among gas models with AWD, the CR-V ties the Rogue and Forester for first at 29 MPG."
+    },
+    {
+      "type": "table",
+      "title": "The most extra a CR-V Hybrid is worth on fuel",
+      "icon": "dollar",
+      "columns": [
+        "State",
+        "Regular",
+        "Saved a year",
+        "Over 8 years"
+      ],
+      "rows": [
+        [
+          "Hawaii",
+          "$5.543",
+          "$693",
+          "$5,543"
+        ],
+        [
+          "California",
+          "$5.222",
+          "$653",
+          "$5,222"
+        ],
+        [
+          "US average",
+          "$3.434",
+          "$429",
+          "$3,434"
+        ],
+        [
+          "Texas",
+          "$2.971",
+          "$371",
+          "$2,971"
+        ],
+        [
+          "Ohio",
+          "$2.887",
+          "$361",
+          "$2,887"
+        ]
+      ],
+      "note": "Front-wheel drive, 15,000 miles a year, AAA prices on Dec 12, 2026 (our arithmetic). 120,000 miles save exactly 1,000 gallons, so the last column is 1,000 times the pump price."
+    },
+    {
+      "type": "fact",
+      "title": "Some rating changes never happened in the lab",
+      "icon": "eye",
+      "tone": "amber",
+      "text": "The 2026 gas CR-V with front-wheel drive lost 1 MPG on its highway label, 34 to 33, while EPA's unadjusted lab result rose from 49.0 to 49.5. The 2023 AWD hybrid's drop from 35 to 34 was real: its lab result fell 5.4%."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026",
+    "Savings and break-even figures: Get Eco Driver arithmetic"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "file": "../assets/images/oil-change-interval-normal-vs-severe.webp",
+  "slug": "oil-change-interval",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Oil change interval",
+  "title": "Severe driving halves some oil intervals, not others",
+  "subtitle": "Miles or months, whichever comes first, from each maker's US manual or schedule.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Normal driving",
+          "type": "bars",
+          "unit": "",
+          "max": 10000,
+          "items": [
+            {
+              "label": "Nissan Altima",
+              "value": 10000,
+              "text": "10,000 mi / 12 mo",
+              "tone": "teal"
+            },
+            {
+              "label": "Mazda CX-5 (2026)",
+              "value": 10000,
+              "text": "10,000 mi / 12 mo",
+              "tone": "teal"
+            },
+            {
+              "label": "Hyundai Tucson",
+              "value": 8000,
+              "text": "8,000 mi / 12 mo",
+              "tone": "teal"
+            },
+            {
+              "label": "Hyundai Sonata Hybrid",
+              "value": 8000,
+              "text": "8,000 mi / 12 mo",
+              "tone": "teal"
+            },
+            {
+              "label": "Nissan Rogue Plug-in",
+              "value": 7500,
+              "text": "7,500 mi / 6 mo",
+              "tone": "teal"
+            },
+            {
+              "label": "Subaru (2025)",
+              "value": 6000,
+              "text": "6,000 mi / 6 mo",
+              "tone": "teal"
+            }
+          ]
+        },
+        {
+          "title": "Severe driving",
+          "type": "bars",
+          "unit": "",
+          "max": 10000,
+          "items": [
+            {
+              "label": "Nissan Altima",
+              "value": 10000,
+              "text": "10,000 mi / 12 mo",
+              "tone": "gray"
+            },
+            {
+              "label": "Mazda CX-5 (2026)",
+              "value": 5000,
+              "text": "5,000 mi / 6 mo",
+              "tone": "warn"
+            },
+            {
+              "label": "Hyundai Tucson",
+              "value": 5000,
+              "text": "5,000 mi / 6 mo",
+              "tone": "warn"
+            },
+            {
+              "label": "Hyundai Sonata Hybrid",
+              "value": 3000,
+              "text": "3,000 mi / 6 mo",
+              "tone": "warn"
+            },
+            {
+              "label": "Nissan Rogue Plug-in",
+              "value": 3750,
+              "text": "3,750 mi / 3 mo",
+              "tone": "warn"
+            },
+            {
+              "label": "Subaru (2025)",
+              "value": 3000,
+              "text": "3,000 mi / 3 mo",
+              "tone": "warn"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": "Owner's manuals and schedules of Nissan, Mazda, Hyundai and Subaru, model years 2025-2026 (read December 2026)"
+}

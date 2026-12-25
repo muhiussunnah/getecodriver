@@ -1,0 +1,182 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/oil-change-interval-infographic.webp",
+  "slug": "oil-change-interval",
+  "kicker": "Oil change interval",
+  "title": "Oil change interval by make: normal, severe and the months limit",
+  "subtitle": "From 60 US owner's manuals and official schedules, December 2026.",
+  "hero": {
+    "value": "8,000",
+    "label": "miles or 12 months: the median normal interval across 67 car and engine entries",
+    "note": "Severe driving: median 5,000 miles, mostly with 6 months"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Interval by make",
+      "icon": "drop",
+      "columns": [
+        "Make",
+        "Normal",
+        "Severe"
+      ],
+      "rows": [
+        [
+          "Hyundai, Kia (most)",
+          "8,000 mi / 12 mo",
+          "5,000 mi / 6 mo"
+        ],
+        [
+          "Mazda (most 2026)",
+          "Up to 10,000 mi / 12 mo",
+          "5,000 mi / 6 mo"
+        ],
+        [
+          "Nissan Altima, Sentra",
+          "10,000 mi / 12 mo",
+          "Same"
+        ],
+        [
+          "Nissan Rogue",
+          "7,500 mi / 12 mo",
+          "Same"
+        ],
+        [
+          "Subaru",
+          "6,000 mi / 6 mo",
+          "3,000 mi / 3 mo"
+        ],
+        [
+          "Volkswagen (2025)",
+          "10,000 mi / 12 mo",
+          "Sooner, no number"
+        ],
+        [
+          "Ford, Ram, most Jeeps",
+          "Up to 10,000 mi / 12 mo",
+          "Monitor decides"
+        ],
+        [
+          "Chevrolet, GMC",
+          "Monitor / 12 mo",
+          "Monitor decides"
+        ]
+      ],
+      "note": "\"Up to\" means a monitor can call the change earlier."
+    },
+    {
+      "type": "compare",
+      "title": "Gas and plug-in versions can differ",
+      "icon": "car",
+      "left": {
+        "title": "Nissan Rogue (gas)",
+        "value": "12 mo",
+        "caption": "or 7,500 miles",
+        "tone": "blue",
+        "points": [
+          "Severe: the same interval",
+          "One change a year at low miles"
+        ]
+      },
+      "right": {
+        "title": "Rogue Plug-in Hybrid",
+        "value": "6 mo",
+        "caption": "or 7,500 miles",
+        "tone": "navy",
+        "points": [
+          "Severe: 3,750 mi or 3 months",
+          "Two changes a year at low miles"
+        ]
+      }
+    },
+    {
+      "type": "bars",
+      "title": "Months come first below this many miles a month",
+      "icon": "clock",
+      "unit": "",
+      "max": 1300,
+      "items": [
+        {
+          "label": "Frontier, Versa (7,500 / 6 mo)",
+          "value": 1250,
+          "text": "1,250",
+          "tone": "amber"
+        },
+        {
+          "label": "Subaru (6,000 / 6 mo)",
+          "value": 1000,
+          "text": "1,000",
+          "tone": "amber"
+        },
+        {
+          "label": "VW, Altima (10,000 / 12 mo)",
+          "value": 833,
+          "text": "833",
+          "tone": "blue"
+        },
+        {
+          "label": "Hyundai, Kia (8,000 / 12 mo)",
+          "value": 667,
+          "text": "667",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "What the manuals show",
+      "icon": "layers",
+      "items": [
+        {
+          "value": "37.5%",
+          "label": "median severe cut",
+          "icon": "clock",
+          "tone": "navy"
+        },
+        {
+          "value": "9 of 53",
+          "label": "entries have no cut at all",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "10 of 12",
+          "label": "hybrid and gas pairs share the normal interval",
+          "icon": "car",
+          "tone": "blue"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Find your own due date",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Open the maintenance table",
+          "text": "Note four numbers: miles and months, normal and severe.",
+          "icon": "eye"
+        },
+        {
+          "title": "Read the severe list",
+          "text": "Short trips count in some manuals and not in others.",
+          "icon": "eye"
+        },
+        {
+          "title": "Add both limits",
+          "text": "Count miles and months from the last change.",
+          "icon": "clock"
+        },
+        {
+          "title": "Use the earlier one",
+          "text": "If the car shows a service message first, follow it.",
+          "icon": "check"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "US owner's manuals and schedules of 14 makers, model years 2025-2027 (listed in the article)",
+    "Get Eco Driver arithmetic"
+  ]
+}
