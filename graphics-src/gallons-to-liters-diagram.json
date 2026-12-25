@@ -1,0 +1,92 @@
+{
+  "file": "../assets/images/gallons-to-liters-common-values.webp",
+  "slug": "gallons-to-liters",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Gallons to liters",
+  "title": "10 US gallons is 37.85 liters",
+  "subtitle": "Common fuel amounts converted with the NIST factor: liters = US gallons × 3.785412 (our arithmetic).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "US gallons in liters",
+          "type": "bars",
+          "unit": " L",
+          "max": 175,
+          "items": [
+            {
+              "label": "1 gal",
+              "value": 3.79,
+              "tone": "teal",
+              "text": "3.79 L"
+            },
+            {
+              "label": "5 gal",
+              "value": 18.93,
+              "tone": "teal",
+              "text": "18.93 L"
+            },
+            {
+              "label": "10 gal",
+              "value": 37.85,
+              "tone": "teal",
+              "text": "37.85 L"
+            },
+            {
+              "label": "14 gal",
+              "value": 53.0,
+              "tone": "ok",
+              "text": "53.00 L"
+            },
+            {
+              "label": "20 gal",
+              "value": 75.71,
+              "tone": "teal",
+              "text": "75.71 L"
+            },
+            {
+              "label": "36 gal",
+              "value": 136.27,
+              "tone": "warn",
+              "text": "136.27 L"
+            }
+          ]
+        },
+        {
+          "title": "The numbers behind it",
+          "type": "stats",
+          "items": [
+            {
+              "value": "3.785412",
+              "label": "liters in one US gallon, from NIST Handbook 44",
+              "tone": "teal"
+            },
+            {
+              "value": "0.264172",
+              "label": "US gallons in one liter, going back",
+              "tone": "teal"
+            },
+            {
+              "value": "$0.907",
+              "label": "per liter at $3.434 a gallon",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Tanks:",
+      "text": "14 gallons is a 2027 Honda CR-V tank, and 36 gallons is the tank on most versions of the 2027 Ford F-150.",
+      "tone": "gray"
+    }
+  ],
+  "source": "NIST Handbook 44, Appendix C; AAA US average for regular, December 12, 2026; Honda and Ford tank sizes"
+}

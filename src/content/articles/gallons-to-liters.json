@@ -1,0 +1,944 @@
+{
+  "slug": "gallons-to-liters",
+  "title": "Conversion for Gallons to Liters: Chart, Car Tanks, Gas per Liter",
+  "categorySlug": "fuel-economy-and-hypermiling",
+  "categoryName": "Fuel Economy & Hypermiling",
+  "type": "info",
+  "calculator": "volume-price",
+  "calculatorOptions": {
+    "title": "Gallons to liters and price per liter converter",
+    "from": "usgal",
+    "to": "l",
+    "value": 14,
+    "price": 3.434,
+    "per": "usgal",
+    "otherName": "the other currency",
+    "help": "Type an amount of fuel and a pump price. You get the liters, the price per liter and the cost of the fill. Pick liters in the \"From unit\" box to go the other way.",
+    "note": "One US gallon is 3.785411784 liters (NIST Handbook 44) and one imperial gallon is 4.54609 liters (NIST SP 811). The starting values are examples: 14 gallons is the tank of the 2027 Honda CR-V, and $3.434 is AAA's US average for regular on December 12, 2026. Tank sizes come from the makers' manuals and specifications. Prices and exchange rates change daily, so type today's figures for a real fill-up.",
+    "tanksLabel": "Vehicle (US model)",
+    "tanksHelp": "<b>Fill in a tank.</b> Pick a vehicle to set the amount to its full tank.",
+    "tanks": [
+      {
+        "name": "Chevrolet Blazer (2026, FWD)",
+        "value": 19.4,
+        "source": "2026 Chevrolet owner's manual",
+        "note": "The maker prints 73.4 L."
+      },
+      {
+        "name": "Chevrolet Blazer (2026, AWD)",
+        "value": 21.7,
+        "source": "2026 Chevrolet owner's manual",
+        "note": "The maker prints 82.1 L."
+      },
+      {
+        "name": "Chevrolet Colorado (2026)",
+        "value": 21.5,
+        "source": "2026 Chevrolet owner's manual",
+        "note": "The maker prints 81.4 L."
+      },
+      {
+        "name": "Chevrolet Equinox (2026, FWD)",
+        "value": 14.8,
+        "source": "2026 Chevrolet owner's manual",
+        "note": "The maker prints 56 L."
+      },
+      {
+        "name": "Chevrolet Equinox (2026, AWD)",
+        "value": 15.6,
+        "source": "2026 Chevrolet owner's manual",
+        "note": "The maker prints 59 L."
+      },
+      {
+        "name": "Chevrolet Silverado 1500 (2026, short or standard bed)",
+        "value": 24.0,
+        "source": "2026 Chevrolet owner's manual",
+        "note": "The maker prints 90.8 L."
+      },
+      {
+        "name": "Chevrolet Silverado 1500 (2026, long bed)",
+        "value": 28.3,
+        "source": "2026 Chevrolet owner's manual",
+        "note": "The maker prints 107.1 L."
+      },
+      {
+        "name": "Chevrolet Silverado 2500HD/3500HD (2026, gas, standard or long bed)",
+        "value": 36.0,
+        "source": "2026 Chevrolet owner's manual",
+        "note": "The maker prints 136.3 L."
+      },
+      {
+        "name": "Chevrolet Suburban (2026)",
+        "value": 28.0,
+        "source": "2026 Chevrolet owner's manual",
+        "note": "The maker prints 106 L."
+      },
+      {
+        "name": "Chevrolet Tahoe (2026)",
+        "value": 24.0,
+        "source": "2026 Chevrolet owner's manual",
+        "note": "The maker prints 90.8 L."
+      },
+      {
+        "name": "Ford Bronco Sport (2027)",
+        "value": 15.7,
+        "source": "2027 Ford owner's manual",
+        "note": "The maker prints 59.5 L."
+      },
+      {
+        "name": "Ford Expedition (2026)",
+        "value": 23.6,
+        "source": "2026 Ford owner's manual",
+        "note": "The maker prints 89.3 L."
+      },
+      {
+        "name": "Ford Expedition MAX (2026)",
+        "value": 27.8,
+        "source": "2026 Ford owner's manual",
+        "note": "The maker prints 105.2 L."
+      },
+      {
+        "name": "Ford Explorer (2026, 2.3L)",
+        "value": 17.9,
+        "source": "2026 Ford owner's manual",
+        "note": "The maker prints 67.8 L."
+      },
+      {
+        "name": "Ford Explorer (2026, 3.0L)",
+        "value": 20.2,
+        "source": "2026 Ford owner's manual",
+        "note": "The maker prints 76.5 L."
+      },
+      {
+        "name": "Ford F-150 (2027, 122.4-in wheelbase)",
+        "value": 25.0,
+        "source": "2027 Ford owner's manual",
+        "note": "The maker prints 94.6 L. Ford's specification sheet lists 23 gallons for this truck."
+      },
+      {
+        "name": "Ford F-150 (2027, all other wheelbases)",
+        "value": 36.0,
+        "source": "2027 Ford owner's manual",
+        "note": "The maker prints 136.3 L."
+      },
+      {
+        "name": "Ford F-150 PowerBoost hybrid (2027)",
+        "value": 30.6,
+        "source": "2027 Ford owner's manual",
+        "note": "The maker prints 115.8 L."
+      },
+      {
+        "name": "Ford Maverick (2027, EcoBoost)",
+        "value": 16.5,
+        "source": "2027 Ford owner's manual",
+        "note": "The maker prints 62.4 L."
+      },
+      {
+        "name": "Ford Maverick Hybrid (2027)",
+        "value": 13.8,
+        "source": "2027 Ford owner's manual",
+        "note": "The maker prints 52.2 L."
+      },
+      {
+        "name": "Ford Mustang (2026)",
+        "value": 16.0,
+        "source": "2026 Ford owner's manual",
+        "note": "The maker prints 60.5 L."
+      },
+      {
+        "name": "Honda Accord (2027)",
+        "value": 14.8,
+        "source": "2027 Honda specifications"
+      },
+      {
+        "name": "Honda Accord Hybrid (2027)",
+        "value": 12.8,
+        "source": "2027 Honda specifications"
+      },
+      {
+        "name": "Honda CR-V (2027, gas and hybrid)",
+        "value": 14.0,
+        "source": "2027 Honda specifications"
+      },
+      {
+        "name": "Honda Civic Hybrid (2027)",
+        "value": 10.6,
+        "source": "2027 Honda specifications"
+      },
+      {
+        "name": "Honda Civic Sedan (2027)",
+        "value": 12.4,
+        "source": "2027 Honda specifications"
+      },
+      {
+        "name": "Honda HR-V (2027)",
+        "value": 14.0,
+        "source": "2027 Honda specifications"
+      },
+      {
+        "name": "Honda Odyssey (2027)",
+        "value": 19.5,
+        "source": "2027 Honda specifications"
+      },
+      {
+        "name": "Honda Pilot (2026)",
+        "value": 18.5,
+        "source": "2026 Honda specifications"
+      },
+      {
+        "name": "Honda Ridgeline (2026)",
+        "value": 19.5,
+        "source": "2026 Honda specifications"
+      },
+      {
+        "name": "Hyundai Elantra (2026)",
+        "value": 12.4,
+        "source": "2026 Hyundai specification page"
+      },
+      {
+        "name": "Hyundai Elantra Hybrid (2026)",
+        "value": 11.0,
+        "source": "2026 Hyundai specification page"
+      },
+      {
+        "name": "Hyundai Kona (2027, 2.0L)",
+        "value": 12.4,
+        "source": "2027 Hyundai specification page"
+      },
+      {
+        "name": "Hyundai Kona (2027, 1.6L turbo)",
+        "value": 13.2,
+        "source": "2027 Hyundai specification page"
+      },
+      {
+        "name": "Hyundai Palisade (2027)",
+        "value": 19.0,
+        "source": "2027 Hyundai specification page"
+      },
+      {
+        "name": "Hyundai Santa Fe (2027)",
+        "value": 17.7,
+        "source": "2027 Hyundai specification page"
+      },
+      {
+        "name": "Hyundai Sonata (2027)",
+        "value": 15.9,
+        "source": "2027 Hyundai specification page"
+      },
+      {
+        "name": "Hyundai Sonata Hybrid (2027)",
+        "value": 13.2,
+        "source": "2027 Hyundai specification page"
+      },
+      {
+        "name": "Hyundai Tucson (2026)",
+        "value": 14.3,
+        "source": "2026 Hyundai specification page"
+      },
+      {
+        "name": "Hyundai Tucson Hybrid (2026)",
+        "value": 13.7,
+        "source": "2026 Hyundai specification page"
+      },
+      {
+        "name": "Hyundai Venue (2027)",
+        "value": 11.9,
+        "source": "2027 Hyundai specification page"
+      },
+      {
+        "name": "Jeep Compass (2025)",
+        "value": 13.5,
+        "source": "2025 Jeep owner's manual",
+        "note": "The maker prints 51 L."
+      },
+      {
+        "name": "Jeep Grand Cherokee (2026)",
+        "value": 23.0,
+        "source": "2026 Jeep owner's manual",
+        "note": "The maker prints 87 L."
+      },
+      {
+        "name": "Jeep Grand Cherokee 4xe (2026)",
+        "value": 19.0,
+        "source": "2026 Jeep owner's manual",
+        "note": "The maker prints 71.9 L."
+      },
+      {
+        "name": "Jeep Wrangler (2026, two-door)",
+        "value": 17.5,
+        "source": "2026 Jeep owner's manual",
+        "note": "The maker prints 66 L."
+      },
+      {
+        "name": "Jeep Wrangler (2026, four-door)",
+        "value": 21.5,
+        "source": "2026 Jeep owner's manual",
+        "note": "The maker prints 81 L."
+      },
+      {
+        "name": "Jeep Wrangler 4xe (2026)",
+        "value": 17.2,
+        "source": "2026 Jeep owner's manual",
+        "note": "The maker prints 65 L."
+      },
+      {
+        "name": "Kia K4 (2027)",
+        "value": 12.4,
+        "source": "2027 Kia specification page"
+      },
+      {
+        "name": "Kia K5 (2027)",
+        "value": 15.8,
+        "source": "2027 Kia specification page"
+      },
+      {
+        "name": "Kia Niro Hybrid (2027)",
+        "value": 11.1,
+        "source": "2027 Kia specification page"
+      },
+      {
+        "name": "Kia Seltos (2027)",
+        "value": 13.2,
+        "source": "2027 Kia specification page"
+      },
+      {
+        "name": "Kia Sorento (2027)",
+        "value": 17.7,
+        "source": "2027 Kia specification page"
+      },
+      {
+        "name": "Kia Sportage (2027)",
+        "value": 14.3,
+        "source": "2027 Kia specification page"
+      },
+      {
+        "name": "Kia Sportage Hybrid (2027)",
+        "value": 13.7,
+        "source": "2027 Kia specification page"
+      },
+      {
+        "name": "Kia Telluride (2027)",
+        "value": 19.0,
+        "source": "2027 Kia specification page"
+      },
+      {
+        "name": "Mazda CX-5 (2027)",
+        "value": 15.3,
+        "source": "2027 Mazda specification deck",
+        "note": "The maker prints 58 L."
+      },
+      {
+        "name": "Mazda CX-50 (2026)",
+        "value": 15.9,
+        "source": "2026 Mazda specification deck",
+        "note": "The maker prints 60 L."
+      },
+      {
+        "name": "Mazda CX-50 Hybrid (2026)",
+        "value": 14.5,
+        "source": "2026 Mazda specification deck",
+        "note": "The maker prints 55 L."
+      },
+      {
+        "name": "Nissan Altima (2026, AWD)",
+        "value": 16.0,
+        "source": "2026 Nissan owner's manual",
+        "note": "The maker prints 60.6 L."
+      },
+      {
+        "name": "Nissan Altima (2026, FWD)",
+        "value": 16.25,
+        "source": "2026 Nissan owner's manual",
+        "note": "The maker prints 61.3 L."
+      },
+      {
+        "name": "Nissan Armada (2026)",
+        "value": 23.625,
+        "source": "2026 Nissan owner's manual",
+        "note": "The maker prints 89.3 L."
+      },
+      {
+        "name": "Nissan Frontier (2026)",
+        "value": 21.125,
+        "source": "2026 Nissan owner's manual",
+        "note": "The maker prints 80 L."
+      },
+      {
+        "name": "Nissan Kicks (2026, FWD)",
+        "value": 11.875,
+        "source": "2026 Nissan owner's manual",
+        "note": "The maker prints 45 L."
+      },
+      {
+        "name": "Nissan Kicks (2026, AWD)",
+        "value": 12.375,
+        "source": "2026 Nissan owner's manual",
+        "note": "The maker prints 47 L."
+      },
+      {
+        "name": "Nissan Murano (2026)",
+        "value": 18.75,
+        "source": "2026 Nissan owner's manual",
+        "note": "The maker prints 70.8 L."
+      },
+      {
+        "name": "Nissan Pathfinder (2026)",
+        "value": 18.5,
+        "source": "2026 Nissan owner's manual",
+        "note": "The maker prints 70 L."
+      },
+      {
+        "name": "Nissan Rogue (2026)",
+        "value": 14.5,
+        "source": "2026 Nissan owner's manual",
+        "note": "The maker prints 55 L."
+      },
+      {
+        "name": "Nissan Sentra (2026)",
+        "value": 12.375,
+        "source": "2026 Nissan owner's manual",
+        "note": "The maker prints 47 L."
+      },
+      {
+        "name": "Ram 1500 Crew Cab (2026, smaller tank)",
+        "value": 26.0,
+        "source": "2026 Ram owner's manual",
+        "note": "The maker prints 98 L."
+      },
+      {
+        "name": "Ram 1500 Crew Cab (2026, larger tank)",
+        "value": 33.0,
+        "source": "2026 Ram owner's manual",
+        "note": "The maker prints 124.9 L."
+      },
+      {
+        "name": "Ram 2500/3500 gas (2026, short bed)",
+        "value": 31.0,
+        "source": "2026 Ram owner's manual",
+        "note": "The maker prints 117 L."
+      },
+      {
+        "name": "Ram 2500/3500 gas (2026, long bed)",
+        "value": 32.0,
+        "source": "2026 Ram owner's manual",
+        "note": "The maker prints 121 L."
+      },
+      {
+        "name": "Ram 2500/3500 gas (2026, Crew Cab long bed, optional tank)",
+        "value": 50.0,
+        "source": "2026 Ram owner's manual",
+        "note": "The maker prints 189 L."
+      },
+      {
+        "name": "Toyota Tacoma (2027, gas and hybrid)",
+        "value": 18.2,
+        "source": "2027 Toyota product information"
+      }
+    ],
+    "pricesLabel": "State or Canadian city",
+    "pricesHelp": "<b>Fill in a price.</b> Pick a place to set the pump price, its unit and, for Canada, the exchange rate.",
+    "prices": [
+      {
+        "name": "US average, regular",
+        "price": 3.434,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "US average, diesel",
+        "price": 5.303,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Alabama, regular",
+        "price": 3.129,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Alaska, regular",
+        "price": 3.947,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Arizona, regular",
+        "price": 3.634,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Arkansas, regular",
+        "price": 2.94,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "California, regular",
+        "price": 5.222,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Colorado, regular",
+        "price": 3.124,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Connecticut, regular",
+        "price": 3.618,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Delaware, regular",
+        "price": 3.3,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "District of Columbia, regular",
+        "price": 3.894,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Florida, regular",
+        "price": 3.329,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Georgia, regular",
+        "price": 2.945,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Hawaii, regular",
+        "price": 5.543,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Idaho, regular",
+        "price": 3.307,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Illinois, regular",
+        "price": 3.635,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Indiana, regular",
+        "price": 3.451,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Iowa, regular",
+        "price": 3.003,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Kansas, regular",
+        "price": 3.054,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Kentucky, regular",
+        "price": 3.122,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Louisiana, regular",
+        "price": 3.066,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Maine, regular",
+        "price": 3.495,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Maryland, regular",
+        "price": 3.366,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Massachusetts, regular",
+        "price": 3.506,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Michigan, regular",
+        "price": 3.547,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Minnesota, regular",
+        "price": 3.118,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Mississippi, regular",
+        "price": 3.164,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Missouri, regular",
+        "price": 3.006,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Montana, regular",
+        "price": 3.315,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Nebraska, regular",
+        "price": 3.152,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Nevada, regular",
+        "price": 4.38,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "New Hampshire, regular",
+        "price": 3.486,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "New Jersey, regular",
+        "price": 3.529,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "New Mexico, regular",
+        "price": 3.264,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "New York, regular",
+        "price": 3.741,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "North Carolina, regular",
+        "price": 3.211,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "North Dakota, regular",
+        "price": 3.131,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Ohio, regular",
+        "price": 2.887,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Oklahoma, regular",
+        "price": 2.909,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Oregon, regular",
+        "price": 3.887,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Pennsylvania, regular",
+        "price": 3.764,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Rhode Island, regular",
+        "price": 3.411,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "South Carolina, regular",
+        "price": 3.165,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "South Dakota, regular",
+        "price": 3.054,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Tennessee, regular",
+        "price": 3.102,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Texas, regular",
+        "price": 2.971,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Utah, regular",
+        "price": 3.322,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Vermont, regular",
+        "price": 3.668,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Virginia, regular",
+        "price": 3.382,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Washington, regular",
+        "price": 4.242,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "West Virginia, regular",
+        "price": 3.41,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Wisconsin, regular",
+        "price": 3.076,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Wyoming, regular",
+        "price": 3.394,
+        "source": "AAA, December 12, 2026"
+      },
+      {
+        "name": "Canada average, regular",
+        "price": 150.0,
+        "per": "cl",
+        "currency": "other",
+        "rate": 1.4371,
+        "source": "Natural Resources Canada and Bank of Canada, December 11, 2026"
+      },
+      {
+        "name": "Calgary, Canada, regular",
+        "price": 119.2,
+        "per": "cl",
+        "currency": "other",
+        "rate": 1.4371,
+        "source": "Natural Resources Canada and Bank of Canada, December 11, 2026"
+      },
+      {
+        "name": "Halifax, Canada, regular",
+        "price": 151.7,
+        "per": "cl",
+        "currency": "other",
+        "rate": 1.4371,
+        "source": "Natural Resources Canada and Bank of Canada, December 11, 2026"
+      },
+      {
+        "name": "Toronto, Canada, regular",
+        "price": 151.0,
+        "per": "cl",
+        "currency": "other",
+        "rate": 1.4371,
+        "source": "Natural Resources Canada and Bank of Canada, December 11, 2026"
+      }
+    ]
+  },
+  "description": "Convert gallons to liters: multiply by 3.785412, so 10 gallons is 37.85 L. Charts both ways, 74 US fuel tanks in liters and gas prices per liter by state.",
+  "datePublished": "2027-01-14T10:57:00+00:00",
+  "dateModified": "2027-01-14T10:57:00+00:00",
+  "readTime": "11 min read",
+  "products": [
+    {
+      "key": "scepter-smartcontrol-2-gallon-gas-can",
+      "score": 9.4,
+      "bestFor": "Carrying 2 gallons (7.57 liters) of spare fuel"
+    },
+    {
+      "key": "scangauge-3",
+      "score": 9.2,
+      "bestFor": "Seeing live MPG between fill-ups"
+    },
+    {
+      "key": "obdlink-mx-plus",
+      "score": 9.0
+    }
+  ],
+  "intro": "<p>This converter turns gallons into liters and a price per gallon into a price per liter in one step. It also fills in the fuel tank of 74 US vehicle versions, the average gas price in any state and a Canadian pump price.</p><p>The sum itself is short: multiply US gallons by 3.785412. We added what a bare chart leaves out, which is how big real tanks are in liters and what each state pays per liter. Fuel cans need the same sum: a {{link:scepter-smartcontrol-2-gallon-gas-can|2-gallon gas can}} holds 7.57 liters.</p>",
+  "directAnswer": "To convert US gallons to liters, multiply by 3.785412, the NIST figure. One gallon is 3.79 liters, 5 gallons is 18.93, 10 gallons is 37.85 and 20 gallons is 75.71. To go back, divide liters by 3.785412. A price works the other way: AAA's US average of $3.434 a gallon on December 12, 2026 is $0.907 a liter. An imperial (UK) gallon is larger, at 4.54609 liters.",
+  "keyTakeaways": [
+    "<b>Formula:</b> liters = US gallons × 3.785412, and gallons = liters × 0.264172 (from the NIST factor).",
+    "<b>Real tanks:</b> 74 US tank sizes run from 40.1 to 189.3 liters. The median car holds 49.2 liters and the median pickup 98.4 (our analysis of maker specifications).",
+    "<b>Price per liter:</b> regular averaged $0.907 a liter in the US on December 12, 2026, from $0.763 in Ohio to $1.464 in Hawaii (our arithmetic from AAA prices).",
+    "<b>Canada:</b> 150.0 cents per litre on December 11, 2026 was US$3.95 per gallon, 15% above the US average (our arithmetic).",
+    "<b>UK gallon:</b> it is 20.1% larger than the US gallon, so 14 gallons is 53.00 liters in one and 63.65 in the other."
+  ],
+  "sections": [
+    {
+      "heading": "How do you convert gallons to liters?",
+      "content": "<p>Multiply US gallons by 3.785412. NIST Handbook 44 lists the US gallon as exactly 231 cubic inches, which is 3.785411784 liters. So 10 gallons is 37.85 liters.</p><p><b>Formula:</b> liters = US gallons × 3.785412</p><p><b>Worked example (our arithmetic):</b> the 2027 Honda CR-V has a 14-gallon tank.</p><ol><li>Take the gallons: 14.</li><li>Multiply: 14 × 3.785412 = 53.00 liters.</li><li>To check, go back: 53.00 ÷ 3.785412 = 14.00 gallons.</li></ol><p>A price goes the other way, because a liter is the smaller unit. Divide dollars per gallon by 3.785412 to get dollars per liter. At $3.434 a gallon, AAA's US average for regular on December 12, 2026, gas is $0.907 a liter.</p><p>The converter below does both sums at once. It works between US gallons, imperial gallons and liters, and it prices the amount you type. It can also fill in the tank of 74 US vehicle versions, the AAA average for any state, or a Canadian pump price with its exchange rate.</p>"
+    },
+    {
+      "heading": "How many liters are in 1, 5, 10 or 20 gallons?",
+      "content": "<p>One US gallon is 3.79 liters, 5 gallons is 18.93 liters, 10 gallons is 37.85 liters and 20 gallons is 75.71 liters. Each is the gallon figure times 3.785412 (our arithmetic).</p><figure class=\"diagram\"><img src=\"/assets/images/gallons-to-liters-common-values.webp\" alt=\"Diagram: US gallons converted to liters. 1 gallon is 3.79 liters, 5 gallons is 18.93, 10 is 37.85, 14 is 53.00, 20 is 75.71 and 36 is 136.27 liters. Multiply gallons by 3.785412 for liters. Divide a price per gallon by the same number for a price per liter.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Common fuel amounts in US gallons and liters (our arithmetic from the NIST factor).</figcaption></figure><h3>Gallons to liters chart</h3><div class=\"scroll\"><table><thead><tr><th>US gallons</th><th>Liters</th></tr></thead><tbody><tr><td>1</td><td>3.79</td></tr><tr><td>2</td><td>7.57</td></tr><tr><td>3</td><td>11.36</td></tr><tr><td>4</td><td>15.14</td></tr><tr><td>5</td><td>18.93</td></tr><tr><td>6</td><td>22.71</td></tr><tr><td>7</td><td>26.50</td></tr><tr><td>8</td><td>30.28</td></tr><tr><td>9</td><td>34.07</td></tr><tr><td>10</td><td>37.85</td></tr><tr><td>11</td><td>41.64</td></tr><tr><td>12</td><td>45.42</td></tr><tr><td>13</td><td>49.21</td></tr><tr><td>14</td><td>53.00</td></tr><tr><td>15</td><td>56.78</td></tr><tr><td>16</td><td>60.57</td></tr><tr><td>18</td><td>68.14</td></tr><tr><td>20</td><td>75.71</td></tr><tr><td>22</td><td>83.28</td></tr><tr><td>24</td><td>90.85</td></tr><tr><td>25</td><td>94.64</td></tr><tr><td>26</td><td>98.42</td></tr><tr><td>28</td><td>105.99</td></tr><tr><td>30</td><td>113.56</td></tr><tr><td>35</td><td>132.49</td></tr><tr><td>36</td><td>136.27</td></tr><tr><td>40</td><td>151.42</td></tr><tr><td>45</td><td>170.34</td></tr><tr><td>50</td><td>189.27</td></tr></tbody></table></div><h3>Liters to gallons chart</h3><p>Divide liters by 3.785412, or multiply by 0.264172. A 50-liter fill is 13.21 US gallons.</p><div class=\"scroll\"><table><thead><tr><th>Liters</th><th>US gallons</th></tr></thead><tbody><tr><td>1</td><td>0.26</td></tr><tr><td>2</td><td>0.53</td></tr><tr><td>3</td><td>0.79</td></tr><tr><td>4</td><td>1.06</td></tr><tr><td>5</td><td>1.32</td></tr><tr><td>10</td><td>2.64</td></tr><tr><td>15</td><td>3.96</td></tr><tr><td>20</td><td>5.28</td></tr><tr><td>25</td><td>6.60</td></tr><tr><td>30</td><td>7.93</td></tr><tr><td>35</td><td>9.25</td></tr><tr><td>40</td><td>10.57</td></tr><tr><td>45</td><td>11.89</td></tr><tr><td>50</td><td>13.21</td></tr><tr><td>55</td><td>14.53</td></tr><tr><td>60</td><td>15.85</td></tr><tr><td>65</td><td>17.17</td></tr><tr><td>70</td><td>18.49</td></tr><tr><td>75</td><td>19.81</td></tr><tr><td>80</td><td>21.13</td></tr><tr><td>90</td><td>23.78</td></tr><tr><td>100</td><td>26.42</td></tr><tr><td>120</td><td>31.70</td></tr><tr><td>150</td><td>39.63</td></tr></tbody></table></div><p class=\"note\">Both charts: US liquid gallons, our arithmetic from the NIST factor, rounded to two decimals.</p><p>Fuel cans mix the two units. A 2-gallon can holds 7.57 liters and a 5-gallon can holds 18.93. A 20-liter can is 5.28 US gallons, so it holds 1.07 liters more than the 5-gallon size.</p>{{product:scepter-smartcontrol-2-gallon-gas-can}}<h3>Is a quart the same as a liter?</h3><p>Nearly. A quart is a quarter of a US gallon, or 0.946 liters, so it is 5.4% short of a liter. That matters for oil: the 2026 Jeep Wrangler manual lists 5 quarts of engine oil as 4.73 liters. A 5-liter jug is 5.28 quarts, so it holds more than a 5-quart fill needs. Our page on <a href=\"/oil-change-interval/\">oil change intervals by maker</a> covers when that oil is due.</p><h3>Is 4 liters close enough to a gallon?</h3><p>It is fine for a rough check and wrong for a fill-up. Four liters per gallon runs 5.7% high, which adds 7.73 liters on a 36-gallon truck. One decimal more, 3.8, cuts the error to 0.39%.</p><div class=\"scroll\"><table><thead><tr><th>Factor</th><th>Error</th><th>14-gallon tank</th><th>36-gallon tank</th></tr></thead><tbody><tr><td>× 4</td><td>5.7% high</td><td>56.00 L</td><td>144.00 L</td></tr><tr><td>× 3.8</td><td>0.39% high</td><td>53.20 L</td><td>136.80 L</td></tr><tr><td>× 3.79</td><td>0.12% high</td><td>53.06 L</td><td>136.44 L</td></tr><tr><td>× 3.785</td><td>0.01% low</td><td>52.99 L</td><td>136.26 L</td></tr><tr><td>× 3.785412</td><td>none that shows</td><td>53.00 L</td><td>136.27 L</td></tr></tbody></table></div><p class=\"note\">Our arithmetic, against 3.785411784 liters per gallon.</p><p>That gives an easy sum in your head: multiply the gallons by 4, then take off 5%. For 14 gallons, 56 less 2.8 is 53.2 liters, and the exact figure is 53.00. To go back, divide liters by 4 and add 5%. Sixty liters gives 15.75 gallons this way, against 15.85 exactly.</p>"
+    },
+    {
+      "heading": "How many liters does a car or truck fuel tank hold?",
+      "content": "<p>Between 40.1 and 189.3 liters in the 74 US tank sizes we collected from ten brands. The median car tank is 13.0 gallons (49.2 liters), and the median pickup tank is 26.0 gallons (98.4 liters), exactly double (our analysis of maker specifications).</p><p>The two ends are the 2027 Honda Civic Hybrid at 10.6 gallons and the 50-gallon tank Ram lists for 2026 2500 and 3500 Crew Cab long-bed trucks. Of the 74 tanks, 31 hold less than 60 liters and ten hold more than 100. All ten that pass 100 liters are full-size pickups or the long versions of full-size SUVs.</p><h3>Cars</h3><div class=\"scroll\"><table><thead><tr><th>US gallons</th><th>Liters</th><th>Vehicles</th></tr></thead><tbody><tr><td>10.6</td><td>40.1</td><td><b>Honda</b> Civic Hybrid</td></tr><tr><td>11.0</td><td>41.6</td><td><b>Hyundai</b> Elantra Hybrid</td></tr><tr><td>12.375</td><td>46.8</td><td><b>Nissan</b> Sentra</td></tr><tr><td>12.4</td><td>46.9</td><td><b>Honda</b> Civic Sedan; <b>Hyundai</b> Elantra; <b>Kia</b> K4</td></tr><tr><td>12.8</td><td>48.5</td><td><b>Honda</b> Accord Hybrid</td></tr><tr><td>13.2</td><td>50.0</td><td><b>Hyundai</b> Sonata Hybrid</td></tr><tr><td>14.8</td><td>56.0</td><td><b>Honda</b> Accord</td></tr><tr><td>15.8</td><td>59.8</td><td><b>Kia</b> K5</td></tr><tr><td>15.9</td><td>60.2</td><td><b>Hyundai</b> Sonata</td></tr><tr><td>16.0</td><td>60.6</td><td><b>Ford</b> Mustang; <b>Nissan</b> Altima (AWD)</td></tr><tr><td>16.25</td><td>61.5</td><td><b>Nissan</b> Altima (FWD)</td></tr></tbody></table></div><h3>Crossovers, SUVs and one minivan</h3><div class=\"scroll\"><table><thead><tr><th>US gallons</th><th>Liters</th><th>Vehicles</th></tr></thead><tbody><tr><td>11.1</td><td>42.0</td><td><b>Kia</b> Niro Hybrid</td></tr><tr><td>11.875</td><td>45.0</td><td><b>Nissan</b> Kicks (FWD)</td></tr><tr><td>11.9</td><td>45.0</td><td><b>Hyundai</b> Venue</td></tr><tr><td>12.375</td><td>46.8</td><td><b>Nissan</b> Kicks (AWD)</td></tr><tr><td>12.4</td><td>46.9</td><td><b>Hyundai</b> Kona (2.0L)</td></tr><tr><td>13.2</td><td>50.0</td><td><b>Hyundai</b> Kona (1.6L turbo); <b>Kia</b> Seltos</td></tr><tr><td>13.5</td><td>51.1</td><td><b>Jeep</b> Compass</td></tr><tr><td>13.7</td><td>51.9</td><td><b>Hyundai</b> Tucson Hybrid; <b>Kia</b> Sportage Hybrid</td></tr><tr><td>14.0</td><td>53.0</td><td><b>Honda</b> HR-V, CR-V (gas and hybrid)</td></tr><tr><td>14.3</td><td>54.1</td><td><b>Hyundai</b> Tucson; <b>Kia</b> Sportage</td></tr><tr><td>14.5</td><td>54.9</td><td><b>Mazda</b> CX-50 Hybrid; <b>Nissan</b> Rogue</td></tr><tr><td>14.8</td><td>56.0</td><td><b>Chevrolet</b> Equinox (FWD)</td></tr><tr><td>15.3</td><td>57.9</td><td><b>Mazda</b> CX-5</td></tr><tr><td>15.6</td><td>59.1</td><td><b>Chevrolet</b> Equinox (AWD)</td></tr><tr><td>15.7</td><td>59.4</td><td><b>Ford</b> Bronco Sport</td></tr><tr><td>15.9</td><td>60.2</td><td><b>Mazda</b> CX-50</td></tr><tr><td>17.2</td><td>65.1</td><td><b>Jeep</b> Wrangler 4xe</td></tr><tr><td>17.5</td><td>66.2</td><td><b>Jeep</b> Wrangler (two-door)</td></tr><tr><td>17.7</td><td>67.0</td><td><b>Hyundai</b> Santa Fe; <b>Kia</b> Sorento</td></tr><tr><td>17.9</td><td>67.8</td><td><b>Ford</b> Explorer (2.3L)</td></tr><tr><td>18.5</td><td>70.0</td><td><b>Honda</b> Pilot; <b>Nissan</b> Pathfinder</td></tr><tr><td>18.75</td><td>71.0</td><td><b>Nissan</b> Murano</td></tr><tr><td>19.0</td><td>71.9</td><td><b>Hyundai</b> Palisade; <b>Jeep</b> Grand Cherokee 4xe; <b>Kia</b> Telluride</td></tr><tr><td>19.4</td><td>73.4</td><td><b>Chevrolet</b> Blazer (FWD)</td></tr><tr><td>19.5</td><td>73.8</td><td><b>Honda</b> Odyssey</td></tr><tr><td>20.2</td><td>76.5</td><td><b>Ford</b> Explorer (3.0L)</td></tr><tr><td>21.5</td><td>81.4</td><td><b>Jeep</b> Wrangler (four-door)</td></tr><tr><td>21.7</td><td>82.1</td><td><b>Chevrolet</b> Blazer (AWD)</td></tr><tr><td>23.0</td><td>87.1</td><td><b>Jeep</b> Grand Cherokee</td></tr><tr><td>23.6</td><td>89.3</td><td><b>Ford</b> Expedition</td></tr><tr><td>23.625</td><td>89.4</td><td><b>Nissan</b> Armada</td></tr><tr><td>24.0</td><td>90.8</td><td><b>Chevrolet</b> Tahoe</td></tr><tr><td>27.8</td><td>105.2</td><td><b>Ford</b> Expedition MAX</td></tr><tr><td>28.0</td><td>106.0</td><td><b>Chevrolet</b> Suburban</td></tr></tbody></table></div><h3>Pickups</h3><div class=\"scroll\"><table><thead><tr><th>US gallons</th><th>Liters</th><th>Vehicles</th></tr></thead><tbody><tr><td>13.8</td><td>52.2</td><td><b>Ford</b> Maverick Hybrid</td></tr><tr><td>16.5</td><td>62.5</td><td><b>Ford</b> Maverick (EcoBoost)</td></tr><tr><td>18.2</td><td>68.9</td><td><b>Toyota</b> Tacoma (gas and hybrid)</td></tr><tr><td>19.5</td><td>73.8</td><td><b>Honda</b> Ridgeline</td></tr><tr><td>21.125</td><td>80.0</td><td><b>Nissan</b> Frontier</td></tr><tr><td>21.5</td><td>81.4</td><td><b>Chevrolet</b> Colorado</td></tr><tr><td>24.0</td><td>90.8</td><td><b>Chevrolet</b> Silverado 1500 (short or standard bed)</td></tr><tr><td>25.0</td><td>94.6</td><td><b>Ford</b> F-150 (122.4-in wheelbase)</td></tr><tr><td>26.0</td><td>98.4</td><td><b>Ram</b> 1500 Crew Cab (smaller tank)</td></tr><tr><td>28.3</td><td>107.1</td><td><b>Chevrolet</b> Silverado 1500 (long bed)</td></tr><tr><td>30.6</td><td>115.8</td><td><b>Ford</b> F-150 PowerBoost hybrid</td></tr><tr><td>31.0</td><td>117.3</td><td><b>Ram</b> 2500/3500 gas (short bed)</td></tr><tr><td>32.0</td><td>121.1</td><td><b>Ram</b> 2500/3500 gas (long bed)</td></tr><tr><td>33.0</td><td>124.9</td><td><b>Ram</b> 1500 Crew Cab (larger tank)</td></tr><tr><td>36.0</td><td>136.3</td><td><b>Chevrolet</b> Silverado 2500HD/3500HD (gas, standard or long bed); <b>Ford</b> F-150 (all other wheelbases)</td></tr><tr><td>50.0</td><td>189.3</td><td><b>Ram</b> 2500/3500 gas (Crew Cab long bed, optional tank)</td></tr></tbody></table></div><p class=\"note\">Model years 2025 to 2027, from each maker's owner's manual or specification page. Liters are our conversion of the gallon figure. Nissan prints fractions of a gallon, shown here as decimals. The F-150 row at 25 gallons follows the 2027 owner's manual; Ford's specification sheet lists 23 for that truck, as our F-150 tank page explains.</p><h3>Do hybrids have smaller tanks?</h3><p>Usually. We have 13 pairs of gas and hybrid versions, and in 11 of them the hybrid's tank is 4% to 20% smaller (our analysis). The Honda CR-V and Toyota Tacoma are the other two: each uses one tank size for gas and hybrid. None of the documents we read explains the choice, so we do not guess at it.</p><div class=\"scroll\"><table><thead><tr><th>Model</th><th>Gas tank</th><th>Hybrid tank</th><th>Difference</th></tr></thead><tbody><tr><td>Jeep Wrangler four-door</td><td>21.5 gal (81.4 L)</td><td>17.2 gal (65.1 L)</td><td>20% smaller</td></tr><tr><td>Jeep Grand Cherokee</td><td>23.0 gal (87.1 L)</td><td>19.0 gal (71.9 L)</td><td>17% smaller</td></tr><tr><td>Hyundai Sonata</td><td>15.9 gal (60.2 L)</td><td>13.2 gal (50.0 L)</td><td>17% smaller</td></tr><tr><td>Ford Maverick</td><td>16.5 gal (62.5 L)</td><td>13.8 gal (52.2 L)</td><td>16% smaller</td></tr><tr><td>Ford F-150 (36-gallon trucks)</td><td>36.0 gal (136.3 L)</td><td>30.6 gal (115.8 L)</td><td>15% smaller</td></tr><tr><td>Honda Civic</td><td>12.4 gal (46.9 L)</td><td>10.6 gal (40.1 L)</td><td>15% smaller</td></tr><tr><td>Honda Accord</td><td>14.8 gal (56.0 L)</td><td>12.8 gal (48.5 L)</td><td>14% smaller</td></tr><tr><td>Hyundai Elantra</td><td>12.4 gal (46.9 L)</td><td>11.0 gal (41.6 L)</td><td>11% smaller</td></tr><tr><td>Mazda CX-50</td><td>15.9 gal (60.2 L)</td><td>14.5 gal (54.9 L)</td><td>9% smaller</td></tr><tr><td>Hyundai Tucson</td><td>14.3 gal (54.1 L)</td><td>13.7 gal (51.9 L)</td><td>4% smaller</td></tr><tr><td>Kia Sportage</td><td>14.3 gal (54.1 L)</td><td>13.7 gal (51.9 L)</td><td>4% smaller</td></tr></tbody></table></div><p class=\"note\">The Wrangler 4xe and Grand Cherokee 4xe are plug-in hybrids. Percentages are our arithmetic.</p><h3>Do makers round the same way?</h3><p>Not quite, but the gap is small. For 45 of the 74 tanks the maker prints liters as well as gallons. The largest mismatch is 0.42 liters, on the Ram 1500's 26-gallon tank, which Ram prints as 98 liters. Two makers can also print the same gallon figure differently: 21.5 gallons is 81 liters in the Jeep Wrangler manual and 81.4 in the Chevrolet Colorado manual. The exact figure is 81.39.</p><p>For older model years, see our pages on the <a href=\"/ford-f-150-gas-tank-size/\">F-150 gas tank by year</a> and the <a href=\"/honda-cr-v-gas-tank-size/\">CR-V tank and its range</a>.</p>"
+    },
+    {
+      "heading": "How much does gas cost per liter in each state?",
+      "content": "<p>Regular averaged $0.907 per liter in the US on December 12, 2026, from AAA's $3.434 per gallon. Hawaii was the most expensive at $1.464 per liter and Ohio the cheapest at $0.763 (our arithmetic from AAA prices).</p><p>What the liter price shows (our arithmetic):</p><ul><li><b>Regular was under $1 a liter in 44 of 51 averages</b> (50 states plus D.C.). Only Hawaii, California, Nevada, Washington, Alaska, Oregon and the District of Columbia were at $1 or more.</li><li><b>Seven states were under 80 cents a liter:</b> Ohio, Oklahoma, Arkansas, Georgia, Texas, Iowa and Missouri.</li><li><b>California paid $0.617 more per liter than Ohio.</b> That is $2.34 per gallon.</li><li><b>Diesel averaged $1.401 a liter.</b> No state was under $1; the lowest was Oklahoma at $1.173.</li></ul><div class=\"scroll\"><table><thead><tr><th>State</th><th>Regular, $ per gallon</th><th>Regular, $ per liter</th><th>Diesel, $ per liter</th></tr></thead><tbody><tr><td>Hawaii</td><td>5.543</td><td>1.464</td><td>1.903</td></tr><tr><td>California</td><td>5.222</td><td>1.379</td><td>1.885</td></tr><tr><td>Nevada</td><td>4.380</td><td>1.157</td><td>1.612</td></tr><tr><td>Washington</td><td>4.242</td><td>1.121</td><td>1.655</td></tr><tr><td>Alaska</td><td>3.947</td><td>1.043</td><td>1.477</td></tr><tr><td>District of Columbia</td><td>3.894</td><td>1.029</td><td>1.639</td></tr><tr><td>Oregon</td><td>3.887</td><td>1.027</td><td>1.533</td></tr><tr><td>Pennsylvania</td><td>3.764</td><td>0.994</td><td>1.580</td></tr><tr><td>New York</td><td>3.741</td><td>0.988</td><td>1.566</td></tr><tr><td>Vermont</td><td>3.668</td><td>0.969</td><td>1.476</td></tr><tr><td>Illinois</td><td>3.635</td><td>0.960</td><td>1.410</td></tr><tr><td>Arizona</td><td>3.634</td><td>0.960</td><td>1.454</td></tr><tr><td>Connecticut</td><td>3.618</td><td>0.956</td><td>1.533</td></tr><tr><td>Michigan</td><td>3.547</td><td>0.937</td><td>1.423</td></tr><tr><td>New Jersey</td><td>3.529</td><td>0.932</td><td>1.448</td></tr><tr><td>Massachusetts</td><td>3.506</td><td>0.926</td><td>1.490</td></tr><tr><td>Maine</td><td>3.495</td><td>0.923</td><td>1.481</td></tr><tr><td>New Hampshire</td><td>3.486</td><td>0.921</td><td>1.469</td></tr><tr><td>Indiana</td><td>3.451</td><td>0.912</td><td>1.454</td></tr><tr><td>Rhode Island</td><td>3.411</td><td>0.901</td><td>1.440</td></tr><tr><td>West Virginia</td><td>3.410</td><td>0.901</td><td>1.483</td></tr><tr><td>Wyoming</td><td>3.394</td><td>0.897</td><td>1.375</td></tr><tr><td>Virginia</td><td>3.382</td><td>0.893</td><td>1.470</td></tr><tr><td>Maryland</td><td>3.366</td><td>0.889</td><td>1.449</td></tr><tr><td>Florida</td><td>3.329</td><td>0.879</td><td>1.377</td></tr><tr><td>Utah</td><td>3.322</td><td>0.878</td><td>1.364</td></tr><tr><td>Montana</td><td>3.315</td><td>0.876</td><td>1.248</td></tr><tr><td>Idaho</td><td>3.307</td><td>0.874</td><td>1.375</td></tr><tr><td>Delaware</td><td>3.300</td><td>0.872</td><td>1.438</td></tr><tr><td>New Mexico</td><td>3.264</td><td>0.862</td><td>1.295</td></tr><tr><td>North Carolina</td><td>3.211</td><td>0.848</td><td>1.317</td></tr><tr><td>South Carolina</td><td>3.165</td><td>0.836</td><td>1.283</td></tr><tr><td>Mississippi</td><td>3.164</td><td>0.836</td><td>1.308</td></tr><tr><td>Nebraska</td><td>3.152</td><td>0.833</td><td>1.264</td></tr><tr><td>North Dakota</td><td>3.131</td><td>0.827</td><td>1.295</td></tr><tr><td>Alabama</td><td>3.129</td><td>0.827</td><td>1.337</td></tr><tr><td>Colorado</td><td>3.124</td><td>0.825</td><td>1.258</td></tr><tr><td>Kentucky</td><td>3.122</td><td>0.825</td><td>1.345</td></tr><tr><td>Minnesota</td><td>3.118</td><td>0.824</td><td>1.307</td></tr><tr><td>Tennessee</td><td>3.102</td><td>0.819</td><td>1.338</td></tr><tr><td>Wisconsin</td><td>3.076</td><td>0.813</td><td>1.334</td></tr><tr><td>Louisiana</td><td>3.066</td><td>0.810</td><td>1.296</td></tr><tr><td>Kansas</td><td>3.054</td><td>0.807</td><td>1.222</td></tr><tr><td>South Dakota</td><td>3.054</td><td>0.807</td><td>1.247</td></tr><tr><td>Missouri</td><td>3.006</td><td>0.794</td><td>1.260</td></tr><tr><td>Iowa</td><td>3.003</td><td>0.793</td><td>1.245</td></tr><tr><td>Texas</td><td>2.971</td><td>0.785</td><td>1.251</td></tr><tr><td>Georgia</td><td>2.945</td><td>0.778</td><td>1.296</td></tr><tr><td>Arkansas</td><td>2.940</td><td>0.777</td><td>1.276</td></tr><tr><td>Oklahoma</td><td>2.909</td><td>0.768</td><td>1.173</td></tr><tr><td>Ohio</td><td>2.887</td><td>0.763</td><td>1.357</td></tr></tbody></table></div><p class=\"note\">AAA state averages as of December 12, 2026, highest first. Per-liter prices are our arithmetic: dollars per gallon ÷ 3.785412.</p><p>Small changes look smaller in liters. A 10-cent rise per gallon is 2.64 cents per liter. A 1-cent rise per liter is 3.79 cents per gallon.</p><p>The unit never changes the bill. A 14-gallon fill at the US average costs $48.08, whether you count it as 14 × $3.434 or 53.00 liters at $0.907. What moves the bill is the price, the tank and the miles you get from each gallon. A live gauge shows that last part as you drive.</p>{{product:scangauge-3}}<h3>What does a full tank cost at each end of the price range?</h3><p>The gap between Ohio and Hawaii is worth $28.16 on a Honda Civic Hybrid and $95.64 on a 36-gallon F-150 (our arithmetic). The bigger the tank, the more a few cents per liter matter.</p><div class=\"scroll\"><table><thead><tr><th>Vehicle and tank</th><th>Ohio</th><th>US average</th><th>Canada average</th><th>Hawaii</th></tr></thead><tbody><tr><td>Honda Civic Hybrid (40.1 L)</td><td>$30.60</td><td>$36.40</td><td>$41.88</td><td>$58.76</td></tr><tr><td>Honda CR-V (53.0 L)</td><td>$40.42</td><td>$48.08</td><td>$55.32</td><td>$77.60</td></tr><tr><td>Toyota Tacoma (68.9 L)</td><td>$52.54</td><td>$62.50</td><td>$71.91</td><td>$100.88</td></tr><tr><td>Chevrolet Tahoe (90.8 L)</td><td>$69.29</td><td>$82.42</td><td>$94.83</td><td>$133.03</td></tr><tr><td>Ford F-150, 36-gallon tank (136.3 L)</td><td>$103.93</td><td>$123.62</td><td>$142.24</td><td>$199.55</td></tr></tbody></table></div><p class=\"note\">Full tank × AAA average for regular on December 12, 2026. Our arithmetic. Canada uses the December 11, 2026 average and exchange rate, in US dollars.</p><p>To turn a price into the cost of a drive, use the <a href=\"/gas-cost-calculator/\">gas cost calculator for a trip</a>. If you are weighing the two pump prices in the table, read <a href=\"/diesel-vs-gas-truck/\">diesel against gas for a truck</a>.</p>"
+    },
+    {
+      "heading": "What does a Canadian price per liter mean per gallon?",
+      "content": "<p>On December 11, 2026, Canada's average of 150.0 cents per litre worked out to US$3.95 per US gallon. That is 15% above AAA's US average the next day, not the bargain that \"1.50\" can look like (our arithmetic).</p><p><b>Formula:</b> US dollars per gallon = cents per litre ÷ 100 × 3.785412 ÷ exchange rate</p><ol><li>Turn cents into dollars: 150.0 ÷ 100 = C$1.500 per liter.</li><li>Multiply by 3.785412: C$5.68 per US gallon.</li><li>Divide by the exchange rate. The Bank of Canada's was 1.4371 Canadian dollars per US dollar that day, which gives US$3.95.</li></ol><div class=\"scroll\"><table><thead><tr><th>Place</th><th>Pump price, cents per litre</th><th>Canadian dollars per US gallon</th><th>US dollars per US gallon</th><th>Against the US average</th></tr></thead><tbody><tr><td>Canada average</td><td>150.0</td><td>5.68</td><td>3.95</td><td>15% higher</td></tr><tr><td>Toronto</td><td>151.0</td><td>5.72</td><td>3.98</td><td>16% higher</td></tr><tr><td>Halifax</td><td>151.7</td><td>5.74</td><td>4.00</td><td>16% higher</td></tr><tr><td>Calgary</td><td>119.2</td><td>4.51</td><td>3.14</td><td>9% lower</td></tr></tbody></table></div><p class=\"note\">Regular gasoline on December 11, 2026, from Natural Resources Canada. Bank of Canada daily average rate for the same day. The last column compares with AAA's $3.434 on December 12, 2026. Conversions are our arithmetic.</p><p>Two things stand out:</p><ul><li><b>Calgary was cheaper than the US average.</b> At US$3.14 a gallon, only 17 of the 51 AAA averages (50 states plus D.C.) were lower.</li><li><b>Toronto cost more than New York or Michigan.</b> Its US$3.98 compares with $3.74 and $3.55 in those two states.</li></ul><p>Canadian price moves also need scaling. The national average fell from 154.7 cents on December 4 to 143.1 on December 17. That drop of 11.6 cents a litre is 43.9 Canadian cents per US gallon.</p><p>At the same exchange rate, each 10 cents on a Canadian sign is worth 26 US cents a gallon. The rate moves daily, so type the current one in the converter before you compare. The same steps work for Mexico: enter pesos per liter and the peso rate. We did not read an official Mexican pump price, so this page gives no figure for one.</p><h3>How many liters should you ask for?</h3><p>For half a tank in a 14-gallon crossover, ask for about 26 liters. The table turns quarter tanks into liters for five common US tank sizes.</p><div class=\"scroll\"><table><thead><tr><th>Full tank</th><th>Quarter tank</th><th>Half tank</th><th>Three quarters</th><th>Full</th></tr></thead><tbody><tr><td>12.4 gal (Honda Civic)</td><td>12 L</td><td>23 L</td><td>35 L</td><td>47 L</td></tr><tr><td>14.0 gal (Honda CR-V)</td><td>13 L</td><td>26 L</td><td>40 L</td><td>53 L</td></tr><tr><td>18.2 gal (Toyota Tacoma)</td><td>17 L</td><td>34 L</td><td>52 L</td><td>69 L</td></tr><tr><td>24.0 gal (Chevrolet Tahoe)</td><td>23 L</td><td>45 L</td><td>68 L</td><td>91 L</td></tr><tr><td>36.0 gal (Ford F-150)</td><td>34 L</td><td>68 L</td><td>102 L</td><td>136 L</td></tr></tbody></table></div><p class=\"note\">Our arithmetic: tank size × 3.785412 × the fraction, to the nearest liter. A fuel gauge is not a measuring tool, so treat these as a guide.</p>"
+    },
+    {
+      "heading": "Is a UK gallon the same as a US gallon?",
+      "content": "<p>No. An imperial (UK) gallon is 4.54609 liters and a US gallon is 3.785412, according to NIST. The imperial gallon is 20.1% larger (our arithmetic).</p><p>Using the wrong one is a much bigger slip than rounding. Fourteen gallons is 53.00 liters in US gallons and 63.65 in imperial gallons, a gap of 10.65 liters. On a 36-gallon truck the gap is 27.38 liters.</p><p>Nissan's US owner's manuals print all three units side by side, which makes a handy check:</p><div class=\"scroll\"><table><thead><tr><th>2026 Nissan</th><th>Liters</th><th>US gallons</th><th>Imperial gallons</th></tr></thead><tbody><tr><td>Kicks (FWD)</td><td>45</td><td>11 7/8</td><td>9 7/8</td></tr><tr><td>Sentra</td><td>47</td><td>12 3/8</td><td>10 3/8</td></tr><tr><td>Kicks (AWD)</td><td>47</td><td>12 3/8</td><td>10 3/8</td></tr><tr><td>Rogue</td><td>55</td><td>14 1/2</td><td>12 1/8</td></tr><tr><td>Altima (AWD)</td><td>60.6</td><td>16</td><td>13 3/8</td></tr><tr><td>Altima (FWD)</td><td>61.3</td><td>16 1/4</td><td>13 1/2</td></tr><tr><td>Pathfinder</td><td>70</td><td>18 1/2</td><td>15 3/8</td></tr><tr><td>Murano</td><td>70.8</td><td>18 3/4</td><td>15 5/8</td></tr><tr><td>Frontier</td><td>80</td><td>21 1/8</td><td>17 5/8</td></tr><tr><td>Armada</td><td>89.3</td><td>23 5/8</td><td>19 5/8</td></tr></tbody></table></div><p class=\"note\">Fuel tank capacity as printed in each 2026 US owner's manual. Nissan calls the figures approximate and prints gallons in eighths.</p><p>In every row the US figure is the larger number, because the US gallon is the smaller unit. If a British review gives a tank in gallons, multiply it by 1.20095 to get US gallons. NIST's table calls this unit the Canadian and U.K. gallon, so check older Canadian figures too. Liters avoid the question, because a liter is the same everywhere.</p><p>A quick test helps when a page does not say which gallon it means. Divide the liters by the gallons. About 3.8 means US gallons, and about 4.5 means imperial.</p><p>The same trap sits inside fuel economy ratings, where a UK MPG figure looks better than a US one for the same car. The <a href=\"/mpg-to-l-100km/\">MPG to L/100 km converter</a> handles both.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>Every conversion is our arithmetic from two NIST figures: 3.785411784 liters per US gallon (Handbook 44, 2026, Appendix C) and 4.54609 liters per imperial gallon (Special Publication 811, Appendix B.8). Text and charts round to two decimals, and prices per liter to three.</p><ul><li><b>Tank sizes.</b> 74 entries from 53 maker documents for ten brands: Chevrolet, Ford, Honda, Hyundai, Jeep, Kia, Mazda, Nissan, Ram and Toyota. Most are 2026 and 2027 models; the Compass is a 2025. A model counts more than once when its tank changes with the engine, drive, bed or cab.</li><li><b>Medians and groups.</b> Car, SUV and pickup are our own sorting. The medians describe this list, not sales.</li><li><b>State prices.</b> AAA averages for the 50 states and D.C. on December 12, 2026, divided by 3.785412.</li><li><b>Canadian prices.</b> Natural Resources Canada's daily retail averages for regular gasoline, read on December 25, 2026, with the Bank of Canada's daily rate.</li><li><b>What is missing.</b> Toyota's specification files refused our requests on December 25, 2026, so only the Tacoma is listed, from a sheet we read earlier in December. Subaru's media site refused us too. Volkswagen and luxury brands are missing because we did not collect them.</li></ul><p>Tank figures are the makers' own. Ford's manuals say the advertised capacity is the most you can add once the gauge reads empty, and that a reserve of unstated size sits below it. So a pump receipt may show less than the tank's size, in either unit. We did not measure any tank.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/gallons-to-liters-infographic.webp",
+    "width": 1200,
+    "height": 3652,
+    "alt": "Infographic: gallons to liters for drivers. 1 US gallon is 3.785412 liters. Tanks: Honda Civic Hybrid 40.1 liters, Honda CR-V 53.0, Toyota Tacoma 68.9, Chevrolet Tahoe 90.8, Ford F-150 136.3. Regular gas per liter on December 12, 2026: Ohio $0.763, US average $0.907, California $1.379, Hawaii $1.464. Canada's 150.0 cents per litre was US$3.95 per gallon. A US gallon is 3.785 liters and a UK gallon is 4.546 liters.",
+    "caption": "The conversion both ways, five US fuel tanks in liters, and pump prices per liter in the US and Canada."
+  },
+  "faqs": [
+    {
+      "question": "How many liters are in 1 gallon of gas?",
+      "answer": "One US gallon of gas is 3.785412 liters, or about 3.79. NIST lists the US gallon as 3.785411784 liters. The factor is the same for gasoline, diesel or water, because gallons and liters both measure volume."
+    },
+    {
+      "question": "How many liters is a 5-gallon gas can?",
+      "answer": "A 5-gallon can holds 18.93 liters: 5 × 3.785412 = 18.93. A 20-liter can is slightly larger, at 5.28 US gallons. A 2-gallon can holds 7.57 liters."
+    },
+    {
+      "question": "Is a liter bigger than a gallon?",
+      "answer": "No. A liter is much smaller than a gallon. One liter is 0.264172 US gallons, a little over a quarter, so it takes 3.785412 liters to fill one US gallon. That is why a price per liter always looks lower than a price per gallon."
+    },
+    {
+      "question": "How do you convert a price per liter to a price per gallon?",
+      "answer": "Multiply the price per liter by 3.785412. A price of $1.00 per liter is $3.79 per US gallon. If the price is in another currency, divide the result by the exchange rate, in units of that currency per US dollar."
+    },
+    {
+      "question": "How many liters does a Ford F-150 hold?",
+      "answer": "Most 2027 F-150s hold 36 gallons, which is 136.27 liters; Ford prints 136.3. The PowerBoost hybrid holds 30.6 gallons (115.8 liters). Ford's owner's manual lists 25 gallons (94.6 liters) for the 122.4-inch wheelbase truck."
+    }
+  ],
+  "sources": [
+    {
+      "name": "NIST Handbook 44 (2026), Appendix C: 1 US gallon = 231 cubic inches = 3.785411784 liters",
+      "url": "https://www.nist.gov/document/2026-nist-handbook-44-appendix-c"
+    },
+    {
+      "name": "NIST Special Publication 811, Appendix B.8: US gallon and imperial gallon in liters",
+      "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+    },
+    {
+      "name": "AAA: State gas price averages for regular and diesel, as of December 12, 2026 (national averages $3.434 and $5.303)",
+      "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+    },
+    {
+      "name": "Natural Resources Canada: Daily average retail prices for regular gasoline in 2026 (Canada, Calgary, Halifax, Toronto)",
+      "url": "https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm?PriceYear=2026&ProductID=1&LocationID=66,8,39,17"
+    },
+    {
+      "name": "Bank of Canada: Daily average exchange rate, Canadian dollars per US dollar, December 2026",
+      "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-12-01"
+    },
+    {
+      "name": "2027 Ford F-150 owner's manual: fuel tank capacity",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_F-150_OM_enUSA_V3.pdf"
+    },
+    {
+      "name": "2027 Ford Maverick owner's manual: fuel tank capacity",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Maverick-OM-EN-US-V1.pdf"
+    },
+    {
+      "name": "2026 Ford Expedition owner's manual: fuel tank capacity",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2026-Expedition-OM-enUSA-V1.pdf"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 owner's manual: fuel tank capacity",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/silverado_1500/26_CHEV_Silverado_1500_OM_en_US_U_86595939C_2026JUN15_3P.pdf"
+    },
+    {
+      "name": "2026 Chevrolet Tahoe and Suburban owner's manual: fuel tank capacity",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/26_CHEV_Tahoe_Suburban_OM_en_US_U_19431973C_2026JUN08_3P.pdf"
+    },
+    {
+      "name": "2026 Chevrolet Colorado owner's manual: fuel tank capacity",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/colorado/26_CHEV_Colorado_OM_en_US_U_19451149A_2025JUN06.pdf"
+    },
+    {
+      "name": "2026 Chevrolet Equinox owner's manual: fuel tank capacity",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/equinox/26_CHEV_Equinox_OM_en_US_U_18951079B_2025JUN20_2P.pdf"
+    },
+    {
+      "name": "2026 Ram 1500 owner's manual: fuel tank capacity",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Ram/1500/104308_26_DT_OM_EN_USC_DIGITAL_E2.pdf"
+    },
+    {
+      "name": "2026 Ram 2500/3500 owner's manual: fuel tank capacity",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Ram/2500_3500/105361_67_DJD2_OM_EN_USC_DIGITAL_E4.pdf"
+    },
+    {
+      "name": "2026 Jeep Wrangler owner's manual: fuel tank capacity",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Jeep/Wrangler/102316_26_JL_OM_EN_USC_DIGITAL_E1.pdf"
+    },
+    {
+      "name": "2026 Jeep Grand Cherokee owner's handbook: fuel tank capacity",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Jeep/Grand_Cherokee_and_4xe/103897_26_WL_OH_EN_USC_DIGITAL_E2.pdf"
+    },
+    {
+      "name": "2026 Nissan Rogue owner's manual (liters, US and imperial gallons): fuel tank capacity",
+      "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2026/2026-nissan-rogue-owner-manual.pdf"
+    },
+    {
+      "name": "2026 Nissan Altima owner's manual: fuel tank capacity",
+      "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2026/2026-nissan-altima-owner-manual.pdf"
+    },
+    {
+      "name": "2026 Nissan Frontier owner's manual: fuel tank capacity",
+      "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/frontier/2026/2026-nissan-frontier-owner-manual.pdf"
+    },
+    {
+      "name": "2027 Honda Civic Sedan specifications (gas and hybrid): fuel tank capacity",
+      "url": "https://www.hondainfocenter.com/2027/Civic-Sedan/Feature-Guide/Civic-Sedan-Specifications/"
+    },
+    {
+      "name": "2027 Honda CR-V specifications: fuel tank capacity",
+      "url": "https://www.hondainfocenter.com/2027/CR-V/Feature-Guide/Specifications/"
+    },
+    {
+      "name": "2027 Honda Accord specifications: fuel tank capacity",
+      "url": "https://www.hondainfocenter.com/2027/Accord/Feature-Guide/Specifications/"
+    },
+    {
+      "name": "2027 Hyundai Sonata specifications: fuel tank capacity",
+      "url": "https://www.hyundaiusa.com/us/en/vehicles/sonata/compare-specs"
+    },
+    {
+      "name": "2026 Hyundai Tucson specifications: fuel tank capacity",
+      "url": "https://www.hyundaiusa.com/us/en/vehicles/tucson/compare-specs"
+    },
+    {
+      "name": "2027 Kia K4 specifications: fuel tank capacity",
+      "url": "https://www.kia.com/us/en/k4/specs-compare"
+    },
+    {
+      "name": "2027 Kia Telluride specifications: fuel tank capacity",
+      "url": "https://www.kia.com/us/en/telluride/specs-compare"
+    },
+    {
+      "name": "2026 Mazda CX-50 specification deck: fuel tank capacity",
+      "url": "https://news.mazdausa.com/download/2026+Mazda+CX-50+Spec+Deck.pdf"
+    },
+    {
+      "name": "2027 Toyota Tacoma product information: fuel tank capacity",
+      "url": "https://toyota-cms-media.s3.amazonaws.com/wp-content/uploads/2026/12/2027_Toyota_Tacoma_Product_Information_121726.pdf"
+    },
+    {
+      "name": "Conversions, medians and comparisons: Get Eco Driver arithmetic from the NIST factors, AAA and Natural Resources Canada prices and 53 maker documents"
+    }
+  ]
+}

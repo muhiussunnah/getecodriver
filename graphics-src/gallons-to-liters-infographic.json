@@ -1,0 +1,151 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/gallons-to-liters-infographic.webp",
+  "slug": "gallons-to-liters",
+  "kicker": "Fuel volume and price",
+  "title": "Gallons to liters, with real tanks and pump prices",
+  "subtitle": "The conversion both ways, five US fuel tanks in liters, and what gas costs per liter in the US and Canada.",
+  "hero": {
+    "value": "3.785412",
+    "label": "liters in one US gallon: multiply your gallons by it",
+    "note": "NIST Handbook 44. So 10 gallons is 37.85 L."
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Pick the right sum",
+      "icon": "layers",
+      "items": [
+        {
+          "title": "Gallons to liters",
+          "text": "Multiply by 3.785412. So 20 gallons is 75.71 liters.",
+          "icon": "check"
+        },
+        {
+          "title": "Liters to gallons",
+          "text": "Divide by 3.785412. So 50 liters is 13.21 gallons.",
+          "icon": "check"
+        },
+        {
+          "title": "$ per gallon to $ per liter",
+          "text": "Divide by 3.785412. So $3.434 is $0.907 a liter.",
+          "icon": "dollar"
+        },
+        {
+          "title": "In your head",
+          "text": "Gallons × 4, then take off 5%. The error is 0.39%.",
+          "icon": "info"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "US fuel tanks in liters",
+      "icon": "car",
+      "columns": [
+        "Vehicle",
+        "US gallons",
+        "Liters"
+      ],
+      "rows": [
+        [
+          "Honda Civic Hybrid (2027)",
+          "10.6",
+          "40.1"
+        ],
+        [
+          "Honda CR-V (2027)",
+          "14.0",
+          "53.0"
+        ],
+        [
+          "Toyota Tacoma (2027)",
+          "18.2",
+          "68.9"
+        ],
+        [
+          "Chevrolet Tahoe (2026)",
+          "24.0",
+          "90.8"
+        ],
+        [
+          "Ford F-150, most trucks (2027)",
+          "36.0",
+          "136.3"
+        ]
+      ],
+      "note": "Gallons from each maker. Liters are our conversion."
+    },
+    {
+      "type": "table",
+      "title": "Regular gas per liter",
+      "icon": "dollar",
+      "columns": [
+        "Place",
+        "Per gallon",
+        "Per liter"
+      ],
+      "rows": [
+        [
+          "Ohio (lowest state)",
+          "$2.887",
+          "$0.763"
+        ],
+        [
+          "US average",
+          "$3.434",
+          "$0.907"
+        ],
+        [
+          "California",
+          "$5.222",
+          "$1.379"
+        ],
+        [
+          "Hawaii (highest state)",
+          "$5.543",
+          "$1.464"
+        ]
+      ],
+      "note": "AAA averages, December 12, 2026. Per-liter prices are our arithmetic."
+    },
+    {
+      "type": "compare",
+      "title": "Canada in US dollars per gallon",
+      "icon": "info",
+      "left": {
+        "title": "Canada average",
+        "icon": "dollar",
+        "tone": "amber",
+        "value": "$3.95",
+        "caption": "150.0 cents per litre",
+        "points": [
+          "15% above the US average"
+        ]
+      },
+      "right": {
+        "title": "Calgary",
+        "icon": "dollar",
+        "tone": "green",
+        "value": "$3.14",
+        "caption": "119.2 cents per litre",
+        "points": [
+          "9% below the US average"
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "title": "A UK gallon is a different size",
+      "icon": "alert",
+      "tone": "red",
+      "text": "The imperial (UK) gallon is 4.546 liters, 20.1% more than the US gallon. Fourteen US gallons is 53.00 liters, but fourteen UK gallons is 63.65."
+    }
+  ],
+  "sources": [
+    "NIST Handbook 44 and SP 811: gallon sizes",
+    "AAA, December 12, 2026: state averages",
+    "Natural Resources Canada and Bank of Canada, December 11, 2026",
+    "Honda, Toyota, Chevrolet and Ford: tank sizes"
+  ]
+}
