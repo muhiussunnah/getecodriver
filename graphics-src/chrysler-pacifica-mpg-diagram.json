@@ -1,0 +1,57 @@
+{
+  "file": "../assets/images/chrysler-pacifica-mpg-yearly-fuel.webp",
+  "slug": "chrysler-pacifica-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "2026 minivans, yearly fuel cost",
+  "title": "Never charged, the plug-in Pacifica still saves $624",
+  "subtitle": "Fuel for 15,000 miles at US average prices. Charging it every driving day saves $1,007 over the gas van.",
+  "blocks": [
+    {
+      "title": "Fuel cost per year, 50 miles a day on 300 days",
+      "type": "bars",
+      "unit": "",
+      "max": 2900,
+      "items": [
+        {
+          "label": "Pacifica AWD, gas",
+          "value": 2576,
+          "text": "$2,576",
+          "tone": "bad"
+        },
+        {
+          "label": "Pacifica FWD, gas",
+          "value": 2341,
+          "text": "$2,341",
+          "tone": "warn"
+        },
+        {
+          "label": "Plug-in, never charged",
+          "value": 1717,
+          "text": "$1,717",
+          "tone": "ok"
+        },
+        {
+          "label": "Plug-in, half the days",
+          "value": 1526,
+          "text": "$1,526",
+          "tone": "ok"
+        },
+        {
+          "label": "Sienna Hybrid FWD",
+          "value": 1431,
+          "text": "$1,431",
+          "tone": "teal"
+        },
+        {
+          "label": "Plug-in, every day",
+          "value": 1334,
+          "text": "$1,334",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA ratings (Nov 29, 2026 copy); AAA regular, Dec 12, 2026; EIA home electricity, Jan-Sep 2026. Our arithmetic"
+}

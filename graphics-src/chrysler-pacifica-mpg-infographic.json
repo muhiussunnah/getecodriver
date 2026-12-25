@@ -1,0 +1,238 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/chrysler-pacifica-mpg-infographic.webp",
+  "slug": "chrysler-pacifica-mpg",
+  "kicker": "Chrysler Pacifica gas mileage",
+  "title": "22 MPG since 2017, and what AWD or a plug changes",
+  "subtitle": "EPA ratings for every Pacifica minivan, priced with AAA gas and EIA home electricity averages.",
+  "hero": {
+    "value": "22 MPG",
+    "label": "combined for the front-drive gas Pacifica, in every model year from 2017 to 2027",
+    "note": "19 city and 28 highway with stop-start. The lab results behind it are identical in 2017 and 2027."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Combined MPG by model year",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Gas FWD",
+        "Gas AWD",
+        "Plug-in on gas",
+        "Electric miles"
+      ],
+      "rows": [
+        [
+          "2027",
+          "22",
+          "20",
+          "Not listed",
+          "Not listed"
+        ],
+        [
+          "2020-2026",
+          "22",
+          "20",
+          "30",
+          "32"
+        ],
+        [
+          "2019",
+          "22",
+          "Not listed",
+          "30",
+          "32"
+        ],
+        [
+          "2017-2018",
+          "22",
+          "Not listed",
+          "32",
+          "33"
+        ]
+      ],
+      "note": "The 2004-2008 Pacifica was an SUV rated 17 or 18 MPG combined."
+    },
+    {
+      "type": "stats",
+      "title": "What all-wheel drive costs",
+      "icon": "car",
+      "items": [
+        {
+          "value": "$234",
+          "label": "of gas a year on the window sticker",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "$310",
+          "label": "of gas a year before EPA rounds MPG",
+          "icon": "drop",
+          "tone": "red"
+        },
+        {
+          "value": "$2,995",
+          "label": "more to buy on any 2027 trim with AWD",
+          "icon": "dollar",
+          "tone": "blue"
+        }
+      ],
+      "note": "15,000 miles at $3.434 a gallon. Before rounding, AWD is 19.62 MPG against 22.25."
+    },
+    {
+      "type": "compare",
+      "title": "Gas or plug-in, $8,605 apart",
+      "icon": "spark",
+      "left": {
+        "title": "2026 Select FWD, gas",
+        "icon": "drop",
+        "value": "$42,465",
+        "points": [
+          "22 MPG combined",
+          "$2,341 of fuel a year",
+          "Tows up to 3,600 lb"
+        ]
+      },
+      "right": {
+        "title": "2026 Plug-in Hybrid Select",
+        "icon": "spark",
+        "value": "$51,070",
+        "points": [
+          "32 miles, then 30 MPG",
+          "$1,334 a year, charged daily",
+          "Towing not recommended"
+        ]
+      },
+      "note": "Chrysler's starting prices from June 2025, before destination and taxes. No plug-in is on its 2027 price list."
+    },
+    {
+      "type": "bars",
+      "title": "Years to repay the $8,605 in fuel",
+      "icon": "clock",
+      "unit": "",
+      "max": 17,
+      "items": [
+        {
+          "label": "Nevada",
+          "value": 5.1,
+          "text": "5.1 yr",
+          "tone": "green"
+        },
+        {
+          "label": "Washington",
+          "value": 5.5,
+          "text": "5.5 yr",
+          "tone": "green"
+        },
+        {
+          "label": "California",
+          "value": 6.4,
+          "text": "6.4 yr",
+          "tone": "green"
+        },
+        {
+          "label": "Florida",
+          "value": 8.0,
+          "text": "8.0 yr",
+          "tone": "blue"
+        },
+        {
+          "label": "US average",
+          "value": 8.5,
+          "text": "8.5 yr",
+          "tone": "amber"
+        },
+        {
+          "label": "Texas",
+          "value": 10.0,
+          "text": "10.0 yr",
+          "tone": "blue"
+        },
+        {
+          "label": "Ohio",
+          "value": 12.2,
+          "text": "12.2 yr",
+          "tone": "blue"
+        },
+        {
+          "label": "Maine",
+          "value": 15.4,
+          "text": "15.4 yr",
+          "tone": "blue"
+        }
+      ],
+      "note": "50 miles a day on 300 days, starting each day with a full battery (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Combined MPG of 2026 minivans",
+      "icon": "info",
+      "unit": "",
+      "max": 40,
+      "items": [
+        {
+          "label": "Toyota Sienna FWD",
+          "value": 36,
+          "text": "36 MPG",
+          "tone": "green"
+        },
+        {
+          "label": "Toyota Sienna AWD",
+          "value": 35,
+          "text": "35 MPG",
+          "tone": "green"
+        },
+        {
+          "label": "Kia Carnival Hybrid",
+          "value": 32,
+          "text": "32 MPG",
+          "tone": "green"
+        },
+        {
+          "label": "Pacifica Hybrid, on gas",
+          "value": 30,
+          "text": "30 MPG",
+          "tone": "amber"
+        },
+        {
+          "label": "Pacifica FWD",
+          "value": 22,
+          "text": "22 MPG",
+          "tone": "amber"
+        },
+        {
+          "label": "Honda Odyssey",
+          "value": 22,
+          "text": "22 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "Kia Carnival, gas",
+          "value": 21,
+          "text": "21 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "Pacifica AWD",
+          "value": 20,
+          "text": "20 MPG",
+          "tone": "amber"
+        }
+      ],
+      "note": "From 2017 to 2027, no gas minivan without a hybrid system is rated above 22 MPG combined."
+    },
+    {
+      "type": "fact",
+      "title": "Buying a used plug-in?",
+      "icon": "alert",
+      "text": "Three battery fire recalls cover certain 2017-2022 Pacifica plug-ins. Owners are told not to charge until the free repair is done. Check the VIN at nhtsa.gov/recalls."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (copy of November 29, 2026)",
+    "Stellantis North America media site, December 25, 2026",
+    "AAA gas prices, December 12, 2026; EIA table 5.6.B, January-September 2026",
+    "NHTSA recalls 22V-077, 24V-538 and 26V-362"
+  ]
+}
