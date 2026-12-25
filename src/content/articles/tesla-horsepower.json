@@ -1,0 +1,445 @@
+{
+  "slug": "tesla-horsepower",
+  "title": "Tesla Horsepower by Model and Year: EPA's Two Ratings Compared",
+  "categorySlug": "ev-charging-and-range",
+  "categoryName": "EV Charging & Range",
+  "type": "info",
+  "calculator": "power-converter",
+  "calculatorOptions": {
+    "evLabel": "Tesla version (optional, fills the kW box)",
+    "evNoun": "EPA figure",
+    "title": "Tesla horsepower converter: kW, hp and PS",
+    "from": "kw",
+    "to": "hp",
+    "value": 225,
+    "evs": [
+      {
+        "name": "2026-2027 Model 3 Premium RWD: EPA test-car rating, 302 hp",
+        "kw": 225.2
+      },
+      {
+        "name": "2027 Model 3 RWD: EPA test-car rating, 305 hp",
+        "kw": 227.44
+      },
+      {
+        "name": "2026-2027 Model 3 Premium AWD: EPA test-car rating, 397 hp",
+        "kw": 296.04
+      },
+      {
+        "name": "2024-2027 Model 3 Performance AWD: EPA test-car rating, 510 hp",
+        "kw": 380.31
+      },
+      {
+        "name": "2027 Model Y RWD: EPA test-car rating, 305 hp",
+        "kw": 227.44
+      },
+      {
+        "name": "2027 Model Y Premium RWD: EPA test-car rating, 326 hp",
+        "kw": 243.1
+      },
+      {
+        "name": "2027 Model Y Premium AWD: EPA test-car rating, 397 hp",
+        "kw": 296.04
+      },
+      {
+        "name": "2027 Model Y AWD: EPA test-car rating, 416 hp",
+        "kw": 310.21
+      },
+      {
+        "name": "2027 Model Y All-Wheel Drive (no label row yet): EPA test-car rating, 404 hp",
+        "kw": 301.26
+      },
+      {
+        "name": "2026-2027 Model Y Performance AWD: EPA test-car rating, 510 hp",
+        "kw": 380.31
+      },
+      {
+        "name": "2027 Model Y L (20-inch wheels): EPA test-car rating, 528 hp",
+        "kw": 393.73
+      },
+      {
+        "name": "2026-2027 Cybertruck Dual Motor AWD: EPA test-car rating, 621 hp",
+        "kw": 463.08
+      },
+      {
+        "name": "2026 Model 3 Standard RWD: EPA test-car rating, 305 hp",
+        "kw": 227.44
+      },
+      {
+        "name": "2026 Model 3 Performance: EPA test-car rating, 510 hp",
+        "kw": 380.31
+      },
+      {
+        "name": "2026 Model Y Standard RWD (18-inch wheels): EPA test-car rating, 305 hp",
+        "kw": 227.44
+      },
+      {
+        "name": "2026 Model Y Standard RWD (19-inch wheels): EPA test-car rating, 305 hp",
+        "kw": 227.44
+      },
+      {
+        "name": "2026 Model Y Long Range RWD: EPA test-car rating, 326 hp",
+        "kw": 243.1
+      },
+      {
+        "name": "2026 Model Y Long Range AWD: EPA test-car rating, 397 hp",
+        "kw": 296.04
+      },
+      {
+        "name": "2026 Model Y Standard AWD: EPA test-car rating, 416 hp",
+        "kw": 310.21
+      },
+      {
+        "name": "2024-2026 Model S: EPA test-car rating, 658 hp",
+        "kw": 490.67
+      },
+      {
+        "name": "2026 Model S Plaid: EPA test-car rating, 1,006 hp",
+        "kw": 750.17
+      },
+      {
+        "name": "2024-2026 Model S Plaid (21-inch wheels): EPA test-car rating, 1,006 hp",
+        "kw": 750.17
+      },
+      {
+        "name": "2026 Model X: EPA test-car rating, 666 hp",
+        "kw": 496.64
+      },
+      {
+        "name": "2026 Model X Plaid: EPA test-car rating, 925 hp",
+        "kw": 689.77
+      },
+      {
+        "name": "2025-2026 Cybertruck Long Range (20-inch Cyber wheels): EPA test-car rating, 321 hp",
+        "kw": 239.37
+      },
+      {
+        "name": "2025-2026 Cybertruck AWD: EPA test-car rating, 621 hp",
+        "kw": 463.08
+      },
+      {
+        "name": "2025 Model 3 Long Range RWD-I (19-inch wheels): EPA test-car rating, 286 hp",
+        "kw": 213.27
+      },
+      {
+        "name": "2024-2025 Model 3 Long Range RWD: EPA test-car rating, 302 hp",
+        "kw": 225.2
+      },
+      {
+        "name": "2025 Model 3 Long Range AWD: EPA test-car rating, 397 hp",
+        "kw": 296.04
+      },
+      {
+        "name": "2024-2025 Model Y Long Range RWD: EPA test-car rating, 296 hp",
+        "kw": 220.73
+      },
+      {
+        "name": "2022-2025 Model Y Long Range AWD: EPA test-car rating, 390 hp",
+        "kw": 290.82
+      },
+      {
+        "name": "2024-2025 Model Y Performance AWD: EPA test-car rating, 452 hp",
+        "kw": 337.06
+      },
+      {
+        "name": "2024-2025 Model S Plaid (19-inch wheels): EPA test-car rating, 1,006 hp",
+        "kw": 750.17
+      },
+      {
+        "name": "2022-2025 Model X: EPA test-car rating, 658 hp",
+        "kw": 490.67
+      },
+      {
+        "name": "2022-2025 Model X Plaid (20-inch wheels): EPA test-car rating, 925 hp",
+        "kw": 689.77
+      },
+      {
+        "name": "2022-2025 Model X Plaid (22-inch wheels): EPA test-car rating, 925 hp",
+        "kw": 689.77
+      },
+      {
+        "name": "2025 Cybertruck Long Range: EPA test-car rating, 321 hp",
+        "kw": 239.37
+      },
+      {
+        "name": "2022-2024 Model 3 RWD: EPA test-car rating, 257 hp",
+        "kw": 191.64
+      },
+      {
+        "name": "2023-2024 Model 3 Long Range AWD: EPA test-car rating, 370 hp",
+        "kw": 275.91
+      },
+      {
+        "name": "2024 Model 3 Long Range AWD-E: EPA test-car rating, 397 hp",
+        "kw": 296.04
+      },
+      {
+        "name": "2024 Model Y RWD: EPA test-car rating, 272 hp",
+        "kw": 202.83
+      },
+      {
+        "name": "2021-2023 Model 3 Performance AWD: EPA test-car rating, 430 hp",
+        "kw": 320.65
+      },
+      {
+        "name": "2022-2023 Model Y AWD: EPA test-car rating, 390 hp",
+        "kw": 290.82
+      },
+      {
+        "name": "2021-2023 Model Y Performance AWD: EPA test-car rating, 418 hp",
+        "kw": 311.7
+      },
+      {
+        "name": "2022-2023 Model S: EPA test-car rating, 662 hp",
+        "kw": 493.65
+      },
+      {
+        "name": "2021-2022 Model 3 Long Range AWD: EPA test-car rating, 393 hp",
+        "kw": 293.06
+      },
+      {
+        "name": "2022 Model Y RWD: EPA test-car rating, 280 hp",
+        "kw": 208.8
+      },
+      {
+        "name": "2022 Model S Plaid (19-inch wheels): EPA test-car rating, 1,006 hp",
+        "kw": 750.17
+      },
+      {
+        "name": "2022 Model S Plaid (21-inch wheels): EPA test-car rating, 1,006 hp",
+        "kw": 750.17
+      },
+      {
+        "name": "2021 Model 3 Standard Range Plus RWD: EPA test-car rating, 265 hp",
+        "kw": 197.61
+      },
+      {
+        "name": "2021 Model Y Standard Range RWD: EPA test-car rating, 280 hp",
+        "kw": 208.8
+      },
+      {
+        "name": "2021 Model Y Long Range AWD: EPA test-car rating, 362 hp",
+        "kw": 269.94
+      },
+      {
+        "name": "2021 Model S Performance (19-inch wheels): EPA test-car rating, 569 hp",
+        "kw": 424.3
+      },
+      {
+        "name": "2021 Model S Performance (21-inch wheels): EPA test-car rating, 569 hp",
+        "kw": 424.3
+      },
+      {
+        "name": "2021 Model S Long Range: EPA test-car rating, 662 hp",
+        "kw": 493.65
+      },
+      {
+        "name": "2021 Model S Plaid (21-inch wheels): EPA test-car rating, 1,006 hp",
+        "kw": 750.17
+      },
+      {
+        "name": "2021 Model X Long Range Plus: EPA test-car rating, 496 hp",
+        "kw": 369.87
+      },
+      {
+        "name": "2021 Model X Performance (20-inch wheels): EPA test-car rating, 568 hp",
+        "kw": 423.56
+      },
+      {
+        "name": "2021 Model X Performance (22-inch wheels): EPA test-car rating, 568 hp",
+        "kw": 423.56
+      },
+      {
+        "name": "2026-2027 Model 3 Premium RWD: EPA label file, its one motor",
+        "kw": 225
+      },
+      {
+        "name": "2027 Model 3 RWD: EPA label file, its one motor",
+        "kw": 225
+      },
+      {
+        "name": "2027 Model Y Premium RWD: EPA label file, its one motor",
+        "kw": 243
+      },
+      {
+        "name": "2027 Model Y RWD: EPA label file, its one motor",
+        "kw": 243
+      },
+      {
+        "name": "2027 Model Y RWD: EPA label file, its one motor",
+        "kw": 232
+      },
+      {
+        "name": "2025-2026 Cybertruck Long Range (20-inch Cyber wheels): EPA label file, its one motor",
+        "kw": 240
+      },
+      {
+        "name": "2026 Model 3 Standard RWD: EPA label file, its one motor",
+        "kw": 225
+      },
+      {
+        "name": "2025 Cybertruck Long Range: EPA label file, its one motor",
+        "kw": 240
+      },
+      {
+        "name": "2024-2025 Model 3 Long Range RWD: EPA label file, its one motor",
+        "kw": 192
+      },
+      {
+        "name": "2024-2025 Model Y Long Range RWD: EPA label file, its one motor",
+        "kw": 221
+      },
+      {
+        "name": "2022-2024 Model 3 RWD: EPA label file, its one motor",
+        "kw": 192
+      },
+      {
+        "name": "2024 Model Y RWD: EPA label file, its one motor",
+        "kw": 203
+      },
+      {
+        "name": "2022 Model Y RWD: EPA label file, its one motor",
+        "kw": 209
+      },
+      {
+        "name": "2021 Model 3 Standard Range Plus RWD: EPA label file, its one motor",
+        "kw": 198
+      },
+      {
+        "name": "2021 Model Y Standard Range RWD: EPA label file, its one motor",
+        "kw": 209
+      }
+    ],
+    "help": "Pick a Tesla to load its EPA figure, or type any power in kW, hp or PS. Each entry says what its number is: \"test-car rating\" is the rated horsepower of the whole car in EPA's test-car list, and \"its one motor\" is the motor rating in EPA's label file.",
+    "note": "The starting value, 225 kW (301.7 hp), is the motor rating EPA's label file gives the 2027 Model 3 RWD. Test-car ratings are published in hp; we turned them into kW to fit the box. They usually equal the car's motor ratings added together, so they are not power measured at the wheels, and they can differ from the output Tesla advertises. Sources: EPA test-car lists for 2021 to 2027 and EPA and DOE fuel economy data, copy of November 29, 2026. Factors: NIST Special Publication 811 (1 hp = 745.6999 W, 1 PS = 735.4988 W)."
+  },
+  "description": "Tesla horsepower by model, trim and year from EPA files: 305 hp for a 2027 Model 3 RWD, 510 hp for the Performance, 1,006 hp for the 2026 Model S Plaid.",
+  "datePublished": "2027-01-21T20:36:00+00:00",
+  "dateModified": "2027-01-21T20:36:00+00:00",
+  "readTime": "15 min read",
+  "products": [
+    {
+      "key": "hankook-ion-evo-as",
+      "score": 9.3,
+      "bestFor": "Replacing EV tires on 18- to 21-inch wheels"
+    },
+    {
+      "key": "jaco-elitepro-digital-tire-gauge",
+      "score": 9.1,
+      "bestFor": "Checking a heavy EV against its door placard"
+    },
+    {
+      "key": "tesla-gen-3-mobile-connector",
+      "score": 8.9
+    }
+  ],
+  "intro": "<p>Tesla horsepower is hard to pin down because the official files do not agree with each other. This page puts EPA's two ratings and Tesla's own EPA filings side by side for every Tesla version EPA has labeled since 2012, and the converter shows any of the recent ones in hp, kW or PS.</p><p>You will find which figure counts one motor and which counts them all, where a file is out of date, and what the more powerful version gives up in range. If you only need to charge one, a {{link:tesla-gen-3-mobile-connector|Tesla Mobile Connector}} has a kW rating too, but that is charging power.</p>",
+  "directAnswer": "EPA's test-car list rates the 2027 Tesla Model 3 at 302 to 510 hp, the Model Y at 305 to 528 hp and the Cybertruck Dual Motor at 621 hp. For 2026 it rates the Model S at 658 hp, the Model X at 666 hp and the Model S Plaid at 1,006 hp. These ratings usually equal the motors' ratings added together, so they are not measured output.",
+  "keyTakeaways": [
+    "<b>Range of ratings:</b> 2027 Teslas run from 302 hp (Model 3 Premium RWD) to 621 hp (Cybertruck Dual Motor AWD) in EPA's test-car list.",
+    "<b>Highest rating:</b> 1,006 hp for the Model S Plaid, with three motors that Tesla's 2024 filing rates at 250 kW each.",
+    "<b>Not the same as output:</b> Tesla's filing gives the 2020 Model Y Long Range AWD 384 hp as a vehicle; EPA's list says 484 hp.",
+    "<b>Biggest step since 2021:</b> the Model 3 Performance went from 430 hp in 2023 to 510 hp in 2024, with a new test car.",
+    "<b>Wheels against power:</b> the 2026 Plaid on 21-inch wheels is rated 59 miles below the other Plaid row, while the Plaid's extra 348 hp over the Model S goes with 42 miles (our analysis of EPA data)."
+  ],
+  "sections": [
+    {
+      "heading": "How much horsepower does each Tesla have?",
+      "content": "<p>EPA's test-car list rates the 2027 Teslas from 302 hp, for the Model 3 Premium RWD, to 621 hp for the Cybertruck Dual Motor AWD. The Model S Plaid, last listed for 2026, has the highest rating of any Tesla in EPA's files: 1,006 hp.</p><p>The table shows the newest row EPA lists for each current version. Two separate EPA files feed it. The rated horsepower comes from the list of cars used in fuel economy testing, and it is one number per car. The motor ratings come from the label file behind the window sticker, usually with one number per motor.</p><div class=\"scroll\"><table><thead><tr><th>Model year and version (EPA label name)</th><th>Rated horsepower (EPA test-car list)</th><th>Motor ratings (EPA label file)</th><th>Same, in hp</th><th>EPA range</th><th>kWh per 100 mi</th></tr></thead><tbody><tr><td>2027 Model 3 RWD</td><td>305 hp</td><td>225 kW</td><td>301.7 hp</td><td>321 mi</td><td>25.0</td></tr><tr><td>2027 Model 3 Premium RWD</td><td>302 hp</td><td>225 kW</td><td>301.7 hp</td><td>363 mi</td><td>26.0</td></tr><tr><td>2027 Model 3 Premium AWD</td><td>397 hp</td><td>88 and 208 kW</td><td>118.0 and 278.9 hp</td><td>346 mi</td><td>26.4</td></tr><tr><td>2027 Model 3 Performance AWD</td><td>510 hp</td><td>208 kW</td><td>278.9 hp</td><td>316 mi</td><td>30.2</td></tr><tr><td>2027 Model Y RWD</td><td>305 hp</td><td>243 kW</td><td>325.9 hp</td><td>321 mi</td><td>25.0</td></tr><tr><td>2027 Model Y RWD</td><td>305 hp</td><td>232 kW</td><td>311.1 hp</td><td>348 mi</td><td>25.0</td></tr><tr><td>2027 Model Y Premium RWD</td><td>326 hp</td><td>243 kW</td><td>325.9 hp</td><td>355 mi</td><td>26.0</td></tr><tr><td>2027 Model Y Premium AWD</td><td>397 hp</td><td>91 and 200 kW</td><td>122.0 and 268.2 hp</td><td>327 mi</td><td>27.5</td></tr><tr><td>2027 Model Y AWD</td><td>416 hp</td><td>91 and 200 kW</td><td>122.0 and 268.2 hp</td><td>294 mi</td><td>27.0</td></tr><tr><td>2027 Model Y Performance AWD</td><td>510 hp</td><td>91 and 200 kW</td><td>122.0 and 268.2 hp</td><td>306 mi</td><td>32.0</td></tr><tr><td>2027 Model Y L (20-inch wheels)</td><td>528 hp</td><td>91 and 200 kW</td><td>122.0 and 268.2 hp</td><td>328 mi</td><td>30.0</td></tr><tr><td>2026 Model S</td><td>658 hp</td><td>243 and 248 kW</td><td>325.9 and 332.6 hp</td><td>410 mi</td><td>27.1</td></tr><tr><td>2026 Model S Plaid</td><td>1,006 hp</td><td>250 kW</td><td>335.3 hp</td><td>368 mi</td><td>30.6</td></tr><tr><td>2026 Model S Plaid (21-inch wheels)</td><td>1,006 hp</td><td>250 kW</td><td>335.3 hp</td><td>309 mi</td><td>36.2</td></tr><tr><td>2026 Model X</td><td>666 hp</td><td>246 and 251 kW</td><td>329.9 and 336.6 hp</td><td>352 mi</td><td>32.2</td></tr><tr><td>2026 Model X Plaid</td><td>925 hp</td><td>230 kW</td><td>308.4 hp</td><td>335 mi</td><td>33.7</td></tr><tr><td>2026 Cybertruck Long Range (20-inch Cyber wheels)</td><td>321 hp</td><td>240 kW</td><td>321.8 hp</td><td>335 mi</td><td>43.4</td></tr><tr><td>2027 Cybertruck Dual Motor AWD</td><td>621 hp</td><td>223 and 226 kW</td><td>299.0 and 303.1 hp</td><td>325 mi</td><td>45.0</td></tr></tbody></table></div><p class=\"note\">Our analysis of EPA data as of November 2026. hp = kW &times; 1.341022 (mechanical horsepower, NIST factor). EPA's 2027 test-car list still uses older trim names: Long Range for Premium and Standard for the plain Model 3 and Model Y. The label file has two 2027 Model Y RWD rows. It has no 2027 Model S or Model X row yet, and none for a newer car the list calls Model Y All-Wheel Drive, rated 404 hp.</p><p>Do not read the rated figure as power measured at the wheels. It usually equals the ratings of the car's motors added together, and the next section shows a Tesla whose own filing puts the whole car 100 hp lower.</p><p>The motor column has gaps too. For 2026 the label file lists a single 250 kW rating for the Model S Plaid, although Tesla's 2024 filing for the car describes three motors of 250 kW each. The count can be too high as well: the 2025 Model 3 Long Range RWD-I, a rear-drive car, has three figures. So the number of figures is not the number of motors.</p><p>The converter below holds the EPA rating of every Tesla version from 2021 to 2027 that has one. Pick a car to see its rating in hp, kW and metric horsepower (PS), or type any kW figure from a spec sheet.</p>"
+    },
+    {
+      "heading": "Why do official Tesla horsepower figures disagree?",
+      "content": "<p>Each file counts something different. For the 2020 Model Y Long Range AWD, EPA's label file lists motors of 211.9 and 272.2 hp, EPA's test-car list says 484 hp, and Tesla's own filing to EPA says 384 hp for the whole vehicle.</p><figure class=\"diagram\"><img src=\"/assets/images/tesla-horsepower-model-y-figures.webp\" alt=\"Diagram: four official horsepower figures for the 2020 Tesla Model Y Long Range AWD. Front motor 158 kW or 211.9 hp and rear motor 203 kW or 272.2 hp in EPA's label file, 484 hp rated horsepower in EPA's test-car list, and 286 kW or 384 hp vehicle power in Tesla's EPA filing. The rated figure is 100 hp above vehicle power, and it matches the filed motor ratings added together in 40 of 44 versions checked.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>One car, four official numbers: EPA's label file, EPA's test-car list and Tesla's certification filing for the 2020 Model Y Long Range AWD. hp per motor is our arithmetic.</figcaption></figure><p><b>What the filing says.</b> Tesla's certification summary for the 2020 Model Y gives the motors as 158 kW front and 203 kW rear. It then adds: \"Vehicle power: Base: 286 kW (384 hp); Perf: 318 kW (426 hp)\". EPA's test-car list has 484 and 495 hp for those two cars. The gaps are 100 and 69 hp (our arithmetic). We searched 36 Tesla documents in EPA's index, and this was the only one that states a figure for the whole vehicle.</p><p><b>The rated figure is an addition.</b> We could match 44 label rows with a Tesla filing that names the motors of the tested car. In 40 of them, EPA's rated horsepower equals the filed motor ratings added together, within 2 hp (our analysis). That makes the column useful for comparing one Tesla with another. It does not prove that the battery can feed every motor at full rating at once.</p><p>EPA warns about exactly this. Its 2022 Automotive Trends Report says the power available from an EV with several motors \"may be less than the sum of the individual motor ratings\". The 2025 edition still calls horsepower for multi-motor EVs complicated to determine.</p><div class=\"scroll\"><table><thead><tr><th>Source</th><th>What the number is</th><th>2020 Model Y Long Range AWD</th><th>2026 Model Y Performance AWD</th></tr></thead><tbody><tr><td>EPA label file</td><td>Rating of each motor, in kW</td><td>158 and 203 kW (211.9 and 272.2 hp)</td><td>91 and 200 kW (122.0 and 268.2 hp)</td></tr><tr><td>EPA test-car list</td><td>Rated horsepower of the tested car</td><td>484 hp</td><td>510 hp</td></tr><tr><td>Tesla's EPA filing, motors</td><td>Front and rear motor rating of the tested car</td><td>158 and 203 kW</td><td>98 and 282 kW (131.4 and 378.2 hp)</td></tr><tr><td>Tesla's EPA filing, vehicle</td><td>Power of the whole car</td><td>286 kW (384 hp)</td><td>Not given</td></tr></tbody></table></div><p><b>The label file can be plainly out of step.</b> It gives the 2026 Model Y Performance and the 2026 Standard AWD the same motors, 91 and 200 kW. Tesla's filing lists 98 and 282 kW for the first and 88 and 222 kW for the second. In 11 of the 44 matched rows the label file and the filing disagree on at least one motor, in two of them by only 1 kW (our analysis).</p><p>We found no EPA text on how a carmaker should set the rated horsepower of an EV. Its field guide for the 2000-2009 files only names the column \"Test Vehicle Rated Horsepower\", and its page links no guide for later years. Neither EPA file says whether a rating is a peak or a continuous one. Our <a href=\"/kw-to-hp/\">kW to hp converter page</a> covers the label file's motor field for all brands, and the unit factors.</p>"
+    },
+    {
+      "heading": "How much horsepower does a Tesla Model 3 have by year?",
+      "content": "<p>A 2027 Model 3 is rated 305 hp as the RWD, 302 hp as the Premium RWD, 397 hp as the Premium AWD and 510 hp as the Performance AWD, in EPA's test-car list. The Performance rose from 430 hp in 2023 to 510 hp in 2024.</p><p>The base car's rating barely moved for years: 257 hp from 2022 to 2024, then 305 hp for the 2026 Standard RWD. The Premium RWD, called Long Range RWD until 2025, has stood at 302 hp since 2024. So the plain RWD now carries a slightly higher rating than the longer-range one, by 3 hp.</p><div class=\"scroll\"><table><thead><tr><th>Model year</th><th>Version (EPA label name)</th><th>EPA label file: motor ratings</th><th>Same, in hp</th><th>EPA test-car list: rated horsepower</th><th>Tesla's EPA filing: motor ratings</th><th>EPA range</th><th>kWh per 100 mi</th></tr></thead><tbody><tr><td>2017</td><td>Model 3 Long Range</td><td>192 kW</td><td>257.5 hp</td><td>258 hp</td><td>192 kW</td><td>310 mi</td><td>26.8</td></tr><tr><td>2018</td><td>Model 3 Long Range</td><td>202 kW</td><td>270.9 hp</td><td>258 hp</td><td>not read</td><td>310 mi</td><td>25.9</td></tr><tr><td>2018-2019</td><td>Model 3 Long Range AWD</td><td>147 and 188 kW</td><td>197.1 and 252.1 hp</td><td>252 hp [3]</td><td>not read</td><td>310 mi</td><td>28.9</td></tr><tr><td>2018</td><td>Model 3 Long Range AWD Performance</td><td>147 and 202 kW</td><td>197.1 and 270.9 hp</td><td>not listed</td><td>not read</td><td>310 mi</td><td>28.9</td></tr><tr><td>2018</td><td>Model 3 Mid Range</td><td>202 kW</td><td>270.9 hp</td><td>not listed</td><td>not read</td><td>260 mi</td><td>27.5</td></tr><tr><td>2019</td><td>Model 3 Long Range</td><td>211 kW</td><td>283.0 hp</td><td>258 hp</td><td>not read</td><td>310 mi</td><td>25.9</td></tr><tr><td>2019</td><td>Model 3 Long Range AWD Performance</td><td>147 and 211 kW</td><td>197.1 and 283.0 hp</td><td>not listed</td><td>not read</td><td>310 mi</td><td>28.9</td></tr><tr><td>2019-2020</td><td>Model 3 Mid Range</td><td>211 kW</td><td>283.0 hp</td><td>270 hp</td><td>not read</td><td>264 mi</td><td>27.5</td></tr><tr><td>2019-2020</td><td>Model 3 Standard Range</td><td>211 kW</td><td>283.0 hp</td><td>282 hp</td><td>not read</td><td>220 mi</td><td>25.7</td></tr><tr><td>2019</td><td>Model 3 Standard Range Plus</td><td>211 kW</td><td>283.0 hp</td><td>282 hp</td><td>211 kW</td><td>240 mi</td><td>25.4</td></tr><tr><td>2020</td><td>Model 3 Long Range</td><td>211 kW</td><td>283.0 hp</td><td>258 hp</td><td>not read</td><td>330 mi</td><td>25.9</td></tr><tr><td>2020</td><td>Model 3 Long Range AWD</td><td>147 and 188 kW</td><td>197.1 and 252.1 hp</td><td>252 hp [3]</td><td>not read</td><td>322 mi</td><td>28.0</td></tr><tr><td>2020</td><td>Model 3 Long Range Performance AWD (18-inch wheels)</td><td>147 and 211 kW</td><td>197.1 and 283.0 hp</td><td>287 hp [4]</td><td>not read</td><td>322 mi</td><td>28.0</td></tr><tr><td>2020</td><td>Model 3 Long Range Performance AWD (19-inch wheels)</td><td>147 and 211 kW</td><td>197.1 and 283.0 hp</td><td>487 hp [4]</td><td>not read</td><td>304 mi</td><td>29.1</td></tr><tr><td>2020</td><td>Model 3 Long Range Performance AWD (20-inch wheels)</td><td>147 and 211 kW</td><td>197.1 and 283.0 hp</td><td>287 hp [4]</td><td>not read</td><td>299 mi</td><td>29.9</td></tr><tr><td>2020</td><td>Model 3 Standard Range Plus</td><td>211 kW</td><td>283.0 hp</td><td>282 hp</td><td>not read</td><td>250 mi</td><td>24.0</td></tr><tr><td>2021</td><td>Model 3 Long Range AWD</td><td>98 and 195 kW</td><td>131.4 and 261.5 hp</td><td>393 hp</td><td>98 and 195 kW</td><td>353 mi</td><td>25.1</td></tr><tr><td>2021-2023</td><td>Model 3 Performance AWD</td><td>131 and 190 kW</td><td>175.7 and 254.8 hp</td><td>430 hp</td><td>131 and 190 kW</td><td>315 mi</td><td>30.0</td></tr><tr><td>2021</td><td>Model 3 Standard Range Plus RWD</td><td>198 kW</td><td>265.5 hp</td><td>265 hp</td><td>198 kW</td><td>263 mi</td><td>23.7</td></tr><tr><td>2022</td><td>Model 3 Long Range AWD</td><td>98 and 195 kW</td><td>131.4 and 261.5 hp</td><td>393 hp</td><td>98 and 195 kW</td><td>358 mi</td><td>25.8</td></tr><tr><td>2022-2023</td><td>Model 3 RWD</td><td>192 kW</td><td>257.5 hp</td><td>257 hp</td><td>192 kW</td><td>272 mi</td><td>25.5</td></tr><tr><td>2023</td><td>Model 3 Long Range AWD</td><td>98 and 195 kW</td><td>131.4 and 261.5 hp</td><td>370 hp [5]</td><td>98 and 195 kW</td><td>358 mi</td><td>25.8</td></tr><tr><td>2024</td><td>Model 3 Long Range AWD</td><td>84 and 191 kW</td><td>112.6 and 256.1 hp</td><td>370 hp</td><td>85 and 191 kW</td><td>342 mi</td><td>25.8</td></tr><tr><td>2024</td><td>Model 3 Long Range AWD-E</td><td>191 kW</td><td>256.1 hp</td><td>397 hp</td><td>not read</td><td>341 mi</td><td>26.4</td></tr><tr><td>2024-2025</td><td>Model 3 Long Range RWD</td><td>192 kW</td><td>257.5 hp</td><td>302 hp</td><td>not read</td><td>363 mi</td><td>24.6</td></tr><tr><td>2024</td><td>Model 3 Performance AWD</td><td>85 and 192 kW</td><td>114.0 and 257.5 hp</td><td>510 hp</td><td>98 and 282 kW</td><td>303 mi</td><td>30.1</td></tr><tr><td>2024</td><td>Model 3 RWD</td><td>192 kW</td><td>257.5 hp</td><td>257 hp</td><td>192 kW</td><td>272 mi</td><td>25.4</td></tr><tr><td>2025</td><td>Model 3 Long Range AWD</td><td>85 and 88 kW</td><td>114.0 and 118.0 hp</td><td>397 hp</td><td>not read</td><td>346 mi</td><td>26.4</td></tr><tr><td>2025</td><td>Model 3 Long Range RWD-I (19-inch wheels)</td><td>192, 213 and 225 kW</td><td>257.5, 285.6 and 301.7 hp</td><td>286 hp</td><td>not read</td><td>346 mi</td><td>25.6</td></tr><tr><td>2025</td><td>Model 3 Performance AWD</td><td>85 and 191 kW</td><td>114.0 and 256.1 hp</td><td>510 hp</td><td>not read</td><td>298 mi</td><td>30.9</td></tr><tr><td>2026</td><td>Model 3 Performance</td><td>88 and 208 kW</td><td>118.0 and 278.9 hp</td><td>510 hp</td><td>not read</td><td>309 mi</td><td>29.6</td></tr><tr><td>2026</td><td>Model 3 Performance AWD</td><td>88 and 208 kW</td><td>118.0 and 278.9 hp</td><td>510 hp</td><td>not read</td><td>314 mi</td><td>30.2</td></tr><tr><td>2026-2027</td><td>Model 3 Premium AWD</td><td>88 and 208 kW</td><td>118.0 and 278.9 hp</td><td>397 hp</td><td>not read</td><td>346 mi</td><td>26.4</td></tr><tr><td>2026</td><td>Model 3 Premium RWD</td><td>225 kW</td><td>301.7 hp</td><td>302 hp</td><td>not read</td><td>363 mi</td><td>24.6</td></tr><tr><td>2026</td><td>Model 3 Standard RWD</td><td>225 kW</td><td>301.7 hp</td><td>305 hp</td><td>not read</td><td>321 mi</td><td>24.3</td></tr><tr><td>2027</td><td>Model 3 Performance AWD</td><td>208 kW</td><td>278.9 hp</td><td>510 hp</td><td>not read</td><td>316 mi</td><td>30.2</td></tr><tr><td>2027</td><td>Model 3 Premium RWD</td><td>225 kW</td><td>301.7 hp</td><td>302 hp</td><td>not read</td><td>363 mi</td><td>26.0</td></tr><tr><td>2027</td><td>Model 3 RWD</td><td>225 kW</td><td>301.7 hp</td><td>305 hp</td><td>not read</td><td>321 mi</td><td>25.0</td></tr></tbody></table></div><p class=\"note\">Our analysis of EPA data as of November 2026; every Model 3 row in the label file. \"Not listed\": the test-car list has no car under that name and year. \"Not read\": we did not find that filing. [3] 252 hp equals the rear motor's 188 kW alone. [4] The list shows 287, 487 and 287 hp for the three wheel sizes of one trim and does not explain it. [5] The 2023 label repeats the lab results of the 2022 test car, which is rated 393 hp.</p><p><b>Be careful with 2017-2020 cars.</b> The 2018-2020 Long Range AWD appears at 252 hp, and the 2021 car at 393 hp. The 252 matches the rear motor alone and the 393 matches both motors, so the jump of 141 hp does not show that the car gained power.</p><p><b>The Performance entry is wrong in the label file, or at least old.</b> For 2024 it lists 85 and 192 kW. Tesla's 2024 filing lists 98 kW front and 282 kW rear for the car EPA rates at 510 hp. Anyone who converts the label figures alone would conclude that the 2024 Performance has less motor power than the 2023 one.</p>"
+    },
+    {
+      "heading": "How much horsepower does a Tesla Model Y have by year?",
+      "content": "<p>EPA's test-car list rates the 2027 Model Y at 305 hp (RWD), 326 hp (Premium RWD), 397 hp (Premium AWD), 416 hp (AWD), 510 hp (Performance AWD) and 528 hp (Model Y L). The Model Y L has the highest rating, above the Performance.</p><p>The 2027 list also holds a second all-wheel-drive car, named Model Y All-Wheel Drive, at 404 hp. EPA's label file had no row for it in our November 29 copy, so its range is not known yet. If you order a 2027 Model Y AWD, ask which of the two ratings, 416 or 404 hp, belongs to it.</p><p>The Performance has been re-rated twice in recent years: 418 hp from 2021 to 2023, 452 hp for 2024 and 2025, and 510 hp since 2026. The all-wheel-drive Long Range moved less, from 390 hp in 2022 to 397 hp in 2026.</p><div class=\"scroll\"><table><thead><tr><th>Model year</th><th>Version (EPA label name)</th><th>EPA label file: motor ratings</th><th>Same, in hp</th><th>EPA test-car list: rated horsepower</th><th>Tesla's EPA filing: motor ratings</th><th>EPA range</th><th>kWh per 100 mi</th></tr></thead><tbody><tr><td>2020</td><td>Model Y Long Range AWD</td><td>158 and 203 kW</td><td>211.9 and 272.2 hp</td><td>484 hp</td><td>158 and 203 kW</td><td>316 mi</td><td>27.9</td></tr><tr><td>2020</td><td>Model Y Performance AWD</td><td>147 and 211 kW</td><td>197.1 and 283.0 hp</td><td>495 hp</td><td>158 and 211 kW</td><td>315 mi</td><td>28.0</td></tr><tr><td>2020</td><td>Model Y Performance AWD (21-inch wheels)</td><td>158 and 219 kW</td><td>211.9 and 293.7 hp</td><td>495 hp</td><td>158 and 211 kW</td><td>291 mi</td><td>30.4</td></tr><tr><td>2021</td><td>Model Y Long Range AWD</td><td>69 and 201 kW</td><td>92.5 and 269.5 hp</td><td>362 hp</td><td>69 and 201 kW</td><td>326 mi</td><td>27.0</td></tr><tr><td>2021-2023</td><td>Model Y Performance AWD</td><td>133 and 179 kW</td><td>178.4 and 240.0 hp</td><td>418 hp</td><td>133 and 179 kW</td><td>303 mi</td><td>30.5</td></tr><tr><td>2021</td><td>Model Y Standard Range RWD</td><td>209 kW</td><td>280.3 hp</td><td>280 hp</td><td>209 kW</td><td>244 mi</td><td>26.0</td></tr><tr><td>2022-2023</td><td>Model Y AWD</td><td>91 and 200 kW</td><td>122.0 and 268.2 hp</td><td>390 hp</td><td>91 and 200 kW</td><td>279 mi</td><td>27.5</td></tr><tr><td>2022-2023</td><td>Model Y Long Range AWD</td><td>91 and 200 kW</td><td>122.0 and 268.2 hp</td><td>390 hp</td><td>91 and 200 kW</td><td>330 mi</td><td>27.6</td></tr><tr><td>2022</td><td>Model Y RWD</td><td>209 kW</td><td>280.3 hp</td><td>280 hp</td><td>209 kW</td><td>244 mi</td><td>26.0</td></tr><tr><td>2024</td><td>Model Y Long Range AWD</td><td>91 and 200 kW</td><td>122.0 and 268.2 hp</td><td>390 hp</td><td>not read</td><td>310 mi</td><td>28.7</td></tr><tr><td>2024</td><td>Model Y Long Range AWD-I</td><td>200 kW</td><td>268.2 hp</td><td>not listed</td><td>not read</td><td>308 mi</td><td>28.6</td></tr><tr><td>2024</td><td>Model Y Long Range RWD</td><td>221 kW</td><td>296.4 hp</td><td>296 hp</td><td>not read</td><td>320 mi</td><td>28.1</td></tr><tr><td>2024</td><td>Model Y Performance AWD</td><td>135 and 243 kW</td><td>181.0 and 325.9 hp</td><td>452 hp</td><td>not read</td><td>279 mi</td><td>32.2</td></tr><tr><td>2024</td><td>Model Y RWD</td><td>203 kW</td><td>272.2 hp</td><td>272 hp</td><td>203 kW</td><td>260 mi</td><td>28.0</td></tr><tr><td>2025</td><td>Model Y Long Range AWD</td><td>91 and 183 kW</td><td>122.0 and 245.4 hp</td><td>390 hp</td><td>not read</td><td>311 mi</td><td>28.8</td></tr><tr><td>2025</td><td>Model Y Long Range RWD</td><td>221 kW</td><td>296.4 hp</td><td>296 hp</td><td>not read</td><td>337 mi</td><td>26.9</td></tr><tr><td>2025</td><td>Model Y Performance AWD</td><td>135 and 200 kW</td><td>181.0 and 268.2 hp</td><td>452 hp</td><td>not read</td><td>277 mi</td><td>32.4</td></tr><tr><td>2026</td><td>Model Y Long Range AWD</td><td>90 and 200 kW</td><td>120.7 and 268.2 hp</td><td>397 hp</td><td>87 and 209 kW</td><td>327 mi</td><td>27.5</td></tr><tr><td>2026</td><td>Model Y Long Range RWD</td><td>228 and 243 kW</td><td>305.8 and 325.9 hp</td><td>326 hp</td><td>not read</td><td>357 mi</td><td>25.2</td></tr><tr><td>2026</td><td>Model Y Performance AWD</td><td>91 and 200 kW</td><td>122.0 and 268.2 hp</td><td>510 hp</td><td>98 and 282 kW</td><td>306 mi</td><td>32.0</td></tr><tr><td>2026</td><td>Model Y Standard AWD</td><td>91 and 200 kW</td><td>122.0 and 268.2 hp</td><td>416 hp</td><td>88 and 222 kW</td><td>294 mi</td><td>26.5</td></tr><tr><td>2026</td><td>Model Y Standard RWD (18-inch wheels)</td><td>228 and 243 kW</td><td>305.8 and 325.9 hp</td><td>305 hp</td><td>not read</td><td>321 mi</td><td>24.3</td></tr><tr><td>2026</td><td>Model Y Standard RWD (19-inch wheels)</td><td>228 and 243 kW</td><td>305.8 and 325.9 hp</td><td>305 hp</td><td>not read</td><td>303 mi</td><td>25.7</td></tr><tr><td>2027</td><td>Model Y AWD</td><td>91 and 200 kW</td><td>122.0 and 268.2 hp</td><td>416 hp</td><td>not read</td><td>294 mi</td><td>27.0</td></tr><tr><td>2027</td><td>Model Y L (20-inch wheels)</td><td>91 and 200 kW</td><td>122.0 and 268.2 hp</td><td>528 hp</td><td>not read</td><td>328 mi</td><td>30.0</td></tr><tr><td>2027</td><td>Model Y Performance AWD</td><td>91 and 200 kW</td><td>122.0 and 268.2 hp</td><td>510 hp</td><td>not read</td><td>306 mi</td><td>32.0</td></tr><tr><td>2027</td><td>Model Y Premium AWD</td><td>91 and 200 kW</td><td>122.0 and 268.2 hp</td><td>397 hp</td><td>not read</td><td>327 mi</td><td>27.5</td></tr><tr><td>2027</td><td>Model Y Premium RWD</td><td>243 kW</td><td>325.9 hp</td><td>326 hp</td><td>not read</td><td>355 mi</td><td>26.0</td></tr><tr><td>2027</td><td>Model Y RWD</td><td>243 kW</td><td>325.9 hp</td><td>305 hp</td><td>not read</td><td>321 mi</td><td>25.0</td></tr><tr><td>2027</td><td>Model Y RWD</td><td>232 kW</td><td>311.1 hp</td><td>305 hp</td><td>not read</td><td>348 mi</td><td>25.0</td></tr></tbody></table></div><p class=\"note\">Our analysis of EPA data as of November 2026; every Model Y row in the label file. The two 2027 Model Y RWD rows differ in motor rating (243 and 232 kW) and range (321 and 348 miles), and the test-car list rates both at 305 hp.</p><p>One oddity helps a buyer. In 2026 the Standard AWD is rated 416 hp and the Long Range AWD 397 hp, so the version with less range has the higher rating. The filing fits that order: the Standard's rear motor is rated 222 kW and the Long Range's 209 kW. The filing also shows why trim names mislead. It describes two versions of the Long Range AWD, one with 91 and 200 kW and one marked AWD-B with 87 and 209 kW, and the figures of the tested car match the second.</p><p>If you compare a Model Y with another brand's electric SUV, use the same EPA file for both. Our <a href=\"/kia-ev9-range/\">Kia EV9 range</a> page lists EPA's range figures for that model by trim.</p>"
+    },
+    {
+      "heading": "How much horsepower do the Model S, Model X and Cybertruck have?",
+      "content": "<p>The 2026 Model S is rated 658 hp and the Model S Plaid 1,006 hp. The 2026 Model X is rated 666 hp and the Model X Plaid 925 hp. The Cybertruck AWD stands at 621 hp and the rear-drive Long Range at 321 hp, all in EPA's test-car list.</p><p>The Plaid versions have three motors. Tesla's filings list 250 kW for each one in the 2024 Model S Plaid and 230 kW for each one in the 2022 Model X Plaid. In metric horsepower the Model S Plaid's 1,006 hp rating becomes 1,020 PS (our arithmetic), so check the unit before you compare it with a European sheet.</p><h3>Model S, every version since 2012</h3><div class=\"scroll\"><table><thead><tr><th>Model year</th><th>Version (EPA label name)</th><th>EPA label file: motor ratings</th><th>Same, in hp</th><th>EPA test-car list: rated horsepower</th><th>Tesla's EPA filing: motor ratings</th><th>EPA range</th><th>kWh per 100 mi</th></tr></thead><tbody><tr><td>2012</td><td>Model S</td><td>260 kW</td><td>348.7 hp</td><td>362 hp</td><td>not read</td><td>265 mi</td><td>38.0</td></tr><tr><td>2013</td><td>Model S (40 kWh)</td><td>225 kW</td><td>301.7 hp</td><td>301 hp</td><td>not read</td><td>139 mi</td><td>36.0</td></tr><tr><td>2013-2015</td><td>Model S (60 kWh)</td><td>225 kW</td><td>301.7 hp</td><td>362 hp</td><td>not read</td><td>208 mi</td><td>35.0</td></tr><tr><td>2013-2015</td><td>Model S (85 kWh)</td><td>270 kW</td><td>362.1 hp</td><td>362 hp</td><td>not read</td><td>265 mi</td><td>38.0</td></tr><tr><td>2014</td><td>Model S AWD (85 kWh)</td><td>180 and 350 kW</td><td>241.4 and 469.4 hp</td><td>449 hp</td><td>not read</td><td>242 mi</td><td>38.0</td></tr><tr><td>2015-2016</td><td>Model S (90 kWh)</td><td>285 kW</td><td>382.2 hp</td><td>not listed</td><td>not read</td><td>265 mi</td><td>38.0</td></tr><tr><td>2015</td><td>Model S AWD 70D</td><td>140 and 140 kW</td><td>187.7 and 187.7 hp</td><td>376 hp</td><td>not read</td><td>240 mi</td><td>33.0</td></tr><tr><td>2015</td><td>Model S AWD 85D</td><td>140 and 140 kW</td><td>187.7 and 187.7 hp</td><td>376 hp</td><td>not read</td><td>270 mi</td><td>34.0</td></tr><tr><td>2015</td><td>Model S AWD 90D</td><td>140 and 140 kW</td><td>187.7 and 187.7 hp</td><td>not listed</td><td>not read</td><td>270 mi</td><td>34.0</td></tr><tr><td>2015</td><td>Model S AWD P85D</td><td>164 and 350 kW</td><td>219.9 and 469.4 hp</td><td>449 hp</td><td>not read</td><td>253 mi</td><td>36.0</td></tr><tr><td>2015</td><td>Model S AWD P90D</td><td>164 and 350 kW</td><td>219.9 and 469.4 hp</td><td>not listed</td><td>not read</td><td>253 mi</td><td>36.0</td></tr><tr><td>2016-2017</td><td>Model S (60 kWh)</td><td>285 kW</td><td>382.2 hp</td><td>376 hp [2]</td><td>not read</td><td>210 mi</td><td>34.0</td></tr><tr><td>2016</td><td>Model S (70 kWh)</td><td>285 kW</td><td>382.2 hp</td><td>not listed</td><td>not read</td><td>234 mi</td><td>38.0</td></tr><tr><td>2016-2017</td><td>Model S (75 kWh)</td><td>285 kW</td><td>382.2 hp</td><td>376 hp [2]</td><td>not read</td><td>249 mi</td><td>34.0</td></tr><tr><td>2016</td><td>Model S (85 kWh)</td><td>285 kW</td><td>382.2 hp</td><td>362 hp</td><td>not read</td><td>265 mi</td><td>38.0</td></tr><tr><td>2016-2017</td><td>Model S AWD 60D</td><td>193 and 193 kW</td><td>258.8 and 258.8 hp</td><td>376 hp [2]</td><td>not read</td><td>218 mi</td><td>32.0</td></tr><tr><td>2016</td><td>Model S AWD 70D</td><td>193 and 193 kW</td><td>258.8 and 258.8 hp</td><td>376 hp [2]</td><td>not read</td><td>240 mi</td><td>33.0</td></tr><tr><td>2016-2017</td><td>Model S AWD 75D</td><td>193 and 193 kW</td><td>258.8 and 258.8 hp</td><td>376 hp [2]</td><td>not read</td><td>259 mi</td><td>33.0</td></tr><tr><td>2016</td><td>Model S AWD 85D</td><td>193 and 193 kW</td><td>258.8 and 258.8 hp</td><td>376 hp [2]</td><td>not read</td><td>270 mi</td><td>34.0</td></tr><tr><td>2016</td><td>Model S AWD 90D</td><td>193 and 193 kW</td><td>258.8 and 258.8 hp</td><td>376 hp [2]</td><td>not read</td><td>294 mi</td><td>33.0</td></tr><tr><td>2016-2017</td><td>Model S AWD P100D</td><td>193 and 375 kW</td><td>258.8 and 502.9 hp</td><td>376 hp [2]</td><td>not read</td><td>315 mi</td><td>35.0</td></tr><tr><td>2016</td><td>Model S AWD P85D</td><td>193 and 375 kW</td><td>258.8 and 502.9 hp</td><td>449 hp</td><td>not read</td><td>253 mi</td><td>36.0</td></tr><tr><td>2016-2017</td><td>Model S AWD P90D</td><td>193 and 375 kW</td><td>258.8 and 502.9 hp</td><td>376 hp [2]</td><td>not read</td><td>270 mi</td><td>35.0</td></tr><tr><td>2017</td><td>Model S AWD 100D</td><td>193 and 193 kW</td><td>258.8 and 258.8 hp</td><td>376 hp [2]</td><td>193 and 193 kW</td><td>335 mi</td><td>33.0</td></tr><tr><td>2017</td><td>Model S AWD 90D</td><td>193 and 193 kW</td><td>258.8 and 258.8 hp</td><td>376 hp [2]</td><td>not read</td><td>294 mi</td><td>32.0</td></tr><tr><td>2018-2019</td><td>Model S 100D</td><td>193 and 193 kW</td><td>258.8 and 258.8 hp</td><td>376 hp [2]</td><td>not read</td><td>335 mi</td><td>33.2</td></tr><tr><td>2018-2019</td><td>Model S 75D</td><td>193 and 193 kW</td><td>258.8 and 258.8 hp</td><td>376 hp [2]</td><td>not read</td><td>259 mi</td><td>32.6</td></tr><tr><td>2018</td><td>Model S (75 kWh)</td><td>270 kW</td><td>362.1 hp</td><td>376 hp [2]</td><td>not read</td><td>249 mi</td><td>34.2</td></tr><tr><td>2018-2019</td><td>Model S P100D</td><td>193 and 375 kW</td><td>258.8 and 502.9 hp</td><td>376 hp [2]</td><td>not read</td><td>315 mi</td><td>34.6</td></tr><tr><td>2019</td><td>Model S Long Range</td><td>193 and 205 kW</td><td>258.8 and 274.9 hp</td><td>398 hp [1]</td><td>not read</td><td>370 mi</td><td>30.3</td></tr><tr><td>2019</td><td>Model S Performance (19-inch wheels)</td><td>193 and 205 kW</td><td>258.8 and 274.9 hp</td><td>580 hp [1]</td><td>205 and 375 kW</td><td>345 mi</td><td>32.4</td></tr><tr><td>2019</td><td>Model S Performance (21-inch wheels)</td><td>193 and 205 kW</td><td>258.8 and 274.9 hp</td><td>580 hp [1]</td><td>205 and 375 kW</td><td>325 mi</td><td>34.7</td></tr><tr><td>2019</td><td>Model S Standard Range</td><td>193 and 205 kW</td><td>258.8 and 274.9 hp</td><td>534 hp</td><td>not read</td><td>285 mi</td><td>30.8</td></tr><tr><td>2020</td><td>Model S Long Range</td><td>193 and 205 kW</td><td>258.8 and 274.9 hp</td><td>398 hp [1]</td><td>not read</td><td>373 mi</td><td>30.3</td></tr><tr><td>2020</td><td>Model S Long Range Plus</td><td>193 and 375 kW</td><td>258.8 and 502.9 hp</td><td>534 hp</td><td>205 and 193 kW</td><td>402 mi</td><td>28.9</td></tr><tr><td>2020</td><td>Model S Performance (19-inch wheels)</td><td>193 and 205 kW</td><td>258.8 and 274.9 hp</td><td>580 hp [1]</td><td>not read</td><td>348 mi</td><td>32.4</td></tr><tr><td>2020</td><td>Model S Performance (21-inch wheels)</td><td>193 and 205 kW</td><td>258.8 and 274.9 hp</td><td>580 hp [1]</td><td>not read</td><td>326 mi</td><td>34.7</td></tr><tr><td>2020</td><td>Model S Standard Range</td><td>193 and 205 kW</td><td>258.8 and 274.9 hp</td><td>534 hp</td><td>not read</td><td>287 mi</td><td>30.8</td></tr><tr><td>2021</td><td>Model S Long Range</td><td>179 and 186 kW</td><td>240.0 and 249.4 hp</td><td>662 hp</td><td>not read</td><td>405 mi</td><td>28.2</td></tr><tr><td>2021</td><td>Model S Performance (19-inch wheels)</td><td>149 and 276 kW</td><td>199.8 and 370.1 hp</td><td>569 hp</td><td>149 and 276 kW</td><td>387 mi</td><td>30.6</td></tr><tr><td>2021</td><td>Model S Performance (21-inch wheels)</td><td>149 and 276 kW</td><td>199.8 and 370.1 hp</td><td>569 hp</td><td>149 and 276 kW</td><td>334 mi</td><td>35.2</td></tr><tr><td>2021</td><td>Model S Plaid (21-inch wheels)</td><td>250 and 250 kW</td><td>335.3 and 335.3 hp</td><td>1,006 hp</td><td>not read</td><td>348 mi</td><td>33.4</td></tr><tr><td>2022</td><td>Model S</td><td>247 and 247 kW</td><td>331.2 and 331.2 hp</td><td>662 hp</td><td>not read</td><td>405 mi</td><td>28.2</td></tr><tr><td>2022</td><td>Model S Plaid (19-inch wheels)</td><td>250, 250 and 250 kW</td><td>335.3, 335.3 and 335.3 hp</td><td>1,006 hp</td><td>not read</td><td>396 mi</td><td>29.2</td></tr><tr><td>2022</td><td>Model S Plaid (21-inch wheels)</td><td>250, 250 and 250 kW</td><td>335.3, 335.3 and 335.3 hp</td><td>1,006 hp</td><td>not read</td><td>348 mi</td><td>33.4</td></tr><tr><td>2023</td><td>Model S</td><td>247 and 247 kW</td><td>331.2 and 331.2 hp</td><td>662 hp</td><td>247 and 247 kW</td><td>405 mi</td><td>28.2</td></tr><tr><td>2024</td><td>Model S</td><td>247 and 247 kW</td><td>331.2 and 331.2 hp</td><td>658 hp</td><td>not read</td><td>402 mi</td><td>27.7</td></tr><tr><td>2024</td><td>Model S Plaid (19-inch wheels)</td><td>250, 250 and 250 kW</td><td>335.3, 335.3 and 335.3 hp</td><td>1,006 hp</td><td>250, 250 and 250 kW</td><td>359 mi</td><td>31.5</td></tr><tr><td>2024</td><td>Model S Plaid (21-inch wheels)</td><td>250, 250 and 250 kW</td><td>335.3, 335.3 and 335.3 hp</td><td>1,006 hp</td><td>250, 250 and 250 kW</td><td>320 mi</td><td>35.2</td></tr><tr><td>2025-2026</td><td>Model S</td><td>243 and 248 kW</td><td>325.9 and 332.6 hp</td><td>658 hp</td><td>not read</td><td>410 mi</td><td>27.1</td></tr><tr><td>2025</td><td>Model S Plaid (19-inch wheels)</td><td>250, 250 and 250 kW</td><td>335.3, 335.3 and 335.3 hp</td><td>1,006 hp</td><td>not read</td><td>348 mi</td><td>32.5</td></tr><tr><td>2025</td><td>Model S Plaid (21-inch wheels)</td><td>250, 250 and 250 kW</td><td>335.3, 335.3 and 335.3 hp</td><td>1,006 hp</td><td>not read</td><td>312 mi</td><td>36.1</td></tr><tr><td>2026</td><td>Model S Plaid</td><td>250 kW</td><td>335.3 hp</td><td>1,006 hp</td><td>not read</td><td>368 mi</td><td>30.6</td></tr><tr><td>2026</td><td>Model S Plaid (21-inch wheels)</td><td>250 kW</td><td>335.3 hp</td><td>1,006 hp</td><td>not read</td><td>309 mi</td><td>36.2</td></tr></tbody></table></div><p class=\"note\">Our analysis of EPA data as of November 2026. [1] 398 and 580 equal the filed motor ratings in kW added together (205 and 193, 205 and 375), so they look like kW typed into a horsepower column. As kW they would be 533.7 and 777.8 hp. [2] The list gives 376 hp to every Model S of 2017 and 2018, from the 60 to the P100D, and to several of 2016 and 2019. That equals the two 140 kW motors of the 2015 70D, so treat it as a carried-over entry.</p><h3>Model X, every version since 2016</h3><div class=\"scroll\"><table><thead><tr><th>Model year</th><th>Version (EPA label name)</th><th>EPA label file: motor ratings</th><th>Same, in hp</th><th>EPA test-car list: rated horsepower</th><th>Tesla's EPA filing: motor ratings</th><th>EPA range</th><th>kWh per 100 mi</th></tr></thead><tbody><tr><td>2016-2017</td><td>Model X AWD 60D</td><td>193 and 193 kW</td><td>258.8 and 258.8 hp</td><td>417 hp</td><td>not read</td><td>200 mi</td><td>36.0</td></tr><tr><td>2016-2017</td><td>Model X AWD 75D</td><td>193 and 193 kW</td><td>258.8 and 258.8 hp</td><td>417 hp</td><td>not read</td><td>238 mi</td><td>36.0</td></tr><tr><td>2016-2017</td><td>Model X AWD 90D</td><td>193 and 193 kW</td><td>258.8 and 258.8 hp</td><td>417 hp</td><td>not read</td><td>257 mi</td><td>37.0</td></tr><tr><td>2016-2017</td><td>Model X AWD P100D</td><td>193 and 375 kW</td><td>258.8 and 502.9 hp</td><td>713 hp</td><td>not read</td><td>289 mi</td><td>39.0</td></tr><tr><td>2016-2017</td><td>Model X AWD P90D</td><td>193 and 375 kW</td><td>258.8 and 502.9 hp</td><td>not listed</td><td>not read</td><td>250 mi</td><td>38.0</td></tr><tr><td>2017</td><td>Model X AWD 100D</td><td>193 and 193 kW</td><td>258.8 and 258.8 hp</td><td>517 hp</td><td>not read</td><td>295 mi</td><td>38.7</td></tr><tr><td>2018-2019</td><td>Model X 100D</td><td>193 and 193 kW</td><td>258.8 and 258.8 hp</td><td>517 hp</td><td>not read</td><td>295 mi</td><td>38.7</td></tr><tr><td>2018-2019</td><td>Model X 75D</td><td>193 and 193 kW</td><td>258.8 and 258.8 hp</td><td>417 hp</td><td>not read</td><td>238 mi</td><td>36.2</td></tr><tr><td>2018-2019</td><td>Model X P100D</td><td>193 and 375 kW</td><td>258.8 and 502.9 hp</td><td>713 hp</td><td>not read</td><td>289 mi</td><td>39.5</td></tr><tr><td>2019</td><td>Model X Long Range</td><td>193, 205 and 375 kW</td><td>258.8, 274.9 and 502.9 hp</td><td>534 hp</td><td>not read</td><td>325 mi</td><td>35.0</td></tr><tr><td>2019</td><td>Model X Performance (22-inch wheels)</td><td>193, 205 and 375 kW</td><td>258.8, 274.9 and 502.9 hp</td><td>778 hp</td><td>not read</td><td>270 mi</td><td>42.8</td></tr><tr><td>2020</td><td>Model X Long Range</td><td>193 and 205 kW</td><td>258.8 and 274.9 hp</td><td>534 hp</td><td>not read</td><td>328 mi</td><td>35.0</td></tr><tr><td>2020</td><td>Model X Long Range Plus</td><td>193 and 205 kW</td><td>258.8 and 274.9 hp</td><td>534 hp</td><td>not read</td><td>351 mi</td><td>32.2</td></tr><tr><td>2020</td><td>Model X Performance (20-inch wheels)</td><td>205 and 375 kW</td><td>274.9 and 502.9 hp</td><td>778 hp</td><td>not read</td><td>305 mi</td><td>37.6</td></tr><tr><td>2020</td><td>Model X Performance (22-inch wheels)</td><td>205 and 375 kW</td><td>274.9 and 502.9 hp</td><td>778 hp</td><td>not read</td><td>272 mi</td><td>42.8</td></tr><tr><td>2020</td><td>Model X Standard Range</td><td>193 and 205 kW</td><td>258.8 and 274.9 hp</td><td>534 hp</td><td>not read</td><td>258 mi</td><td>33.3</td></tr><tr><td>2021</td><td>Model X Long Range Plus</td><td>180 and 189 kW</td><td>241.4 and 253.5 hp</td><td>496 hp</td><td>not read</td><td>371 mi</td><td>32.0</td></tr><tr><td>2021</td><td>Model X Performance (20-inch wheels)</td><td>151 and 273 kW</td><td>202.5 and 366.1 hp</td><td>568 hp</td><td>not read</td><td>341 mi</td><td>34.6</td></tr><tr><td>2021</td><td>Model X Performance (22-inch wheels)</td><td>151 and 273 kW</td><td>202.5 and 366.1 hp</td><td>568 hp</td><td>not read</td><td>300 mi</td><td>39.3</td></tr><tr><td>2022</td><td>Model X</td><td>243 and 248 kW</td><td>325.9 and 332.6 hp</td><td>658 hp</td><td>not read</td><td>348 mi</td><td>33.1</td></tr><tr><td>2022</td><td>Model X Plaid (20-inch wheels)</td><td>230, 230 and 230 kW</td><td>308.4, 308.4 and 308.4 hp</td><td>925 hp</td><td>230, 230 and 230 kW</td><td>333 mi</td><td>34.4</td></tr><tr><td>2022</td><td>Model X Plaid (22-inch wheels)</td><td>230, 230 and 230 kW</td><td>308.4, 308.4 and 308.4 hp</td><td>925 hp</td><td>230, 230 and 230 kW</td><td>311 mi</td><td>36.9</td></tr><tr><td>2023</td><td>Model X</td><td>243 and 248 kW</td><td>325.9 and 332.6 hp</td><td>658 hp</td><td>244 and 248 kW</td><td>348 mi</td><td>33.1</td></tr><tr><td>2023</td><td>Model X Plaid (20-inch wheels)</td><td>230, 230 and 230 kW</td><td>308.4, 308.4 and 308.4 hp</td><td>925 hp</td><td>not read</td><td>333 mi</td><td>34.4</td></tr><tr><td>2023</td><td>Model X Plaid (22-inch wheels)</td><td>230, 230 and 230 kW</td><td>308.4, 308.4 and 308.4 hp</td><td>925 hp</td><td>not read</td><td>311 mi</td><td>36.9</td></tr><tr><td>2024</td><td>Model X</td><td>243 and 243 kW</td><td>325.9 and 325.9 hp</td><td>658 hp</td><td>not read</td><td>335 mi</td><td>33.6</td></tr><tr><td>2024</td><td>Model X Plaid (20-inch wheels)</td><td>230, 230 and 230 kW</td><td>308.4, 308.4 and 308.4 hp</td><td>925 hp</td><td>not read</td><td>326 mi</td><td>34.5</td></tr><tr><td>2024</td><td>Model X Plaid (22-inch wheels)</td><td>230, 230 and 230 kW</td><td>308.4, 308.4 and 308.4 hp</td><td>925 hp</td><td>not read</td><td>300 mi</td><td>37.3</td></tr><tr><td>2025</td><td>Model X</td><td>243 and 248 kW</td><td>325.9 and 332.6 hp</td><td>658 hp</td><td>not read</td><td>329 mi</td><td>34.2</td></tr><tr><td>2025</td><td>Model X Plaid (20-inch wheels)</td><td>230, 230 and 230 kW</td><td>308.4, 308.4 and 308.4 hp</td><td>925 hp</td><td>not read</td><td>314 mi</td><td>35.9</td></tr><tr><td>2025</td><td>Model X Plaid (22-inch wheels)</td><td>230, 230 and 230 kW</td><td>308.4, 308.4 and 308.4 hp</td><td>925 hp</td><td>not read</td><td>294 mi</td><td>38.1</td></tr><tr><td>2026</td><td>Model X</td><td>246 and 251 kW</td><td>329.9 and 336.6 hp</td><td>666 hp</td><td>not read</td><td>352 mi</td><td>32.2</td></tr><tr><td>2026</td><td>Model X Plaid</td><td>230 kW</td><td>308.4 hp</td><td>925 hp</td><td>not read</td><td>335 mi</td><td>33.7</td></tr></tbody></table></div><p class=\"note\">Our analysis of EPA data as of November 2026. The 2019 label rows write the motors as \"193 (front), 205/375 (rear)\", which covers two versions in one entry.</p><h3>Cybertruck</h3><div class=\"scroll\"><table><thead><tr><th>Model year</th><th>Version (EPA label name)</th><th>EPA label file: motor ratings</th><th>Same, in hp</th><th>EPA test-car list: rated horsepower</th><th>Tesla's EPA filing: motor ratings</th><th>EPA range</th><th>kWh per 100 mi</th></tr></thead><tbody><tr><td>2025</td><td>Cybertruck AWD</td><td>224 and 239 kW</td><td>300.4 and 320.5 hp</td><td>621 hp</td><td>239 and 224 kW</td><td>325 mi</td><td>42.9</td></tr><tr><td>2025</td><td>Cybertruck Long Range</td><td>240 kW</td><td>321.8 hp</td><td>321 hp</td><td>not read</td><td>335 mi</td><td>40.9</td></tr><tr><td>2025-2026</td><td>Cybertruck Long Range (20-inch Cyber wheels)</td><td>240 kW</td><td>321.8 hp</td><td>321 hp</td><td>not read</td><td>335 mi</td><td>43.4</td></tr><tr><td>2026</td><td>Cybertruck AWD</td><td>223 and 226 kW</td><td>299.0 and 303.1 hp</td><td>621 hp</td><td>not read</td><td>325 mi</td><td>42.9</td></tr><tr><td>2026</td><td>Cybertruck Dual Motor AWD</td><td>223 and 226 kW</td><td>299.0 and 303.1 hp</td><td>621 hp</td><td>not read</td><td>325 mi</td><td>42.9</td></tr><tr><td>2027</td><td>Cybertruck Dual Motor AWD</td><td>223 and 226 kW</td><td>299.0 and 303.1 hp</td><td>621 hp</td><td>not read</td><td>325 mi</td><td>45.0</td></tr></tbody></table></div><p class=\"note\">Our analysis of EPA data as of November 2026. The test-car list names the rear-drive truck without a wheel size, so its two rows carry the same rating.</p><p><b>Two Teslas have filings but no label row.</b> The 2024 filing for the Cybertruck Beast lists one 206 kW front motor and two 212 kW rear motors, or 276.3 and 284.3 hp each. Its test entry is marked as dummy data, so we quote nothing else from it. A 2026 filing for the Cybercab lists a single 163 kW motor, 218.6 hp (our arithmetic).</p><p>The original Roadster is missing from this page because EPA's label file has no row for it. The first Tesla in the file is the 2012 Model S.</p>"
+    },
+    {
+      "heading": "Did Tesla's horsepower really change between model years?",
+      "content": "<p>Sometimes only the paperwork changed. EPA's lists show 99 Tesla test cars behind the label rows. For 19 of them the label file reports different motor ratings in different years although the test car is the same one (our analysis).</p><p>The table separates the two kinds of step. A new test car with a new rating points to a real change in what Tesla certified. The same test car with new motor figures points to a changed entry.</p><div class=\"scroll\"><table><thead><tr><th>Step</th><th>Rated horsepower (test-car list)</th><th>Motor ratings (label file)</th><th>EPA range</th><th>kWh per 100 mi</th><th>Test car behind it</th><th>How we read it</th></tr></thead><tbody><tr><td>2023 Model 3 Performance AWD to 2024 Model 3 Performance AWD</td><td>430 to 510 hp (+80)</td><td>131 and 190 kW to 85 and 192 kW</td><td>315 to 303 mi</td><td>30.0 to 30.1</td><td>New test car</td><td>Higher rating; the label file misses it</td></tr><tr><td>2024 Model 3 RWD to 2026 Model 3 Standard RWD</td><td>257 to 305 hp (+48)</td><td>192 kW to 225 kW</td><td>272 to 321 mi</td><td>25.4 to 24.3</td><td>New test car</td><td>Higher rating (no plain RWD row for 2025)</td></tr><tr><td>2023 Model Y Performance AWD to 2024 Model Y Performance AWD</td><td>418 to 452 hp (+34)</td><td>133 and 179 kW to 135 and 243 kW</td><td>303 to 279 mi</td><td>30.5 to 32.2</td><td>New test car</td><td>Higher rating</td></tr><tr><td>2025 Model Y Performance AWD to 2026 Model Y Performance AWD</td><td>452 to 510 hp (+58)</td><td>135 and 200 kW to 91 and 200 kW</td><td>277 to 306 mi</td><td>32.4 to 32.0</td><td>New test car</td><td>Higher rating; the label file shows a drop</td></tr><tr><td>2025 Model Y Long Range RWD to 2026 Model Y Long Range RWD</td><td>296 to 326 hp (+30)</td><td>221 kW to 228 and 243 kW</td><td>337 to 357 mi</td><td>26.9 to 25.2</td><td>New test car</td><td>Higher rating</td></tr><tr><td>2025 Model 3 Long Range AWD to 2026 Model 3 Premium AWD</td><td>397 to 397 hp (no change)</td><td>85 and 88 kW to 88 and 208 kW</td><td>346 to 346 mi</td><td>26.4 to 26.4</td><td>Same test car</td><td>Entry changed, no new test</td></tr><tr><td>2025 Model 3 Long Range RWD to 2026 Model 3 Premium RWD</td><td>302 to 302 hp (no change)</td><td>192 kW to 225 kW</td><td>363 to 363 mi</td><td>24.6 to 24.6</td><td>Same test car</td><td>Entry changed, no new test</td></tr><tr><td>2021 Model S Long Range to 2022 Model S</td><td>662 to 662 hp (no change)</td><td>179 and 186 kW to 247 and 247 kW</td><td>405 to 405 mi</td><td>28.2 to 28.2</td><td>Same test car</td><td>Entry changed, no new test</td></tr><tr><td>2018 Model 3 Long Range to 2019 Model 3 Long Range</td><td>258 to 258 hp (no change)</td><td>202 kW to 211 kW</td><td>310 to 310 mi</td><td>25.9 to 25.9</td><td>Same test car</td><td>Entry changed, no new test</td></tr></tbody></table></div><p class=\"note\">Our analysis of EPA's label file and test-car lists, matched by test-vehicle ID. Neither file states why a figure changed, so the last column is our reading.</p><p><b>The biggest step since 2021 with a new test car is the 2024 Model 3 Performance.</b> Among versions that kept their name from one year to the next, nothing else moved as far. Its rating rose 80 hp, from 430 to 510 hp. Range fell from 315 to 303 miles, and energy use stayed almost flat at 30.0 and 30.1 kWh per 100 miles.</p><p><b>A clear paper step is the Model 3 Long Range AWD.</b> Between 2025 and 2026, when it became the Premium AWD, its rear motor went from 88 to 208 kW in the label file. That is 160.9 hp on paper. The test car, the 397 hp rating, the 346-mile range and the 26.4 kWh per 100 miles are all identical.</p><p>The Premium RWD shows the same pattern. Its motor went from 192 to 225 kW, or 44.3 hp more, with no change in rated horsepower, range or energy use. We cannot tell from the files whether the older entry was wrong or the newer one uses another method.</p><p>Used-car shoppers can take one rule from this: compare the rated horsepower and the range first, and treat a lone motor figure from the label file as a hint.</p>"
+    },
+    {
+      "heading": "Does more horsepower cut a Tesla's range?",
+      "content": "<p>The more powerful version usually has less range, but wheels can matter more than power. In 2026 the step from Model S to Plaid adds 348 rated hp and loses 42 miles. The Plaid's 21-inch wheel version then loses another 59 miles at the same 1,006 hp.</p><p>The table compares versions of the same model in the same model year. It shows differences, not causes, because trims also differ in motors, tires and wheels, and the label file often leaves the wheel size out.</p><div class=\"scroll\"><table><thead><tr><th>Step within one model year</th><th>Rated horsepower (test-car list)</th><th>EPA range</th><th>kWh per 100 mi</th><th>Miles lost per extra 100 hp</th><th>What else differs</th></tr></thead><tbody><tr><td>2026 Model S to Model S Plaid</td><td>658 to 1,006 hp (+348)</td><td>410 to 368 mi (-42)</td><td>27.1 to 30.6 (+3.5)</td><td>12.1 mi</td><td>Third motor; wheel size not stated for either</td></tr><tr><td>2026 Model X to Model X Plaid</td><td>666 to 925 hp (+259)</td><td>352 to 335 mi (-17)</td><td>32.2 to 33.7 (+1.5)</td><td>6.6 mi</td><td>Third motor; wheel size not stated for either</td></tr><tr><td>2026 Model 3 Premium AWD to Model 3 Performance AWD</td><td>397 to 510 hp (+113)</td><td>346 to 314 mi (-32)</td><td>26.4 to 30.2 (+3.8)</td><td>28.3 mi</td><td>Wheel size not stated for either</td></tr><tr><td>2026 Model Y Long Range AWD to Model Y Performance AWD</td><td>397 to 510 hp (+113)</td><td>327 to 306 mi (-21)</td><td>27.5 to 32.0 (+4.5)</td><td>18.6 mi</td><td>Wheel size not stated for either</td></tr><tr><td>2026 Model Y Long Range RWD to Model Y Long Range AWD</td><td>326 to 397 hp (+71)</td><td>357 to 327 mi (-30)</td><td>25.2 to 27.5 (+2.3)</td><td>42.3 mi</td><td>Second motor; wheel size not stated</td></tr><tr><td>2026 Model Y Standard RWD (18-inch wheels) to Model Y Standard AWD</td><td>305 to 416 hp (+111)</td><td>321 to 294 mi (-27)</td><td>24.3 to 26.5 (+2.2)</td><td>24.3 mi</td><td>Second motor; 18-inch wheels, then not stated</td></tr><tr><td>2026 Model S Plaid to Model S Plaid (21-inch wheels)</td><td>1,006 to 1,006 hp (same)</td><td>368 to 309 mi (-59)</td><td>30.6 to 36.2 (+5.6)</td><td>-</td><td>Wheels: not stated, then 21-inch</td></tr><tr><td>2025 Model S Plaid (19-inch wheels) to Model S Plaid (21-inch wheels)</td><td>1,006 to 1,006 hp (same)</td><td>348 to 312 mi (-36)</td><td>32.5 to 36.1 (+3.6)</td><td>-</td><td>Wheels: 19-inch, then 21-inch</td></tr><tr><td>2025 Model X Plaid (20-inch wheels) to Model X Plaid (22-inch wheels)</td><td>925 to 925 hp (same)</td><td>314 to 294 mi (-20)</td><td>35.9 to 38.1 (+2.2)</td><td>-</td><td>Wheels: 20-inch, then 22-inch</td></tr><tr><td>2026 Model Y Standard RWD (18-inch wheels) to Model Y Standard RWD (19-inch wheels)</td><td>305 to 305 hp (same)</td><td>321 to 303 mi (-18)</td><td>24.3 to 25.7 (+1.4)</td><td>-</td><td>Wheels: 18-inch, then 19-inch</td></tr></tbody></table></div><p class=\"note\">Our analysis of EPA data as of November 2026. Range and kWh per 100 miles are EPA label values. Miles lost per extra 100 hp = range difference &divide; horsepower difference &times; 100 (our arithmetic).</p><p><b>The cleanest power comparison is old.</b> In 2020 the Model 3 Long Range AWD and the Performance on 18-inch wheels were both rated for 322 miles and 28.0 kWh per 100 miles. The Performance's rear motor was listed 23 kW (30.8 hp) higher. On 19-inch wheels its range was 304 miles, and on 20-inch wheels 299. The file does not state the Long Range car's wheel size.</p><p><b>Power does not predict energy use across models.</b> The 2026 Cybertruck Long Range has less than a third of the Model S Plaid's rated horsepower, 321 against 1,006, yet it uses 42% more energy per mile: 43.4 against 30.6 kWh per 100 miles (our arithmetic). Our guide to <a href=\"/aerodynamic-hubcaps-vs-alloy-wheels-ev-range-test/\">aero covers, alloy wheels and EV range</a> looks at the wheel effect on other brands.</p>{{product:hankook-ion-evo-as}}<p>Tires are the part of this you control. Keep them at the pressure on the driver's door placard, and check the tread regularly on a heavy, powerful car. The <a href=\"/tire-tread-depth-chart/\">tire tread depth chart</a> shows the legal limits we could confirm, by state.</p>{{product:jaco-elitepro-digital-tire-gauge}}<p>To see what the extra kWh cost at home, use the <a href=\"/tesla-charging-cost-calculator/\">Tesla charging cost calculator</a>. The rating on a home charger is charging power and has nothing to do with the motors.</p><p><b>Do not compare 2027 energy figures with 2026 ones.</b> Eight of the twelve 2027 rows show kWh per 100 miles as whole numbers. The Model 3 Premium RWD reads 26.0 for 2027 and 24.6 for 2026, with the same test car and the same 363-mile range.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We joined two EPA files and read Tesla's own certification filings. No figure here comes from an owner's dyno chart, an enthusiast site or a magazine estimate, and we did not drive or test any car.</p><ul><li><b>Label file.</b> EPA and DOE fuel economy data, copy of November 29, 2026: all 197 Tesla rows from model years 2012 to 2027. We read every number in the motor field and ignored battery sizes and the words \"3-Phase\". 55 rows list one figure, 125 list two and 17 list three.</li><li><b>Test-car lists.</b> EPA's yearly lists of cars used in fuel economy testing, 2012 to 2027. The 2026 and 2027 lists are dated November 24, 2026. The column is \"Rated Horsepower\". EPA says the data come from its own laboratory and from tests that manufacturers submit.</li><li><b>Matching.</b> 186 of the 197 label rows have a test car under the same name and year, or under the older trim name. For 104 of those, the city and highway lab results in both files also agree closely. The other 11 rows read \"not listed\". The lists also hold 20 entries that are not behind any label row, and we left them out of the tables. Among them are the 2027 Model Y All-Wheel Drive (404 hp), the 2023 Model Y RWD (272 hp), a second 2021 Model 3 Standard Range Plus (256 hp), and the 2021 Model S Long Range Plus (489 hp) and Model X Long Range (658 hp).</li><li><b>Filings.</b> 36 Tesla documents from EPA's transportation document index; 26 of them name the motors of a car in our tables. The figures shown are those of the tested vehicle, because the rated horsepower belongs to that vehicle.</li><li><b>Units.</b> Mechanical horsepower = kW &times; 1.341022 and metric horsepower (PS) = kW &times; 1.359622, from NIST Special Publication 811. EPA does not state which horsepower its list uses. Its figures fit the mechanical one: 1,006 hp is 750 kW.</li><li><b>Converter.</b> It holds the rated horsepower of 2021-2027 versions, turned back into kW to fit the input box, and the motor rating of versions with one motor and one figure. We left out 2012-2020 ratings because the notes above show several that look miscounted.</li></ul><p><b>What we could not check.</b> Tesla's website and its investor press pages refused our requests in December 2026. This page therefore does not show the horsepower Tesla advertises, and it does not claim that Tesla advertises none. For a car you plan to buy, look at Tesla's own specifications for that exact trim and year.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/tesla-horsepower-infographic.webp",
+    "width": 1200,
+    "height": 3509,
+    "alt": "Infographic: Tesla horsepower in EPA's files. Rated horsepower in the test-car list: Model S Plaid 1,006 hp, Model X Plaid 925 hp, Model X 666 hp, Model S 658 hp, Cybertruck Dual Motor 621 hp, Model 3 Performance 510 hp, Model 3 RWD 305 hp. The 2020 Model Y Long Range AWD has 484 hp in EPA's list and 384 hp in Tesla's filing. The Model 3 Performance rose from 430 to 510 hp in 2024. In 2026 the Plaid on 21-inch wheels is rated 59 miles below the other Plaid row.",
+    "caption": "Rated horsepower of current Teslas, why official figures differ, and what power and wheels go with in range."
+  },
+  "faqs": [
+    {
+      "question": "How much horsepower does a Tesla Plaid have?",
+      "answer": "EPA's test-car list rates the Model S Plaid at 1,006 hp and the Model X Plaid at 925 hp. Tesla's filings list three motors in each car, 250 kW apiece in the 2024 Model S Plaid and 230 kW apiece in the 2022 Model X Plaid. The rated figure adds them together."
+    },
+    {
+      "question": "How much horsepower does a Model 3 Performance have?",
+      "answer": "EPA's test-car list gives the Model 3 Performance AWD 510 hp for model years 2024 to 2027 and 430 hp for 2021 to 2023. Tesla's 2024 filing rates its motors at 98 kW front and 282 kW rear. The list does not claim that 510 hp reaches the wheels."
+    },
+    {
+      "question": "How do you convert a Tesla's kW to horsepower?",
+      "answer": "Multiply kW by 1.341022 for mechanical horsepower, or by 1.359622 for metric horsepower (PS). The 225 kW motor EPA lists for the 2027 Model 3 RWD is 301.7 hp or 305.9 PS. A figure in PS reads about 1.4% higher than the same power in hp."
+    },
+    {
+      "question": "Which Tesla has the least horsepower?",
+      "answer": "Among versions with an EPA label since 2021, the 2022 to 2024 Model 3 RWD has the lowest rated horsepower, 257 hp. EPA's list also has one 2021 Model 3 test car at 256 hp. In the 2027 list the lowest is 302 hp, for the Model 3 Premium RWD. Some 2018 to 2020 cars show 252 hp, but that figure matches only one of their two motors."
+    },
+    {
+      "question": "Does a dual-motor Tesla always have more horsepower than a single-motor one?",
+      "answer": "Within one model and year, yes in EPA's test-car list since 2021. In 2026 the rear-drive Model Y versions are rated 305 and 326 hp and the all-wheel-drive ones 397 to 510 hp. Do not use the entries from before 2021 for this, because some count only one of the two motors."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EPA: Data on Cars Used for Testing Fuel Economy (test-car lists, \"Rated Horsepower\"; 2026 and 2027 lists dated November 24, 2026)",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy"
+    },
+    {
+      "name": "EPA and DOE fuel economy data: vehicles dataset download (copy of November 29, 2026)",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "Tesla certification filing, 2020 Model Y (motor ratings and vehicle power), EPA document 50641",
+      "url": "https://dis.epa.gov/otaqpub/display_file.jsp?docid=50641&flag=1"
+    },
+    {
+      "name": "Tesla certification filing, 2026 Model Y AWD versions, EPA document 64884",
+      "url": "https://dis.epa.gov/otaqpub/display_file.jsp?docid=64884&flag=1"
+    },
+    {
+      "name": "Tesla certification filing, 2024 Model 3 AWD versions, EPA document 60566",
+      "url": "https://dis.epa.gov/otaqpub/display_file.jsp?docid=60566&flag=1"
+    },
+    {
+      "name": "Tesla certification summary, 2024 Model S Plaid, EPA document 59786",
+      "url": "https://dis.epa.gov/otaqpub/display_file.jsp?docid=59786&flag=1"
+    },
+    {
+      "name": "EPA: The 2022 Automotive Trends Report, vehicle power section (EPA-420-R-22-029)",
+      "url": "https://www.epa.gov/system/files/documents/2022-12/420r22029.pdf"
+    },
+    {
+      "name": "NIST Special Publication 811, Appendix B.8: horsepower and metric horsepower in watts",
+      "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+    },
+    {
+      "name": "Matching of the files, conversions, differences and rankings: Get Eco Driver analysis of EPA data"
+    }
+  ]
+}

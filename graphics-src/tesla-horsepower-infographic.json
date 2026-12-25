@@ -1,0 +1,176 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/tesla-horsepower-infographic.webp",
+  "slug": "tesla-horsepower",
+  "kicker": "EPA files compared",
+  "title": "Tesla horsepower by model",
+  "subtitle": "EPA's rated figure for current versions, why official numbers differ, and what goes with more power.",
+  "hero": {
+    "value": "1,006 hp",
+    "label": "EPA's rated figure for the 2026 Model S Plaid, its highest for a Tesla",
+    "note": "2027 low: 302 hp, Model 3 Premium RWD."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Rated horsepower, 2026-2027",
+      "icon": "spark",
+      "unit": " hp",
+      "max": 1040,
+      "items": [
+        {
+          "label": "Model S Plaid (2026)",
+          "value": 1006,
+          "text": "1,006 hp",
+          "tone": "red"
+        },
+        {
+          "label": "Model X Plaid (2026)",
+          "value": 925,
+          "text": "925 hp",
+          "tone": "red"
+        },
+        {
+          "label": "Model X (2026)",
+          "value": 666,
+          "text": "666 hp",
+          "tone": "amber"
+        },
+        {
+          "label": "Model S (2026)",
+          "value": 658,
+          "text": "658 hp",
+          "tone": "amber"
+        },
+        {
+          "label": "Cybertruck Dual Motor",
+          "value": 621,
+          "text": "621 hp",
+          "tone": "amber"
+        },
+        {
+          "label": "Model Y L",
+          "value": 528,
+          "text": "528 hp",
+          "tone": "amber"
+        },
+        {
+          "label": "Model 3 Performance",
+          "value": 510,
+          "text": "510 hp",
+          "tone": "amber"
+        },
+        {
+          "label": "Model Y Performance",
+          "value": 510,
+          "text": "510 hp",
+          "tone": "amber"
+        },
+        {
+          "label": "Model 3 Premium AWD",
+          "value": 397,
+          "text": "397 hp",
+          "tone": "green"
+        },
+        {
+          "label": "Model 3 RWD",
+          "value": 305,
+          "text": "305 hp",
+          "tone": "green"
+        }
+      ],
+      "note": "EPA test-car lists dated November 24, 2026. 2027 model year unless marked. Usually the motor ratings added together."
+    },
+    {
+      "type": "stats",
+      "title": "2020 Model Y Long Range AWD",
+      "icon": "info",
+      "note": "Rated: EPA's test-car list. Whole car: Tesla's own filing to EPA.",
+      "items": [
+        {
+          "value": "484 hp",
+          "label": "EPA's rated figure",
+          "icon": "spark",
+          "tone": "red"
+        },
+        {
+          "value": "384 hp",
+          "label": "Tesla's vehicle power",
+          "icon": "car",
+          "tone": "green"
+        },
+        {
+          "value": "40 of 44",
+          "label": "ratings that equal the filed motors added",
+          "icon": "check",
+          "tone": "cyan"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Performance ratings by model year",
+      "icon": "layers",
+      "columns": [
+        "Version",
+        "2023",
+        "2024",
+        "2026"
+      ],
+      "rows": [
+        [
+          "Model 3 Performance",
+          "430 hp",
+          "510 hp",
+          "510 hp"
+        ],
+        [
+          "Model Y Performance",
+          "418 hp",
+          "452 hp",
+          "510 hp"
+        ]
+      ],
+      "note": "Rated horsepower in EPA's test-car lists."
+    },
+    {
+      "type": "stats",
+      "title": "Plaid range: power against wheels",
+      "icon": "percent",
+      "note": "2026 EPA label range. The Plaid row at 368 miles does not state its wheel size.",
+      "items": [
+        {
+          "value": "410 mi",
+          "label": "Model S, 658 hp",
+          "icon": "car",
+          "tone": "green"
+        },
+        {
+          "value": "368 mi",
+          "label": "Model S Plaid, 1,006 hp",
+          "icon": "spark",
+          "tone": "amber"
+        },
+        {
+          "value": "309 mi",
+          "label": "Plaid on 21-inch wheels, 1,006 hp",
+          "icon": "tool",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "A new number is not always a new car",
+      "icon": "info",
+      "tone": "red",
+      "text": "For 19 of 99 Tesla test cars, EPA's label file changed the motor ratings between years while the test car stayed the same."
+    }
+  ],
+  "sources": [
+    "EPA test-car lists, model years 2012 to 2027",
+    "EPA and DOE fuel economy data, copy of November 29, 2026",
+    "Tesla certification filings in EPA's document index",
+    "Matching and arithmetic: Get Eco Driver"
+  ]
+}

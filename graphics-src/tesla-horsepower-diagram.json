@@ -1,0 +1,80 @@
+{
+  "file": "../assets/images/tesla-horsepower-model-y-figures.webp",
+  "slug": "tesla-horsepower",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Tesla horsepower",
+  "title": "One Model Y, four official horsepower figures",
+  "subtitle": "2020 Model Y Long Range AWD in EPA's label file, EPA's test-car list and Tesla's filing to EPA.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Same car, different counts",
+          "type": "bars",
+          "unit": " hp",
+          "max": 680,
+          "items": [
+            {
+              "label": "Front motor (label)",
+              "value": 211.9,
+              "tone": "teal",
+              "text": "211.9 hp"
+            },
+            {
+              "label": "Rear motor (label)",
+              "value": 272.2,
+              "tone": "teal",
+              "text": "272.2 hp"
+            },
+            {
+              "label": "Whole car (filing)",
+              "value": 384,
+              "tone": "ok",
+              "text": "384 hp"
+            },
+            {
+              "label": "Rated (test list)",
+              "value": 484,
+              "tone": "warn",
+              "text": "484 hp"
+            }
+          ]
+        },
+        {
+          "title": "What it tells you",
+          "type": "stats",
+          "items": [
+            {
+              "value": "100 hp",
+              "label": "gap between the rated figure and Tesla's vehicle power",
+              "tone": "warn"
+            },
+            {
+              "value": "40 of 44",
+              "label": "versions where the rating equals the filed motor ratings added up",
+              "tone": "teal"
+            },
+            {
+              "value": "1 of 36",
+              "label": "Tesla filings we read that state whole-car power",
+              "tone": "teal"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Note:",
+      "text": "158 kW front and 203 kW rear; vehicle power 286 kW. None of these is a measurement at the wheels.",
+      "tone": "gray"
+    }
+  ],
+  "source": "EPA label file (copy of November 29, 2026), EPA test-car lists, Tesla filing 50641; hp = kW × 1.341022, our arithmetic"
+}

@@ -2,7 +2,8 @@
 // direction, live, plus an optional EV picker that loads a motor figure into the kW box.
 // Kind: power-converter. Element ids start with "pwc-". Contract: src/calculators/README.md.
 // Pages set the defaults with calculatorOptions:
-//   {"title", "from", "to", "value", "evs": [{"name", "kw"}], "help", "note"}
+//   {"title", "from", "to", "value", "evs": [{"name", "kw"}], "help", "note",
+//    "evLabel": label of the picker, "evNoun": what each entry is called in the messages (default "motor figure")}
 // Factors: NIST SP 811 Appendix B.8: horsepower (550 ft.lbf/s) = 745.6999 W; horsepower (metric) = 735.4988 W;
 // horsepower (electric) = 746 W.
 
@@ -53,7 +54,8 @@ module.exports = {
     const title = esc(opts.title || 'Power converter');
     const value = (typeof opts.value === 'number' && isFinite(opts.value) && opts.value > 0) ? opts.value : 100;
     const evs = cleanEvs(opts.evs);
-    const picker = evs.length ? h.calcSelect('pwc-ev', 'EV motor figure (optional, fills the kW box)',
+    const noun = String(opts.evNoun || 'motor figure').replace(/[<>&"'\\]/g, '');
+    const picker = evs.length ? h.calcSelect('pwc-ev', esc(opts.evLabel || 'EV motor figure (optional, fills the kW box)'),
       [{ value: '', label: 'None: type your own number', selected: true }].concat(evs.map((e, i) => ({ value: String(i), label: esc(e.name) + ' (' + e.kw + ' kW)' })))) : '';
     const inner = `
   <div class="calc-grid">
@@ -80,6 +82,7 @@ module.exports = {
   var EM=${JSON.stringify(Object.fromEntries(ORDER.map(u => [u, UNITS[u].em])))};
   var ORDER=${JSON.stringify(ORDER)};
   var EVS=${evJson};
+  var NOUN=${JSON.stringify(noun)};
   var calc=${pwcCalc.toString()};
   function el(id){return document.getElementById(id);}
   function num(id){var e=el(id);if(!e)return NaN;var s=e.value;if(s===''||s===null)return NaN;var n=parseFloat(s);return isFinite(n)?n:NaN;}
@@ -107,9 +110,9 @@ module.exports = {
     for(i=0;i<ORDER.length;i++)set('pwc-'+ORDER[i],fmt(r[ORDER[i]],ORDER[i]));
     set('pwc-eq',plain(v)+' '+EM[f]+' \\u00d7 '+sig(r.factor)+' = '+fmt(r.out,t));
     if(ev&&f==='kw'&&v===ev.kw){
-      set('pwc-msg',ev.name+': '+plain(ev.kw)+' kW is '+fmt(r.hp,'hp')+' or '+fmt(r.ps,'ps')+'. This is the motor figure in the list, which can differ from the output the maker advertises.');
+      set('pwc-msg',ev.name+': '+plain(ev.kw)+' kW is '+fmt(r.hp,'hp')+' or '+fmt(r.ps,'ps')+'. This is the '+NOUN+' in the list, which can differ from the output the maker advertises.');
     } else {
-      set('pwc-msg',EVS.length?'Pick an EV to load its motor figure in kW, or type any number.':'1 kW = 1.341022 hp = 1.359622 PS.');
+      set('pwc-msg',EVS.length?'Pick an EV to load its '+NOUN+' in kW, or type any number.':'1 kW = 1.341022 hp = 1.359622 PS.');
     }
   }
   /* Picking the same unit on both sides swaps the two, so one click reverses the direction. */
