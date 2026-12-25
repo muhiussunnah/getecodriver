@@ -1,0 +1,146 @@
+{
+  "file": "../assets/images/watts-to-amps-infographic.webp",
+  "brand": "getecodriver",
+  "slug": "watts-to-amps",
+  "kicker": "Home and EV electricity",
+  "title": "Watts to amps, and amps to miles",
+  "subtitle": "One division for any appliance, one more step for an electric car.",
+  "hero": {
+    "value": "12.5 amps",
+    "label": "is what 1,500 watts draws from a 120-volt outlet",
+    "note": "Amps = watts ÷ volts. At 240 volts it is 6.25 amps."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Quick chart: watts to amps",
+      "icon": "layers",
+      "columns": [
+        "Watts",
+        "At 120 V",
+        "At 240 V"
+      ],
+      "rows": [
+        [
+          "500 W",
+          "4.17 A",
+          "2.08 A"
+        ],
+        [
+          "1,000 W",
+          "8.33 A",
+          "4.17 A"
+        ],
+        [
+          "1,500 W",
+          "12.5 A",
+          "6.25 A"
+        ],
+        [
+          "1,800 W",
+          "15 A",
+          "7.5 A"
+        ],
+        [
+          "2,000 W",
+          "16.67 A",
+          "8.33 A"
+        ],
+        [
+          "2,400 W",
+          "20 A",
+          "10 A"
+        ]
+      ],
+      "note": "Power factor 1. For an AC motor, divide by its power factor as well."
+    },
+    {
+      "type": "steps",
+      "title": "Work it in any direction",
+      "icon": "info",
+      "items": [
+        {
+          "title": "Watts to amps",
+          "text": "Divide watts by volts.",
+          "icon": "check"
+        },
+        {
+          "title": "Amps to watts",
+          "text": "Multiply amps by volts. 15 A at 120 V is 1,800 W.",
+          "icon": "check"
+        },
+        {
+          "title": "Amps to EV miles",
+          "text": "Kilowatts ÷ kWh per 100 miles × 100 = miles per hour.",
+          "icon": "car"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "EV miles of range per hour, by charger amps",
+      "icon": "car",
+      "unit": " mi",
+      "max": 42,
+      "items": [
+        {
+          "label": "12 A, 120 V",
+          "value": 4.5
+        },
+        {
+          "label": "16 A, 240 V",
+          "value": 11.9
+        },
+        {
+          "label": "24 A, 240 V",
+          "value": 17.8
+        },
+        {
+          "label": "32 A, 240 V",
+          "value": 23.8
+        },
+        {
+          "label": "40 A, 240 V",
+          "value": 29.7
+        },
+        {
+          "label": "48 A, 240 V",
+          "value": 35.7
+        }
+      ],
+      "note": "Median of 89 EV model lines, most efficient version of each. High currents need a car that accepts them."
+    },
+    {
+      "type": "stats",
+      "title": "40 miles from a 120-volt outlet at 12 amps",
+      "icon": "clock",
+      "items": [
+        {
+          "value": "18 of 89",
+          "label": "EV model lines regain 40 miles in 8 hours"
+        },
+        {
+          "value": "61 of 89",
+          "label": "EV model lines regain 40 miles in 10 hours"
+        },
+        {
+          "value": "81 of 89",
+          "label": "EV model lines regain 40 miles in 12 hours"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "The 80% rule for long-running loads",
+      "icon": "law",
+      "tone": "red",
+      "text": "A 15-amp breaker may carry 12 amps for 3 hours or more. EV charging always counts. A licensed electrician sizes the circuit."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data, copy of November 29, 2026",
+    "NEC 210.20 and 625.41 as quoted by Schneider Electric",
+    "NIST SP 330, Section 2",
+    "Charts and counts: Get Eco Driver arithmetic and analysis"
+  ]
+}

@@ -1,0 +1,548 @@
+{
+  "slug": "watts-to-amps",
+  "title": "Watts to Amps Calculator: Formula, Chart and EV Miles per Hour",
+  "categorySlug": "ev-charging-and-range",
+  "categoryName": "EV Charging & Range",
+  "type": "info",
+  "calculator": "amps-watts",
+  "calculatorOptions": {
+    "title": "Watts to amps calculator",
+    "find": "amps",
+    "watts": 1500,
+    "amps": 12.5,
+    "volts": 120,
+    "phase": "1",
+    "pf": 1,
+    "evs": [
+      {
+        "name": "2026 Acura ZDX RWD",
+        "kwh100": 36.9
+      },
+      {
+        "name": "2027 Audi A6 e-tron ultra",
+        "kwh100": 26.5
+      },
+      {
+        "name": "2026 Audi Q4 45 e-tron",
+        "kwh100": 29.4
+      },
+      {
+        "name": "2027 Audi Q6 e-tron quattro (19 inch Tires)",
+        "kwh100": 32.5
+      },
+      {
+        "name": "2027 Audi RS e-tron GT Performance",
+        "kwh100": 40.2
+      },
+      {
+        "name": "2027 Audi S e-tron GT (20 inch wheels)",
+        "kwh100": 37.6
+      },
+      {
+        "name": "2027 Audi S6 e-tron (20 inch wheels)",
+        "kwh100": 32.7
+      },
+      {
+        "name": "2027 Audi SQ6 e-tron (20 inch Tires)",
+        "kwh100": 36.6
+      },
+      {
+        "name": "2027 BMW i3 50 xDrive Sedan (20 inch Summer Tires)",
+        "kwh100": 27.2
+      },
+      {
+        "name": "2026 BMW i4 eDrive40 Gran Coupe (18 inch wheels)",
+        "kwh100": 28.5
+      },
+      {
+        "name": "2027 BMW i5 eDrive40 Sedan (19 inch Wheels)",
+        "kwh100": 28.9
+      },
+      {
+        "name": "2027 BMW i7 xDrive50 Sedan (20 inch Summer Tires)",
+        "kwh100": 35.5
+      },
+      {
+        "name": "2026 BMW iX xDrive60 (20 inch Wheels)",
+        "kwh100": 34.7
+      },
+      {
+        "name": "2027 BMW iX3 50 xDrive (20 inch Summer Tires)",
+        "kwh100": 28.6
+      },
+      {
+        "name": "2027 BMW iX4 50 xDrive (20 inch Summer Tires)",
+        "kwh100": 29.4
+      },
+      {
+        "name": "2027 BMW iX5 60 xDrive (21 inch Summer Tires)",
+        "kwh100": 37.7
+      },
+      {
+        "name": "2026 Bugatti Rimac Nevera R",
+        "kwh100": 66.5
+      },
+      {
+        "name": "2026 Cadillac CELESTIQ",
+        "kwh100": 41.7
+      },
+      {
+        "name": "2027 Cadillac LYRIQ 11kW Charger",
+        "kwh100": 36.8
+      },
+      {
+        "name": "2027 Cadillac OPTIQ RWD 11kW Charger",
+        "kwh100": 32.1
+      },
+      {
+        "name": "2027 Cadillac VISTIQ 11kW Charger",
+        "kwh100": 39.3
+      },
+      {
+        "name": "2027 Chevrolet Blazer EV FWD",
+        "kwh100": 32.3
+      },
+      {
+        "name": "2027 Chevrolet BOLT",
+        "kwh100": 28.2
+      },
+      {
+        "name": "2027 Chevrolet Equinox EV FWD",
+        "kwh100": 31.1
+      },
+      {
+        "name": "2027 Chevrolet Silverado EV Ext Range WT (19kW Chgr)",
+        "kwh100": 47.8
+      },
+      {
+        "name": "2026 Dodge Charger Daytona R/T AWD 255/45R20",
+        "kwh100": 35.6
+      },
+      {
+        "name": "2026 Fiat 500e",
+        "kwh100": 29.2
+      },
+      {
+        "name": "2026 Ford Mustang Mach-E RWD Extended",
+        "kwh100": 30.7
+      },
+      {
+        "name": "2026 Genesis Electrified G80",
+        "kwh100": 35.0
+      },
+      {
+        "name": "2027 Genesis GV60 RWD",
+        "kwh100": 30.6
+      },
+      {
+        "name": "2026 Genesis Electrified GV70 AWD (19 inch Wheels)",
+        "kwh100": 35.0
+      },
+      {
+        "name": "2026 GMC SIERRA EV Ext Range (11kW Charger)",
+        "kwh100": 49.5
+      },
+      {
+        "name": "2026 Honda Prologue FWD",
+        "kwh100": 32.5
+      },
+      {
+        "name": "2027 Hyundai Ioniq 5 Standard range",
+        "kwh100": 29.0
+      },
+      {
+        "name": "2027 Hyundai Ioniq 6 N",
+        "kwh100": 37.9
+      },
+      {
+        "name": "2027 Hyundai Ioniq 9 RWD",
+        "kwh100": 37.0
+      },
+      {
+        "name": "2026 Jeep Recon MOAB 4WD",
+        "kwh100": 47.6
+      },
+      {
+        "name": "2026 Jeep Wagoneer S AWD (Falken tire)",
+        "kwh100": 36.2
+      },
+      {
+        "name": "2027 Kia EV3 Standard Range FWD",
+        "kwh100": 28.8
+      },
+      {
+        "name": "2027 Kia EV6 Standard Range RWD",
+        "kwh100": 29.2
+      },
+      {
+        "name": "2027 Kia EV9 Long Range RWD",
+        "kwh100": 38.0
+      },
+      {
+        "name": "2026 Kia Niro Electric",
+        "kwh100": 30.0
+      },
+      {
+        "name": "2027 Lexus ES 350e (19 inch Wheels)",
+        "kwh100": 27.0
+      },
+      {
+        "name": "2026 Lexus RZ 350e FWD (18 inch wheels)",
+        "kwh100": 26.6
+      },
+      {
+        "name": "2027 Lexus TZ 450e 19kW (20 inch Wheels)",
+        "kwh100": 31.8
+      },
+      {
+        "name": "2027 Lucid Air Pure RWD with 19 inch wheels",
+        "kwh100": 23.1
+      },
+      {
+        "name": "2027 Lucid Gravity Touring w/20F21R wheels",
+        "kwh100": 30.3
+      },
+      {
+        "name": "2027 Maserati Grancabrio Folgore",
+        "kwh100": 37.8
+      },
+      {
+        "name": "2027 Maserati Granturismo Folgore",
+        "kwh100": 38.3
+      },
+      {
+        "name": "2027 Maserati Grecale Folgore (19 inch wheels)",
+        "kwh100": 41.7
+      },
+      {
+        "name": "2027 Mercedes-Benz AMG GT 55 4dr Coupe",
+        "kwh100": 33.6
+      },
+      {
+        "name": "2027 Mercedes-Benz CLA250 Plus with EQ Tech (R22)",
+        "kwh100": 27.0
+      },
+      {
+        "name": "2026 Mercedes-Benz EQE 320 Plus",
+        "kwh100": 35.6
+      },
+      {
+        "name": "2027 Mercedes-Benz EQS 500 4matic",
+        "kwh100": 29.6
+      },
+      {
+        "name": "2027 Mercedes-Benz G 580 with EQ Technology",
+        "kwh100": 47.8
+      },
+      {
+        "name": "2027 Mercedes-Benz GLB 250 Plus electric (83R)",
+        "kwh100": 30.4
+      },
+      {
+        "name": "2027 Mercedes-Benz GLC400 4matic electric (ST)",
+        "kwh100": 28.2
+      },
+      {
+        "name": "2027 MINI Countryman SE ALL4 (18 inch Wheels)",
+        "kwh100": 34.6
+      },
+      {
+        "name": "2027 Mitsubishi Eclipse Sportback",
+        "kwh100": 29.9
+      },
+      {
+        "name": "2026 Nissan ARIYA FWD 63kWh",
+        "kwh100": 33.3
+      },
+      {
+        "name": "2026 Nissan LEAF 75kWh (18 inch steel Wheels)",
+        "kwh100": 27.8
+      },
+      {
+        "name": "2026 Polestar 3 Long Range Single Motor (21 Inch Wheels)",
+        "kwh100": 34.7
+      },
+      {
+        "name": "2026 Polestar 4 Long Range Single Motor",
+        "kwh100": 35.0
+      },
+      {
+        "name": "2026 Porsche Cayenne Coupe Electric Range Setup",
+        "kwh100": 35.0
+      },
+      {
+        "name": "2027 Porsche Macan Electric 20in Wheels",
+        "kwh100": 32.1
+      },
+      {
+        "name": "2027 Porsche Taycan 4 Perf Battery Plus 19in All Season",
+        "kwh100": 36.2
+      },
+      {
+        "name": "2027 Rivian R1S Premium (22in)",
+        "kwh100": 39.5
+      },
+      {
+        "name": "2027 Rivian R1T Premium Long Range (22in)",
+        "kwh100": 38.8
+      },
+      {
+        "name": "2027 Rivian R2 Performance AWD (21in)",
+        "kwh100": 32.2
+      },
+      {
+        "name": "2027 Rolls-Royce Spectre Black Badge (22 inch wheels)",
+        "kwh100": 41.1
+      },
+      {
+        "name": "2027 Subaru Solterra AWD",
+        "kwh100": 28.0
+      },
+      {
+        "name": "2027 Subaru Trailseeker AWD",
+        "kwh100": 29.0
+      },
+      {
+        "name": "2027 Subaru Uncharted",
+        "kwh100": 25.7
+      },
+      {
+        "name": "2026 Tesla Cybertruck AWD",
+        "kwh100": 42.9
+      },
+      {
+        "name": "2026 Tesla Model 3 Standard RWD",
+        "kwh100": 24.3
+      },
+      {
+        "name": "2026 Tesla Model S",
+        "kwh100": 27.1
+      },
+      {
+        "name": "2026 Tesla Model X",
+        "kwh100": 32.2
+      },
+      {
+        "name": "2026 Tesla Model Y Standard RWD (18in Wheels)",
+        "kwh100": 24.3
+      },
+      {
+        "name": "2027 Toyota bZ (energy capacity 191 Ah)",
+        "kwh100": 25.5
+      },
+      {
+        "name": "2027 Toyota C-HR AWD 18inch",
+        "kwh100": 29.0
+      },
+      {
+        "name": "2027 Vinfast VF 7 Plus",
+        "kwh100": 44.4
+      },
+      {
+        "name": "2027 Vinfast VF 8 Plus",
+        "kwh100": 46.0
+      },
+      {
+        "name": "2027 Vinfast VF 9 Plus",
+        "kwh100": 49.8
+      },
+      {
+        "name": "2026 Volkswagen ID.4",
+        "kwh100": 29.8
+      },
+      {
+        "name": "2026 Volvo EC40",
+        "kwh100": 31.7
+      },
+      {
+        "name": "2026 Volvo EX30 Single motor extended range",
+        "kwh100": 29.2
+      },
+      {
+        "name": "2026 Volvo EX40",
+        "kwh100": 31.7
+      },
+      {
+        "name": "2027 Volvo EX60 P6 electric",
+        "kwh100": 28.6
+      },
+      {
+        "name": "2027 Volvo EX90 (21 Inch Wheels)",
+        "kwh100": 34.5
+      }
+    ],
+    "ev": "2027 Chevrolet BOLT",
+    "evAmps": 12,
+    "evVolts": 120,
+    "miles": 40,
+    "hours": 10,
+    "evTitle": "EV charging: amps to miles of range",
+    "help": "Pick what you want to find and enter the other two numbers. Below that, pick an EV and a charger current to see the power, the breaker size and the miles it adds.",
+    "note": "Formulas: DC watts = volts × amps; single-phase AC adds the power factor; three-phase AC is 1.732 × line-to-line volts × amps × power factor (DOE motor fact sheet). The starting 1,500 W is the kettle in a DOE example, on a 120 V outlet. Single-phase AC is what homes have. Breaker sizes: load × 1.25 for loads that run three hours or more (NEC 210.20 and 625.41, as quoted by Schneider Electric), rounded up to a standard size. EV ratings: combined kWh/100 mi of the most efficient 2026 or 2027 version of each model line, EPA data as of November 2026. They include Level 2 charging losses. On a 120 V outlet allow about 7% more time, from the Level 1 and Level 2 efficiencies in a Vermont study (83.8% and 89.4%). The 40 miles, 10 hours and 12 A are starting examples; 12 A is 80% of a 15 A breaker. Enter your car's AC limit in kW if the manual lists one below the charger's power. These are estimates, not a circuit design. A licensed electrician should size the wire and breaker."
+  },
+  "description": "Watts to amps is watts ÷ volts: 1,500 W is 12.5 A at 120 V. Calculator, charts both ways, breaker sizes and EV range per hour at 12 to 48 amps.",
+  "datePublished": "2027-01-09T11:26:00+00:00",
+  "dateModified": "2027-01-09T11:26:00+00:00",
+  "readTime": "16 min read",
+  "products": [
+    {
+      "key": "emporia-vue-3-energy-monitor",
+      "score": 9.5,
+      "bestFor": "Seeing the power each circuit draws"
+    },
+    {
+      "key": "lectron-explorer-level-1-2-charger",
+      "score": 9.3,
+      "bestFor": "12 amps on 120 volts and more on 240"
+    },
+    {
+      "key": "chargepoint-home-flex",
+      "score": 9.2
+    },
+    {
+      "key": "grizzl-e-classic-40a",
+      "score": 8.9
+    }
+  ],
+  "intro": "<p>This calculator turns watts into amps, amps into watts, or either one into volts, for DC, household AC and three-phase power. It then does what a plain converter does not: it turns a charger's amps into miles of EV range per hour, with the breaker size the 80% rule calls for.</p><p>The formula is short: amps = watts ÷ volts. The answer that matters to an EV driver is longer, so we ran it for all 89 EV model lines in the 2026 and 2027 EPA data. On a normal 120-volt outlet at 12 amps, 61 of them regain 40 miles in 10 hours, but only 18 do it in 8. A {{link:emporia-vue-3-energy-monitor|home energy monitor}} shows the real power on each circuit.</p>",
+  "directAnswer": "To convert watts to amps, divide watts by volts. At 120 volts, 1,000 watts is 8.33 amps, 1,500 watts is 12.5 amps and 2,000 watts is 16.67 amps. At 240 volts the amps are half. For AC motors, also divide by the power factor. To convert amps to watts, multiply amps by volts: 15 amps at 120 volts is 1,800 watts. Loads that run three hours or more should stay at 80% of the breaker rating.",
+  "keyTakeaways": [
+    "<b>Formula:</b> amps = watts ÷ volts, and watts = amps × volts. For AC motors include the power factor.",
+    "<b>Example:</b> 1,500 watts is 12.5 amps at 120 volts and 6.25 amps at 240 volts (our arithmetic).",
+    "<b>Long-running loads:</b> a 15-amp, 120-volt circuit may carry 12 amps, or 1,440 watts, for three hours or more.",
+    "<b>EV on a 120-volt outlet:</b> at 12 amps, 61 of 89 EV model lines regain 40 miles in 10 hours, and 18 do it in 8 (our analysis of EPA data).",
+    "<b>EV on 240 volts:</b> 16 amps regains 40 miles in under 7 hours for all 577 listings in the 2026 and 2027 EPA data."
+  ],
+  "sections": [
+    {
+      "heading": "How do you convert watts to amps?",
+      "content": "<p>Divide the watts by the volts. A 1,500-watt kettle on a 120-volt outlet draws 1,500 ÷ 120 = 12.5 amps (our arithmetic). NIST lists the volt as one watt per ampere, so this formula is that relation turned around.</p><p>You cannot convert watts to amps without a voltage. The same 1,500 watts is 125 amps on a 12-volt battery and 6.25 amps on a 240-volt circuit. The Department of Energy says most US appliances use 120 volts, while larger ones such as clothes dryers and electric cooktops use 240 volts.</p><div class=\"scroll\"><table><thead><tr><th>Type of supply</th><th>Watts to amps</th><th>Amps to watts</th></tr></thead><tbody><tr><td>DC, such as a 12 V socket</td><td>amps = watts ÷ volts</td><td>watts = volts × amps</td></tr><tr><td>Single-phase AC, as in homes</td><td>amps = watts ÷ (volts × power factor)</td><td>watts = volts × amps × power factor</td></tr><tr><td>Three-phase AC, as in workshops</td><td>amps = watts ÷ (1.732 × volts × power factor)</td><td>watts = 1.732 × volts × amps × power factor</td></tr></tbody></table></div><p>The three-phase line follows the equation in the Department of Energy's motor load fact sheet, where 1.732 is the square root of 3 and volts are measured line to line. Heaters, kettles and other resistive loads have a power factor of 1, so it drops out.</p><p><b>Worked examples (our arithmetic):</b></p><ul><li><b>DC:</b> a 120-watt cooler on a 12-volt socket draws 120 ÷ 12 = 10 amps.</li><li><b>Single-phase:</b> a 1,500-watt motor with a power factor of 0.8 draws 1,500 ÷ (120 × 0.8) = 15.6 amps.</li><li><b>Three-phase:</b> 5,000 watts at 208 volts and a power factor of 0.8 draws 5,000 ÷ (1.732 × 208 × 0.8) = 17.3 amps.</li></ul><p>The calculator below solves for amps, watts or volts from the other two. Its second part takes the amps of an EV charger and shows the kilowatts, the breaker size and the miles of range each hour adds, for any of 89 EV model lines or your own rating.</p>"
+    },
+    {
+      "heading": "How many amps is 1,000, 1,500 or 2,000 watts?",
+      "content": "<p>At 120 volts, 1,000 watts is 8.33 amps, 1,500 watts is 12.5 amps and 2,000 watts is 16.67 amps. At 240 volts each figure is half: 4.17, 6.25 and 8.33 amps (our arithmetic).</p><figure class=\"diagram\"><img src=\"/assets/images/watts-to-amps-120-volts.webp\" alt=\"Diagram: amps drawn at 120 volts. 500 watts is 4.17 amps, 1,000 watts is 8.33 amps, 1,200 watts is 10 amps, 1,500 watts is 12.5 amps, 1,800 watts is 15 amps and 2,000 watts is 16.67 amps. At 240 volts the same 1,500 watts is 6.25 amps. A 15-amp, 120-volt circuit may carry 12 amps, or 1,440 watts, for three hours or more.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Six common wattages in amps at 120 volts, and the limit for long-running loads on a 15-amp circuit (our arithmetic).</figcaption></figure><p>The chart covers 100 to 2,400 watts. The last column applies the National Electrical Code (NEC) rule for loads that run three hours or more, which is explained further down.</p><div class=\"scroll\"><table><thead><tr><th>Watts</th><th>Amps at 12 V DC</th><th>Amps at 120 V</th><th>Amps at 240 V</th><th>Smallest 120 V breaker if it runs 3 hours or more</th></tr></thead><tbody><tr><td>100 W</td><td>8.33 A</td><td>0.83 A</td><td>0.42 A</td><td>15 A</td></tr><tr><td>300 W</td><td>25 A</td><td>2.5 A</td><td>1.25 A</td><td>15 A</td></tr><tr><td>500 W</td><td>41.67 A</td><td>4.17 A</td><td>2.08 A</td><td>15 A</td></tr><tr><td>750 W</td><td>62.5 A</td><td>6.25 A</td><td>3.13 A</td><td>15 A</td></tr><tr><td>1,000 W</td><td>83.33 A</td><td>8.33 A</td><td>4.17 A</td><td>15 A</td></tr><tr><td>1,200 W</td><td>100 A</td><td>10 A</td><td>5 A</td><td>15 A</td></tr><tr><td>1,440 W</td><td>120 A</td><td>12 A</td><td>6 A</td><td>15 A</td></tr><tr><td>1,500 W</td><td>125 A</td><td>12.5 A</td><td>6.25 A</td><td>20 A</td></tr><tr><td>1,800 W</td><td>150 A</td><td>15 A</td><td>7.5 A</td><td>20 A</td></tr><tr><td>1,920 W</td><td>160 A</td><td>16 A</td><td>8 A</td><td>20 A</td></tr><tr><td>2,000 W</td><td>166.7 A</td><td>16.67 A</td><td>8.33 A</td><td>25 A</td></tr><tr><td>2,400 W</td><td>200 A</td><td>20 A</td><td>10 A</td><td>25 A</td></tr></tbody></table></div><p class=\"note\">Our arithmetic: amps = watts ÷ volts, power factor 1. Breaker: amps × 1.25, rounded up to a standard size.</p><p>One row deserves attention. A 15-amp, 120-volt circuit may carry 12 amps for a load that runs three hours or more, and that is 1,440 watts. A 1,500-watt load is 60 watts over it. It draws 12.5 amps, less than the 15 on the breaker handle, but 12.5 × 1.25 is 15.6, so the 125% rule points to a 20-amp circuit for long use (our arithmetic).</p><p>The 12-volt column shows why cars handle big loads poorly. An inverter that feeds 1,500 watts pulls at least 125 amps from a 12-volt battery, before its own losses.</p><p>Larger loads run on 240 volts at home and often on 208 volts in commercial buildings. This chart uses the powers of common EV chargers:</p><div class=\"scroll\"><table><thead><tr><th>Watts</th><th>Amps at 208 V</th><th>Amps at 240 V</th><th>Smallest 240 V breaker if it runs 3 hours or more</th></tr></thead><tbody><tr><td>3,000 W</td><td>14.4 A</td><td>12.5 A</td><td>20 A</td></tr><tr><td>3,840 W</td><td>18.5 A</td><td>16 A</td><td>20 A</td></tr><tr><td>5,000 W</td><td>24 A</td><td>20.8 A</td><td>30 A</td></tr><tr><td>5,760 W</td><td>27.7 A</td><td>24 A</td><td>30 A</td></tr><tr><td>7,200 W</td><td>34.6 A</td><td>30 A</td><td>40 A</td></tr><tr><td>7,680 W</td><td>36.9 A</td><td>32 A</td><td>40 A</td></tr><tr><td>9,600 W</td><td>46.2 A</td><td>40 A</td><td>50 A</td></tr><tr><td>11,520 W</td><td>55.4 A</td><td>48 A</td><td>60 A</td></tr></tbody></table></div><p class=\"note\">Our arithmetic. AFDC describes 240 V as typical in homes and 208 V as typical in commercial buildings.</p>"
+    },
+    {
+      "heading": "How do you turn amps into watts?",
+      "content": "<p>Multiply amps by volts. Fifteen amps at 120 volts is 1,800 watts, and 15 amps at 240 volts is 3,600 watts (our arithmetic). The Department of Energy uses the same step when a label lists only current: its paper shredder example is 120 V × 3 A = 360 W.</p><ol><li>Read the amps on the nameplate or in the owner's manual.</li><li>Multiply by the voltage of the circuit: 120 for a normal outlet, 240 for a dryer or charger circuit.</li><li>For a motor, multiply by its power factor too.</li><li>Divide by 1,000 if you want kilowatts.</li></ol><div class=\"scroll\"><table><thead><tr><th>Amps</th><th>Watts at 120 V</th><th>Watts at 240 V</th><th>Where that current comes from</th></tr></thead><tbody><tr><td>1 A</td><td>120 W</td><td>240 W</td><td>What each extra amp adds</td></tr><tr><td>5 A</td><td>600 W</td><td>1,200 W</td><td>A 600 W appliance on 120 V</td></tr><tr><td>10 A</td><td>1,200 W</td><td>2,400 W</td><td>A 1,200 W appliance on 120 V</td></tr><tr><td>12 A</td><td>1,440 W</td><td>2,880 W</td><td>80% of a 15 A breaker; the current of Tesla's 5-15 household adapter</td></tr><tr><td>15 A</td><td>1,800 W</td><td>3,600 W</td><td>Full rating of a 15 A breaker</td></tr><tr><td>16 A</td><td>1,920 W</td><td>3,840 W</td><td>80% of a 20 A breaker</td></tr><tr><td>20 A</td><td>2,400 W</td><td>4,800 W</td><td>Full rating of a 20 A breaker</td></tr><tr><td>24 A</td><td>2,880 W</td><td>5,760 W</td><td>80% of a 30 A breaker</td></tr><tr><td>30 A</td><td>3,600 W</td><td>7,200 W</td><td>Current of most home Level 2 chargers, up to 7.2 kW (AFDC)</td></tr><tr><td>32 A</td><td>3,840 W</td><td>7,680 W</td><td>80% of a 40 A breaker</td></tr><tr><td>40 A</td><td>4,800 W</td><td>9,600 W</td><td>80% of a 50 A breaker</td></tr><tr><td>48 A</td><td>5,760 W</td><td>11,520 W</td><td>80% of a 60 A breaker</td></tr></tbody></table></div><p class=\"note\">Our arithmetic at a power factor of 1. Tesla's Gen 3 Mobile Connector manual lists 12 A for its NEMA 5-15 adapter.</p><p>In the tool, set \"Find\" to watts. The number you were working with stays in the box, so you can run the conversion backward in one step.</p><p>Kilowatts lead to two more conversions. For motor power, use our <a href=\"/kw-to-hp/\">kW to hp converter</a>. For money, kilowatts times hours gives kilowatt-hours, and <a href=\"/how-much-does-it-cost-to-charge-an-electric-car/\">what it costs to charge an electric car</a> turns those into dollars.</p><p>A nameplate shows the maximum. A monitor in the breaker panel shows what each circuit really draws.</p>{{product:emporia-vue-3-energy-monitor}}"
+    },
+    {
+      "heading": "When does watts divided by volts give the wrong amps?",
+      "content": "<p>It reads low for motors and other loads with a power factor below 1, and it does not fit three-phase circuits. It also shifts when the real voltage is not the one you assumed.</p><p><b>Power factor.</b> The Department of Energy describes it as the share of power actually delivered, compared with the same voltage and current without a phase shift. A low figure means extra current for the same watts:</p><div class=\"scroll\"><table><thead><tr><th>Power factor</th><th>Amps for 1,500 W at 120 V</th><th>Extra current</th></tr></thead><tbody><tr><td>1.0</td><td>12.5 A</td><td>none</td></tr><tr><td>0.9</td><td>13.9 A</td><td>11%</td></tr><tr><td>0.8</td><td>15.6 A</td><td>25%</td></tr><tr><td>0.7</td><td>17.9 A</td><td>43%</td></tr><tr><td>0.6</td><td>20.8 A</td><td>67%</td></tr></tbody></table></div><p class=\"note\">Our arithmetic: 1,500 ÷ (120 × power factor).</p><p>If a motor's nameplate lists amps, use that number instead of a formula.</p><p><b>Three-phase.</b> Dividing by volts alone overstates the current in each line, because three lines share the work. At a power factor of 1, the real figure is watts ÷ (1.732 × volts), or 58% of the simple answer (our arithmetic).</p><p><b>Voltage.</b> A charger that draws 32 amps delivers 7.68 kW at 240 volts and 6.66 kW at 208 volts, 13% less (our arithmetic). A load that holds its current gets weaker on lower voltage. A load that holds its power draws more amps instead.</p><p><b>Volts to amps.</b> Voltage alone never gives you the amps. You need a third number: the watts, or the resistance in ohms.</p>"
+    },
+    {
+      "heading": "How many miles of range does an EV gain per hour at 12 to 48 amps?",
+      "content": "<p>The median EV model line gains 4.5 miles of range per hour at 12 amps on 120 volts, 23.8 miles at 32 amps on 240 volts and 35.7 miles at 48 amps on 240 volts (our analysis of EPA data). Two steps get you there:</p><ol><li>Amps × volts ÷ 1,000 = kilowatts. A 32-amp charger on 240 volts is 7.68 kW.</li><li>Kilowatts ÷ the EPA kWh/100 mi rating × 100 = miles per hour. For the 2027 Chevrolet Bolt at 28.2 kWh/100 mi, 7.68 ÷ 28.2 × 100 = 27.2 miles.</li></ol><p>No loss correction is needed on 240 volts. The EPA says its efficiency ratings include charging losses and assume Level 2 charging.</p><div class=\"scroll\"><table><thead><tr><th>EV version</th><th>kWh/100 mi (EPA)</th><th>12 A, 120 V</th><th>16 A, 240 V</th><th>24 A, 240 V</th><th>32 A, 240 V</th><th>40 A, 240 V</th><th>48 A, 240 V</th><th>40 miles at 12 A, 120 V</th></tr></thead><tbody><tr><td>2026 Tesla Model 3 Standard RWD</td><td>24.3</td><td>5.9</td><td>15.8</td><td>23.7</td><td>31.6</td><td>31.6*</td><td>31.6*</td><td>6.8 h</td></tr><tr><td>2026 Tesla Model Y Standard RWD</td><td>24.3</td><td>5.9</td><td>15.8</td><td>23.7</td><td>31.6</td><td>39.5</td><td>47.4</td><td>6.8 h</td></tr><tr><td>2027 Toyota bZ</td><td>25.5</td><td>5.6</td><td>15.1</td><td>22.6</td><td>30.1</td><td>37.6</td><td>45.2</td><td>7.1 h</td></tr><tr><td>2026 Nissan LEAF 75kWh</td><td>27.8</td><td>5.2</td><td>13.8</td><td>20.7</td><td>25.9*</td><td>25.9*</td><td>25.9*</td><td>7.7 h</td></tr><tr><td>2027 Chevrolet Bolt</td><td>28.2</td><td>5.1</td><td>13.6</td><td>20.4</td><td>27.2</td><td>34.0</td><td>40.9</td><td>7.8 h</td></tr><tr><td>2026 BMW i4 eDrive40 Gran Coupe</td><td>28.5</td><td>5.1</td><td>13.5</td><td>20.2</td><td>26.9</td><td>33.7</td><td>40.4</td><td>7.9 h</td></tr><tr><td>2027 Kia EV3 Standard Range FWD</td><td>28.8</td><td>5.0</td><td>13.3</td><td>20.0</td><td>26.7</td><td>33.3</td><td>40.0</td><td>8.0 h</td></tr><tr><td>2027 Hyundai Ioniq 5 Standard Range</td><td>29.0</td><td>5.0</td><td>13.2</td><td>19.9</td><td>26.5</td><td>33.1</td><td>39.7</td><td>8.1 h</td></tr><tr><td>2027 Kia EV6 Standard Range RWD</td><td>29.2</td><td>4.9</td><td>13.2</td><td>19.7</td><td>26.3</td><td>32.9</td><td>39.5</td><td>8.1 h</td></tr><tr><td>2026 Volkswagen ID.4</td><td>29.8</td><td>4.8</td><td>12.9</td><td>19.3</td><td>25.8</td><td>32.2</td><td>38.7</td><td>8.3 h</td></tr><tr><td>2026 Ford Mustang Mach-E RWD Extended</td><td>30.7</td><td>4.7</td><td>12.5</td><td>18.8</td><td>25.0</td><td>31.3</td><td>37.5</td><td>8.5 h</td></tr><tr><td>2027 Chevrolet Equinox EV FWD</td><td>31.1</td><td>4.6</td><td>12.3</td><td>18.5</td><td>24.7</td><td>30.9</td><td>37.0</td><td>8.6 h</td></tr><tr><td>2026 Honda Prologue FWD</td><td>32.5</td><td>4.4</td><td>11.8</td><td>17.7</td><td>23.6</td><td>29.5</td><td>35.4</td><td>9.0 h</td></tr><tr><td>2027 Cadillac LYRIQ</td><td>36.8</td><td>3.9</td><td>10.4</td><td>15.7</td><td>20.9</td><td>26.1</td><td>31.3</td><td>10.2 h</td></tr><tr><td>2027 Kia EV9 Long Range RWD</td><td>38.0</td><td>3.8</td><td>10.1</td><td>15.2</td><td>20.2</td><td>25.3</td><td>30.3</td><td>10.6 h</td></tr><tr><td>2027 Rivian R1T Premium Long Range</td><td>38.8</td><td>3.7</td><td>9.9</td><td>14.8</td><td>19.8</td><td>24.7</td><td>29.7</td><td>10.8 h</td></tr><tr><td>2026 Tesla Cybertruck AWD</td><td>42.9</td><td>3.4</td><td>9.0</td><td>13.4</td><td>17.9</td><td>22.4</td><td>26.9</td><td>11.9 h</td></tr><tr><td>2027 Chevrolet Silverado EV Ext Range WT</td><td>47.8</td><td>3.0</td><td>8.0</td><td>12.1</td><td>16.1</td><td>20.1</td><td>24.1</td><td>13.3 h</td></tr><tr><td>2026 GMC Sierra EV Ext Range</td><td>49.5</td><td>2.9</td><td>7.8</td><td>11.6</td><td>15.5</td><td>19.4</td><td>23.3</td><td>13.8 h</td></tr></tbody></table></div><p class=\"note\">Our analysis of EPA data. Each row is the lowest-consumption 2026 or 2027 version of that model line. * Limited by the car: Tesla lists 32 A for the Model 3 Rear-Wheel Drive, and Nissan lists a 7.2 kW onboard charger for the 2026 LEAF. EPA lists these LYRIQ and Sierra EV versions with an 11 kW charger, about 46 A at 240 V. In every other row the higher currents count only if the car's onboard charger accepts them, so check the owner's manual.</p><p>Three results stand out:</p><ul><li><b>The car matters as much as the charger.</b> At the same 32 amps, the 2026 Tesla Model Y Standard RWD gains 31.6 miles an hour and the 2026 GMC Sierra EV 15.5. The pickup needs more than twice the amps for the same miles.</li><li><b>Sixteen amps at 240 volts is enough for a normal day.</b> It is 3.84 kW and regains 40 miles in under 7 hours for all 577 EV listings in the 2026 and 2027 EPA data. For the median model line it takes about 3.4 hours.</li><li><b>An hour of a 1,500-watt heater is about 4.6 miles.</b> That is 1.5 kWh in the median model line.</li></ul><p>For full charging times by battery size, see <a href=\"/how-long-does-a-40-amp-level-2-charger-take-to-charge/\">how long a 40-amp charger takes</a>.</p><p>A charger with adjustable output lets you match the amps to the circuit you have.</p>{{product:chargepoint-home-flex}}"
+    },
+    {
+      "heading": "Which EVs regain 40 miles overnight from a 120-volt outlet?",
+      "content": "<p>In 10 hours at 12 amps, 61 of 89 EV model lines regain 40 miles by their EPA rating. In 8 hours only 18 do, and in 12 hours 81 do (our analysis of EPA data, most efficient version of each line).</p><p>Twelve amps at 120 volts is 1.44 kW, the most a 15-amp circuit may supply for hours under the 80% rule. A 10-hour night is then 14.4 kWh from the wall.</p><div class=\"scroll\"><table><thead><tr><th>Hours plugged in at 12 A, 120 V</th><th>Most energy use that still regains 40 miles</th><th>Model lines that do it, by EPA rating</th><th>After the extra Level 1 loss</th><th>All 577 EPA listings, by EPA rating</th></tr></thead><tbody><tr><td>8 hours</td><td>28.8 kWh/100 mi</td><td>18 of 89 (20%)</td><td>7 of 89 (8%)</td><td>62 (11%)</td></tr><tr><td>10 hours</td><td>36.0 kWh/100 mi</td><td>61 of 89 (69%)</td><td>50 of 89 (56%)</td><td>271 (47%)</td></tr><tr><td>12 hours</td><td>43.2 kWh/100 mi</td><td>81 of 89 (91%)</td><td>77 of 89 (87%)</td><td>495 (86%)</td></tr></tbody></table></div><p class=\"note\">Our analysis of EPA data. The last column counts every 2026 and 2027 version, including large wheels and performance trims, so its shares are lower.</p><p>The fourth column is the cautious one. EPA ratings assume Level 2, and a household outlet loses more on the way. A Vermont study of Nissan Leafs and Chevrolet Volts measured 89.4% efficiency on Level 2 and 83.8% on Level 1. We scaled the ratings by that gap, which adds about 7% to the time. The study is from 2013 and covers two models, so treat it as a guide. More data is in <a href=\"/level-1-vs-level-2-charger-energy-efficiency-comparison/\">Level 1 vs Level 2 efficiency</a>.</p><p><b>40 miles in 8 hours, by EPA rating:</b> Lucid Air, Tesla Model 3, Model Y and Model S, Toyota bZ, Subaru Uncharted and Solterra, Audi A6 e-tron, Lexus RZ and ES, Mercedes-Benz CLA and GLC, BMW i3, i4 and iX3, Nissan LEAF, Chevrolet Bolt and Volvo EX60. The Kia EV3 just misses, at 8.01 hours.</p><p><b>Not even in 12 hours:</b> VinFast VF 7, VF 8 and VF 9, Jeep Recon, Mercedes-Benz G-Class, Chevrolet Silverado EV, GMC Sierra EV and the Bugatti Rimac Nevera. The Silverado EV needs 13.3 hours and the Sierra EV 13.8.</p><p>These counts look stricter than the usual rule of thumb. The Department of Energy's AFDC gives about 5 miles of range per hour on Level 1, but its footnote assumes 1.9 kW. That is about 16 amps at 120 volts, which takes a 20-amp circuit. At 16 amps, 73 of the 89 lines regain 40 miles in 8 hours.</p><p>Your own mileage may be lower than 40. EVs averaged 12,400 miles in 2022, according to national survey data published by the Department of Energy. That is about 34 miles a day, and 80 of the 89 lines regain 34 miles in 10 hours at 12 amps. For the rest of the choice, see <a href=\"/level-1-vs-level-2-charger/\">Level 1 vs Level 2 charging</a>.</p><p>A cord that works on both voltages keeps the household outlet as a backup.</p>{{product:lectron-explorer-level-1-2-charger}}"
+    },
+    {
+      "heading": "How many amps can you run on a 15-, 20- or 50-amp breaker?",
+      "content": "<p>For loads that run three hours or more, plan on 80% of the breaker: 12 amps on a 15-amp breaker, 16 on a 20-amp and 40 on a 50-amp. The code states it the other way round, as a breaker rated for at least 125% of the load.</p><div class=\"scroll\"><table><thead><tr><th>Breaker</th><th>Most amps for 3 hours or more</th><th>Watts at 120 V</th><th>Watts at 240 V</th></tr></thead><tbody><tr><td>15 A</td><td>12 A</td><td>1,440 W</td><td>2,880 W</td></tr><tr><td>20 A</td><td>16 A</td><td>1,920 W</td><td>3,840 W</td></tr><tr><td>30 A</td><td>24 A</td><td>-</td><td>5,760 W</td></tr><tr><td>40 A</td><td>32 A</td><td>-</td><td>7,680 W</td></tr><tr><td>50 A</td><td>40 A</td><td>-</td><td>9,600 W</td></tr><tr><td>60 A</td><td>48 A</td><td>-</td><td>11,520 W</td></tr></tbody></table></div><p class=\"note\">Our arithmetic: breaker × 0.8 × volts. The 120 V column covers household outlet circuits only.</p><p>EV charging always falls under this rule. NEC 625.41, as quoted in Schneider Electric's design guide, wants overcurrent protection for charging equipment rated at \"not less than 125 percent of the maximum load\". Section 625.42 treats EV charging as a continuous load. ChargePoint gives the same figure for its Home Flex: a 50-amp breaker for 40 amps of output.</p><p>The code also calls for an individual branch circuit when charging equipment draws more than 16 amps or uses more than 120 volts. For the size to pick at home, see <a href=\"/how-many-amps-do-i-need-for-level-2-home-charger/\">how many amps you need for a Level 2 charger</a>.</p><p><b>Before you plug in or wire anything:</b></p><ul><li>Have a licensed electrician size the wire, breaker and outlet. A calculator cannot see the wire, the other loads on the circuit or your local code.</li><li>Never swap in a larger breaker to stop trips. The wire behind it stays the same size.</li><li>Do not charge through an extension cord or power strip. Tesla's Mobile Connector manual warns against both.</li><li>Do not use a damaged, loose or worn outlet, the same manual says.</li></ul>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>The watt and amp charts are plain arithmetic from the formulas in the first section. The EV figures come from the EPA and DOE fuel economy dataset, EPA data as of November 2026.</p><ul><li><b>EVs covered.</b> The dataset holds 577 EV listings for model years 2026 (335) and 2027 (242). We grouped them by make and EPA base model, which gives 89 model lines. The counts use the version with the lowest kWh/100 mi in each line, so other trims of the same car can need more time.</li><li><b>Energy use.</b> We used the combined kWh/100 mi field. The counts use unrounded values. The EV table and the calculator use one decimal.</li><li><b>Miles per hour.</b> Kilowatts at the outlet ÷ kWh/100 mi × 100. The median line uses 32.3 kWh/100 mi.</li><li><b>Level 1 loss.</b> We multiplied by 83.8 ÷ 89.4, from the abstract of the Vermont study.</li><li><b>Breakers.</b> Load × 1.25, rounded up to the standard sizes the code lists: 15, 20, 25, 30, 35, 40, 45, 50 and 60 amps, and so on.</li></ul><p>What is left out: we did not measure any car, charger or appliance. The figures assume a steady current and mild weather. Charging slows near a full battery, and heating or cooling the battery uses part of the power. EPA figures describe a new car on the EPA test cycle, so your own use will differ. We quote code sections from published guides, not from the code book, and local rules can be stricter.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/watts-to-amps-infographic.webp",
+    "width": 1200,
+    "height": 3485,
+    "alt": "Infographic: watts to amps. Amps = watts ÷ volts, so 1,500 watts is 12.5 amps at 120 volts. Chart: 500 W is 4.17 A at 120 V and 2.08 A at 240 V, 1,000 W is 8.33 and 4.17, 1,500 W is 12.5 and 6.25, 2,000 W is 16.67 and 8.33. EV range per hour for the median model line: 4.5 miles at 12 A on 120 V, 11.9 at 16 A, 17.8 at 24 A, 23.8 at 32 A, 29.7 at 40 A and 35.7 at 48 A on 240 V. At 12 amps on 120 volts, 18 of 89 EV model lines regain 40 miles in 8 hours, 61 in 10 hours and 81 in 12 hours.",
+    "caption": "Watts to amps both ways, the 80% rule for long-running loads, and how many miles of range each charger current adds to an EV."
+  },
+  "faqs": [
+    {
+      "question": "How many amps is 2,000 watts?",
+      "answer": "2,000 watts is 16.67 amps at 120 volts and 8.33 amps at 240 volts. Divide 2,000 by the voltage. At 120 volts that is more than a 15-amp breaker can carry, and for three hours or more it calls for a 25-amp size under the 125% rule."
+    },
+    {
+      "question": "How many watts can a 15-amp circuit handle?",
+      "answer": "A 15-amp circuit at 120 volts can handle 1,800 watts for short use, because 15 × 120 = 1,800. For loads that run three hours or more, the 80% rule lowers that to 12 amps, or 1,440 watts."
+    },
+    {
+      "question": "How many amps is 1,000 watts at 12 volts?",
+      "answer": "1,000 watts at 12 volts is 83.3 amps, because 1,000 ÷ 12 = 83.3. At 120 volts the same power is only 8.33 amps. An inverter pulls somewhat more than this from the battery to cover its own losses."
+    },
+    {
+      "question": "Can you convert volts to amps?",
+      "answer": "Not on their own. Volts and amps measure different things, so you need a third number. With watts, amps = watts ÷ volts. With resistance, amps = volts ÷ ohms. For example, 240 volts at 7,680 watts is 32 amps."
+    },
+    {
+      "question": "Does 240 volts use less electricity than 120 volts?",
+      "answer": "Not for the same watts. 1,500 watts draws 6.25 amps at 240 volts and 12.5 amps at 120 volts, but both use 1.5 kWh in an hour. EV charging is a partial exception: a Vermont study measured 89.4% efficiency on 240 volts and 83.8% on 120 volts."
+    },
+    {
+      "question": "How many amps does an EV charger need to add 40 miles overnight?",
+      "answer": "For the median EV model line, about 6.7 amps at 240 volts over 8 hours, or 13.5 amps at 120 volts (our analysis of EPA data). A 120-volt cord on a 15-amp circuit is held to 12 amps, so most EVs need closer to 9 or 10 hours there."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "EPA: Fuel economy and EV range testing (ratings include charging losses and assume Level 2)",
+      "url": "https://www.epa.gov/greenvehicles/fuel-economy-and-ev-range-testing"
+    },
+    {
+      "name": "NIST Special Publication 330, Section 2 (the volt as one watt per ampere)",
+      "url": "https://www.nist.gov/pml/special-publication-330/sp-330-section-2"
+    },
+    {
+      "name": "DOE: Determining electric motor load and efficiency (three-phase equation, power factor)",
+      "url": "https://www.energy.gov/sites/prod/files/2014/04/f15/10097517.pdf"
+    },
+    {
+      "name": "DOE Energy Saver: Estimating appliance and home electronic energy use (archived copy, January 2026)",
+      "url": "https://web.archive.org/web/20260101020334/https://www.energy.gov/energysaver/estimating-appliance-and-home-electronic-energy-use"
+    },
+    {
+      "name": "AFDC: Electric vehicle charging stations (Level 1 at 1.9 kW, Level 2 at 208 V and 240 V)",
+      "url": "https://afdc.energy.gov/fuels/electricity-stations"
+    },
+    {
+      "name": "Schneider Electric design guide: NEC 625.40, 625.41 and 625.42 for EV charging",
+      "url": "https://productinfo.se.com/0100db2301_elecdistfunddesignguide/0100db2301-electrical-distribution-fundamentals-design-guide/English/0100DB2301%20Electrical%20Distribution%20Fundamentals%20Design%20Guide%20(bookmap)_DD00648155.xml/$/ElectricalVehicleCharging-7C73A2B9"
+    },
+    {
+      "name": "Schneider Electric design guide: load planning (continuous load, three hours or more; 125%)",
+      "url": "https://productinfo.se.com/0100db2301_elecdistfunddesignguide/0100db2301-electrical-distribution-fundamentals-design-guide/English/0100DB2301%20Electrical%20Distribution%20Fundamentals%20Design%20Guide%20(bookmap)_DD00648155.xml/$/LoadPlanning-A48A0BDD"
+    },
+    {
+      "name": "IAEI Magazine: Overcurrent protection, part 2 (standard breaker sizes in NEC 240.6)",
+      "url": "https://iaeimagazine.org/2007/may2007/overcurrent-protection-part-2/"
+    },
+    {
+      "name": "ChargePoint Home Flex specifications (breaker at 125% of load)",
+      "url": "https://docs.chargepoint.com/ref-docs-sec/content/pdfs/home/cph50/cph50-ds.pdf"
+    },
+    {
+      "name": "Tesla: Gen 3 Mobile Connector owner's manual (12 A on the 5-15 adapter; extension cord and outlet warnings)",
+      "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/mobile-connector-gen-3-owners-manual-en-na.pdf"
+    },
+    {
+      "name": "Tesla: Onboard charger (Model 3 Rear-Wheel Drive, 32 A)",
+      "url": "https://www.tesla.com/support/charging/onboard-charger"
+    },
+    {
+      "name": "Nissan: 2026 LEAF press kit (7.2 kW onboard charger)",
+      "url": "https://usa.nissannews.com/en-US/releases/2026-nissan-leaf-press-kit"
+    },
+    {
+      "name": "Sears, Roberts and Glitman (2014): A comparison of electric vehicle Level 1 and Level 2 charging efficiency, IEEE SusTech",
+      "url": "https://ieeexplore.ieee.org/document/7046253"
+    },
+    {
+      "name": "DOE FOTW #1337: Household vehicle miles in 2022 (EVs averaged 12,400 miles)",
+      "url": "https://www.energy.gov/cmei/vehicles/articles/fotw-1337-april-8-2024-diesel-vehicles-traveled-more-miles-other-household"
+    },
+    {
+      "name": "Watt and amp charts, miles per hour and overnight counts: Get Eco Driver arithmetic and analysis of EPA data"
+    }
+  ]
+}

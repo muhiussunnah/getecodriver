@@ -1,0 +1,92 @@
+{
+  "file": "../assets/images/watts-to-amps-120-volts.webp",
+  "slug": "watts-to-amps",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Watts to amps",
+  "title": "1,500 watts is 12.5 amps on a 120-volt outlet",
+  "subtitle": "Amps = watts ÷ volts. On 240 volts, every figure in the bars is half (our arithmetic).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Amps drawn at 120 volts",
+          "type": "bars",
+          "unit": " A",
+          "max": 21,
+          "items": [
+            {
+              "label": "500 W",
+              "value": 4.17,
+              "tone": "teal",
+              "text": "4.17 A"
+            },
+            {
+              "label": "1,000 W",
+              "value": 8.33,
+              "tone": "teal",
+              "text": "8.33 A"
+            },
+            {
+              "label": "1,200 W",
+              "value": 10,
+              "tone": "teal",
+              "text": "10 A"
+            },
+            {
+              "label": "1,500 W",
+              "value": 12.5,
+              "tone": "warn",
+              "text": "12.5 A"
+            },
+            {
+              "label": "1,800 W",
+              "value": 15,
+              "tone": "warn",
+              "text": "15 A"
+            },
+            {
+              "label": "2,000 W",
+              "value": 16.67,
+              "tone": "bad",
+              "text": "16.67 A"
+            }
+          ]
+        },
+        {
+          "title": "The numbers behind it",
+          "type": "stats",
+          "items": [
+            {
+              "value": "6.25 A",
+              "label": "is what 1,500 W draws at 240 volts",
+              "tone": "teal"
+            },
+            {
+              "value": "12 A",
+              "label": "limit on a 15 A breaker for 3 hours or more",
+              "tone": "warn"
+            },
+            {
+              "value": "1,440 W",
+              "label": "is 12 amps on a 120 volt circuit",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Rule:",
+      "text": "For loads that run 3 hours or more, stay at 80% of the breaker. An electrician sizes the circuit.",
+      "tone": "gray"
+    }
+  ],
+  "source": "NIST SP 330; NEC 210.20 as quoted by Schneider Electric. Our arithmetic at a power factor of 1."
+}
