@@ -1,0 +1,229 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/mazda-3-mpg-infographic.webp",
+  "slug": "mazda-3-mpg",
+  "kicker": "Mazda 3 fuel economy",
+  "title": "Mazda 3 gas mileage: new cars, used picks and the turbo",
+  "subtitle": "From 168 EPA listings, model years 2004 to 2027, Mazdaspeed3 included.",
+  "hero": {
+    "value": "33 MPG",
+    "label": "best combined rating of any Mazda3: 2014-2016 with the 2.0-liter engine",
+    "note": "The best 2027 version is rated 30. Over 15,000 miles that is $156 a year at AAA's $3.434 average on December 12, 2026 (our arithmetic)."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Best rating by model years",
+      "icon": "clock",
+      "unit": "",
+      "max": 38,
+      "items": [
+        {
+          "label": "2004-2009",
+          "value": 27,
+          "text": "27",
+          "tone": "red"
+        },
+        {
+          "label": "2010-2011",
+          "value": 28,
+          "text": "28",
+          "tone": "amber"
+        },
+        {
+          "label": "2012-2013",
+          "value": 32,
+          "text": "32",
+          "tone": "green"
+        },
+        {
+          "label": "2014-2016",
+          "value": 33,
+          "text": "33",
+          "tone": "green"
+        },
+        {
+          "label": "2017-2018",
+          "value": 32,
+          "text": "32",
+          "tone": "green"
+        },
+        {
+          "label": "2019-2020",
+          "value": 30,
+          "text": "30",
+          "tone": "blue"
+        },
+        {
+          "label": "2021-2025",
+          "value": 31,
+          "text": "31",
+          "tone": "blue"
+        },
+        {
+          "label": "2026-2027",
+          "value": 30,
+          "text": "30",
+          "tone": "blue"
+        }
+      ],
+      "note": "EPA combined MPG. Ratings before 2008 are EPA's adjusted values."
+    },
+    {
+      "type": "bars",
+      "title": "2027 versions, combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 35,
+      "items": [
+        {
+          "label": "Sedan FWD",
+          "value": 30,
+          "text": "30",
+          "tone": "green"
+        },
+        {
+          "label": "Sedan AWD",
+          "value": 29,
+          "text": "29",
+          "tone": "blue"
+        },
+        {
+          "label": "Hatchback FWD",
+          "value": 29,
+          "text": "29",
+          "tone": "blue"
+        },
+        {
+          "label": "Hatchback AWD",
+          "value": 28,
+          "text": "28",
+          "tone": "blue"
+        },
+        {
+          "label": "Hatchback manual",
+          "value": 28,
+          "text": "28",
+          "tone": "blue"
+        },
+        {
+          "label": "Turbo sedan AWD",
+          "value": 27,
+          "text": "27",
+          "tone": "amber"
+        },
+        {
+          "label": "Turbo hatchback AWD",
+          "value": 26,
+          "text": "26",
+          "tone": "red"
+        }
+      ],
+      "note": "The 2026 ratings are the same."
+    },
+    {
+      "type": "stats",
+      "title": "AWD sedan: gas per year",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "$1,776",
+          "label": "2.5 S on regular",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "$1,908",
+          "label": "turbo on regular",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "$2,422",
+          "label": "turbo on premium",
+          "icon": "dollar",
+          "tone": "red"
+        }
+      ],
+      "note": "Mazda recommends regular for both. The turbo makes 227 hp on it, or 250 hp on 93 octane."
+    },
+    {
+      "type": "table",
+      "title": "Used cars to look for",
+      "icon": "eye",
+      "columns": [
+        "Model years",
+        "Version",
+        "Combined",
+        "Gas per year"
+      ],
+      "rows": [
+        [
+          "2014-2016",
+          "2.0L sedan",
+          "33 MPG",
+          "$1,561"
+        ],
+        [
+          "2012-2013",
+          "2.0L SKYACTIV sedan, automatic",
+          "32 MPG",
+          "$1,610"
+        ],
+        [
+          "2021-2023",
+          "2.0L sedan",
+          "31 MPG",
+          "$1,662"
+        ],
+        [
+          "2023-2025",
+          "2.5L sedan, FWD",
+          "31 MPG",
+          "$1,662"
+        ],
+        [
+          "2023-2025",
+          "2.5L sedan, AWD",
+          "30 MPG",
+          "$1,717"
+        ]
+      ],
+      "note": "15,000 miles a year at $3.434 a gallon (our arithmetic)."
+    },
+    {
+      "type": "table",
+      "title": "Fuel tank recalls to check by VIN",
+      "icon": "layers",
+      "columns": [
+        "Recall",
+        "Model years",
+        "Part that can leak"
+      ],
+      "rows": [
+        [
+          "16V-684",
+          "2014-2016",
+          "Tank valve weld"
+        ],
+        [
+          "15V-621",
+          "2015-2016",
+          "Tank shut-off valve"
+        ],
+        [
+          "16V-685",
+          "2016",
+          "Deformed tank"
+        ]
+      ],
+      "note": "Each covers only certain cars. Enter the VIN at nhtsa.gov/recalls."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (copy of November 29, 2026)",
+    "AAA state gas prices, December 12, 2026",
+    "Mazda 2027 Mazda3 release and specifications",
+    "NHTSA recalls data, read December 25, 2026"
+  ]
+}

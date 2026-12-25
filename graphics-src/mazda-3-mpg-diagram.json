@@ -1,0 +1,66 @@
+{
+  "file": "../assets/images/mazda-3-mpg-2026-step-back.webp",
+  "slug": "mazda-3-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Mazda3 2.5-liter without turbo",
+  "title": "Up in 2023, down again in 2026",
+  "subtitle": "EPA combined MPG of the same five versions, with the engine details Mazda published for each period.",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Version",
+        "2022",
+        "2023-2025",
+        "2026-2027"
+      ],
+      "rows": [
+        [
+          "Sedan, FWD",
+          "30",
+          "31",
+          "30"
+        ],
+        [
+          "Sedan, AWD",
+          "28",
+          "30",
+          "29"
+        ],
+        [
+          "Hatchback, FWD automatic",
+          "29",
+          "30",
+          "29"
+        ],
+        [
+          "Hatchback, AWD",
+          "27",
+          "29",
+          "28"
+        ],
+        [
+          "Hatchback, FWD manual",
+          "27",
+          "30",
+          "28"
+        ],
+        [
+          "Engine power",
+          "186 hp",
+          "191 hp",
+          "186 hp"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Cylinder deactivation:",
+      "text": "standard on all five in Mazda's 2023 and 2025 documents, not listed in those for 2026 and 2027.",
+      "tone": "warn"
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (fueleconomy.gov, Nov 29, 2026 copy); Mazda documents for 2022, 2023, 2025-2027"
+}
