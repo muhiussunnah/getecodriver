@@ -1,0 +1,250 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ford-f-150-mpg-infographic.webp",
+  "slug": "ford-f-150-mpg",
+  "kicker": "Ford F-150 MPG",
+  "title": "F-150 gas mileage by engine and year",
+  "subtitle": "EPA ratings from 1984 to 2027, hybrid savings and the 2027 changes.",
+  "hero": {
+    "value": "17⁠-⁠23 MPG",
+    "label": "EPA combined rating of the 2027 F-150, from the 5.0L V8 4WD to the PowerBoost hybrid 2WD",
+    "note": "The Raptor is rated 15 and the Raptor R 12. The new 3.0L EcoBoost has no EPA rating yet (November 2026)."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "2027 F-150 with 4WD, combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 25,
+      "items": [
+        {
+          "label": "PowerBoost hybrid",
+          "value": 21,
+          "text": "21",
+          "tone": "green"
+        },
+        {
+          "label": "3.5L EcoBoost V6",
+          "value": 18,
+          "text": "18",
+          "tone": "blue"
+        },
+        {
+          "label": "5.0L V8",
+          "value": 17,
+          "text": "17",
+          "tone": "blue"
+        },
+        {
+          "label": "Raptor",
+          "value": 15,
+          "text": "15",
+          "tone": "amber"
+        },
+        {
+          "label": "Raptor R",
+          "value": 12,
+          "text": "12",
+          "tone": "red"
+        }
+      ],
+      "note": "15,000 miles cost $2,453 in the hybrid, $2,862 in the 3.5L and $3,030 in the V8, at $3.434 a gallon (our arithmetic)."
+    },
+    {
+      "type": "table",
+      "title": "The best-rated F-150 of each period",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Best combined MPG",
+        "Which truck (2WD)"
+      ],
+      "rows": [
+        [
+          "1984-2010",
+          "20",
+          "1986 4.9L six, manual"
+        ],
+        [
+          "2011-2014",
+          "19",
+          "3.7L V6"
+        ],
+        [
+          "2015-2017",
+          "22",
+          "2.7L EcoBoost"
+        ],
+        [
+          "2018-2020",
+          "25",
+          "3.0L diesel"
+        ],
+        [
+          "2021-2023",
+          "25",
+          "PowerBoost hybrid"
+        ],
+        [
+          "2026",
+          "24",
+          "PowerBoost hybrid"
+        ],
+        [
+          "2027",
+          "23",
+          "PowerBoost hybrid"
+        ]
+      ],
+      "note": "For 2024 and 2025 the best is 23, the PowerBoost with 4WD. The best gas-only F-150 is rated 22."
+    },
+    {
+      "type": "compare",
+      "title": "What the hybrid is worth in gas",
+      "icon": "dollar",
+      "left": {
+        "title": "vs 3.5L EcoBoost",
+        "icon": "drop",
+        "value": "$4,715",
+        "points": [
+          "Mixed driving: $471 a year",
+          "All city: $6,886",
+          "All highway: $933"
+        ]
+      },
+      "right": {
+        "title": "vs 2.7L EcoBoost",
+        "icon": "drop",
+        "value": "$3,359",
+        "points": [
+          "Mixed driving: $336 a year",
+          "All city: $5,203",
+          "All highway: $933"
+        ]
+      },
+      "note": "Gas saved by a 2026 PowerBoost 4WD over 150,000 miles at $3.434 a gallon. Pay less extra than this and it wins on fuel (our arithmetic)."
+    },
+    {
+      "type": "table",
+      "title": "What changed from 2026 to 2027",
+      "icon": "alert",
+      "columns": [
+        "Combined MPG",
+        "2026",
+        "2027",
+        "Extra gas a year"
+      ],
+      "rows": [
+        [
+          "PowerBoost 4WD",
+          "23",
+          "21",
+          "$213"
+        ],
+        [
+          "3.5L EcoBoost 4WD",
+          "19",
+          "18",
+          "$151"
+        ],
+        [
+          "5.0L V8 4WD",
+          "19",
+          "17",
+          "$319"
+        ],
+        [
+          "5.0L V8 2WD",
+          "19",
+          "18",
+          "$151"
+        ]
+      ],
+      "note": "Six of the ten 2027 rows no longer list stop-start. The EPA file does not say why the ratings changed."
+    },
+    {
+      "type": "stats",
+      "title": "What stop-start and 4WD are worth",
+      "icon": "spark",
+      "items": [
+        {
+          "value": "3.7%",
+          "label": "higher lab city result with stop-start, 25 pairs",
+          "icon": "shield",
+          "tone": "green"
+        },
+        {
+          "value": "0.2%",
+          "label": "higher on the lab highway test, close to nothing",
+          "icon": "car",
+          "tone": "blue"
+        },
+        {
+          "value": "1.0 MPG",
+          "label": "lower with 4WD on average, 188 matched pairs",
+          "icon": "drop",
+          "tone": "amber"
+        }
+      ],
+      "note": "Stop-start pairs are 2021-2023 trucks that EPA lists both with and without the system (our analysis of EPA data)."
+    },
+    {
+      "type": "bars",
+      "title": "2027 full-size 4WD pickups on gasoline",
+      "icon": "car",
+      "unit": "",
+      "max": 25,
+      "items": [
+        {
+          "label": "F-150 PowerBoost",
+          "value": 21,
+          "text": "21",
+          "tone": "green"
+        },
+        {
+          "label": "Ram 1500 3.6L eTorque",
+          "value": 21,
+          "text": "21",
+          "tone": "green"
+        },
+        {
+          "label": "Toyota Tundra Hybrid",
+          "value": 20,
+          "text": "20",
+          "tone": "blue"
+        },
+        {
+          "label": "Ram 1500 3.0L turbo",
+          "value": 19,
+          "text": "19",
+          "tone": "blue"
+        },
+        {
+          "label": "Toyota Tundra",
+          "value": 19,
+          "text": "19",
+          "tone": "blue"
+        },
+        {
+          "label": "F-150 3.5L EcoBoost",
+          "value": 18,
+          "text": "18",
+          "tone": "amber"
+        },
+        {
+          "label": "Silverado 5.7L V8",
+          "value": 16,
+          "text": "16",
+          "tone": "red"
+        }
+      ],
+      "note": "Best-rated 4WD row per truck, combined MPG. The 2026 PowerBoost led this group at 23."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+    "AAA state gas price averages, December 12, 2026",
+    "Ford 2027 F-150 technical specifications"
+  ]
+}

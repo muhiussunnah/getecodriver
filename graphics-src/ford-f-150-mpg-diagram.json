@@ -1,0 +1,93 @@
+{
+  "file": "../assets/images/ford-f-150-mpg-powerboost-savings.webp",
+  "slug": "ford-f-150-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "2026 F-150 4WD: hybrid vs gas",
+  "title": "City miles make the hybrid worth more",
+  "subtitle": "Most extra a PowerBoost is worth on fuel alone over 150,000 miles, at $3.434 a gallon.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Worth up to this much more than the 3.5L EcoBoost",
+          "type": "bars",
+          "unit": "",
+          "max": 9000,
+          "items": [
+            {
+              "label": "All city",
+              "value": 6886,
+              "text": "$6,886",
+              "tone": "ok"
+            },
+            {
+              "label": "Mixed",
+              "value": 4715,
+              "text": "$4,715",
+              "tone": "teal"
+            },
+            {
+              "label": "All highway",
+              "value": 933,
+              "text": "$933",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "title": "Worth up to this much more than the 2.7L EcoBoost",
+          "type": "bars",
+          "unit": "",
+          "max": 9000,
+          "items": [
+            {
+              "label": "All city",
+              "value": 5203,
+              "text": "$5,203",
+              "tone": "ok"
+            },
+            {
+              "label": "Mixed",
+              "value": 3359,
+              "text": "$3,359",
+              "tone": "teal"
+            },
+            {
+              "label": "All highway",
+              "value": 933,
+              "text": "$933",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "22 / 24 / 23",
+          "label": "PowerBoost 4WD: city, highway, combined",
+          "tone": "ok"
+        },
+        {
+          "value": "17 / 23 / 19",
+          "label": "3.5L EcoBoost 4WD: city, highway, combined",
+          "tone": "teal"
+        },
+        {
+          "value": "18 / 23 / 20",
+          "label": "2.7L EcoBoost 4WD: city, highway, combined",
+          "tone": "teal"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE data (Nov 29, 2026 copy); AAA average for regular, Dec 12, 2026. Our arithmetic"
+}
