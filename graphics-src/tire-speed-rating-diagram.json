@@ -1,0 +1,92 @@
+{
+  "file": "../assets/images/tire-speed-rating-factory-letters.webp",
+  "slug": "tire-speed-rating",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Tire speed rating",
+  "title": "28 of 41 factory tires carry an H, rated to 130 mph",
+  "subtitle": "Speed letter on the tires of 41 US models, 2022 to 2027 (our analysis of NHTSA test reports and Honda specifications).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "title": "Factory tires by speed letter",
+          "type": "bars",
+          "unit": "",
+          "max": 34,
+          "items": [
+            {
+              "label": "S, 112 mph",
+              "value": 2,
+              "tone": "teal",
+              "text": "2"
+            },
+            {
+              "label": "T, 118 mph",
+              "value": 6,
+              "tone": "teal",
+              "text": "6"
+            },
+            {
+              "label": "H, 130 mph",
+              "value": 28,
+              "tone": "ok",
+              "text": "28"
+            },
+            {
+              "label": "V, 149 mph",
+              "value": 3,
+              "tone": "teal",
+              "text": "3"
+            },
+            {
+              "label": "W, 168 mph",
+              "value": 1,
+              "tone": "teal",
+              "text": "1"
+            },
+            {
+              "label": "Y, 186 mph",
+              "value": 1,
+              "tone": "teal",
+              "text": "1"
+            }
+          ]
+        },
+        {
+          "title": "Above the 85 mph top US limit",
+          "type": "stats",
+          "items": [
+            {
+              "value": "+27 mph",
+              "label": "S, on 2 of the 41 factory tires",
+              "tone": "teal"
+            },
+            {
+              "value": "+33 mph",
+              "label": "T, mostly pickups and off-road SUVs",
+              "tone": "teal"
+            },
+            {
+              "value": "+45 mph",
+              "label": "H, most cars and crossovers",
+              "tone": "ok"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Remember:",
+      "text": "The letter is a lab result, not a speed to drive. Match it or go higher when you replace a tire.",
+      "tone": "gray"
+    }
+  ],
+  "source": "NHTSA crash test reports; Honda 2027 specifications; IIHS speed limits, December 2026; Les Schwab and Continental charts"
+}

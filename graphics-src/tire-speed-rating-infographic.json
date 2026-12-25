@@ -1,0 +1,184 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/tire-speed-rating-infographic.webp",
+  "slug": "tire-speed-rating",
+  "kicker": "Tire speed rating",
+  "title": "What the letter on your tire means",
+  "subtitle": "Speed letters in mph, what 41 factory tires use, and what to match when you buy a replacement.",
+  "hero": {
+    "value": "68%",
+    "label": "of 41 factory tires carry an H, the letter for 130 mph",
+    "note": "Our analysis of NHTSA test reports and Honda specifications."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Speed letters against the top US limit",
+      "icon": "layers",
+      "columns": [
+        "Letter",
+        "Rated speed",
+        "Above 85 mph",
+        "Factory tires"
+      ],
+      "rows": [
+        [
+          "Q",
+          "99 mph",
+          "+14 mph",
+          "0"
+        ],
+        [
+          "S",
+          "112 mph",
+          "+27 mph",
+          "2"
+        ],
+        [
+          "T",
+          "118 mph",
+          "+33 mph",
+          "6"
+        ],
+        [
+          "H",
+          "130 mph",
+          "+45 mph",
+          "28"
+        ],
+        [
+          "V",
+          "149 mph",
+          "+64 mph",
+          "3"
+        ],
+        [
+          "W",
+          "168 mph",
+          "+83 mph",
+          "1"
+        ],
+        [
+          "Y",
+          "186 mph",
+          "+101 mph",
+          "1"
+        ]
+      ],
+      "note": "85 mph is posted on part of Texas State Highway 130 (IIHS, December 2026)."
+    },
+    {
+      "type": "compare",
+      "title": "One Honda Civic, two factory tires",
+      "icon": "car",
+      "left": {
+        "title": "Civic LX, 16-inch",
+        "icon": "check",
+        "tone": "green",
+        "value": "93H",
+        "caption": "215/55R16",
+        "points": [
+          "130 mph rating",
+          "1,433 lb per tire"
+        ]
+      },
+      "right": {
+        "title": "Civic Sport, 18-inch",
+        "icon": "alert",
+        "tone": "amber",
+        "value": "91W",
+        "caption": "235/40R18",
+        "points": [
+          "168 mph rating",
+          "1,356 lb per tire"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Match these four when you replace a tire",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Size",
+          "text": "Exactly as printed on the door placard.",
+          "icon": "check"
+        },
+        {
+          "title": "Load index",
+          "text": "Equal to the original or higher.",
+          "icon": "check"
+        },
+        {
+          "title": "Speed letter",
+          "text": "Equal or higher. H ranks above S, T and U.",
+          "icon": "check"
+        },
+        {
+          "title": "Load range",
+          "text": "For light truck tires, the same letter or higher.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Average rolling resistance by letter",
+      "icon": "drop",
+      "unit": "",
+      "max": 12,
+      "items": [
+        {
+          "label": "S",
+          "value": 8.4,
+          "text": "8.40",
+          "tone": "green"
+        },
+        {
+          "label": "T",
+          "value": 8.92,
+          "text": "8.92",
+          "tone": "teal"
+        },
+        {
+          "label": "H",
+          "value": 9.13,
+          "text": "9.13",
+          "tone": "teal"
+        },
+        {
+          "label": "V",
+          "value": 9.03,
+          "text": "9.03",
+          "tone": "teal"
+        },
+        {
+          "label": "W",
+          "value": 9.03,
+          "text": "9.03",
+          "tone": "teal"
+        },
+        {
+          "label": "Y",
+          "value": 10.17,
+          "text": "10.17",
+          "tone": "amber"
+        }
+      ],
+      "note": "Lower is better. 447 tires tested for the California Energy Commission (2023); averages are our analysis."
+    },
+    {
+      "type": "fact",
+      "title": "A letter is not a speed to drive",
+      "icon": "law",
+      "tone": "red",
+      "text": "It comes from a drum test in a lab. Low air, heavy loads and wear all reduce what a tire can take."
+    }
+  ],
+  "sources": [
+    "NHTSA Vehicle Crash Test Database: 39 test reports",
+    "Honda 2027 Civic and Accord specifications",
+    "Les Schwab, Continental and Pirelli speed rating pages",
+    "UN Regulation 30; IIHS speed limits; CEC and Smithers tire testing"
+  ]
+}
