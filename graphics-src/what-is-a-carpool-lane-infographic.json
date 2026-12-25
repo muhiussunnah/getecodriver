@@ -1,0 +1,191 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/what-is-a-carpool-lane-infographic.webp",
+  "slug": "what-is-a-carpool-lane",
+  "kicker": "Carpool lane rules",
+  "title": "What is a carpool lane? People, fines and EV rules by state",
+  "subtitle": "From state and federal pages read on December 25, 2026.",
+  "hero": {
+    "value": "2 people",
+    "label": "is the usual minimum in a carpool (HOV) lane, driver included",
+    "note": "Some lanes ask for 3. Federal floor: 23 U.S.C. 166"
+  },
+  "sections": [
+    {
+      "type": "stats",
+      "title": "Solo EVs in the carpool lane, 23 states",
+      "icon": "car",
+      "items": [
+        {
+          "value": "0",
+          "label": "confirmed to let them drive in free",
+          "icon": "alert",
+          "tone": "red"
+        },
+        {
+          "value": "19",
+          "label": "say no",
+          "icon": "law",
+          "tone": "navy"
+        },
+        {
+          "value": "4",
+          "label": "not confirmed by us: CT, LA, MI, NJ",
+          "icon": "info",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "When federal cover for solo cars ended",
+      "icon": "clock",
+      "left": {
+        "title": "Hybrids, no plug",
+        "value": "2019",
+        "caption": "September 30",
+        "tone": "blue",
+        "points": [
+          "Low-emission cars that paid a toll",
+          "Tennessee's exemption expired here"
+        ]
+      },
+      "right": {
+        "title": "EVs and plug-ins",
+        "value": "2025",
+        "caption": "September 30",
+        "tone": "navy",
+        "points": [
+          "9 states lost it on this date",
+          "Florida repealed its law on July 1, 2025"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "People needed, where confirmed",
+      "icon": "info",
+      "columns": [
+        "Rule",
+        "States"
+      ],
+      "rows": [
+        [
+          "2 people",
+          "AZ, HI, MA, MN, OR, PA, UT"
+        ],
+        [
+          "2, or 3 on some lanes",
+          "CA, GA, NY, TX, VA, WA"
+        ],
+        [
+          "3 people",
+          "NC (I-77), NJ (Turnpike)"
+        ],
+        [
+          "Not confirmed",
+          "CO, CT, FL, LA, MD, MI, NV, TN"
+        ]
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "First-offense amount",
+      "icon": "dollar",
+      "unit": "",
+      "max": 500,
+      "items": [
+        {
+          "label": "California (minimum)",
+          "value": 490,
+          "text": "$490",
+          "tone": "red"
+        },
+        {
+          "label": "Arizona",
+          "value": 200,
+          "text": "$200",
+          "tone": "amber"
+        },
+        {
+          "label": "Virginia (Northern)",
+          "value": 125,
+          "text": "$125",
+          "tone": "blue"
+        },
+        {
+          "label": "Georgia (max., plus fees)",
+          "value": 75,
+          "text": "$75",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Gallons per person per 100 miles",
+      "icon": "drop",
+      "unit": "",
+      "max": 3.5,
+      "items": [
+        {
+          "label": "CR-V gas, 1 person",
+          "value": 3.33,
+          "text": "3.33",
+          "tone": "red"
+        },
+        {
+          "label": "Prius, 1 person",
+          "value": 1.82,
+          "text": "1.82",
+          "tone": "blue"
+        },
+        {
+          "label": "CR-V gas, 2 people",
+          "value": 1.67,
+          "text": "1.67",
+          "tone": "green"
+        },
+        {
+          "label": "CR-V gas, 3 people",
+          "value": 1.11,
+          "text": "1.11",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Before you move over",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Read the sign",
+          "text": "It gives the number of people and the hours.",
+          "icon": "eye"
+        },
+        {
+          "title": "Count everyone",
+          "text": "The driver counts as one.",
+          "icon": "check"
+        },
+        {
+          "title": "Check for a toll option",
+          "text": "Express lanes sell access to solo drivers.",
+          "icon": "dollar"
+        },
+        {
+          "title": "Enter at the opening",
+          "text": "Do not cross double solid white lines.",
+          "icon": "law"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "23 U.S.C. 166; AFDC, U.S. Department of Energy",
+    "State DOT, DMV, law and toll pages listed in the article",
+    "EPA and DOE fuel economy data (fueleconomy.gov, November 2026)",
+    "Get Eco Driver arithmetic"
+  ]
+}

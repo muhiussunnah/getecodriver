@@ -1,0 +1,60 @@
+{
+  "file": "../assets/images/what-is-a-carpool-lane-solo-ev-timeline.webp",
+  "slug": "what-is-a-carpool-lane",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Carpool lane access",
+  "title": "Solo clean-car access to HOV lanes closed in two steps",
+  "subtitle": "When federal law stopped letting states admit cars with only a driver.",
+  "blocks": [
+    {
+      "title": "Federal permission by year",
+      "type": "timeline",
+      "start": 2016,
+      "end": 2028,
+      "format": "{v}",
+      "items": [
+        {
+          "at": 2016,
+          "to": 2019.75,
+          "label": "Hybrids and plug-ins may be let in",
+          "tone": "ok"
+        },
+        {
+          "at": 2019.75,
+          "to": 2025.75,
+          "label": "From Sept 30, 2019: plug-ins only",
+          "tone": "warn"
+        },
+        {
+          "at": 2025.75,
+          "to": 2028,
+          "label": "From Sept 30, 2025: no solo clean cars",
+          "tone": "bad"
+        }
+      ]
+    },
+    {
+      "row": [
+        {
+          "type": "callout",
+          "label": "Carpool of 2 or 3:",
+          "tone": "ok",
+          "text": "still free, in any kind of car, at the number on the sign."
+        },
+        {
+          "type": "callout",
+          "label": "Driver alone:",
+          "tone": "bad",
+          "text": "stay out, or pay where an express lane sells access."
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    }
+  ],
+  "source": "23 U.S.C. 166; state pages read December 25, 2026"
+}

@@ -1,0 +1,460 @@
+{
+  "slug": "what-is-a-carpool-lane",
+  "title": "What Is a Carpool Lane? EV Rules in 23 States, Plus Fines",
+  "categorySlug": "ev-charging-and-range",
+  "categoryName": "EV Charging & Range",
+  "type": "info",
+  "calculator": "hov-lookup",
+  "calculatorOptions": {
+    "title": "Can I use the carpool lane? State HOV rule finder",
+    "help": "Pick a state, your vehicle and the number of people inside, driver included.",
+    "note": "Legal information read on December 25, 2026, not legal advice. AFDC is the U.S. Department of Energy's summary of state laws. The lane sign on your road decides, so open the state page before you rely on a result.",
+    "asOf": "December 25, 2026",
+    "floor": 2,
+    "state": "California",
+    "vehicle": "ev",
+    "people": 1,
+    "states": [
+      {
+        "state": "Arizona",
+        "min": 2,
+        "max": 2,
+        "ev": "no",
+        "phev": "no",
+        "hybrid": "no",
+        "motorcycle": "yes",
+        "decal": "alternative fuel vehicle plate",
+        "ends": "September 30, 2025",
+        "endsHybrid": "September 30, 2019 (federal limit)",
+        "note": "The plate law, A.R.S. 28-2416, still describes solo access, but the federal permission behind it has ended.",
+        "url": "https://content.govdelivery.com/accounts/AZDOT/bulletins/3d910ff",
+        "source": "Arizona DOT bulletin"
+      },
+      {
+        "state": "California",
+        "min": 2,
+        "max": 3,
+        "ev": "no",
+        "phev": "no",
+        "hybrid": "no",
+        "motorcycle": "yes",
+        "toll": "tolled express lanes, at the full toll rate",
+        "decal": "Clean Air Vehicle decal",
+        "ends": "September 30, 2025",
+        "endsHybrid": "September 30, 2019 (federal limit)",
+        "note": "Some routes ask for 3 people, such as I-80 and I-880 in the Bay Area.",
+        "url": "https://www.dmv.ca.gov/portal/vehicle-registration/license-plates-decals-and-placards/clean-air-vehicle-decals-for-using-carpool-lanes/",
+        "source": "California DMV"
+      },
+      {
+        "state": "Colorado",
+        "ev": "no",
+        "phev": "no",
+        "hybrid": "no",
+        "motorcycle": "unconfirmed",
+        "decal": "HOV exemption decal and toll transponder",
+        "ends": "by October 1, 2019 (AFDC archive date)",
+        "note": "The Colorado DOT page did not open for us, so the minimum is not confirmed.",
+        "url": "https://afdc.energy.gov/laws/laws_expired?jurisdiction=CO",
+        "source": "AFDC law summary (Colorado)"
+      },
+      {
+        "state": "Connecticut",
+        "ev": "unconfirmed",
+        "phev": "unconfirmed",
+        "hybrid": "unconfirmed",
+        "motorcycle": "unconfirmed",
+        "note": "We could not open a state page with the rule. AFDC lists no current HOV exemption for the state.",
+        "url": "https://portal.ct.gov/dot",
+        "source": "Connecticut DOT"
+      },
+      {
+        "state": "Florida",
+        "ev": "no",
+        "phev": "no",
+        "hybrid": "no",
+        "motorcycle": "unconfirmed",
+        "decal": "HOV decal renewed each year",
+        "ends": "July 1, 2025 (state law repealed)",
+        "endsHybrid": "July 1, 2025 (state law repealed)",
+        "note": "The minimum is not confirmed.",
+        "url": "http://laws.flrules.org/2025/155",
+        "source": "Laws of Florida, Ch. 2025-155"
+      },
+      {
+        "state": "Georgia",
+        "min": 2,
+        "max": 3,
+        "ev": "no",
+        "phev": "no",
+        "hybrid": "no",
+        "motorcycle": "unconfirmed",
+        "toll": "I-85 Express Lanes, free only with 3 or more people",
+        "decal": "alternative fuel vehicle plate",
+        "ends": "September 30, 2025",
+        "endsHybrid": "September 30, 2019 (federal limit)",
+        "url": "https://dps.georgia.gov/high-occupancy-vehicle-lanes",
+        "source": "Georgia Department of Public Safety"
+      },
+      {
+        "state": "Hawaii",
+        "min": 2,
+        "max": 2,
+        "ev": "no",
+        "phev": "no",
+        "hybrid": "no",
+        "motorcycle": "yes",
+        "decal": "EV plate",
+        "ends": "September 30, 2025",
+        "endsHybrid": "September 30, 2019 (federal limit)",
+        "note": "The state kept its EV rule on file in case the federal rule is renewed.",
+        "url": "https://hidot.hawaii.gov/blog/2025/08/07/from-september-30-electric-vehicles-must-have-required-riders-to-use-hov-lane/",
+        "source": "Hawaii DOT"
+      },
+      {
+        "state": "Louisiana",
+        "ev": "unconfirmed",
+        "phev": "unconfirmed",
+        "hybrid": "unconfirmed",
+        "motorcycle": "unconfirmed",
+        "note": "We could not open a state page with the rule. AFDC lists no current HOV exemption for the state.",
+        "url": "https://www.dotd.la.gov/",
+        "source": "Louisiana DOTD"
+      },
+      {
+        "state": "Maryland",
+        "ev": "no",
+        "phev": "no",
+        "hybrid": "no",
+        "motorcycle": "unconfirmed",
+        "decal": "MVA HOV permit",
+        "fee": "$5",
+        "ends": "September 30, 2025",
+        "endsHybrid": "September 30, 2019 (federal limit)",
+        "note": "The minimum is not confirmed. The state law, Ch. 121 of 2023, carries the same end date.",
+        "url": "https://afdc.energy.gov/laws/laws_expired?jurisdiction=MD",
+        "source": "AFDC law summary (Maryland)"
+      },
+      {
+        "state": "Massachusetts",
+        "min": 2,
+        "max": 2,
+        "ev": "no",
+        "phev": "no",
+        "hybrid": "no",
+        "motorcycle": "yes",
+        "url": "https://www.mass.gov/info-details/southeast-expressway-hov-lane",
+        "source": "Massachusetts DOT"
+      },
+      {
+        "state": "Michigan",
+        "ev": "unconfirmed",
+        "phev": "unconfirmed",
+        "hybrid": "unconfirmed",
+        "motorcycle": "unconfirmed",
+        "note": "We could not open a state page with the rule. AFDC lists no current HOV exemption for the state.",
+        "url": "https://www.michigan.gov/mdot/travel/safety/road-users/hov-lane",
+        "source": "Michigan DOT"
+      },
+      {
+        "state": "Minnesota",
+        "min": 2,
+        "max": 2,
+        "ev": "no",
+        "phev": "no",
+        "hybrid": "no",
+        "motorcycle": "yes",
+        "toll": "E-ZPass express lanes",
+        "url": "https://www.dot.state.mn.us/ezpassmn/howezpassworks.html",
+        "source": "Minnesota DOT"
+      },
+      {
+        "state": "Nevada",
+        "ev": "no",
+        "phev": "no",
+        "hybrid": "no",
+        "motorcycle": "unconfirmed",
+        "note": "The minimum is not confirmed. State law only let the DOT set up a solo program, and AFDC lists that law as expired on September 30, 2025. No Nevada DOT page opened for us, so we could not confirm that a program ever ran.",
+        "url": "https://afdc.energy.gov/laws/6594",
+        "source": "AFDC law summary (Nevada)"
+      },
+      {
+        "state": "New Jersey",
+        "min": 3,
+        "max": 3,
+        "ev": "unconfirmed",
+        "phev": "unconfirmed",
+        "hybrid": "unconfirmed",
+        "motorcycle": "yes",
+        "ends": "unclear: AFDC says August 24, 2024",
+        "note": "The Turnpike rule still names electric and hybrid cars, but the federal permission has ended and AFDC lists the exemption as expired. Ask the New Jersey Turnpike Authority.",
+        "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-19-9-1-24",
+        "source": "N.J.A.C. 19:9-1.24 (Turnpike rule)"
+      },
+      {
+        "state": "New York",
+        "min": 2,
+        "max": 3,
+        "ev": "no",
+        "phev": "no",
+        "hybrid": "no",
+        "motorcycle": "unconfirmed",
+        "decal": "Clean Pass sticker",
+        "ends": "September 30, 2025",
+        "endsHybrid": "September 30, 2019 (federal limit)",
+        "url": "https://511nyrideshare.org/hov-lanes",
+        "source": "511NY Rideshare (NYSDOT)"
+      },
+      {
+        "state": "North Carolina",
+        "min": 3,
+        "max": 3,
+        "ev": "no",
+        "phev": "no",
+        "hybrid": "no",
+        "motorcycle": "yes",
+        "toll": "I-77 North Express Lanes",
+        "ends": "September 30, 2025",
+        "endsHybrid": "September 30, 2019 (federal limit)",
+        "url": "https://www.ncquickpass.com/i77-faq/",
+        "source": "NC Quick Pass"
+      },
+      {
+        "state": "Oregon",
+        "min": 2,
+        "max": 2,
+        "ev": "no",
+        "phev": "no",
+        "hybrid": "no",
+        "motorcycle": "yes",
+        "url": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-734-020-0043",
+        "source": "OAR 734-020-0043"
+      },
+      {
+        "state": "Pennsylvania",
+        "min": 2,
+        "max": 2,
+        "ev": "no",
+        "phev": "no",
+        "hybrid": "no",
+        "motorcycle": "yes",
+        "url": "https://www.pa.gov/agencies/penndot/regional-offices/district-11/hov",
+        "source": "PennDOT District 11"
+      },
+      {
+        "state": "Tennessee",
+        "ev": "no",
+        "phev": "no",
+        "hybrid": "no",
+        "motorcycle": "unconfirmed",
+        "decal": "Department of Revenue decal",
+        "ends": "September 30, 2019",
+        "note": "The minimum is not confirmed.",
+        "url": "https://afdc.energy.gov/laws/laws_expired?jurisdiction=TN",
+        "source": "AFDC law summary (Tennessee)"
+      },
+      {
+        "state": "Texas",
+        "min": 2,
+        "max": 3,
+        "ev": "no",
+        "phev": "no",
+        "hybrid": "no",
+        "motorcycle": "yes",
+        "toll": "I-10 Katy Managed Lanes, and other Houston lanes outside the weekday peak",
+        "note": "US 290 asks for 3 people inbound on weekday mornings. State rule 43 TAC 25.44 lets the department admit low-emission cars; we found no such program.",
+        "url": "https://www.ridemetro.org/riding-metro/hov-hot-express-lanes",
+        "source": "Houston METRO"
+      },
+      {
+        "state": "Utah",
+        "min": 2,
+        "max": 2,
+        "ev": "no",
+        "phev": "no",
+        "hybrid": "no",
+        "motorcycle": "yes",
+        "toll": "Express Lanes with an Express Pass",
+        "decal": "Clean Vehicle Pass",
+        "ends": "September 30, 2025",
+        "endsHybrid": "September 30, 2019 (federal limit)",
+        "url": "https://connect.udot.utah.gov/public/express-lanes/cleanvehiclepass/",
+        "source": "Utah DOT"
+      },
+      {
+        "state": "Virginia",
+        "min": 2,
+        "max": 3,
+        "ev": "no",
+        "phev": "no",
+        "hybrid": "no",
+        "motorcycle": "yes",
+        "toll": "Express Lanes, with E-ZPass",
+        "decal": "clean special fuel plate",
+        "fee": "$25 a year plus registration",
+        "ends": "September 30, 2025",
+        "endsHybrid": "September 30, 2019 (federal limit)",
+        "url": "https://www.vdot.virginia.gov/travel-traffic/commuters/hov/",
+        "source": "Virginia DOT"
+      },
+      {
+        "state": "Washington",
+        "min": 2,
+        "max": 3,
+        "ev": "no",
+        "phev": "no",
+        "hybrid": "no",
+        "motorcycle": "yes",
+        "toll": "SR 167 and I-405 express toll lanes",
+        "note": "I-405 asks for 3 people at peak hours. The state list of allowed vehicles has no entry for electric or hybrid cars.",
+        "url": "https://wsdot.wa.gov/travel/roads-bridges/hov-lanes/hov-policy",
+        "source": "Washington State DOT"
+      }
+    ]
+  },
+  "description": "A carpool lane needs at least 2 people in the car, 3 on some roads. Solo EV access ended September 30, 2025. See the rule and source for 23 states.",
+  "datePublished": "2027-01-11T10:18:00+00:00",
+  "dateModified": "2027-01-11T10:18:00+00:00",
+  "readTime": "13 min read",
+  "products": [
+    {
+      "key": "garmin-drivesmart",
+      "score": 9.2,
+      "bestFor": "Checking live traffic before a shared commute"
+    },
+    {
+      "key": "weathertech-techshade-sun-shade",
+      "score": 9.1,
+      "bestFor": "A car parked all day at a park and ride lot"
+    },
+    {
+      "key": "garmin-dash-cam-67w",
+      "score": 9.0
+    },
+    {
+      "key": "emporia-level-2-charger",
+      "score": 8.9
+    }
+  ],
+  "intro": "<p>What is a carpool lane? It is a highway lane kept for vehicles with at least 2 people inside, or 3 on some roads, during posted hours. The rule finder on this page takes your state, vehicle and passenger count, then says whether you may use the lane and links the state's own page.</p><p>We checked 23 states with carpool or carpool-toll lanes. None of them is confirmed to let a solo electric car, plug-in hybrid or hybrid in free today. For a shared commute, a {{link:garmin-drivesmart|GPS with live traffic}} helps you see whether the lane is worth joining.</p>",
+  "directAnswer": "A carpool lane, also called an HOV or diamond lane, is reserved for vehicles carrying at least 2 people, and 3 on some roads. Signs and white diamonds on the pavement mark it. Buses and motorcycles are usually allowed. Federal permission for solo electric cars ended on September 30, 2025. Of 23 states we checked, 19 now say no to solo EVs and 4 could not be confirmed.",
+  "keyTakeaways": [
+    "<b>Minimum:</b> 2 people under federal law. In 8 of the 15 states whose number we confirmed, some lanes ask for 3.",
+    "<b>Solo EVs:</b> 0 of 23 states are confirmed to allow them free. 19 say no and 4 are not confirmed (December 25, 2026).",
+    "<b>What ended:</b> 13 states once had a clean-car exemption. 9 lost it with the federal cutoff on September 30, 2025.",
+    "<b>Hybrids:</b> cars without a plug lost federal cover on September 30, 2019, 6 years before plug-in cars.",
+    "<b>Fuel:</b> 2 people in a 30 mpg Honda CR-V use 1.67 gallons each per 100 miles. A solo Prius driver uses 1.82 (our arithmetic)."
+  ],
+  "sections": [
+    {
+      "heading": "What is a carpool lane, and who counts as a carpool?",
+      "content": "<p>A carpool lane is a lane where a vehicle needs a minimum number of people inside, counting the driver. HOV stands for high-occupancy vehicle, and it means the same lane. <a href=\"https://wsdot.wa.gov/travel/roads-bridges/hov-lanes\">Washington's DOT</a> uses three names for it: HOV, carpool and diamond lane.</p><p>The smallest carpool is 2 people. Federal law says &ldquo;no fewer than two occupants per vehicle may be required&rdquo; on an HOV facility (<a href=\"https://www.law.cornell.edu/uscode/text/23/166\">23 U.S.C. 166</a>). A state may ask for more, and some busy roads ask for 3.</p><p>Three details settle most arguments in the car:</p><ul><li><b>Who is an occupant?</b> <a href=\"https://dot.ca.gov/programs/traffic-operations/hov\">Caltrans</a> counts any person who occupies a safety restraint, such as a seat belt.</li><li><b>Do children count?</b> Minnesota's page includes children and infants in its 2-person rule.</li><li><b>Does the trip matter?</b> The rules quoted further down count people, not the reason for the drive.</li></ul><p>The lane type matters too. An HOV lane has no toll option. A high-occupancy toll (HOT) lane, often signed as an express lane, is free for a carpool and sells access to everyone else. In 8 of our 23 states, the page we read describes a lane where a solo driver can pay instead.</p><p>Use the finder below for your own case. It starts with a solo electric car in California, the question that changed most recently.</p>"
+    },
+    {
+      "heading": "Can an electric car or hybrid still use the HOV lane alone?",
+      "content": "<p>No state in our check is confirmed to allow it free. Federal law let states admit solo electric and plug-in cars only &ldquo;before September 30, 2025&rdquo;. That date passed without an extension in the statute text we read on December 25, 2026.</p><figure class=\"diagram\"><img src=\"/assets/images/what-is-a-carpool-lane-solo-ev-timeline.webp\" alt=\"Diagram: federal permission for solo clean cars in HOV lanes. Hybrids without a plug lost it on September 30, 2019. Electric cars and plug-in hybrids lost it on September 30, 2025. After that date a carpool needs the posted 2 or 3 people.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Two federal end dates, 6 years apart, closed solo access for hybrids first and for plug-in cars second. Source: 23 U.S.C. 166.</figcaption></figure><p>The permission had two clocks. Ordinary hybrids fell under a separate clause for low-emission cars that paid a toll, and it stopped on September 30, 2019. Plug-in cars got 6 years more. A hybrid that never plugs in has had no federal cover since then.</p><p>Some state laws ran past the federal date, but they could not stand alone. California extended its own program to January 2027. Its DMV explains that the federal authority was not extended, so the program ended at midnight on September 30, 2025.</p><p>Congress had a bill on the table. <a href=\"https://www.govinfo.gov/content/pkg/BILLS-119s2922is/xhtml/BILLS-119s2922is.html\">S. 2922</a>, introduced on September 19, 2025, would have moved the date by one year. We found no sign that it passed.</p><p>A newer law does not revive it either. The <a href=\"https://www.govinfo.gov/content/pkg/COMPS-18460/pdf/COMPS-18460.pdf\">surface transportation extension</a> continues provisions that would expire after September 30, 2026. The clean-car clause had already expired a year earlier, and a search of that text finds no mention of HOV lanes.</p><p>One bill could reopen the door. The House transportation committee <a href=\"https://transportation.house.gov/news/documentsingle.aspx?DocumentID=410054\">approved H.R. 8870 on May 22, 2026</a>. Its <a href=\"https://transportation.house.gov/uploadedfiles/ans_build_america_250_section_by_section.pdf\">section summary</a> says public authorities could let alternative fuel vehicles use HOV lanes through fiscal year 2031. We found no sign, as of December 25, 2026, that it has become law.</p><p>The daily effect is simple. An old decal or plate no longer replaces a passenger. Your EV can still carpool, and it can still pay its way into a toll lane. If your commute got longer, see <a href=\"/how-to-maximize-ev-range/\">how to get more range from an EV</a> at slower speeds.</p>"
+    },
+    {
+      "heading": "Which states ended solo access, and what do they ask for now?",
+      "content": "<p>Thirteen states once let some clean cars in with one person, by AFDC's records. Nine lost that on the federal date. Florida repealed its HOV law three months earlier. Tennessee's exemption expired with the 2019 hybrid cutoff, and AFDC archived Colorado's the next day. New Jersey is unclear.</p><p>Nevada's law let the state set up such a program, but we could not confirm that one ran, so it is not counted.</p><div class=\"scroll\"><table><thead><tr><th>State</th><th>People needed</th><th>Solo EV or plug-in, free</th><th>Solo hybrid, free</th><th>Past permit and fee</th><th>Exemption ended</th></tr></thead><tbody><tr><td>Arizona</td><td>2</td><td>No</td><td>No</td><td>Alternative fuel vehicle plate</td><td>September 30, 2025</td></tr><tr><td>California</td><td>2, or 3 on some lanes</td><td>No</td><td>No</td><td>Clean Air Vehicle decal</td><td>September 30, 2025</td></tr><tr><td>Colorado</td><td>not confirmed</td><td>No</td><td>No</td><td>HOV exemption decal and toll transponder</td><td>By October 1, 2019 (AFDC archive date)</td></tr><tr><td>Connecticut</td><td>not confirmed</td><td>Not confirmed</td><td>Not confirmed</td><td>None found</td><td>No exemption found</td></tr><tr><td>Florida</td><td>not confirmed</td><td>No</td><td>No</td><td>HOV decal renewed each year</td><td>July 1, 2025 (state law repealed)</td></tr><tr><td>Georgia</td><td>2, or 3 on some lanes</td><td>No</td><td>No</td><td>Alternative fuel vehicle plate</td><td>September 30, 2025</td></tr><tr><td>Hawaii</td><td>2</td><td>No</td><td>No</td><td>EV plate</td><td>September 30, 2025</td></tr><tr><td>Louisiana</td><td>not confirmed</td><td>Not confirmed</td><td>Not confirmed</td><td>None found</td><td>No exemption found</td></tr><tr><td>Maryland</td><td>not confirmed</td><td>No</td><td>No</td><td>MVA HOV permit, $5</td><td>September 30, 2025</td></tr><tr><td>Massachusetts</td><td>2</td><td>No</td><td>No</td><td>None found</td><td>No exemption found</td></tr><tr><td>Michigan</td><td>not confirmed</td><td>Not confirmed</td><td>Not confirmed</td><td>None found</td><td>No exemption found</td></tr><tr><td>Minnesota</td><td>2</td><td>No</td><td>No</td><td>None found</td><td>No exemption found</td></tr><tr><td>Nevada</td><td>not confirmed</td><td>No</td><td>No</td><td>None found</td><td>No exemption found</td></tr><tr><td>New Jersey</td><td>3</td><td>Not confirmed</td><td>Not confirmed</td><td>None found</td><td>Unclear: AFDC says August 24, 2024</td></tr><tr><td>New York</td><td>2, or 3 on some lanes</td><td>No</td><td>No</td><td>Clean Pass sticker</td><td>September 30, 2025</td></tr><tr><td>North Carolina</td><td>3</td><td>No</td><td>No</td><td>None found</td><td>September 30, 2025</td></tr><tr><td>Oregon</td><td>2</td><td>No</td><td>No</td><td>None found</td><td>No exemption found</td></tr><tr><td>Pennsylvania</td><td>2</td><td>No</td><td>No</td><td>None found</td><td>No exemption found</td></tr><tr><td>Tennessee</td><td>not confirmed</td><td>No</td><td>No</td><td>Department of Revenue decal</td><td>September 30, 2019</td></tr><tr><td>Texas</td><td>2, or 3 on some lanes</td><td>No</td><td>No</td><td>None found</td><td>No exemption found</td></tr><tr><td>Utah</td><td>2</td><td>No</td><td>No</td><td>Clean Vehicle Pass</td><td>September 30, 2025</td></tr><tr><td>Virginia</td><td>2, or 3 on some lanes</td><td>No</td><td>No</td><td>Clean special fuel plate, $25 a year plus registration</td><td>September 30, 2025</td></tr><tr><td>Washington</td><td>2, or 3 on some lanes</td><td>No</td><td>No</td><td>None found</td><td>No exemption found</td></tr></tbody></table></div><p>Read on December 25, 2026. &ldquo;None found&rdquo; means our sources name no permit. A federal limit of September 30, 2019 applied to hybrids without a plug in every state.</p><p>Four patterns stand out:</p><ul><li><b>Most carpool miles were affected.</b> The 13 states hold 87% of the HOV lane-miles in the federal inventory of December 2019. California alone holds 52% (our arithmetic from <a href=\"https://rosap.ntl.bts.gov/view/dot/60391/dot_60391_DS1.pdf\">FHWA figures</a>).</li><li><b>Old wording survives.</b> Arizona, Hawaii, New Jersey and Virginia still have a law or rule that names the exemption. Virginia's applies only when it complies with federal law.</li><li><b>Three people is common.</b> Of 15 states with a confirmed number, 8 have at least one lane that asks for 3.</li><li><b>Plates outlive their perk.</b> Virginia still sells the clean special fuel plate for $25 plus registration, but it no longer opens the HOV lane to a solo driver.</li></ul><p>New Jersey needs a phone call. The Turnpike rule still admits electric and hybrid cars &ldquo;regardless of occupancy&rdquo;. AFDC lists the exemption as expired on August 24, 2024, and the Turnpike Authority's own page did not open for us. Treat 3 people as the rule until the Authority tells you otherwise.</p>"
+    },
+    {
+      "heading": "What does each state's own page say?",
+      "content": "<p>Below is the line we relied on for each state, copied on December 25, 2026. Four rows use AFDC, the Department of Energy's summary of state laws, because the state's own page did not open. Three rows have no quote and stay not confirmed.</p><div class=\"scroll\"><table><thead><tr><th>State</th><th>Exact wording</th><th>Page</th></tr></thead><tbody><tr><td>Arizona</td><td>&ldquo;electric vehicles and other currently eligible alternative fuel vehicles with only a single occupant will no longer have access to high-occupancy vehicle lanes during restricted times as of Sept. 30, 2025&rdquo;</td><td><a href=\"https://content.govdelivery.com/accounts/AZDOT/bulletins/3d910ff\">Arizona DOT bulletin</a></td></tr><tr><td>California</td><td>&ldquo;Starting October 1, 2025, drivers must obey the posted vehicle occupancy requirement&rdquo;</td><td><a href=\"https://www.dmv.ca.gov/portal/vehicle-registration/license-plates-decals-and-placards/clean-air-vehicle-decals-for-using-carpool-lanes/\">California DMV</a></td></tr><tr><td>Colorado</td><td>&ldquo;CDOT reached its quota of 2,000 permits and will place new applicants on a waiting list&rdquo;</td><td><a href=\"https://afdc.energy.gov/laws/laws_expired?jurisdiction=CO\">AFDC law summary (Colorado)</a></td></tr><tr><td>Connecticut</td><td>Not confirmed: no state page with the rule opened for us</td><td><a href=\"https://portal.ct.gov/dot\">Connecticut DOT</a></td></tr><tr><td>Florida</td><td>&ldquo;Section 316.0741, Florida Statutes, is repealed.&rdquo;</td><td><a href=\"http://laws.flrules.org/2025/155\">Laws of Florida, Ch. 2025-155</a></td></tr><tr><td>Georgia</td><td>&ldquo;As of September 30, 2025, like all other passenger vehicles, AFVs must be occupied by two or more persons to use HOV lanes.&rdquo;</td><td><a href=\"https://dps.georgia.gov/high-occupancy-vehicle-lanes\">Georgia Department of Public Safety</a></td></tr><tr><td>Hawaii</td><td>&ldquo;single-occupancy vehicles with EV plates will no longer be allowed to use the high-occupancy vehicle lanes (HOV) during restricted hours&rdquo;</td><td><a href=\"https://hidot.hawaii.gov/blog/2025/08/07/from-september-30-electric-vehicles-must-have-required-riders-to-use-hov-lane/\">Hawaii DOT</a></td></tr><tr><td>Louisiana</td><td>Not confirmed: no state page with the rule opened for us</td><td><a href=\"https://www.dotd.la.gov/\">Louisiana DOTD</a></td></tr><tr><td>Maryland</td><td>&ldquo;The HOV lane exemption for EVs expires September 30, 2025.&rdquo;</td><td><a href=\"https://afdc.energy.gov/laws/laws_expired?jurisdiction=MD\">AFDC law summary (Maryland)</a></td></tr><tr><td>Massachusetts</td><td>&ldquo;Electric/hybrid vehicles also require 2+ occupants.&rdquo;</td><td><a href=\"https://www.mass.gov/info-details/southeast-expressway-hov-lane\">Massachusetts DOT</a></td></tr><tr><td>Michigan</td><td>Not confirmed: no state page with the rule opened for us</td><td><a href=\"https://www.michigan.gov/mdot/travel/safety/road-users/hov-lane\">Michigan DOT</a></td></tr><tr><td>Minnesota</td><td>&ldquo;Solo drivers with an E-ZPass account and tag pay the posted fee&rdquo;</td><td><a href=\"https://www.dot.state.mn.us/ezpassmn/howezpassworks.html\">Minnesota DOT</a></td></tr><tr><td>Nevada</td><td>&ldquo;The federal authorization for this exemption expires on September 30, 2025.&rdquo;</td><td><a href=\"https://afdc.energy.gov/laws/6594\">AFDC law summary (Nevada)</a></td></tr><tr><td>New Jersey</td><td>&ldquo;vehicles with electric or hybrid engines, regardless of occupancy&rdquo;</td><td><a href=\"https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-19-9-1-24\">N.J.A.C. 19:9-1.24 (Turnpike rule)</a></td></tr><tr><td>New York</td><td>&ldquo;New York's Clean Pass Program (this program ended on October 1, 2025)&rdquo;</td><td><a href=\"https://511nyrideshare.org/hov-lanes\">511NY Rideshare (NYSDOT)</a></td></tr><tr><td>North Carolina</td><td>&ldquo;Hybrid or electric vehicles do not qualify for free travel in the I-77 North Express Lanes unless there are three or more people in the vehicle&rdquo;</td><td><a href=\"https://www.ncquickpass.com/i77-faq/\">NC Quick Pass</a></td></tr><tr><td>Oregon</td><td>&ldquo;carrying the driver and one or more additional passengers, and motorcycles or buses regardless of occupancy level&rdquo;</td><td><a href=\"https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-734-020-0043\">OAR 734-020-0043</a></td></tr><tr><td>Pennsylvania</td><td>&ldquo;With the exception of motorcycles, all vehicles using the HOV lane must have at least two people in them&rdquo;</td><td><a href=\"https://www.pa.gov/agencies/penndot/regional-offices/district-11/hov\">PennDOT District 11</a></td></tr><tr><td>Tennessee</td><td>&ldquo;This exemption expires September 30, 2019.&rdquo;</td><td><a href=\"https://afdc.energy.gov/laws/laws_expired?jurisdiction=TN\">AFDC law summary (Tennessee)</a></td></tr><tr><td>Texas</td><td>&ldquo;single occupant vehicles are required to have a valid toll tag&rdquo;</td><td><a href=\"https://www.ridemetro.org/riding-metro/hov-hot-express-lanes\">Houston METRO</a></td></tr><tr><td>Utah</td><td>&ldquo;As of September 30th 2025, Clean Vehicle Passes are no longer valid for use in the Express Lanes.&rdquo;</td><td><a href=\"https://connect.udot.utah.gov/public/express-lanes/cleanvehiclepass/\">Utah DOT</a></td></tr><tr><td>Virginia</td><td>&ldquo;are no longer permitted to use Virginia's HOV and Express Lanes without meeting occupancy requirements&rdquo;</td><td><a href=\"https://www.vdot.virginia.gov/travel-traffic/commuters/hov/\">Virginia DOT</a></td></tr><tr><td>Washington</td><td>&ldquo;Any vehicle with the number of occupants indicated on signs&rdquo;</td><td><a href=\"https://wsdot.wa.gov/travel/roads-bridges/hov-lanes/hov-policy\">Washington State DOT</a></td></tr></tbody></table></div><p>For the unconfirmed states, a missing answer is not a yes. AFDC lists no current HOV exemption for Connecticut, Louisiana or Michigan, and the federal permission has ended for everyone. Call the agency or read the lane sign before you drive there alone.</p><p>The number of people also comes from more than one page. Georgia's HOV lanes ask for 2, while its <a href=\"https://srta.ga.gov/wp-content/uploads/2025/08/AFV-Press-Release-wGDOTDPSinsert_081125_Final.pdf\">toll authority</a> gives free travel on I-85 only to 3 or more. Houston asks for 2 on most lanes and 3 on US 290 inbound from 6:30 to 8 a.m. on weekdays.</p>"
+    },
+    {
+      "heading": "What are the carpool lane rules in California, and what does a ticket cost?",
+      "content": "<p>A California carpool lane needs 2 people on most freeways and 3 on certain routes. A violation costs at least $490, according to Caltrans. That is 2.45 times Arizona's $200 penalty and 6.5 times Georgia's $75 first-offense maximum before court fees.</p><p>Hours depend on the region:</p><ul><li><b>Northern California:</b> Monday to Friday at posted peak hours, for example 6 to 10 a.m. and 3 to 7 p.m. Anyone may use the lane outside those hours.</li><li><b>Southern California:</b> 24 hours a day, 7 days a week. The lane usually sits behind a buffer zone.</li></ul><p>Caltrans names several 3-person routes. They are I-80 and I-880 in the Bay Area, the I-10 El Monte Busway at peak hours, and I-5 at San Ysidro. In the Bay Area, a two-seat car may use a 3-person lane with 2 people.</p><p>The lines matter as much as the count. White diamonds on the pavement mark the lane, usually on the far left. The <a href=\"https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/\">California Driver Handbook</a> says never to change lanes over double solid white lines. Wait for the marked opening, even with a full car.</p><p>Penalties vary widely among the states whose amounts we could read:</p><div class=\"scroll\"><table><thead><tr><th>State</th><th>First-offense amount</th><th>Detail</th><th>Source</th></tr></thead><tbody><tr><td>California</td><td>$490 or more</td><td>Minimum fine</td><td><a href=\"https://dot.ca.gov/programs/traffic-operations/hov\">Caltrans</a></td></tr><tr><td>Arizona</td><td>$200</td><td>Civil penalty</td><td><a href=\"https://www.azleg.gov/ars/28/00737.htm\">A.R.S. 28-737</a></td></tr><tr><td>Virginia</td><td>$125 or $100</td><td>Northern Virginia, then $1,000 by the fourth offense; Hampton Roads is $100 each time</td><td><a href=\"https://www.vdot.virginia.gov/travel-traffic/commuters/hov/\">Virginia DOT</a></td></tr><tr><td>Hawaii</td><td>$75 to $200</td><td>From a 2016 state page</td><td><a href=\"https://hidot.hawaii.gov/highways/hov-hours-extended-for-specific-routes-other-hov-lanes-converted-to-single-occupancy/\">Hawaii DOT</a></td></tr><tr><td>Georgia</td><td>Up to $75</td><td>Plus court fees; up to $100 for the second offense</td><td><a href=\"https://dps.georgia.gov/high-occupancy-vehicle-lanes\">Georgia DPS</a></td></tr></tbody></table></div><p>If you share a car with co-workers, a camera helps settle what happened in a fast lane next to slow traffic.</p>{{product:garmin-dash-cam-67w}}"
+    },
+    {
+      "heading": "How much fuel does one more passenger save?",
+      "content": "<p>One passenger cuts the fuel per person in half, which beats most vehicle upgrades. Two people in a gas Honda CR-V use 1.67 gallons each per 100 miles. A solo Toyota Prius driver uses 1.82 gallons, although the Prius is rated 25 mpg higher.</p><div class=\"scroll\"><table><thead><tr><th>Vehicle</th><th>EPA combined rating</th><th>1 person</th><th>2 people</th><th>3 people</th></tr></thead><tbody><tr><td>2027 Toyota Prius</td><td>55 mpg</td><td>1.82 gal</td><td>0.91 gal</td><td>0.61 gal</td></tr><tr><td>2027 Honda CR-V Hybrid FWD</td><td>40 mpg</td><td>2.50 gal</td><td>1.25 gal</td><td>0.83 gal</td></tr><tr><td>2027 Honda CR-V FWD (gas)</td><td>30 mpg</td><td>3.33 gal</td><td>1.67 gal</td><td>1.11 gal</td></tr><tr><td>2027 Ford F-150 4WD, 3.5-liter gas</td><td>18 mpg</td><td>5.56 gal</td><td>2.78 gal</td><td>1.85 gal</td></tr><tr><td>2027 Tesla Model Y RWD</td><td>25.0 kWh/100 mi</td><td>25.0 kWh</td><td>12.5 kWh</td><td>8.3 kWh</td></tr><tr><td>2027 Chevrolet Equinox EV FWD</td><td>31.1 kWh/100 mi</td><td>31.1 kWh</td><td>15.5 kWh</td><td>10.4 kWh</td></tr></tbody></table></div><p>Figures are per person per 100 miles, our arithmetic from EPA ratings. They assume the same route for everyone and leave out the small effect of extra weight.</p><p>Even a pickup improves. Three people in a 4WD F-150 use 1.85 gallons each, about the same as the solo Prius driver. A detour to collect a rider eats into this, so a shared park and ride lot works better than door-to-door pickups.</p><p>An EV still gains the most from company, now that the solo perk is gone. Two people in an Equinox EV use 15.5 kWh each per 100 miles. Put your own rate into our guide to <a href=\"/how-much-does-it-cost-to-charge-an-electric-car/\">EV charging cost</a>, or run a gas commute through the <a href=\"/gas-cost-calculator/\">gas cost calculator</a> and divide by the people in the car.</p><p>Speed can undo part of the saving. A clear carpool lane invites a faster pace, and our comparison of <a href=\"/driving-70-vs-80-mph-gas-mileage-difference/\">70 and 80 mph</a> shows what that does to mileage.</p><p>A car left at a park and ride lot sits in the sun all day. A fitted shade keeps the cabin cooler, so the air conditioner has less to do on the way home.</p>{{product:weathertech-techshade-sun-shade}}"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We read each state's DOT, DMV, law or toll page on December 25, 2026 and copied one line per state. The 23 states are the 18 with HOV lanes in the federal inventory, plus Florida, Michigan, Minnesota, North Carolina and Utah, which have HOV or express lanes with a carpool rule.</p><ul><li><b>Solo status:</b> &ldquo;No&rdquo; needs a state page, a state law or an AFDC entry that shows the exemption ended or gives a rule without one. Everything else is not confirmed.</li><li><b>Cross-check:</b> we read AFDC's current law list for all 50 states and Washington, D.C. Only Utah's list still carried an HOV exemption, and its text says the program expired on September 30, 2025.</li><li><b>Minimums:</b> 15 states confirmed. Colorado, Connecticut, Florida, Louisiana, Maryland, Michigan, Nevada and Tennessee are not, because no official page with the number opened for us.</li><li><b>Lane-miles:</b> HOV class only, 2,872 lane-miles in 18 states as of December 2019. Toll lanes are counted separately in that report.</li><li><b>Fuel per person:</b> 100 miles divided by the EPA combined mpg, or the EPA kWh per 100 miles, then divided by the people in the car.</li></ul><p>This page is legal information, not legal advice. Rules change, single roads differ, and a new act of Congress could bring the exemption back. The sign above the lane and the state page decide. If a row looks wrong, trust the state page.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/what-is-a-carpool-lane-infographic.webp",
+    "width": 1200,
+    "height": 3977,
+    "alt": "Infographic: carpool lane rules. At least 2 people, 3 on some lanes; 0 of 23 states confirmed to allow solo EVs free, 19 say no and 4 are not confirmed; first-offense fines from $75 in Georgia to $490 in California; fuel per person for 1, 2 and 3 people.",
+    "caption": "Carpool lane rules from state and federal pages read on December 25, 2026, with our arithmetic from EPA ratings."
+  },
+  "faqs": [
+    {
+      "question": "What does HOV mean on a highway sign?",
+      "answer": "HOV means high-occupancy vehicle. The number after it, such as HOV 2+ or HOV 3+, is the fewest people the vehicle must carry, counting the driver. The sign also gives the hours when the rule applies."
+    },
+    {
+      "question": "Can I still use a Clean Air Vehicle decal in California?",
+      "answer": "No. The decal program ended on September 30, 2025. The California DMV says drivers must now meet the posted occupancy, pay required tolls, or risk a citation. That applies to electric cars, plug-in hybrids and hydrogen cars alike."
+    },
+    {
+      "question": "Does a motorcycle need two riders to use the carpool lane?",
+      "answer": "Usually not. Federal law tells HOV operators to allow motorcycles, unless the operator shows a safety problem. California, Arizona, Pennsylvania and Washington are among the states whose pages list motorcycles as allowed with one rider."
+    },
+    {
+      "question": "Is a carpool lane the same as an express lane?",
+      "answer": "Not always. A carpool lane only looks at how many people are inside. An express or HOT lane also sells access to drivers without enough passengers, and carpools often need a toll tag set to HOV mode to travel free."
+    },
+    {
+      "question": "Could solo EV access come back?",
+      "answer": "It would take an act of Congress first. A House committee approved H.R. 8870 in May 2026, which would allow it through fiscal year 2031, but we found no sign that it is law. Hawaii has kept its EV rule on file in case the federal rule returns. Until then, 0 of the 23 states we checked are confirmed to allow it."
+    }
+  ],
+  "sources": [
+    {
+      "name": "23 U.S.C. 166, HOV facilities (Cornell Legal Information Institute)",
+      "url": "https://www.law.cornell.edu/uscode/text/23/166"
+    },
+    {
+      "name": "AFDC, U.S. Department of Energy: federal HOV lane exemption, expired September 30, 2025",
+      "url": "https://afdc.energy.gov/laws/386"
+    },
+    {
+      "name": "California DMV: Clean Air Vehicle decals",
+      "url": "https://www.dmv.ca.gov/portal/vehicle-registration/license-plates-decals-and-placards/clean-air-vehicle-decals-for-using-carpool-lanes/"
+    },
+    {
+      "name": "Caltrans: high-occupancy vehicle systems",
+      "url": "https://dot.ca.gov/programs/traffic-operations/hov"
+    },
+    {
+      "name": "FHWA: National Inventory of Specialty Lanes and Highways (lane-miles as of December 2019)",
+      "url": "https://rosap.ntl.bts.gov/view/dot/60391/dot_60391_DS1.pdf"
+    },
+    {
+      "name": "Arizona Revised Statutes 28-2416, alternative fuel vehicle plates",
+      "url": "https://www.azleg.gov/ars/28/02416.htm"
+    },
+    {
+      "name": "Code of Virginia 33.2-501, HOV lanes",
+      "url": "https://law.lis.virginia.gov/vacode/title33.2/chapter5/section33.2-501/"
+    },
+    {
+      "name": "Maryland Ch. 121 of 2023, plug-in vehicle HOV permits",
+      "url": "https://mgaleg.maryland.gov/2023RS/Chapters_noln/CH_121_hb0123e.pdf"
+    },
+    {
+      "name": "Florida Senate: CS/CS/CS/SB 1662 (2025), effective July 1, 2025",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/1662"
+    },
+    {
+      "name": "House Transportation and Infrastructure Committee: H.R. 8870 section-by-section summary (Section 1121, HOV facilities)",
+      "url": "https://transportation.house.gov/uploadedfiles/ans_build_america_250_section_by_section.pdf"
+    },
+    {
+      "name": "Washington State DOT: HOV and express toll lanes",
+      "url": "https://wsdot.wa.gov/travel/roads-bridges/hov-lanes"
+    },
+    {
+      "name": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "Get Eco Driver arithmetic"
+    }
+  ]
+}
