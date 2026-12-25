@@ -1,0 +1,225 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/kia-sportage-plug-in-hybrid-infographic.webp",
+  "slug": "kia-sportage-plug-in-hybrid",
+  "kicker": "Kia Sportage Plug-in Hybrid",
+  "title": "What the plug saves, by state, by year and by price",
+  "subtitle": "The 2027 plug-in against the regular Sportage Hybrid, from EPA ratings, AAA gas prices and EIA home electricity prices.",
+  "hero": {
+    "value": "66 cents",
+    "label": "saved by one full charge over the Sportage Hybrid AWD, at US average prices",
+    "note": "33 miles cost $2.58 of home electricity, or $3.24 of gas at 35 MPG (our arithmetic)."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "What one full charge saves, by state",
+      "icon": "spark",
+      "unit": "",
+      "max": 2.4,
+      "items": [
+        {
+          "label": "Nevada",
+          "value": 2.24,
+          "text": "$2.24",
+          "tone": "green"
+        },
+        {
+          "label": "Washington",
+          "value": 1.95,
+          "text": "$1.95",
+          "tone": "green"
+        },
+        {
+          "label": "Idaho",
+          "value": 1.25,
+          "text": "$1.25",
+          "tone": "green"
+        },
+        {
+          "label": "Florida",
+          "value": 0.97,
+          "text": "$0.97",
+          "tone": "green"
+        },
+        {
+          "label": "US average",
+          "value": 0.66,
+          "text": "$0.66",
+          "tone": "amber"
+        },
+        {
+          "label": "Texas",
+          "value": 0.53,
+          "text": "$0.53",
+          "tone": "blue"
+        },
+        {
+          "label": "California",
+          "value": 0.33,
+          "text": "$0.33",
+          "tone": "blue"
+        }
+      ],
+      "note": "Against the 35 MPG Hybrid AWD. Charging costs more than its gas in Alaska, Connecticut, Hawaii, Maine, Massachusetts, New Hampshire, New Jersey, New York and Rhode Island."
+    },
+    {
+      "type": "table",
+      "title": "EPA ratings by model year",
+      "icon": "layers",
+      "columns": [
+        "Model years",
+        "Plug-in range",
+        "Plug-in on gas",
+        "Hybrid AWD",
+        "Hybrid FWD"
+      ],
+      "rows": [
+        [
+          "2023-2025",
+          "34 mi",
+          "35 MPG",
+          "38 MPG",
+          "43 MPG"
+        ],
+        [
+          "2026",
+          "33 mi",
+          "36 MPG",
+          "35 MPG",
+          "42 MPG"
+        ],
+        [
+          "2027",
+          "33 mi",
+          "36 MPG",
+          "35 MPG",
+          "41 MPG"
+        ]
+      ],
+      "note": "The plug-in moved 0.2 MPG before rounding. The Hybrid AWD lost 2.4, so the two now tie on gas."
+    },
+    {
+      "type": "compare",
+      "title": "Two X-Lines, $4,800 apart",
+      "icon": "car",
+      "left": {
+        "title": "Hybrid X-Line AWD, 2027",
+        "icon": "drop",
+        "value": "$35,790",
+        "points": [
+          "35 MPG combined",
+          "39.5 cu ft of cargo",
+          "3,803 lb, 13.7-gallon tank"
+        ]
+      },
+      "right": {
+        "title": "Plug-in X-Line AWD, 2027",
+        "icon": "spark",
+        "value": "$40,590",
+        "points": [
+          "33 miles, then 36 MPG",
+          "34.5 cu ft of cargo",
+          "4,226 lb, 11.1-gallon tank"
+        ]
+      },
+      "note": "Starting MSRP on kia.com, December 25, 2026, before destination, taxes and options."
+    },
+    {
+      "type": "stats",
+      "title": "Years to repay $4,800 in fuel",
+      "icon": "clock",
+      "items": [
+        {
+          "value": "7.0",
+          "label": "years in Nevada",
+          "icon": "dollar",
+          "tone": "green"
+        },
+        {
+          "value": "8.0",
+          "label": "years in Washington",
+          "icon": "dollar",
+          "tone": "green"
+        },
+        {
+          "value": "22.8",
+          "label": "years at US average prices",
+          "icon": "alert",
+          "tone": "amber"
+        }
+      ],
+      "note": "50 miles a day on 300 days, starting each day with a full battery (our arithmetic)."
+    },
+    {
+      "type": "bars",
+      "title": "Yearly fuel cost, 2026 plug-in SUVs",
+      "icon": "dollar",
+      "unit": "",
+      "max": 2400,
+      "items": [
+        {
+          "label": "Kia Niro (FWD)",
+          "value": 923,
+          "text": "$923",
+          "tone": "green"
+        },
+        {
+          "label": "Ford Escape (FWD)",
+          "value": 1001,
+          "text": "$1,001",
+          "tone": "green"
+        },
+        {
+          "label": "Kia Sportage",
+          "value": 1261,
+          "text": "$1,261",
+          "tone": "amber"
+        },
+        {
+          "label": "Hyundai Tucson",
+          "value": 1298,
+          "text": "$1,298",
+          "tone": "blue"
+        },
+        {
+          "label": "Mitsubishi Outlander",
+          "value": 1357,
+          "text": "$1,357",
+          "tone": "blue"
+        },
+        {
+          "label": "Kia Sorento",
+          "value": 1361,
+          "text": "$1,361",
+          "tone": "blue"
+        },
+        {
+          "label": "Lincoln Corsair",
+          "value": 1366,
+          "text": "$1,366",
+          "tone": "blue"
+        },
+        {
+          "label": "Jeep Grand Cherokee",
+          "value": 1898,
+          "text": "$1,898",
+          "tone": "blue"
+        },
+        {
+          "label": "Jeep Wrangler",
+          "value": 2259,
+          "text": "$2,259",
+          "tone": "blue"
+        }
+      ],
+      "note": "SUVs that EPA rates on regular gas. 15,000 miles, charged every driving day, US average prices. All but the first two have AWD or 4WD."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (copy of November 29, 2026)",
+    "AAA state gas prices, December 12, 2026",
+    "EIA table 5.6.B, residential, January-September 2026",
+    "kia.com, 2027 Sportage pages, December 25, 2026"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "file": "../assets/images/kia-sportage-plug-in-hybrid-break-even-miles.webp",
+  "slug": "kia-sportage-plug-in-hybrid",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "2027 Sportage Plug-in Hybrid vs Hybrid FWD",
+  "title": "On a full charge, the plug-in wins days up to 49 miles",
+  "subtitle": "Longest day it costs less in fuel than the 41 MPG front-drive hybrid. In 15 states and DC, it never does.",
+  "blocks": [
+    {
+      "title": "Miles in one day, starting with a full battery",
+      "type": "bars",
+      "unit": " mi",
+      "max": 165,
+      "items": [
+        {
+          "label": "Nevada",
+          "value": 143,
+          "tone": "ok"
+        },
+        {
+          "label": "Washington",
+          "value": 128,
+          "tone": "ok"
+        },
+        {
+          "label": "Idaho",
+          "value": 104,
+          "tone": "ok"
+        },
+        {
+          "label": "Florida",
+          "value": 79,
+          "tone": "ok"
+        },
+        {
+          "label": "Indiana",
+          "value": 64,
+          "tone": "ok"
+        },
+        {
+          "label": "US average",
+          "value": 49,
+          "tone": "warn"
+        },
+        {
+          "label": "Texas",
+          "value": 45,
+          "tone": "ok"
+        },
+        {
+          "label": "Pennsylvania",
+          "value": 34,
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA ratings (Nov 29, 2026 copy); AAA regular, Dec 12, 2026; EIA home electricity, Jan-Sep 2026. Our arithmetic"
+}

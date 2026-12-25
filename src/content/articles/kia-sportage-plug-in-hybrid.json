@@ -1,0 +1,204 @@
+{
+  "slug": "kia-sportage-plug-in-hybrid",
+  "title": "Kia Sportage Plug-in Hybrid: 33 Electric Miles, Then 36 MPG on Gas",
+  "categorySlug": "hybrid-powertrains",
+  "categoryName": "Hybrid Powertrains",
+  "type": "info",
+  "calculator": "powertrain-cost",
+  "calculatorOptions": {
+    "title": "Sportage plug-in vs hybrid vs gas cost calculator",
+    "cars": [
+      {
+        "name": "2027 Hybrid X-Line AWD",
+        "type": "hybrid",
+        "mpg": 35,
+        "price": 35790
+      },
+      {
+        "name": "2027 Plug-in X-Line AWD",
+        "type": "phev",
+        "mpg": 36,
+        "kwh100": 43,
+        "electricRange": 33,
+        "price": 40590
+      },
+      {
+        "name": "2027 Hybrid LX FWD",
+        "type": "hybrid",
+        "mpg": 41,
+        "price": 30590
+      },
+      {
+        "name": "2027 gas X-Line AWD",
+        "type": "gas",
+        "mpg": 26,
+        "price": 34790
+      },
+      {
+        "name": "2027 gas LX FWD",
+        "type": "gas",
+        "mpg": 28,
+        "price": 28990
+      }
+    ],
+    "compare": [
+      0,
+      1
+    ],
+    "state": "US",
+    "milesPerDay": 50,
+    "daysPerYear": 300,
+    "fullChargeShare": 100,
+    "help": "Pick your state, or type the prices on your own pump and power bill. Enter the miles you cover on a normal driving day, the days you drive in a year and how many of those days start with a full battery. Then pick two Sportage versions; the price gap fills in from Kia's 2027 starting MSRPs, and you can overwrite it with the gap between your own quotes.",
+    "note": "Estimate, not a quote. MPG, kWh per 100 miles and electric range: EPA ratings of the 2027 Sportage (EPA data as of November 2026): Hybrid AWD 35 MPG, Hybrid FWD 41, gas AWD 26, gas FWD 28, Plug-in Hybrid 36 MPG on gas, 43 kWh per 100 miles and 33 electric miles. Prices: 2027 starting MSRPs on kia.com, read December 25, 2026, before destination, taxes and options. Gas: AAA state averages for regular on December 12, 2026; US average $3.434. Electricity: average residential price by state, January to September 2026 (EIA table 5.6.B); US average 18.19 cents per kWh. The plug-in is counted on electricity up to 33 miles on days that start with a full battery and on gas after that; partial charges, cold weather and hard acceleration are not counted. 50 miles on 300 days is 15,000 miles a year. Payback = price gap / yearly fuel saving, with prices held flat. Fuel only: no financing, insurance, maintenance, taxes or resale value."
+  },
+  "description": "Kia Sportage Plug-in Hybrid: 33 electric miles, 36 MPG on gas. See what a charge saves in your state and how long the $4,800 price gap takes to repay.",
+  "datePublished": "2027-01-16T19:16:00+00:00",
+  "dateModified": "2027-01-16T19:16:00+00:00",
+  "readTime": "17 min read",
+  "products": [
+    {
+      "key": "emporia-level-2-charger",
+      "score": 9.4,
+      "bestFor": "A 240-volt home charge in about 2 hours"
+    },
+    {
+      "key": "emporia-vue-3-energy-monitor",
+      "score": 9.2,
+      "bestFor": "Seeing what each charge really costs"
+    },
+    {
+      "key": "lectron-explorer-level-1-2-charger",
+      "score": 9.0
+    },
+    {
+      "key": "jaco-elitepro-digital-tire-gauge",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>The Kia Sportage Plug-in Hybrid drives 33 miles on a charge and then gets 36 MPG on gas. The calculator on this page prices it against the regular hybrid and the gas model, for your state, your daily miles and how often you plug in.</p><p>We priced EPA's ratings with AAA gas prices and EIA electricity prices for all 50 states and DC, and three things stood out. A full charge saves only about 66 cents over the all-wheel-drive hybrid at average prices. That hybrid has lost its old MPG lead over the plug-in. And in nine states, charging at home costs more than the hybrid's gas. If you already own one, a {{link:emporia-vue-3-energy-monitor|home energy monitor}} on the charger's circuit gives you your own numbers.</p>",
+  "directAnswer": "The 2026 and 2027 Kia Sportage Plug-in Hybrid is rated 33 electric miles, 83 MPGe and 36 MPG combined on gas alone, always with all-wheel drive (EPA data as of November 2026). At US average prices, a full charge covers 33 miles for $2.58, against $3.24 of gas in the 35 MPG Sportage Hybrid AWD. At 15,000 miles a year with daily charging, Kia's $4,800 price gap between the two 2027 X-Line models takes about 23 years to repay (our arithmetic).",
+  "keyTakeaways": [
+    "<b>Ratings:</b> 33 electric miles, 83 MPGe and 36 MPG on gas for 2026 and 2027; 34 miles, 84 MPGe and 35 MPG for 2023 to 2025 (EPA data as of November 2026).",
+    "<b>Daily limit:</b> starting full, the plug-in beats the 41 MPG front-drive hybrid on days up to about 49 miles at US average prices, and up to 143 in Nevada (our arithmetic).",
+    "<b>Empty battery:</b> on gas it now matches the all-wheel-drive hybrid, 36 MPG against 35. In 2025 it was 3 MPG behind (EPA data).",
+    "<b>Your state decides:</b> a full charge is worth $2.24 in Nevada and 66 cents on average, and loses money in nine states, New York and Massachusetts among them (our arithmetic).",
+    "<b>Price:</b> the $4,800 gap to the Hybrid X-Line takes 22.8 years to repay at average prices and 7.0 in Nevada, at 50 miles a day on 300 days (our arithmetic)."
+  ],
+  "sections": [
+    {
+      "heading": "What are the Kia Sportage Plug-in Hybrid's MPG and electric range?",
+      "content": "<p>The 2027 Kia Sportage Plug-in Hybrid is rated 33 miles on electricity, 83 MPGe, and 36 MPG combined once the battery is empty. The 2026 model has the same ratings. The 2023 to 2025 models are rated 34 miles, 84 MPGe and 35 MPG (EPA data as of November 2026).</p><p>EPA has rated one Sportage plug-in per model year since 2023, always with the 1.6-liter turbo, a 6-speed automatic and all-wheel drive.</p><div class=\"scroll\"><table><thead><tr><th>EPA figure</th><th>2023, 2024 and 2025</th><th>2026 and 2027</th></tr></thead><tbody><tr><td>Gas only, city / highway / combined</td><td>36 / 35 / 35 MPG</td><td>35 / 36 / 36 MPG</td></tr><tr><td>Electric range, combined</td><td>34 miles</td><td>33 miles</td></tr><tr><td>Electric range, city / highway</td><td>35.5 / 31.1 miles</td><td>35.9 / 28.7 miles</td></tr><tr><td>Electricity use, combined</td><td>40 kWh per 100 miles</td><td>43 kWh per 100 miles</td></tr><tr><td>Electricity use, city / highway</td><td>38 / 43 kWh</td><td>39 / 47 kWh</td></tr><tr><td>MPGe on electricity, combined</td><td>84</td><td>83</td></tr><tr><td>EPA's assumed share of electric miles</td><td>62.2%</td><td>61.3%</td></tr><tr><td>Charge time at 240 volts</td><td>2 hours</td><td>2 hours</td></tr><tr><td>Electric motor</td><td>67 kW</td><td>72 kW</td></tr></tbody></table></div><p><b>The new model goes less far on the highway.</b> The combined range fell by 1 mile for 2026, but the highway figure behind it fell from 31.1 to 28.7 miles, while the city figure rose slightly (our analysis of EPA data). If your commute is mostly freeway, plan on about 29 miles, not 33.</p><p><b>Kia and EPA print different ranges.</b> Kia's US site advertises 34 miles for the 2027 model and adds that the figure \"is not an official EPA estimate\". The EPA figure is 33, and this page uses it.</p><p><b>The battery does not lock the engine out.</b> The Department of Energy says a plug-in hybrid's engine also starts \"during rapid acceleration, or when intensive heating or air conditioning loads are present\". A cold morning can burn gas inside the 33 miles; our page on <a href=\"/how-much-does-cold-weather-reduce-ev-range/\">cold weather and electric range</a> has the size of that loss for full EVs.</p><p>To turn the ratings into money, split each driving day in two. The first 33 miles cost 0.43 kWh each. Every mile after that costs 1/36 of a gallon. Add them up, do the same for the regular hybrid, and the gap is what the plug saves.</p><p>Worked example for 50 miles a day on 300 days, at US average prices (our arithmetic): 33 &times; 0.43 kWh &times; $0.1819 = $2.58, plus 17 &divide; 36 &times; $3.434 = $1.62. That is $4.20 a day, or $1,261 a year. The 35 MPG hybrid with all-wheel drive needs $1,472. The calculator below starts there.</p>"
+    },
+    {
+      "heading": "How far can you drive in a day before the regular hybrid is cheaper?",
+      "content": "<p>About 49 miles, at US average prices. On a day that starts with a full battery, the 2027 plug-in costs less in fuel than the 41 MPG front-drive Sportage Hybrid up to that distance. Beyond it, the regular hybrid is cheaper (our arithmetic from EPA ratings).</p><figure class=\"diagram\"><img src=\"/assets/images/kia-sportage-plug-in-hybrid-break-even-miles.webp\" alt=\"Diagram: longest driving day on which a fully charged 2027 Kia Sportage Plug-in Hybrid costs less in fuel than the 41 MPG front-drive Sportage Hybrid. Nevada 143 miles, Washington 128, Idaho 104, Florida 79, Indiana 64, US average 49, Texas 45, Pennsylvania 34. In 15 states and DC, including California, New York and Ohio, it is never cheaper.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Longest day the plug-in stays ahead of the front-drive hybrid, by state. Our arithmetic from EPA ratings, AAA gas prices and EIA home electricity prices.</figcaption></figure><p>Two small numbers decide it. An electric mile costs 7.8 cents, 0.55 cents less than a mile in the front-drive hybrid. A gas mile costs 9.5 cents, 1.16 cents more. So 33 electric miles build a lead of 18 cents, and 15.7 gas miles use it up.</p><div class=\"scroll\"><table><thead><tr><th>Miles that day, starting full</th><th>Plug-in Hybrid</th><th>Hybrid AWD (35 MPG)</th><th>Hybrid FWD (41 MPG)</th><th>Cheapest</th></tr></thead><tbody><tr><td>20</td><td>$1.56</td><td>$1.96</td><td>$1.68</td><td>Plug-in</td></tr><tr><td>33</td><td>$2.58</td><td>$3.24</td><td>$2.76</td><td>Plug-in</td></tr><tr><td>50</td><td>$4.20</td><td>$4.91</td><td>$4.19</td><td>Hybrid FWD, by a cent</td></tr><tr><td>75</td><td>$6.59</td><td>$7.36</td><td>$6.28</td><td>Hybrid FWD</td></tr><tr><td>100</td><td>$8.97</td><td>$9.81</td><td>$8.38</td><td>Hybrid FWD</td></tr></tbody></table></div><p><b>Against the all-wheel-drive hybrid there is no such limit.</b> That car is rated 35 MPG, about the same as the plug-in on gas. The 66 cents that the first 33 miles save stay saved on a 100-mile day.</p><p><b>A second charge resets the count.</b> Plug in at work and the distance starts again. A day split into two 33-mile legs, each on a full battery, never touches gas in EPA's numbers.</p><p><b>State prices move the limit a long way.</b> It is 143 miles in Nevada, 128 in Washington and 34 in Pennsylvania. In 15 states and DC the plug-in never beats the front-drive hybrid on home power, because even an electric mile costs more there than a mile at 41 MPG. California, New York and Ohio are on that list. The table two sections down has every state.</p>"
+    },
+    {
+      "heading": "Does the plug-in use more gas than the hybrid once the battery is empty?",
+      "content": "<p>Not any more, if you compare all-wheel-drive models. The 2026 and 2027 plug-in is rated 36 MPG on gas and the Sportage Hybrid AWD 35. For 2023 to 2025 the plug-in trailed it by 3 MPG, 35 against 38 (EPA data as of November 2026).</p><div class=\"scroll\"><table><thead><tr><th>Model year</th><th>Plug-in on gas (before rounding)</th><th>Hybrid AWD (before rounding)</th><th>Hybrid FWD (before rounding)</th><th>Plug-in vs Hybrid AWD</th></tr></thead><tbody><tr><td>2023</td><td>35 (35.4)</td><td>38 (38.1)</td><td>43 (43.2)</td><td>3 MPG behind</td></tr><tr><td>2024</td><td>35 (35.4)</td><td>38 (37.8)</td><td>43 (43.2)</td><td>3 MPG behind</td></tr><tr><td>2025</td><td>35 (35.4)</td><td>38 (37.8)</td><td>43 (43.2)</td><td>3 MPG behind</td></tr><tr><td>2026</td><td>36 (35.6)</td><td>35 (35.3)</td><td>42 (42.5)</td><td>About even</td></tr><tr><td>2027</td><td>36 (35.6)</td><td>35 (35.3)</td><td>41 (40.7)</td><td>About even</td></tr></tbody></table></div><p><b>The plug-in did not get better; the hybrid got worse.</b> Before rounding, the plug-in's gas rating moved from 35.4 to 35.6 MPG. The Hybrid AWD went from 37.8 to 35.3. Its unadjusted lab result fell from 50.7 to 45.7 MPG, so this was a change in the car and not only on the label (our analysis of EPA data). The dataset does not say what changed.</p><p>Read the 1 MPG lead as a tie. Before rounding it is about 0.2 MPG, too little to notice at the pump.</p><p>What this means for each buyer:</p><ul><li><b>New, all-wheel drive, sometimes plugged in.</b> Forgetting to charge a 2026 or 2027 plug-in costs about what the AWD hybrid would have cost anyway. The Department of Energy says the same of the type: never plugged in, a plug-in hybrid gets about the MPG of \"a similarly sized hybrid electric vehicle\".</li><li><b>New, front-wheel drive is enough.</b> The Hybrid FWD is rated 41 MPG for 2027. An unplugged plug-in burns 50.8 more gallons over 15,000 miles, $174 at $3.434 (our arithmetic).</li><li><b>Used, 2023 to 2025.</b> An unplugged plug-in burns 33.8 gallons a year more than the AWD hybrid of the same years, $116. Charged every day, the 2025 plug-in stays ahead of that hybrid on days up to about 111 miles at US average prices (our arithmetic).</li></ul><p>If you are looking at a used one, check the battery first. Our guide to <a href=\"/phev-battery-degradation/\">plug-in hybrid battery wear</a> covers how to do that. Kia's site gives the plug-in's battery pack a 10-year/100,000-mile limited warranty; ask a dealer what carries over to a second owner.</p>"
+    },
+    {
+      "heading": "What is one full charge worth in your state?",
+      "content": "<p>About 66 cents at US average prices. A full charge covers 33 miles for $2.58 of home electricity, and the Sportage Hybrid AWD needs $3.24 of gas for the same distance. In Nevada one charge is worth $2.24. In nine states it loses money (our arithmetic).</p><p><b>A rule to use at home.</b> Divide the price on the pump by 15. If your electricity costs less per kWh than that, plugging in beats the 35 MPG hybrid. At $3.434 the line is about 23 cents. It works because 35 MPG times 0.43 kWh per mile is 15.05 (our arithmetic). To beat the 41 MPG front-drive hybrid as well, divide by 17.6: 19.5 cents.</p><p>The table uses AAA prices for regular gas on December 12, 2026, and EIA average home electricity prices for January to September 2026. States are sorted by what a full charge saves. The payback column takes 50 miles a day on 300 days, a full charge each day and the $4,800 price gap from the next section. \"None\" means it never happens at those prices.</p><div class=\"scroll\"><table><thead><tr><th>State</th><th>Regular gas, per gallon</th><th>Home power, per kWh</th><th>Plug-in, electric mile</th><th>Hybrid AWD, gas mile</th><th>One full charge saves vs Hybrid AWD</th><th>Longest day plug-in beats Hybrid FWD</th><th>Years to repay $4,800</th></tr></thead><tbody><tr><td>Nevada</td><td>$4.380</td><td>13.35&cent;</td><td>5.7&cent;</td><td>12.5&cent;</td><td>$2.24</td><td>143 mi</td><td>7.0</td></tr><tr><td>Washington</td><td>$4.242</td><td>14.47&cent;</td><td>6.2&cent;</td><td>12.1&cent;</td><td>$1.95</td><td>128 mi</td><td>8.0</td></tr><tr><td>Oregon</td><td>$3.887</td><td>15.49&cent;</td><td>6.7&cent;</td><td>11.1&cent;</td><td>$1.47</td><td>104 mi</td><td>10.5</td></tr><tr><td>Utah</td><td>$3.322</td><td>13.21&cent;</td><td>5.7&cent;</td><td>9.5&cent;</td><td>$1.26</td><td>104 mi</td><td>12.3</td></tr><tr><td>Arizona</td><td>$3.634</td><td>15.30&cent;</td><td>6.6&cent;</td><td>10.4&cent;</td><td>$1.26</td><td>94 mi</td><td>12.3</td></tr><tr><td>Idaho</td><td>$3.307</td><td>13.14&cent;</td><td>5.7&cent;</td><td>9.4&cent;</td><td>$1.25</td><td>104 mi</td><td>12.3</td></tr><tr><td>Wyoming</td><td>$3.394</td><td>14.09&cent;</td><td>6.1&cent;</td><td>9.7&cent;</td><td>$1.20</td><td>97 mi</td><td>12.8</td></tr><tr><td>North Dakota</td><td>$3.131</td><td>12.62&cent;</td><td>5.4&cent;</td><td>8.9&cent;</td><td>$1.16</td><td>102 mi</td><td>13.3</td></tr><tr><td>Nebraska</td><td>$3.152</td><td>13.03&cent;</td><td>5.6&cent;</td><td>9.0&cent;</td><td>$1.12</td><td>97 mi</td><td>13.7</td></tr><tr><td>Montana</td><td>$3.315</td><td>14.28&cent;</td><td>6.1&cent;</td><td>9.5&cent;</td><td>$1.10</td><td>90 mi</td><td>14.0</td></tr><tr><td>Louisiana</td><td>$3.066</td><td>13.28&cent;</td><td>5.7&cent;</td><td>8.8&cent;</td><td>$1.01</td><td>89 mi</td><td>15.3</td></tr><tr><td>West Virginia</td><td>$3.410</td><td>15.64&cent;</td><td>6.7&cent;</td><td>9.7&cent;</td><td>$1.00</td><td>78 mi</td><td>15.4</td></tr><tr><td>Tennessee</td><td>$3.102</td><td>13.73&cent;</td><td>5.9&cent;</td><td>8.9&cent;</td><td>$0.98</td><td>85 mi</td><td>15.7</td></tr><tr><td>Florida</td><td>$3.329</td><td>15.25&cent;</td><td>6.6&cent;</td><td>9.5&cent;</td><td>$0.97</td><td>79 mi</td><td>15.7</td></tr><tr><td>Kentucky</td><td>$3.122</td><td>14.12&cent;</td><td>6.1&cent;</td><td>8.9&cent;</td><td>$0.94</td><td>81 mi</td><td>16.3</td></tr><tr><td>North Carolina</td><td>$3.211</td><td>15.00&cent;</td><td>6.5&cent;</td><td>9.2&cent;</td><td>$0.90</td><td>75 mi</td><td>17.0</td></tr><tr><td>New Mexico</td><td>$3.264</td><td>15.53&cent;</td><td>6.7&cent;</td><td>9.3&cent;</td><td>$0.87</td><td>71 mi</td><td>17.4</td></tr><tr><td>Mississippi</td><td>$3.164</td><td>14.98&cent;</td><td>6.4&cent;</td><td>9.0&cent;</td><td>$0.86</td><td>72 mi</td><td>17.8</td></tr><tr><td>Indiana</td><td>$3.451</td><td>17.04&cent;</td><td>7.3&cent;</td><td>9.9&cent;</td><td>$0.84</td><td>64 mi</td><td>18.1</td></tr><tr><td>Arkansas</td><td>$2.940</td><td>13.85&cent;</td><td>6.0&cent;</td><td>8.4&cent;</td><td>$0.81</td><td>73 mi</td><td>18.9</td></tr><tr><td>South Dakota</td><td>$3.054</td><td>14.75&cent;</td><td>6.3&cent;</td><td>8.7&cent;</td><td>$0.79</td><td>68 mi</td><td>19.3</td></tr><tr><td>Missouri</td><td>$3.006</td><td>14.49&cent;</td><td>6.2&cent;</td><td>8.6&cent;</td><td>$0.78</td><td>69 mi</td><td>19.5</td></tr><tr><td>Virginia</td><td>$3.382</td><td>17.03&cent;</td><td>7.3&cent;</td><td>9.7&cent;</td><td>$0.77</td><td>60 mi</td><td>19.6</td></tr><tr><td>Iowa</td><td>$3.003</td><td>14.60&cent;</td><td>6.3&cent;</td><td>8.6&cent;</td><td>$0.76</td><td>67 mi</td><td>20.0</td></tr><tr><td>Oklahoma</td><td>$2.909</td><td>14.01&cent;</td><td>6.0&cent;</td><td>8.3&cent;</td><td>$0.75</td><td>69 mi</td><td>20.2</td></tr><tr><td>South Carolina</td><td>$3.165</td><td>15.97&cent;</td><td>6.9&cent;</td><td>9.0&cent;</td><td>$0.72</td><td>59 mi</td><td>21.0</td></tr><tr><td>Kansas</td><td>$3.054</td><td>15.33&cent;</td><td>6.6&cent;</td><td>8.7&cent;</td><td>$0.70</td><td>60 mi</td><td>21.5</td></tr><tr><td>Illinois</td><td>$3.635</td><td>19.22&cent;</td><td>8.3&cent;</td><td>10.4&cent;</td><td>$0.70</td><td>49 mi</td><td>21.4</td></tr><tr><td><b>US average</b></td><td><b>$3.434</b></td><td><b>18.19&cent;</b></td><td><b>7.8&cent;</b></td><td><b>9.8&cent;</b></td><td><b>$0.66</b></td><td><b>49 mi</b></td><td><b>22.8</b></td></tr><tr><td>Alabama</td><td>$3.129</td><td>16.53&cent;</td><td>7.1&cent;</td><td>8.9&cent;</td><td>$0.60</td><td>49 mi</td><td>24.7</td></tr><tr><td>Minnesota</td><td>$3.118</td><td>16.54&cent;</td><td>7.1&cent;</td><td>8.9&cent;</td><td>$0.59</td><td>48 mi</td><td>25.2</td></tr><tr><td>Georgia</td><td>$2.945</td><td>15.58&cent;</td><td>6.7&cent;</td><td>8.4&cent;</td><td>$0.57</td><td>49 mi</td><td>26.4</td></tr><tr><td>Delaware</td><td>$3.300</td><td>18.08&cent;</td><td>7.8&cent;</td><td>9.4&cent;</td><td>$0.55</td><td>41 mi</td><td>27.1</td></tr><tr><td>Colorado</td><td>$3.124</td><td>16.92&cent;</td><td>7.3&cent;</td><td>8.9&cent;</td><td>$0.54</td><td>44 mi</td><td>27.3</td></tr><tr><td>Pennsylvania</td><td>$3.764</td><td>21.24&cent;</td><td>9.1&cent;</td><td>10.8&cent;</td><td>$0.53</td><td>34 mi</td><td>27.3</td></tr><tr><td>Texas</td><td>$2.971</td><td>16.01&cent;</td><td>6.9&cent;</td><td>8.5&cent;</td><td>$0.53</td><td>45 mi</td><td>28.1</td></tr><tr><td>California</td><td>$5.222</td><td>32.35&cent;</td><td>13.9&cent;</td><td>14.9&cent;</td><td>$0.33</td><td>None</td><td>Over 30</td></tr><tr><td>Michigan</td><td>$3.548</td><td>21.88&cent;</td><td>9.4&cent;</td><td>10.1&cent;</td><td>$0.24</td><td>None</td><td>Over 30</td></tr><tr><td>Wisconsin</td><td>$3.076</td><td>19.09&cent;</td><td>8.2&cent;</td><td>8.8&cent;</td><td>$0.19</td><td>None</td><td>Over 30</td></tr><tr><td>Maryland</td><td>$3.366</td><td>21.34&cent;</td><td>9.2&cent;</td><td>9.6&cent;</td><td>$0.15</td><td>None</td><td>Over 30</td></tr><tr><td>District of Columbia</td><td>$3.894</td><td>24.96&cent;</td><td>10.7&cent;</td><td>11.1&cent;</td><td>$0.13</td><td>None</td><td>Over 30</td></tr><tr><td>Vermont</td><td>$3.668</td><td>24.02&cent;</td><td>10.3&cent;</td><td>10.5&cent;</td><td>$0.05</td><td>None</td><td>Over 30</td></tr><tr><td>Ohio</td><td>$2.887</td><td>18.84&cent;</td><td>8.1&cent;</td><td>8.2&cent;</td><td>$0.05</td><td>None</td><td>Over 30</td></tr><tr><td>New Jersey</td><td>$3.529</td><td>24.14&cent;</td><td>10.4&cent;</td><td>10.1&cent;</td><td>−$0.10</td><td>None</td><td>None</td></tr><tr><td>Alaska</td><td>$3.947</td><td>27.38&cent;</td><td>11.8&cent;</td><td>11.3&cent;</td><td>−$0.16</td><td>None</td><td>None</td></tr><tr><td>Connecticut</td><td>$3.618</td><td>27.44&cent;</td><td>11.8&cent;</td><td>10.3&cent;</td><td>−$0.48</td><td>None</td><td>None</td></tr><tr><td>New Hampshire</td><td>$3.486</td><td>27.12&cent;</td><td>11.7&cent;</td><td>10.0&cent;</td><td>−$0.56</td><td>None</td><td>None</td></tr><tr><td>New York</td><td>$3.741</td><td>29.17&cent;</td><td>12.5&cent;</td><td>10.7&cent;</td><td>−$0.61</td><td>None</td><td>None</td></tr><tr><td>Rhode Island</td><td>$3.411</td><td>29.14&cent;</td><td>12.5&cent;</td><td>9.7&cent;</td><td>−$0.92</td><td>None</td><td>None</td></tr><tr><td>Massachusetts</td><td>$3.506</td><td>30.27&cent;</td><td>13.0&cent;</td><td>10.0&cent;</td><td>−$0.99</td><td>None</td><td>None</td></tr><tr><td>Maine</td><td>$3.495</td><td>30.33&cent;</td><td>13.0&cent;</td><td>10.0&cent;</td><td>−$1.01</td><td>None</td><td>None</td></tr><tr><td>Hawaii</td><td>$5.543</td><td>46.64&cent;</td><td>20.1&cent;</td><td>15.8&cent;</td><td>−$1.39</td><td>None</td><td>None</td></tr></tbody></table></div><p><b>Where charging at home costs more than the hybrid's gas:</b> Alaska, Connecticut, Hawaii, Maine, Massachusetts, New Hampshire, New Jersey, New York and Rhode Island. At those prices, charging pays only on a cheaper night rate, with your own solar power or with free charging at work.</p><p>A state average hides your own bill. If your utility has a cheaper night rate, use that price in the calculator instead. A meter on the charger's circuit shows what the car really draws.</p>{{product:emporia-vue-3-energy-monitor}}<p>Charging away from home is a different sum. Public prices per kWh are usually higher than home rates; see <a href=\"/how-much-does-it-cost-to-charge-an-electric-car/\">what charging costs at home and in public</a>.</p>"
+    },
+    {
+      "heading": "Is the Sportage Plug-in Hybrid worth $4,800 more than the hybrid?",
+      "content": "<p>Not on fuel alone, for most drivers. Kia lists the 2027 Plug-in Hybrid X-Line from $40,590 and the Hybrid X-Line from $35,790. At US average prices the $4,800 gap takes 22.8 years to come back, even with a full charge every driving day (our arithmetic).</p><p>Those are starting MSRPs on kia.com, read on December 25, 2026, before destination, taxes and options. Both X-Lines have all-wheel drive and 19-inch wheels. We did not compare their equipment line by line, so part of the gap may be features. The table uses 15,000 miles a year: 50 miles on 300 days.</p><div class=\"scroll\"><table><thead><tr><th>2027 pair, all with all-wheel drive</th><th>Price gap</th><th>Charged every driving day</th><th>Charged half the days</th><th>Never charged</th></tr></thead><tbody><tr><td>Plug-in X-Line over Hybrid X-Line</td><td>$4,800</td><td>$211 a year, 22.8 years</td><td>$126 a year, 38.1 years</td><td>$41 a year, over 99 years</td></tr><tr><td>Plug-in X-Line over gas X-Line</td><td>$5,800</td><td>$720 a year, 8.1 years</td><td>$635 a year, 9.1 years</td><td>$550 a year, 10.5 years</td></tr><tr><td>Hybrid X-Line over gas X-Line</td><td>$1,000</td><td>$509 a year, 2.0 years</td><td>Same</td><td>Same</td></tr></tbody></table></div><p><b>The hybrid takes the easy savings.</b> Going from the gas X-Line to the Hybrid X-Line costs $1,000 and pays back in 2 years. The plug-in then adds $4,800 to save $211 more. In full charges, $4,800 is about 7,300 of them at 66 cents each. That is 20 years of charging every single day. Our payback also leans on the rounded 1 MPG lead that we called a tie: with EPA's unrounded MPG figures it is 25.2 years, not 22.8.</p><p><b>Where the sum works.</b> With the same 50-mile days, the gap is repaid in 7.0 years in Nevada, 8.0 in Washington and 10.5 in Oregon. Ten states come in under 15 years. At $3.434 gas, a 10-year payback needs home power at about 11.9 cents per kWh.</p><p><b>No federal tax credit helps now.</b> The IRS says the New Clean Vehicle Credit \"is not available for vehicles acquired after Sept. 30, 2025\". We checked irs.gov on December 25, 2026. State and utility programs differ, so ask yours.</p><p><b>What else the money changes.</b> The plug-in has more power than the hybrid, and it can do a short commute with little or no gas. It is also heavier and holds less:</p><div class=\"scroll\"><table><thead><tr><th>2027 X-Line, Kia's figures</th><th>Plug-in Hybrid</th><th>Hybrid AWD</th><th>Difference</th></tr></thead><tbody><tr><td>Starting MSRP</td><td>$40,590</td><td>$35,790</td><td>$4,800 more</td></tr><tr><td>Horsepower</td><td>268</td><td>232</td><td>36 more</td></tr><tr><td>Curb weight, AWD minimum</td><td>4,226 lb</td><td>3,803 lb</td><td>423 lb heavier</td></tr><tr><td>Cargo behind the rear seat</td><td>34.5 cu ft</td><td>39.5 cu ft</td><td>5.0 cu ft less</td></tr><tr><td>Cargo, rear seat folded</td><td>65.5 cu ft</td><td>73.7 cu ft</td><td>8.2 cu ft less</td></tr><tr><td>Fuel tank</td><td>11.1 gal</td><td>13.7 gal</td><td>2.6 gal smaller</td></tr><tr><td>Towing, with trailer brakes</td><td>2,000 lb</td><td>2,000 lb</td><td>Same</td></tr></tbody></table></div><p>On the ratings, a full tank and a full battery take the plug-in about 433 miles: 11.1 gallons at 36 MPG plus 33 electric miles. The Hybrid AWD covers about 480 on its bigger tank (our arithmetic).</p><p>Kia and EPA both give about 2 hours for a full charge at 240 volts. Kia also says a basic Level 1 charger will top the car off overnight, so a wall unit is optional. If you want one, have a licensed electrician install the circuit, and match the plug to the car's charging port.</p>{{product:emporia-level-2-charger}}"
+    },
+    {
+      "heading": "How does the Sportage compare with other plug-in SUVs?",
+      "content": "<p>It is the cheapest to fuel of the seven with all-wheel or four-wheel drive. Over 15,000 miles with daily charging, the Sportage costs $1,261 against $1,298 for the Hyundai Tucson plug-in and $2,259 for the Jeep Wrangler 4xe (our analysis of EPA data).</p><p>The table holds every 2026 plug-in hybrid that EPA classes as an SUV and rates on regular gas: nine nameplates. The 2027 Sportage carries the same ratings as the 2026. Fuel cost uses US average prices and 50 miles a day on 300 days, starting full.</p><div class=\"scroll\"><table><thead><tr><th>2026 plug-in SUV</th><th>Drive</th><th>Electric range</th><th>kWh per 100 miles</th><th>MPG on gas</th><th>Electric mile</th><th>Fuel a year</th></tr></thead><tbody><tr><td>Kia Niro Plug-in Hybrid</td><td>FWD</td><td>33 miles</td><td>31</td><td>48</td><td>5.6&cent;</td><td>$923</td></tr><tr><td>Ford Escape PHEV</td><td>FWD</td><td>37 miles</td><td>33</td><td>40</td><td>6.0&cent;</td><td>$1,001</td></tr><tr><td><b>Kia Sportage Plug-in Hybrid</b></td><td><b>AWD or 4WD</b></td><td><b>33 miles</b></td><td><b>43</b></td><td><b>36</b></td><td><b>7.8&cent;</b></td><td><b>$1,261</b></td></tr><tr><td>Hyundai Tucson Plug-in Hybrid</td><td>AWD or 4WD</td><td>32 miles</td><td>44</td><td>35</td><td>8.0&cent;</td><td>$1,298</td></tr><tr><td>Mitsubishi Outlander PHEV</td><td>AWD or 4WD</td><td>44 miles</td><td>47</td><td>27</td><td>8.5&cent;</td><td>$1,357</td></tr><tr><td>Kia Sorento Plug-in Hybrid</td><td>AWD or 4WD</td><td>30 miles</td><td>45</td><td>33</td><td>8.2&cent;</td><td>$1,361</td></tr><tr><td>Lincoln Corsair PHEV</td><td>AWD or 4WD</td><td>27 miles</td><td>44</td><td>33</td><td>8.0&cent;</td><td>$1,366</td></tr><tr><td>Jeep Grand Cherokee 4xe</td><td>AWD or 4WD</td><td>26 miles</td><td>58</td><td>23</td><td>10.6&cent;</td><td>$1,898</td></tr><tr><td>Jeep Wrangler 4-door 4xe</td><td>AWD or 4WD</td><td>22 miles</td><td>68</td><td>20</td><td>12.4&cent;</td><td>$2,259</td></tr></tbody></table></div><ul><li><b>If range matters most,</b> the Mitsubishi Outlander goes 44 electric miles, a third more than the Sportage. It uses more energy either way: 47 kWh per 100 miles, and 27 MPG on gas.</li><li><b>If running cost matters most,</b> the front-drive Kia Niro matches the Sportage's 33 miles on 31 kWh per 100 miles, and gets 48 MPG afterwards. It costs $338 a year less to fuel.</li><li><b>If you are choosing between the cousins,</b> the Tucson is 1 mile, 1 kWh and 1 MPG behind the Sportage, worth $37 a year. Our <a href=\"/hyundai-tucson-hybrid-mpg/\">Tucson Hybrid page</a> has its full history.</li><li><b>If you were hoping for a RAV4,</b> our copy of the EPA file has no 2026 or 2027 plug-in RAV4. The 2025 was rated 42 miles, 36 kWh per 100 miles and 38 MPG, which beats the Sportage on all three. The regular version is on our <a href=\"/rav4-hybrid-mpg/\">RAV4 Hybrid page</a>.</li></ul><p>Prices are left out of this table on purpose. We read Kia's list prices for the Sportage only. Put any rival's quote beside the Sportage's before you decide.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>Ratings come from the EPA and DOE fuel economy dataset behind fueleconomy.gov, in the copy of November 29, 2026. Every dollar figure is our arithmetic at the prices below. We did not drive or test any car.</p><ul><li><b>Sportage rows:</b> 29 entries for model years 2023 to 2027. Five are the plug-in, ten the hybrid and fourteen the gas model, including the X-Pro. The figures before rounding are the file's own unrounded combined MPG.</li><li><b>Prices of fuel:</b> AAA state averages for regular on December 12, 2026, rounded to a tenth of a cent, and EIA average residential electricity prices by state for January to September 2026 (table 5.6.B). The tables and the calculator use the same rounded prices.</li><li><b>Driving pattern:</b> 50 miles on 300 days makes 15,000 miles, the yearly distance EPA uses for fuel costs on window stickers. With a full charge each day, 66% of those miles are electric, a little above EPA's own 61.3% assumption.</li><li><b>The plug-in model:</b> electric up to 33 miles, gas after that. EPA's file marks every Sportage plug-in as able to blend gas and electricity, so real days are less tidy.</li><li><b>One mismatch in the file:</b> the 2026 and 2027 entries list 83 MPGe and 43 kWh per 100 miles. At 33.705 kWh per gallon, 83 MPGe equals 40.6 kWh. We use 43, the figure closer to a power bill and the more cautious one. At 40.6, an electric mile costs 7.4 cents instead of 7.8. Our <a href=\"/mpg-vs-mpge/\">MPGe explainer</a> shows the conversion.</li><li><b>Total range:</b> the file lists 470 miles for the 2026 and 2027 plug-in. Kia's 11.1-gallon tank and the 36 MPG rating give about 433. We could not explain the gap, so we show our own sum.</li><li><b>Kia figures:</b> prices, weights, cargo, power and tank sizes for 2027 from kia.com, read December 25, 2026. Kia's press site refused our request, so we checked nothing there, and we did not check 2026 or 2025 prices.</li><li><b>Not counted:</b> financing, insurance, maintenance, state incentives, resale value and any later change in fuel prices.</li></ul>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/kia-sportage-plug-in-hybrid-infographic.webp",
+    "width": 1200,
+    "height": 4030,
+    "alt": "Infographic: 2027 Kia Sportage Plug-in Hybrid in EPA data. One full charge covers 33 miles for $2.58 and saves 66 cents over the Sportage Hybrid AWD at US average prices. By state a charge saves $2.24 in Nevada, $1.95 in Washington, $0.97 in Florida, $0.53 in Texas and $0.33 in California, and loses money in nine states. MPG on gas by year: plug-in 35 in 2023-2025 and 36 in 2026-2027; Hybrid AWD 38, then 35. X-Line price $40,590 against $35,790, repaid in 22.8 years at US average prices, 8.0 in Washington and 7.0 in Nevada. Yearly fuel of 2026 plug-in SUVs from $923 for the Kia Niro to $2,259 for the Jeep Wrangler 4xe; Sportage $1,261.",
+    "caption": "What a charge saves by state, gas-only MPG against the regular hybrid, price and payback, and fuel cost against other plug-in SUVs."
+  },
+  "faqs": [
+    {
+      "question": "What is the range of the 2025 Kia Sportage Plug-in Hybrid?",
+      "answer": "EPA rates the 2025 Kia Sportage Plug-in Hybrid at 34 miles of electric range, 84 MPGe and 35 MPG combined on gas. The 2023 and 2024 models have the same ratings. The 2026 and 2027 models are rated 33 electric miles."
+    },
+    {
+      "question": "What gas mileage does the 2026 Kia Sportage Plug-in Hybrid get?",
+      "answer": "The 2026 Sportage Plug-in Hybrid is rated 36 MPG combined on gas alone: 35 city and 36 highway. On electricity it is rated 83 MPGe, or 43 kWh per 100 miles, for its first 33 miles, per EPA data."
+    },
+    {
+      "question": "How long does it take to charge a Kia Sportage Plug-in Hybrid?",
+      "answer": "About 2 hours at 240 volts, according to both Kia and EPA. Kia says a basic Level 1 charger can top it off overnight. By EPA's ratings a full charge takes about 14.2 kWh, which costs $2.58 at the US average home price of 18.19 cents per kWh (our arithmetic)."
+    },
+    {
+      "question": "Can you drive the Sportage Plug-in Hybrid without charging it?",
+      "answer": "Yes. It then runs as a regular hybrid, rated 36 MPG combined for 2026 and 2027. At 15,000 miles a year and $3.434 a gallon, that is $1,431 of gas, about the same as the all-wheel-drive Sportage Hybrid at $1,472 (our arithmetic)."
+    },
+    {
+      "question": "Is the Kia Sportage Plug-in Hybrid all-wheel drive?",
+      "answer": "Yes. Kia lists all-wheel drive with Terrain Mode as standard on the 2027 model, and all five Sportage plug-in entries in the EPA data, 2023 to 2027, have all-wheel drive. The regular Sportage Hybrid comes with front-wheel drive or all-wheel drive."
+    },
+    {
+      "question": "Does the Kia Sportage Plug-in Hybrid qualify for a federal tax credit?",
+      "answer": "Not if you buy one now. The IRS says the New Clean Vehicle Credit is not available for vehicles acquired after September 30, 2025, checked on irs.gov on December 25, 2026. State or utility programs may differ, so check your own."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026): every Sportage and rival rating, electric range, kWh per 100 miles, unrounded MPG",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "Kia: 2027 Sportage Plug-in Hybrid (starting MSRP, 34-mile Kia estimate, standard all-wheel drive, 268 hp, battery warranty), read December 25, 2026",
+      "url": "https://www.kia.com/us/en/sportage-plug-in-hybrid"
+    },
+    {
+      "name": "Kia: 2027 Sportage Plug-in Hybrid specifications (tank, weight, cargo, towing, charging time), read December 25, 2026",
+      "url": "https://www.kia.com/us/en/sportage-plug-in-hybrid/specs-compare"
+    },
+    {
+      "name": "Kia: 2027 Sportage Hybrid prices and trims, read December 25, 2026",
+      "url": "https://www.kia.com/us/en/sportage-hybrid"
+    },
+    {
+      "name": "Kia: 2027 Sportage Hybrid specifications, read December 25, 2026",
+      "url": "https://www.kia.com/us/en/sportage-hybrid/specs-compare"
+    },
+    {
+      "name": "Kia: 2027 Sportage gas model prices, read December 25, 2026",
+      "url": "https://www.kia.com/us/en/sportage"
+    },
+    {
+      "name": "AAA: State gas price averages, as of December 12, 2026 (national average regular $3.434)",
+      "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+    },
+    {
+      "name": "EIA Electric Power Monthly, table 5.6.B: average residential electricity price by state, January to September 2026",
+      "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b"
+    },
+    {
+      "name": "DOE Alternative Fuels Data Center: Plug-in hybrid electric vehicles (when the engine runs, MPG when never plugged in)",
+      "url": "https://afdc.energy.gov/vehicles/electric-basics-phev"
+    },
+    {
+      "name": "IRS: Credits for new clean vehicles (not available for vehicles acquired after September 30, 2025), checked December 25, 2026",
+      "url": "https://www.irs.gov/credits-deductions/credits-for-new-clean-vehicles-purchased-in-2023-or-after"
+    },
+    {
+      "name": "EPA: Plug-in hybrid vehicle label (annual fuel cost on 15,000 miles per year)",
+      "url": "https://www.epa.gov/fueleconomy/interactive-version-plug-hybrid-electric-vehicle-label"
+    },
+    {
+      "name": "40 CFR 600.002 via Cornell LII: one gallon of gasoline equals 33.705 kWh",
+      "url": "https://www.law.cornell.edu/cfr/text/40/600.002"
+    },
+    {
+      "name": "Daily costs, break-even distances, value of a charge, yearly costs and payback times: Get Eco Driver arithmetic"
+    }
+  ]
+}
