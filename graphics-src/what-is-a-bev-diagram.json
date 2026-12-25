@@ -1,0 +1,57 @@
+{
+  "file": "../assets/images/what-is-a-bev-cost-per-mile.webp",
+  "slug": "what-is-a-bev",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "BEV vs PHEV, hybrid and gas",
+  "title": "Fuel cost per mile by type, small SUVs with AWD",
+  "subtitle": "Median of the 2026 EPA listings in one size class, at US average gas and home electricity prices.",
+  "blocks": [
+    {
+      "title": "Cents per mile, median listing",
+      "type": "bars",
+      "unit": "",
+      "max": 19,
+      "items": [
+        {
+          "label": "BEV, charged at home",
+          "value": 6.4,
+          "text": "6.4¢",
+          "tone": "ok"
+        },
+        {
+          "label": "Plug-in hybrid, on electricity",
+          "value": 8.1,
+          "text": "8.1¢",
+          "tone": "ok"
+        },
+        {
+          "label": "Full hybrid",
+          "value": 9.4,
+          "text": "9.4¢",
+          "tone": "blue"
+        },
+        {
+          "label": "Plug-in hybrid, battery empty",
+          "value": 10.4,
+          "text": "10.4¢",
+          "tone": "blue"
+        },
+        {
+          "label": "Gas",
+          "value": 15.3,
+          "text": "15.3¢",
+          "tone": "warn"
+        },
+        {
+          "label": "Mild hybrid",
+          "value": 16.8,
+          "text": "16.8¢",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "EPA ratings (Nov 29, 2026 copy); AAA, Dec 12, 2026; EIA home electricity, Jan-Sep 2026. Our arithmetic"
+}

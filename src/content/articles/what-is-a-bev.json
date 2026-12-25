@@ -1,0 +1,241 @@
+{
+  "slug": "what-is-a-bev",
+  "title": "BEV Vehicle Meaning: BEV vs PHEV, Hybrid, Mild Hybrid and Gas",
+  "categorySlug": "ev-charging-and-range",
+  "categoryName": "EV Charging & Range",
+  "type": "info",
+  "calculator": "powertrain-cost",
+  "calculatorOptions": {
+    "title": "BEV vs gas, hybrid and plug-in cost calculator",
+    "cars": [
+      {
+        "name": "2027 Equinox FWD, gas",
+        "type": "gas",
+        "mpg": 27,
+        "price": 29700
+      },
+      {
+        "name": "2027 Equinox EV FWD",
+        "type": "bev",
+        "kwh100": 31.1,
+        "price": 35395
+      },
+      {
+        "name": "2026 Niro Hybrid",
+        "type": "hybrid",
+        "mpg": 49
+      },
+      {
+        "name": "2026 Niro Plug-in",
+        "type": "phev",
+        "mpg": 48,
+        "kwh100": 31,
+        "electricRange": 33
+      },
+      {
+        "name": "2026 Niro EV",
+        "type": "bev",
+        "kwh100": 30
+      }
+    ],
+    "compare": [
+      0,
+      1
+    ],
+    "state": "US",
+    "milesPerDay": 50,
+    "daysPerYear": 300,
+    "fullChargeShare": 100,
+    "help": "Pick your state, or type the prices on your own pump and power bill. Enter the miles you drive on a normal driving day and the days you drive in a year. Then choose two cars. For the Equinox pair the price gap is filled in from Chevrolet's starting prices; for the other cars, enter the gap between your own quotes.",
+    "note": "Estimate, not a quote. MPG, kWh per 100 miles and electric range are EPA ratings (EPA data as of November 2026). Equinox prices: starting prices on chevrolet.com, read December 25, 2026 ($29,700 gas LT, $35,395 EV LT 1). Gas: AAA state averages for regular on December 12, 2026; US average $3.434. Electricity: average residential price by state, January to September 2026 (EIA table 5.6.B); US average 18.19 cents per kWh. A BEV is priced at the same rate on every mile, so type a higher electricity price if you often use public fast chargers. The plug-in hybrid runs on electricity up to 33 miles on days that start full, and on gas after that. 50 miles on 300 days is 15,000 miles a year. Payback = price gap / yearly fuel saving. Fuel only: no insurance, service, financing, taxes, incentives or resale value."
+  },
+  "description": "A BEV is a battery electric vehicle: it plugs in and has no engine. The median 2026 BEV goes 297 miles and costs 6.8 cents a mile at home, vs 18.1 for gas.",
+  "datePublished": "2027-01-17T10:35:00+00:00",
+  "dateModified": "2027-01-17T10:35:00+00:00",
+  "readTime": "15 min read",
+  "products": [
+    {
+      "key": "emporia-level-2-charger",
+      "score": 9.6,
+      "bestFor": "Charging a BEV overnight at home"
+    },
+    {
+      "key": "lectron-explorer-level-1-2-charger",
+      "score": 9.4,
+      "bestFor": "One cord for 120-volt and 240-volt outlets"
+    },
+    {
+      "key": "emporia-vue-3-energy-monitor",
+      "score": 9.2
+    },
+    {
+      "key": "chargepoint-home-flex",
+      "score": 9.0
+    }
+  ],
+  "intro": "<p>A BEV is a car that runs only on electricity from a battery you plug in. The short name is worth knowing, because \"electric vehicle\" is also used for hybrids that still burn gas.</p><p>We sorted all 1,197 listings for model year 2026 in EPA's fuel economy file by type. Then we compared their range, energy use and fuel cost. The calculator on this page repeats the cost comparison with your state's prices. It assumes charging at home, for example on a {{link:emporia-level-2-charger|Level 2 home charger}}.</p>",
+  "directAnswer": "A BEV, or battery electric vehicle, runs only on electricity from a battery that you charge by plugging in. It has no gasoline engine and no fuel tank. The median 2026 BEV listing goes 297 miles on a charge and uses 37.2 kWh per 100 miles. At US average prices that is 6.8 cents a mile, against 9.5 for the median full hybrid and 18.1 for the median gas car (our analysis of EPA data).",
+  "keyTakeaways": [
+    "<b>Meaning:</b> BEV is short for battery electric vehicle. A PHEV also plugs in but keeps a gas engine; an HEV cannot plug in at all.",
+    "<b>Cost per mile:</b> 333 of 335 BEV listings for 2026 cost less to fuel at home than the thriftiest gas car, but only 89 beat a 57 MPG Prius (our analysis of EPA data).",
+    "<b>Same car, three types:</b> a year of fuel costs $1,051 in the 2026 Kia Niro Hybrid, $923 in the plug-in and $819 in the Niro EV (our arithmetic).",
+    "<b>Payback:</b> zero years for a Kia EV3 Light, 5.4 for a Chevrolet Equinox EV and 46 for a Kia Niro EV, at starting prices from December 25, 2026.",
+    "<b>Mild hybrids:</b> 134 of the 234 hybrid listings for 2026 cannot drive on electricity alone. Their median is 23 MPG, against 37 for full hybrids."
+  ],
+  "sections": [
+    {
+      "heading": "What is a BEV vehicle, and what does BEV mean?",
+      "content": "<p>BEV stands for battery electric vehicle, so \"BEV vehicle\" says \"vehicle\" twice. A battery pack powers an electric motor, and you refill it by plugging in. A BEV has no gasoline engine and no fuel tank.</p><div class=\"scroll\"><table><thead><tr><th>Type</th><th>Full name</th><th>What moves the car</th><th>Plugs in?</th><th>Fuel tank?</th><th>2026 examples in EPA's file</th></tr></thead><tbody><tr><td><b>BEV</b></td><td>Battery electric vehicle</td><td>Electric motor only</td><td>Yes</td><td>No</td><td>Tesla Model Y, Kia Niro EV</td></tr><tr><td><b>PHEV</b></td><td>Plug-in hybrid electric vehicle</td><td>Electric motor and engine</td><td>Yes</td><td>Yes</td><td>Mitsubishi Outlander PHEV, Volvo XC60 T8</td></tr><tr><td><b>HEV</b></td><td>Hybrid electric vehicle, or full hybrid</td><td>Engine and motor; short distances on the motor alone</td><td>No</td><td>Yes</td><td>Toyota Prius, Honda CR-V hybrid</td></tr><tr><td><b>MHEV</b></td><td>Mild hybrid</td><td>Engine, with help from a motor</td><td>No</td><td>Yes</td><td>BMW X3 xDrive30, Mercedes-Benz GLC300</td></tr><tr><td><b>FCEV</b></td><td>Fuel cell electric vehicle</td><td>Electric motor; hydrogen makes the power on board</td><td>Rarely</td><td>Hydrogen</td><td>Toyota Mirai, Hyundai Nexo</td></tr></tbody></table></div><p>The names overlap in daily speech. The US Department of Energy (DOE) notes that BEVs, plug-in hybrids and hybrids are all sometimes called electric vehicles, or EVs, although some of them still burn fuel. It groups BEVs and plug-in hybrids as plug-in electric vehicles, or PEVs. EPA's data file is stricter and uses \"EV\" for battery-only cars.</p><p>Fuel cell cars also drive on an electric motor, but they are not BEVs. They make electricity on board from hydrogen. EPA's 2026 file holds four such listings from Hyundai, Toyota and Honda. DOE counted 54 public retail hydrogen stations nationwide in 2024, most of them in California.</p><p>The type decides which bill you pay, at the pump or at the meter. The calculator below shows both for your state. It opens on the 2027 Chevrolet Equinox as a gas car and as a BEV. The 2026 Kia Niro is in there too, as a hybrid, a plug-in hybrid and a BEV.</p>"
+    },
+    {
+      "heading": "How does a BEV compare with a PHEV, a hybrid and a gas car?",
+      "content": "<p>A BEV is the cheapest type to fuel per mile at average US prices. Among 2026 small SUVs with all-wheel or four-wheel drive, the median BEV costs 6.4 cents a mile. The median full hybrid costs 9.4 cents and the median gas model 15.3 (our analysis of EPA data as of November 2026).</p><figure class=\"diagram\"><img src=\"/assets/images/what-is-a-bev-cost-per-mile.webp\" alt=\"Diagram: median fuel cost per mile of 2026 small SUVs with AWD or 4WD. BEV charged at home 6.4 cents, plug-in hybrid on electricity 8.1, full hybrid 9.4, plug-in hybrid with an empty battery 10.4, gas 15.3, mild hybrid 16.8.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Median of 61 BEV, 6 plug-in, 22 full hybrid, 112 gas and 15 mild hybrid listings in EPA's small SUV 4WD class (our analysis of EPA data).</figcaption></figure><p>We picked one size class for the chart because medians across all sizes mix pickups with small cars. The table shows both. The BEV is cheapest and the mild hybrid is dearest in each column.</p><div class=\"scroll\"><table><thead><tr><th>Type, model year 2026</th><th>Listings (model names)</th><th>Median rating</th><th>Median range</th><th>Fuel cost per mile, all sizes</th><th>Fuel cost per mile, small SUVs with AWD</th></tr></thead><tbody><tr><td><b>BEV</b></td><td>335 (68)</td><td>37.2 kWh per 100 mi (91 MPGe)</td><td>297 mi</td><td><b>6.8&cent;</b></td><td><b>6.4&cent;</b></td></tr><tr><td>PHEV, on electricity</td><td>32 (29)</td><td>56.0 kWh per 100 mi</td><td>30 mi electric</td><td>10.2&cent;</td><td>8.1&cent;</td></tr><tr><td>PHEV, battery empty</td><td>Same cars</td><td>22.5 MPG</td><td>440 mi in total</td><td>18.2&cent;</td><td>10.4&cent;</td></tr><tr><td>Full hybrid</td><td>100 (46)</td><td>37 MPG</td><td>Not in the file</td><td>9.5&cent;</td><td>9.4&cent;</td></tr><tr><td>Mild hybrid</td><td>134 (45)</td><td>23 MPG</td><td>Not in the file</td><td>19.0&cent;</td><td>16.8&cent;</td></tr><tr><td>Gas</td><td>574 (181)</td><td>21 MPG</td><td>Not in the file</td><td>18.1&cent;</td><td>15.3&cent;</td></tr></tbody></table></div><p>Each car is priced on its own fuel: home electricity at 18.19 cents per kWh, regular gas at $3.434 and premium at $4.360. A listing is one version of a car, such as one battery, motor or wheel size. It is not a sale, and it is not a whole model.</p><p>MPGe measures energy, not money, so do not set a BEV's 91 MPGe against a hybrid's 37 MPG to compare cost. Our <a href=\"/mpg-vs-mpge/\">MPG and MPGe explainer</a> has the conversion.</p><h3>Does every BEV cost less per mile than a hybrid?</h3><p>No. At average home rates, 333 of the 335 BEV listings cost less per mile than the cheapest 2026 gas car to fuel, a 36 MPG Honda Civic at 9.5 cents. Only 89 also beat the 57 MPG Toyota Prius at 6.0 cents. The other 246 cost more per mile than the Prius.</p><p>To beat a Prius, a BEV must use less than 33.1 kWh per 100 miles ($3.434 &divide; 57 MPG &divide; $0.1819). The best 2026 rating is 23.1 kWh, for the Lucid Air Pure on 19-inch wheels. The median BEV uses 37.2.</p><p>Range varies just as much. Of the 335 listings, 160 are rated for 300 miles or more and 20 for 400 or more. The shortest is the Fiat 500e with all-season tires, at 141 miles. Cold weather cuts these figures, as our <a href=\"/how-much-does-cold-weather-reduce-ev-range/\">cold-weather range guide</a> explains.</p>"
+    },
+    {
+      "heading": "What does the same car cost to fuel as a hybrid, a PHEV and a BEV?",
+      "content": "<p>The 2026 Kia Niro answers this directly, because EPA rates it as all three. At US average prices, 15,000 miles of fuel cost $1,051 in the Niro Hybrid, $923 in the Niro Plug-in Hybrid and $819 in the Niro EV (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>2026 Kia Niro</th><th>EPA rating</th><th>Electric range</th><th>Fuel per mile</th><th>Fuel per year, US average</th></tr></thead><tbody><tr><td>Niro Hybrid (HEV)</td><td>49 MPG</td><td>None</td><td>7.0 cents</td><td>$1,051</td></tr><tr><td>Niro Plug-in Hybrid (PHEV)</td><td>31 kWh per 100 mi, then 48 MPG</td><td>33 mi</td><td>5.6 cents, then 7.2 cents</td><td>$923</td></tr><tr><td><b>Niro EV (BEV)</b></td><td>30 kWh per 100 mi</td><td>253 mi</td><td><b>5.5 cents</b></td><td><b>$819</b></td></tr></tbody></table></div><p>No other 2026 model name in the file comes in all three types. In the whole dataset, back to 1984, only the Hyundai Ioniq did the same. All three Niros are listed with front-wheel drive in the same size class. EPA's 2027 entries so far include only the Niro Hybrid.</p><p>The plug-in figure assumes 50 miles a day on 300 days, each started with a full battery. The first 33 miles run on electricity and the other 17 on gas.</p><h3>In which states is the BEV the cheapest of the three?</h3><p>In 41 states and the District of Columbia. The Niro Hybrid is cheapest in the other nine: Alaska, Connecticut, Hawaii, Maine, Massachusetts, New Hampshire, New Jersey, New York and Rhode Island. In New Jersey it wins by $6 a year.</p><p><b>One hybrid version does better.</b> EPA also lists a 2026 Niro FE at 53 MPG. It needs $972 of fuel a year at US average prices, still more than the EV. At that rating the hybrid is also the cheapest of the three in Maryland, Ohio, Vermont and the District of Columbia (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>State</th><th>Regular gas</th><th>Home electricity</th><th>Niro Hybrid</th><th>Niro Plug-in</th><th>Niro EV</th><th>Cheapest</th></tr></thead><tbody><tr><td>Nevada</td><td>$4.380</td><td>13.35&cent;</td><td>$1,341</td><td>$875</td><td>$601</td><td>BEV</td></tr><tr><td>Washington</td><td>$4.242</td><td>14.47&cent;</td><td>$1,299</td><td>$895</td><td>$651</td><td>BEV</td></tr><tr><td>Florida</td><td>$3.329</td><td>15.25&cent;</td><td>$1,019</td><td>$822</td><td>$686</td><td>BEV</td></tr><tr><td>Texas</td><td>$2.971</td><td>16.01&cent;</td><td>$909</td><td>$807</td><td>$720</td><td>BEV</td></tr><tr><td>US average</td><td>$3.434</td><td>18.19&cent;</td><td>$1,051</td><td>$923</td><td>$819</td><td>BEV</td></tr><tr><td>California</td><td>$5.222</td><td>32.35&cent;</td><td>$1,599</td><td>$1,548</td><td>$1,456</td><td>BEV</td></tr><tr><td>New Jersey</td><td>$3.529</td><td>24.14&cent;</td><td>$1,080</td><td>$1,116</td><td>$1,086</td><td>Hybrid</td></tr><tr><td>New York</td><td>$3.741</td><td>29.17&cent;</td><td>$1,145</td><td>$1,293</td><td>$1,313</td><td>Hybrid</td></tr><tr><td>Massachusetts</td><td>$3.506</td><td>30.27&cent;</td><td>$1,073</td><td>$1,301</td><td>$1,362</td><td>Hybrid</td></tr><tr><td>Hawaii</td><td>$5.543</td><td>46.64&cent;</td><td>$1,697</td><td>$2,020</td><td>$2,099</td><td>Hybrid</td></tr></tbody></table></div><p>One division gives your own answer. The Niro EV beats the 49 MPG hybrid while your home price per kWh is below your gas price divided by 14.7. At $3.434 a gallon, that limit is 23.4 cents per kWh. For the 53 MPG Niro FE, divide by 15.9: 21.6 cents.</p>{{product:emporia-vue-3-energy-monitor}}<p>The plug-in hybrid is cheapest in no state. Its electric miles use slightly more power than the BEV's, and its gas miles use slightly more fuel than the hybrid's. What you pay for is not needing a charger on a long trip. Our <a href=\"/kia-sportage-plug-in-hybrid/\">Kia Sportage Plug-in Hybrid guide</a> shows how the result changes with the miles you drive in a day.</p>"
+    },
+    {
+      "heading": "Does a BEV pay back its higher price?",
+      "content": "<p>That depends more on the maker's price than on the technology. In the three pairs we priced, the fuel savings repay the extra cost in anything from zero to 46 years at US average prices (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>BEV</th><th>Compared with</th><th>Starting price gap</th><th>Fuel per year, BEV against the other</th><th>Fuel saved per year</th><th>Years to repay the gap</th></tr></thead><tbody><tr><td>2027 Kia EV3 Light, $29,890</td><td>2027 Kia Niro Hybrid, $29,890</td><td>$0</td><td>$786 against $1,030</td><td>$244</td><td><b>0 years</b></td></tr><tr><td>2027 Chevrolet Equinox EV LT 1, $35,395</td><td>2027 Chevrolet Equinox LT, gas, $29,700</td><td>$5,695</td><td>$849 against $1,908</td><td>$1,059</td><td><b>5.4 years</b></td></tr><tr><td>2026 Kia Niro EV, $39,700</td><td>2027 Kia Niro Hybrid, $29,890</td><td>$9,810</td><td>$819 against $1,030</td><td>$212</td><td><b>46 years</b></td></tr></tbody></table></div><p>The Equinox pair is the plain gas-to-BEV case. With front-wheel drive, the gas model is rated 27 MPG and costs $1,908 of fuel a year. The Equinox EV uses 31.1 kWh per 100 miles and costs $849. Other gas versions and years are in our <a href=\"/chevy-equinox-mpg/\">Chevy Equinox ratings by year</a>.</p><p>The Kia rows show how much the choice of BEV matters. The Niro EV saves only $212 a year, because the 2027 hybrid is already rated 50 MPG. Against the 49 MPG 2026 hybrid in the calculator, the same gap takes 42.2 years. The EV3 Light starts at the same price as the 2027 hybrid and saves $244 a year. In return you get a shorter range, 221 miles against 253.</p><p>These are the starting prices kia.com and chevrolet.com showed on December 25, 2026. Kia's leave out destination, taxes and options. We could not confirm what Chevrolet's include. Trims are not equipped alike, and the Niro pair spans two model years. Put the gap from your own quotes into the calculator. We found no Niro Plug-in price on Kia's site, so we quote none.</p><p>Do not count on federal money. The IRS says the New Clean Vehicle Credit is not available for vehicles acquired after September 30, 2025. Many states still offer incentives, according to DOE.</p><h3>When does a BEV stop being cheaper to fuel?</h3><p>When you pay too much per kWh. The Equinox EV costs as much per mile as the gas Equinox at 40.9 cents per kWh. The Niro EV ties the 49 MPG hybrid at 23.4 cents. Check the price on the screen before you fast-charge, because public rates can pass both limits. Reported rates are in our <a href=\"/how-much-does-it-cost-to-charge-an-electric-car/\">EV charging cost guide</a>.</p><h3>Which type fits which driver?</h3><ul><li><b>BEV:</b> you can charge at home and your power price is under the limit above. DOE puts a 120-volt outlet at about 5 miles of range per hour of charging and a 240-volt charger at about 25. See <a href=\"/level-1-vs-level-2-charger/\">Level 1 and Level 2 charging compared</a>.</li><li><b>PHEV:</b> most of your days stay inside its electric range, a median 30 miles for 2026, and you will plug in. DOE says a plug-in that is never charged gets about the same fuel economy as a similar hybrid.</li><li><b>Full hybrid:</b> you have nowhere to plug in, or home power is expensive in your state.</li><li><b>Mild hybrid:</b> buy it for the car, not for the fuel bill. The next section shows why.</li></ul><p>A 240-volt charger needs its own circuit. Have a licensed electrician install it.</p>{{product:emporia-level-2-charger}}"
+    },
+    {
+      "heading": "Are most new hybrids only mild hybrids?",
+      "content": "<p>In EPA's 2026 file, yes. Of the 234 listings marked as hybrids, 134 (57.3%) are described as mild hybrids. DOE says a mild hybrid system cannot power the car on electricity alone. A full hybrid can, for short distances and at low speeds.</p><p>The gap in fuel economy is wide. The median full hybrid is rated 37 MPG and the median mild hybrid 23. The median gas listing is rated 21.</p><p>Those medians compare different cars, so we also matched each hybrid with a gas version of the same model, year, drive and size class. The pairs cover model years 2018 to 2027 (our analysis of EPA data).</p><div class=\"scroll\"><table><thead><tr><th>Hybrid against the gas version of the same model</th><th>Matched pairs</th><th>Median MPG change</th><th>In percent</th><th>Pairs with no gain</th></tr></thead><tbody><tr><td>Mild hybrid, same engine size and gas grade</td><td>44</td><td>+2 MPG</td><td>+8.7%</td><td>12</td></tr><tr><td>Full hybrid, same engine size and gas grade</td><td>117</td><td>+6 MPG</td><td>+25.0%</td><td>2</td></tr><tr><td>Mild hybrid, best version of each</td><td>165</td><td>0 MPG</td><td>0.0%</td><td>88</td></tr><tr><td><b>Full hybrid, best version of each</b></td><td>278</td><td>+11 MPG</td><td>+41.4%</td><td>5</td></tr></tbody></table></div><p>Two examples show the range. The 2023 Ram 1500 4WD with the 5.7-liter V8 is rated 17 MPG without the mild hybrid system and 19 with it. The 2026 Honda Civic sedan with a 2.0-liter engine goes from 36 MPG to 49 as a full hybrid.</p><p>Mild hybrids are not cheap to fuel either. EPA lists 125 of the 134 on premium gas, against 258 of 574 gas models. That says more about the brands than about the system. Mercedes-Benz, BMW and Land Rover account for 103 of the 134, while Toyota and Lexus account for 57 of the 100 full hybrids.</p>"
+    },
+    {
+      "heading": "How many BEVs are there, and is their share growing?",
+      "content": "<p>EPA's file lists 335 BEV versions under 68 model names for 2026, up from 24 versions for 2018. That is 28.0% of all 2026 listings. It is a share of what is offered, not of what is sold.</p><div class=\"scroll\"><table><thead><tr><th>Model year</th><th>All listings</th><th>BEV</th><th>BEV share</th><th>Median BEV range</th><th>PHEV</th><th>Full hybrid</th><th>Mild hybrid</th><th>Fuel cell</th><th>Gas or diesel</th></tr></thead><tbody><tr><td>2018</td><td>1,350</td><td><b>24</b></td><td>1.8%</td><td>212.5 mi</td><td>34</td><td>43</td><td>2</td><td>2</td><td>1,245</td></tr><tr><td>2020</td><td>1,258</td><td><b>38</b></td><td>3.0%</td><td>258.5 mi</td><td>45</td><td>44</td><td>39</td><td>4</td><td>1,088</td></tr><tr><td>2022</td><td>1,321</td><td><b>89</b></td><td>6.7%</td><td>258 mi</td><td>44</td><td>56</td><td>94</td><td>5</td><td>1,033</td></tr><tr><td>2023</td><td>1,330</td><td><b>144</b></td><td>10.8%</td><td>270 mi</td><td>44</td><td>63</td><td>116</td><td>5</td><td>958</td></tr><tr><td>2024</td><td>1,277</td><td><b>266</b></td><td>20.8%</td><td>282.5 mi</td><td>23</td><td>68</td><td>137</td><td>4</td><td>779</td></tr><tr><td>2025</td><td>1,273</td><td><b>326</b></td><td>25.6%</td><td>289 mi</td><td>67</td><td>79</td><td>145</td><td>4</td><td>652</td></tr><tr><td>2026</td><td>1,197</td><td><b>335</b></td><td>28.0%</td><td>297 mi</td><td>32</td><td>100</td><td>134</td><td>4</td><td>592</td></tr><tr><td>2027 (so far)</td><td>851</td><td><b>242</b></td><td>28.4%</td><td>309.5 mi</td><td>22</td><td>70</td><td>99</td><td>1</td><td>417</td></tr></tbody></table></div><p>Listings and production can even move in opposite directions. From model year 2023 to 2024, BEVs rose from 10.8% to 20.8% of the listings. EPA's Automotive Trends Report says BEVs fell from 10% to 7% of all new vehicles in model year 2024.</p><p>The count also depends on how finely a maker's cars are split. Rivian alone has 50 of the 335 listings for 2026. And 17 of the 68 names, such as the Chevrolet Equinox and Porsche Macan, also cover a version with an engine. \"I drive an Equinox\" does not tell you which type it is.</p><p>The 2027 row will grow. Our copy of the file is from November 29, 2026, and more 2027 versions can still be added.</p>"
+    },
+    {
+      "heading": "How can you tell a BEV from a PHEV or a hybrid?",
+      "content": "<p>Look for two openings: a charge port and a fuel door. A BEV has only the port. A PHEV has both. A full or mild hybrid has only the fuel door.</p><ol><li><b>Find the charge port.</b> No port means the car is not a BEV or a PHEV.</li><li><b>Find the fuel door.</b> A port and a gas filler together mean a PHEV.</li><li><b>Read the EPA label.</b> EPA says a BEV's fuel economy is given in MPGe. A PHEV has two values, MPGe on electricity and MPG on gas. A hybrid that cannot plug in shows MPG only.</li><li><b>If it is a hybrid, ask one more question.</b> Can it move on the motor alone? If not, it is a mild hybrid.</li></ol><p>The name is a poor guide. Only 7 of the 32 plug-in hybrids in EPA's 2026 file have \"Plug-in\" or \"PHEV\" in their model name. Four more say just \"Hybrid\", among them the Chrysler Pacifica Hybrid. The other 21 give no hint, such as the BMW X5 xDrive50e, Volvo XC60 T8 and Jeep Wrangler 4xe.</p><div class=\"scroll\"><table><thead><tr><th>Type, 2026 listings</th><th>Words we searched for in the model name</th><th>Listings that have them</th></tr></thead><tbody><tr><td>BEV</td><td>EV (also as in EV6), Electric or Electrified</td><td>49 of 335</td></tr><tr><td>PHEV</td><td>Plug-in or PHEV</td><td>7 of 32</td></tr><tr><td>Full hybrid</td><td>Hybrid or HEV</td><td>55 of 100</td></tr><tr><td>Mild hybrid</td><td>Hybrid, HEV or MHEV</td><td>24 of 134</td></tr></tbody></table></div><p>Even the Toyota Prius and RAV4 are listed without the word hybrid. These are the names in EPA's file, which can differ from the badge on the car.</p><p>If the car has a port, a cord that works on both 120 and 240 volts lets you charge from either kind of outlet.</p>{{product:lectron-explorer-level-1-2-charger}}"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We sorted the EPA and DOE fuel economy dataset by powertrain and priced each car at published average fuel prices. The file is the copy of November 29, 2026. We did not drive or test any car.</p><ul><li><b>Listings.</b> One row in the file is one version of one car in one model year. Rows are not sales, and one model can have many rows. A model name is EPA's own base-model field.</li><li><b>Types.</b> We used EPA's vehicle type field. \"EV\" is a BEV, and flex-fuel cars count as gas. EPA has one hybrid code, so we split it by the words \"Mild Hybrid\" in its engine description. Those words first appear for model year 2018, so our split starts there. One 2021 BMW has the words but no hybrid code, and we left it as gas.</li><li><b>Left out.</b> The 2026 median table leaves out 18 diesels and four fuel cell cars. We found no average hydrogen price to set beside the others. Natural gas and propane cars do not appear in the file after model year 2016.</li><li><b>Fuel prices.</b> AAA averages for December 12, 2026: $3.434 regular, $3.977 midgrade, $4.360 premium. State prices are for regular. Home electricity is the EIA average by state for January to September 2026, 18.19 cents per kWh for the US.</li><li><b>Yearly costs.</b> 15,000 miles, the distance on EPA's fuel cost label, as 50 miles on 300 days. Every BEV mile is priced at the home rate. EPA says its MPGe values include charging losses, and the kWh ratings describe the same energy, so we added none.</li><li><b>Matched pairs.</b> Same make, base model, model year, drive type, EPA size class and body words such as coupe or wagon. We compared the best-rated version on each side. In the \"best version\" rows the engines can differ.</li><li><b>Limits.</b> Costs cover fuel only. They leave out insurance, service, financing, resale value and state fees. A median describes the group, not your car.</li></ul>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/what-is-a-bev-infographic.webp",
+    "width": 1200,
+    "height": 4052,
+    "alt": "Infographic: what a BEV is and how it compares, from EPA data for model year 2026. The median BEV has 297 miles of range and uses 37.2 kWh per 100 miles. A table shows that BEVs plug in and have no fuel tank, plug-in hybrids have both, and full and mild hybrids never plug in. Yearly fuel: gas Equinox $1,908, Equinox EV $849, Niro Hybrid $1,051, Niro Plug-in $923, Niro EV $819. Median full hybrid 37 MPG, mild hybrid 23 MPG. BEV listings rose from 24 in 2018 to 335 in 2026. Payback: Kia EV3 Light 0 years, Equinox EV 5.4 years, Niro EV 46 years.",
+    "caption": "The five types side by side, yearly fuel cost of the same model names, full against mild hybrids, and how long a BEV takes to repay its price."
+  },
+  "faqs": [
+    {
+      "question": "What is the difference between a BEV and an EV?",
+      "answer": "Every BEV is an EV, but not every car called an EV is a BEV. DOE says plug-in hybrids and hybrids are sometimes called electric vehicles too, although they still use liquid fuel. BEV is the exact term for a car with a battery and nothing else to run on."
+    },
+    {
+      "question": "Is a Tesla a BEV?",
+      "answer": "Yes. All 197 Tesla listings in EPA's fuel economy file, from model year 2012 to 2027, are battery electric. None has an engine or is a plug-in hybrid (our analysis of EPA data as of November 2026)."
+    },
+    {
+      "question": "Does a BEV need oil changes?",
+      "answer": "No engine means no engine oil to change. DOE says all-electric vehicles typically need less maintenance than conventional ones, because they have fewer fluids and moving parts and less brake wear. Hybrids and plug-in hybrids keep an engine, so their maintenance is similar to a gas car's."
+    },
+    {
+      "question": "Which BEV has the longest range?",
+      "answer": "For 2026 and 2027, a Lucid Air with 19-inch wheels that EPA lists as G Touring XR, rated 512 miles. The highest rating in the whole file is 520 miles, for the 2022 Lucid Air listed as Dream R. The median 2026 BEV listing is rated 297 miles."
+    },
+    {
+      "question": "Is a hydrogen car a BEV?",
+      "answer": "No. A hydrogen car is an FCEV, a fuel cell electric vehicle. It has an electric motor but makes its electricity on board from hydrogen. EPA's 2026 file has four versions: two Hyundai Nexo, one Toyota Mirai and the Honda CR-V e:FCEV. The Honda is listed as using both electricity and hydrogen."
+    },
+    {
+      "question": "Can you still get a federal tax credit for a BEV?",
+      "answer": "Not for a new one bought today. The IRS says the New Clean Vehicle Credit is not available for vehicles acquired after September 30, 2025. DOE says many states offer their own incentives, so check your state before you sign."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026): every rating, range, vehicle type and count",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "DOE Alternative Fuels Data Center (AFDC): Electric vehicles (BEV, PHEV, HEV and EV as terms; state incentives)",
+      "url": "https://afdc.energy.gov/vehicles/electric"
+    },
+    {
+      "name": "AFDC: How do all-electric cars work?",
+      "url": "https://afdc.energy.gov/vehicles/how-do-all-electric-cars-work"
+    },
+    {
+      "name": "AFDC: Hybrid electric vehicles (mild and full hybrids)",
+      "url": "https://afdc.energy.gov/vehicles/electric-basics-hev"
+    },
+    {
+      "name": "AFDC: Plug-in hybrid electric vehicles",
+      "url": "https://afdc.energy.gov/vehicles/electric-basics-phev"
+    },
+    {
+      "name": "AFDC: How do fuel cell electric vehicles work using hydrogen?",
+      "url": "https://afdc.energy.gov/vehicles/how-do-fuel-cell-electric-cars-work"
+    },
+    {
+      "name": "AFDC: Hydrogen fueling stations",
+      "url": "https://afdc.energy.gov/fuels/hydrogen-stations"
+    },
+    {
+      "name": "AFDC: Maintenance and safety of electric vehicles",
+      "url": "https://afdc.energy.gov/vehicles/electric-maintenance"
+    },
+    {
+      "name": "AFDC: Electric vehicle charging stations (miles of range per hour)",
+      "url": "https://afdc.energy.gov/fuels/electricity-stations"
+    },
+    {
+      "name": "EPA: Highlights of the Automotive Trends Report (BEV share of new vehicles, model year 2024)",
+      "url": "https://www.epa.gov/automotive-trends/highlights-automotive-trends-report"
+    },
+    {
+      "name": "EPA Green Vehicle Guide: Electric and plug-in hybrid electric vehicles (MPGe and MPG values)",
+      "url": "https://www.epa.gov/greenvehicles/electric-plug-hybrid-electric-vehicles"
+    },
+    {
+      "name": "EPA: Plug-in hybrid vehicle label (15,000 miles per year)",
+      "url": "https://www.epa.gov/fueleconomy/interactive-version-plug-hybrid-electric-vehicle-label"
+    },
+    {
+      "name": "EPA Green Vehicle Guide: Fuel economy and EV range testing (charging losses)",
+      "url": "https://www.epa.gov/greenvehicles/fuel-economy-and-ev-range-testing"
+    },
+    {
+      "name": "AAA: State gas price averages, as of December 12, 2026",
+      "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+    },
+    {
+      "name": "EIA Electric Power Monthly, table 5.6.B: average residential electricity price by state, January to September 2026",
+      "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b"
+    },
+    {
+      "name": "Kia: 2027 Niro Hybrid, starting MSRP and MPG, read December 25, 2026",
+      "url": "https://www.kia.com/us/en/niro"
+    },
+    {
+      "name": "Kia: 2026 Niro EV, starting MSRP and range, read December 25, 2026",
+      "url": "https://www.kia.com/us/en/niro-ev"
+    },
+    {
+      "name": "Kia: 2027 EV3, starting MSRP and range, read December 25, 2026",
+      "url": "https://www.kia.com/us/en/ev3"
+    },
+    {
+      "name": "Chevrolet: 2027 Equinox, starting price, read December 25, 2026",
+      "url": "https://www.chevrolet.com/suvs/equinox"
+    },
+    {
+      "name": "Chevrolet: 2027 Equinox EV, starting price, read December 25, 2026",
+      "url": "https://www.chevrolet.com/electric/equinox-ev"
+    },
+    {
+      "name": "IRS: Credits for new clean vehicles, read December 25, 2026",
+      "url": "https://www.irs.gov/credits-deductions/credits-for-new-clean-vehicles-purchased-in-2023-or-after"
+    },
+    {
+      "name": "Counts, medians, matched pairs, yearly costs and payback times: Get Eco Driver analysis of the EPA, AAA and EIA data"
+    }
+  ]
+}

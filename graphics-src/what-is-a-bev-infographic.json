@@ -1,0 +1,204 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/what-is-a-bev-infographic.webp",
+  "slug": "what-is-a-bev",
+  "kicker": "What is a BEV?",
+  "title": "BEV, PHEV, hybrid or mild hybrid: what the data shows",
+  "subtitle": "All 1,197 listings for 2026 in EPA's fuel economy file, sorted by type.",
+  "hero": {
+    "value": "297 mi",
+    "label": "median range of a 2026 battery electric vehicle (BEV) on one full charge",
+    "note": "335 listings in EPA data. They use a median 37.2 kWh per 100 miles (our analysis)."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "The five types",
+      "icon": "layers",
+      "columns": [
+        "Type",
+        "Plugs in",
+        "Fuel tank",
+        "What moves it"
+      ],
+      "rows": [
+        [
+          "BEV, battery electric",
+          "Yes",
+          "No",
+          "Motor only"
+        ],
+        [
+          "PHEV, plug-in hybrid",
+          "Yes",
+          "Gas",
+          "Motor and engine"
+        ],
+        [
+          "HEV, full hybrid",
+          "No",
+          "Gas",
+          "Engine and motor"
+        ],
+        [
+          "MHEV, mild hybrid",
+          "No",
+          "Gas",
+          "Engine, motor helps"
+        ],
+        [
+          "FCEV, fuel cell",
+          "Rarely",
+          "Hydrogen",
+          "Motor only"
+        ]
+      ],
+      "note": "Definitions: US Department of Energy and EPA."
+    },
+    {
+      "type": "bars",
+      "title": "Yearly fuel cost, same model name",
+      "icon": "dollar",
+      "unit": "",
+      "max": 2100,
+      "items": [
+        {
+          "label": "Equinox gas FWD, 2027",
+          "value": 1908,
+          "text": "$1,908",
+          "tone": "red"
+        },
+        {
+          "label": "Equinox EV FWD, 2027",
+          "value": 849,
+          "text": "$849",
+          "tone": "green"
+        },
+        {
+          "label": "Niro Hybrid, 2026",
+          "value": 1051,
+          "text": "$1,051",
+          "tone": "amber"
+        },
+        {
+          "label": "Niro Plug-in, 2026",
+          "value": 923,
+          "text": "$923",
+          "tone": "blue"
+        },
+        {
+          "label": "Niro EV, 2026",
+          "value": 819,
+          "text": "$819",
+          "tone": "green"
+        }
+      ],
+      "note": "15,000 miles, home charging, US average prices. Plug-in: 50 miles a day, starting full (our arithmetic)."
+    },
+    {
+      "type": "compare",
+      "title": "Two very different hybrids",
+      "icon": "car",
+      "left": {
+        "title": "Full hybrid, 2026",
+        "icon": "check",
+        "value": "37 MPG",
+        "points": [
+          "Can drive short distances on the motor",
+          "100 EPA listings",
+          "19 of them on premium gas"
+        ]
+      },
+      "right": {
+        "title": "Mild hybrid, 2026",
+        "icon": "alert",
+        "value": "23 MPG",
+        "points": [
+          "Cannot drive on electricity alone",
+          "134 EPA listings",
+          "125 of them on premium gas"
+        ]
+      },
+      "note": "Median combined MPG. The median gas listing is rated 21 MPG."
+    },
+    {
+      "type": "bars",
+      "title": "BEV listings in EPA's file",
+      "icon": "spark",
+      "unit": "",
+      "max": 380,
+      "items": [
+        {
+          "label": "Model year 2018",
+          "value": 24,
+          "text": "24",
+          "tone": "blue"
+        },
+        {
+          "label": "Model year 2020",
+          "value": 38,
+          "text": "38",
+          "tone": "blue"
+        },
+        {
+          "label": "Model year 2022",
+          "value": 89,
+          "text": "89",
+          "tone": "blue"
+        },
+        {
+          "label": "Model year 2024",
+          "value": 266,
+          "text": "266",
+          "tone": "blue"
+        },
+        {
+          "label": "Model year 2026",
+          "value": 335,
+          "text": "335",
+          "tone": "blue"
+        }
+      ],
+      "note": "Listings are not sales. In model year 2024, listings rose while BEVs fell from 10% to 7% of new vehicles built (EPA)."
+    },
+    {
+      "type": "stats",
+      "title": "Does a BEV repay its price?",
+      "icon": "clock",
+      "items": [
+        {
+          "value": "0 years",
+          "label": "Kia EV3 Light against the Niro Hybrid, same price",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "5.4 years",
+          "label": "Chevrolet Equinox EV against the gas Equinox",
+          "icon": "dollar",
+          "tone": "blue"
+        },
+        {
+          "value": "46 years",
+          "label": "Kia Niro EV against the newer Niro Hybrid",
+          "icon": "alert",
+          "tone": "red"
+        }
+      ],
+      "note": "Starting prices on kia.com and chevrolet.com, December 25, 2026. Fuel savings only (our arithmetic)."
+    },
+    {
+      "type": "fact",
+      "title": "The name may not tell you",
+      "icon": "eye",
+      "tone": "amber",
+      "text": "Of the 32 plug-in hybrids in the 2026 file, 25 are listed without the words Plug‑in or PHEV. Look for a charge port and a fuel door instead."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (copy of November 29, 2026)",
+    "AAA gas prices, December 12, 2026",
+    "EIA table 5.6.B, residential, January-September 2026",
+    "AFDC; EPA Automotive Trends Report; kia.com; chevrolet.com"
+  ]
+}
