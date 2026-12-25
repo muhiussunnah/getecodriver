@@ -1,0 +1,2603 @@
+{
+  "slug": "hyundai-maintenance-schedule",
+  "title": "Hyundai Maintenance Schedule by Mileage, Model and Engine",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "calculator": "service-interval",
+  "calculatorOptions": {
+    "title": "Hyundai service interval calculator",
+    "help": "Pick your Hyundai and engine. The list puts what is due first, by miles and by date. Enter the odometer and date of the last service, the odometer now, your miles a month and the date the car was first used. For one item, choose it and enter when that item was last done.",
+    "note": "Intervals are from Hyundai's US web owner's manuals for the model year shown, read on December 25, 2026. The list assumes earlier services were done on time. Another model year can differ, so check your own manual.",
+    "make": "Hyundai",
+    "model": "Elantra 2.0",
+    "item": "all",
+    "driving": "normal",
+    "lastMiles": 40000,
+    "monthsAgo": 5,
+    "odometer": 45000,
+    "milesPerMonth": 1000,
+    "carAgeMonths": 45,
+    "items": [
+      {
+        "make": "Hyundai",
+        "model": "Elantra 2.0",
+        "years": "2026",
+        "item": "engine-oil",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sABCDEFGHIJKL",
+        "severeAfterMiles": 100000,
+        "source": "2026 Elantra web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 2.0",
+        "years": "2026",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Elantra web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 2.0",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 16000,
+        "normalMonths": 24,
+        "source": "2026 Elantra web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 2.0",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "normalMiles": 24000,
+        "normalMonths": 36,
+        "source": "2026 Elantra web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 2.0",
+        "years": "2026",
+        "item": "brake-fluid",
+        "normalMiles": 48000,
+        "normalMonths": 48,
+        "source": "2026 Elantra web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 2.0",
+        "years": "2026",
+        "item": "spark-plugs",
+        "normalMiles": 96000,
+        "source": "2026 Elantra web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 2.0",
+        "years": "2026",
+        "item": "engine-coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2026 Elantra web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 2.0",
+        "years": "2026",
+        "item": "drive-belts",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "firstMiles": 48000,
+        "firstMonths": 72,
+        "source": "2026 Elantra web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 2.0",
+        "years": "2026",
+        "item": "dct-fluid",
+        "noService": true,
+        "severeMiles": 80000,
+        "severeWhen": "sCDFGHIJ",
+        "severeAfterMiles": 100000,
+        "source": "2026 Elantra web manual",
+        "note": "The manual lists this fluid as \"if equipped\". Follow the line for the gearbox your car has."
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 2.0",
+        "years": "2026",
+        "item": "ivt-fluid",
+        "noService": true,
+        "severeMiles": 60000,
+        "severeWhen": "sACDEFGHIK",
+        "severeAfterMiles": 100000,
+        "source": "2026 Elantra web manual",
+        "note": "The manual lists this fluid as \"if equipped\". Follow the line for the gearbox your car has."
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 2.0",
+        "years": "2026",
+        "item": "12v-battery",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Elantra web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 1.6T",
+        "years": "2026",
+        "item": "engine-oil",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHIL",
+        "severeAfterMiles": 100000,
+        "source": "2026 Elantra web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 1.6T",
+        "years": "2026",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Elantra web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 1.6T",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 16000,
+        "normalMonths": 24,
+        "source": "2026 Elantra web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 1.6T",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "normalMiles": 24000,
+        "normalMonths": 36,
+        "source": "2026 Elantra web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 1.6T",
+        "years": "2026",
+        "item": "brake-fluid",
+        "normalMiles": 48000,
+        "normalMonths": 48,
+        "source": "2026 Elantra web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 1.6T",
+        "years": "2026",
+        "item": "spark-plugs",
+        "normalMiles": 48000,
+        "source": "2026 Elantra web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 1.6T",
+        "years": "2026",
+        "item": "engine-coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2026 Elantra web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 1.6T",
+        "years": "2026",
+        "item": "drive-belts",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "firstMiles": 48000,
+        "firstMonths": 72,
+        "source": "2026 Elantra web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 1.6T",
+        "years": "2026",
+        "item": "dct-fluid",
+        "noService": true,
+        "severeMiles": 80000,
+        "severeWhen": "sCDFGHIJ",
+        "severeAfterMiles": 100000,
+        "source": "2026 Elantra web manual",
+        "note": "The manual lists this fluid as \"if equipped\". Follow the line for the gearbox your car has."
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 1.6T",
+        "years": "2026",
+        "item": "ivt-fluid",
+        "noService": true,
+        "severeMiles": 60000,
+        "severeWhen": "sACDEFGHIK",
+        "severeAfterMiles": 100000,
+        "source": "2026 Elantra web manual",
+        "note": "The manual lists this fluid as \"if equipped\". Follow the line for the gearbox your car has."
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 1.6T",
+        "years": "2026",
+        "item": "12v-battery",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Elantra web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5",
+        "years": "2027",
+        "item": "engine-oil",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHIL",
+        "severeAfterMiles": 100000,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5",
+        "years": "2027",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "normalMiles": 16000,
+        "normalMonths": 24,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "normalMiles": 24000,
+        "normalMonths": 36,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5",
+        "years": "2027",
+        "item": "brake-fluid",
+        "normalMiles": 48000,
+        "normalMonths": 48,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5",
+        "years": "2027",
+        "item": "spark-plugs",
+        "normalMiles": 96000,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5",
+        "years": "2027",
+        "item": "engine-coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5",
+        "years": "2027",
+        "item": "drive-belts",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "firstMiles": 48000,
+        "firstMonths": 72,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5",
+        "years": "2027",
+        "item": "transmission-fluid",
+        "noService": true,
+        "severeMiles": 60000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5",
+        "years": "2027",
+        "item": "awd-check",
+        "normalMiles": 32000,
+        "normalMonths": 48,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5",
+        "years": "2027",
+        "item": "awd-oils",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCDEGHIJ",
+        "severeAfterMiles": 100000,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5",
+        "years": "2027",
+        "item": "12v-battery",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5T",
+        "years": "2027",
+        "item": "engine-oil",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHIL",
+        "severeAfterMiles": 100000,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5T",
+        "years": "2027",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5T",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "normalMiles": 16000,
+        "normalMonths": 24,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5T",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "normalMiles": 24000,
+        "normalMonths": 36,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5T",
+        "years": "2027",
+        "item": "brake-fluid",
+        "normalMiles": 48000,
+        "normalMonths": 48,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5T",
+        "years": "2027",
+        "item": "spark-plugs",
+        "normalMiles": 48000,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5T",
+        "years": "2027",
+        "item": "engine-coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5T",
+        "years": "2027",
+        "item": "drive-belts",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "firstMiles": 48000,
+        "firstMonths": 72,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5T",
+        "years": "2027",
+        "item": "transmission-check",
+        "normalMiles": 32000,
+        "normalMonths": 48,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5T",
+        "years": "2027",
+        "item": "dct-fluid",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACDEFGHIJK",
+        "severeAfterMiles": 100000,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5T",
+        "years": "2027",
+        "item": "awd-check",
+        "normalMiles": 32000,
+        "normalMonths": 48,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5T",
+        "years": "2027",
+        "item": "awd-oils",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCDEGHIJ",
+        "severeAfterMiles": 100000,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5T",
+        "years": "2027",
+        "item": "12v-battery",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2027 Sonata web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata Hybrid",
+        "years": "2027",
+        "item": "engine-oil",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 3000,
+        "severeMonths": 6,
+        "severeWhen": "sABCDEFGHIJKL",
+        "severeAfterMiles": 100000,
+        "source": "2027 Sonata Hybrid web manual",
+        "note": "The severe table says 3,000 miles. A footnote in the same manual says 5,000 miles for lower-grade oil."
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata Hybrid",
+        "years": "2027",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2027 Sonata Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata Hybrid",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "normalMiles": 16000,
+        "normalMonths": 24,
+        "source": "2027 Sonata Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata Hybrid",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "normalMiles": 24000,
+        "normalMonths": 36,
+        "source": "2027 Sonata Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata Hybrid",
+        "years": "2027",
+        "item": "brake-fluid",
+        "normalMiles": 48000,
+        "normalMonths": 48,
+        "source": "2027 Sonata Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata Hybrid",
+        "years": "2027",
+        "item": "spark-plugs",
+        "normalMiles": 100000,
+        "source": "2027 Sonata Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata Hybrid",
+        "years": "2027",
+        "item": "engine-coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2027 Sonata Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata Hybrid",
+        "years": "2027",
+        "item": "hsg-belt",
+        "normalMiles": 64000,
+        "normalMonths": 48,
+        "severeMiles": 30000,
+        "severeMonths": 24,
+        "severeWhen": "sBCDEIK",
+        "severeAfterMiles": 100000,
+        "source": "2027 Sonata Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata Hybrid",
+        "years": "2027",
+        "item": "transmission-fluid",
+        "noService": true,
+        "severeMiles": 62000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000,
+        "source": "2027 Sonata Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata Hybrid",
+        "years": "2027",
+        "item": "12v-battery",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2027 Sonata Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 2.0",
+        "years": "2026",
+        "item": "engine-oil",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sABCDEFGHIJKL",
+        "severeAfterMiles": 100000,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 2.0",
+        "years": "2026",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 2.0",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 16000,
+        "normalMonths": 24,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 2.0",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "normalMiles": 24000,
+        "normalMonths": 36,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 2.0",
+        "years": "2026",
+        "item": "brake-fluid",
+        "normalMiles": 48000,
+        "normalMonths": 48,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 2.0",
+        "years": "2026",
+        "item": "spark-plugs",
+        "normalMiles": 96000,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 2.0",
+        "years": "2026",
+        "item": "engine-coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 2.0",
+        "years": "2026",
+        "item": "drive-belts",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "firstMiles": 48000,
+        "firstMonths": 72,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 2.0",
+        "years": "2026",
+        "item": "ivt-fluid",
+        "noService": true,
+        "severeMiles": 55000,
+        "severeWhen": "sACDEFGHIK",
+        "severeAfterMiles": 100000,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 2.0",
+        "years": "2026",
+        "item": "awd-check",
+        "normalMiles": 32000,
+        "normalMonths": 48,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 2.0",
+        "years": "2026",
+        "item": "awd-oils",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCDEGHIJ",
+        "severeAfterMiles": 100000,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 2.0",
+        "years": "2026",
+        "item": "12v-battery",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 1.6T",
+        "years": "2026",
+        "item": "engine-oil",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHIL",
+        "severeAfterMiles": 100000,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 1.6T",
+        "years": "2026",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 1.6T",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 16000,
+        "normalMonths": 24,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 1.6T",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "normalMiles": 24000,
+        "normalMonths": 36,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 1.6T",
+        "years": "2026",
+        "item": "brake-fluid",
+        "normalMiles": 48000,
+        "normalMonths": 48,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 1.6T",
+        "years": "2026",
+        "item": "spark-plugs",
+        "normalMiles": 48000,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 1.6T",
+        "years": "2026",
+        "item": "engine-coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 1.6T",
+        "years": "2026",
+        "item": "drive-belts",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "firstMiles": 48000,
+        "firstMonths": 72,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 1.6T",
+        "years": "2026",
+        "item": "transmission-fluid",
+        "noService": true,
+        "severeMiles": 60000,
+        "severeWhen": "sACEFGI",
+        "severeAfterMiles": 100000,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 1.6T",
+        "years": "2026",
+        "item": "awd-check",
+        "normalMiles": 32000,
+        "normalMonths": 48,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 1.6T",
+        "years": "2026",
+        "item": "awd-oils",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCDEGHIJ",
+        "severeAfterMiles": 100000,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 1.6T",
+        "years": "2026",
+        "item": "12v-battery",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Kona web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona Electric",
+        "years": "2026",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Kona Electric web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona Electric",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 16000,
+        "normalMonths": 24,
+        "source": "2026 Kona Electric web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona Electric",
+        "years": "2026",
+        "item": "brake-fluid",
+        "normalMiles": 48000,
+        "normalMonths": 48,
+        "source": "2026 Kona Electric web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona Electric",
+        "years": "2026",
+        "item": "coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2026 Kona Electric web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona Electric",
+        "years": "2026",
+        "item": "reducer-check",
+        "normalMiles": 32000,
+        "normalMonths": 48,
+        "source": "2026 Kona Electric web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona Electric",
+        "years": "2026",
+        "item": "reducer-fluid",
+        "noService": true,
+        "severeMiles": 80000,
+        "severeWhen": "sCEHI",
+        "source": "2026 Kona Electric web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona Electric",
+        "years": "2026",
+        "item": "12v-battery",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Kona Electric web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson",
+        "years": "2026",
+        "item": "engine-oil",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHIL",
+        "severeAfterMiles": 100000,
+        "source": "2026 Tucson web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson",
+        "years": "2026",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Tucson web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 16000,
+        "normalMonths": 24,
+        "source": "2026 Tucson web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "normalMiles": 24000,
+        "normalMonths": 36,
+        "source": "2026 Tucson web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson",
+        "years": "2026",
+        "item": "brake-fluid",
+        "normalMiles": 48000,
+        "normalMonths": 48,
+        "source": "2026 Tucson web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson",
+        "years": "2026",
+        "item": "spark-plugs",
+        "normalMiles": 96000,
+        "source": "2026 Tucson web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson",
+        "years": "2026",
+        "item": "engine-coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2026 Tucson web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson",
+        "years": "2026",
+        "item": "drive-belts",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "firstMiles": 48000,
+        "firstMonths": 72,
+        "source": "2026 Tucson web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson",
+        "years": "2026",
+        "item": "transmission-fluid",
+        "noService": true,
+        "severeMiles": 60000,
+        "severeWhen": "sACEFGHIK",
+        "severeAfterMiles": 100000,
+        "source": "2026 Tucson web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson",
+        "years": "2026",
+        "item": "awd-check",
+        "normalMiles": 32000,
+        "normalMonths": 48,
+        "source": "2026 Tucson web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson",
+        "years": "2026",
+        "item": "awd-oils",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCDEGHIJ",
+        "severeAfterMiles": 100000,
+        "source": "2026 Tucson web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson",
+        "years": "2026",
+        "item": "12v-battery",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Tucson web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Hybrid",
+        "years": "2026",
+        "item": "engine-oil",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHIL",
+        "severeAfterMiles": 100000,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Hybrid",
+        "years": "2026",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Hybrid",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 16000,
+        "normalMonths": 24,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Hybrid",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "normalMiles": 24000,
+        "normalMonths": 36,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Hybrid",
+        "years": "2026",
+        "item": "brake-fluid",
+        "normalMiles": 48000,
+        "normalMonths": 48,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Hybrid",
+        "years": "2026",
+        "item": "spark-plugs",
+        "normalMiles": 48000,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Hybrid",
+        "years": "2026",
+        "item": "engine-coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Hybrid",
+        "years": "2026",
+        "item": "inverter-coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Hybrid",
+        "years": "2026",
+        "item": "hsg-belt",
+        "normalMiles": 64000,
+        "normalMonths": 48,
+        "severeMiles": 30000,
+        "severeMonths": 24,
+        "severeWhen": "sBCDEIK",
+        "severeAfterMiles": 100000,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Hybrid",
+        "years": "2026",
+        "item": "transmission-fluid",
+        "noService": true,
+        "severeMiles": 60000,
+        "severeWhen": "sACDEFGHIK",
+        "severeAfterMiles": 100000,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Hybrid",
+        "years": "2026",
+        "item": "awd-check",
+        "normalMiles": 32000,
+        "normalMonths": 48,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Hybrid",
+        "years": "2026",
+        "item": "awd-oils",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCDEGHIJ",
+        "severeAfterMiles": 100000,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Plug-in Hybrid",
+        "years": "2026",
+        "item": "engine-oil",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHIL",
+        "severeAfterMiles": 100000,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Plug-in Hybrid",
+        "years": "2026",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Plug-in Hybrid",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 16000,
+        "normalMonths": 24,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Plug-in Hybrid",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "normalMiles": 24000,
+        "normalMonths": 36,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Plug-in Hybrid",
+        "years": "2026",
+        "item": "brake-fluid",
+        "normalMiles": 48000,
+        "normalMonths": 48,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Plug-in Hybrid",
+        "years": "2026",
+        "item": "spark-plugs",
+        "normalMiles": 48000,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Plug-in Hybrid",
+        "years": "2026",
+        "item": "engine-coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Plug-in Hybrid",
+        "years": "2026",
+        "item": "inverter-coolant",
+        "normalMiles": 35000,
+        "normalMonths": 36,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Plug-in Hybrid",
+        "years": "2026",
+        "item": "hsg-belt",
+        "normalMiles": 64000,
+        "normalMonths": 48,
+        "severeMiles": 30000,
+        "severeMonths": 24,
+        "severeWhen": "sBCDEIK",
+        "severeAfterMiles": 100000,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Plug-in Hybrid",
+        "years": "2026",
+        "item": "transmission-fluid",
+        "noService": true,
+        "severeMiles": 60000,
+        "severeWhen": "sACDEFGHIK",
+        "severeAfterMiles": 100000,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Plug-in Hybrid",
+        "years": "2026",
+        "item": "awd-check",
+        "normalMiles": 32000,
+        "normalMonths": 48,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Plug-in Hybrid",
+        "years": "2026",
+        "item": "awd-oils",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCDEGHIJ",
+        "severeAfterMiles": 100000,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Plug-in Hybrid",
+        "years": "2026",
+        "item": "12v-battery",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Tucson Hybrid and Plug-in Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5",
+        "years": "2026",
+        "item": "engine-oil",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHIL",
+        "severeAfterMiles": 100000,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5",
+        "years": "2026",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 16000,
+        "normalMonths": 24,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "normalMiles": 24000,
+        "normalMonths": 36,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5",
+        "years": "2026",
+        "item": "brake-fluid",
+        "normalMiles": 48000,
+        "normalMonths": 48,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5",
+        "years": "2026",
+        "item": "spark-plugs",
+        "normalMiles": 96000,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5",
+        "years": "2026",
+        "item": "engine-coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5",
+        "years": "2026",
+        "item": "drive-belts",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "firstMiles": 48000,
+        "firstMonths": 72,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5",
+        "years": "2026",
+        "item": "transmission-fluid",
+        "noService": true,
+        "severeMiles": 60000,
+        "severeWhen": "sACEFGHIK",
+        "severeAfterMiles": 100000,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5",
+        "years": "2026",
+        "item": "awd-check",
+        "normalMiles": 32000,
+        "normalMonths": 48,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5",
+        "years": "2026",
+        "item": "awd-oils",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCDEGHIJ",
+        "severeAfterMiles": 100000,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5",
+        "years": "2026",
+        "item": "12v-battery",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5T",
+        "years": "2026",
+        "item": "engine-oil",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHIL",
+        "severeAfterMiles": 100000,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5T",
+        "years": "2026",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5T",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 16000,
+        "normalMonths": 24,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5T",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "normalMiles": 24000,
+        "normalMonths": 36,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5T",
+        "years": "2026",
+        "item": "brake-fluid",
+        "normalMiles": 48000,
+        "normalMonths": 48,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5T",
+        "years": "2026",
+        "item": "spark-plugs",
+        "normalMiles": 48000,
+        "normalMonths": 72,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5T",
+        "years": "2026",
+        "item": "engine-coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5T",
+        "years": "2026",
+        "item": "drive-belts",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "firstMiles": 48000,
+        "firstMonths": 72,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5T",
+        "years": "2026",
+        "item": "transmission-fluid",
+        "noService": true,
+        "severeMiles": 60000,
+        "severeWhen": "sACEFGHIK",
+        "severeAfterMiles": 100000,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5T",
+        "years": "2026",
+        "item": "awd-check",
+        "normalMiles": 32000,
+        "normalMonths": 48,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5T",
+        "years": "2026",
+        "item": "awd-oils",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCDEGHIJ",
+        "severeAfterMiles": 100000,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5T",
+        "years": "2026",
+        "item": "12v-battery",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Santa Cruz web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe",
+        "years": "2027",
+        "item": "engine-oil",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHIL",
+        "severeAfterMiles": 100000,
+        "source": "2027 Santa Fe web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe",
+        "years": "2027",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2027 Santa Fe web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "normalMiles": 16000,
+        "normalMonths": 24,
+        "source": "2027 Santa Fe web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "normalMiles": 24000,
+        "normalMonths": 36,
+        "source": "2027 Santa Fe web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe",
+        "years": "2027",
+        "item": "brake-fluid",
+        "normalMiles": 48000,
+        "normalMonths": 48,
+        "source": "2027 Santa Fe web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe",
+        "years": "2027",
+        "item": "spark-plugs",
+        "normalMiles": 48000,
+        "source": "2027 Santa Fe web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe",
+        "years": "2027",
+        "item": "engine-coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2027 Santa Fe web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe",
+        "years": "2027",
+        "item": "drive-belts",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "firstMiles": 48000,
+        "firstMonths": 72,
+        "source": "2027 Santa Fe web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe",
+        "years": "2027",
+        "item": "transmission-fluid",
+        "noService": true,
+        "severeMiles": 60000,
+        "severeWhen": "sCEFGHIJK",
+        "severeAfterMiles": 100000,
+        "source": "2027 Santa Fe web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe",
+        "years": "2027",
+        "item": "awd-check",
+        "normalMiles": 32000,
+        "normalMonths": 48,
+        "source": "2027 Santa Fe web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe",
+        "years": "2027",
+        "item": "awd-oils",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCDEGHIJ",
+        "severeAfterMiles": 100000,
+        "source": "2027 Santa Fe web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe",
+        "years": "2027",
+        "item": "12v-battery",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2027 Santa Fe web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe Hybrid",
+        "years": "2027",
+        "item": "engine-oil",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHIL",
+        "severeAfterMiles": 100000,
+        "source": "2027 Santa Fe Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe Hybrid",
+        "years": "2027",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2027 Santa Fe Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe Hybrid",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "normalMiles": 16000,
+        "normalMonths": 24,
+        "source": "2027 Santa Fe Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe Hybrid",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "normalMiles": 24000,
+        "normalMonths": 36,
+        "source": "2027 Santa Fe Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe Hybrid",
+        "years": "2027",
+        "item": "brake-fluid",
+        "normalMiles": 48000,
+        "normalMonths": 48,
+        "source": "2027 Santa Fe Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe Hybrid",
+        "years": "2027",
+        "item": "spark-plugs",
+        "normalMiles": 48000,
+        "source": "2027 Santa Fe Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe Hybrid",
+        "years": "2027",
+        "item": "engine-coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2027 Santa Fe Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe Hybrid",
+        "years": "2027",
+        "item": "inverter-coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2027 Santa Fe Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe Hybrid",
+        "years": "2027",
+        "item": "hsg-belt",
+        "normalMiles": 64000,
+        "normalMonths": 48,
+        "severeMiles": 30000,
+        "severeMonths": 24,
+        "severeWhen": "sBCDEIK",
+        "severeAfterMiles": 100000,
+        "source": "2027 Santa Fe Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe Hybrid",
+        "years": "2027",
+        "item": "transmission-fluid",
+        "noService": true,
+        "severeMiles": 60000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000,
+        "source": "2027 Santa Fe Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe Hybrid",
+        "years": "2027",
+        "item": "awd-check",
+        "normalMiles": 32000,
+        "normalMonths": 48,
+        "source": "2027 Santa Fe Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe Hybrid",
+        "years": "2027",
+        "item": "awd-oils",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCDEGHIJ",
+        "severeAfterMiles": 100000,
+        "source": "2027 Santa Fe Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe Hybrid",
+        "years": "2027",
+        "item": "12v-battery",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2027 Santa Fe Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.5",
+        "years": "2027",
+        "item": "engine-oil",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sABCDEFGHIJKL",
+        "severeAfterMiles": 100000,
+        "source": "2027 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.5",
+        "years": "2027",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2027 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.5",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "normalMiles": 16000,
+        "normalMonths": 24,
+        "source": "2027 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.5",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "normalMiles": 24000,
+        "normalMonths": 36,
+        "source": "2027 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.5",
+        "years": "2027",
+        "item": "brake-fluid",
+        "normalMiles": 48000,
+        "normalMonths": 48,
+        "source": "2027 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.5",
+        "years": "2027",
+        "item": "spark-plugs",
+        "normalMiles": 96000,
+        "source": "2027 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.5",
+        "years": "2027",
+        "item": "engine-coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2027 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.5",
+        "years": "2027",
+        "item": "drive-belts",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "firstMiles": 48000,
+        "firstMonths": 72,
+        "source": "2027 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.5",
+        "years": "2027",
+        "item": "transmission-fluid",
+        "noService": true,
+        "severeMiles": 60000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000,
+        "source": "2027 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.5",
+        "years": "2027",
+        "item": "awd-check",
+        "normalMiles": 32000,
+        "normalMonths": 48,
+        "source": "2027 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.5",
+        "years": "2027",
+        "item": "awd-oils",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCDEGHIJ",
+        "severeAfterMiles": 100000,
+        "source": "2027 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.5",
+        "years": "2027",
+        "item": "12v-battery",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2027 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade Hybrid",
+        "years": "2027",
+        "item": "engine-oil",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sABCDEFGHIJKL",
+        "severeAfterMiles": 100000,
+        "source": "2027 Palisade Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade Hybrid",
+        "years": "2027",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2027 Palisade Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade Hybrid",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "normalMiles": 16000,
+        "normalMonths": 24,
+        "source": "2027 Palisade Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade Hybrid",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "normalMiles": 24000,
+        "normalMonths": 36,
+        "source": "2027 Palisade Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade Hybrid",
+        "years": "2027",
+        "item": "brake-fluid",
+        "normalMiles": 48000,
+        "normalMonths": 48,
+        "source": "2027 Palisade Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade Hybrid",
+        "years": "2027",
+        "item": "spark-plugs",
+        "normalMiles": 48000,
+        "source": "2027 Palisade Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade Hybrid",
+        "years": "2027",
+        "item": "engine-coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2027 Palisade Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade Hybrid",
+        "years": "2027",
+        "item": "inverter-coolant",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2027 Palisade Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade Hybrid",
+        "years": "2027",
+        "item": "drive-belts",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "firstMiles": 48000,
+        "firstMonths": 72,
+        "source": "2027 Palisade Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade Hybrid",
+        "years": "2027",
+        "item": "transmission-fluid",
+        "noService": true,
+        "severeMiles": 60000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000,
+        "source": "2027 Palisade Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade Hybrid",
+        "years": "2027",
+        "item": "awd-check",
+        "normalMiles": 32000,
+        "normalMonths": 48,
+        "source": "2027 Palisade Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade Hybrid",
+        "years": "2027",
+        "item": "awd-oils",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCDEGHIJ",
+        "severeAfterMiles": 100000,
+        "source": "2027 Palisade Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade Hybrid",
+        "years": "2027",
+        "item": "12v-battery",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2027 Palisade Hybrid web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 5",
+        "years": "2026",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Ioniq 5 web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 5",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 16000,
+        "normalMonths": 24,
+        "source": "2026 Ioniq 5 web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 5",
+        "years": "2026",
+        "item": "brake-fluid",
+        "normalMiles": 48000,
+        "normalMonths": 48,
+        "source": "2026 Ioniq 5 web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 5",
+        "years": "2026",
+        "item": "coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2026 Ioniq 5 web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 5",
+        "years": "2026",
+        "item": "reducer-check",
+        "normalMiles": 32000,
+        "normalMonths": 48,
+        "source": "2026 Ioniq 5 web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 5",
+        "years": "2026",
+        "item": "reducer-fluid",
+        "noService": true,
+        "severeMiles": 80000,
+        "severeWhen": "sCEHI",
+        "source": "2026 Ioniq 5 web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 5",
+        "years": "2026",
+        "item": "12v-battery",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Ioniq 5 web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 5 N",
+        "years": "2026",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Ioniq 5 N web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 5 N",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 16000,
+        "normalMonths": 24,
+        "source": "2026 Ioniq 5 N web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 5 N",
+        "years": "2026",
+        "item": "brake-fluid",
+        "normalMiles": 48000,
+        "normalMonths": 48,
+        "source": "2026 Ioniq 5 N web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 5 N",
+        "years": "2026",
+        "item": "coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2026 Ioniq 5 N web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 5 N",
+        "years": "2026",
+        "item": "reducer-check",
+        "normalMiles": 32000,
+        "normalMonths": 48,
+        "source": "2026 Ioniq 5 N web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 5 N",
+        "years": "2026",
+        "item": "reducer-fluid",
+        "noService": true,
+        "severeMiles": 80000,
+        "severeWhen": "sCEHI",
+        "source": "2026 Ioniq 5 N web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 5 N",
+        "years": "2026",
+        "item": "12v-battery",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2026 Ioniq 5 N web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 6",
+        "years": "2025",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2025 Ioniq 6 web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 6",
+        "years": "2025",
+        "item": "cabin-air-filter",
+        "normalMiles": 16000,
+        "normalMonths": 24,
+        "source": "2025 Ioniq 6 web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 6",
+        "years": "2025",
+        "item": "brake-fluid",
+        "normalMiles": 60000,
+        "normalMonths": 48,
+        "source": "2025 Ioniq 6 web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 6",
+        "years": "2025",
+        "item": "coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2025 Ioniq 6 web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 6",
+        "years": "2025",
+        "item": "reducer-check",
+        "normalMiles": 32000,
+        "normalMonths": 48,
+        "source": "2025 Ioniq 6 web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 6",
+        "years": "2025",
+        "item": "reducer-fluid",
+        "noService": true,
+        "severeMiles": 80000,
+        "severeWhen": "sCEHI",
+        "source": "2025 Ioniq 6 web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 6",
+        "years": "2025",
+        "item": "12v-battery",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2025 Ioniq 6 web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.8",
+        "years": "2025",
+        "item": "engine-oil",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sABCDEFGHIJKL",
+        "severeAfterMiles": 100000,
+        "source": "2025 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.8",
+        "years": "2025",
+        "item": "tire-rotation",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2025 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.8",
+        "years": "2025",
+        "item": "cabin-air-filter",
+        "normalMonths": 24,
+        "source": "2025 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.8",
+        "years": "2025",
+        "item": "engine-air-filter",
+        "normalMiles": 24000,
+        "normalMonths": 36,
+        "source": "2025 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.8",
+        "years": "2025",
+        "item": "brake-fluid",
+        "normalMiles": 48000,
+        "normalMonths": 48,
+        "source": "2025 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.8",
+        "years": "2025",
+        "item": "spark-plugs",
+        "normalMiles": 96000,
+        "source": "2025 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.8",
+        "years": "2025",
+        "item": "engine-coolant",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2025 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.8",
+        "years": "2025",
+        "item": "drive-belts",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "firstMiles": 48000,
+        "firstMonths": 72,
+        "source": "2025 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.8",
+        "years": "2025",
+        "item": "transmission-check",
+        "normalMiles": 32000,
+        "normalMonths": 48,
+        "source": "2025 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.8",
+        "years": "2025",
+        "item": "transmission-fluid",
+        "noService": true,
+        "severeMiles": 60000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000,
+        "source": "2025 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.8",
+        "years": "2025",
+        "item": "awd-check",
+        "normalMiles": 32000,
+        "normalMonths": 48,
+        "source": "2025 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.8",
+        "years": "2025",
+        "item": "awd-oils",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCDEGHIJ",
+        "severeAfterMiles": 100000,
+        "source": "2025 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.8",
+        "years": "2025",
+        "item": "valve-clearance",
+        "normalMiles": 64000,
+        "normalMonths": 72,
+        "source": "2025 Palisade web manual"
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.8",
+        "years": "2025",
+        "item": "12v-battery",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "source": "2025 Palisade web manual"
+      }
+    ],
+    "conditionSets": {
+      "sABCDEFGHIJKL": [
+        "Repeated trips under 5 miles, or under 10 miles in freezing weather",
+        "Long idling, or low speed over long distances",
+        "Rough, dusty, muddy, unpaved, graveled or salted roads",
+        "Areas with road salt or other corrosive materials, or very cold weather",
+        "Heavy dust or sand in the air",
+        "Heavy traffic",
+        "Hills and mountain roads",
+        "Towing, a camper or loads on the roof",
+        "Patrol, taxi or other commercial use",
+        "Frequent high speed or hard acceleration and braking",
+        "Frequent stop-and-go driving",
+        "Engine oil below the required grade"
+      ],
+      "sCDFGHIJ": [
+        "Rough, dusty, muddy, unpaved, graveled or salted roads",
+        "Areas with road salt or other corrosive materials, or very cold weather",
+        "Heavy traffic",
+        "Hills and mountain roads",
+        "Towing, a camper or loads on the roof",
+        "Patrol, taxi or other commercial use",
+        "Frequent high speed or hard acceleration and braking"
+      ],
+      "sACDEFGHIK": [
+        "Repeated trips under 5 miles, or under 10 miles in freezing weather",
+        "Rough, dusty, muddy, unpaved, graveled or salted roads",
+        "Areas with road salt or other corrosive materials, or very cold weather",
+        "Heavy dust or sand in the air",
+        "Heavy traffic",
+        "Hills and mountain roads",
+        "Towing, a camper or loads on the roof",
+        "Patrol, taxi or other commercial use",
+        "Frequent stop-and-go driving"
+      ],
+      "sDHIL": [
+        "Areas with road salt or other corrosive materials, or very cold weather",
+        "Towing, a camper or loads on the roof",
+        "Patrol, taxi or other commercial use",
+        "Engine oil below the required grade"
+      ],
+      "sACFGHIJK": [
+        "Repeated trips under 5 miles, or under 10 miles in freezing weather",
+        "Rough, dusty, muddy, unpaved, graveled or salted roads",
+        "Heavy traffic",
+        "Hills and mountain roads",
+        "Towing, a camper or loads on the roof",
+        "Patrol, taxi or other commercial use",
+        "Frequent high speed or hard acceleration and braking",
+        "Frequent stop-and-go driving"
+      ],
+      "sCDEGHIJ": [
+        "Rough, dusty, muddy, unpaved, graveled or salted roads",
+        "Areas with road salt or other corrosive materials, or very cold weather",
+        "Heavy dust or sand in the air",
+        "Hills and mountain roads",
+        "Towing, a camper or loads on the roof",
+        "Patrol, taxi or other commercial use",
+        "Frequent high speed or hard acceleration and braking"
+      ],
+      "sACDEFGHIJK": [
+        "Repeated trips under 5 miles, or under 10 miles in freezing weather",
+        "Rough, dusty, muddy, unpaved, graveled or salted roads",
+        "Areas with road salt or other corrosive materials, or very cold weather",
+        "Heavy dust or sand in the air",
+        "Heavy traffic",
+        "Hills and mountain roads",
+        "Towing, a camper or loads on the roof",
+        "Patrol, taxi or other commercial use",
+        "Frequent high speed or hard acceleration and braking",
+        "Frequent stop-and-go driving"
+      ],
+      "sBCDEIK": [
+        "Long idling, or low speed over long distances",
+        "Rough, dusty, muddy, unpaved, graveled or salted roads",
+        "Areas with road salt or other corrosive materials, or very cold weather",
+        "Heavy dust or sand in the air",
+        "Patrol, taxi or other commercial use",
+        "Frequent stop-and-go driving"
+      ],
+      "sACEFGI": [
+        "Repeated trips under 5 miles, or under 10 miles in freezing weather",
+        "Rough, dusty, muddy, unpaved, graveled or salted roads",
+        "Heavy dust or sand in the air",
+        "Heavy traffic",
+        "Hills and mountain roads",
+        "Patrol, taxi or other commercial use"
+      ],
+      "sCEHI": [
+        "Rough, dusty, muddy, unpaved, graveled or salted roads",
+        "Heavy dust or sand in the air",
+        "Towing, a camper or loads on the roof",
+        "Patrol, taxi or other commercial use"
+      ],
+      "sACEFGHIK": [
+        "Repeated trips under 5 miles, or under 10 miles in freezing weather",
+        "Rough, dusty, muddy, unpaved, graveled or salted roads",
+        "Heavy dust or sand in the air",
+        "Heavy traffic",
+        "Hills and mountain roads",
+        "Towing, a camper or loads on the roof",
+        "Patrol, taxi or other commercial use",
+        "Frequent stop-and-go driving"
+      ],
+      "sCEFGHIJK": [
+        "Rough, dusty, muddy, unpaved, graveled or salted roads",
+        "Heavy dust or sand in the air",
+        "Heavy traffic",
+        "Hills and mountain roads",
+        "Towing, a camper or loads on the roof",
+        "Patrol, taxi or other commercial use",
+        "Frequent high speed or hard acceleration and braking",
+        "Frequent stop-and-go driving"
+      ]
+    },
+    "itemNames": {
+      "awd-check": "Transfer case and rear differential oil check (AWD only)",
+      "awd-oils": "Transfer case and rear differential oil (AWD only)",
+      "transmission-check": "Transmission fluid check",
+      "reducer-check": "Reducer fluid check",
+      "reducer-fluid": "Reducer fluid",
+      "dct-fluid": "Dual-clutch transmission fluid",
+      "ivt-fluid": "IVT (intelligent variable transmission) fluid",
+      "drive-belts": "Drive belt check",
+      "valve-clearance": "Valve clearance check",
+      "spark-plugs": "Spark plugs",
+      "coolant": "Coolant"
+    }
+  },
+  "description": "Hyundai maintenance schedule from 41 US manuals: oil and rotation every 8,000 miles, plugs at 48,000 or 96,000, severe use, hybrids, EVs and a date tool.",
+  "datePublished": "2027-01-15T11:14:00+00:00",
+  "dateModified": "2027-01-15T11:14:00+00:00",
+  "readTime": "17 min read",
+  "products": [
+    {
+      "key": "fram-extra-guard-air-filter",
+      "score": 9.4,
+      "bestFor": "Replacing the engine air filter every 24,000 miles"
+    },
+    {
+      "key": "click-torque-wrench",
+      "score": 9.2,
+      "bestFor": "Setting lug nuts to spec after each rotation"
+    },
+    {
+      "key": "mobil-1-afe-0w-20",
+      "score": 9.1
+    },
+    {
+      "key": "digital-tread-depth-gauge",
+      "score": 8.9
+    }
+  ],
+  "intro": "<p>This Hyundai maintenance schedule comes from Hyundai's own US owner's manuals, split by model and engine. The tool below the first section covers 21 versions, from the Elantra to the Ioniq 5 N, and shows what is due now and next by miles and by date.</p><p>The badge matters less than the engine. Turbo Hyundais need spark plugs twice as often, and six of the 17 engine versions count short trips as severe use for the oil while the other 11 do not.</p><p>Tire rotation is half of the basic visit. A {{link:click-torque-wrench|click-type torque wrench}} tightens each lug nut to Hyundai's torque figure if you do that part at home. Where this page and your own manual or warranty booklet disagree, follow your booklet.</p>",
+  "directAnswer": "Hyundai's US manuals for 2023 to 2027 call for an oil change and tire rotation every 8,000 miles or 12 months, whichever comes first. The cabin filter follows at 16,000 miles, the engine air filter at 24,000, brake fluid at 48,000 and coolant at 120,000. Spark plugs are due at 48,000 miles in turbo engines and 96,000 in most others. Severe driving cuts the oil interval to 5,000 miles.",
+  "keyTakeaways": [
+    "<b>Basic visit:</b> 8,000 miles or 12 months for rotation in all 41 manuals we read, and for oil in all 34 that cover an engine.",
+    "<b>Turbo rule:</b> all nine turbo versions need plugs every 48,000 miles; the seven gas versions without a turbo go 96,000.",
+    "<b>Two answers from Hyundai:</b> its US website says to rotate tires \"every other oil change\", while its manuals say every 8,000 miles, the same as the oil.",
+    "<b>Hybrid count:</b> to 100,000 miles a Tucson needs 37 jobs, the Tucson Hybrid 40, the Plug-in Hybrid 42 and the Kona Electric 20.",
+    "<b>Age limit:</b> gas and hybrid Hyundais move to the severe schedule after 10 years or 100,000 miles."
+  ],
+  "sections": [
+    {
+      "heading": "What is the Hyundai maintenance schedule by mileage?",
+      "content": "<p>Every 8,000 miles or 12 months a gas or hybrid Hyundai gets new oil, a filter and a tire rotation. The other jobs join that visit on a fixed rhythm: every second, third or sixth time.</p><div class=\"scroll\"><table><thead><tr><th>Visit</th><th>Every gas and hybrid model</th><th>Added for some</th></tr></thead><tbody><tr><td>8,000 mi</td><td>Oil, filter, rotation</td><td>-</td></tr><tr><td>16,000 mi</td><td>Oil, filter, rotation, cabin filter</td><td>-</td></tr><tr><td>24,000 mi</td><td>Oil, filter, rotation, engine air filter</td><td>-</td></tr><tr><td>32,000 mi</td><td>Oil, filter, rotation, cabin filter</td><td>AWD: check transfer case and rear differential oil</td></tr><tr><td>40,000 mi</td><td>Oil, filter, rotation</td><td>-</td></tr><tr><td>48,000 mi</td><td>Oil, filter, rotation, cabin filter, engine air filter, brake fluid</td><td>Turbo engines: spark plugs. All: first drive belt check</td></tr><tr><td>64,000 mi</td><td>Oil, filter, rotation, cabin filter</td><td>Sonata, Tucson and Santa Fe hybrids: starter-generator belt. AWD oil check</td></tr><tr><td>72,000 mi</td><td>Oil, filter, rotation, engine air filter</td><td>-</td></tr><tr><td>96,000 mi</td><td>Oil, filter, rotation, cabin filter, engine air filter, brake fluid</td><td>Spark plugs in every engine except the Sonata Hybrid (100,000 mi). AWD oil check</td></tr><tr><td>120,000 mi</td><td>Oil, filter, rotation, engine air filter, first coolant change</td><td>Tucson Hybrid, Santa Fe Hybrid, Palisade Hybrid: inverter coolant</td></tr></tbody></table></div><p>The visits at 56,000, 80,000, 88,000 and 104,000 miles follow the same pattern. Nothing in the normal schedule lands on 30,000, 60,000 or 90,000 miles, so a \"30/60/90\" menu does not match a current Hyundai in normal driving. Our <a href=\"/car-maintenance-schedule/\">car maintenance schedule by mileage</a> shows how other makers compare.</p><p>The calendar can come first. Cabin filters have a 24-month limit, engine air filters 36, brake fluid and the hybrid belt 48, and the first coolant change 120. At fewer than 667 miles a month, 12 months come up before 8,000 miles (our arithmetic), and the yearly visit still applies.</p><p>If you rotate tires at home, park on level ground and support the car on jack stands. A jack alone can slip, so stay out from under the car until the stands hold it.</p><h3>What does Hyundai say about fuel additive?</h3><p>The gas and hybrid tables carry a line many owners have never seen: \"add fuel additives every 8,000 miles\". The footnote limits it. \"If TOP TIER Detergent Gasoline is not available, one bottle of additive is recommended.\" With TOP TIER gas in the tank, that line falls away.</p><p>The tool turns the table into dates for your car. It opens on an Elantra 2.0 at 45,000 miles, with the big 48,000-mile visit coming up.</p>"
+    },
+    {
+      "heading": "Which Hyundai service intervals change with the engine?",
+      "content": "<p>Three things change with the engine: the spark plug interval, the oil grade, and which driving habits count as severe. The normal oil, rotation, filter, brake fluid and coolant numbers are the same in all 17 gas and hybrid versions, with one filter exception.</p><figure class=\"diagram\"><img src=\"/assets/images/hyundai-maintenance-schedule-first-due.webp\" alt=\"Diagram: when each Hyundai service item first falls due in normal driving. Oil and tire rotation 8,000 miles, cabin filter 16,000, engine air filter 24,000, turbo spark plugs 48,000, brake fluid 48,000, hybrid starter-generator belt 64,000, non-turbo spark plugs 96,000, coolant 120,000 miles.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>First due point of each item in Hyundai's US manuals, normal driving. The hybrid belt also has a 48-month limit.</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>Version (manual year)</th><th>Spark plugs</th><th>Severe oil interval</th><th>Short trips on the severe oil list?</th><th>Oil grade and fill</th></tr></thead><tbody><tr><td>Elantra 2.0 (2026)</td><td>96,000 mi</td><td>5,000 mi / 6 mo</td><td>Yes</td><td>0W-20, 4.54 qt</td></tr><tr><td>Elantra 1.6T (2026)</td><td>48,000 mi</td><td>5,000 mi / 6 mo</td><td>No</td><td>0W-20, 5.07 qt</td></tr><tr><td>Sonata 2.5 (2027)</td><td>96,000 mi</td><td>5,000 mi / 6 mo</td><td>No</td><td>0W-20, 6.13 qt</td></tr><tr><td>Sonata 2.5T (2027)</td><td>48,000 mi</td><td>5,000 mi / 6 mo</td><td>No</td><td>0W-30, 6.13 qt</td></tr><tr><td>Sonata Hybrid 2.0 (2027)</td><td>100,000 mi</td><td>3,000 mi / 6 mo</td><td>Yes</td><td>0W-16, 4.5 qt</td></tr><tr><td>Kona 2.0 (2026)</td><td>96,000 mi</td><td>5,000 mi / 6 mo</td><td>Yes</td><td>0W-20, 4.5 qt</td></tr><tr><td>Kona 1.6T (2026)</td><td>48,000 mi</td><td>5,000 mi / 6 mo</td><td>No</td><td>0W-20, 5.1 qt</td></tr><tr><td>Tucson 2.5 (2026)</td><td>96,000 mi</td><td>5,000 mi / 6 mo</td><td>No</td><td>0W-20, 6.13 qt</td></tr><tr><td>Tucson Hybrid 1.6T (2026)</td><td>48,000 mi</td><td>5,000 mi / 6 mo</td><td>No</td><td>0W-20, 5.07 qt</td></tr><tr><td>Tucson Plug-in Hybrid 1.6T (2026)</td><td>48,000 mi</td><td>5,000 mi / 6 mo</td><td>No</td><td>0W-20, 5.07 qt</td></tr><tr><td>Santa Cruz 2.5 (2026)</td><td>96,000 mi</td><td>5,000 mi / 6 mo</td><td>No</td><td>0W-20, 6.13 qt</td></tr><tr><td>Santa Cruz 2.5T (2026)</td><td>48,000 mi</td><td>5,000 mi / 6 mo</td><td>No</td><td>0W-30, 6.13 qt</td></tr><tr><td>Santa Fe 2.5T (2027)</td><td>48,000 mi</td><td>5,000 mi / 6 mo</td><td>No</td><td>0W-30, 6.13 qt</td></tr><tr><td>Santa Fe Hybrid 1.6T (2027)</td><td>48,000 mi</td><td>5,000 mi / 6 mo</td><td>No</td><td>0W-20, 5.07 qt</td></tr><tr><td>Palisade 3.5 (2027)</td><td>96,000 mi</td><td>5,000 mi / 6 mo</td><td>Yes</td><td>0W-20, 6.13 qt</td></tr><tr><td>Palisade Hybrid 2.5T (2027)</td><td>48,000 mi</td><td>5,000 mi / 6 mo</td><td>Yes</td><td>0W-30, 6.13 qt</td></tr><tr><td>Palisade 3.8 (2025)</td><td>96,000 mi</td><td>5,000 mi / 6 mo</td><td>Yes</td><td>5W-30, 6.86 qt</td></tr></tbody></table></div><p>The exception is the older 2025 Palisade 3.8, whose cabin filter line reads \"every 24 months\" with no mileage. That car also has a line no current Hyundai here has: a valve clearance check every 64,000 miles or 72 months.</p><h3>Why does the oil grade matter here?</h3><p>Because 0W-20 is not universal. Four versions with the 2.5 turbo are listed with 0W-30, the Sonata Hybrid with 0W-16 and the older Palisade 3.8 with 5W-30. The remaining 11 take 0W-20. Every version except the older Palisade also calls for API SN PLUS or newer, and lower-grade oil moves the car to the severe interval. The 0W-20 below fits only the versions listed with 0W-20.</p>{{product:mobil-1-afe-0w-20}}<h3>Do turbo engines need more service?</h3><p>One extra set of plugs per 100,000 miles, and an early look at the intercooler hoses. The <a href=\"https://ownersmanual.hyundai.com/full_webhelp/CN7/2026/en_US/id65c760da87c.html\">2026 Elantra manual</a> has that hose check at 5,000 miles or 6 months, then every 20,000 miles or 24 months. The oil interval stays at 8,000 miles.</p>"
+    },
+    {
+      "heading": "What is the Hyundai Elantra and Sonata maintenance schedule?",
+      "content": "<p>The Elantra and Sonata share one basic schedule: oil and rotation every 8,000 miles or 12 months, a cabin filter every 16,000 and an engine air filter every 24,000. The engine decides the plugs. The table uses the 2026 Elantra and 2027 Sonata manuals.</p><div class=\"scroll\"><table><thead><tr><th>Item</th><th>Elantra 2.0</th><th>Elantra 1.6T</th><th>Sonata 2.5</th><th>Sonata 2.5T</th><th>Sonata Hybrid</th></tr></thead><tbody><tr><td>Oil, normal</td><td>8,000 mi / 12 mo</td><td>8,000 mi / 12 mo</td><td>8,000 mi / 12 mo</td><td>8,000 mi / 12 mo</td><td>8,000 mi / 12 mo</td></tr><tr><td>Oil, severe</td><td>5,000 mi / 6 mo</td><td>5,000 mi / 6 mo</td><td>5,000 mi / 6 mo</td><td>5,000 mi / 6 mo</td><td>3,000 mi / 6 mo</td></tr><tr><td>Tire rotation</td><td>8,000 mi / 12 mo</td><td>8,000 mi / 12 mo</td><td>8,000 mi / 12 mo</td><td>8,000 mi / 12 mo</td><td>8,000 mi / 12 mo</td></tr><tr><td>Cabin filter</td><td>16,000 mi / 24 mo</td><td>16,000 mi / 24 mo</td><td>16,000 mi / 24 mo</td><td>16,000 mi / 24 mo</td><td>16,000 mi / 24 mo</td></tr><tr><td>Engine air filter</td><td>24,000 mi / 36 mo</td><td>24,000 mi / 36 mo</td><td>24,000 mi / 36 mo</td><td>24,000 mi / 36 mo</td><td>24,000 mi / 36 mo</td></tr><tr><td>Brake fluid</td><td>48,000 mi / 48 mo</td><td>48,000 mi / 48 mo</td><td>48,000 mi / 48 mo</td><td>48,000 mi / 48 mo</td><td>48,000 mi / 48 mo</td></tr><tr><td>Spark plugs</td><td>96,000 mi</td><td>48,000 mi</td><td>96,000 mi</td><td>48,000 mi</td><td>100,000 mi</td></tr><tr><td>Starter-generator belt</td><td>No line</td><td>No line</td><td>No line</td><td>No line</td><td>64,000 mi / 48 mo</td></tr><tr><td>First coolant change</td><td>120,000 mi / 120 mo</td><td>120,000 mi / 120 mo</td><td>120,000 mi / 120 mo</td><td>120,000 mi / 120 mo</td><td>120,000 mi / 120 mo</td></tr><tr><td>Transmission fluid, severe only</td><td>IVT: 60,000 mi; dual-clutch: 80,000 mi</td><td>IVT: 60,000 mi; dual-clutch: 80,000 mi</td><td>60,000 mi</td><td>56,000 mi</td><td>62,000 mi</td></tr><tr><td>Jobs to 100,000 mi, normal</td><td>37</td><td>38</td><td>37</td><td>38</td><td>39</td></tr></tbody></table></div><p>The Elantra lists both gearboxes as \"if equipped\" and does not tie them to an engine, so check which one your car has. We could not open a web manual for the Elantra Hybrid or the Elantra N. This table does not cover them.</p><h3>Does the Sonata Hybrid really need oil every 3,000 miles?</h3><p>Only in severe driving, and the manual contradicts itself. The <a href=\"https://ownersmanual.hyundai.com/full_webhelp/DN8HEV/2027/en_US/topic_kwy_byh_lwb.html\">severe table</a> says \"Replace every 3,000 miles (5,000 km) or 6 months\". A footnote in the <a href=\"https://ownersmanual.hyundai.com/full_webhelp/DN8HEV/2027/en_US/topic_ybb_1yh_lwb.html\">normal table</a> says that lower-grade oil means a change \"every 5,000 miles (8,000 km) or 6 months as indicated for severe maintenance condition\".</p><p>All four Sonata Hybrid manuals we read, 2024 to 2027, carry the 3,000-mile line. No other Hyundai here goes below 5,000. If you drive a Sonata Hybrid hard, ask a dealer to confirm the figure in writing.</p><p>The engine air filter is the easiest line in this table to do yourself. The part number differs by engine, so match it to your car before you order.</p>{{product:fram-extra-guard-air-filter}}"
+    },
+    {
+      "heading": "Does a Hyundai transmission need a fluid change?",
+      "content": "<p>Not in normal driving. No Hyundai manual we read schedules a transmission fluid change on its normal table. In severe driving every one of them does, between 55,000 and 80,000 miles.</p><div class=\"scroll\"><table><thead><tr><th>Gearbox</th><th>Versions</th><th>Normal schedule</th><th>Severe schedule</th></tr></thead><tbody><tr><td>Automatic</td><td>Sonata 2.5, Kona 1.6T, Tucson (all three), Santa Cruz, Santa Fe (gas and hybrid), Palisade 3.5 and Hybrid</td><td>No check, no service</td><td>60,000 mi</td></tr><tr><td>Automatic</td><td>Sonata Hybrid</td><td>No check, no service</td><td>62,000 mi</td></tr><tr><td>Automatic</td><td>2025 Palisade 3.8</td><td>Checked every 32,000 mi / 48 mo</td><td>60,000 mi</td></tr><tr><td>IVT</td><td>Kona 2.0</td><td>No check, no service</td><td>55,000 mi</td></tr><tr><td>IVT</td><td>Elantra, if equipped</td><td>No check, no service</td><td>60,000 mi</td></tr><tr><td>Dual-clutch</td><td>Sonata 2.5T</td><td>Checked every 32,000 mi / 48 mo</td><td>56,000 mi</td></tr><tr><td>Dual-clutch</td><td>Elantra, if equipped</td><td>No check, no service</td><td>80,000 mi</td></tr><tr><td>Reducer (electric)</td><td>Kona Electric, Ioniq 5, Ioniq 5 N, Ioniq 6</td><td>Checked every 32,000 mi / 48 mo</td><td>80,000 mi</td></tr><tr><td>Transfer case and rear differential</td><td>AWD versions</td><td>Checked every 32,000 mi / 48 mo</td><td>72,000 mi</td></tr></tbody></table></div><p>One event overrides the table. The manuals say these fluids \"should be changed anytime they have been submerged in water\", so a car that has been through deep flood water needs them whatever the odometer says. For why old fluid costs fuel, see <a href=\"/how-often-should-you-change-transmission-fluid-for-best-mpg/\">our transmission fluid guide</a>.</p><h3>What changed between model years?</h3><p>The oil and rotation numbers did not move from 2023 to 2027. The gearbox, AWD and coolant lines did, which is why a chart for \"a Santa Fe\" can be wrong for yours (our comparison of 41 manuals).</p><div class=\"scroll\"><table><thead><tr><th>Car</th><th>Earlier manual</th><th>Later manual</th></tr></thead><tbody><tr><td>Sonata 2.5T, dual-clutch fluid</td><td>2024: no check, no service</td><td>2025-2027: checked every 32,000 mi / 48 mo</td></tr><tr><td>Santa Fe 2.5T, gearbox</td><td>2024-2025: dual-clutch, checked every 32,000 mi; severe 56,000 mi</td><td>2026-2027: automatic, no check; severe 60,000 mi</td></tr><tr><td>Santa Cruz, gearbox</td><td>2025: automatic and dual-clutch lines</td><td>2026: automatic only</td></tr><tr><td>Tucson AWD, transfer case oil</td><td>2025: no check, no service</td><td>2026: checked every 32,000 mi / 48 mo</td></tr><tr><td>Santa Fe Hybrid, cabin filter</td><td>2025: 16,000 mi / 12 mo</td><td>2026-2027: 16,000 mi / 24 mo</td></tr><tr><td>Ioniq 5, coolant</td><td>2023-2024: two types, low-conductivity coolant every 35,000 mi / 36 mo</td><td>2026: one line, first at 120,000 mi / 120 mo</td></tr></tbody></table></div><p>The Ioniq 5 line deserves attention if you buy a used one. <a href=\"https://ownersmanual.hyundai.com/full_webhelp/NE1/2024/en_US/id638b3ce41d6.html\">The 2024 manual</a> does not say on that page which coolant a given car holds, so ask an Ioniq dealer to check yours before it turns three.</p>"
+    },
+    {
+      "heading": "How does the schedule differ for hybrid and electric Hyundais?",
+      "content": "<p>A Hyundai hybrid keeps the full gas schedule and usually adds a belt. A plug-in adds a coolant too. The Kona Electric drops 17 jobs against the gas Kona 2.0 but keeps the yearly visit.</p><div class=\"scroll\"><table><thead><tr><th>Version (manual year)</th><th>Jobs to 100,000 mi, normal</th><th>Jobs, severe</th><th>What is different</th></tr></thead><tbody><tr><td>Tucson 2.5 (2026)</td><td>37</td><td>46</td><td>Baseline</td></tr><tr><td>Tucson Hybrid 1.6T (2026)</td><td>40</td><td>51</td><td>Turbo plugs, two starter-generator belts</td></tr><tr><td>Tucson Plug-in Hybrid 1.6T (2026)</td><td>42</td><td>53</td><td>As the hybrid, plus inverter coolant every 35,000 mi / 36 mo</td></tr><tr><td>Santa Fe 2.5T (2027)</td><td>38</td><td>47</td><td>Turbo plugs</td></tr><tr><td>Santa Fe Hybrid 1.6T (2027)</td><td>40</td><td>51</td><td>Two starter-generator belts</td></tr><tr><td>Palisade 3.5 (2027)</td><td>37</td><td>46</td><td>Same count as the Tucson</td></tr><tr><td>Palisade Hybrid 2.5T (2027)</td><td>38</td><td>47</td><td>Turbo plugs; no starter-generator belt line</td></tr><tr><td>Sonata 2.5 (2027)</td><td>37</td><td>46</td><td>Same count as the Tucson</td></tr><tr><td>Sonata Hybrid 2.0 (2027)</td><td>39</td><td>63</td><td>Two belts; severe oil every 3,000 mi</td></tr><tr><td>Kona 2.0 (2026)</td><td>37</td><td>46</td><td>Same count as the Tucson</td></tr><tr><td>Kona Electric (2026)</td><td>20</td><td>21</td><td>Rotation, cabin filter and brake fluid only</td></tr><tr><td>Ioniq 5 (2026)</td><td>20</td><td>21</td><td>Same count as the Kona Electric, like the Ioniq 5 N and Ioniq 6</td></tr></tbody></table></div><p>Jobs are parts, fluids and rotations at 1,000 miles a month; checks are not counted (our arithmetic). With the footnote figure of 5,000 miles, the Sonata Hybrid's severe count drops from 63 to 50.</p><h3>Do hybrids need fewer oil changes?</h3><p>Not by the manual. <a href=\"https://www.hyundaiusa.com/us/en/maintenance-schedule\">Hyundai's US website</a> says \"hybrids typically need oil changes less frequently than gas-powered vehicles\". The five hybrid and plug-in schedules print 8,000 miles or 12 months, exactly like the gas cars.</p><p>The same website refers owners to the manual, so follow the manual. Our <a href=\"/oil-change-interval/\">oil change interval chart</a> has the figures for other makes.</p><h3>What does an electric Hyundai get checked for?</h3><p>More than a gas one. The <a href=\"https://ownersmanual.hyundai.com/full_webhelp/SX2EV/2026/en_US/idc415036e46f.html\">2026 Kona Electric manual</a> has 16 inspection lines that start at the first 8,000-mile visit, against 10 in the <a href=\"https://ownersmanual.hyundai.com/full_webhelp/NX4a/2026/en_US/topic_ybb_1yh_lwb.html\">2026 Tucson manual</a>. They include battery insulation, voltage deviation, fault codes, coolant and damage under the car. Some lines depend on whether the battery is cooled by air or water.</p><p>Leave those checks to a trained technician: orange cables carry dangerous high voltage. One odd figure to know: the 2024 and 2025 Ioniq 6 manuals give brake fluid 60,000 miles or 48 months, where every other Hyundai has 48,000 miles or 48 months.</p>"
+    },
+    {
+      "heading": "When does a Hyundai need the severe schedule?",
+      "content": "<p>If any of 12 conditions fits your driving, Hyundai sends you to the severe table. Each line there names its own conditions, so one habit can shorten the oil interval in a Kona 2.0 and leave it alone in a Tucson.</p><div class=\"scroll\"><table><thead><tr><th>Item</th><th>Normal</th><th>Severe</th><th>Conditions tied to that line</th></tr></thead><tbody><tr><td>Oil and filter, six versions</td><td>8,000 mi / 12 mo</td><td>5,000 mi / 6 mo; Sonata Hybrid 3,000 mi / 6 mo</td><td>All 12, including trips under 5 miles (10 in freezing weather), idling, heavy traffic and hills</td></tr><tr><td>Oil and filter, the other 11</td><td>8,000 mi / 12 mo</td><td>5,000 mi / 6 mo</td><td>Four only: salt or very cold weather, towing or a roof load, commercial use, lower-grade oil</td></tr><tr><td>Transmission fluid</td><td>No change</td><td>55,000 to 80,000 mi</td><td>Differs by gearbox; hills and commercial use are on almost every list</td></tr><tr><td>Transfer case and rear differential (AWD)</td><td>Check at 32,000 mi / 48 mo</td><td>72,000 mi</td><td>Rough or salted roads, dust, hills, towing, commercial use, high speed</td></tr><tr><td>Starter-generator belt (hybrids)</td><td>64,000 mi / 48 mo</td><td>30,000 mi / 24 mo</td><td>Idling, rough roads, salt or cold, dust, commercial use, stop-and-go</td></tr><tr><td>Spark plugs, cabin and engine air filter</td><td>As scheduled</td><td>Sooner, no number given</td><td>Dust for the filters; short trips, idling, traffic, hills and towing for plugs</td></tr></tbody></table></div><p>The six versions with the long oil list are the Elantra 2.0, Kona 2.0, Sonata Hybrid, Palisade 3.5, Palisade Hybrid and the 2025 Palisade 3.8. If your commute is under 5 miles, that column decides whether you change oil once or twice a year.</p><h3>Does winter driving count?</h3><p>Yes, for every engine. \"Driving in areas using salt or other corrosive materials or in very cold weather\" is on the severe oil line of all 17 versions. In a state that salts its roads, 5,000 miles or 6 months is the figure Hyundai prints.</p><h3>What changes at 100,000 miles or 10 years?</h3><p>The manual moves the car to the severe schedule for good. The <a href=\"https://ownersmanual.hyundai.com/full_webhelp/DN8/2027/en_US/topic_ybb_1yh_lwb.html\">2027 Sonata manual</a> says: \"After driving more than 10 years or 100,000 mi., use severe maintenance schedule.\" All 34 gas and hybrid manuals carry that rule; the seven electric ones do not. Age alone triggers it, so a 10-year-old car with 50,000 miles is included.</p><p>Followed as severe from new, a Tucson needs 46 jobs to 100,000 miles instead of 37, and 48 with AWD. Eight of the extra jobs are oil changes and one is transmission fluid (our arithmetic).</p>"
+    },
+    {
+      "heading": "What do free maintenance and dealer menus cover?",
+      "content": "<p>Hyundai's free plan covers the two basic jobs, not the whole schedule. Some service menus go the other way and list work the manual does not ask for that early. Both are easy to check line by line.</p><h3>Is Hyundai Complimentary Maintenance the full schedule?</h3><p>No. For 2025 models <a href=\"https://www.hyundaiusa.com/us/en/assurance/complimentary-maintenance\">the program page</a> lists four basic services in the first 3 years or 36,000 miles: oil and filter, tire rotation and a multi-point inspection. It says filters are not covered. On that page the offer runs to 2025 models, so ask about a 2026 or 2027 car.</p><div class=\"scroll\"><table><thead><tr><th>First 36,000 miles at 1,000 a month</th><th>2025 Tucson</th><th>Covered by the plan?</th></tr></thead><tbody><tr><td>Oil and filter</td><td>4 (8,000 to 32,000 mi)</td><td>Yes</td></tr><tr><td>Tire rotation</td><td>4 (8,000 to 32,000 mi)</td><td>Yes</td></tr><tr><td>Cabin filter</td><td>2 (16,000 and 32,000 mi)</td><td>No</td></tr><tr><td>Engine air filter</td><td>1 (24,000 mi)</td><td>No</td></tr></tbody></table></div><p>So the plan covers 8 of the 11 jobs that the Tucson schedule lists in that time (our count). <a href=\"https://www.hyundaiusa.com/content/dam/hyundai/us/com/pdf/assurance/HCM%20Customer%20FAQs.pdf\">Hyundai's FAQ</a> adds that work listed as \"inspect\" in the manual is not included.</p><h3>Where do published recommendations differ from the manual?</h3><div class=\"scroll\"><table><thead><tr><th>Item</th><th>What the page says</th><th>What the manuals say</th></tr></thead><tbody><tr><td>Tire rotation</td><td><a href=\"https://www.hyundaiusa.com/us/en/maintenance-schedule\">Hyundai USA</a>: \"every other oil change\", which is 16,000 miles on the normal schedule</td><td>Every 8,000 mi / 12 mo, in all 41</td></tr><tr><td>Coolant</td><td><a href=\"https://www.speckhyundai.com/blog/hyundai-maintenance-schedule-30k-60k-90k\">Speck Hyundai</a>, a Washington dealer: flush \"at the 60,000 mile mark for most Hyundai models\"</td><td>First at 120,000 mi / 120 mo; only the 2023-2024 Ioniq 5 lists a second coolant sooner</td></tr><tr><td>Transmission fluid</td><td>Speck Hyundai: replace at 60,000 and 90,000 miles</td><td>No change in normal driving; 55,000 to 80,000 mi in severe</td></tr></tbody></table></div><p>\"Most Hyundai models\" can include older cars with other schedules, and both pages also send you to the owner's manual. For rotation, the manual interval is the shorter one, and our guide to <a href=\"/how-often-to-rotate-tires/\">how often to rotate tires</a> explains the wear behind it. The fuel filter is another line to check: the Elantra and Sonata manuals call it \"maintenance free\" unless a fuel flow problem shows up.</p>{{product:digital-tread-depth-gauge}}<h3>How do you check a service quote?</h3><ol><li>Open the web manual for your model year and find the maintenance section.</li><li>Decide between the normal and severe table, using the conditions above.</li><li>Match each quoted job to a line and a mileage. Ask for the reason if there is no line.</li><li>Keep the receipt. The <a href=\"https://ownersmanual.hyundai.com/full_webhelp/NX4PHEV/2026/en_US/topic_ybb_1yh_lwb.html\">Tucson Hybrid manual</a> asks for receipts of all emission services \"to protect your warranty\".</li></ol><h3>What does Hyundai expect you to check yourself?</h3><ul><li><b>At each fuel stop:</b> coolant level, washer fluid and tires that look low. Never open a hot cooling system.</li><li><b>Monthly:</b> all outside lights, tire pressures with the spare, and loose lug nuts.</li><li><b>Twice a year:</b> hoses, wipers, headlight aim and seat belts.</li><li><b>Once a year:</b> brake fluid level, clean battery terminals, door and hood hinges.</li></ul>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We read the maintenance pages of 41 US web manuals on December 25, 2026, model years 2023 to 2027. The tables above use the newest manual that opened for each version: 16 manuals, 21 versions.</p><ul><li><b>2027:</b> <a href=\"https://ownersmanual.hyundai.com/full_webhelp/DN8/2027/en_US/topic_ybb_1yh_lwb.html\">Sonata</a>, <a href=\"https://ownersmanual.hyundai.com/full_webhelp/DN8HEV/2027/en_US/topic_ybb_1yh_lwb.html\">Sonata Hybrid</a>, <a href=\"https://ownersmanual.hyundai.com/full_webhelp/MX5a/2027/en_US/topic_ybb_1yh_lwb.html\">Santa Fe</a>, <a href=\"https://ownersmanual.hyundai.com/full_webhelp/MX5aHEV/2027/en_US/idf65ecf8f9d3.html\">Santa Fe Hybrid</a>, <a href=\"https://ownersmanual.hyundai.com/full_webhelp/LX3/2027/en_US/idf65ecf8f9d3.html\">Palisade</a>, <a href=\"https://ownersmanual.hyundai.com/full_webhelp/LX3HEV/2027/en_US/idf65ecf8f9d3.html\">Palisade Hybrid</a>.</li><li><b>2026:</b> <a href=\"https://ownersmanual.hyundai.com/full_webhelp/CN7/2026/en_US/id65c760da87c.html\">Elantra</a>, <a href=\"https://ownersmanual.hyundai.com/full_webhelp/SX2/2026/en_US/topic_ybb_1yh_lwb.html\">Kona</a>, <a href=\"https://ownersmanual.hyundai.com/full_webhelp/SX2EV/2026/en_US/idc415036e46f.html\">Kona Electric</a>, <a href=\"https://ownersmanual.hyundai.com/full_webhelp/NX4a/2026/en_US/topic_ybb_1yh_lwb.html\">Tucson</a>, <a href=\"https://ownersmanual.hyundai.com/full_webhelp/NX4PHEV/2026/en_US/topic_ybb_1yh_lwb.html\">Tucson Hybrid and Plug-in Hybrid</a>, <a href=\"https://ownersmanual.hyundai.com/full_webhelp/NX4OB/2026/en_US/topic_ybb_1yh_lwb.html\">Santa Cruz</a>, <a href=\"https://ownersmanual.hyundai.com/full_webhelp/NE1a/2026/en_US/id638b3ce41d6.html\">Ioniq 5</a>, <a href=\"https://ownersmanual.hyundai.com/full_webhelp/NE1N/2026/en_US/idc415036e46f.html\">Ioniq 5 N</a>.</li><li><b>2025:</b> <a href=\"https://ownersmanual.hyundai.com/full_webhelp/CE1/2025/en_US/id638b3ce41d6.html\">Ioniq 6</a> and the previous <a href=\"https://ownersmanual.hyundai.com/full_webhelp/LX2/2025/en_US/id316950c25a6.html\">Palisade 3.8</a>.</li></ul><p><b>How we counted:</b> a script read each table cell, matched every interval to its source line and then ran each schedule from new to 100,000 miles at 1,000 miles a month. The earlier of miles or months ends an interval. Checks and fuel additive are not in the job counts.</p><p><b>What is missing:</b> the Venue, Elantra Hybrid, Elantra N, Ioniq 9 and Nexo, because we found no web manual for them. We found none before model year 2023 either, so do not use these numbers for an older Hyundai. We give no repair prices, since we found no official list to quote.</p><p>The dealer page is quoted as an example of a published menu, never as the source of an interval. For fuel use of these cars, see our <a href=\"/hyundai-tucson-hybrid-mpg/\">Tucson Hybrid MPG page</a>.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/hyundai-maintenance-schedule-infographic.webp",
+    "width": 1200,
+    "height": 3756,
+    "alt": "Infographic: Hyundai maintenance schedule from US owner's manuals. Oil and tire rotation every 8,000 miles or 12 months. Spark plugs 48,000 miles in turbo engines, 96,000 in others. Jobs to 100,000 miles: Tucson Plug-in Hybrid 42, Tucson Hybrid 40, Tucson 37, Kona Electric 20. Severe transmission fluid from 55,000 to 80,000 miles.",
+    "caption": "From Hyundai's US web manuals, model years 2023 to 2027, read December 2026. Job counts at 1,000 miles a month (our arithmetic)."
+  },
+  "faqs": [
+    {
+      "question": "How often does a Hyundai need an oil change?",
+      "answer": "Every 8,000 miles or 12 months in normal driving, whichever comes first, in all 34 gas and hybrid manuals we read from 2023 to 2027. Severe driving cuts that to 5,000 miles or 6 months. The Sonata Hybrid's severe table says 3,000 miles or 6 months."
+    },
+    {
+      "question": "What is the Hyundai Santa Fe maintenance schedule?",
+      "answer": "The 2027 Santa Fe 2.5 turbo needs oil and rotation every 8,000 miles or 12 months, a cabin filter every 16,000 miles, an engine air filter every 24,000, and plugs and brake fluid every 48,000. The Santa Fe Hybrid adds a starter-generator belt every 64,000 miles or 48 months."
+    },
+    {
+      "question": "How often should Hyundai brake fluid be replaced?",
+      "answer": "Every 48,000 miles or 48 months, with a check every 8,000 miles or 12 months. That is the figure in 39 of the 41 Hyundai manuals we read, gas, hybrid and electric. The 2024 and 2025 Ioniq 6 manuals say 60,000 miles or 48 months."
+    },
+    {
+      "question": "Does a Hyundai have a timing belt to replace?",
+      "answer": "None of the 41 Hyundai manuals we read, model years 2023 to 2027, has a timing belt line in its maintenance tables. The belts they do list are the drive belts, first checked at 48,000 miles or 72 months, and the hybrid starter-generator belt. Older Hyundais can differ."
+    },
+    {
+      "question": "What service is due on a Hyundai at 100,000 miles?",
+      "answer": "The spark plugs should be done by then: 96,000 miles in non-turbo gas engines and 100,000 in the Sonata Hybrid. From 100,000 miles or 10 years on, Hyundai's gas and hybrid manuals switch to the severe schedule. The first coolant change follows at 120,000 miles or 120 months."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hyundai: 2026 Elantra US web owner's manual, normal maintenance schedule",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/CN7/2026/en_US/id65c760da87c.html"
+    },
+    {
+      "name": "Hyundai: 2027 Sonata Hybrid US web owner's manual, severe usage schedule",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/DN8HEV/2027/en_US/topic_kwy_byh_lwb.html"
+    },
+    {
+      "name": "Hyundai: 2026 Tucson Hybrid and Plug-in Hybrid US web owner's manual, normal maintenance schedule",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/NX4PHEV/2026/en_US/topic_ybb_1yh_lwb.html"
+    },
+    {
+      "name": "Hyundai: 2026 Kona Electric US web owner's manual, normal maintenance schedule",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/SX2EV/2026/en_US/idc415036e46f.html"
+    },
+    {
+      "name": "Hyundai Motor America: recommended maintenance schedules page",
+      "url": "https://www.hyundaiusa.com/us/en/maintenance-schedule"
+    },
+    {
+      "name": "Hyundai Motor America: Hyundai Complimentary Maintenance",
+      "url": "https://www.hyundaiusa.com/us/en/assurance/complimentary-maintenance"
+    },
+    {
+      "name": "Speck Hyundai: published 30K, 60K and 90K service menu (example of a dealer menu)",
+      "url": "https://www.speckhyundai.com/blog/hyundai-maintenance-schedule-30k-60k-90k"
+    },
+    {
+      "name": "Get Eco Driver arithmetic: job counts to 100,000 miles and the comparison of 41 manuals"
+    }
+  ]
+}

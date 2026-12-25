@@ -1,0 +1,68 @@
+{
+  "file": "../assets/images/hyundai-maintenance-schedule-first-due.webp",
+  "slug": "hyundai-maintenance-schedule",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Hyundai maintenance schedule",
+  "title": "When each Hyundai service first falls due",
+  "subtitle": "Miles in normal driving, or the months shown if they come first. Orange bars depend on the engine.",
+  "blocks": [
+    {
+      "type": "bars",
+      "unit": "",
+      "max": 120000,
+      "items": [
+        {
+          "label": "Oil and tire rotation",
+          "value": 8000,
+          "text": "8,000 mi / 12 months",
+          "tone": "teal"
+        },
+        {
+          "label": "Cabin filter",
+          "value": 16000,
+          "text": "16,000 mi / 24 months",
+          "tone": "teal"
+        },
+        {
+          "label": "Engine air filter",
+          "value": 24000,
+          "text": "24,000 mi / 36 months",
+          "tone": "teal"
+        },
+        {
+          "label": "Brake fluid",
+          "value": 48000,
+          "text": "48,000 mi / 48 months",
+          "tone": "teal"
+        },
+        {
+          "label": "Spark plugs, turbo",
+          "value": 48000,
+          "text": "48,000 mi",
+          "tone": "warn"
+        },
+        {
+          "label": "Starter-generator belt, hybrid",
+          "value": 64000,
+          "text": "64,000 mi / 48 months",
+          "tone": "warn"
+        },
+        {
+          "label": "Spark plugs, no turbo",
+          "value": 96000,
+          "text": "96,000 mi",
+          "tone": "warn"
+        },
+        {
+          "label": "Coolant, first change",
+          "value": 120000,
+          "text": "120,000 mi / 120 months",
+          "tone": "teal"
+        }
+      ]
+    }
+  ],
+  "source": "Hyundai US web owner's manuals, model years 2023-2027 (read December 2026). Sonata Hybrid plugs: 100,000 mi"
+}

@@ -1,0 +1,187 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/hyundai-maintenance-schedule-infographic.webp",
+  "slug": "hyundai-maintenance-schedule",
+  "kicker": "Hyundai maintenance schedule",
+  "title": "Hyundai maintenance schedule by engine",
+  "subtitle": "From 41 US owner's manuals, model years 2023 to 2027.",
+  "hero": {
+    "value": "8,000",
+    "label": "miles or 12 months between oil changes and tire rotations",
+    "note": "Whichever comes first, in normal driving"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "What the engine changes",
+      "icon": "spark",
+      "columns": [
+        "Engine",
+        "Spark plugs",
+        "Severe oil"
+      ],
+      "rows": [
+        [
+          "Gas, no turbo",
+          "96,000 mi",
+          "5,000 mi"
+        ],
+        [
+          "Turbo and turbo hybrid",
+          "48,000 mi",
+          "5,000 mi"
+        ],
+        [
+          "Sonata Hybrid",
+          "100,000 mi",
+          "3,000 mi"
+        ],
+        [
+          "Electric",
+          "None",
+          "None"
+        ]
+      ],
+      "note": "Severe oil also has a 6-month limit. A Sonata Hybrid footnote says 5,000 miles."
+    },
+    {
+      "type": "bars",
+      "title": "Jobs to 100,000 miles",
+      "icon": "car",
+      "unit": "",
+      "max": 45,
+      "items": [
+        {
+          "label": "Tucson Plug-in Hybrid",
+          "value": 42,
+          "text": "42",
+          "tone": "amber"
+        },
+        {
+          "label": "Tucson Hybrid",
+          "value": 40,
+          "text": "40",
+          "tone": "amber"
+        },
+        {
+          "label": "Santa Fe Hybrid",
+          "value": 40,
+          "text": "40",
+          "tone": "amber"
+        },
+        {
+          "label": "Sonata Hybrid",
+          "value": 39,
+          "text": "39",
+          "tone": "amber"
+        },
+        {
+          "label": "Santa Fe",
+          "value": 38,
+          "text": "38",
+          "tone": "green"
+        },
+        {
+          "label": "Tucson",
+          "value": 37,
+          "text": "37",
+          "tone": "green"
+        },
+        {
+          "label": "Kona 2.0",
+          "value": 37,
+          "text": "37",
+          "tone": "green"
+        },
+        {
+          "label": "Kona Electric",
+          "value": 20,
+          "text": "20",
+          "tone": "blue"
+        },
+        {
+          "label": "Ioniq 5",
+          "value": 20,
+          "text": "20",
+          "tone": "blue"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Transmission fluid",
+      "icon": "drop",
+      "left": {
+        "title": "Normal driving",
+        "value": "No change",
+        "caption": "in any manual we read",
+        "tone": "blue",
+        "points": [
+          "Most gearboxes: no check either",
+          "Some: a check at 32,000"
+        ]
+      },
+      "right": {
+        "title": "Severe driving",
+        "value": "55k to 80k",
+        "caption": "miles, by gearbox",
+        "tone": "navy",
+        "points": [
+          "Kona 2.0 first, at 55,000",
+          "Electric cars at 80,000"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "When severe rules apply",
+      "icon": "alert",
+      "items": [
+        {
+          "value": "17 of 17",
+          "label": "engines: road salt or very cold weather counts",
+          "icon": "thermo",
+          "tone": "blue"
+        },
+        {
+          "value": "6 of 17",
+          "label": "engines: trips under 5 miles count for the oil",
+          "icon": "clock",
+          "tone": "amber"
+        },
+        {
+          "value": "10 years",
+          "label": "or 100,000 miles moves gas and hybrid cars to severe",
+          "icon": "alert",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Check a service quote",
+      "icon": "eye",
+      "items": [
+        {
+          "title": "Open your model year",
+          "text": "Gearbox and coolant lines changed between years.",
+          "icon": "eye"
+        },
+        {
+          "title": "Pick normal or severe",
+          "text": "Each line names the conditions that shorten it.",
+          "icon": "layers"
+        },
+        {
+          "title": "Match every job to a line",
+          "text": "Ask for the reason when the manual has none.",
+          "icon": "check"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Hyundai US web owner's manuals, 41 manuals, model years 2023-2027, read December 2026",
+    "Get Eco Driver arithmetic: parts, fluids and rotations at 1,000 miles a month"
+  ]
+}
