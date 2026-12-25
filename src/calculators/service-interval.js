@@ -173,6 +173,19 @@ module.exports = {
     fill('si-item',v,l,true);
   }
   function conds(r){var w=r.severeWhen;if(typeof w==='string')w=D.sets[w];return w&&w.length?w:null;}
+  function listConds(res){
+    var g=[],none=[],notes=[],k,j,q,c,name,key,hit,y;
+    for(k=0;k<res.length;k++){q=res[k];if(!q.usedSevere)continue;name=D.names[q.row.item]||q.row.item;c=conds(q.row);
+      if(q.row.note&&q.row.severeMiles&&q.row.normalMiles&&q.row.severeMiles>q.row.normalMiles)notes.push('<li><strong>'+esc(name)+':</strong> '+esc(q.row.note)+'</li>');
+      if(!c){none.push(name);continue;}
+      key=c.join('|');hit=null;for(j=0;j<g.length;j++)if(g[j].key===key)hit=g[j];
+      if(hit)hit.names.push(name);else g.push({key:key,names:[name],c:c});}
+    if(!g.length&&!none.length)return '<p class="calc-help">This manual gives no severe number for any item in the list.</p>';
+    y='<p class="calc-help">A severe interval counts only if one of its conditions fits your driving. If none does, keep the normal interval for that item.</p><ul>';
+    for(j=0;j<g.length;j++)y+='<li><strong>'+esc(g[j].names.join(', '))+':</strong> '+esc(g[j].c.join('; '))+'.</li>';
+    if(none.length)y+='<li><strong>'+esc(none.join(', '))+':</strong> the schedule names no conditions here, so check your owner\\'s manual.</li>';
+    return y+notes.join('')+'</ul>';
+  }
   function run(){
     var tiles=['si-int','si-miles','si-due','si-first','si-left'],k,all=D.many&&el('si-item').value==='all',want=D.many?el('si-item').value:D.one;
     var severe=el('si-drive').value==='severe',d=new Date(),today=Date.UTC(d.getFullYear(),d.getMonth(),d.getDate());
@@ -193,7 +206,7 @@ module.exports = {
           +(q.overdue?'<strong>Due now</strong>':(q.nextDay!==null?'About '+about(q.nextDay):(q.milesLeft!==null?commas(q.milesLeft)+' mi left':(q.row.noService?'Not scheduled':'Follow the car'))))+'</td></tr>';}
       el('si-list').innerHTML=t+'</tbody></table>';
       set('si-basis',due+' of '+res.length+' items due now. The list counts from the date the car was first used and assumes each item was done on schedule up to the last service.'+(severe?' Severe intervals are used where the manual gives one.':''));
-      el('si-cond').innerHTML='';return;
+      el('si-cond').innerHTML=severe?listConds(res):'';return;
     }
     var r=res[0],x=r.row,c=conds(x);
     set('si-int',every(r));

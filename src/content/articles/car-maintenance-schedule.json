@@ -2022,7 +2022,7 @@
         "normalMiles": 20000,
         "normalMonths": 24,
         "severeMonths": 12,
-        "severeWhen": "mazdaCx5",
+        "severeWhen": "mazdaCx5Brake",
         "kind": "max",
         "source": "Mazda schedule PDF"
       },
@@ -3094,6 +3094,10 @@
         "Long idling or low speeds, as with taxis and police cars",
         "Mainly unpaved roads",
         "Mainly mountain or uphill roads"
+      ],
+      "mazdaCx5Brake": [
+        "Brakes used hard, such as constant hard or mountain driving",
+        "Extremely humid climates"
       ],
       "mazdaCx5": [
         "Long idling or low speeds, as with taxis and police cars",

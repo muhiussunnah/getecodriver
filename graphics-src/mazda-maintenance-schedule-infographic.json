@@ -1,0 +1,190 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/mazda-maintenance-schedule-infographic.webp",
+  "slug": "mazda-maintenance-schedule",
+  "kicker": "Mazda maintenance schedule",
+  "title": "Mazda service limits by model and engine",
+  "subtitle": "From 51 US schedules, model years 2016 to 2027.",
+  "hero": {
+    "value": "10,000",
+    "label": "miles or 12 months: the oil limit on nine of ten 2026 Mazdas",
+    "note": "The MX-5 Miata stops at 7,500 miles"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Oil and spark plugs",
+      "icon": "spark",
+      "columns": [
+        "2026 Mazda",
+        "Oil limit",
+        "Spark plugs"
+      ],
+      "rows": [
+        [
+          "CX-5",
+          "10,000 mi",
+          "70,000 mi"
+        ],
+        [
+          "Mazda3, CX-30, CX-50",
+          "10,000 mi",
+          "75,000 mi"
+        ],
+        [
+          "Same, 2.5 Turbo",
+          "10,000 mi",
+          "40,000 mi"
+        ],
+        [
+          "CX-50 Hybrid",
+          "10,000 mi",
+          "120,000 mi"
+        ],
+        [
+          "CX-70, CX-90",
+          "10,000 mi",
+          "40,000 mi"
+        ],
+        [
+          "CX-70, CX-90 PHEV",
+          "10,000 mi",
+          "75,000 mi"
+        ],
+        [
+          "MX-5 Miata",
+          "7,500 mi",
+          "75,000 mi"
+        ]
+      ],
+      "note": "Oil also has a 12-month limit."
+    },
+    {
+      "type": "steps",
+      "title": "The 30,000-mile service in 2026",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Oil and filter",
+          "text": "Every model",
+          "icon": "drop"
+        },
+        {
+          "title": "Tire rotation",
+          "text": "Every model",
+          "icon": "car"
+        },
+        {
+          "title": "Cabin filter",
+          "text": "Every model except the MX-5",
+          "icon": "layers"
+        },
+        {
+          "title": "Engine air filter",
+          "text": "Every model except the MX-5",
+          "icon": "layers"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Jobs to 100,000 miles",
+      "icon": "car",
+      "unit": "",
+      "max": 42,
+      "items": [
+        {
+          "label": "CX-50 Hybrid",
+          "value": 38,
+          "text": "38",
+          "tone": "blue"
+        },
+        {
+          "label": "CX-5 2.5 Turbo, 2020-25",
+          "value": 38,
+          "text": "38",
+          "tone": "amber"
+        },
+        {
+          "label": "CX-5, 2020-25",
+          "value": 37,
+          "text": "37",
+          "tone": "green"
+        },
+        {
+          "label": "CX-70, CX-90",
+          "value": 37,
+          "text": "37",
+          "tone": "amber"
+        },
+        {
+          "label": "CX-70, CX-90 PHEV",
+          "value": 36,
+          "text": "36",
+          "tone": "blue"
+        },
+        {
+          "label": "CX-5, 2026-27",
+          "value": 33,
+          "text": "33",
+          "tone": "green"
+        },
+        {
+          "label": "MX-5 Miata, 2026",
+          "value": 31,
+          "text": "31",
+          "tone": "green"
+        },
+        {
+          "label": "Mazda3 2.5 Turbo",
+          "value": 29,
+          "text": "29",
+          "tone": "amber"
+        },
+        {
+          "label": "Mazda3, CX-30, CX-50",
+          "value": 28,
+          "text": "28",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Severe driving",
+      "icon": "alert",
+      "left": {
+        "title": "Normal",
+        "icon": "check",
+        "value": "10,000",
+        "caption": "miles or 12 months for oil",
+        "tone": "blue",
+        "points": [
+          "Nine of ten 2026 models",
+          "7,500 on the MX-5"
+        ]
+      },
+      "right": {
+        "title": "Severe",
+        "icon": "alert",
+        "value": "5,000",
+        "caption": "miles or 6 months for oil",
+        "tone": "navy",
+        "points": [
+          "Long idling or taxi use",
+          "Mostly unpaved roads"
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "title": "Brake fluid is on some sheets only",
+      "icon": "drop",
+      "text": "Six of ten 2026 models need new brake fluid every second service. The Mazda3, CX-30, CX-50 and MX-5 only get a level check."
+    }
+  ],
+  "sources": [
+    "Mazda US schedules, model years 2016-2027, read December 2026",
+    "job counts are our arithmetic"
+  ]
+}

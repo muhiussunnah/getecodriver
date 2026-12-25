@@ -1,0 +1,2797 @@
+{
+  "slug": "mazda-maintenance-schedule",
+  "title": "Mazda Maintenance Schedule by Model, Year and Mileage",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "calculator": "service-interval",
+  "calculatorOptions": {
+    "title": "Mazda service interval calculator",
+    "help": "Pick your Mazda and its engine. Enter the odometer at the last service and how long ago it was, the odometer now, your miles a month and the age of the car. The list shows what is due first by miles and by date.",
+    "note": "Intervals are the limits in Mazda's US schedules for the years shown. The wrench light can ask for service sooner, and then the light wins. Jobs counted by service number, such as the engine air filter, move up with it. Check your own manual before you skip or delay a job.",
+    "items": [
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2026 and 2027",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "cx5oil",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2026 and 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2026 and 2027",
+        "item": "tire-rotation",
+        "normalMiles": 10000,
+        "source": "2026 and 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2026 and 2027",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2026 and 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2026 and 2027",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "In dusty or severe use Mazda says to clean it and replace it as required.",
+        "source": "2026 and 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2026 and 2027",
+        "item": "brake-fluid",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "severeMonths": 12,
+        "severeWhen": "cx5brake",
+        "kind": "max",
+        "note": "Listed at every second service.",
+        "source": "2026 and 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2026 and 2027",
+        "item": "spark-plugs",
+        "normalMiles": 70000,
+        "source": "2026 and 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2026 and 2027",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2026 and 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 2.5 Turbo",
+        "years": "2020 to 2025",
+        "item": "engine-oil",
+        "normalMiles": 7500,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "flexOil",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2020 to 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 2.5 Turbo",
+        "years": "2020 to 2025",
+        "item": "tire-rotation",
+        "normalMiles": 7500,
+        "severeMiles": 5000,
+        "severeWhen": "nine",
+        "source": "2020 to 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 2.5 Turbo",
+        "years": "2020 to 2025",
+        "item": "cabin-air-filter",
+        "normalMiles": 15000,
+        "normalMonths": 24,
+        "severeMiles": 30000,
+        "severeMonths": 24,
+        "severeWhen": "nine",
+        "note": "Mazda's severe table prints a higher mile figure here than the normal one. The month limit is the same.",
+        "source": "2020 to 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 2.5 Turbo",
+        "years": "2020 to 2025",
+        "item": "engine-air-filter",
+        "normalMiles": 22500,
+        "normalMonths": 36,
+        "severeMiles": 30000,
+        "severeMonths": 36,
+        "severeWhen": "nine",
+        "kind": "max",
+        "note": "Mazda's severe table prints a higher mile figure here than the normal one. In very dusty or sandy areas it asks for cleaning or replacement sooner.",
+        "source": "2020 to 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 2.5 Turbo",
+        "years": "2020 to 2025",
+        "item": "spark-plugs",
+        "normalMiles": 40000,
+        "source": "2020 to 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 2.5 Turbo",
+        "years": "2020 to 2025",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2020 to 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 no turbo",
+        "years": "2020 to 2025",
+        "item": "engine-oil",
+        "normalMiles": 7500,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "flexOil",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2020 to 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 no turbo",
+        "years": "2020 to 2025",
+        "item": "tire-rotation",
+        "normalMiles": 7500,
+        "severeMiles": 5000,
+        "severeWhen": "nine",
+        "source": "2020 to 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 no turbo",
+        "years": "2020 to 2025",
+        "item": "cabin-air-filter",
+        "normalMiles": 15000,
+        "normalMonths": 24,
+        "severeMiles": 30000,
+        "severeMonths": 24,
+        "severeWhen": "nine",
+        "note": "Mazda's severe table prints a higher mile figure here than the normal one. The month limit is the same.",
+        "source": "2020 to 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 no turbo",
+        "years": "2020 to 2025",
+        "item": "engine-air-filter",
+        "normalMiles": 22500,
+        "normalMonths": 36,
+        "severeMiles": 30000,
+        "severeMonths": 36,
+        "severeWhen": "nine",
+        "kind": "max",
+        "note": "Mazda's severe table prints a higher mile figure here than the normal one. In very dusty or sandy areas it asks for cleaning or replacement sooner.",
+        "source": "2020 to 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 no turbo",
+        "years": "2020 to 2025",
+        "item": "spark-plugs",
+        "normalMiles": 75000,
+        "source": "2020 to 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 no turbo",
+        "years": "2020 to 2025",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2020 to 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 2.5 Turbo",
+        "years": "2019",
+        "item": "engine-oil",
+        "normalMiles": 7500,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "flexOil",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2019 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 2.5 Turbo",
+        "years": "2019",
+        "item": "tire-rotation",
+        "normalMiles": 7500,
+        "severeMiles": 5000,
+        "severeWhen": "nine",
+        "source": "2019 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 2.5 Turbo",
+        "years": "2019",
+        "item": "cabin-air-filter",
+        "normalMiles": 15000,
+        "normalMonths": 24,
+        "severeMiles": 25000,
+        "severeMonths": 24,
+        "severeWhen": "nine",
+        "note": "Mazda's severe table prints a higher mile figure here than the normal one. The month limit is the same.",
+        "source": "2019 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 2.5 Turbo",
+        "years": "2019",
+        "item": "engine-air-filter",
+        "normalMiles": 22500,
+        "normalMonths": 36,
+        "severeMiles": 30000,
+        "severeMonths": 36,
+        "severeWhen": "nine",
+        "kind": "max",
+        "note": "Mazda's severe table prints a higher mile figure here than the normal one. In very dusty or sandy areas it asks for cleaning or replacement sooner.",
+        "source": "2019 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 2.5 Turbo",
+        "years": "2019",
+        "item": "spark-plugs",
+        "normalMiles": 40000,
+        "source": "2019 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 2.5 Turbo",
+        "years": "2019",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2019 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 no turbo",
+        "years": "2019",
+        "item": "engine-oil",
+        "normalMiles": 7500,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "flexOil",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2019 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 no turbo",
+        "years": "2019",
+        "item": "tire-rotation",
+        "normalMiles": 7500,
+        "severeMiles": 5000,
+        "severeWhen": "nine",
+        "source": "2019 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 no turbo",
+        "years": "2019",
+        "item": "cabin-air-filter",
+        "normalMiles": 15000,
+        "normalMonths": 24,
+        "severeMiles": 25000,
+        "severeMonths": 24,
+        "severeWhen": "nine",
+        "note": "Mazda's severe table prints a higher mile figure here than the normal one. The month limit is the same.",
+        "source": "2019 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 no turbo",
+        "years": "2019",
+        "item": "engine-air-filter",
+        "normalMiles": 22500,
+        "normalMonths": 36,
+        "severeMiles": 30000,
+        "severeMonths": 36,
+        "severeWhen": "nine",
+        "kind": "max",
+        "note": "Mazda's severe table prints a higher mile figure here than the normal one. In very dusty or sandy areas it asks for cleaning or replacement sooner.",
+        "source": "2019 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 no turbo",
+        "years": "2019",
+        "item": "spark-plugs",
+        "normalMiles": 75000,
+        "source": "2019 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5 no turbo",
+        "years": "2019",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2019 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2018",
+        "item": "engine-oil",
+        "normalMiles": 7500,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "flexOil",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2018 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2018",
+        "item": "tire-rotation",
+        "normalMiles": 7500,
+        "severeMiles": 5000,
+        "severeWhen": "nine",
+        "source": "2018 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2018",
+        "item": "cabin-air-filter",
+        "normalMiles": 15000,
+        "normalMonths": 24,
+        "severeMiles": 30000,
+        "severeMonths": 24,
+        "severeWhen": "nine",
+        "note": "Mazda's severe table prints a higher mile figure here than the normal one. The month limit is the same.",
+        "source": "2018 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2018",
+        "item": "engine-air-filter",
+        "normalMiles": 22500,
+        "normalMonths": 36,
+        "severeMiles": 30000,
+        "severeMonths": 36,
+        "severeWhen": "nine",
+        "kind": "max",
+        "note": "Mazda's severe table prints a higher mile figure here than the normal one. In very dusty or sandy areas it asks for cleaning or replacement sooner.",
+        "source": "2018 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2018",
+        "item": "spark-plugs",
+        "normalMiles": 75000,
+        "source": "2018 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2018",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2018 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2017",
+        "item": "engine-oil",
+        "normalMiles": 7500,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "flexOil",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2017 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2017",
+        "item": "tire-rotation",
+        "normalMiles": 7500,
+        "severeMiles": 5000,
+        "severeWhen": "nine",
+        "source": "2017 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2017",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2017 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2017",
+        "item": "engine-air-filter",
+        "normalMiles": 37500,
+        "normalMonths": 36,
+        "kind": "max",
+        "source": "2017 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2017",
+        "item": "spark-plugs",
+        "normalMiles": 75000,
+        "source": "2017 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2017",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2017 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2016",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 4,
+        "severeWhen": "flexOil",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2016 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2016",
+        "item": "tire-rotation",
+        "normalMiles": 5000,
+        "source": "2016 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2016",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "severeMiles": 25000,
+        "severeMonths": 24,
+        "severeWhen": "nine",
+        "source": "2016 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2016",
+        "item": "engine-air-filter",
+        "normalMiles": 37500,
+        "normalMonths": 36,
+        "severeMiles": 35000,
+        "severeMonths": 28,
+        "severeWhen": "nine",
+        "kind": "max",
+        "source": "2016 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2016",
+        "item": "spark-plugs",
+        "normalMiles": 75000,
+        "source": "2016 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2016",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2016 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 2.5 Turbo",
+        "years": "2024 to 2026",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "three",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 2.5 Turbo",
+        "years": "2024 to 2026",
+        "item": "tire-rotation",
+        "normalMiles": 10000,
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 2.5 Turbo",
+        "years": "2024 to 2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 2.5 Turbo",
+        "years": "2024 to 2026",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 2.5 Turbo",
+        "years": "2024 to 2026",
+        "item": "spark-plugs",
+        "normalMiles": 40000,
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 2.5 Turbo",
+        "years": "2024 to 2026",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 no turbo",
+        "years": "2024 to 2026",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "three",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 no turbo",
+        "years": "2024 to 2026",
+        "item": "tire-rotation",
+        "normalMiles": 10000,
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 no turbo",
+        "years": "2024 to 2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 no turbo",
+        "years": "2024 to 2026",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 no turbo",
+        "years": "2024 to 2026",
+        "item": "spark-plugs",
+        "normalMiles": 75000,
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 no turbo",
+        "years": "2024 to 2026",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 2.5 Turbo",
+        "years": "2022 and 2023",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "five",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2022 and 2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 2.5 Turbo",
+        "years": "2022 and 2023",
+        "item": "tire-rotation",
+        "normalMiles": 10000,
+        "source": "2022 and 2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 2.5 Turbo",
+        "years": "2022 and 2023",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2022 and 2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 2.5 Turbo",
+        "years": "2022 and 2023",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2022 and 2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 2.5 Turbo",
+        "years": "2022 and 2023",
+        "item": "spark-plugs",
+        "normalMiles": 40000,
+        "source": "2022 and 2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 2.5 Turbo",
+        "years": "2022 and 2023",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2022 and 2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 no turbo",
+        "years": "2022 and 2023",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "five",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2022 and 2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 no turbo",
+        "years": "2022 and 2023",
+        "item": "tire-rotation",
+        "normalMiles": 10000,
+        "source": "2022 and 2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 no turbo",
+        "years": "2022 and 2023",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2022 and 2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 no turbo",
+        "years": "2022 and 2023",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2022 and 2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 no turbo",
+        "years": "2022 and 2023",
+        "item": "spark-plugs",
+        "normalMiles": 75000,
+        "source": "2022 and 2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 no turbo",
+        "years": "2022 and 2023",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2022 and 2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 2.5 Turbo",
+        "years": "2021",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "five",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 2.5 Turbo",
+        "years": "2021",
+        "item": "tire-rotation",
+        "normalMiles": 10000,
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 2.5 Turbo",
+        "years": "2021",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 2.5 Turbo",
+        "years": "2021",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 2.5 Turbo",
+        "years": "2021",
+        "item": "brake-fluid",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "kind": "max",
+        "note": "Only for cars with the electrical brake booster.",
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 2.5 Turbo",
+        "years": "2021",
+        "item": "spark-plugs",
+        "normalMiles": 40000,
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 2.5 Turbo",
+        "years": "2021",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 no turbo",
+        "years": "2021",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "five",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 no turbo",
+        "years": "2021",
+        "item": "tire-rotation",
+        "normalMiles": 10000,
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 no turbo",
+        "years": "2021",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 no turbo",
+        "years": "2021",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 no turbo",
+        "years": "2021",
+        "item": "brake-fluid",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "kind": "max",
+        "note": "Only for cars with the electrical brake booster.",
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 no turbo",
+        "years": "2021",
+        "item": "spark-plugs",
+        "normalMiles": 75000,
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3 no turbo",
+        "years": "2021",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3",
+        "years": "2019 and 2020",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "five",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2019 and 2020 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3",
+        "years": "2019 and 2020",
+        "item": "tire-rotation",
+        "normalMiles": 10000,
+        "source": "2019 and 2020 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3",
+        "years": "2019 and 2020",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2019 and 2020 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3",
+        "years": "2019 and 2020",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2019 and 2020 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3",
+        "years": "2019 and 2020",
+        "item": "brake-fluid",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "kind": "max",
+        "note": "Only for cars with the electrical brake booster.",
+        "source": "2019 and 2020 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3",
+        "years": "2019 and 2020",
+        "item": "spark-plugs",
+        "normalMiles": 75000,
+        "source": "2019 and 2020 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3",
+        "years": "2019 and 2020",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2019 and 2020 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3",
+        "years": "2017 and 2018",
+        "item": "engine-oil",
+        "normalMiles": 7500,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "flexOil",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2017 and 2018 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3",
+        "years": "2017 and 2018",
+        "item": "tire-rotation",
+        "normalMiles": 7500,
+        "severeMiles": 5000,
+        "severeWhen": "nine",
+        "source": "2017 and 2018 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3",
+        "years": "2017 and 2018",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "severeMiles": 25000,
+        "severeMonths": 24,
+        "severeWhen": "nine",
+        "source": "2017 and 2018 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3",
+        "years": "2017 and 2018",
+        "item": "engine-air-filter",
+        "normalMiles": 37500,
+        "normalMonths": 36,
+        "kind": "max",
+        "source": "2017 and 2018 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3",
+        "years": "2017 and 2018",
+        "item": "spark-plugs",
+        "normalMiles": 75000,
+        "source": "2017 and 2018 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3",
+        "years": "2017 and 2018",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2017 and 2018 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 2.5 Turbo",
+        "years": "2024 to 2026",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "three",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 2.5 Turbo",
+        "years": "2024 to 2026",
+        "item": "tire-rotation",
+        "normalMiles": 10000,
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 2.5 Turbo",
+        "years": "2024 to 2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 2.5 Turbo",
+        "years": "2024 to 2026",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 2.5 Turbo",
+        "years": "2024 to 2026",
+        "item": "spark-plugs",
+        "normalMiles": 40000,
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 2.5 Turbo",
+        "years": "2024 to 2026",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 no turbo",
+        "years": "2024 to 2026",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "three",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 no turbo",
+        "years": "2024 to 2026",
+        "item": "tire-rotation",
+        "normalMiles": 10000,
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 no turbo",
+        "years": "2024 to 2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 no turbo",
+        "years": "2024 to 2026",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 no turbo",
+        "years": "2024 to 2026",
+        "item": "spark-plugs",
+        "normalMiles": 75000,
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 no turbo",
+        "years": "2024 to 2026",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2024 to 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 2.5 Turbo",
+        "years": "2023",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "five",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 2.5 Turbo",
+        "years": "2023",
+        "item": "tire-rotation",
+        "normalMiles": 10000,
+        "source": "2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 2.5 Turbo",
+        "years": "2023",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 2.5 Turbo",
+        "years": "2023",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 2.5 Turbo",
+        "years": "2023",
+        "item": "spark-plugs",
+        "normalMiles": 40000,
+        "source": "2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 2.5 Turbo",
+        "years": "2023",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 no turbo",
+        "years": "2023",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "five",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 no turbo",
+        "years": "2023",
+        "item": "tire-rotation",
+        "normalMiles": 10000,
+        "source": "2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 no turbo",
+        "years": "2023",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 no turbo",
+        "years": "2023",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 no turbo",
+        "years": "2023",
+        "item": "spark-plugs",
+        "normalMiles": 75000,
+        "source": "2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 no turbo",
+        "years": "2023",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 2.5 Turbo",
+        "years": "2021",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "five",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 2.5 Turbo",
+        "years": "2021",
+        "item": "tire-rotation",
+        "normalMiles": 10000,
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 2.5 Turbo",
+        "years": "2021",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 2.5 Turbo",
+        "years": "2021",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 2.5 Turbo",
+        "years": "2021",
+        "item": "brake-fluid",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "kind": "max",
+        "note": "Only for cars with the electrical brake booster.",
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 2.5 Turbo",
+        "years": "2021",
+        "item": "spark-plugs",
+        "normalMiles": 40000,
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 2.5 Turbo",
+        "years": "2021",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 no turbo",
+        "years": "2021",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "five",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 no turbo",
+        "years": "2021",
+        "item": "tire-rotation",
+        "normalMiles": 10000,
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 no turbo",
+        "years": "2021",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 no turbo",
+        "years": "2021",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 no turbo",
+        "years": "2021",
+        "item": "brake-fluid",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "kind": "max",
+        "note": "Only for cars with the electrical brake booster.",
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 no turbo",
+        "years": "2021",
+        "item": "spark-plugs",
+        "normalMiles": 75000,
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30 no turbo",
+        "years": "2021",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2021 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30",
+        "years": "2020",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "five",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2020 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30",
+        "years": "2020",
+        "item": "tire-rotation",
+        "normalMiles": 10000,
+        "source": "2020 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30",
+        "years": "2020",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2020 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30",
+        "years": "2020",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2020 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30",
+        "years": "2020",
+        "item": "brake-fluid",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "kind": "max",
+        "note": "Only for cars with the electrical brake booster.",
+        "source": "2020 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30",
+        "years": "2020",
+        "item": "spark-plugs",
+        "normalMiles": 75000,
+        "source": "2020 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30",
+        "years": "2020",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2020 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 2.5 Turbo",
+        "years": "2025 and 2026",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "three",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 2.5 Turbo",
+        "years": "2025 and 2026",
+        "item": "tire-rotation",
+        "normalMiles": 10000,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 2.5 Turbo",
+        "years": "2025 and 2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 2.5 Turbo",
+        "years": "2025 and 2026",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 2.5 Turbo",
+        "years": "2025 and 2026",
+        "item": "spark-plugs",
+        "normalMiles": 40000,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 2.5 Turbo",
+        "years": "2025 and 2026",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 no turbo",
+        "years": "2025 and 2026",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "three",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 no turbo",
+        "years": "2025 and 2026",
+        "item": "tire-rotation",
+        "normalMiles": 10000,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 no turbo",
+        "years": "2025 and 2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 no turbo",
+        "years": "2025 and 2026",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 no turbo",
+        "years": "2025 and 2026",
+        "item": "spark-plugs",
+        "normalMiles": 75000,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 no turbo",
+        "years": "2025 and 2026",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 2.5 Turbo",
+        "years": "2024",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "five",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2024 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 2.5 Turbo",
+        "years": "2024",
+        "item": "tire-rotation",
+        "normalMiles": 10000,
+        "source": "2024 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 2.5 Turbo",
+        "years": "2024",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2024 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 2.5 Turbo",
+        "years": "2024",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2024 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 2.5 Turbo",
+        "years": "2024",
+        "item": "spark-plugs",
+        "normalMiles": 40000,
+        "source": "2024 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 2.5 Turbo",
+        "years": "2024",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2024 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 no turbo",
+        "years": "2024",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "five",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2024 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 no turbo",
+        "years": "2024",
+        "item": "tire-rotation",
+        "normalMiles": 10000,
+        "source": "2024 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 no turbo",
+        "years": "2024",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2024 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 no turbo",
+        "years": "2024",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2024 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 no turbo",
+        "years": "2024",
+        "item": "spark-plugs",
+        "normalMiles": 75000,
+        "source": "2024 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 no turbo",
+        "years": "2024",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2024 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 Hybrid",
+        "years": "2025 and 2026",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "three",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 Hybrid",
+        "years": "2025 and 2026",
+        "item": "tire-rotation",
+        "normalMiles": 10000,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 Hybrid",
+        "years": "2025 and 2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 Hybrid",
+        "years": "2025 and 2026",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 Hybrid",
+        "years": "2025 and 2026",
+        "item": "brake-fluid",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "kind": "max",
+        "note": "Listed at every second service.",
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 Hybrid",
+        "years": "2025 and 2026",
+        "item": "spark-plugs",
+        "normalMiles": 120000,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 Hybrid",
+        "years": "2025 and 2026",
+        "item": "engine-coolant",
+        "normalMiles": 50000,
+        "firstMiles": 100000,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 Hybrid",
+        "years": "2025 and 2026",
+        "item": "ev-coolant",
+        "normalMiles": 50000,
+        "firstMiles": 150000,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 Hybrid",
+        "years": "2025 and 2026",
+        "item": "transmission-check",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 Hybrid",
+        "years": "2025 and 2026",
+        "item": "transmission-fluid",
+        "severeMiles": 40000,
+        "severeMonths": 48,
+        "severeWhen": "load",
+        "noService": true,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 Hybrid",
+        "years": "2025 and 2026",
+        "item": "diff-check",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 Hybrid",
+        "years": "2025 and 2026",
+        "item": "diff-oils",
+        "severeMiles": 40000,
+        "severeMonths": 48,
+        "severeWhen": "load",
+        "noService": true,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 Hybrid",
+        "years": "2025 and 2026",
+        "item": "hv-filter",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90",
+        "years": "2026 and 2027",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "three",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2026 and 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90",
+        "years": "2026 and 2027",
+        "item": "tire-rotation",
+        "normalMiles": 7500,
+        "source": "2026 and 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90",
+        "years": "2026 and 2027",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2026 and 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90",
+        "years": "2026 and 2027",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2026 and 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90",
+        "years": "2026 and 2027",
+        "item": "brake-fluid",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "kind": "max",
+        "note": "Listed at every second service.",
+        "source": "2026 and 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90",
+        "years": "2026 and 2027",
+        "item": "spark-plugs",
+        "normalMiles": 40000,
+        "source": "2026 and 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90",
+        "years": "2026 and 2027",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2026 and 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90",
+        "years": "2026 and 2027",
+        "item": "ev-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 180,
+        "source": "2026 and 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90",
+        "years": "2024 and 2025",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "three",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2024 and 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90",
+        "years": "2024 and 2025",
+        "item": "tire-rotation",
+        "normalMiles": 7500,
+        "source": "2024 and 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90",
+        "years": "2024 and 2025",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2024 and 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90",
+        "years": "2024 and 2025",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2024 and 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90",
+        "years": "2024 and 2025",
+        "item": "brake-fluid",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "kind": "max",
+        "note": "Listed at every second service.",
+        "source": "2024 and 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90",
+        "years": "2024 and 2025",
+        "item": "spark-plugs",
+        "normalMiles": 40000,
+        "source": "2024 and 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90",
+        "years": "2024 and 2025",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2024 and 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90 PHEV",
+        "years": "2024 to 2027",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "three",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2024 to 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90 PHEV",
+        "years": "2024 to 2027",
+        "item": "tire-rotation",
+        "normalMiles": 7500,
+        "source": "2024 to 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90 PHEV",
+        "years": "2024 to 2027",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2024 to 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90 PHEV",
+        "years": "2024 to 2027",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2024 to 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90 PHEV",
+        "years": "2024 to 2027",
+        "item": "brake-fluid",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "kind": "max",
+        "note": "Listed at every second service.",
+        "source": "2024 to 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90 PHEV",
+        "years": "2024 to 2027",
+        "item": "spark-plugs",
+        "normalMiles": 75000,
+        "source": "2024 to 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90 PHEV",
+        "years": "2024 to 2027",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2024 to 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90 PHEV",
+        "years": "2024 to 2027",
+        "item": "ev-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 180,
+        "source": "2024 to 2027 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70",
+        "years": "2026",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "three",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70",
+        "years": "2026",
+        "item": "tire-rotation",
+        "normalMiles": 7500,
+        "source": "2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70",
+        "years": "2026",
+        "item": "brake-fluid",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "kind": "max",
+        "note": "Listed at every second service.",
+        "source": "2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70",
+        "years": "2026",
+        "item": "spark-plugs",
+        "normalMiles": 40000,
+        "source": "2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70",
+        "years": "2026",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70",
+        "years": "2026",
+        "item": "ev-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 180,
+        "source": "2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70",
+        "years": "2025",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "three",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70",
+        "years": "2025",
+        "item": "tire-rotation",
+        "normalMiles": 7500,
+        "source": "2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70",
+        "years": "2025",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70",
+        "years": "2025",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70",
+        "years": "2025",
+        "item": "brake-fluid",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "kind": "max",
+        "note": "Listed at every second service.",
+        "source": "2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70",
+        "years": "2025",
+        "item": "spark-plugs",
+        "normalMiles": 40000,
+        "source": "2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70",
+        "years": "2025",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70 PHEV",
+        "years": "2025 and 2026",
+        "item": "engine-oil",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "three",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70 PHEV",
+        "years": "2025 and 2026",
+        "item": "tire-rotation",
+        "normalMiles": 7500,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70 PHEV",
+        "years": "2025 and 2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70 PHEV",
+        "years": "2025 and 2026",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "Listed at every third service, so it comes sooner if the wrench light does.",
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70 PHEV",
+        "years": "2025 and 2026",
+        "item": "brake-fluid",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "kind": "max",
+        "note": "Listed at every second service.",
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70 PHEV",
+        "years": "2025 and 2026",
+        "item": "spark-plugs",
+        "normalMiles": 75000,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70 PHEV",
+        "years": "2025 and 2026",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70 PHEV",
+        "years": "2025 and 2026",
+        "item": "ev-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 180,
+        "source": "2025 and 2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-9",
+        "years": "2020, 2022 and 2023",
+        "item": "engine-oil",
+        "normalMiles": 7500,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "flexOil",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2020, 2022 and 2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-9",
+        "years": "2020, 2022 and 2023",
+        "item": "tire-rotation",
+        "normalMiles": 7500,
+        "severeMiles": 5000,
+        "severeWhen": "nine",
+        "source": "2020, 2022 and 2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-9",
+        "years": "2020, 2022 and 2023",
+        "item": "cabin-air-filter",
+        "normalMiles": 15000,
+        "normalMonths": 24,
+        "severeMiles": 25000,
+        "severeMonths": 24,
+        "severeWhen": "nine",
+        "note": "Mazda's severe table prints a higher mile figure here than the normal one. The month limit is the same.",
+        "source": "2020, 2022 and 2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-9",
+        "years": "2020, 2022 and 2023",
+        "item": "engine-air-filter",
+        "normalMiles": 22500,
+        "normalMonths": 36,
+        "severeMiles": 30000,
+        "severeMonths": 36,
+        "severeWhen": "nine",
+        "kind": "max",
+        "note": "Mazda's severe table prints a higher mile figure here than the normal one. In very dusty or sandy areas it asks for cleaning or replacement sooner.",
+        "source": "2020, 2022 and 2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-9",
+        "years": "2020, 2022 and 2023",
+        "item": "spark-plugs",
+        "normalMiles": 40000,
+        "source": "2020, 2022 and 2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-9",
+        "years": "2020, 2022 and 2023",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2020, 2022 and 2023 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "MX-5 Miata",
+        "years": "2026",
+        "item": "engine-oil",
+        "normalMiles": 7500,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "flexOil",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "MX-5 Miata",
+        "years": "2026",
+        "item": "tire-rotation",
+        "normalMiles": 7500,
+        "severeMiles": 5000,
+        "severeWhen": "nine",
+        "source": "2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "MX-5 Miata",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "normalMiles": 37500,
+        "normalMonths": 36,
+        "kind": "max",
+        "note": "In dusty or severe use Mazda says to clean it and replace it as required.",
+        "source": "2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "MX-5 Miata",
+        "years": "2026",
+        "item": "spark-plugs",
+        "normalMiles": 75000,
+        "source": "2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "MX-5 Miata",
+        "years": "2026",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "MX-5 Miata",
+        "years": "2026",
+        "item": "manual-transmission-oil",
+        "normalMiles": 60000,
+        "normalMonths": 48,
+        "severeMiles": 30000,
+        "severeMonths": 24,
+        "severeWhen": "nine",
+        "source": "2026 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "MX-5 Miata",
+        "years": "2024 and 2025",
+        "item": "engine-oil",
+        "normalMiles": 7500,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "flexOil",
+        "kind": "max",
+        "note": "The wrench light can ask for it sooner.",
+        "source": "2024 and 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "MX-5 Miata",
+        "years": "2024 and 2025",
+        "item": "tire-rotation",
+        "normalMiles": 7500,
+        "severeMiles": 5000,
+        "severeWhen": "nine",
+        "source": "2024 and 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "MX-5 Miata",
+        "years": "2024 and 2025",
+        "item": "engine-air-filter",
+        "normalMiles": 22500,
+        "normalMonths": 36,
+        "severeMiles": 30000,
+        "severeMonths": 36,
+        "severeWhen": "nine",
+        "kind": "max",
+        "note": "Mazda's severe table prints a higher mile figure here than the normal one. In very dusty or sandy areas it asks for cleaning or replacement sooner.",
+        "source": "2024 and 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "MX-5 Miata",
+        "years": "2024 and 2025",
+        "item": "spark-plugs",
+        "normalMiles": 75000,
+        "source": "2024 and 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "MX-5 Miata",
+        "years": "2024 and 2025",
+        "item": "engine-coolant",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 120000,
+        "firstMonths": 120,
+        "source": "2024 and 2025 Mazda US schedule"
+      },
+      {
+        "make": "Mazda",
+        "model": "MX-5 Miata",
+        "years": "2024 and 2025",
+        "item": "manual-transmission-oil",
+        "normalMiles": 60000,
+        "normalMonths": 48,
+        "severeMiles": 30000,
+        "severeMonths": 24,
+        "severeWhen": "nine",
+        "source": "2024 and 2025 Mazda US schedule"
+      }
+    ],
+    "conditionSets": {
+      "three": [
+        "Long idling or low speeds, as with taxis and police cars",
+        "Mainly unpaved roads",
+        "Mainly mountain or uphill roads"
+      ],
+      "five": [
+        "Long idling or low speeds, as with taxis and police cars",
+        "Dusty conditions",
+        "Long periods in cold weather, or regular short trips only",
+        "Extremely high temperatures",
+        "Continuous driving in mountains"
+      ],
+      "flexOil": [
+        "Long idling or low speeds, as with taxis and police cars",
+        "Dusty conditions"
+      ],
+      "nine": [
+        "Repeated short trips",
+        "Dusty conditions",
+        "Heavy use of the brakes",
+        "Areas with road salt or other corrosive materials",
+        "Rough or muddy roads",
+        "Long idling or low speeds",
+        "Long periods in the cold or in very humid climates",
+        "Extreme heat",
+        "Constant mountain driving"
+      ],
+      "cx5oil": [
+        "Long idling or low speeds, as with taxis and police cars",
+        "Mainly unpaved or dusty roads",
+        "Mainly mountain or uphill roads"
+      ],
+      "cx5brake": [
+        "Heavy use of the brakes, such as constant hard or mountain driving",
+        "Extremely humid climates"
+      ],
+      "load": [
+        "A heavily loaded car: towing, a camper or a roof carrier"
+      ]
+    },
+    "itemNames": {
+      "manual-transmission-oil": "Manual transmission oil",
+      "transmission-check": "Transmission fluid check",
+      "diff-check": "Front and rear differential oil check",
+      "diff-oils": "Front and rear differential oil",
+      "hv-filter": "Hybrid battery cooling filter (clean)",
+      "ev-coolant": "EV system coolant"
+    },
+    "make": "Mazda",
+    "model": "CX-5 no turbo",
+    "item": "all",
+    "driving": "normal",
+    "lastMiles": 37500,
+    "monthsAgo": 4,
+    "odometer": 41000,
+    "milesPerMonth": 900,
+    "carAgeMonths": 44
+  },
+  "description": "Mazda maintenance schedule from 51 US sheets: oil by 10,000 or 7,500 miles, plugs at 40,000 to 120,000, the 2026 CX-5 change, 30,000-mile list and a date tool.",
+  "datePublished": "2027-01-17T20:53:00+00:00",
+  "dateModified": "2027-01-17T20:53:00+00:00",
+  "readTime": "12 min read",
+  "products": [
+    {
+      "key": "fram-extra-guard-air-filter",
+      "score": 9.3,
+      "bestFor": "Changing the engine air filter at every third service"
+    },
+    {
+      "key": "click-torque-wrench",
+      "score": 9.2,
+      "bestFor": "Tightening lug nuts after a rotation"
+    },
+    {
+      "key": "digital-tread-depth-gauge",
+      "score": 9.0
+    },
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 8.9
+    }
+  ],
+  "intro": "<p>This Mazda maintenance schedule comes from Mazda's own US sheets, read model by model for 2016 to 2027. The model year matters more than you might expect: the CX-5 oil limit moved from 7,500 to 10,000 miles for 2026, and brake fluid joined the list.</p><p>The tool after the first section covers the CX-5, Mazda3, CX-30, CX-50, CX-70, CX-90, CX-9 and MX-5 Miata, with turbo, hybrid and plug-in versions, and shows what is due next by miles and by date. Between visits, a {{link:astroai-digital-tire-gauge|digital tire gauge}} covers the check that every sheet repeats at each service.</p>",
+  "directAnswer": "Most 2026 Mazdas need an oil and filter change within 10,000 miles or 12 months, or sooner if the wrench light comes on. The MX-5 and the 2017 to 2025 CX-5 stop at 7,500 miles. Cabin filters are usually due at 30,000 miles or 2 years, spark plugs at 40,000 miles in turbo engines and 70,000 to 75,000 in most others. Severe driving cuts oil to 5,000 miles or 6 months.",
+  "keyTakeaways": [
+    "<b>Oil limit:</b> 10,000 miles or 12 months on nine of ten 2026 Mazdas; 7,500 on the MX-5 and on the 2017 to 2025 CX-5.",
+    "<b>Spark plugs:</b> 40,000 miles with a turbo, 70,000 to 75,000 without, 120,000 in the CX-50 Hybrid.",
+    "<b>Brake fluid:</b> replaced every second service on six of ten 2026 models; the Mazda3, CX-30, CX-50 and MX-5 only get a level check.",
+    "<b>Workload:</b> 28 to 38 scheduled jobs by 100,000 miles, depending on model and engine (our arithmetic).",
+    "<b>Short trips:</b> they cut the oil interval to 5,000 miles on the 2019 to 2023 Mazda3, but not on the CX-5."
+  ],
+  "sections": [
+    {
+      "heading": "What is the Mazda maintenance schedule for 2026 models?",
+      "content": "<p>Nine of the ten 2026 Mazdas need new oil and a filter within 10,000 miles or 12 months, whichever comes first. The MX-5 Miata stops at 7,500 miles. Filters, brake fluid and spark plugs then join on a longer rhythm.</p><div class=\"scroll\"><table><thead><tr><th>2026 model</th><th>Oil and filter, at the latest</th><th>Tire rotation</th><th>Cabin filter</th><th>Engine air filter</th><th>Spark plugs</th><th>Brake fluid</th></tr></thead><tbody><tr><td>CX-5</td><td>10,000 mi / 12 mo</td><td>10,000 mi</td><td>30,000 mi / 2 yr</td><td>30,000 mi / 3 yr</td><td>70,000 mi</td><td>20,000 mi / 2 yr</td></tr><tr><td>Mazda3, CX-30, CX-50</td><td>10,000 mi / 12 mo</td><td>10,000 mi</td><td>30,000 mi / 2 yr</td><td>30,000 mi / 3 yr</td><td>75,000 mi; 2.5 Turbo 40,000</td><td>Level check only</td></tr><tr><td>CX-50 Hybrid</td><td>10,000 mi / 12 mo</td><td>10,000 mi</td><td>30,000 mi / 2 yr</td><td>30,000 mi / 3 yr</td><td>120,000 mi</td><td>20,000 mi / 2 yr</td></tr><tr><td>CX-70, CX-90</td><td>10,000 mi / 12 mo</td><td>7,500 mi</td><td>30,000 mi / 2 yr</td><td>30,000 mi / 3 yr</td><td>40,000 mi</td><td>20,000 mi / 2 yr</td></tr><tr><td>CX-70 PHEV, CX-90 PHEV</td><td>10,000 mi / 12 mo</td><td>7,500 mi</td><td>30,000 mi / 2 yr</td><td>30,000 mi / 3 yr</td><td>75,000 mi</td><td>20,000 mi / 2 yr</td></tr><tr><td>MX-5 Miata</td><td>7,500 mi / 12 mo</td><td>7,500 mi</td><td>Not listed</td><td>37,500 mi / 3 yr</td><td>75,000 mi</td><td>Level check only</td></tr></tbody></table></div><p>We count the hybrid and plug-in versions as models of their own, because Mazda gives them their own sheets.</p><p>Three things stand out. The MX-5 is the only 2026 Mazda with the shorter oil limit. The CX-70 and CX-90 rotate their tires at 7,500 miles even though their oil can wait until 10,000, so the two jobs drift apart. And four models, the Mazda3, CX-30, CX-50 and MX-5, have no brake fluid change on their sheet, only a level check.</p><p>The CX-5 row also covers 2027: Mazda's 2027 CX-5 sheet has the same text as the 2026 one. The CX-70 and CX-90 rows hold for the 2027 CX-90 too. It was the only other 2027 sheet we found.</p><p>First coolant is due at 120,000 miles or 10 years, then every 60,000 miles or 5 years. The CX-50 Hybrid is the exception, at 100,000 miles and then every 50,000. The 2026 CX-70 and CX-90 sheets add a second coolant line, for the EV system, first due at 120,000 miles or 15 years. If you own another brand, our <a href=\"/car-maintenance-schedule/\">car maintenance schedule by mileage</a> compares the makers.</p><p>A \"10,000-mile\" service is a limit, not an appointment. The car can ask sooner through its wrench light, and a year can pass first. Your own owner's manual and warranty terms always win over any table here. The tool below turns the sheet for your model into miles and dates.</p>"
+    },
+    {
+      "heading": "How did the Mazda CX-5 maintenance schedule change for 2026?",
+      "content": "<p>The 2026 CX-5 can go 10,000 miles between oil changes, up from 7,500 on the 2017 to 2025 cars. The 12-month limit stayed. It also gained a brake fluid change every second service and lost 5,000 miles of spark plug life.</p><figure class=\"diagram\"><img src=\"/assets/images/mazda-maintenance-schedule-cx-5-change.webp\" alt=\"Diagram: Mazda CX-5 maintenance intervals for 2020 to 2025 beside 2026 and 2027. Oil and rotation go from 7,500 to 10,000 miles, the engine air filter from 22,500 to 30,000, the cabin filter from 15,000 to 30,000, spark plugs without a turbo from 75,000 to 70,000, and brake fluid from not listed to 20,000.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>The longest interval Mazda allows in normal driving, from the 2020 to 2025 and the 2026 and 2027 CX-5 sheets.</figcaption></figure><p>That makes most advice about \"the CX-5 schedule\" wrong for one car or the other. A 2025 owner who follows the 2026 sheet runs up to 2,500 miles past Mazda's limit. A 2026 owner who follows the old sheet never sees the brake fluid line.</p><div class=\"scroll\"><table><thead><tr><th>Model year</th><th>Oil, at the latest</th><th>Rotation</th><th>Engine air filter</th><th>Cabin filter</th><th>Spark plugs</th><th>Brake fluid</th></tr></thead><tbody><tr><td>2016</td><td>10,000 mi / 12 mo</td><td>5,000 mi</td><td>37,500 mi / 3 yr</td><td>30,000 mi / 2 yr</td><td>75,000 mi</td><td>Not listed</td></tr><tr><td>2017</td><td>7,500 mi / 12 mo</td><td>7,500 mi</td><td>37,500 mi / 3 yr</td><td>30,000 mi / 2 yr</td><td>75,000 mi</td><td>Not listed</td></tr><tr><td>2018</td><td>7,500 mi / 12 mo</td><td>7,500 mi</td><td>22,500 mi / 3 yr</td><td>15,000 mi / 2 yr</td><td>75,000 mi</td><td>Not listed</td></tr><tr><td>2019 to 2025</td><td>7,500 mi / 12 mo</td><td>7,500 mi</td><td>22,500 mi / 3 yr</td><td>15,000 mi / 2 yr</td><td>75,000 mi; 2.5 Turbo 40,000</td><td>Not listed</td></tr><tr><td>2026 and 2027</td><td>10,000 mi / 12 mo</td><td>10,000 mi</td><td>30,000 mi / 3 yr</td><td>30,000 mi / 2 yr</td><td>70,000 mi</td><td>20,000 mi / 2 yr</td></tr></tbody></table></div><p>The table also shows that 10,000 miles is not new. The 2016 CX-5 allowed it with the flexible oil setting, then Mazda cut the limit to 7,500 for 2017. Rotations on that 2016 car were due every 5,000 miles, the shortest in the set.</p><p>Does the new CX-5 need less work? Slightly. At 1,000 miles a month, the 2026 car needs 33 scheduled jobs by 100,000 miles and the 2020 to 2025 car without a turbo needs 37 (our arithmetic). Six fewer oil changes and rotations, three fewer filters and five more brake fluid changes make up the gap.</p><p>From 2020 to 2025 nothing changed at all: six model years share the same intervals. If you are weighing one of those as a used buy, our <a href=\"/mazda-cx-5-mpg/\">Mazda CX-5 MPG page</a> has the fuel side by year and engine.</p>"
+    },
+    {
+      "heading": "What are the service intervals for a Mazda 3?",
+      "content": "<p>A 2019 or newer Mazda3 needs oil, a filter and a tire rotation within 10,000 miles, with a 12-month limit on the oil. The 2017 and 2018 cars stop at 7,500 miles. The cabin filter is due at 30,000 miles or 2 years in every year we read.</p><div class=\"scroll\"><table><thead><tr><th>Model year</th><th>Oil, at the latest</th><th>Rotation</th><th>Engine air filter</th><th>Cabin filter</th><th>Spark plugs</th><th>Brake fluid</th></tr></thead><tbody><tr><td>2017 and 2018</td><td>7,500 mi / 12 mo</td><td>7,500 mi</td><td>37,500 mi / 3 yr</td><td>30,000 mi / 2 yr</td><td>75,000 mi</td><td>Not listed</td></tr><tr><td>2019 and 2020</td><td>10,000 mi / 12 mo</td><td>10,000 mi</td><td>30,000 mi / 3 yr</td><td>30,000 mi / 2 yr</td><td>75,000 mi</td><td>20,000 mi / 2 yr with electrical booster</td></tr><tr><td>2021</td><td>10,000 mi / 12 mo</td><td>10,000 mi</td><td>30,000 mi / 3 yr</td><td>30,000 mi / 2 yr</td><td>75,000 mi; 2.5 Turbo 40,000</td><td>20,000 mi / 2 yr with electrical booster</td></tr><tr><td>2022 to 2026</td><td>10,000 mi / 12 mo</td><td>10,000 mi</td><td>30,000 mi / 3 yr</td><td>30,000 mi / 2 yr</td><td>75,000 mi; 2.5 Turbo 40,000</td><td>Not listed</td></tr></tbody></table></div><p>So the Mazda3 made the jump to 10,000 miles seven model years before the CX-5. The CX-30 has used the same intervals as the Mazda3 since 2020, and the CX-50 without the hybrid system matches them too.</p><p>Watch the brake fluid line. The 2019 to 2021 sheets list a change at every second service, but only for cars with an electrical brake booster. From 2022 the line is gone, and only the fluid level check remains. If you own a 2019 to 2021 car, ask a dealer which booster yours has before you pay for the job or skip it.</p><p>The filters are easy driveway jobs. The engine air filter comes up at every third service on 2019 and newer cars.</p>{{product:fram-extra-guard-air-filter}}"
+    },
+    {
+      "heading": "What is due at the 30,000 mile service?",
+      "content": "<p>On nine of the ten 2026 Mazdas, the 30,000-mile service is an oil and filter change, a tire rotation, a cabin filter and an engine air filter. The MX-5 needs only oil and a rotation. No model has spark plugs, coolant or transmission fluid due at 30,000 miles.</p><div class=\"scroll\"><table><thead><tr><th>Mazda</th><th>30,000 miles</th><th>60,000 miles</th><th>Last visit by 100,000 miles</th></tr></thead><tbody><tr><td>CX-5, 2026 and 2027</td><td>Oil, rotation, cabin filter, engine air filter</td><td>Oil, rotation, cabin filter, engine air filter, brake fluid</td><td>100,000 mi: oil, rotation, brake fluid</td></tr><tr><td>CX-5, 2020 to 2025</td><td>Oil, rotation, cabin filter</td><td>Oil, rotation, cabin filter</td><td>97,500 mi: oil, rotation</td></tr><tr><td>Mazda3, CX-30, CX-50, 2026</td><td>Oil, rotation, cabin filter, engine air filter</td><td>Oil, rotation, cabin filter, engine air filter</td><td>100,000 mi: oil, rotation</td></tr><tr><td>CX-50 Hybrid, 2025 and 2026</td><td>Oil, rotation, cabin filter, engine air filter</td><td>Oil, rotation, cabin filter, engine air filter, brake fluid, hybrid battery filter cleaning</td><td>100,000 mi: oil, rotation, brake fluid, first coolant change, hybrid battery filter cleaning</td></tr><tr><td>CX-70 and CX-90, plug-in or not, 2026</td><td>Oil, rotation, cabin filter, engine air filter</td><td>Oil, rotation, cabin filter, engine air filter, brake fluid</td><td>100,000 mi: oil, brake fluid</td></tr><tr><td>MX-5 Miata, 2026</td><td>Oil, rotation</td><td>Oil, rotation, manual gearbox oil</td><td>97,500 mi: oil, rotation</td></tr></tbody></table></div><p>The table assumes each service happens at the mileage limit. One job hides between those round numbers: spark plugs, at 40,000 miles in the turbo engines and at 70,000 or 75,000 in most of the rest.</p><p>Services on the newer sheets are counted, not measured. The air filter belongs to the third service and the brake fluid to the second, whatever the odometer says. If your light comes on every 8,000 miles, the third service lands at 24,000 miles, not 30,000 (our arithmetic).</p><p>A long list on a dealer's 30,000-mile menu is usually made of checks. The 2026 CX-5 sheet has 6 checks at the first service and 14 at the fourth, such as brakes, steering, suspension and driveshaft boots. Those are looks, not parts. Ask which lines on a quote are replacements and match them to the table.</p><p>Tire wear is one of the checks at every service, and you can do it yourself in a minute.</p>{{product:digital-tread-depth-gauge}}"
+    },
+    {
+      "heading": "Do turbo and hybrid Mazdas need more service?",
+      "content": "<p>Yes, but the spark plugs make most of the difference in a turbo. Turbo Mazdas need plugs every 40,000 miles. Engines without a turbo go 70,000 to 75,000, and the CX-50 Hybrid goes 120,000. The hybrid makes up for it with more fluid work.</p><p>We counted every replacement, rotation and scheduled cleaning up to 100,000 miles at 1,000 miles a month in normal driving (our arithmetic). Checks are left out.</p><div class=\"scroll\"><table><thead><tr><th>Mazda</th><th>Spark plugs every</th><th>Oil</th><th>Rotations</th><th>Cabin and air filters</th><th>Plug sets</th><th>Brake fluid</th><th>Other</th><th>Total jobs</th></tr></thead><tbody><tr><td>Mazda3, CX-30, CX-50, no turbo</td><td>75,000 mi</td><td>10</td><td>10</td><td>7</td><td>1</td><td>0</td><td>-</td><td><b>28</b></td></tr><tr><td>Mazda3, CX-30, CX-50, 2.5 Turbo</td><td>40,000 mi</td><td>10</td><td>10</td><td>7</td><td>2</td><td>0</td><td>-</td><td><b>29</b></td></tr><tr><td>MX-5 Miata, manual, 2026</td><td>75,000 mi</td><td>13</td><td>13</td><td>2</td><td>1</td><td>0</td><td>2 manual gearbox oil changes</td><td><b>31</b></td></tr><tr><td>CX-5, 2026 and 2027</td><td>70,000 mi</td><td>10</td><td>10</td><td>7</td><td>1</td><td>5</td><td>-</td><td><b>33</b></td></tr><tr><td>CX-70 PHEV, CX-90 PHEV</td><td>75,000 mi</td><td>10</td><td>13</td><td>7</td><td>1</td><td>5</td><td>-</td><td><b>36</b></td></tr><tr><td>CX-70, CX-90</td><td>40,000 mi</td><td>10</td><td>13</td><td>7</td><td>2</td><td>5</td><td>-</td><td><b>37</b></td></tr><tr><td>CX-5 no turbo, 2020 to 2025</td><td>75,000 mi</td><td>13</td><td>13</td><td>10</td><td>1</td><td>0</td><td>-</td><td><b>37</b></td></tr><tr><td>CX-5 2.5 Turbo, 2020 to 2025</td><td>40,000 mi</td><td>13</td><td>13</td><td>10</td><td>2</td><td>0</td><td>-</td><td><b>38</b></td></tr><tr><td>CX-50 Hybrid</td><td>120,000 mi</td><td>10</td><td>10</td><td>7</td><td>0</td><td>5</td><td>1 first coolant change, 5 hybrid battery filter cleanings</td><td><b>38</b></td></tr></tbody></table></div><p>The totals run from 28 to 38. The plug-in CX-70 and CX-90 are a surprise: their sheets allow 75,000 miles between plugs, while the gas versions of the same SUVs stop at 40,000.</p><p>The CX-50 Hybrid is a different car under the hood. Mazda says it was designed around the <a href=\"https://news.mazdausa.com/2024-07-09-2025-CX-50-Pricing-and-Packaging\">Toyota Hybrid System</a>, and its sheet looks like no other Mazda's. It has a cooling filter for the hybrid battery to clean every second service, a second coolant line first due at 150,000 miles, and transmission and differential oil lines. A clogged battery filter is a known chore on Toyota hybrids; our page on <a href=\"/toyota-hybrid-battery-fan-cleaning-symptoms/\">hybrid battery fan cleaning</a> shows the signs.</p>"
+    },
+    {
+      "heading": "When does a Mazda need oil every 5,000 miles?",
+      "content": "<p>Severe driving cuts the limit to 5,000 miles or 6 months in all but one of the sheets we read; the 2016 CX-5 says 4 months. What counts as severe depends on the model year, and short trips are on the list for some Mazdas and not for others.</p><div class=\"scroll\"><table><thead><tr><th>Your Mazda</th><th>What makes the oil a 5,000-mile job</th><th>Do short trips count for oil?</th></tr></thead><tbody><tr><td>CX-5, 2026 and 2027</td><td>Long idling or low speeds; mainly unpaved or dusty roads; mainly mountain or uphill roads</td><td>No. Short trips only add drive belt checks</td></tr><tr><td>Mazda3 and CX-30 from 2024, CX-50 from 2025, all CX-70 and CX-90</td><td>Long idling or low speeds; mainly unpaved roads; mainly mountain or uphill roads</td><td>Not on the list</td></tr><tr><td>Mazda3 2019 to 2023, CX-30 2020 to 2023, CX-50 2024</td><td>Long idling or low speeds; dust; long cold spells or only short trips; extreme heat; constant mountain driving</td><td><b>Yes</b></td></tr><tr><td>CX-5 2016 to 2025, Mazda3 2017 and 2018, CX-9, MX-5</td><td>Long idling or low speeds, as with taxis; dusty conditions</td><td>No. They move the other items to Schedule 2, and the wrench light still times the oil</td></tr></tbody></table></div><p>This is where owners get bad advice in both directions. Nine of the sheets we read, for the 2019 to 2023 Mazda3, the CX-30 up to 2023 and the 2024 CX-50, put a car that only does short trips on the 5,000-mile oil plan. The sheets that followed dropped that line. The list now has three conditions.</p><p>On the older flexible cars, such as the 2025 CX-5, there are two lists. Nine conditions, including short trips and road salt, move the car to Schedule 2, where rotations tighten to 5,000 miles. Only two of them, long idling and dust, also switch the oil to a fixed 5,000 miles.</p><p>If the severe plan fits you, the light will not know. Mazda asks owners to set the monitor by hand to the shorter distance. When the light does come on, the flexible sheets give you 600 miles or 15 days to change the oil.</p><p>Low mileage matters as much as severe use. Below about 833 miles a month the 12 months arrive before the 10,000 miles, and on a 7,500-mile car the line is 625 miles a month (our arithmetic). Our <a href=\"/oil-change-interval/\">oil change interval page</a> compares the limits of other makers.</p><p>Rotations come up every 5,000 to 10,000 miles. If you do them at home, finish the lug nuts with a torque wrench.</p>{{product:click-torque-wrench}}"
+    },
+    {
+      "heading": "Which services does Mazda tell dealers to leave off?",
+      "content": "<p>Fluid flushes, oil additives, injector cleaning without a fault and nitrogen for tires. A June 2024 Mazda bulletin to its dealers calls work outside the factory schedule unnecessary, and it names the common extras one by one.</p><p>The bulletin covers most Mazdas up to 2025, including the CX-5, Mazda3, CX-30, CX-50 and CX-90. Its rule is short: \"Services performed outside of Mazda's factory scheduled maintenance are not recommended.\" You can <a href=\"https://static.nhtsa.gov/odi/tsbs/2024/MC-11003398-0001.pdf\">read the three pages on NHTSA's site</a>.</p><div class=\"scroll\"><table><thead><tr><th>Service on the menu</th><th>What the bulletin says</th><th>Is it on a US sheet?</th></tr></thead><tbody><tr><td>Automatic transmission flush</td><td>Only when a Mazda manual or publication calls for it</td><td>Only the CX-50 Hybrid has a fluid line</td></tr><tr><td>Engine oil flush</td><td>Not needed, and dirty flushing machines may damage the engine</td><td>No</td></tr><tr><td>Oil and transmission additives</td><td>Could cause damage and void the warranty</td><td>No</td></tr><tr><td>Cooling system flush</td><td>Not a scheduled job; replace the coolant when it is due</td><td>Coolant change at 120,000 miles or 10 years, 100,000 on the CX-50 Hybrid</td></tr><tr><td>Fuel injector cleaning</td><td>No gain unless the owner reports a real power problem</td><td>No</td></tr><tr><td>Brake fluid flush</td><td>Only when Mazda calls for it</td><td>On six of the ten 2026 models, every second service</td></tr><tr><td>Nitrogen in the tires</td><td>No practical gain</td><td>No</td></tr></tbody></table></div><p>Two real fluid jobs do exist. The MX-5 with a manual gearbox needs new gearbox oil every 60,000 miles or 4 years, and every 30,000 miles or 2 years in severe use. The CX-50 Hybrid has its transmission and differential oil checked every second service. If it tows, carries a camper or uses a roof carrier, Mazda replaces those oils at 40,000 miles or 48 months.</p><p>No fluid line is not a promise that the fluid lasts forever. It means Mazda sets no mileage for it. A leak, a slipping gearbox or a car that went through deep water is a reason to have it looked at.</p>"
+    },
+    {
+      "heading": "How do you find the right Mazda table?",
+      "content": "<p>Check three things before you trust a table: the model year, the country in the heading, and the spark plug line. A US sheet says it covers the U.S.A., Canada and Puerto Rico, and the plug mileage helps show which engine it is for.</p><p>The country matters because several Mazda web manuals print a Mexico table a page or two after the US one. We loaded the wrong one twice while building this page. Some Mexico tables list a brake fluid change that the US table for the same car does not have.</p><p>The model can be wrong as well. When we opened Mazda's 2026 web manuals in December 2026, the page filed under the CX-50 showed the hybrid table, with 120,000-mile plugs. The page filed under the CX-50 Hybrid showed the gas table, with 40,000 and 75,000. The PDF sheets are labeled correctly, so we used those. An owner who follows the wrong web page would run turbo plugs to three times their limit (our arithmetic).</p><p>If you are comparing with a Korean SUV, the <a href=\"/hyundai-maintenance-schedule/\">Hyundai maintenance schedule</a> works on a different rhythm, so do not carry numbers across.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We read 51 US schedules from Mazda, one for each model and model year, across 11 models from 2016 to 2027. They sit in 50 documents on mazdausa.com, as PDF sheets or web manual pages, all read in December 2026.</p><ul><li><b>Years covered:</b> CX-5 2016 to 2027; Mazda3 2017 to 2026; CX-30 2020 and 2021, 2023 to 2026; CX-50 2024 to 2026; CX-50 Hybrid 2025 and 2026; CX-70 2025 and 2026; CX-70 PHEV 2025 and 2026; CX-90 2024 to 2027; CX-90 PHEV 2024 to 2027; CX-9 2020, 2022 and 2023; MX-5 Miata 2024 to 2026. Missing years are ones we did not find in a US version.</li><li><b>Reading the tables:</b> a script pulled each cell and the text around it. We then checked six of the 2026 tables against images of the original pages.</li><li><b>Tool rows:</b> model years were merged only when every interval and every severe condition matched. That left 37 versions and 246 rows.</li><li><b>Service counts turned into miles:</b> the newer sheets number the services 1 to 8. We show the third service as 30,000 miles and 36 months, because that is the longest it can take.</li><li><b>Job counts:</b> 1,000 miles a month, normal driving, each job at its limit in miles or months, whichever comes first.</li></ul><p>Newest sheets for checking: <a href=\"https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2027/cx-5/2027-cx-5-schedule-maintenance.pdf\">2027 CX-5</a> and <a href=\"https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2027/cx-90/2027-cx-90-scheduled-maintenance.pdf\">2027 CX-90</a>. One oddity we left as printed: on the 2018 to 2025 CX-5, the severe table shows higher mile limits for the two filters than the normal table, with the same limits in months. In very dusty places Mazda asks for the filters sooner.</p><p>We give no prices, because we found no Mazda price list for these services. Several older CX-5 sheets also carry a separate block for the 2.2 diesel, with a fuel filter and exhaust fluid. Our CX-5 rows are for gas engines only. Cars sold outside the US and model years not listed above may differ too.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/mazda-maintenance-schedule-infographic.webp",
+    "width": 1200,
+    "height": 3892,
+    "alt": "Infographic: Mazda maintenance schedule from 51 US sheets. Oil within 10,000 miles or 12 months on nine of ten 2026 models, 7,500 on the MX-5 Miata. Spark plugs at 40,000 miles in turbo engines, 70,000 to 75,000 without a turbo, 120,000 in the CX-50 Hybrid. Jobs to 100,000 miles run from 28 to 38.",
+    "caption": "Mazda service limits by model and engine, in normal driving. Job counts are our arithmetic at 1,000 miles a month."
+  },
+  "faqs": [
+    {
+      "question": "How often does a Mazda CX-30 or CX-50 need service?",
+      "answer": "At least once every 10,000 miles or 12 months, or sooner if the wrench light comes on. Each visit brings new oil and a filter, and the tires are rotated every 10,000 miles. The cabin filter is due every 30,000 miles or 2 years and the engine air filter at every third service."
+    },
+    {
+      "question": "When should Mazda coolant be changed?",
+      "answer": "The first change is due at 120,000 miles or 10 years, then every 60,000 miles or 5 years, on every Mazda sheet we read except the CX-50 Hybrid. That car needs its first change at 100,000 miles, then every 50,000 miles."
+    },
+    {
+      "question": "Does a Mazda have a timing belt to replace?",
+      "answer": "None of the 51 US schedules we read, from 2016 to 2027, lists a timing belt or timing chain change at any mileage. The belts on the sheets are outside drive belts, and they are inspected on a schedule, not replaced by mileage. Older Mazdas may differ, so check the manual."
+    },
+    {
+      "question": "What does the wrench light on a Mazda mean?",
+      "answer": "It means scheduled service is due. On cars with flexible oil timing, change the oil within 600 miles or 15 days of the light. After every oil change, reset the oil data, even if the light never came on, or the next reminder will be wrong."
+    },
+    {
+      "question": "How much does Mazda scheduled maintenance cost?",
+      "answer": "We found no price list from Mazda USA. Its service page says costs vary from dealer to dealer. To compare quotes, ask for the replacements by name, such as oil, filter and cabin filter, and leave out anything that is not on the sheet for your model year."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Mazda USA: 2026 CX-5 scheduled maintenance (PDF)",
+      "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-5/2026-cx-5-schedule-maintenance.pdf"
+    },
+    {
+      "name": "Mazda USA: 2025 CX-5 scheduled maintenance (PDF)",
+      "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-5/2025-cx-5-scheduled-maintenance.pdf"
+    },
+    {
+      "name": "Mazda USA: 2026 Mazda3 web owner's manual, scheduled maintenance",
+      "url": "https://www.mazdausa.com/static/manuals/2026/mazda3/contents/69031000.html"
+    },
+    {
+      "name": "Mazda USA: 2026 CX-50 Hybrid scheduled maintenance",
+      "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50-hybrid/2026-cx-50-hev-schedule-maintenance.pdf"
+    },
+    {
+      "name": "Mazda USA: 2026 CX-90 scheduled maintenance",
+      "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-90/2026-cx-90-scheduled-maintenance.pdf"
+    },
+    {
+      "name": "Mazda USA: 2026 MX-5 Miata scheduled maintenance",
+      "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/mx-5/2026-mx-5-schedule-maintenance.pdf"
+    },
+    {
+      "name": "Mazda dealer bulletin on services outside the schedule, June 2024 (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11003398-0001.pdf"
+    },
+    {
+      "name": "Mazda USA News: 2025 CX-50 pricing and packaging",
+      "url": "https://news.mazdausa.com/2024-07-09-2025-CX-50-Pricing-and-Packaging"
+    }
+  ]
+}
