@@ -49,3 +49,28 @@ Requested 2026-12-25: 30 more after the first 40 (`research/non-commodity-gems-4
 | 28 | 2027-01-21 20:36 | tesla-horsepower | tesla horsepower | 2,900 | 15 | Own dataset with a lookup or calculator | power-converter |
 | 29 | 2027-01-22 12:14 | mazda-3-mpg | mazda 3 fuel economy | 2,900 | 11 | Model MPG by year (EPA data) | hybrid-payback or state-fuel-cost |
 | 30 | 2027-01-22 19:42 | do-electric-cars-have-a-transmission | do electric cars have transmission | 1,900 | 10 | Own dataset with a lookup or calculator | transmission-lookup |
+
+## Status
+
+All 30 pages were built, checked, pushed and scheduled on 2026-12-25. The last one publishes on 2027-01-22 at 19:42 UTC.
+
+New shared tools: awd-cost, service-interval, amps-watts, tire-code, fuel-breakeven, hov-lookup, torque-converter, tire-size, volume-price, powertrain-cost, tread-depth, transmission-lookup, battery-cost, fuel-weight. power-converter gained optional `evLabel` and `evNoun` wording; its default text is unchanged.
+
+## Recheck list
+
+| When | Page | What to check |
+|---|---|---|
+| Before 2027-01-10 12:09 UTC | diesel-vs-gas-truck | Owner decision open: remove the $995 price and service facts taken from Road Ethos, a site that had refused our requests |
+| Before 2027-01-11 10:18 UTC | what-is-a-carpool-lane | Whether H.R. 8870 has become law |
+| About 2027-01-15 | diesel-vs-gasoline | AAA prices, which are from December 12, 2026 |
+| 2027-01-18 to 01-20 | hybrid-battery-replacement-cost | Pack prices, which were read on December 25, 2026 |
+| When EPA adds label rows | tesla-horsepower | Range of the 2027 Model Y All-Wheel Drive (404 hp in the test-car list) |
+| Monthly | Every page with a gas cost | AAA prices from December 12, 2026 |
+
+## Known gaps, stated on the pages
+
+- Maintenance and oil pages: no Toyota, Lexus, Honda or Volvo schedules, because their sites did not open for us.
+- tire-tread-depth-chart: 24 states not checked.
+- hybrid-battery-replacement-cost: no factory pack price for Toyota, Lexus, Honda, Hyundai or Kia.
+- tesla-horsepower: no horsepower as advertised by Tesla.
+- do-electric-cars-have-a-transmission: the Audi RS e-tron GT Performance and the 2023 e-tron are left as EPA files them.
