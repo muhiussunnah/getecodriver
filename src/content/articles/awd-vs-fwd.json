@@ -1,0 +1,568 @@
+{
+  "slug": "awd-vs-fwd",
+  "title": "AWD vs FWD: What All-Wheel Drive Costs in MPG and Dollars",
+  "categorySlug": "fuel-economy-and-hypermiling",
+  "categoryName": "Fuel Economy & Hypermiling",
+  "type": "info",
+  "calculator": "awd-cost",
+  "calculatorOptions": {
+    "title": "AWD vs FWD cost calculator",
+    "model": "Honda CR-V gas",
+    "miles": 15000,
+    "years": 5,
+    "state": "US",
+    "help": "Pick one of 62 cars sold both ways, or type two combined MPG ratings. Choose your state, yearly miles and years. If you have two window stickers, add the price gap to see the whole cost of AWD.",
+    "note": "MPG: EPA combined ratings, newest rated model year of each car, 2026 or 2027 (EPA data as of November 2026). Prices: AAA state averages for regular gasoline, December 12, 2026; US average $3.434 a gallon. Cars rated on premium are left out of the picker: type their MPG and your premium price. On the Trailblazer and Encore GX, the AWD version also has a different gearbox. 15,000 miles a year is the distance fueleconomy.gov uses. Extra gallons = miles / AWD MPG - miles / FWD MPG. CO2: 8,887 grams per gallon of gasoline burned (EPA). This is an estimate; insurance, tires and service are not counted.",
+    "models": [
+      {
+        "name": "Buick Enclave",
+        "year": 2027,
+        "fwdMpg": 22,
+        "awdMpg": 21
+      },
+      {
+        "name": "Buick Encore GX",
+        "year": 2027,
+        "fwdMpg": 30,
+        "awdMpg": 27
+      },
+      {
+        "name": "Cadillac XT5 3.6L V6",
+        "year": 2026,
+        "fwdMpg": 21,
+        "awdMpg": 21
+      },
+      {
+        "name": "Chevrolet Blazer 2.0L turbo",
+        "year": 2026,
+        "fwdMpg": 25,
+        "awdMpg": 24
+      },
+      {
+        "name": "Chevrolet Blazer 3.6L V6",
+        "year": 2026,
+        "fwdMpg": 22,
+        "awdMpg": 21
+      },
+      {
+        "name": "Chevrolet Equinox",
+        "year": 2027,
+        "fwdMpg": 27,
+        "awdMpg": 26
+      },
+      {
+        "name": "Chevrolet Trailblazer 1.3L",
+        "year": 2027,
+        "fwdMpg": 31,
+        "awdMpg": 27
+      },
+      {
+        "name": "Chevrolet Traverse",
+        "year": 2027,
+        "fwdMpg": 22,
+        "awdMpg": 21
+      },
+      {
+        "name": "Chrysler Pacifica",
+        "year": 2027,
+        "fwdMpg": 22,
+        "awdMpg": 20
+      },
+      {
+        "name": "Ford Escape 1.5L turbo",
+        "year": 2026,
+        "fwdMpg": 30,
+        "awdMpg": 28
+      },
+      {
+        "name": "Ford Maverick 2.0L turbo",
+        "year": 2026,
+        "fwdMpg": 26,
+        "awdMpg": 25
+      },
+      {
+        "name": "Ford Maverick Hybrid",
+        "year": 2027,
+        "fwdMpg": 38,
+        "awdMpg": 37
+      },
+      {
+        "name": "GMC Acadia",
+        "year": 2027,
+        "fwdMpg": 22,
+        "awdMpg": 21
+      },
+      {
+        "name": "GMC Terrain",
+        "year": 2027,
+        "fwdMpg": 26,
+        "awdMpg": 25
+      },
+      {
+        "name": "Honda CR-V gas",
+        "year": 2027,
+        "fwdMpg": 30,
+        "awdMpg": 29
+      },
+      {
+        "name": "Honda CR-V Hybrid",
+        "year": 2027,
+        "fwdMpg": 40,
+        "awdMpg": 37
+      },
+      {
+        "name": "Honda HR-V",
+        "year": 2027,
+        "fwdMpg": 28,
+        "awdMpg": 27
+      },
+      {
+        "name": "Honda Pilot",
+        "year": 2026,
+        "fwdMpg": 22,
+        "awdMpg": 21
+      },
+      {
+        "name": "Hyundai Kona 1.6L turbo",
+        "year": 2027,
+        "fwdMpg": 28,
+        "awdMpg": 26
+      },
+      {
+        "name": "Hyundai Kona 2.0L",
+        "year": 2027,
+        "fwdMpg": 31,
+        "awdMpg": 27
+      },
+      {
+        "name": "Hyundai Palisade gas",
+        "year": 2027,
+        "fwdMpg": 22,
+        "awdMpg": 20
+      },
+      {
+        "name": "Hyundai Palisade Hybrid",
+        "year": 2027,
+        "fwdMpg": 31,
+        "awdMpg": 30
+      },
+      {
+        "name": "Hyundai Santa Cruz 2.5L",
+        "year": 2027,
+        "fwdMpg": 25,
+        "awdMpg": 24
+      },
+      {
+        "name": "Hyundai Santa Fe 2.5L turbo",
+        "year": 2027,
+        "fwdMpg": 24,
+        "awdMpg": 23
+      },
+      {
+        "name": "Hyundai Santa Fe Hybrid",
+        "year": 2027,
+        "fwdMpg": 36,
+        "awdMpg": 35
+      },
+      {
+        "name": "Hyundai Sonata 2.5L",
+        "year": 2027,
+        "fwdMpg": 29,
+        "awdMpg": 26
+      },
+      {
+        "name": "Hyundai Tucson gas",
+        "year": 2026,
+        "fwdMpg": 28,
+        "awdMpg": 26
+      },
+      {
+        "name": "Hyundai Tucson Hybrid",
+        "year": 2026,
+        "fwdMpg": 38,
+        "awdMpg": 36
+      },
+      {
+        "name": "Kia K5 2.5L",
+        "year": 2027,
+        "fwdMpg": 29,
+        "awdMpg": 27
+      },
+      {
+        "name": "Kia Seltos 2.0L",
+        "year": 2027,
+        "fwdMpg": 30,
+        "awdMpg": 28
+      },
+      {
+        "name": "Kia Seltos Hybrid",
+        "year": 2027,
+        "fwdMpg": 43,
+        "awdMpg": 40
+      },
+      {
+        "name": "Kia Sorento 2.5L",
+        "year": 2027,
+        "fwdMpg": 26,
+        "awdMpg": 25
+      },
+      {
+        "name": "Kia Sorento 2.5L turbo",
+        "year": 2027,
+        "fwdMpg": 23,
+        "awdMpg": 23
+      },
+      {
+        "name": "Kia Sorento Hybrid",
+        "year": 2027,
+        "fwdMpg": 37,
+        "awdMpg": 34
+      },
+      {
+        "name": "Kia Sportage gas",
+        "year": 2027,
+        "fwdMpg": 28,
+        "awdMpg": 26
+      },
+      {
+        "name": "Kia Sportage Hybrid",
+        "year": 2027,
+        "fwdMpg": 41,
+        "awdMpg": 35
+      },
+      {
+        "name": "Kia Telluride gas",
+        "year": 2027,
+        "fwdMpg": 22,
+        "awdMpg": 20
+      },
+      {
+        "name": "Kia Telluride Hybrid",
+        "year": 2027,
+        "fwdMpg": 33,
+        "awdMpg": 31
+      },
+      {
+        "name": "Lexus UX 300h",
+        "year": 2026,
+        "fwdMpg": 43,
+        "awdMpg": 42
+      },
+      {
+        "name": "Lincoln Corsair",
+        "year": 2026,
+        "fwdMpg": 25,
+        "awdMpg": 24
+      },
+      {
+        "name": "Mazda3 hatchback",
+        "year": 2027,
+        "fwdMpg": 29,
+        "awdMpg": 28
+      },
+      {
+        "name": "Mazda3 sedan",
+        "year": 2027,
+        "fwdMpg": 30,
+        "awdMpg": 29
+      },
+      {
+        "name": "Mitsubishi Outlander",
+        "year": 2027,
+        "fwdMpg": 28,
+        "awdMpg": 27
+      },
+      {
+        "name": "Mitsubishi Outlander Sport",
+        "year": 2027,
+        "fwdMpg": 27,
+        "awdMpg": 26
+      },
+      {
+        "name": "Nissan Altima",
+        "year": 2027,
+        "fwdMpg": 30,
+        "awdMpg": 28
+      },
+      {
+        "name": "Nissan Kicks",
+        "year": 2027,
+        "fwdMpg": 31,
+        "awdMpg": 30
+      },
+      {
+        "name": "Nissan Pathfinder",
+        "year": 2027,
+        "fwdMpg": 23,
+        "awdMpg": 23
+      },
+      {
+        "name": "Nissan Rogue",
+        "year": 2027,
+        "fwdMpg": 30,
+        "awdMpg": 29
+      },
+      {
+        "name": "Toyota Camry LE",
+        "year": 2027,
+        "fwdMpg": 51,
+        "awdMpg": 50
+      },
+      {
+        "name": "Toyota Corolla Cross 2.0L gas",
+        "year": 2027,
+        "fwdMpg": 31,
+        "awdMpg": 30
+      },
+      {
+        "name": "Toyota Corolla Hybrid LE",
+        "year": 2027,
+        "fwdMpg": 50,
+        "awdMpg": 48
+      },
+      {
+        "name": "Toyota Corolla Hybrid SE",
+        "year": 2027,
+        "fwdMpg": 47,
+        "awdMpg": 44
+      },
+      {
+        "name": "Toyota Grand Highlander gas LE/XLE",
+        "year": 2027,
+        "fwdMpg": 24,
+        "awdMpg": 23
+      },
+      {
+        "name": "Toyota Grand Highlander Hybrid",
+        "year": 2027,
+        "fwdMpg": 36,
+        "awdMpg": 34
+      },
+      {
+        "name": "Toyota Prius LE",
+        "year": 2027,
+        "fwdMpg": 55,
+        "awdMpg": 53
+      },
+      {
+        "name": "Toyota Prius XLE/Limited",
+        "year": 2027,
+        "fwdMpg": 51,
+        "awdMpg": 48
+      },
+      {
+        "name": "Toyota RAV4 LE/SE",
+        "year": 2026,
+        "fwdMpg": 43,
+        "awdMpg": 42
+      },
+      {
+        "name": "Toyota Sienna",
+        "year": 2026,
+        "fwdMpg": 36,
+        "awdMpg": 35
+      },
+      {
+        "name": "Volkswagen Atlas",
+        "year": 2027,
+        "fwdMpg": 25,
+        "awdMpg": 23
+      },
+      {
+        "name": "Volkswagen Atlas Cross Sport",
+        "year": 2027,
+        "fwdMpg": 24,
+        "awdMpg": 24
+      },
+      {
+        "name": "Volkswagen Taos",
+        "year": 2027,
+        "fwdMpg": 30,
+        "awdMpg": 28
+      },
+      {
+        "name": "Volkswagen Tiguan",
+        "year": 2027,
+        "fwdMpg": 28,
+        "awdMpg": 26
+      }
+    ]
+  },
+  "description": "AWD vs FWD in numbers: AWD cuts MPG by 4.8% on average across 72 matched 2026-2027 pairs, about $86 of gas a year. See your car, your state and snow facts.",
+  "datePublished": "2027-01-08T10:44:00+00:00",
+  "dateModified": "2027-01-08T10:44:00+00:00",
+  "readTime": "13 min read",
+  "products": [
+    {
+      "key": "digital-tread-depth-gauge",
+      "score": 9.5,
+      "bestFor": "Checking that all four AWD tires wear evenly"
+    },
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 9.3,
+      "bestFor": "Setting tires to the door-jamb pressure on cold mornings"
+    },
+    {
+      "key": "click-torque-wrench",
+      "score": 9.1
+    },
+    {
+      "key": "portable-tire-inflator",
+      "score": 8.9
+    }
+  ],
+  "intro": "<p>AWD costs a typical car about $86 of extra gas a year, and the calculator on this page shows the figure for yours. It holds 62 cars sold with either front-wheel or all-wheel drive, with every state's gas price.</p><p>Dealer pages list the pros and cons of AWD vs FWD. We matched 2,373 FWD and AWD twins in EPA data instead: same car, engine, gearbox and year. Below are the cars where AWD is nearly free, the ones where it is costly, and what it does and does not do in snow. Whichever you own, tires do the gripping, so a {{link:digital-tread-depth-gauge|tread depth gauge}} is a cheap first purchase.</p>",
+  "directAnswer": "FWD drives the front wheels; AWD can drive all four. AWD helps a car get moving on snow, but it does not shorten stops. Across 72 matched 2026-2027 pairs in EPA data, AWD lowers combined MPG by 4.8% on average. On regular gas the median cost is $86 a year at 15,000 miles. Pick FWD with good tires unless you often start or climb on snow, mud or gravel.",
+  "keyTakeaways": [
+    "<b>Average loss:</b> 4.8% of combined MPG across 72 matched 2026-2027 pairs; 44 of them lose 1 MPG or less (our analysis of EPA data).",
+    "<b>Worst and best:</b> the 2027 Kia Sportage Hybrid drops from 41 to 35 MPG, while six pairs tie on the label and still lose 1.1% to 7.6% in lab tests.",
+    "<b>Hybrids differ:</b> Toyota and Lexus hybrids lose 4.4% with AWD, Hyundai, Kia and Honda hybrids 7.8% (2020-2027).",
+    "<b>Price first:</b> Toyota charges $1,400 more for AWD on the 2027 Corolla Hybrid LE, equal to 33 years of its extra gas (our arithmetic).",
+    "<b>Snow:</b> AWD helps you go, not stop. Colorado lists 310 feet from 60 mph on snow with winter tires, against 669 feet with all-season tires that lack a mud-and-snow rating."
+  ],
+  "sections": [
+    {
+      "heading": "AWD vs FWD: what is the difference, and what does it cost in gas?",
+      "content": "<p>FWD sends engine power to the front wheels only. AWD can send it to all four. That helps a car pull away on snow, mud or gravel, and it costs fuel: across 72 matched 2026-2027 pairs, the AWD version is rated 4.8% lower in combined MPG on average (our analysis of EPA data as of November 2026).</p><p>AWD is now the common choice. EPA counts four-wheel drive, including AWD, on 63% of new vehicles built for model year 2024, against 29% for front-wheel drive. In model year 1990 front-wheel drive had 64%.</p><div class=\"scroll\"><table><thead><tr><th>Question</th><th>FWD</th><th>AWD</th></tr></thead><tbody><tr><td>Which wheels are driven?</td><td>Front two</td><td>All four, or the front two until the system adds the rear</td></tr><tr><td>Getting moving on snow or gravel</td><td>Two tires do the work</td><td>Four tires share the work</td></tr><tr><td>Stopping on ice</td><td>Depends on tires and brakes</td><td>Depends on tires and brakes: no gain from AWD</td></tr><tr><td>Average combined MPG, 72 matched pairs</td><td>30.4</td><td>29.0</td></tr><tr><td>Typical extra gas, regular-fuel cars</td><td>None</td><td>$86 a year (median of 60 pairs, 15,000 miles)</td></tr></tbody></table></div><p>The formula is short: extra gallons = miles / AWD MPG - miles / FWD MPG. The gas-engine Honda CR-V is rated 30 MPG with FWD and 29 with AWD. Over 15,000 miles that is 17.2 extra gallons, or $59 at AAA's national average of $3.434 on December 12, 2026 (our arithmetic). Burning that gas adds 338 pounds of CO2 a year at EPA's 8,887 grams per gallon. The calculator below does the same for 62 cars at your own state's price.</p>"
+    },
+    {
+      "heading": "Which cars lose the most MPG with AWD, and which lose none?",
+      "content": "<p>The biggest loss is on the Kia Sportage Hybrid: 41 MPG with FWD and 35 with AWD, a drop of 14.6%. In dollars the Hyundai Kona 2.0L is worst, at $246 more gas a year. Six pairs show the same combined MPG either way (our analysis of EPA data).</p><figure class=\"diagram\"><img src=\"/assets/images/awd-vs-fwd-extra-gas-by-car.webp\" alt=\"Diagram: extra gas cost per year with AWD instead of FWD at $3.434 a gallon and 15,000 miles: Hyundai Kona 2.0L $246, Palisade gas $234, Kia Sportage Hybrid $215, VW Tiguan $142, Honda CR-V Hybrid $104, CR-V gas $59, Toyota Corolla Hybrid LE $43, Prius LE $35, Nissan Pathfinder $0\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Extra gas per year with AWD for nine 2027 cars, 15,000 miles at AAA's December 12, 2026 average for regular (our arithmetic from EPA ratings).</figcaption></figure><p>Most losses are small. Of the 72 pairs, 6 lose nothing on the label, 38 lose 1 MPG, 19 lose 2 and 9 lose 3 or more. The table prices 26 familiar cars that run on regular.</p><div class=\"scroll\"><table><thead><tr><th>Car (model year)</th><th>FWD MPG</th><th>AWD MPG</th><th>MPG lost</th><th>Extra gallons a year</th><th>Extra gas cost a year</th></tr></thead><tbody><tr><td>Hyundai Kona 2.0L (2027)</td><td>31</td><td>27</td><td>12.9%</td><td>71.7</td><td>$246</td></tr><tr><td>Chrysler Pacifica (2027)</td><td>22</td><td>20</td><td>9.1%</td><td>68.2</td><td>$234</td></tr><tr><td>Hyundai Palisade gas (2027)</td><td>22</td><td>20</td><td>9.1%</td><td>68.2</td><td>$234</td></tr><tr><td>Kia Sportage Hybrid (2027)</td><td>41</td><td>35</td><td>14.6%</td><td>62.7</td><td>$215</td></tr><tr><td>Hyundai Sonata 2.5L (2027)</td><td>29</td><td>26</td><td>10.3%</td><td>59.7</td><td>$205</td></tr><tr><td>Volkswagen Atlas (2027)</td><td>25</td><td>23</td><td>8.0%</td><td>52.2</td><td>$179</td></tr><tr><td>Hyundai Tucson gas (2026)</td><td>28</td><td>26</td><td>7.1%</td><td>41.2</td><td>$142</td></tr><tr><td>Kia Sportage gas (2027)</td><td>28</td><td>26</td><td>7.1%</td><td>41.2</td><td>$142</td></tr><tr><td>Volkswagen Tiguan (2027)</td><td>28</td><td>26</td><td>7.1%</td><td>41.2</td><td>$142</td></tr><tr><td>Kia K5 2.5L (2027)</td><td>29</td><td>27</td><td>6.9%</td><td>38.3</td><td>$132</td></tr><tr><td>Ford Escape 1.5L turbo (2026)</td><td>30</td><td>28</td><td>6.7%</td><td>35.7</td><td>$123</td></tr><tr><td>Nissan Altima (2027)</td><td>30</td><td>28</td><td>6.7%</td><td>35.7</td><td>$123</td></tr><tr><td>Chevrolet Traverse (2027)</td><td>22</td><td>21</td><td>4.5%</td><td>32.5</td><td>$111</td></tr><tr><td>Honda Pilot (2026)</td><td>22</td><td>21</td><td>4.5%</td><td>32.5</td><td>$111</td></tr><tr><td>Honda CR-V Hybrid (2027)</td><td>40</td><td>37</td><td>7.5%</td><td>30.4</td><td>$104</td></tr><tr><td>Ford Maverick 2.0L turbo (2026)</td><td>26</td><td>25</td><td>3.8%</td><td>23.1</td><td>$79</td></tr><tr><td>Chevrolet Equinox (2027)</td><td>27</td><td>26</td><td>3.7%</td><td>21.4</td><td>$73</td></tr><tr><td>Honda HR-V (2027)</td><td>28</td><td>27</td><td>3.6%</td><td>19.8</td><td>$68</td></tr><tr><td>Honda CR-V gas (2027)</td><td>30</td><td>29</td><td>3.3%</td><td>17.2</td><td>$59</td></tr><tr><td>Mazda3 sedan (2027)</td><td>30</td><td>29</td><td>3.3%</td><td>17.2</td><td>$59</td></tr><tr><td>Nissan Rogue (2027)</td><td>30</td><td>29</td><td>3.3%</td><td>17.2</td><td>$59</td></tr><tr><td>Toyota Corolla Hybrid LE (2027)</td><td>50</td><td>48</td><td>4.0%</td><td>12.5</td><td>$43</td></tr><tr><td>Toyota Sienna (2026)</td><td>36</td><td>35</td><td>2.8%</td><td>11.9</td><td>$41</td></tr><tr><td>Toyota Prius LE (2027)</td><td>55</td><td>53</td><td>3.6%</td><td>10.3</td><td>$35</td></tr><tr><td>Toyota Camry LE (2027)</td><td>51</td><td>50</td><td>2.0%</td><td>5.9</td><td>$20</td></tr><tr><td>Nissan Pathfinder (2027)</td><td>23</td><td>23</td><td>0.0%</td><td>0.0</td><td>$0</td></tr></tbody></table></div><p><b>The same 2 MPG is not the same money.</b> AWD takes 2 MPG from both the Prius LE and the gas Palisade. On the Prius that is $35 a year. On the Palisade it is $234, because each lost MPG matters more in a thirsty car (our arithmetic).</p><p><b>A tie on the label is not a free lunch.</b> Labels are rounded to whole numbers. In EPA's unadjusted lab tests, all six tied cars still use more fuel with AWD, by 1.1% to 7.6% (our analysis of EPA data).</p><div class=\"scroll\"><table><thead><tr><th>Car (model year)</th><th>Label, FWD / AWD</th><th>Lab MPG, FWD</th><th>Lab MPG, AWD</th><th>Lab loss</th></tr></thead><tbody><tr><td>Nissan Pathfinder (2027)</td><td>23 / 23</td><td>31.3</td><td>31.0</td><td>1.1%</td></tr><tr><td>Kia Sorento 2.5L turbo (2027)</td><td>23 / 23</td><td>30.6</td><td>30.1</td><td>1.8%</td></tr><tr><td>Volkswagen Atlas Cross Sport (2027)</td><td>24 / 24</td><td>32.5</td><td>31.6</td><td>2.6%</td></tr><tr><td>Cadillac XT5 3.6L V6 (2026)</td><td>21 / 21</td><td>28.4</td><td>27.4</td><td>3.7%</td></tr><tr><td>Lexus TX 350 (2027)</td><td>23 / 23</td><td>31.2</td><td>30.0</td><td>3.9%</td></tr><tr><td>Infiniti QX60 (2027)</td><td>24 / 24</td><td>33.8</td><td>31.2</td><td>7.6%</td></tr></tbody></table></div><p><b>Check the gearbox too.</b> The 2027 Chevrolet Trailblazer 1.3L falls from 31 to 27 MPG with AWD, or $246 a year. EPA lists a CVT for the FWD car and a 9-speed automatic for the AWD car, so the drop is not all AWD. We left it and the Buick Encore GX out of the averages for that reason.</p><p><b>Brands follow a pattern.</b> Among the 12 makers with at least 20 pairs and 4 nameplates since 2020, Lexus loses the least with AWD and Kia the most. Kia and Hyundai are the only two above 6% (our analysis of EPA data). The file does not say why.</p><div class=\"scroll\"><table><thead><tr><th>Maker, 2020-2027</th><th>Pairs</th><th>Nameplates</th><th>Average MPG loss</th><th>Extra gallons per 15,000 miles</th></tr></thead><tbody><tr><td>Lexus</td><td>33</td><td>5</td><td>3.4%</td><td>17</td></tr><tr><td>Nissan</td><td>43</td><td>6</td><td>3.8%</td><td>20</td></tr><tr><td>Acura</td><td>24</td><td>4</td><td>4.0%</td><td>26</td></tr><tr><td>Ford</td><td>23</td><td>4</td><td>4.1%</td><td>22</td></tr><tr><td>Mercedes-Benz</td><td>25</td><td>4</td><td>4.4%</td><td>25</td></tr><tr><td>Honda</td><td>36</td><td>5</td><td>4.7%</td><td>26</td></tr><tr><td>Chevrolet</td><td>33</td><td>4</td><td>4.7%</td><td>31</td></tr><tr><td>Toyota</td><td>73</td><td>8</td><td>5.1%</td><td>23</td></tr><tr><td>Mazda</td><td>25</td><td>5</td><td>5.1%</td><td>28</td></tr><tr><td>Volkswagen</td><td>35</td><td>4</td><td>5.1%</td><td>33</td></tr><tr><td>Hyundai</td><td>63</td><td>6</td><td>6.5%</td><td>38</td></tr><tr><td>Kia</td><td>60</td><td>5</td><td>7.7%</td><td>44</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Has the AWD gas mileage penalty shrunk?",
+      "content": "<p>Yes. AWD cars were rated 8.0% below their FWD twins in 1984-1999 and 4.9% below in 2020-2027 (our analysis of EPA data). The extra fuel fell by about half, from 60 gallons to 28 gallons per 15,000 miles.</p><div class=\"scroll\"><table><thead><tr><th>Model years</th><th>Matched pairs</th><th>Average FWD MPG</th><th>Average AWD MPG</th><th>Average MPG loss</th><th>Extra gallons per 15,000 miles</th></tr></thead><tbody><tr><td>1984-1989</td><td>83</td><td>23.6</td><td>21.2</td><td>10.0%</td><td>72</td></tr><tr><td>1990-1999</td><td>266</td><td>21.5</td><td>19.9</td><td>7.4%</td><td>56</td></tr><tr><td>2000-2009</td><td>474</td><td>21.0</td><td>19.9</td><td>5.4%</td><td>41</td></tr><tr><td>2010-2019</td><td>902</td><td>23.8</td><td>22.6</td><td>5.0%</td><td>34</td></tr><tr><td>2020-2027</td><td>648</td><td>28.2</td><td>26.8</td><td>4.9%</td><td>28</td></tr></tbody></table></div><p>Two things shrank the gap. FWD cars became more efficient, so each lost percent is worth less fuel. The percentage itself also fell, mostly before 2010. The mix of cars changed over 40 years, so single nameplates are a useful check.</p><ul><li><b>Honda CR-V, 2.4L or 1.5L gas:</b> 23 vs 21 MPG in 2002, and 30 vs 29 in 2027. The yearly gap went from 62.1 gallons to 17.2.</li><li><b>Toyota Sienna:</b> 22 vs 20 MPG in 2019 with a V6, and 36 vs 35 as a 2026 hybrid. The gap went from 68.2 gallons to 11.9.</li></ul><p><b>Shopping used?</b> The 2010-2019 pairs are the closest match. AWD costs them an average of 34.1 gallons per 15,000 miles, or $117 a year at $3.434. For 2000-2009 cars it is 41.1 gallons, or $141 (our arithmetic). Condition and tires will usually matter more than that gap, but it is a fair figure for a budget.</p><p>Makers explain some of it. Toyota says the AWD system in the gas Corolla Cross sends up to 50% of power to the rear wheels when needed and \"disengages completely when it's not\", which helps fuel economy. The label loss there is 1 MPG, 31 to 30.</p><p><b>Body type matters less than people expect.</b> In 2020-2027 pairs, minivans lose the most and small SUVs lose less than sedans in percent:</p><div class=\"scroll\"><table><thead><tr><th>EPA class of the FWD car, 2020-2027</th><th>Pairs</th><th>Nameplates</th><th>Average MPG loss</th><th>Extra gallons per 15,000 miles</th></tr></thead><tbody><tr><td>Minivans</td><td>15</td><td>2</td><td>6.3%</td><td>44</td></tr><tr><td>Sedans, coupes and hatchbacks</td><td>127</td><td>21</td><td>5.9%</td><td>29</td></tr><tr><td>Standard SUVs</td><td>61</td><td>10</td><td>4.6%</td><td>31</td></tr><tr><td>Small SUVs</td><td>412</td><td>52</td><td>4.6%</td><td>27</td></tr><tr><td>Station wagons</td><td>25</td><td>5</td><td>4.2%</td><td>23</td></tr><tr><td>Pickups (small)</td><td>8</td><td>2</td><td>3.5%</td><td>20</td></tr></tbody></table></div><p>The minivan and pickup rows rest on two nameplates each, so read them as those models, not as a rule.</p><p><b>Why is there a loss at all?</b> The US Department of Energy says AWD systems \"have extra components that increase weight and mechanical friction\". Honda's 2026 specifications show the weight part: the CR-V Sport Hybrid weighs 3,752 lb with FWD and 3,869 lb with AWD. fueleconomy.gov puts an extra 100 pounds at about 1% of MPG, so 117 extra pounds explain roughly 1.2 points of that car's 7.5% loss (our arithmetic). Our page on <a href=\"/how-much-weight-does-it-take-to-reduce-mpg/\">how much weight it takes to reduce MPG</a> covers that rule.</p>"
+    },
+    {
+      "heading": "Do hybrids and EVs lose less with AWD?",
+      "content": "<p>It depends on the maker. Since 2020, Toyota and Lexus hybrids lose 4.4% with AWD, while Hyundai, Kia and Honda hybrids lose 7.8% (our analysis of EPA data). Cars without a hybrid tag lose 4.8%. A hybrid badge alone does not cancel the AWD cost.</p><div class=\"scroll\"><table><thead><tr><th>2020-2027 pairs</th><th>Pairs</th><th>Average FWD / AWD MPG</th><th>Average MPG loss</th><th>Extra gallons per 15,000 miles</th></tr></thead><tbody><tr><td>Toyota and Lexus hybrids</td><td>52</td><td>45.1 / 43.0</td><td>4.4%</td><td>16</td></tr><tr><td>Hyundai, Kia and Honda hybrids</td><td>25</td><td>38.1 / 35.1</td><td>7.8%</td><td>33</td></tr><tr><td>Cars EPA does not tag as hybrid</td><td>543</td><td>25.9 / 24.6</td><td>4.8%</td><td>30</td></tr></tbody></table></div><p>One documented difference is the hardware. Toyota says the Sienna has no \"heavy AWD transfer case and space-robbing driveshaft\". A separate electric motor turns the rear wheels instead. The EPA file does not say why the other hybrids lose more, so we do not claim the layout is the whole reason. Another 28 hybrid-tagged pairs, from Ford and makers with fewer or milder hybrids, are left out of this table.</p><div class=\"scroll\"><table><thead><tr><th>Hybrid (model year)</th><th>FWD / AWD MPG</th><th>MPG lost</th><th>Extra gas cost a year</th></tr></thead><tbody><tr><td>Toyota Camry LE (2027)</td><td>51 / 50</td><td>2.0%</td><td>$20</td></tr><tr><td>Toyota RAV4 LE/SE (2026)*</td><td>43 / 42</td><td>2.3%</td><td>$29</td></tr><tr><td>Hyundai Santa Fe Hybrid (2027)</td><td>36 / 35</td><td>2.8%</td><td>$41</td></tr><tr><td>Toyota Sienna (2026)</td><td>36 / 35</td><td>2.8%</td><td>$41</td></tr><tr><td>Toyota Prius LE (2027)</td><td>55 / 53</td><td>3.6%</td><td>$35</td></tr><tr><td>Toyota Corolla Hybrid LE (2027)</td><td>50 / 48</td><td>4.0%</td><td>$43</td></tr><tr><td>Hyundai Tucson Hybrid (2026)</td><td>38 / 36</td><td>5.3%</td><td>$75</td></tr><tr><td>Kia Seltos Hybrid (2027)</td><td>43 / 40</td><td>7.0%</td><td>$90</td></tr><tr><td>Honda CR-V Hybrid (2027)</td><td>40 / 37</td><td>7.5%</td><td>$104</td></tr><tr><td>Kia Sorento Hybrid (2027)</td><td>37 / 34</td><td>8.1%</td><td>$123</td></tr><tr><td>Kia Sportage Hybrid (2027)</td><td>41 / 35</td><td>14.6%</td><td>$215</td></tr></tbody></table></div><p>*EPA lists one FWD rating for every 2026 RAV4 and separate AWD ratings by trim, so we matched this one by hand and kept it out of the averages. Heavier AWD trims are rated 41, and the Woodland Edition 38. More detail is on our <a href=\"/rav4-hybrid-mpg/\">RAV4 Hybrid MPG by year</a> page.</p><p><b>Electric cars pay too.</b> EPA lists a second motor on the AWD version of each car here. The 2027 Chevrolet Equinox EV goes from 31.1 to 32.6 kWh per 100 miles and from 319 to 307 miles of range. The 2027 Kia EV3 Long Range goes from 29.0 to 33.0 kWh and from 321 to 280 miles. That is 4.8% and 13.8% more electricity per mile (our arithmetic). Traction is not the only change: EPA lists motors of 70 and 150 kW on the AWD Equinox EV and one of 150 kW on the FWD car.</p>"
+    },
+    {
+      "heading": "How much more does AWD cost per year in your state?",
+      "content": "<p>A 1 MPG loss at 30 MPG costs $50 a year in Ohio and $96 in Hawaii, the cheapest and dearest states for regular on December 12, 2026 (our arithmetic from AAA prices). A 2 MPG loss at 22 MPG costs $197 and $378.</p><p>Find your state, then the column closest to your car. All figures assume 15,000 miles a year.</p><div class=\"scroll\"><table><thead><tr><th>State</th><th>Regular, per gallon</th><th>30 vs 29 MPG (CR-V gas, Rogue)</th><th>28 vs 26 MPG (Sportage gas, Tiguan)</th><th>22 vs 20 MPG (Palisade, Pacifica)</th></tr></thead><tbody><tr><td><b>US average</b></td><td>$3.434</td><td>$59</td><td>$142</td><td>$234</td></tr><tr><td>Alabama</td><td>$3.129</td><td>$54</td><td>$129</td><td>$213</td></tr><tr><td>Alaska</td><td>$3.947</td><td>$68</td><td>$163</td><td>$269</td></tr><tr><td>Arizona</td><td>$3.634</td><td>$63</td><td>$150</td><td>$248</td></tr><tr><td>Arkansas</td><td>$2.940</td><td>$51</td><td>$121</td><td>$200</td></tr><tr><td>California</td><td>$5.222</td><td>$90</td><td>$215</td><td>$356</td></tr><tr><td>Colorado</td><td>$3.124</td><td>$54</td><td>$129</td><td>$213</td></tr><tr><td>Connecticut</td><td>$3.618</td><td>$62</td><td>$149</td><td>$247</td></tr><tr><td>Delaware</td><td>$3.300</td><td>$57</td><td>$136</td><td>$225</td></tr><tr><td>District of Columbia</td><td>$3.894</td><td>$67</td><td>$160</td><td>$265</td></tr><tr><td>Florida</td><td>$3.329</td><td>$57</td><td>$137</td><td>$227</td></tr><tr><td>Georgia</td><td>$2.945</td><td>$51</td><td>$121</td><td>$201</td></tr><tr><td>Hawaii</td><td>$5.543</td><td>$96</td><td>$228</td><td>$378</td></tr><tr><td>Idaho</td><td>$3.307</td><td>$57</td><td>$136</td><td>$225</td></tr><tr><td>Illinois</td><td>$3.635</td><td>$63</td><td>$150</td><td>$248</td></tr><tr><td>Indiana</td><td>$3.451</td><td>$59</td><td>$142</td><td>$235</td></tr><tr><td>Iowa</td><td>$3.003</td><td>$52</td><td>$124</td><td>$205</td></tr><tr><td>Kansas</td><td>$3.054</td><td>$53</td><td>$126</td><td>$208</td></tr><tr><td>Kentucky</td><td>$3.122</td><td>$54</td><td>$129</td><td>$213</td></tr><tr><td>Louisiana</td><td>$3.066</td><td>$53</td><td>$126</td><td>$209</td></tr><tr><td>Maine</td><td>$3.495</td><td>$60</td><td>$144</td><td>$238</td></tr><tr><td>Maryland</td><td>$3.366</td><td>$58</td><td>$139</td><td>$229</td></tr><tr><td>Massachusetts</td><td>$3.506</td><td>$60</td><td>$144</td><td>$239</td></tr><tr><td>Michigan</td><td>$3.547</td><td>$61</td><td>$146</td><td>$242</td></tr><tr><td>Minnesota</td><td>$3.118</td><td>$54</td><td>$128</td><td>$213</td></tr><tr><td>Mississippi</td><td>$3.164</td><td>$55</td><td>$130</td><td>$216</td></tr><tr><td>Missouri</td><td>$3.006</td><td>$52</td><td>$124</td><td>$205</td></tr><tr><td>Montana</td><td>$3.315</td><td>$57</td><td>$137</td><td>$226</td></tr><tr><td>Nebraska</td><td>$3.152</td><td>$54</td><td>$130</td><td>$215</td></tr><tr><td>Nevada</td><td>$4.380</td><td>$76</td><td>$180</td><td>$299</td></tr><tr><td>New Hampshire</td><td>$3.486</td><td>$60</td><td>$144</td><td>$238</td></tr><tr><td>New Jersey</td><td>$3.529</td><td>$61</td><td>$145</td><td>$241</td></tr><tr><td>New Mexico</td><td>$3.264</td><td>$56</td><td>$135</td><td>$223</td></tr><tr><td>New York</td><td>$3.741</td><td>$64</td><td>$154</td><td>$255</td></tr><tr><td>North Carolina</td><td>$3.211</td><td>$55</td><td>$132</td><td>$219</td></tr><tr><td>North Dakota</td><td>$3.131</td><td>$54</td><td>$129</td><td>$213</td></tr><tr><td>Ohio</td><td>$2.887</td><td>$50</td><td>$119</td><td>$197</td></tr><tr><td>Oklahoma</td><td>$2.909</td><td>$50</td><td>$120</td><td>$198</td></tr><tr><td>Oregon</td><td>$3.887</td><td>$67</td><td>$160</td><td>$265</td></tr><tr><td>Pennsylvania</td><td>$3.764</td><td>$65</td><td>$155</td><td>$257</td></tr><tr><td>Rhode Island</td><td>$3.411</td><td>$59</td><td>$141</td><td>$233</td></tr><tr><td>South Carolina</td><td>$3.165</td><td>$55</td><td>$130</td><td>$216</td></tr><tr><td>South Dakota</td><td>$3.054</td><td>$53</td><td>$126</td><td>$208</td></tr><tr><td>Tennessee</td><td>$3.102</td><td>$53</td><td>$128</td><td>$211</td></tr><tr><td>Texas</td><td>$2.971</td><td>$51</td><td>$122</td><td>$203</td></tr><tr><td>Utah</td><td>$3.322</td><td>$57</td><td>$137</td><td>$226</td></tr><tr><td>Vermont</td><td>$3.668</td><td>$63</td><td>$151</td><td>$250</td></tr><tr><td>Virginia</td><td>$3.382</td><td>$58</td><td>$139</td><td>$231</td></tr><tr><td>Washington</td><td>$4.242</td><td>$73</td><td>$175</td><td>$289</td></tr><tr><td>West Virginia</td><td>$3.410</td><td>$59</td><td>$141</td><td>$233</td></tr><tr><td>Wisconsin</td><td>$3.076</td><td>$53</td><td>$127</td><td>$210</td></tr><tr><td>Wyoming</td><td>$3.394</td><td>$59</td><td>$140</td><td>$231</td></tr></tbody></table></div><p><b>The sticker price usually outweighs the gas.</b> Toyota's 2027 price lists put AWD $1,400 above FWD on every Corolla Hybrid and Prius grade that comes both ways: the Corolla Hybrid LE is $25,175 or $26,575, before the $1,295 processing and handling fee. Its extra gas is only $43 a year. Five years of AWD therefore costs $1,615, and the price gap alone equals 33 years of extra gas (our arithmetic).</p><p>Other makers price AWD differently, and some bundle it with trims. Take the gap from two window stickers with the same trim and put it in the last box of the calculator. Resale value can return part of that money, but we have no dataset for it and do not count it.</p>"
+    },
+    {
+      "heading": "Is all-wheel drive better than front-wheel drive in snow?",
+      "content": "<p>For getting moving, yes. For stopping, no. Colorado's transportation department puts it this way: \"even 4WD/AWD vehicles cannot stop any quicker on slick roads, especially if you do not have adequate tires.\"</p><p>The National Weather Service office in Burlington, Vermont, agrees. It says AWD vehicles \"may handle best in the snow\", but whatever the drivetrain, \"you are reliant on your brakes (and tires) to slow down and stop effectively.\"</p><div class=\"scroll\"><table><thead><tr><th>Situation</th><th>Does AWD help?</th><th>What helps more, or as well</th></tr></thead><tbody><tr><td>Pulling away on snow, ice, mud or gravel</td><td>Yes: four tires share the pull</td><td>Winter tires and a gentle right foot</td></tr><tr><td>Climbing a slick hill or driveway</td><td>Yes</td><td>Winter tires</td></tr><tr><td>Stopping on ice or packed snow</td><td>No</td><td>Winter tires, lower speed, a longer gap</td></tr><tr><td>Turning on ice</td><td>Do not count on it</td><td>Tire grip and lower speed</td></tr><tr><td>Heavy rain at speed</td><td>Do not count on it</td><td>Tread depth and lower speed</td></tr><tr><td>Dry pavement</td><td>Rarely needed</td><td>Nothing: this is where you pay for it</td></tr></tbody></table></div><p><b>Tires change the stopping distance.</b> Colorado's guide to winter tires gives these distances from 60 mph on snowy pavement: 310 feet on winter tires, 669 feet on all-season tires without a mud-and-snow rating, and more than 800 feet on summer tires. Winter tires save 359 feet against those all-seasons (our arithmetic). An FWD car on winter tires has an answer to the problem AWD does not solve.</p>{{product:digital-tread-depth-gauge}}<p><b>AWD does not exempt you from tire rules.</b> Colorado's Traction Law accepts 4WD or AWD, but it still asks for 3/16 inch of tread. Washington State warns that in extreme weather all vehicles must install chains, \"even 4WD/AWD\". Cold also lowers tire pressure, so see <a href=\"/does-cold-weather-reduce-tire-pressure/\">how much pressure tires lose in the cold</a> before the first freeze.</p>{{product:astroai-digital-tire-gauge}}<p>Extra pull can hide how slick a road is. A car that starts easily still needs the same room to stop.</p>"
+    },
+    {
+      "heading": "AWD or FWD: which one should you buy?",
+      "content": "<p>Choose FWD if your roads are usually plowed or paved: it usually costs less to buy and to fuel, and good tires do most of the winter work. Choose AWD if you regularly start, climb or park on snow, mud, sand or loose gravel.</p><div class=\"scroll\"><table><thead><tr><th>Your driving</th><th>Better pick</th><th>Why</th></tr></thead><tbody><tr><td>City and suburb, streets plowed the same day</td><td>FWD</td><td>You would pay a median $86 a year in gas for traction you seldom use</td></tr><tr><td>Steep or unplowed driveway, unpaved road, boat ramp</td><td>AWD</td><td>These are starts and climbs, the job AWD does well</td></tr><tr><td>Mountain highways with traction laws</td><td>AWD, or FWD with winter tires</td><td>Colorado accepts either one, with 3/16 inch of tread</td></tr><tr><td>Your main worry is sliding on ice</td><td>Winter tires first</td><td>AWD does not shorten a stop</td></tr><tr><td>High miles, mostly highway</td><td>FWD</td><td>2020-2027 AWD cars lose 5.5% on the highway label and 4.4% in the city</td></tr><tr><td>Tight budget</td><td>FWD</td><td>Lower price, less gas, fewer parts</td></tr></tbody></table></div><p><b>Budget for matching tires.</b> Kia's owner's manual says tire condition \"greatly affects AWD vehicle performance\", and it tells owners to fit \"4 tires of the same size and type\". One ruined tire can therefore cost more on an AWD car. Check your manual before you replace only one, and keep wear even with regular <a href=\"/how-often-to-rotate-tires/\">tire rotation</a>.</p>{{product:click-torque-wrench}}<p>To compare the exact car you are looking at, use these steps:</p><ol><li>Find the FWD and AWD window stickers of the same trim and model year.</li><li>Check that engine and gearbox match. If they differ, part of the MPG gap is not AWD.</li><li>Copy both combined MPG figures into the calculator, then add your miles and your gas price.</li><li>Enter the price gap and the years you expect to keep the car.</li><li>Divide the total by the number of days a year you face snow, mud or a loose climb. That is your price per day of extra traction.</li></ol><p>With the Corolla Hybrid LE, five years of AWD costs $1,615, or $323 a year. Ten snowy days a year makes that $32 a day; forty makes it $8 (our arithmetic).</p><p><b>Compare whole cars, not just drivetrains.</b> A 2027 Corolla Hybrid LE with AWD is rated 48 MPG. The FWD gas CR-V is rated 30. Choosing an efficient model matters far more than dropping AWD from a thirsty one. Our <a href=\"/most-fuel-efficient-cars/\">most fuel efficient cars</a> list ranks both kinds, and <a href=\"/subaru-mpg/\">the Subaru MPG ranking</a> shows what standard AWD costs against rivals.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We used the EPA and DOE vehicles file (copy of November 29, 2026). We matched FWD and AWD listings that agree on make, model name, model year, engine size, cylinders, turbo, hybrid type, fuel and gearbox. That gave 2,373 pairs from 1984 to 2027.</p><ul><li><b>Names:</b> we removed only drive words such as FWD, AWD, 4WD, xDrive and 4MATIC, plus factory codes and engine sizes. The rest of the name, trim included, has to be identical. If EPA lists one version twice, we used the higher rating on both sides.</li><li><b>Drive types:</b> EPA did not separate AWD from 4WD before model year 2010, so older pairs mix the two. Some newer cars, such as the Nissan Pathfinder and Ford Maverick, are listed as 4-wheel or part-time 4-wheel drive. We kept them because they pass the same matching rule.</li><li><b>Current lineup:</b> the newest rated year of each pair, 72 in total: 2027 where EPA has it, otherwise 2026.</li><li><b>Averages:</b> each pair counts once. A car with two engines counts twice, and best sellers get no extra weight.</li><li><b>Left out:</b> electric and plug-in cars, rear-wheel-drive cars, and pairs whose gearbox changes with AWD.</li><li><b>Lab MPG:</b> EPA's unadjusted city and highway results, combined 55% city and 45% highway. They run higher than label MPG because no real-world adjustment is applied.</li><li><b>Older ratings:</b> EPA has updated its 1985-2007 estimates to the current method.</li></ul><p>Dollars use AAA averages on December 12, 2026: $3.434 for regular nationally, and each state's own price in the state table. The $86 median covers the 60 current pairs that run on regular. We did not drive or test any car. fueleconomy.gov also notes that \"Four-wheel drive vehicles are tested in 2-wheel drive\", so a car with selectable 4WD can use more than its label once all four wheels are engaged.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/awd-vs-fwd-infographic.webp",
+    "width": 1200,
+    "height": 4130,
+    "alt": "Infographic: AWD vs FWD in EPA data. AWD lowers combined MPG by 4.8% on average across 72 matched 2026-2027 pairs. The loss was 10.0% in 1984-1989 and 4.9% in 2020-2027. Toyota and Lexus hybrids lose 4.4%, Hyundai, Kia and Honda hybrids 7.8%. AWD helps you start on snow but not stop.",
+    "caption": "What AWD costs in fuel, by era, by car and by hybrid maker, and what it does in snow. Our analysis of EPA data as of November 2026 and AAA prices on December 12, 2026."
+  },
+  "faqs": [
+    {
+      "question": "What is all-wheel drive on a car?",
+      "answer": "All-wheel drive sends engine power to the front and rear wheels, so four tires can pull the car. Many systems drive mainly the front wheels and add the rear when they detect slip. EPA counts four-wheel drive, including AWD, on 63% of new vehicles built for model year 2024."
+    },
+    {
+      "question": "How much gas mileage do you lose with AWD vs FWD?",
+      "answer": "About 4.8% of combined MPG on average, based on 72 matched 2026-2027 pairs in EPA data. That is 1 MPG or less for 44 of them. The range runs from no change on the label to a 6 MPG drop on the 2027 Kia Sportage Hybrid."
+    },
+    {
+      "question": "Does AWD help you stop on ice?",
+      "answer": "No. AWD helps the wheels push the car forward, and every car already brakes with all four wheels. Colorado's transportation department says 4WD and AWD vehicles \"cannot stop any quicker on slick roads\". Winter tires, lower speed and a longer gap shorten or prevent hard stops."
+    },
+    {
+      "question": "Is AWD worth it if it rarely snows where I live?",
+      "answer": "Usually not on cost. Regular-gas cars burn a median $86 more gas a year with AWD, and Toyota charges $1,400 more for it on the 2027 Corolla Hybrid LE. It can still pay off if you use steep gravel roads, muddy lots or boat ramps."
+    },
+    {
+      "question": "Does AWD reduce an electric car's range?",
+      "answer": "Yes, in the pairs we checked. EPA rates the 2027 Chevrolet Equinox EV at 319 miles with FWD and 307 with AWD. The 2027 Toyota bZ goes from 314 to 288 miles, and the Kia EV3 Long Range from 321 to 280."
+    },
+    {
+      "question": "Can you drive an FWD car in snow?",
+      "answer": "Yes, on plowed or lightly covered roads with suitable tires. Colorado's Traction Law, for example, accepts a two-wheel-drive car with winter, all-weather or mud-and-snow tires that have at least 3/16 inch of tread. Deep snow and steep, unplowed hills are where AWD earns its cost."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EPA and DOE fuel economy data (fueleconomy.gov vehicles dataset, copy of November 29, 2026)",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "fueleconomy.gov web services data description: drive types, unadjusted MPG, updated 1985-2007 estimates, 15,000-mile basis",
+      "url": "https://www.fueleconomy.gov/feg/ws/index.shtml"
+    },
+    {
+      "name": "AAA state average gas prices, December 12, 2026",
+      "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+    },
+    {
+      "name": "EPA Automotive Trends Report (EPA-420-R-26-001, February 2026): drive types by model year",
+      "url": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf"
+    },
+    {
+      "name": "EPA: CO2 from a gallon of gasoline, 8,887 grams",
+      "url": "https://www.epa.gov/greenvehicles/greenhouse-gas-emissions-typical-passenger-vehicle"
+    },
+    {
+      "name": "US Department of Energy, Fact of the Week 1277: AWD and 4WD add weight and mechanical friction",
+      "url": "https://www.energy.gov/node/4826325"
+    },
+    {
+      "name": "fueleconomy.gov: driving habits (100 pounds and about 1% of MPG)",
+      "url": "https://www.fueleconomy.gov/feg/driveHabits.jsp"
+    },
+    {
+      "name": "fueleconomy.gov: factors that affect MPG (four-wheel drive)",
+      "url": "https://www.fueleconomy.gov/feg/factors.shtml"
+    },
+    {
+      "name": "Honda: 2026 CR-V specifications, curb weight 2WD/AWD",
+      "url": "https://www.hondainfocenter.com/2026/CR-V/Feature-Guide/Specifications/"
+    },
+    {
+      "name": "Toyota USA Newsroom: 2021 Sienna, electronic on-demand AWD",
+      "url": "https://pressroom.toyota.com/toyota-launches-all-new-2021-sienna-to-suit-a-variety-of-lifestyles/"
+    },
+    {
+      "name": "Toyota USA Newsroom: 2027 Corolla Cross, AWD that disengages",
+      "url": "https://pressroom.toyota.com/?generate_pdf=120379"
+    },
+    {
+      "name": "Toyota USA Newsroom: 2027 Corolla prices",
+      "url": "https://pressroom.toyota.com/built-for-generations-toyota-corolla-celebrates-60-years-with-2027-special-edition/"
+    },
+    {
+      "name": "Toyota USA Newsroom: 2027 Prius prices",
+      "url": "https://pressroom.toyota.com/2027-toyota-prius-designed-to-stand-out-built-on-hybrid-innovation/"
+    },
+    {
+      "name": "Colorado Department of Transportation: winter driving tips fact sheet",
+      "url": "https://www.codot.gov/travel/winter-driving/assets/campaign-materials/cdot_ww_drivingtips_factsheet_tagged_210211.pdf"
+    },
+    {
+      "name": "Colorado Department of Transportation: tire types and stopping distances",
+      "url": "https://www.codot.gov/travel/winter-driving/tires"
+    },
+    {
+      "name": "Washington State Department of Transportation: winter driving guide",
+      "url": "https://www.wsdot.wa.gov/publications/fulltext/winter/winter-driving-guide.pdf"
+    },
+    {
+      "name": "National Weather Service, Burlington: is your vehicle ready for winter?",
+      "url": "https://www.weather.gov/media/btv/awareness/winter/WinterTravelTips.pdf"
+    },
+    {
+      "name": "Kia owner's manual: safe AWD operation and tires",
+      "url": "https://ownersmanual.kia.com/full_webhelp/MQ4a/2026/en_US/topics/t00399.html"
+    },
+    {
+      "name": "Averages, gaps and dollar figures: Get Eco Driver arithmetic"
+    }
+  ]
+}

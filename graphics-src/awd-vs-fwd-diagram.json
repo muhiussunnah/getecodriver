@@ -1,0 +1,75 @@
+{
+  "file": "../assets/images/awd-vs-fwd-extra-gas-by-car.webp",
+  "slug": "awd-vs-fwd",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "AWD vs FWD, 2027 cars",
+  "title": "AWD adds $0 to $246 of gas a year",
+  "subtitle": "AWD version minus FWD version, 15,000 miles at $3.434 a gallon (AAA, December 12, 2026).",
+  "blocks": [
+    {
+      "title": "Extra dollars per year with AWD (EPA combined MPG, FWD vs AWD)",
+      "type": "bars",
+      "unit": "",
+      "max": 290,
+      "items": [
+        {
+          "label": "Hyundai Kona 2.0L, 31 vs 27 MPG",
+          "value": 246.16,
+          "text": "$246",
+          "tone": "red"
+        },
+        {
+          "label": "Hyundai Palisade gas, 22 vs 20 MPG",
+          "value": 234.14,
+          "text": "$234",
+          "tone": "red"
+        },
+        {
+          "label": "Kia Sportage Hybrid, 41 vs 35 MPG",
+          "value": 215.37,
+          "text": "$215",
+          "tone": "red"
+        },
+        {
+          "label": "Volkswagen Tiguan, 28 vs 26 MPG",
+          "value": 141.51,
+          "text": "$142",
+          "tone": "amber"
+        },
+        {
+          "label": "Honda CR-V Hybrid, 40 vs 37 MPG",
+          "value": 104.41,
+          "text": "$104",
+          "tone": "amber"
+        },
+        {
+          "label": "Honda CR-V gas, 30 vs 29 MPG",
+          "value": 59.21,
+          "text": "$59",
+          "tone": "teal"
+        },
+        {
+          "label": "Toyota Corolla Hybrid LE, 50 vs 48 MPG",
+          "value": 42.93,
+          "text": "$43",
+          "tone": "ok"
+        },
+        {
+          "label": "Toyota Prius LE, 55 vs 53 MPG",
+          "value": 35.34,
+          "text": "$35",
+          "tone": "ok"
+        },
+        {
+          "label": "Nissan Pathfinder, 23 vs 23 MPG",
+          "value": 0.0,
+          "text": "$0",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data (Nov 29, 2026 copy); AAA, Dec 12, 2026. Costs: our arithmetic"
+}

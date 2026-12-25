@@ -1,0 +1,193 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/awd-vs-fwd-infographic.webp",
+  "slug": "awd-vs-fwd",
+  "kicker": "EPA data as of November 2026",
+  "title": "AWD vs FWD: what AWD costs in MPG and gas",
+  "subtitle": "2,373 matched FWD and AWD pairs, same car, engine, gearbox and year, priced at AAA averages on December 12, 2026.",
+  "hero": {
+    "value": "-4.8%",
+    "label": "average combined MPG lost with AWD across 72 pairs from 2026-2027",
+    "note": "Median extra gas on regular: $86 a year over 15,000 miles"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "The AWD penalty has halved",
+      "icon": "percent",
+      "unit": "",
+      "max": 11,
+      "items": [
+        {
+          "label": "1984-1989",
+          "value": 10.0,
+          "text": "10.0%",
+          "tone": "blue"
+        },
+        {
+          "label": "1990-1999",
+          "value": 7.4,
+          "text": "7.4%",
+          "tone": "blue"
+        },
+        {
+          "label": "2000-2009",
+          "value": 5.4,
+          "text": "5.4%",
+          "tone": "blue"
+        },
+        {
+          "label": "2010-2019",
+          "value": 5.0,
+          "text": "5.0%",
+          "tone": "blue"
+        },
+        {
+          "label": "2020-2027",
+          "value": 4.9,
+          "text": "4.9%",
+          "tone": "green"
+        }
+      ],
+      "note": "Average combined MPG loss of the AWD version, by model years."
+    },
+    {
+      "type": "stats",
+      "title": "What the pairs show",
+      "icon": "car",
+      "items": [
+        {
+          "value": "44 of 72",
+          "label": "current pairs lose no more than 1 MPG in the combined rating",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "41 to 35",
+          "label": "MPG on the 2027 Kia Sportage Hybrid, the biggest percentage loss",
+          "icon": "alert",
+          "tone": "red"
+        },
+        {
+          "value": "$246",
+          "label": "more gas a year for the 2027 Hyundai Kona 2.0L with AWD",
+          "icon": "dollar",
+          "tone": "amber"
+        },
+        {
+          "value": "6 pairs",
+          "label": "tie on the label, yet all six burn more fuel with AWD in lab tests",
+          "icon": "eye",
+          "tone": "blue"
+        }
+      ],
+      "note": "Our analysis of EPA data and AAA prices."
+    },
+    {
+      "type": "compare",
+      "title": "Hybrids do not all lose the same",
+      "icon": "layers",
+      "left": {
+        "title": "Toyota and Lexus",
+        "value": "-4.4%",
+        "icon": "car",
+        "tone": "green",
+        "caption": "Average of 52 hybrid pairs, 2020-2027",
+        "points": [
+          "Prius LE: 55 vs 53 MPG",
+          "Camry LE: 51 vs 50 MPG"
+        ]
+      },
+      "right": {
+        "title": "Hyundai, Kia, Honda",
+        "value": "-7.8%",
+        "icon": "car",
+        "tone": "navy",
+        "caption": "Average of 25 hybrid pairs, 2020-2027",
+        "points": [
+          "CR-V Hybrid: 40 vs 37 MPG",
+          "Sorento Hybrid: 37 vs 34 MPG"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "What losing 1 or 2 MPG costs by state",
+      "icon": "dollar",
+      "columns": [
+        "MPG, FWD vs AWD",
+        "Ohio",
+        "US average",
+        "Hawaii"
+      ],
+      "rows": [
+        [
+          "50 vs 48",
+          "$36",
+          "$43",
+          "$69"
+        ],
+        [
+          "30 vs 29",
+          "$50",
+          "$59",
+          "$96"
+        ],
+        [
+          "28 vs 26",
+          "$119",
+          "$142",
+          "$228"
+        ],
+        [
+          "22 vs 20",
+          "$197",
+          "$234",
+          "$378"
+        ]
+      ],
+      "note": "Extra gas per year over 15,000 miles at AAA state averages for regular."
+    },
+    {
+      "type": "bars",
+      "title": "Tires, not AWD, shorten the stop",
+      "icon": "shield",
+      "unit": "",
+      "max": 900,
+      "items": [
+        {
+          "label": "Winter tires",
+          "value": 310,
+          "text": "310 ft",
+          "tone": "green"
+        },
+        {
+          "label": "All-season, no M+S",
+          "value": 669,
+          "text": "669 ft",
+          "tone": "amber"
+        },
+        {
+          "label": "Summer tires",
+          "value": 800,
+          "text": "800+ ft",
+          "tone": "red"
+        }
+      ],
+      "note": "Stopping distance from 60 mph on snow (Colorado Department of Transportation)."
+    },
+    {
+      "type": "fact",
+      "title": "When is AWD worth it?",
+      "icon": "info",
+      "tone": "blue",
+      "text": "When you often start, climb or park on snow, mud, sand or loose gravel. On plowed and paved roads, FWD with good tires usually costs less."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (fueleconomy.gov, copy of November 29, 2026)",
+    "AAA state gas prices, December 12, 2026",
+    "Colorado Department of Transportation, winter tires",
+    "Averages and costs: Get Eco Driver arithmetic"
+  ]
+}
