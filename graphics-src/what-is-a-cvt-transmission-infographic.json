@@ -1,0 +1,199 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/what-is-a-cvt-transmission-infographic.webp",
+  "slug": "what-is-a-cvt-transmission",
+  "kicker": "What does CVT mean?",
+  "title": "Continuously variable transmission: what 44 model years of EPA data show",
+  "subtitle": "Every gas, hybrid and electric listing in EPA's file, model years 1984 to 2027, sorted by transmission.",
+  "hero": {
+    "value": "65",
+    "label": "of 1,197 listings for model year 2026 have a pulley-type CVT",
+    "note": "Another 61 carry the same EPA code but are hybrids or a fuel-cell car (our analysis)."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "CVT listings in EPA's file, by model year",
+      "icon": "clock",
+      "unit": "",
+      "max": 110,
+      "items": [
+        {
+          "label": "Model year 2005",
+          "value": 19,
+          "text": "19",
+          "tone": "blue"
+        },
+        {
+          "label": "Model year 2010",
+          "value": 40,
+          "text": "40",
+          "tone": "blue"
+        },
+        {
+          "label": "Model year 2015",
+          "value": 65,
+          "text": "65",
+          "tone": "blue"
+        },
+        {
+          "label": "Model year 2020",
+          "value": 91,
+          "text": "91",
+          "tone": "blue"
+        },
+        {
+          "label": "Model year 2022",
+          "value": 97,
+          "text": "97",
+          "tone": "green"
+        },
+        {
+          "label": "Model year 2024",
+          "value": 80,
+          "text": "80",
+          "tone": "blue"
+        },
+        {
+          "label": "Model year 2026",
+          "value": 65,
+          "text": "65",
+          "tone": "blue"
+        }
+      ],
+      "note": "Hybrids left out. Listings are versions of a car, not sales. The count was highest in 2022."
+    },
+    {
+      "type": "table",
+      "title": "Who uses CVTs in 2026",
+      "icon": "car",
+      "columns": [
+        "Brand",
+        "CVT listings",
+        "All non-hybrid listings"
+      ],
+      "rows": [
+        [
+          "Subaru",
+          "13",
+          "16"
+        ],
+        [
+          "Nissan",
+          "10",
+          "24"
+        ],
+        [
+          "Honda",
+          "9",
+          "21"
+        ],
+        [
+          "Toyota",
+          "8",
+          "36"
+        ],
+        [
+          "Hyundai",
+          "7",
+          "28"
+        ],
+        [
+          "Kia",
+          "4",
+          "19"
+        ],
+        [
+          "Acura",
+          "4",
+          "11"
+        ],
+        [
+          "Mitsubishi",
+          "4",
+          "4"
+        ],
+        [
+          "Chevrolet",
+          "3",
+          "59"
+        ],
+        [
+          "Buick",
+          "2",
+          "8"
+        ],
+        [
+          "GMC",
+          "1",
+          "46"
+        ]
+      ],
+      "note": "Mazda, Ford, Jeep and Volkswagen have none in the 2026 file outside hybrids."
+    },
+    {
+      "type": "compare",
+      "title": "Same car, same year: CVT against automatic",
+      "icon": "drop",
+      "left": {
+        "title": "Against a 4-speed",
+        "icon": "check",
+        "value": "+3 MPG",
+        "points": [
+          "Median of 16 matched pairs",
+          "The CVT was rated higher in every pair",
+          "Versa, Corolla and Saturn Vue"
+        ]
+      },
+      "right": {
+        "title": "Against a 6-speed",
+        "icon": "alert",
+        "value": "-1 MPG",
+        "points": [
+          "Median of 15 matched pairs",
+          "The CVT was rated higher in only 1",
+          "Compass, Patriot, Cruze and two more"
+        ]
+      },
+      "note": "Combined EPA rating, model years 2003 to 2019. In 16 of all 33 pairs the CVT showed no gain."
+    },
+    {
+      "type": "stats",
+      "title": "What makers say about CVT fluid",
+      "icon": "drop",
+      "items": [
+        {
+          "value": "60,000 mi",
+          "label": "Nissan Altima and Sentra, 2026: replace, normal use",
+          "icon": "wiper",
+          "tone": "blue"
+        },
+        {
+          "value": "None",
+          "label": "Hyundai Elantra, 2026: no service in normal use",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "24,855 mi",
+          "label": "Subaru, 2025: replace in severe use",
+          "icon": "alert",
+          "tone": "amber"
+        }
+      ],
+      "note": "Each maker sets its own schedule. Your own manual wins."
+    },
+    {
+      "type": "fact",
+      "title": "One name can hide four transmissions",
+      "icon": "eye",
+      "tone": "amber",
+      "text": "The 2026 Toyota Corolla is listed with a CVT, a hybrid drive, a manual and an 8-speed automatic. So check your engine and trim too."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data (copy of November 29, 2026)",
+    "Nissan, Hyundai and Subaru maintenance schedules",
+    "NHTSA and EPA final rule, April 30, 2020"
+  ]
+}

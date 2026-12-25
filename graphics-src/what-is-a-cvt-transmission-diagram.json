@@ -1,0 +1,69 @@
+{
+  "file": "../assets/images/what-is-a-cvt-transmission-two-kinds.webp",
+  "slug": "what-is-a-cvt-transmission",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "CVT vs eCVT vs automatic",
+  "title": "Same letters, different machines",
+  "subtitle": "What sits between the engine and the wheels, and how EPA's file codes it for 2026.",
+  "blocks": [
+    {
+      "title": "How each one works",
+      "type": "table",
+      "columns": [
+        "",
+        "Pulley CVT",
+        "Hybrid eCVT",
+        "Automatic"
+      ],
+      "rows": [
+        [
+          "Main parts",
+          "Two pulleys and a belt or chain",
+          "Planetary gears and electric motors",
+          "Planetary gear sets"
+        ],
+        [
+          "What it does",
+          "Slides the ratio, with no steps",
+          "Blends engine and motor power",
+          "Shifts between set gears"
+        ],
+        [
+          "Example",
+          "Nissan Rogue",
+          "Toyota Corolla Hybrid",
+          "Mazda CX-5"
+        ]
+      ]
+    },
+    {
+      "title": "2026 listings in EPA's file",
+      "type": "bars",
+      "unit": "",
+      "max": 480,
+      "items": [
+        {
+          "label": "Automatic, no hybrids",
+          "value": 430,
+          "text": "430",
+          "tone": "blue"
+        },
+        {
+          "label": "Pulley CVT, no hybrids",
+          "value": 65,
+          "text": "65",
+          "tone": "ok"
+        },
+        {
+          "label": "Hybrid or fuel cell, coded variable",
+          "value": 61,
+          "text": "61",
+          "tone": "warn"
+        }
+      ]
+    }
+  ],
+  "source": "EPA fuel economy data (Nov 29, 2026 copy), our count of listings, not sales. Parts: NHTSA and EPA 2020 rule; Toyota"
+}
