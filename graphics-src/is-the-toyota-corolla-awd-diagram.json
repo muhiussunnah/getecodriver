@@ -1,0 +1,76 @@
+{
+  "file": "../assets/images/is-the-toyota-corolla-awd-diagram.webp",
+  "slug": "is-the-toyota-corolla-awd",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Corolla with all four wheels driven",
+  "title": "Corolla AWD: five early years, then a 29-year gap",
+  "subtitle": "Model years in which EPA lists an AWD or 4WD Corolla, 1985 to 2027.",
+  "blocks": [
+    {
+      "type": "ranges",
+      "unit": "",
+      "min": 1985,
+      "max": 2028,
+      "items": [
+        {
+          "label": "All-Trac wagon",
+          "lo": 1988,
+          "hi": 1992,
+          "text": "1988-1992",
+          "tone": "gray"
+        },
+        {
+          "label": "4WD sedan",
+          "lo": 1989,
+          "hi": 1990,
+          "text": "1989-1990",
+          "tone": "gray"
+        },
+        {
+          "label": "Corolla Cross AWD",
+          "lo": 2022,
+          "hi": 2027,
+          "text": "2022-2027",
+          "tone": "teal"
+        },
+        {
+          "label": "Corolla Hybrid AWD",
+          "lo": 2023,
+          "hi": 2027,
+          "text": "2023-2027",
+          "tone": "ok"
+        },
+        {
+          "label": "GR Corolla",
+          "lo": 2023,
+          "hi": 2026,
+          "text": "2023-2026",
+          "tone": "warn"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "48 MPG",
+          "label": "2027 Corolla Hybrid LE AWD",
+          "tone": "ok"
+        },
+        {
+          "value": "$1,400",
+          "label": "2027 price step to AWD",
+          "tone": "teal"
+        },
+        {
+          "value": "0 of 135",
+          "label": "versions from 1993 to 2021 with AWD",
+          "tone": "gray"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data, November 29, 2026; Toyota release, August 18, 2026. The 2027 GR Corolla is not in the file yet."
+}

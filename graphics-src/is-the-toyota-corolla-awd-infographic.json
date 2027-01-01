@@ -1,0 +1,139 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/is-the-toyota-corolla-awd-infographic.webp",
+  "slug": "is-the-toyota-corolla-awd",
+  "kicker": "Toyota Corolla drive types",
+  "title": "Which Toyota Corolla is AWD?",
+  "subtitle": "Every current version, the VIN check and what AWD costs.",
+  "hero": {
+    "value": "48 MPG",
+    "label": "combined for the 2027 Corolla Hybrid LE with AWD",
+    "note": "Third among AWD cars without a plug."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "AWD or not, 2027 lineup",
+      "icon": "car",
+      "columns": [
+        "Version",
+        "AWD?",
+        "MPG with AWD"
+      ],
+      "rows": [
+        [
+          "Corolla Hybrid LE",
+          "Optional",
+          "48"
+        ],
+        [
+          "Corolla Hybrid SE",
+          "Optional",
+          "44"
+        ],
+        [
+          "Corolla Hybrid XLE",
+          "No",
+          "-"
+        ],
+        [
+          "Gas sedan, hatchback",
+          "No",
+          "-"
+        ],
+        [
+          "Corolla Cross, gas",
+          "Optional",
+          "30"
+        ],
+        [
+          "Corolla Cross Hybrid",
+          "Standard",
+          "42"
+        ],
+        [
+          "GR Corolla",
+          "Standard",
+          "22-24"
+        ]
+      ],
+      "note": "EPA combined. The GR Corolla figures are for model year 2026."
+    },
+    {
+      "type": "steps",
+      "title": "Read it from the VIN",
+      "icon": "check",
+      "items": [
+        {
+          "icon": "car",
+          "title": "Corolla Hybrid sedan, 2023 on",
+          "text": "Characters 4 to 8 read BDMHE with AWD and BCMFE with front-wheel drive."
+        },
+        {
+          "icon": "car",
+          "title": "Corolla Cross, 2022 on",
+          "text": "Character 7 is B with AWD and A with front-wheel drive."
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "MPG lost to AWD, then and now",
+      "icon": "drop",
+      "unit": "%",
+      "max": 26,
+      "items": [
+        {
+          "label": "1988 wagon, manual",
+          "value": 21,
+          "text": "21%"
+        },
+        {
+          "label": "1990 sedan, manual",
+          "value": 15,
+          "text": "15%"
+        },
+        {
+          "label": "2027 Hybrid SE",
+          "value": 6,
+          "text": "6%"
+        },
+        {
+          "label": "2027 Hybrid LE",
+          "value": 4,
+          "text": "4%"
+        },
+        {
+          "label": "2027 Corolla Cross",
+          "value": 3,
+          "text": "3%"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "The price of AWD on a 2027 Hybrid LE",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "$1,400",
+          "label": "more on the sticker"
+        },
+        {
+          "value": "$42",
+          "label": "more gas per 15,000 miles"
+        },
+        {
+          "value": "$1,609",
+          "label": "more in total after 5 years"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data, copy of November 29, 2026",
+    "Toyota releases of June 2022 and August 2026",
+    "Toyota VIN filings with NHTSA; AAA gas price, December 31, 2026",
+    "Get Eco Driver arithmetic"
+  ]
+}

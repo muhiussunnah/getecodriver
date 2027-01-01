@@ -1,0 +1,160 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/is-the-honda-civic-awd-infographic.webp",
+  "slug": "is-the-honda-civic-awd",
+  "kicker": "Honda drive types",
+  "title": "No AWD Civic: what Honda sells instead",
+  "subtitle": "Which Hondas drive all four wheels, what that costs and how to check a VIN.",
+  "hero": {
+    "value": "1991",
+    "label": "is the last model year with a four-wheel-drive Civic in EPA's list",
+    "note": "It was the Civic Wagon 4WD, rated from 1985."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Honda AWD today",
+      "icon": "car",
+      "columns": [
+        "Model",
+        "FWD MPG",
+        "AWD MPG"
+      ],
+      "rows": [
+        [
+          "Civic, all versions",
+          "24-49",
+          "None"
+        ],
+        [
+          "HR-V",
+          "28",
+          "27"
+        ],
+        [
+          "CR-V",
+          "30",
+          "29"
+        ],
+        [
+          "CR-V Hybrid",
+          "40",
+          "37"
+        ],
+        [
+          "Pilot",
+          "22",
+          "21"
+        ],
+        [
+          "Passport",
+          "None",
+          "21"
+        ],
+        [
+          "Ridgeline",
+          "None",
+          "21"
+        ]
+      ],
+      "note": "EPA combined, newest rated year: 2027, or 2026 for the Pilot and Ridgeline."
+    },
+    {
+      "type": "bars",
+      "title": "Gas a year at 15,000 miles",
+      "icon": "dollar",
+      "unit": "",
+      "max": 2300,
+      "items": [
+        {
+          "label": "Camry LE AWD",
+          "value": 1001.0,
+          "text": "$1,001"
+        },
+        {
+          "label": "Civic Hybrid, FWD",
+          "value": 1022.0,
+          "text": "$1,022"
+        },
+        {
+          "label": "Civic sedan, FWD",
+          "value": 1391.0,
+          "text": "$1,391"
+        },
+        {
+          "label": "Subaru Impreza, AWD",
+          "value": 1727.0,
+          "text": "$1,727"
+        },
+        {
+          "label": "Honda HR-V AWD",
+          "value": 1854.0,
+          "text": "$1,854"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "VIN characters 4 to 6",
+      "icon": "check",
+      "columns": [
+        "Model",
+        "Two-wheel drive",
+        "AWD or 4WD"
+      ],
+      "rows": [
+        [
+          "HR-V",
+          "RZ1",
+          "RZ2"
+        ],
+        [
+          "CR-V, gas",
+          "RS3",
+          "RS4"
+        ],
+        [
+          "CR-V Hybrid",
+          "RS5",
+          "RS6"
+        ],
+        [
+          "Pilot",
+          "YG2",
+          "YG1"
+        ],
+        [
+          "Civic",
+          "FE or FL",
+          "None"
+        ]
+      ],
+      "note": "From Honda's 2027 VIN filings with NHTSA."
+    },
+    {
+      "type": "stats",
+      "title": "What 4WD took from the old Civic Wagon",
+      "icon": "drop",
+      "items": [
+        {
+          "value": "14%",
+          "label": "1985: 28 to 24 MPG"
+        },
+        {
+          "value": "21%",
+          "label": "1988: 29 to 23 MPG"
+        },
+        {
+          "value": "24%",
+          "label": "1991: 29 to 22 MPG"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data, copy of November 29, 2026",
+    "Honda VIN filings with NHTSA, 2026",
+    "AAA average for regular gas, December 31, 2026",
+    "Get Eco Driver arithmetic"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "file": "../assets/images/is-the-honda-civic-awd-diagram.webp",
+  "slug": "is-the-honda-civic-awd",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "AWD instead of a Civic",
+  "title": "The closest AWD match to a Civic is a Toyota",
+  "subtitle": "EPA combined MPG, 2027 models. Gray bars are Civics with front-wheel drive.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Combined MPG",
+          "unit": "",
+          "max": 62,
+          "items": [
+            {
+              "label": "Toyota Prius AWD",
+              "value": 53,
+              "text": "53",
+              "tone": "ok"
+            },
+            {
+              "label": "Toyota Camry LE AWD",
+              "value": 50,
+              "text": "50",
+              "tone": "ok"
+            },
+            {
+              "label": "Civic Hybrid, FWD",
+              "value": 49,
+              "text": "49",
+              "tone": "gray"
+            },
+            {
+              "label": "Corolla Hybrid AWD",
+              "value": 48,
+              "text": "48",
+              "tone": "ok"
+            },
+            {
+              "label": "Honda CR-V Hybrid AWD",
+              "value": 37,
+              "text": "37",
+              "tone": "teal"
+            },
+            {
+              "label": "Civic sedan, FWD",
+              "value": 36,
+              "text": "36",
+              "tone": "gray"
+            },
+            {
+              "label": "Honda HR-V AWD",
+              "value": 27,
+              "text": "27",
+              "tone": "teal"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "0 of 12",
+              "label": "current Civics with AWD",
+              "tone": "warn"
+            },
+            {
+              "value": "1991",
+              "label": "last model year with a 4WD Civic",
+              "tone": "gray"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        1
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data, copy of November 29, 2026."
+}

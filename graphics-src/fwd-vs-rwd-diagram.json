@@ -1,0 +1,93 @@
+{
+  "file": "../assets/images/fwd-vs-rwd-diagram.webp",
+  "slug": "fwd-vs-rwd",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Drive types",
+  "title": "From rear-wheel drive to all-wheel drive",
+  "subtitle": "Share of EPA-rated versions by driven wheels, model years 1985 and 2026.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Model year 1985",
+          "unit": "%",
+          "max": 85,
+          "items": [
+            {
+              "label": "RWD",
+              "value": 45.4,
+              "text": "45.4%",
+              "tone": "warn"
+            },
+            {
+              "label": "FWD",
+              "value": 39.5,
+              "text": "39.5%",
+              "tone": "teal"
+            },
+            {
+              "label": "AWD, 4WD",
+              "value": 15.1,
+              "text": "15.1%",
+              "tone": "gray"
+            }
+          ]
+        },
+        {
+          "type": "bars",
+          "title": "Model year 2026",
+          "unit": "%",
+          "max": 85,
+          "items": [
+            {
+              "label": "RWD",
+              "value": 18.0,
+              "text": "18.0%",
+              "tone": "warn"
+            },
+            {
+              "label": "FWD",
+              "value": 14.5,
+              "text": "14.5%",
+              "tone": "teal"
+            },
+            {
+              "label": "AWD, 4WD",
+              "value": 67.5,
+              "text": "67.5%",
+              "tone": "gray"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "42.9%",
+          "label": "of vehicles built for 1985 were RWD",
+          "tone": "warn"
+        },
+        {
+          "value": "7.5%",
+          "label": "of vehicles built for 2024 were RWD",
+          "tone": "warn"
+        },
+        {
+          "value": "29.2%",
+          "label": "of vehicles built for 2024 were FWD",
+          "tone": "teal"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data, November 29, 2026 (listings); EPA Automotive Trends Report (vehicles built)."
+}

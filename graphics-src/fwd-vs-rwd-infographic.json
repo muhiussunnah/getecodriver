@@ -1,0 +1,130 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/fwd-vs-rwd-infographic.webp",
+  "slug": "fwd-vs-rwd",
+  "kicker": "Front wheels or rear wheels",
+  "title": "FWD vs RWD in EPA numbers",
+  "subtitle": "What the letters mean, who still uses them and what they do to MPG.",
+  "hero": {
+    "value": "7.5%",
+    "label": "of the vehicles built for model year 2024 were rear-wheel drive",
+    "note": "In 1975 it was 91.4%. EPA Automotive Trends Report."
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Which wheels do the work?",
+      "icon": "car",
+      "left": {
+        "title": "FWD",
+        "icon": "car",
+        "tone": "blue",
+        "value": "30.7 MPG",
+        "caption": "Average 2026 four-cylinder car",
+        "points": [
+          "Front two wheels pull",
+          "24 models are FWD only"
+        ]
+      },
+      "right": {
+        "title": "RWD",
+        "icon": "car",
+        "tone": "amber",
+        "value": "25.8 MPG",
+        "caption": "Average 2026 four-cylinder car",
+        "points": [
+          "Rear two wheels push",
+          "8 models are RWD only"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Same name, both drive types",
+      "icon": "layers",
+      "columns": [
+        "Car",
+        "FWD",
+        "RWD"
+      ],
+      "rows": [
+        [
+          "1987 Corolla, 5-speed",
+          "29 MPG",
+          "27 MPG"
+        ],
+        [
+          "1985 Mazda GLC, 5-speed",
+          "30 MPG",
+          "24 MPG"
+        ],
+        [
+          "2024 BMW 2 Series, 2.0 L",
+          "28 MPG",
+          "30 MPG"
+        ],
+        [
+          "2026 BMW 2 Series, 2.0 L",
+          "31 MPG",
+          "30 MPG"
+        ],
+        [
+          "2025 Chevy Blazer EV",
+          "104 MPGe",
+          "95 MPGe"
+        ]
+      ],
+      "note": "EPA combined ratings. Bodies and wheels differ between the versions."
+    },
+    {
+      "type": "stats",
+      "title": "What AWD takes away in 2026",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "4.4%",
+          "label": "below the RWD version (83 pairs)"
+        },
+        {
+          "value": "4.9%",
+          "label": "below the FWD version (60 pairs)"
+        },
+        {
+          "value": "6.0%",
+          "label": "below the RWD version (10 EV pairs)"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Two-wheel-drive EV versions of 2026",
+      "icon": "spark",
+      "unit": "",
+      "max": 60,
+      "items": [
+        {
+          "label": "Rear-wheel drive",
+          "value": 51,
+          "text": "51"
+        },
+        {
+          "label": "Front-wheel drive",
+          "value": 21,
+          "text": "21"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "\"2WD\" usually means rear wheels",
+      "icon": "check",
+      "tone": "green",
+      "text": "57 of the 63 EPA listings of 2026 with \"2WD\" in the name are rear-wheel drive, and 55 of those are pickups or large SUVs."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data, copy of November 29, 2026",
+    "EPA Automotive Trends Report, production share by drive technology",
+    "Get Eco Driver analysis"
+  ]
+}
