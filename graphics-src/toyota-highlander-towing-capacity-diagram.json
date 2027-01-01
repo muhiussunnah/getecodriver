@@ -1,0 +1,61 @@
+{
+  "file": "../assets/images/toyota-highlander-towing-capacity-diagram.webp",
+  "slug": "toyota-highlander-towing-capacity",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Toyota Highlander towing",
+  "title": "1,500 more pounds of trailer, $656 more gas a year",
+  "subtitle": "Tow rating and yearly gas for the gas and hybrid versions, all-wheel drive, 15,000 miles without a trailer",
+  "blocks": [
+    {
+      "type": "table",
+      "title": "Highlander 2026 and Grand Highlander 2027",
+      "columns": [
+        "Version",
+        "Tow rating",
+        "EPA combined",
+        "Gas a year"
+      ],
+      "rows": [
+        [
+          "Highlander gas",
+          "5,000 lb",
+          "24 MPG",
+          "$2,086"
+        ],
+        [
+          "Highlander Hybrid",
+          "3,500 lb",
+          "35 MPG",
+          "$1,431"
+        ],
+        [
+          "Grand Highlander gas (LE, XLE)",
+          "5,000 lb",
+          "23 MPG",
+          "$2,177"
+        ],
+        [
+          "Grand Highlander Hybrid",
+          "3,500 lb",
+          "34 MPG",
+          "$1,473"
+        ],
+        [
+          "Grand Highlander Hybrid MAX",
+          "5,000 lb",
+          "27 MPG",
+          "$1,854"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "The exception",
+      "text": "Of these three hybrids, only the Hybrid MAX keeps the 5,000 lb rating.",
+      "tone": "ok"
+    }
+  ],
+  "source": "Toyota 2024 brochures and 2027 release, EPA combined MPG (2026 and 2027), AAA regular $3.338, Dec 31, 2026"
+}

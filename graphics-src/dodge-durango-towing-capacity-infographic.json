@@ -1,0 +1,118 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/dodge-durango-towing-capacity-infographic.webp",
+  "slug": "dodge-durango-towing-capacity",
+  "kicker": "Dodge Durango",
+  "title": "What an 8,700 lb Durango really takes",
+  "subtitle": "Dodge's own ratings, EPA mileage and the payload that runs out first.",
+  "hero": {
+    "value": "1,500 lb",
+    "label": "more trailer from the same 5.7 Hemi, if it has the Tow N Go Package",
+    "note": "7,200 lb without it, 8,700 lb with it, on 2024 to 2027 all-wheel-drive models."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Maximum trailer weight",
+      "icon": "car",
+      "unit": "",
+      "max": 8950,
+      "items": [
+        {
+          "label": "2004-2009 5.7 Hemi",
+          "value": 8950,
+          "text": "8,950 lb",
+          "tone": "navy"
+        },
+        {
+          "label": "Tow N Go, 392, Hellcat",
+          "value": 8700,
+          "text": "8,700 lb",
+          "tone": "green"
+        },
+        {
+          "label": "5.7 Hemi, rear drive",
+          "value": 7400,
+          "text": "7,400 lb",
+          "tone": "cyan"
+        },
+        {
+          "label": "5.7 Hemi, all-wheel drive",
+          "value": 7200,
+          "text": "7,200 lb",
+          "tone": "cyan"
+        },
+        {
+          "label": "3.6 V6",
+          "value": 6200,
+          "text": "6,200 lb",
+          "tone": "amber"
+        }
+      ],
+      "note": "With the towing package each version needs. The rear-drive Hemi was last listed for 2024."
+    },
+    {
+      "type": "table",
+      "title": "Extra pounds for extra gas money",
+      "icon": "dollar",
+      "columns": [
+        "Against the V6",
+        "More trailer",
+        "More gas a year",
+        "Pounds per $1"
+      ],
+      "rows": [
+        [
+          "5.7 Hemi",
+          "1,000 lb",
+          "$918",
+          "1.1"
+        ],
+        [
+          "5.7 + Tow N Go",
+          "2,500 lb",
+          "$918",
+          "2.7"
+        ],
+        [
+          "R/T 392",
+          "2,500 lb",
+          "$1,758",
+          "1.4"
+        ],
+        [
+          "SRT Hellcat",
+          "2,500 lb",
+          "$2,413",
+          "1.0"
+        ]
+      ],
+      "note": "15,000 miles a year without a trailer, 2027 EPA ratings."
+    },
+    {
+      "type": "stats",
+      "title": "Payload beside an 8,700 lb trailer",
+      "icon": "layers",
+      "items": [
+        {
+          "value": "870 lb",
+          "label": "on the hitch at 10 percent",
+          "icon": "alert",
+          "tone": "amber"
+        },
+        {
+          "value": "480 lb",
+          "label": "left for people and cargo in a GT HEMI",
+          "icon": "car",
+          "tone": "red"
+        }
+      ],
+      "note": "Dodge prints 1,350 lb of payload for the GT HEMI. Your door label decides."
+    }
+  ],
+  "sources": [
+    "Dodge Durango specifications 2024-2027",
+    "EPA and DOE data, Nov 29, 2026",
+    "AAA gas prices, Dec 31, 2026"
+  ]
+}

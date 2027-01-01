@@ -1,0 +1,146 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/toyota-tacoma-towing-capacity-infographic.webp",
+  "slug": "toyota-tacoma-towing-capacity",
+  "kicker": "Toyota Tacoma",
+  "title": "How much can a Tacoma really tow?",
+  "subtitle": "Toyota's own tables by grade, and what is left once people climb in.",
+  "hero": {
+    "value": "3 of 27",
+    "label": "Tacoma versions are rated for the full 6,500 pounds",
+    "note": "All three are XtraCab trucks with two seats. Our count of Toyota's 2026 table."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Maximum trailer weight",
+      "icon": "car",
+      "unit": "",
+      "max": 6500,
+      "items": [
+        {
+          "label": "XtraCab SR5, PreRunner",
+          "value": 6500,
+          "text": "6,500 lb",
+          "tone": "green"
+        },
+        {
+          "label": "Double Cab gas, most",
+          "value": 6400,
+          "text": "6,400 lb",
+          "tone": "cyan"
+        },
+        {
+          "label": "Double Cab Limited gas",
+          "value": 6300,
+          "text": "6,300 lb",
+          "tone": "cyan"
+        },
+        {
+          "label": "Hybrids, most",
+          "value": 6000,
+          "text": "6,000 lb",
+          "tone": "amber"
+        },
+        {
+          "label": "SR automatic",
+          "value": 3500,
+          "text": "3,500 lb",
+          "tone": "red"
+        }
+      ],
+      "note": "Toyota 2026 specifications. One hybrid, the Trailhunter with the 6-ft bed, is rated at 5,950 lb."
+    },
+    {
+      "type": "compare",
+      "title": "Gas or hybrid in front of a trailer",
+      "icon": "spark",
+      "left": {
+        "title": "Gas 4x4",
+        "icon": "drop",
+        "value": "6,400 lb",
+        "points": [
+          "317 lb-ft of torque",
+          "4,575 lb truck (TRD Sport)",
+          "21 MPG combined"
+        ]
+      },
+      "right": {
+        "title": "Hybrid 4x4",
+        "icon": "spark",
+        "value": "6,000 lb",
+        "points": [
+          "465 lb-ft of torque",
+          "5,045 lb truck (TRD Sport)",
+          "23 MPG combined"
+        ]
+      },
+      "note": "The hybrid saves about $207 of gas a year at 15,000 miles without a trailer."
+    },
+    {
+      "type": "table",
+      "title": "Same rating, different truck",
+      "icon": "layers",
+      "columns": [
+        "SR5 Double Cab 4x4",
+        "2023",
+        "2026"
+      ],
+      "rows": [
+        [
+          "Rated trailer",
+          "6,400 lb",
+          "6,400 lb"
+        ],
+        [
+          "Payload",
+          "1,155 lb",
+          "1,505 lb"
+        ],
+        [
+          "Left beside a 640 lb tongue",
+          "515 lb",
+          "865 lb"
+        ],
+        [
+          "Trailer with 700 lb aboard",
+          "4,550 lb",
+          "6,400 lb"
+        ]
+      ],
+      "note": "Hitch weight taken as 10% of the trailer."
+    },
+    {
+      "type": "stats",
+      "title": "Top rating by model year",
+      "icon": "clock",
+      "items": [
+        {
+          "value": "6,500 lb",
+          "label": "2012 and 2015, V6 Access Cab with tow package",
+          "icon": "car",
+          "tone": "navy"
+        },
+        {
+          "value": "6,800 lb",
+          "label": "2016 to 2023, V6 Access Cab, rear drive",
+          "icon": "car",
+          "tone": "green"
+        },
+        {
+          "value": "6,500 lb",
+          "label": "2024 to 2026, XtraCab",
+          "icon": "car",
+          "tone": "blue"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Toyota 2026 Tacoma specifications",
+    "Toyota Tacoma brochures 2021-2024",
+    "Toyota USA Newsroom",
+    "EPA and DOE data, Nov 29, 2026",
+    "AAA gas prices, Dec 31, 2026"
+  ]
+}

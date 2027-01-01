@@ -1,0 +1,95 @@
+{
+  "file": "../assets/images/toyota-tacoma-towing-capacity-diagram.webp",
+  "slug": "toyota-tacoma-towing-capacity",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Toyota Tacoma towing",
+  "title": "The 6,500 lb Tacoma has two seats",
+  "subtitle": "Toyota's maximum trailer weight by cab and grade, 2026 table (pounds)",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Maximum trailer weight",
+          "unit": "",
+          "max": 6500,
+          "items": [
+            {
+              "label": "XtraCab SR5, PreRunner",
+              "value": 6500,
+              "text": "6,500",
+              "tone": "ok"
+            },
+            {
+              "label": "Double Cab gas, most",
+              "value": 6400,
+              "text": "6,400",
+              "tone": "teal"
+            },
+            {
+              "label": "Double Cab Limited gas",
+              "value": 6300,
+              "text": "6,300",
+              "tone": "teal"
+            },
+            {
+              "label": "Hybrids, most",
+              "value": 6000,
+              "text": "6,000",
+              "tone": "warn"
+            },
+            {
+              "label": "SR automatic",
+              "value": 3500,
+              "text": "3,500",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "27 versions we counted",
+          "columns": [
+            "Rating",
+            "Versions"
+          ],
+          "rows": [
+            [
+              "6,500 lb",
+              "3"
+            ],
+            [
+              "6,400 lb",
+              "12"
+            ],
+            [
+              "6,300 lb",
+              "2"
+            ],
+            [
+              "6,000 lb*",
+              "6"
+            ],
+            [
+              "3,500 lb",
+              "4"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Hitch limit",
+      "text": "640 lb on a Double Cab: exactly 10% of 6,400 lb. At 12% it allows 5,333 lb. * One hybrid: 5,950.",
+      "tone": "warn"
+    }
+  ],
+  "source": "Toyota 2026 Tacoma specifications; counts and arithmetic by Get Eco Driver"
+}

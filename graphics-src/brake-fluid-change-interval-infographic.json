@@ -1,0 +1,146 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/brake-fluid-change-interval-infographic.webp",
+  "slug": "brake-fluid-change-interval",
+  "kicker": "Brake fluid",
+  "title": "Brake fluid change interval",
+  "subtitle": "What the makers' own US schedules say, in months and miles",
+  "hero": {
+    "value": "30 months",
+    "label": "median of 11 makers",
+    "note": "The range runs from 24 months to 60 months"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "icon": "clock",
+      "tone": "blue",
+      "title": "Longest time between changes",
+      "unit": "months",
+      "max": 60,
+      "items": [
+        {
+          "label": "GM",
+          "value": 60,
+          "text": "60 mo"
+        },
+        {
+          "label": "Hyundai, Kia, Genesis",
+          "value": 48,
+          "text": "48 mo"
+        },
+        {
+          "label": "Ford",
+          "value": 36,
+          "text": "36 mo"
+        },
+        {
+          "label": "Subaru",
+          "value": 30,
+          "text": "30 mo"
+        },
+        {
+          "label": "Nissan, Ram, VW, some Mazda",
+          "value": 24,
+          "text": "24 mo"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "icon": "car",
+      "tone": "navy",
+      "title": "Changes in ten years at 12,000 miles a year",
+      "columns": [
+        "Car",
+        "Changes"
+      ],
+      "rows": [
+        [
+          "Nissan Rogue, 15,000 miles or 24 months",
+          "8"
+        ],
+        [
+          "Nissan Altima, 20,000 miles or 24 months",
+          "6"
+        ],
+        [
+          "Ram 1500, 24 months",
+          "5"
+        ],
+        [
+          "Subaru, 30,000 miles or 30 months",
+          "4"
+        ],
+        [
+          "Ford F-150, 36 months",
+          "3"
+        ],
+        [
+          "Kia Sorento, 48,000 miles or 48 months",
+          "2"
+        ],
+        [
+          "Chevrolet Equinox, 60 months",
+          "2"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "icon": "thermo",
+      "tone": "red",
+      "title": "Federal minimum boiling points",
+      "columns": [
+        "Grade",
+        "New",
+        "After taking up water"
+      ],
+      "rows": [
+        [
+          "DOT 3",
+          "401°F",
+          "284°F"
+        ],
+        [
+          "DOT 4",
+          "446°F",
+          "311°F"
+        ],
+        [
+          "DOT 5",
+          "500°F",
+          "356°F"
+        ]
+      ]
+    },
+    {
+      "type": "stats",
+      "icon": "alert",
+      "tone": "amber",
+      "title": "Severe use cuts the gap",
+      "items": [
+        {
+          "value": "12 mo",
+          "label": "Most Nissans, 2026 Mazda CX-5"
+        },
+        {
+          "value": "15 mo",
+          "label": "Subaru, humid or mountain areas"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "icon": "check",
+      "tone": "green",
+      "title": "Tesla tests first",
+      "text": "A Model 3 gets a fluid test every 4 years. A strip darker than 100 PPM calls for a flush."
+    }
+  ],
+  "sources": [
+    "Maker manuals and schedules, 2025 to 2027",
+    "49 CFR 571.116",
+    "Tesla Model 3 service pages"
+  ]
+}

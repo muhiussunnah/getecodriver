@@ -1,0 +1,1128 @@
+{
+  "slug": "ford-maintenance-schedule",
+  "title": "Ford Maintenance Schedule: 10,000-Mile Oil, 150,000-Mile Fluid",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "description": "Ford allows up to 10,000 miles or a year between oil changes, and 150,000 on transmission fluid. See what is due next for 10 models, towing included.",
+  "datePublished": "2027-03-05T09:05:00+00:00",
+  "dateModified": "2027-03-05T09:05:00+00:00",
+  "readTime": "8 min read",
+  "products": [
+    {
+      "key": "lumax-lx-1341-oil-pump",
+      "score": 9.1,
+      "bestFor": "Refilling an axle or transfer case through a side plug"
+    },
+    {
+      "key": "click-torque-wrench",
+      "score": 9.0,
+      "bestFor": "Wheel nuts after each rotation"
+    },
+    {
+      "key": "obdlink-mx-plus",
+      "score": 8.9
+    }
+  ],
+  "intro": "<p>Ford asks for an oil change when the dashboard says so, and at the latest after 10,000 miles or one year. Most other jobs are far apart: spark plugs at 100,000 miles and automatic transmission fluid at 150,000.</p><p>Those are the normal numbers. Towing, short trips, heavy idling and dust count as severe use, and the jobs that move up depend on the model. We compared 10 Ford US owner's manuals to find them.</p><p>The tool lists what is due next on your Ford. If axle or transfer case fluid is on your list, {{link:lumax-lx-1341-oil-pump|a hand pump like the Lumax LX-1341}} makes the refill easier.</p>",
+  "directAnswer": "Change a Ford's oil when the monitor asks, and within 10,000 miles or one year. Replace the cabin filter at 20,000 miles, the engine air filter at 30,000, brake fluid every 3 years, spark plugs at 100,000 miles and automatic transmission fluid at 150,000. Coolant is first due at 200,000 miles or 10 years. Severe use cuts several of these to 30,000 or 60,000 miles.",
+  "keyTakeaways": [
+    "<b>Oil:</b> 10,000 miles or one year is the limit, not the target. The monitor often asks sooner under hard use.",
+    "<b>Transmission:</b> 150,000 miles in normal use, but 30,000 on a hard-used Maverick or Bronco Sport, 5 times sooner.",
+    "<b>Engines:</b> the plug interval is 100,000 miles on all 8 gas entries, turbo or V8 (our count).",
+    "<b>Coolant:</b> the 10-year limit comes first below 20,000 miles a year (our arithmetic).",
+    "<b>Electric:</b> a Lightning needs 13 replacement jobs in 150,000 miles, against 38 on a gas F-150 4WD."
+  ],
+  "calculator": "service-interval",
+  "calculatorOptions": {
+    "title": "Ford maintenance due list",
+    "help": "Choose your Ford. Enter the odometer and date of the last service, the odometer now, your miles a month and the age of the vehicle. The list puts the next item first.",
+    "note": "Intervals are from Ford's US owner's manuals for the years shown, read by January 1, 2027. The dashboard oil message comes first when it appears sooner. Another model year can differ, so check your own manual.",
+    "items": [
+      {
+        "make": "Ford",
+        "model": "F-150",
+        "years": "2026, 2027",
+        "item": "engine-oil",
+        "source": "Ford 2026 F-150 owner's manual",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "kind": "max",
+        "severeWhen": "ford",
+        "note": "This is the longest Ford allows. Change the oil within two weeks or 500 miles of the dashboard message if it comes sooner."
+      },
+      {
+        "make": "Ford",
+        "model": "F-150",
+        "years": "2026, 2027",
+        "item": "tire-rotation",
+        "source": "Ford 2026 F-150 owner's manual",
+        "normalMiles": 10000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Ford",
+        "model": "F-150",
+        "years": "2026, 2027",
+        "item": "cabin-air-filter",
+        "source": "Ford 2026 F-150 owner's manual",
+        "normalMiles": 20000
+      },
+      {
+        "make": "Ford",
+        "model": "F-150",
+        "years": "2026, 2027",
+        "item": "brake-fluid",
+        "source": "Ford 2026 F-150 owner's manual",
+        "normalMonths": 36
+      },
+      {
+        "make": "Ford",
+        "model": "F-150",
+        "years": "2026, 2027",
+        "item": "engine-air-filter",
+        "source": "Ford 2026 F-150 owner's manual",
+        "normalMiles": 30000
+      },
+      {
+        "make": "Ford",
+        "model": "F-150",
+        "years": "2026, 2027",
+        "item": "engine-coolant",
+        "source": "Ford 2026 F-150 owner's manual",
+        "normalMiles": 100000,
+        "normalMonths": 60,
+        "firstMiles": 200000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Ford",
+        "model": "F-150",
+        "years": "2026, 2027",
+        "item": "spark-plugs",
+        "source": "Ford 2026 F-150 owner's manual",
+        "normalMiles": 100000,
+        "severeMiles": 60000,
+        "severeWhen": [
+          "Severe use on a truck with the pickup bed power outlet"
+        ],
+        "note": "The severe number is only for trucks with the pickup bed power outlet."
+      },
+      {
+        "make": "Ford",
+        "model": "F-150",
+        "years": "2026, 2027",
+        "item": "accessory-belts",
+        "source": "Ford 2026 F-150 owner's manual",
+        "normalMiles": 150000,
+        "severeMiles": 100000,
+        "severeWhen": [
+          "Severe use on a truck with the pickup bed power outlet"
+        ],
+        "note": "The severe number is only for trucks with the pickup bed power outlet. Ford also asks for a belt inspection from 100,000 miles."
+      },
+      {
+        "make": "Ford",
+        "model": "F-150",
+        "years": "2026, 2027",
+        "item": "transmission-fluid",
+        "source": "Ford 2026 F-150 owner's manual",
+        "normalMiles": 150000
+      },
+      {
+        "make": "Ford",
+        "model": "F-150",
+        "years": "2026, 2027",
+        "item": "front-axle",
+        "source": "Ford 2026 F-150 owner's manual",
+        "normalMiles": 150000,
+        "severeMiles": 30000,
+        "severeWhen": [
+          "Off-road use in an F-150 Raptor"
+        ],
+        "note": "The severe number is only for a Raptor used off road."
+      },
+      {
+        "make": "Ford",
+        "model": "F-150",
+        "years": "2026, 2027",
+        "item": "rear-axle",
+        "source": "Ford 2026 F-150 owner's manual",
+        "normalMiles": 150000
+      },
+      {
+        "make": "Ford",
+        "model": "F-150",
+        "years": "2026, 2027",
+        "item": "transfer-case",
+        "source": "Ford 2026 F-150 owner's manual",
+        "normalMiles": 150000,
+        "severeMiles": 30000,
+        "severeWhen": [
+          "Off-road use in an F-150 Raptor"
+        ],
+        "note": "The severe number is only for a Raptor used off road."
+      },
+      {
+        "make": "Ford",
+        "model": "Maverick",
+        "years": "2027",
+        "item": "engine-oil",
+        "source": "Ford 2027 Maverick owner's manual",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "kind": "max",
+        "severeWhen": "ford",
+        "note": "This is the longest Ford allows. Change the oil within two weeks or 500 miles of the dashboard message if it comes sooner."
+      },
+      {
+        "make": "Ford",
+        "model": "Maverick",
+        "years": "2027",
+        "item": "tire-rotation",
+        "source": "Ford 2027 Maverick owner's manual",
+        "normalMiles": 10000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Ford",
+        "model": "Maverick",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "source": "Ford 2027 Maverick owner's manual",
+        "normalMiles": 20000
+      },
+      {
+        "make": "Ford",
+        "model": "Maverick",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Ford 2027 Maverick owner's manual",
+        "normalMonths": 36
+      },
+      {
+        "make": "Ford",
+        "model": "Maverick",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "source": "Ford 2027 Maverick owner's manual",
+        "normalMiles": 30000
+      },
+      {
+        "make": "Ford",
+        "model": "Maverick",
+        "years": "2027",
+        "item": "engine-coolant",
+        "source": "Ford 2027 Maverick owner's manual",
+        "normalMiles": 100000,
+        "normalMonths": 60,
+        "firstMiles": 200000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Ford",
+        "model": "Maverick",
+        "years": "2027",
+        "item": "spark-plugs",
+        "source": "Ford 2027 Maverick owner's manual",
+        "normalMiles": 100000,
+        "severeMiles": 60000,
+        "severeWhen": "ford"
+      },
+      {
+        "make": "Ford",
+        "model": "Maverick",
+        "years": "2027",
+        "item": "accessory-belts",
+        "source": "Ford 2027 Maverick owner's manual",
+        "normalMiles": 150000,
+        "note": "Due at this point if the belt was not replaced in the last 100,000 miles. Inspect it from 100,000 miles."
+      },
+      {
+        "make": "Ford",
+        "model": "Maverick",
+        "years": "2027",
+        "item": "transmission-fluid",
+        "source": "Ford 2027 Maverick owner's manual",
+        "normalMiles": 150000,
+        "severeMiles": 30000,
+        "severeWhen": "ford"
+      },
+      {
+        "make": "Ford",
+        "model": "Maverick Hybrid",
+        "years": "2027",
+        "item": "engine-oil",
+        "normalMonths": 12,
+        "kind": "max",
+        "severeWhen": "ford",
+        "source": "Ford 2027 Maverick owner's manual",
+        "note": "A hybrid may go past 10,000 miles between changes, but never past one year. The dashboard message decides."
+      },
+      {
+        "make": "Ford",
+        "model": "Maverick Hybrid",
+        "years": "2027",
+        "item": "tire-rotation",
+        "source": "Ford 2027 Maverick owner's manual",
+        "normalMiles": 10000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Ford",
+        "model": "Maverick Hybrid",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "source": "Ford 2027 Maverick owner's manual",
+        "normalMiles": 20000
+      },
+      {
+        "make": "Ford",
+        "model": "Maverick Hybrid",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "source": "Ford 2027 Maverick owner's manual",
+        "normalMiles": 30000
+      },
+      {
+        "make": "Ford",
+        "model": "Maverick Hybrid",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Ford 2027 Maverick owner's manual",
+        "normalMonths": 36
+      },
+      {
+        "make": "Ford",
+        "model": "Maverick Hybrid",
+        "years": "2027",
+        "item": "spark-plugs",
+        "source": "Ford 2027 Maverick owner's manual",
+        "normalMiles": 100000,
+        "severeMiles": 60000,
+        "severeWhen": "ford"
+      },
+      {
+        "make": "Ford",
+        "model": "Maverick Hybrid",
+        "years": "2027",
+        "item": "engine-coolant",
+        "source": "Ford 2027 Maverick owner's manual",
+        "normalMiles": 100000,
+        "normalMonths": 60,
+        "firstMiles": 200000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco Sport",
+        "years": "2027",
+        "item": "engine-oil",
+        "source": "Ford 2027 Bronco Sport owner's manual",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "kind": "max",
+        "severeWhen": "ford",
+        "note": "This is the longest Ford allows. Change the oil within two weeks or 500 miles of the dashboard message if it comes sooner."
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco Sport",
+        "years": "2027",
+        "item": "tire-rotation",
+        "source": "Ford 2027 Bronco Sport owner's manual",
+        "normalMiles": 10000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco Sport",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "source": "Ford 2027 Bronco Sport owner's manual",
+        "normalMiles": 20000
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco Sport",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Ford 2027 Bronco Sport owner's manual",
+        "normalMonths": 36
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco Sport",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "source": "Ford 2027 Bronco Sport owner's manual",
+        "normalMiles": 30000
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco Sport",
+        "years": "2027",
+        "item": "engine-coolant",
+        "source": "Ford 2027 Bronco Sport owner's manual",
+        "normalMiles": 100000,
+        "normalMonths": 60,
+        "firstMiles": 200000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco Sport",
+        "years": "2027",
+        "item": "spark-plugs",
+        "source": "Ford 2027 Bronco Sport owner's manual",
+        "normalMiles": 100000,
+        "severeMiles": 60000,
+        "severeWhen": "ford"
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco Sport",
+        "years": "2027",
+        "item": "accessory-belts",
+        "source": "Ford 2027 Bronco Sport owner's manual",
+        "normalMiles": 150000,
+        "note": "Due at this point if the belt was not replaced in the last 100,000 miles. Inspect it from 100,000 miles."
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco Sport",
+        "years": "2027",
+        "item": "transmission-fluid",
+        "source": "Ford 2027 Bronco Sport owner's manual",
+        "normalMiles": 150000,
+        "severeMiles": 30000,
+        "severeWhen": "ford"
+      },
+      {
+        "make": "Ford",
+        "model": "Explorer",
+        "years": "2026",
+        "item": "engine-oil",
+        "source": "Ford 2026 Explorer owner's manual",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "kind": "max",
+        "severeWhen": "ford",
+        "note": "This is the longest Ford allows. Change the oil within two weeks or 500 miles of the dashboard message if it comes sooner."
+      },
+      {
+        "make": "Ford",
+        "model": "Explorer",
+        "years": "2026",
+        "item": "tire-rotation",
+        "source": "Ford 2026 Explorer owner's manual",
+        "normalMiles": 10000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Ford",
+        "model": "Explorer",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "source": "Ford 2026 Explorer owner's manual",
+        "normalMiles": 20000
+      },
+      {
+        "make": "Ford",
+        "model": "Explorer",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Ford 2026 Explorer owner's manual",
+        "normalMonths": 36
+      },
+      {
+        "make": "Ford",
+        "model": "Explorer",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "source": "Ford 2026 Explorer owner's manual",
+        "normalMiles": 30000
+      },
+      {
+        "make": "Ford",
+        "model": "Explorer",
+        "years": "2026",
+        "item": "engine-coolant",
+        "source": "Ford 2026 Explorer owner's manual",
+        "normalMiles": 100000,
+        "normalMonths": 60,
+        "firstMiles": 200000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Ford",
+        "model": "Explorer",
+        "years": "2026",
+        "item": "spark-plugs",
+        "source": "Ford 2026 Explorer owner's manual",
+        "normalMiles": 100000,
+        "severeMiles": 60000,
+        "severeWhen": "ford"
+      },
+      {
+        "make": "Ford",
+        "model": "Explorer",
+        "years": "2026",
+        "item": "accessory-belts",
+        "source": "Ford 2026 Explorer owner's manual",
+        "normalMiles": 150000,
+        "note": "Due at this point if the belt was not replaced in the last 100,000 miles. Inspect it from 100,000 miles."
+      },
+      {
+        "make": "Ford",
+        "model": "Explorer",
+        "years": "2026",
+        "item": "transmission-fluid",
+        "source": "Ford 2026 Explorer owner's manual",
+        "normalMiles": 150000
+      },
+      {
+        "make": "Ford",
+        "model": "Expedition",
+        "years": "2026",
+        "item": "engine-oil",
+        "source": "Ford 2026 Expedition owner's manual",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "kind": "max",
+        "severeWhen": "ford",
+        "note": "This is the longest Ford allows. Change the oil within two weeks or 500 miles of the dashboard message if it comes sooner."
+      },
+      {
+        "make": "Ford",
+        "model": "Expedition",
+        "years": "2026",
+        "item": "tire-rotation",
+        "source": "Ford 2026 Expedition owner's manual",
+        "normalMiles": 10000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Ford",
+        "model": "Expedition",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "source": "Ford 2026 Expedition owner's manual",
+        "normalMiles": 20000
+      },
+      {
+        "make": "Ford",
+        "model": "Expedition",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Ford 2026 Expedition owner's manual",
+        "normalMonths": 36
+      },
+      {
+        "make": "Ford",
+        "model": "Expedition",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "source": "Ford 2026 Expedition owner's manual",
+        "normalMiles": 30000
+      },
+      {
+        "make": "Ford",
+        "model": "Expedition",
+        "years": "2026",
+        "item": "engine-coolant",
+        "source": "Ford 2026 Expedition owner's manual",
+        "normalMiles": 100000,
+        "normalMonths": 60,
+        "firstMiles": 200000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Ford",
+        "model": "Expedition",
+        "years": "2026",
+        "item": "spark-plugs",
+        "source": "Ford 2026 Expedition owner's manual",
+        "normalMiles": 100000,
+        "severeMiles": 60000,
+        "severeWhen": "ford"
+      },
+      {
+        "make": "Ford",
+        "model": "Expedition",
+        "years": "2026",
+        "item": "accessory-belts",
+        "source": "Ford 2026 Expedition owner's manual",
+        "normalMiles": 150000,
+        "note": "Ford also asks for a belt inspection from 100,000 miles."
+      },
+      {
+        "make": "Ford",
+        "model": "Expedition",
+        "years": "2026",
+        "item": "transmission-fluid",
+        "source": "Ford 2026 Expedition owner's manual",
+        "normalMiles": 150000
+      },
+      {
+        "make": "Ford",
+        "model": "Expedition",
+        "years": "2026",
+        "item": "front-axle",
+        "source": "Ford 2026 Expedition owner's manual",
+        "normalMiles": 150000
+      },
+      {
+        "make": "Ford",
+        "model": "Expedition",
+        "years": "2026",
+        "item": "rear-axle",
+        "source": "Ford 2026 Expedition owner's manual",
+        "normalMiles": 150000
+      },
+      {
+        "make": "Ford",
+        "model": "Expedition",
+        "years": "2026",
+        "item": "transfer-case",
+        "source": "Ford 2026 Expedition owner's manual",
+        "normalMiles": 150000,
+        "severeMiles": 60000,
+        "severeWhen": "ford"
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang",
+        "years": "2026",
+        "item": "engine-oil",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "kind": "max",
+        "severeWhen": "ford",
+        "note": "This is the longest Ford allows. Change the oil within two weeks or 500 miles of the dashboard message if it comes sooner."
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang",
+        "years": "2026",
+        "item": "tire-rotation",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMiles": 10000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMiles": 20000
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMonths": 36
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMiles": 30000
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang",
+        "years": "2026",
+        "item": "engine-coolant",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMiles": 100000,
+        "normalMonths": 60,
+        "firstMiles": 200000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang",
+        "years": "2026",
+        "item": "spark-plugs",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMiles": 100000,
+        "severeMiles": 60000,
+        "severeWhen": "ford"
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang",
+        "years": "2026",
+        "item": "accessory-belts",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMiles": 150000,
+        "note": "Ford also asks for a belt inspection from 100,000 miles."
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang",
+        "years": "2026",
+        "item": "transmission-fluid",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMiles": 150000
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang",
+        "years": "2026",
+        "item": "rear-axle",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMiles": 150000
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang Dark Horse SC",
+        "years": "2026",
+        "item": "engine-oil",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "kind": "max",
+        "severeWhen": "ford",
+        "note": "This is the longest Ford allows. Change the oil within two weeks or 500 miles of the dashboard message if it comes sooner."
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang Dark Horse SC",
+        "years": "2026",
+        "item": "tire-rotation",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMiles": 10000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang Dark Horse SC",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMiles": 20000
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang Dark Horse SC",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMonths": 36
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang Dark Horse SC",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMiles": 30000
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang Dark Horse SC",
+        "years": "2026",
+        "item": "engine-coolant",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMiles": 100000,
+        "normalMonths": 60,
+        "firstMiles": 200000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang Dark Horse SC",
+        "years": "2026",
+        "item": "spark-plugs",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMiles": 100000,
+        "severeMiles": 60000,
+        "severeWhen": "ford"
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang Dark Horse SC",
+        "years": "2026",
+        "item": "accessory-belts",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMiles": 150000,
+        "note": "Ford also asks for a belt inspection from 100,000 miles."
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang Dark Horse SC",
+        "years": "2026",
+        "item": "dct-filter",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMiles": 20000
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang Dark Horse SC",
+        "years": "2026",
+        "item": "dct-fluid",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMiles": 40000
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang Dark Horse SC",
+        "years": "2026",
+        "item": "fuel-filter",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMiles": 50000
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang Dark Horse SC",
+        "years": "2026",
+        "item": "rear-axle",
+        "source": "Ford 2026 Mustang owner's manual",
+        "normalMiles": 150000
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco",
+        "years": "2025",
+        "item": "engine-oil",
+        "source": "Ford 2025 Bronco owner's manual",
+        "normalMiles": 10000,
+        "normalMonths": 12,
+        "kind": "max",
+        "severeWhen": "ford",
+        "note": "This is the longest Ford allows. Change the oil within two weeks or 500 miles of the dashboard message if it comes sooner."
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco",
+        "years": "2025",
+        "item": "tire-rotation",
+        "source": "Ford 2025 Bronco owner's manual",
+        "normalMiles": 10000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco",
+        "years": "2025",
+        "item": "cabin-air-filter",
+        "source": "Ford 2025 Bronco owner's manual",
+        "normalMiles": 20000
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco",
+        "years": "2025",
+        "item": "brake-fluid",
+        "source": "Ford 2025 Bronco owner's manual",
+        "normalMonths": 36
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco",
+        "years": "2025",
+        "item": "engine-air-filter",
+        "source": "Ford 2025 Bronco owner's manual",
+        "normalMiles": 30000
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco",
+        "years": "2025",
+        "item": "engine-coolant",
+        "source": "Ford 2025 Bronco owner's manual",
+        "normalMiles": 100000,
+        "normalMonths": 60,
+        "firstMiles": 200000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco",
+        "years": "2025",
+        "item": "spark-plugs",
+        "source": "Ford 2025 Bronco owner's manual",
+        "normalMiles": 100000,
+        "severeMiles": 60000,
+        "severeWhen": "ford"
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco",
+        "years": "2025",
+        "item": "accessory-belts",
+        "source": "Ford 2025 Bronco owner's manual",
+        "normalMiles": 150000,
+        "note": "Ford also asks for a belt inspection from 100,000 miles."
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco",
+        "years": "2025",
+        "item": "transmission-fluid",
+        "source": "Ford 2025 Bronco owner's manual",
+        "normalMiles": 150000
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco",
+        "years": "2025",
+        "item": "front-axle",
+        "source": "Ford 2025 Bronco owner's manual",
+        "normalMiles": 150000,
+        "severeMiles": 30000,
+        "severeWhen": "ford"
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco",
+        "years": "2025",
+        "item": "rear-axle",
+        "source": "Ford 2025 Bronco owner's manual",
+        "normalMiles": 150000
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco",
+        "years": "2025",
+        "item": "transfer-case",
+        "source": "Ford 2025 Bronco owner's manual",
+        "normalMiles": 150000,
+        "severeMiles": 30000,
+        "severeWhen": "ford"
+      },
+      {
+        "make": "Ford",
+        "model": "F-150 Lightning",
+        "years": "2026",
+        "item": "tire-rotation",
+        "source": "Ford 2026 F-150 Lightning owner's manual",
+        "normalMiles": 10000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Ford",
+        "model": "F-150 Lightning",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "source": "Ford 2026 F-150 Lightning owner's manual",
+        "normalMiles": 20000
+      },
+      {
+        "make": "Ford",
+        "model": "F-150 Lightning",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Ford 2026 F-150 Lightning owner's manual",
+        "normalMonths": 36
+      },
+      {
+        "make": "Ford",
+        "model": "F-150 Lightning",
+        "years": "2026",
+        "item": "drive-fluid",
+        "source": "Ford 2026 F-150 Lightning owner's manual",
+        "normalMiles": 150000,
+        "normalMonths": 120
+      },
+      {
+        "make": "Ford",
+        "model": "F-150 Lightning",
+        "years": "2026",
+        "item": "coolant",
+        "source": "Ford 2026 F-150 Lightning owner's manual",
+        "normalMiles": 100000,
+        "normalMonths": 60,
+        "firstMiles": 200000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Ford",
+        "model": "Mach-E",
+        "years": "2026",
+        "item": "tire-rotation",
+        "source": "Ford 2026 Mach-E owner's manual",
+        "normalMiles": 10000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Ford",
+        "model": "Mach-E",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "source": "Ford 2026 Mach-E owner's manual",
+        "normalMiles": 20000
+      },
+      {
+        "make": "Ford",
+        "model": "Mach-E",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Ford 2026 Mach-E owner's manual",
+        "normalMonths": 36
+      },
+      {
+        "make": "Ford",
+        "model": "Mach-E",
+        "years": "2026",
+        "item": "drive-fluid",
+        "source": "Ford 2026 Mach-E owner's manual",
+        "normalMiles": 150000,
+        "normalMonths": 120
+      },
+      {
+        "make": "Ford",
+        "model": "Mach-E",
+        "years": "2026",
+        "item": "coolant",
+        "source": "Ford 2026 Mach-E owner's manual",
+        "normalMiles": 100000,
+        "normalMonths": 60,
+        "firstMiles": 200000,
+        "firstMonths": 120
+      }
+    ],
+    "conditionSets": {
+      "ford": [
+        "Short trips under 5 to 10 miles",
+        "Temperatures well below or above average",
+        "Dusty conditions",
+        "More idling than recommended, such as in traffic",
+        "A heavy load or towing"
+      ]
+    },
+    "itemNames": {
+      "accessory-belts": "Accessory drive belts",
+      "front-axle": "Front axle fluid (4WD)",
+      "rear-axle": "Rear axle fluid",
+      "transfer-case": "Transfer case fluid (4WD)",
+      "transmission-fluid": "Automatic transmission fluid",
+      "drive-fluid": "Electric drive assembly fluid",
+      "coolant": "Coolant",
+      "dct-filter": "Dual-clutch side filter and fluid top-off",
+      "dct-fluid": "Dual-clutch fluid and side filter",
+      "fuel-filter": "Fuel filter"
+    },
+    "make": "Ford",
+    "model": "F-150",
+    "item": "all",
+    "driving": "normal",
+    "lastMiles": 51000,
+    "monthsAgo": 8,
+    "odometer": 59000,
+    "milesPerMonth": 1000,
+    "carAgeMonths": 59
+  },
+  "sections": [
+    {
+      "heading": "What does your Ford need next?",
+      "content": "<p>Start with the model, because the lists differ. In normal use a Maverick and an F-150 match through 100,000 miles and split at 150,000, when the truck adds axle and transfer case fluid. The tool covers 10 entries plus the Maverick Hybrid, and puts the nearest job on top.</p><p>Enter the last service, today's odometer and the age of the vehicle. The age matters for two jobs that run on time: brake fluid at 3 years and coolant at 10. Then choose severe if you tow, idle a lot, or make mostly short trips.</p><p>If your dashboard shows an oil message, that beats any number here. Ford wants the change done within two weeks or 500 miles of it. If the monitor was reset by mistake or stops working, the manual falls back to 6 months or 5,000 miles from the last change.</p>"
+    },
+    {
+      "heading": "How far apart are Ford service items?",
+      "content": "<p>They run from 10,000 miles for oil to 200,000 for the first coolant change. Counted in miles, only oil and filters are due before 100,000 on a gas F-150 in normal use.</p><figure class=\"diagram\"><img src=\"/assets/images/ford-maintenance-schedule-diagram.webp\" alt=\"Diagram: longest distance between services on a gas Ford F-150. Engine oil 10,000 miles, cabin air filter 20,000, engine air filter 30,000, spark plugs 100,000, transmission fluid, axles and transfer case 150,000, first coolant change 200,000. Brake fluid is every 3 years.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Short jobs bunch up before 30,000 miles. The fluids under the truck wait until 150,000.</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>Odometer</th><th>Due on a gas F-150 in normal use</th></tr></thead><tbody><tr><td>Every 10,000 or 1 year</td><td>Oil, filter, tire rotation and inspections</td></tr><tr><td>20,000</td><td>Cabin air filter</td></tr><tr><td>30,000</td><td>Engine air filter</td></tr><tr><td>60,000</td><td>Cabin and engine air filters</td></tr><tr><td>100,000</td><td>Spark plugs, cabin air filter, belt inspection</td></tr><tr><td>150,000</td><td>Engine air filter, transmission fluid and filter, rear axle fluid, belts; front axle and transfer case fluid on 4WD</td></tr><tr><td>Every 3 years</td><td>Brake fluid</td></tr><tr><td>10 years or 200,000</td><td>First coolant change, then every 5 years or 100,000 miles</td></tr></tbody></table></div><p>The 60,000-mile stop replaces 3 items on an F-150: oil and two air filters. At 100,000 it is 3. At 150,000 it is 7 on a four-wheel-drive truck, which makes it the largest single visit (our count).</p><p>Ford ties the long-interval jobs to oil changes. They should be done within 3,000 miles of one, or 5,000 on the Expedition, and never past their own limit. Brake fluid stands apart, because it has no mileage number at all. Our <a href=\"/brake-fluid-change-interval/\">brake fluid comparison of 14 brands</a> shows that 3 years sits near the middle.</p>{{product:lumax-lx-1341-oil-pump}}"
+    },
+    {
+      "heading": "Does an EcoBoost need more service than a V8?",
+      "content": "<p>Not on paper. Ford prints one table per model and does not split it by engine, so an F-150 with a turbo V6 and one with the 5.0 V8 get the same 100,000-mile spark plugs and the same oil limit.</p><p>Not every maker works this way. Kia cuts plug life in half on its turbo engines, as we found in our <a href=\"/kia-maintenance-schedule/\">Kia schedule by engine</a>. At Ford, 41 of 56 2026 listings with an engine have a turbo and 10 are V8s (our analysis of EPA data), and every gas manual we read prints a single normal plug number.</p><p>Hybrids get one written exception, and it concerns oil. The Maverick manual says a hybrid may travel farther between changes, but one year stays the maximum. So on a Maverick Hybrid driven 15,000 miles a year, the oil monitor sets the date and may allow more than 10,000 miles, but not more than a year. Its fuel numbers are in our <a href=\"/ford-maverick-mpg/\">Maverick mpg page</a>.</p><p>One engine does stand out. The supercharged Mustang Dark Horse SC has a fuel filter due at 50,000 miles and an intercooler check at 20,000. No other Ford on this page lists either.</p>"
+    },
+    {
+      "heading": "When should Ford transmission fluid be changed?",
+      "content": "<p>At 150,000 miles on all 7 entries with a regular automatic. Only 2 of them, the Maverick and Bronco Sport, give a severe-use number: 30,000 miles.</p><div class=\"scroll\"><table><thead><tr><th>Model</th><th>Transmission</th><th>Normal</th><th>Severe</th></tr></thead><tbody><tr><td>F-150 (2026, 2027)</td><td>Automatic</td><td>150,000 miles, with the filter</td><td>No separate number</td></tr><tr><td>Bronco (2025)</td><td>Automatic or manual</td><td>150,000 miles</td><td>No separate number</td></tr><tr><td>Expedition (2026)</td><td>Automatic</td><td>150,000 miles</td><td>No separate number</td></tr><tr><td>Explorer (2026)</td><td>Automatic</td><td>150,000 miles</td><td>No separate number</td></tr><tr><td>Mustang (2026)</td><td>Automatic or manual</td><td>150,000 miles</td><td>No separate number</td></tr><tr><td>Mustang Dark Horse SC (2026)</td><td>Dual clutch</td><td>40,000 miles; side filter at 20,000</td><td>No separate number</td></tr><tr><td>Maverick (2027)</td><td>Automatic</td><td>150,000 miles</td><td>30,000 miles</td></tr><tr><td>Bronco Sport (2027)</td><td>Automatic</td><td>150,000 miles</td><td>30,000 miles</td></tr></tbody></table></div><p>So a 10-speed F-150, whose transmission Ford calls the 10R80 in the Raptor pages, has the same 150,000 miles whether it commutes or tows. We expected a towing line there and found none. The 2026 and 2027 F-150 manuals agree on this.</p><p>A missing line does not prove that hard use is harmless. It only tells you that Ford did not print a number. If your truck tows often, ask the dealer what Ford advises for your use, and keep the answer with your records. The manual also warns against judging by color: discolored fluid can be normal, but fluid that also shows signs of overheating or foreign material needs a check right away.</p><p>The dual clutch in the Dark Horse SC is the opposite case. It needs a side filter every 20,000 miles and new fluid every 40,000.</p>{{product:obdlink-mx-plus}}"
+    },
+    {
+      "heading": "What changes if you tow or idle a lot?",
+      "content": "<p>It depends on the model, and that is the part a general chart gets wrong. Ford counts as severe: trips under 5 to 10 miles, very hot or cold weather, dust, long idling, and a heavy load or towing.</p><div class=\"scroll\"><table><thead><tr><th>Model</th><th>Moves to 30,000 miles</th><th>Moves to 60,000 miles</th></tr></thead><tbody><tr><td>Maverick, Bronco Sport</td><td>Automatic transmission fluid</td><td>Spark plugs</td></tr><tr><td>Bronco</td><td>Front axle and transfer case fluid</td><td>Spark plugs</td></tr><tr><td>Expedition</td><td>Nothing listed</td><td>Spark plugs, transfer case fluid</td></tr><tr><td>Explorer</td><td>Nothing listed</td><td>Spark plugs</td></tr><tr><td>Mustang</td><td>Nothing listed</td><td>Spark plugs</td></tr><tr><td>F-150</td><td>Front axle and transfer case fluid, Raptor off road only</td><td>Spark plugs, only with the pickup bed power outlet</td></tr></tbody></table></div><p>The F-150 column surprises most. Its 60,000-mile plugs apply only to trucks with the pickup bed power outlet that also see severe service. On those trucks the belts are inspected at 60,000 and replaced at 100,000. A Raptor driven off road needs front axle and transfer case fluid every 30,000 miles.</p><p>Oil has no severe line in these tables, because the monitor does that job. It shortens the interval as your driving gets harder. The Explorer manual says engine idle hours are part of the calculation, which matters for police and work vehicles.</p><p>One contradiction is worth knowing. The F-150 text says its axles and transfer case do not need scheduled maintenance, while the table in the same chapter lists them at 150,000 miles. We used the table.</p>"
+    },
+    {
+      "heading": "What service does a Lightning or Mach-E need?",
+      "content": "<p>A visit every 10,000 miles or 12 months for tire rotation and inspection, a cabin filter every 20,000 miles and brake fluid every 3 years. Those repeat, and nothing else is replaced before 150,000 miles or 10 years.</p><div class=\"scroll\"><table><thead><tr><th>Job</th><th>F-150 Lightning and Mach-E</th><th>Gas F-150</th></tr></thead><tbody><tr><td>Oil and filter</td><td>None</td><td>10,000 miles or 1 year</td></tr><tr><td>Tire rotation and inspection</td><td>10,000 miles or 1 year</td><td>10,000 miles or 1 year</td></tr><tr><td>Cabin air filter</td><td>20,000 miles</td><td>20,000 miles</td></tr><tr><td>Brake fluid</td><td>3 years</td><td>3 years</td></tr><tr><td>Drive or transmission fluid</td><td>150,000 miles or 10 years</td><td>150,000 miles</td></tr><tr><td>First coolant change</td><td>200,000 miles or 10 years</td><td>200,000 miles or 10 years</td></tr><tr><td>Replacement jobs in 150,000 miles</td><td>13</td><td>38</td></tr></tbody></table></div><p>We counted parts and fluids replaced over 150,000 miles at 12,000 miles a year, which takes 12.5 years. A four-wheel-drive F-150 reaches 38 jobs and 15 of them are oil changes. An Explorer or Maverick, with no axle fluid on its list, reaches 35. A Lightning or Mach-E reaches 13. Take the oil away and the gas truck still has 23.</p><p>The electric models are not free of fluids. Both need new fluid in the electric drive assembly at 150,000 miles or 10 years, and the Lightning gets a filter with it. Their coolant follows the same 10-year rule as the gas trucks. At 12,000 miles a year that is 120,000 miles, well short of 200,000. For what the truck does between charges, see <a href=\"/f150-lightning-range/\">Lightning range by battery and trim</a>.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We downloaded 10 US owner's manuals from Ford's service content site and read the scheduled maintenance chapter in each, the last on January 1, 2027. They are the 2026 and 2027 F-150, 2027 Maverick and Bronco Sport, 2026 Explorer, Expedition, Mustang, Mach-E and Lightning, and the 2025 Bronco. For the F-150, Expedition, Bronco and Mustang tables we also checked the page image, because text copied from a PDF can slip a row.</p><p>Job counts use normal intervals, whichever limit comes first, and leave out rotations and inspections. Engine shares come from EPA listings, which are versions and not cars sold.</p><p>We did not find US manuals for the 2026 Ranger, Escape, Super Duty or Transit, so they are missing here. Ford also posts a schedule lookup on its own site. Use that or the book in your glove box for the exact year, and keep the receipts, as the manual advises.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/ford-maintenance-schedule-infographic.webp",
+    "width": 1200,
+    "height": 2767,
+    "alt": "Infographic: Ford maintenance schedule. Oil within 10,000 miles or 1 year, cabin filter 20,000, engine air filter 30,000, brake fluid 3 years, spark plugs 100,000, transmission fluid 150,000, coolant 200,000 miles or 10 years. An F-150 4WD needs 38 replacement jobs in 150,000 miles and a Lightning 13.",
+    "caption": "Ford's normal intervals, the severe-use changes by model, and our job counts."
+  },
+  "faqs": [
+    {
+      "question": "How often does Ford recommend an oil change?",
+      "answer": "When the Intelligent Oil-Life Monitor shows the message, and no later than 10,000 miles or one year after the last change. Ford wants the work done within two weeks or 500 miles of the message. If the monitor fails, use 6 months or 5,000 miles."
+    },
+    {
+      "question": "What is due on a Ford at 100,000 miles?",
+      "answer": "Spark plugs, a cabin air filter, an oil change and a first look at the accessory drive belts. Transmission fluid is not on that list in normal use, because Ford sets it at 150,000 miles. Count brake fluid separately, every 3 years."
+    },
+    {
+      "question": "Does towing change the F-150 service schedule?",
+      "answer": "Towing is severe use in the manual. On an F-150 it moves spark plugs to 60,000 miles only if the truck has the pickup bed power outlet. The oil monitor also reacts to hard use. The table gives no earlier transmission number for towing."
+    },
+    {
+      "question": "When does Ford coolant need changing?",
+      "answer": "The first change is at 10 years or 200,000 miles, whichever comes first. Later changes are every 5 years or 100,000 miles. Below 20,000 miles a year the ten-year limit arrives first. Check the age of the truck as well as the odometer before you plan this one."
+    },
+    {
+      "question": "Do Ford transfer cases and axles need service?",
+      "answer": "The F-150, Bronco and Expedition tables list new axle and transfer case fluid at 150,000 miles. Severe use brings the Bronco front axle and transfer case to 30,000 and the Expedition transfer case to 60,000. Change the fluid sooner if the parts were submerged in water."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ford: 2026 F-150 owner's manual (PDF)",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2026_F-150_OM_enUSA_V1.pdf"
+    },
+    {
+      "name": "Ford: 2027 F-150 owner's manual (PDF)",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_F-150_OM_enUSA_V3.pdf"
+    },
+    {
+      "name": "Ford: 2027 Maverick owner's manual (PDF)",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Maverick-OM-EN-US-V1.pdf"
+    },
+    {
+      "name": "Ford: 2027 Bronco Sport owner's manual (PDF)",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Bronco-Sport-OM-EN-US-v1.pdf"
+    },
+    {
+      "name": "Ford: 2026 Explorer owner's manual (PDF)",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2026-Explorer-OM-enUSA-V1.pdf"
+    },
+    {
+      "name": "Ford: 2025 Bronco owner's manual (PDF)",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2025_U725_Bronco_OM_ENG_v1.pdf"
+    },
+    {
+      "name": "Ford: 2026 Expedition owner's manual (PDF)",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2026-Expedition-OM-enUSA-V1.pdf"
+    },
+    {
+      "name": "Ford: 2026 Mustang owner's manual (PDF)",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2026-Mustang-OM-enUSA-V2.pdf"
+    },
+    {
+      "name": "Ford: 2026 F-150 Lightning owner's manual (PDF)",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2026_F-150_Lightning_OM_enUSA_V1.pdf"
+    },
+    {
+      "name": "Ford: 2026 Mustang Mach-E owner's manual (PDF)",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2026-Mach-E-OM-enUSA-V1.pdf"
+    },
+    {
+      "name": "Get Eco Driver arithmetic: job counts over 150,000 miles and EPA listing counts"
+    }
+  ]
+}

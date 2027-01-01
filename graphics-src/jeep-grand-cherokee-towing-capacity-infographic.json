@@ -1,0 +1,124 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/jeep-grand-cherokee-towing-capacity-infographic.webp",
+  "slug": "jeep-grand-cherokee-towing-capacity",
+  "kicker": "Jeep Grand Cherokee",
+  "title": "6,200 pounds new, 7,400 used",
+  "subtitle": "Tow ratings by engine and year, and what the bigger number costs in fuel.",
+  "hero": {
+    "value": "7,400",
+    "label": "pounds: the top rating, last printed for the 2018 model with the 5.7 V8",
+    "note": "New Grand Cherokees stop at 6,200 lb."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Ratings by engine",
+      "icon": "layers",
+      "columns": [
+        "Engine",
+        "Years",
+        "Up to"
+      ],
+      "rows": [
+        [
+          "5.7 V8",
+          "2011-2018",
+          "7,400 lb"
+        ],
+        [
+          "5.7 V8",
+          "2019-2024",
+          "7,200 lb"
+        ],
+        [
+          "3.0 diesel",
+          "2007, 2014-2016",
+          "7,400 lb"
+        ],
+        [
+          "3.6 V6",
+          "2014-2027",
+          "6,200 lb"
+        ],
+        [
+          "2.0 turbo",
+          "2026-2027",
+          "6,200 lb"
+        ],
+        [
+          "4xe plug-in",
+          "2022, 2024, 2025",
+          "6,000 lb"
+        ]
+      ],
+      "note": "Years we could confirm in Jeep documents. For 2023 and 2024 the V8 figure is for the L."
+    },
+    {
+      "type": "compare",
+      "title": "Used V8 or new turbo",
+      "icon": "car",
+      "left": {
+        "title": "2016 5.7 V8",
+        "icon": "car",
+        "value": "7,400 lb",
+        "points": [
+          "17 MPG combined",
+          "$3,422 of fuel a year"
+        ]
+      },
+      "right": {
+        "title": "2026 2.0 turbo",
+        "icon": "spark",
+        "value": "6,200 lb",
+        "points": [
+          "22 MPG combined",
+          "$2,276 of fuel a year"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "Payload left with a 6,200-lb trailer",
+      "icon": "check",
+      "items": [
+        {
+          "value": "620 lb",
+          "label": "2027 Laredo 4WD, after 620 lb on the hitch",
+          "icon": "car",
+          "tone": "green"
+        },
+        {
+          "value": "430 lb",
+          "label": "2027 Trailhawk, the smallest margin",
+          "icon": "car",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Shopping used for a trailer",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Engine first",
+          "text": "Above 6,200 pounds you need a V8 or a diesel."
+        },
+        {
+          "title": "Receiver second",
+          "text": "Look for the factory tow group and a Class IV label."
+        },
+        {
+          "title": "Door label last",
+          "text": "Payload has to cover people, cargo and the hitch."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Jeep sheets and releases, 2007-2027",
+    "EPA and DOE data, Nov 29, 2026",
+    "AAA, Dec 31, 2026"
+  ]
+}

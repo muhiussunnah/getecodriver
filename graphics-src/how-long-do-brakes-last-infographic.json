@@ -1,0 +1,133 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/how-long-do-brakes-last-infographic.webp",
+  "slug": "how-long-do-brakes-last",
+  "kicker": "Brake pad life",
+  "title": "How long do brakes last?",
+  "subtitle": "Study assumptions, owner reports and the legal limits in one place",
+  "hero": {
+    "value": "50,000 mi",
+    "label": "pad life Argonne assumes for a gas car",
+    "note": "Owners who complained to NHTSA gave a median of 20,000 miles"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "icon": "car",
+      "tone": "blue",
+      "title": "Pad life assumed by Argonne National Laboratory",
+      "unit": "miles",
+      "max": 80000,
+      "items": [
+        {
+          "label": "Gas car",
+          "value": 50000,
+          "text": "50,000"
+        },
+        {
+          "label": "Hybrid",
+          "value": 66667,
+          "text": "66,667"
+        },
+        {
+          "label": "Plug-in hybrid, electric",
+          "value": 75000,
+          "text": "75,000"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "icon": "alert",
+      "tone": "red",
+      "title": "55 NHTSA complaints with a stated mileage",
+      "items": [
+        {
+          "value": "20,000",
+          "label": "median miles at worn or replaced pads"
+        },
+        {
+          "value": "42",
+          "label": "name only the rear pads"
+        },
+        {
+          "value": "3",
+          "label": "name only the front pads"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "icon": "law",
+      "tone": "navy",
+      "title": "Thinnest pad that passes inspection",
+      "columns": [
+        "Place",
+        "Limit"
+      ],
+      "rows": [
+        [
+          "Virginia, Maryland, Utah",
+          "2/32 inch"
+        ],
+        [
+          "Pennsylvania, bonded pads",
+          "2/32 inch"
+        ],
+        [
+          "Rhode Island",
+          "1/32 inch"
+        ],
+        [
+          "New York, disc brakes",
+          "Wear sensor not touching"
+        ],
+        [
+          "Vermont",
+          "The carmaker's minimum"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "icon": "tool",
+      "tone": "amber",
+      "title": "How often makers want the pads checked",
+      "columns": [
+        "Maker, model",
+        "Normal use"
+      ],
+      "rows": [
+        [
+          "Nissan Rogue",
+          "7,500 miles or 12 months"
+        ],
+        [
+          "Hyundai Tucson, Kia Sorento",
+          "8,000 miles or 12 months"
+        ],
+        [
+          "Mazda CX-5, VW",
+          "10,000 miles or 12 months"
+        ],
+        [
+          "Subaru",
+          "12,000 miles or 12 months"
+        ]
+      ]
+    },
+    {
+      "type": "fact",
+      "icon": "check",
+      "tone": "green",
+      "title": "Measure twice, then predict",
+      "text": "8 mm at one check and 6 mm after 12,000 miles leaves about 26,475 miles to the 2/32 inch limit."
+    }
+  ],
+  "sources": [
+    "Argonne National Laboratory ANL/ESD-21/4",
+    "NHTSA complaints API, January 1, 2027",
+    "State and federal inspection rules",
+    "2025-2027 maker schedules"
+  ]
+}

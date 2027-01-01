@@ -1,0 +1,405 @@
+{
+  "slug": "how-long-do-brakes-last",
+  "title": "How Long Do Brakes Last? 50,000 Miles on Paper, Less for Some",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "description": "Brake pads last about 50,000 miles in a federal lab's model. In 55 owner reports to NHTSA the median was 20,000. See state limits and your miles left.",
+  "datePublished": "2027-02-16T03:21:00+00:00",
+  "dateModified": "2027-02-16T03:21:00+00:00",
+  "readTime": "7 min read",
+  "products": [
+    {
+      "key": "permatex-synthetic-brake-caliper-lube",
+      "score": 9.3,
+      "bestFor": "Keeping caliper slide pins moving so both pads wear evenly"
+    },
+    {
+      "key": "big-red-jack-stands",
+      "score": 9.2,
+      "bestFor": "Holding the car while you measure the inner pad"
+    },
+    {
+      "key": "click-torque-wrench",
+      "score": 9.1
+    },
+    {
+      "key": "maxxhaul-70472-wheel-chocks",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>Brake pads last about 50,000 miles on a gas car, according to the service schedule Argonne National Laboratory built for the US Department of Energy. The same table uses 66,667 miles for a hybrid and 75,000 miles for an electric car.</p><p>Real cars spread widely around that number. We read 55 owner complaints to NHTSA that give an odometer reading for worn or replaced pads. Their median is 20,000 miles, and 42 of them name only the rear pads.</p><p>No owner's manual we checked promises a mileage. Ten of ten say to inspect. This page shows the limits, and the tool turns two pad measurements into miles left. If you measure at home, put the car on {{link:big-red-jack-stands|rated jack stands}} first.</p>",
+  "directAnswer": "Brake pads last about 50,000 miles on a gas car, 66,667 on a hybrid and 75,000 on an electric car in Argonne National Laboratory's 2021 service schedule. Rotors last about twice as long as the pads. Early wear is real: in 55 NHTSA complaints that state a mileage, the median was 20,000 miles. Replace pads before 2/32 inch (1.6 mm), the limit in several state inspection rules.",
+  "keyTakeaways": [
+    "<b>Planning number:</b> 50,000 miles for pads and 100,000 miles for rotors on a gas car (Argonne).",
+    "<b>Early wear:</b> 41 of 55 NHTSA reports with a stated mileage came before 30,000 miles (our count).",
+    "<b>Rear pads:</b> 42 reports name only the rear axle and 3 name only the front.",
+    "<b>Legal limit:</b> Virginia, Maryland and Utah reject pads under 2/32 inch, or 1.6 mm.",
+    "<b>Manuals:</b> makers ask for a pad check every 7,500 to 12,000 miles and give no replacement mileage."
+  ],
+  "calculator": "data-tool",
+  "calculatorOptions": {
+    "title": "How many miles are left in your brake pads?",
+    "help": "Enter the pad thickness from two checks of the same wheel and the miles between them. Shops often print pad thickness on the inspection sheet.",
+    "note": "Our arithmetic: wear between the two checks, carried forward at the same rate. Use the thinnest pad on the car, without the steel backing plate. The result is an estimate: towing, hills and a sticking caliper change the rate. The limits come from the state, federal and Tesla pages listed in the sources, read January 1, 2027. A grinding noise, a brake warning light or a soft pedal needs a shop now, whatever this tool shows.",
+    "levels": [
+      "Stop at this thickness"
+    ],
+    "rows": [
+      {
+        "k": [
+          "2/32 inch: Virginia, Maryland, Utah, Pennsylvania (bonded pads)"
+        ],
+        "limit": 1.5875,
+        "rule": "Inspection limit in the state rules listed on this page."
+      },
+      {
+        "k": [
+          "1/32 inch: Rhode Island and the federal inspection standard"
+        ],
+        "limit": 0.79375,
+        "rule": "This is a legal floor, not a good time to shop for pads."
+      },
+      {
+        "k": [
+          "1/16 inch: commercial vehicles with hydraulic brakes"
+        ],
+        "limit": 1.5875,
+        "rule": "Federal motor carrier rule 49 CFR 393.47."
+      },
+      {
+        "k": [
+          "2.8 mm: Tesla Model 3 front pads, not Performance"
+        ],
+        "limit": 2.8,
+        "rule": "Service limit in the 2024 Model 3 service manual."
+      },
+      {
+        "k": [
+          "2.1 mm: Tesla Model 3 rear pads, not Performance"
+        ],
+        "limit": 2.1,
+        "rule": "Service limit in the 2024 Model 3 service manual."
+      },
+      {
+        "k": [
+          "2.15 mm: Tesla Model 3 Performance front pads"
+        ],
+        "limit": 2.15,
+        "rule": "Service limit in the 2024 Model 3 service manual."
+      },
+      {
+        "k": [
+          "1.8 mm: Tesla Model 3 Performance rear pads"
+        ],
+        "limit": 1.8,
+        "rule": "Service limit in the 2024 Model 3 service manual."
+      },
+      {
+        "k": [
+          "3 mm: an early margin we chose"
+        ],
+        "limit": 3.0,
+        "rule": "Not a rule. It leaves time to book the job before the legal limit."
+      },
+      {
+        "k": [
+          "4 mm: a wider early margin we chose"
+        ],
+        "limit": 4.0,
+        "rule": "Not a rule. It suits towing, mountains or a long gap between checks."
+      }
+    ],
+    "start": [
+      "2/32 inch: Virginia, Maryland, Utah, Pennsylvania (bonded pads)"
+    ],
+    "selects": [
+      {
+        "id": "unit",
+        "label": "Your readings are in",
+        "options": [
+          {
+            "value": 1,
+            "label": "millimeters",
+            "selected": true
+          },
+          {
+            "value": 0.79375,
+            "label": "32nds of an inch"
+          }
+        ]
+      }
+    ],
+    "inputs": [
+      {
+        "id": "then",
+        "label": "Thickness at the last check",
+        "value": 8,
+        "step": "0.5",
+        "max": 40
+      },
+      {
+        "id": "now",
+        "label": "Thickness now",
+        "value": 6,
+        "step": "0.5",
+        "max": 40
+      },
+      {
+        "id": "miles",
+        "label": "Miles between the checks",
+        "value": 12000,
+        "step": "500",
+        "unit": "mi",
+        "min": 1,
+        "max": 200000
+      },
+      {
+        "id": "odo",
+        "label": "Odometer now",
+        "value": 45000,
+        "step": "500",
+        "unit": "mi",
+        "max": 999999
+      },
+      {
+        "id": "month",
+        "label": "Miles a month",
+        "value": 1000,
+        "step": "50",
+        "unit": "mi",
+        "min": 1,
+        "max": 20000
+      }
+    ],
+    "outs": [
+      {
+        "id": "wear",
+        "label": "pad worn per 10,000 miles",
+        "sum": [
+          [
+            10000,
+            "i:then",
+            "i:unit"
+          ],
+          [
+            -10000,
+            "i:now",
+            "i:unit"
+          ]
+        ],
+        "over": [
+          [
+            1,
+            "i:miles"
+          ]
+        ],
+        "digits": 1,
+        "suf": " mm"
+      },
+      {
+        "id": "left",
+        "label": "miles left to the limit",
+        "sum": [
+          [
+            1,
+            "i:now",
+            "i:unit",
+            "i:miles"
+          ],
+          [
+            -1,
+            "f:limit",
+            "i:miles"
+          ]
+        ],
+        "over": [
+          [
+            1,
+            "i:then",
+            "i:unit"
+          ],
+          [
+            -1,
+            "i:now",
+            "i:unit"
+          ]
+        ],
+        "floor0": true,
+        "round": "down",
+        "suf": " mi"
+      },
+      {
+        "id": "mon",
+        "label": "months left at your pace",
+        "sum": [
+          [
+            1,
+            "o:left",
+            "/i:month"
+          ]
+        ],
+        "round": "down"
+      },
+      {
+        "id": "at",
+        "label": "odometer at the limit",
+        "sum": [
+          [
+            1,
+            "i:odo"
+          ],
+          [
+            1,
+            "o:left"
+          ]
+        ],
+        "round": "down",
+        "suf": " mi"
+      },
+      {
+        "id": "spare",
+        "label": "pad left above the limit",
+        "sum": [
+          [
+            1,
+            "i:now",
+            "i:unit"
+          ],
+          [
+            -1,
+            "f:limit"
+          ]
+        ],
+        "digits": 1,
+        "suf": " mm",
+        "floor0": true
+      }
+    ],
+    "lines": [
+      {
+        "if": [
+          [
+            1,
+            "o:wear"
+          ]
+        ],
+        "op": "<=",
+        "than": 0,
+        "then": "Check the two readings: a pad cannot stay the same or get thicker, so they may come from different wheels."
+      },
+      {
+        "if": [
+          [
+            1,
+            "i:now",
+            "i:unit"
+          ],
+          [
+            -1,
+            "f:limit"
+          ]
+        ],
+        "op": "<=",
+        "than": 0,
+        "then": "This pad is at or under the limit you picked. Replace it now.",
+        "else": "At this rate the pad reaches the limit near {at}."
+      },
+      {
+        "show": "f:rule"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "How many miles should brake pads last?",
+      "content": "<p>Plan on about 50,000 miles for pads on a gas car, then let a measurement replace the plan. Argonne National Laboratory used that figure in its 2021 cost study, next to 100,000 miles for rotors. The authors warn that there is \"significant uncertainty\" in the life of wear parts, because some fail early and many outlast the average.</p><p>Your own wear rate is the better guide. You need the pad thickness from two checks and the miles between them. A pad that went from 8 mm to 6 mm in 12,000 miles has about 26,475 miles left before 2/32 inch (our arithmetic). Enter your numbers and the limit you want to respect.</p>"
+    },
+    {
+      "heading": "At what mileage do owners report worn brakes?",
+      "content": "<p>The median is 20,000 miles in 55 complaints to NHTSA that give a number, and half of the reports fall between 15,393 and 30,000 miles (our count). These are reports from unhappy owners. They show when early wear happens, not how long an average set lasts.</p><figure class=\"diagram\"><img src=\"/assets/images/how-long-do-brakes-last-diagram.webp\" alt=\"Diagram: miles to new brake pads. Argonne National Laboratory assumes 50,000 for a gas car, 66,667 for a hybrid and 75,000 for a plug-in or electric car. NHTSA complaints with a stated mileage have a median of 20,000: 19,000 for the Nissan Pathfinder, 19,000 for the VW Jetta and 29,000 for other cars.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Study assumptions against owner reports. Complaints come from unhappy owners, so they show early wear, not average wear.</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>Stated mileage</th><th>Reports</th></tr></thead><tbody><tr><td>Under 10,000</td><td>2</td></tr><tr><td>10,000 to 19,999</td><td>23</td></tr><tr><td>20,000 to 29,999</td><td>16</td></tr><tr><td>30,000 to 49,999</td><td>13</td></tr><tr><td>50,000 or more</td><td>1</td></tr></tbody></table></div><p>Two models shape the sample. The Nissan Pathfinder supplies 21 reports with a median of 19,000 miles, and the Volkswagen Jetta supplies 8 with a median of 19,000. Without them, 26 reports on other cars remain, with a median of 29,000 miles.</p><p>One Pathfinder owner gave two readings. The rear pads measured 8/32 inch at 10,000 miles and 2/32 or less at 16,000. That is at least 7.9 mm of wear per 10,000 miles (our arithmetic). Tesla allows 7.2 mm of wear on the front pads of a Model 3 that is not a Performance version. A pad like that would need to lose only 1.44 mm per 10,000 miles to reach 50,000.</p>"
+    },
+    {
+      "heading": "How thin can brake pads get before you must replace them?",
+      "content": "<p>Replace pads before they reach 2/32 inch, which is 1.6 mm. That is the rejection point in most of the state rules we opened. The federal standard for vehicles in use is lower, at 1/32 inch.</p><div class=\"scroll\"><table><thead><tr><th>Rule</th><th>Thinnest pad allowed</th><th>In millimeters</th></tr></thead><tbody><tr><td>Virginia, 19VAC30-70-80</td><td>2/32 inch, bonded or riveted pads</td><td>1.6</td></tr><tr><td>Maryland, COMAR 11.14.02.03</td><td>2/32 inch, disc pads</td><td>1.6</td></tr><tr><td>Utah, R714-160-12</td><td>2/32 inch</td><td>1.6</td></tr><tr><td>Pennsylvania, 67 Pa. Code 175.80</td><td>2/32 inch bonded; 1/32 inch above rivets</td><td>1.6; 0.8</td></tr><tr><td>New York, 15 NYCRR Part 79</td><td>Disc pads: fail when the wear sensor touches; bonded drum linings: 1/16 inch</td><td>Drum: 1.6</td></tr><tr><td>Rhode Island, 280-RICR-30-15-3.5</td><td>1/32 inch</td><td>0.8</td></tr><tr><td>Vermont inspection manual</td><td>The carmaker's own minimum</td><td>Varies</td></tr><tr><td>Federal, 49 CFR 570.5 (10,000 lb or less)</td><td>1/32 inch over rivets or shoe</td><td>0.8</td></tr><tr><td>Federal, 49 CFR 393.47 (commercial, hydraulic)</td><td>1/16 inch</td><td>1.6</td></tr><tr><td>Tesla Model 3, not Performance, 2024 service manual</td><td>Front 2.8 mm, rear 2.1 mm</td><td>2.8; 2.1</td></tr></tbody></table></div><p>A carmaker's limit can be stricter. On a Model 3 that is not the Performance version, Tesla fits 10 mm front pads and sets the service limit at 2.8 mm. Only 7.2 mm, or 72% of the pad, is meant to be used. Toyota's Prius figures are on our page about <a href=\"/do-hybrid-brakes-last-longer-than-regular-brakes/\">how long hybrid brakes last</a>.</p><p>Inspection programs differ and rules change, so check your state's own page. We read these on January 1, 2027.</p>{{product:big-red-jack-stands}}"
+    },
+    {
+      "heading": "How often do car makers say to check the brakes?",
+      "content": "<p>Every 7,500 to 12,000 miles, or once a year, in the ten US schedules we compared. None of the ten prints a mileage for new pads. All of them tell you to inspect and then replace by condition.</p><div class=\"scroll\"><table><thead><tr><th>Maker and manual</th><th>Normal use</th><th>Severe use</th></tr></thead><tbody><tr><td>Nissan Rogue, 2026</td><td>7,500 miles or 12 months</td><td>3,750 miles or 6 months</td></tr><tr><td>Nissan Pathfinder, 2026</td><td>10,000 miles or 12 months</td><td>5,000 miles or 6 months</td></tr><tr><td>Chevrolet Blazer, 2026</td><td>At each tire rotation, 7,500 miles</td><td>Not stated separately</td></tr><tr><td>Hyundai Tucson, 2026</td><td>8,000 miles or 12 months</td><td>\"More frequently,\" no number</td></tr><tr><td>Kia Sorento, 2026</td><td>8,000 miles or 12 months</td><td>\"More frequently,\" no number</td></tr><tr><td>Mazda CX-5, 2026</td><td>10,000 miles or 12 months</td><td>No separate number for pads</td></tr><tr><td>Volkswagen gas models, 2025</td><td>Every 10,000 miles or 1 year, at each service</td><td>No separate number for pads</td></tr><tr><td>Ford Maverick, 2027</td><td>Each oil change, 10,000 miles or 1 year at most</td><td>Comes sooner with the oil monitor</td></tr><tr><td>Jeep Wrangler, 2026</td><td>Each oil change, 10,000 miles or 12 months at most</td><td>Comes sooner with the oil monitor</td></tr><tr><td>Subaru, 2025</td><td>12,000 miles or 12 months</td><td>6,000 miles or 6 months</td></tr></tbody></table></div><p>A yearly check is wide for a car that wears pads fast. At the Pathfinder owner's rate, the 7.2 mm that Tesla allows on a Model 3 front pad would be gone in about 9,071 miles, before the next 10,000-mile visit. Nissan halves the gap to 5,000 miles for severe use. Severe use is defined in each manual, so look up the list for your car. Our <a href=\"/car-maintenance-schedule/\">maintenance schedule by mileage</a> shows what else falls due at the same visits.</p>"
+    },
+    {
+      "heading": "Do rear brakes wear out before front brakes?",
+      "content": "<p>They can. In the NHTSA reports, 42 name only the rear pads and 3 name only the front. That is 93% rear among reports that name one axle. Leave out the Pathfinder and Jetta, and it is still 14 rear to 3 front.</p><p>The complaints do not prove a cause. Many owners write that the front pads still looked new, and early rear wear is the part that surprises them. An owner whose front pads wear out at 50,000 miles has little reason to file a report.</p><p>Uneven wear on one wheel is different. One pad worn to metal beside a thick partner points to a caliper or slide pin that does not move freely. See <a href=\"/how-to-test-for-a-dragging-brake-caliper-at-home/\">three safe checks for a dragging caliper</a> before you fit new pads over the same fault.</p>{{product:permatex-synthetic-brake-caliper-lube}}"
+    },
+    {
+      "heading": "How long do brake rotors last compared with pads?",
+      "content": "<p>About two sets of pads. Argonne's schedule uses 100,000 miles for rotors on a gas car, 125,000 on a hybrid and 150,000 on a plug-in or electric car. Each is about double the pad figure.</p><p>A rotor has little metal to give away. Tesla's front rotor is 25 mm thick when new and is finished at 23 mm. That is 2 mm of wear, or 8% of its thickness. Pennsylvania rejects a disc below the minimum stamped on the part. Ask the shop for the measured rotor thickness, the stamped minimum and the pad thickness on the same sheet.</p><p>Electric cars can go much longer than the schedule. The same report cites an analysis that put electric-car pad life around 134,000 miles, and says real-world data is still scarce. Coasting early helps any car: our page on <a href=\"/does-engine-braking-save-fuel-or-waste-gas/\">engine braking</a> explains why.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We asked NHTSA's public complaints API on January 1, 2027, for 50 popular models, model years 2018 to 2024. It answered for 321 of 350 requests and returned 98,992 separate complaints. Of those, 8,880 (9%) list service brakes as a component.</p><p>The API has no mileage field. We searched the text for sentences that name pads, rotors or brakes together with a mileage, and read each one. We kept 55 complaints in which pads were worn out, due or replaced for wear at a stated reading, and used the earliest reading in each. We left out pads changed because of seized or damaged parts, squeal, vibration or warped rotors, readings given only as an upper limit, rotor-only reports, recall work and repeat jobs without a first mileage.</p><p>Missing: the 2021 to 2024 Ford F-150, the 2022 to 2024 Ram 1500 and the 2021 to 2024 Tesla Model Y are among the requests that returned no data. Toyota and Honda manuals are not in the table, and the state rules are a sample, not every state that inspects brakes. We read the Maryland, Utah, Rhode Island and Vermont rules in the Legal Information Institute's state regulations collection at Cornell.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/how-long-do-brakes-last-infographic.webp",
+    "width": 1200,
+    "height": 3148,
+    "alt": "Infographic: how long brakes last. Argonne assumes pads last 50,000 miles on a gas car, 66,667 on a hybrid and 75,000 on an electric car. In 55 NHTSA complaints the median was 20,000 miles, 42 naming only rear pads. Virginia, Maryland and Utah reject pads under 2/32 inch.",
+    "caption": "Brake pad life in studies, in owner reports and in state inspection rules."
+  },
+  "faqs": [
+    {
+      "question": "How do I know when my brake pads are worn out?",
+      "answer": "Listen and measure. Chevrolet's 2026 Blazer manual says the built-in wear indicators make a high-pitched sound when new linings are needed, and that the sound can come and go. A shop can measure the pad without its steel backing plate. Several states reject pads under 2/32 inch."
+    },
+    {
+      "question": "Is 3 mm of brake pad OK?",
+      "answer": "It passes every state pad limit on this page that is a number, since 3 mm is more than 2/32 inch (1.6 mm). Vermont uses the carmaker's minimum instead. It is close to the 2.8 mm front service limit for a Tesla Model 3 that is not a Performance version. At 1.7 mm of wear per 10,000 miles, 3 mm leaves about 8,309 miles."
+    },
+    {
+      "question": "How long do brake pads last on an electric car?",
+      "answer": "Argonne National Laboratory assumes 75,000 miles for pads and 150,000 miles for rotors on electric cars, which is 50% longer than its gas-car figures. The same study cites one analysis of around 134,000 miles and says more real-world data is needed."
+    },
+    {
+      "question": "Does the warranty cover brake pads that wear out early?",
+      "answer": "It depends on the maker. Subaru's 2025 booklet covers brake pad and shoe linings as wear items for 3 years or 36,000 miles, whichever comes first. Read the wear-item section in your own warranty booklet, and ask the dealer for the measured thickness in writing if the pads wear out early."
+    },
+    {
+      "question": "Should I replace brake pads on one wheel only?",
+      "answer": "No. Chevrolet's 2026 Blazer manual says brake pads should be replaced as complete axle sets, so both front wheels or both rear wheels get new pads together. If one pad is far thinner than its partner, have the caliper and slide pins checked at the same time."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Argonne National Laboratory: Comprehensive Total Cost of Ownership Quantification, ANL/ESD-21/4, Table 3.16 (PDF)",
+      "url": "https://publications.anl.gov/anlpubs/2021/05/167399.pdf"
+    },
+    {
+      "name": "NHTSA: complaints by vehicle, public API",
+      "url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=nissan&model=pathfinder&modelYear=2024"
+    },
+    {
+      "name": "Virginia Administrative Code 19VAC30-70-80, service brakes",
+      "url": "https://law.lis.virginia.gov/admincode/title19/agency30/chapter70/section80/"
+    },
+    {
+      "name": "Pennsylvania Code 67 Pa. Code 175.80, inspection procedure",
+      "url": "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/067/chapter175/s175.80.html"
+    },
+    {
+      "name": "49 CFR 570.5, service brake system, vehicles in use",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol6/pdf/CFR-2025-title49-vol6-sec570-5.pdf"
+    },
+    {
+      "name": "Nissan: 2026 Pathfinder brake pads and rotors schedule",
+      "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2026/pathfinder/components/brake-pads-rotors/"
+    },
+    {
+      "name": "Tesla: 2024 Model 3 Service Manual, brake specifications",
+      "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-D9F4D84C-ADE2-4E1F-A53C-FB731A89901A.html"
+    },
+    {
+      "name": "Get Eco Driver arithmetic: count of NHTSA reports, wear rates and miles left"
+    }
+  ]
+}

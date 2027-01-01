@@ -1,0 +1,85 @@
+{
+  "file": "../assets/images/jeep-grand-cherokee-towing-capacity-diagram.webp",
+  "slug": "jeep-grand-cherokee-towing-capacity",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Jeep Grand Cherokee towing",
+  "title": "1,200 more pounds live in the used lot",
+  "subtitle": "Tow rating and yearly fuel at 15,000 miles without a trailer, four-wheel drive",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Tow rating (pounds)",
+          "unit": "",
+          "max": 7400,
+          "items": [
+            {
+              "label": "2016 V8",
+              "value": 7400,
+              "text": "7,400",
+              "tone": "ok"
+            },
+            {
+              "label": "2016 EcoDiesel",
+              "value": 7400,
+              "text": "7,400",
+              "tone": "ok"
+            },
+            {
+              "label": "2026 2.0 turbo",
+              "value": 6200,
+              "text": "6,200",
+              "tone": "neutral"
+            },
+            {
+              "label": "2026 V6",
+              "value": 6200,
+              "text": "6,200",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "type": "bars",
+          "title": "Fuel a year (dollars)",
+          "unit": "",
+          "max": 3500,
+          "items": [
+            {
+              "label": "2016 V8",
+              "value": 3422,
+              "text": "$3,422",
+              "tone": "bad"
+            },
+            {
+              "label": "2016 EcoDiesel",
+              "value": 3048,
+              "text": "$3,048",
+              "tone": "warn"
+            },
+            {
+              "label": "2026 2.0 turbo",
+              "value": 2276,
+              "text": "$2,276",
+              "tone": "ok"
+            },
+            {
+              "label": "2026 V6",
+              "value": 2276,
+              "text": "$2,276",
+              "tone": "ok"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    }
+  ],
+  "source": "Jeep releases and sheets, EPA combined MPG, AAA averages of Dec 31, 2026"
+}

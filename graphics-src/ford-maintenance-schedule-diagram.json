@@ -1,0 +1,86 @@
+{
+  "file": "../assets/images/ford-maintenance-schedule-diagram.webp",
+  "slug": "ford-maintenance-schedule",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Ford service",
+  "title": "Ford intervals: 10,000 to 200,000",
+  "subtitle": "Longest distance between services in normal use, gas F-150, Ford owner's manual",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Miles between services",
+          "unit": "miles",
+          "max": 250000,
+          "items": [
+            {
+              "label": "Engine oil",
+              "value": 10000,
+              "text": "10,000",
+              "tone": "teal"
+            },
+            {
+              "label": "Cabin air filter",
+              "value": 20000,
+              "text": "20,000",
+              "tone": "teal"
+            },
+            {
+              "label": "Engine air filter",
+              "value": 30000,
+              "text": "30,000",
+              "tone": "teal"
+            },
+            {
+              "label": "Spark plugs",
+              "value": 100000,
+              "text": "100,000",
+              "tone": "warn"
+            },
+            {
+              "label": "Transmission fluid",
+              "value": 150000,
+              "text": "150,000",
+              "tone": "bad"
+            },
+            {
+              "label": "Axles, transfer case",
+              "value": 150000,
+              "text": "150,000",
+              "tone": "bad"
+            },
+            {
+              "label": "Coolant, first time",
+              "value": 200000,
+              "text": "200,000",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "30,000",
+              "label": "miles for transmission fluid in a Maverick or Bronco Sport under severe use",
+              "tone": "red"
+            },
+            {
+              "value": "3 years",
+              "label": "for brake fluid, whatever the miles",
+              "tone": "teal"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        1.5
+      ]
+    }
+  ],
+  "source": "Ford US owner's manuals, 2026 F-150, 2027 Maverick and Bronco Sport. Oil also has a 1-year limit, coolant a 10-year limit."
+}

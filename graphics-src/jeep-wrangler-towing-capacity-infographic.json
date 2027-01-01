@@ -1,0 +1,105 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/jeep-wrangler-towing-capacity-infographic.webp",
+  "slug": "jeep-wrangler-towing-capacity",
+  "kicker": "Jeep Wrangler",
+  "title": "2,000, 3,500 or 5,000 pounds",
+  "subtitle": "Doors, axle and gearbox decide which of the three ratings your Wrangler has.",
+  "hero": {
+    "value": "1,500",
+    "label": "pounds of rating lost when a Rubicon has the 4.56 axle instead of the 4.10",
+    "note": "V6 or 2.0 turbo, automatic, 2026 and 2027."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "The three ratings",
+      "icon": "layers",
+      "columns": [
+        "Wrangler",
+        "Rating"
+      ],
+      "rows": [
+        [
+          "2-door, every trim",
+          "2,000 lb"
+        ],
+        [
+          "4-door",
+          "3,500 lb"
+        ],
+        [
+          "4-door Rubicon, 4.10 automatic",
+          "5,000 lb"
+        ]
+      ],
+      "note": "The 5,000-lb version needs the LT285/70R17C tire."
+    },
+    {
+      "type": "compare",
+      "title": "Rubicon against Rubicon",
+      "icon": "car",
+      "left": {
+        "title": "Wrangler, 4.10",
+        "icon": "car",
+        "value": "5,000 lb",
+        "points": [
+          "Payload 1,328 lb",
+          "Trailer with 600 lb aboard: 5,000 lb"
+        ]
+      },
+      "right": {
+        "title": "Gladiator, 4.10",
+        "icon": "car",
+        "value": "7,000 lb",
+        "points": [
+          "Payload 1,100 lb",
+          "Trailer with 600 lb aboard: 5,000 lb"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "Gas a year, 15,000 miles",
+      "icon": "drop",
+      "items": [
+        {
+          "value": "$2,384",
+          "label": "2.0 turbo, 21 MPG, regular",
+          "icon": "drop",
+          "tone": "green"
+        },
+        {
+          "value": "$4,565",
+          "label": "392 V8, 14 MPG, premium",
+          "icon": "drop",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Check your own Jeep",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Find the axle ratio",
+          "text": "Look at the window sticker or ask a dealer with the VIN."
+        },
+        {
+          "title": "Add up the people and gear",
+          "text": "Include the winch, bigger tires and the hitch."
+        },
+        {
+          "title": "Use the lowest limit",
+          "text": "Tow rating, combined weight or payload, whichever comes first."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Jeep 2027 Wrangler and Gladiator specifications",
+    "EPA 2027 ratings",
+    "AAA, Dec 31, 2026"
+  ]
+}

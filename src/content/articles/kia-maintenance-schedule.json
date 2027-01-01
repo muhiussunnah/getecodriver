@@ -1,0 +1,2695 @@
+{
+  "slug": "kia-maintenance-schedule",
+  "title": "Kia Maintenance Schedule by Engine: 48,000 or 96,000-Mile Plugs",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "description": "Kia wants service every 8,000 miles or 12 months. Turbo spark plugs are due at 48,000 miles, others at 96,000. Find the next job for 25 engines.",
+  "datePublished": "2027-02-27T12:41:00+00:00",
+  "dateModified": "2027-02-27T12:41:00+00:00",
+  "readTime": "8 min read",
+  "products": [
+    {
+      "key": "fram-extra-guard-air-filter",
+      "score": 9.0,
+      "bestFor": "The 24,000-mile engine air filter job"
+    },
+    {
+      "key": "click-torque-wrench",
+      "score": 9.2,
+      "bestFor": "Wheel nuts after each 8,000-mile rotation"
+    },
+    {
+      "key": "topdon-bt100-battery-tester",
+      "score": 8.9
+    }
+  ],
+  "intro": "<p>A Kia needs service every 8,000 miles or 12 months, whichever comes first. The engine then decides the expensive part: spark plugs are due at 48,000 miles on a turbo and at 96,000 miles on the others.</p><p>We read 17 US web manuals from Kia and sorted them into 25 model and engine entries, from the K4 to the EV9. The tool turns them into one list with the next job on top.</p><p>The easiest job to do at home is the engine air filter, due every 24,000 miles. Check the size for your engine before you order {{link:fram-extra-guard-air-filter|a FRAM Extra Guard filter}}.</p>",
+  "directAnswer": "Kia's US manuals set service every 8,000 miles or 12 months. Oil and a tire rotation are due each time, a cabin filter at 16,000 miles, an engine air filter at 24,000 and brake fluid at 48,000 miles or 48 months. Spark plugs last 48,000 miles on turbo engines and 96,000 on the rest. Coolant is first due at 120,000 miles or 10 years.",
+  "keyTakeaways": [
+    "<b>Biggest visits:</b> 48,000 and 96,000 miles replace up to 5 things at once, or 6 at 96,000 on the Niro, Sportage and Sorento plug-ins. The stops near 30,000 and 60,000 replace 2 on a gas Kia.",
+    "<b>Turbo:</b> all 11 turbo entries halve the spark plug interval to 48,000 miles (our count).",
+    "<b>Severe oil:</b> 20 of 23 engine entries move to 5,000 miles for only three driving conditions, not for short trips.",
+    "<b>Older cars:</b> after 10 years or 100,000 miles Kia recommends the severe schedule.",
+    "<b>Electric:</b> an EV6 needs 8 replacement jobs in 96,000 miles, against 26 on a turbo K5."
+  ],
+  "calculator": "service-interval",
+  "calculatorOptions": {
+    "title": "Kia service due list",
+    "help": "Choose your Kia and engine. Enter the odometer and date of the last service, the odometer today, your miles a month and the age of the car. The list puts the next job first.",
+    "note": "Intervals are from Kia's US web owner's manuals for the year shown, read by January 1, 2027. The list assumes earlier jobs were done on time. Another model year can differ, so check your own manual.",
+    "items": [
+      {
+        "make": "Kia",
+        "model": "K4 2.0",
+        "years": "2027",
+        "item": "engine-oil",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHI",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "K4 2.0",
+        "years": "2027",
+        "item": "tire-rotation",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "K4 2.0",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "K4 2.0",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "K4 2.0",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "K4 2.0",
+        "years": "2027",
+        "item": "spark-plugs",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 96000
+      },
+      {
+        "make": "Kia",
+        "model": "K4 2.0",
+        "years": "2027",
+        "item": "engine-coolant",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "K4 2.0",
+        "years": "2027",
+        "item": "ivt-fluid",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "K4 1.6T",
+        "years": "2027",
+        "item": "engine-oil",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHI",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "K4 1.6T",
+        "years": "2027",
+        "item": "tire-rotation",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "K4 1.6T",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "K4 1.6T",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "K4 1.6T",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "K4 1.6T",
+        "years": "2027",
+        "item": "spark-plugs",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000
+      },
+      {
+        "make": "Kia",
+        "model": "K4 1.6T",
+        "years": "2027",
+        "item": "engine-coolant",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "K4 1.6T",
+        "years": "2027",
+        "item": "transmission-fluid",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5",
+        "years": "2027",
+        "item": "engine-oil",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHI",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5",
+        "years": "2027",
+        "item": "tire-rotation",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5",
+        "years": "2027",
+        "item": "spark-plugs",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 96000
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5",
+        "years": "2027",
+        "item": "engine-coolant",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5",
+        "years": "2027",
+        "item": "transmission-fluid",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5",
+        "years": "2027",
+        "item": "awd-check",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 40000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5",
+        "years": "2027",
+        "item": "awd-oil",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCEGHIJ",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5T",
+        "years": "2027",
+        "item": "engine-oil",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHI",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5T",
+        "years": "2027",
+        "item": "tire-rotation",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5T",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5T",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5T",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5T",
+        "years": "2027",
+        "item": "spark-plugs",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5T",
+        "years": "2027",
+        "item": "engine-coolant",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5T",
+        "years": "2027",
+        "item": "gear-check",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 32000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5T",
+        "years": "2027",
+        "item": "dct-fluid",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACDEFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5T",
+        "years": "2027",
+        "item": "awd-check",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 40000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "K5 2.5T",
+        "years": "2027",
+        "item": "awd-oil",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCEGHIJ",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 2.0",
+        "years": "2027",
+        "item": "engine-oil",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHI",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 2.0",
+        "years": "2027",
+        "item": "tire-rotation",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 2.0",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 2.0",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 2.0",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 2.0",
+        "years": "2027",
+        "item": "spark-plugs",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 96000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 2.0",
+        "years": "2027",
+        "item": "engine-coolant",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 2.0",
+        "years": "2027",
+        "item": "ivt-fluid",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 2.0",
+        "years": "2027",
+        "item": "awd-check",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 40000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 2.0",
+        "years": "2027",
+        "item": "awd-oil",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCEGHIJ",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 1.6T",
+        "years": "2027",
+        "item": "engine-oil",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHI",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 1.6T",
+        "years": "2027",
+        "item": "tire-rotation",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 1.6T",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 1.6T",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 1.6T",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 1.6T",
+        "years": "2027",
+        "item": "spark-plugs",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 1.6T",
+        "years": "2027",
+        "item": "engine-coolant",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 1.6T",
+        "years": "2027",
+        "item": "transmission-fluid",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 1.6T",
+        "years": "2027",
+        "item": "awd-check",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 40000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 1.6T",
+        "years": "2027",
+        "item": "awd-oil",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCEGHIJ",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos Hybrid",
+        "years": "2027",
+        "item": "engine-oil",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHI",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos Hybrid",
+        "years": "2027",
+        "item": "tire-rotation",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos Hybrid",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos Hybrid",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos Hybrid",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos Hybrid",
+        "years": "2027",
+        "item": "spark-plugs",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 96000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos Hybrid",
+        "years": "2027",
+        "item": "engine-coolant",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos Hybrid",
+        "years": "2027",
+        "item": "inverter-coolant",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos Hybrid",
+        "years": "2027",
+        "item": "hsg-belt",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 64000,
+        "normalMonths": 48,
+        "severeMiles": 30000,
+        "severeMonths": 24,
+        "severeWhen": "sBCDEIK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos Hybrid",
+        "years": "2027",
+        "item": "dct-fluid",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCDFGHIJ",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos Hybrid",
+        "years": "2027",
+        "item": "awd-check",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 40000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos Hybrid",
+        "years": "2027",
+        "item": "awd-oil",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCEGHIJ",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Hybrid",
+        "years": "2027",
+        "item": "engine-oil",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHI",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Hybrid",
+        "years": "2027",
+        "item": "tire-rotation",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Hybrid",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Hybrid",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Hybrid",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Hybrid",
+        "years": "2027",
+        "item": "spark-plugs",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 96000
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Hybrid",
+        "years": "2027",
+        "item": "engine-coolant",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Hybrid",
+        "years": "2027",
+        "item": "inverter-coolant",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Hybrid",
+        "years": "2027",
+        "item": "hsg-belt",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 64000,
+        "normalMonths": 48,
+        "severeMiles": 30000,
+        "severeMonths": 24,
+        "severeWhen": "sBCDEIK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Hybrid",
+        "years": "2027",
+        "item": "dct-fluid",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCDFGHIJ",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Plug-in Hybrid",
+        "years": "2026",
+        "item": "engine-oil",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHI",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Plug-in Hybrid",
+        "years": "2026",
+        "item": "tire-rotation",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Plug-in Hybrid",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Plug-in Hybrid",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Plug-in Hybrid",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Plug-in Hybrid",
+        "years": "2026",
+        "item": "spark-plugs",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 96000
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Plug-in Hybrid",
+        "years": "2026",
+        "item": "engine-coolant",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Plug-in Hybrid",
+        "years": "2026",
+        "item": "inverter-coolant",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 32000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Plug-in Hybrid",
+        "years": "2026",
+        "item": "hsg-belt",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 64000,
+        "normalMonths": 48,
+        "severeMiles": 30000,
+        "severeMonths": 24,
+        "severeWhen": "sBCDEIK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Plug-in Hybrid",
+        "years": "2026",
+        "item": "dct-fluid",
+        "source": "Kia 2026 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCDFGHIJ",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage 2.5",
+        "years": "2027",
+        "item": "engine-oil",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHI",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage 2.5",
+        "years": "2027",
+        "item": "tire-rotation",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage 2.5",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage 2.5",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage 2.5",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage 2.5",
+        "years": "2027",
+        "item": "spark-plugs",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 96000
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage 2.5",
+        "years": "2027",
+        "item": "engine-coolant",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage 2.5",
+        "years": "2027",
+        "item": "transmission-fluid",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage 2.5",
+        "years": "2027",
+        "item": "awd-check",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 40000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage 2.5",
+        "years": "2027",
+        "item": "awd-oil",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCEGHIJ",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Hybrid",
+        "years": "2027",
+        "item": "engine-oil",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHI",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Hybrid",
+        "years": "2027",
+        "item": "tire-rotation",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Hybrid",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Hybrid",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Hybrid",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Hybrid",
+        "years": "2027",
+        "item": "spark-plugs",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Hybrid",
+        "years": "2027",
+        "item": "engine-coolant",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Hybrid",
+        "years": "2027",
+        "item": "inverter-coolant",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Hybrid",
+        "years": "2027",
+        "item": "hsg-belt",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 64000,
+        "normalMonths": 48,
+        "severeMiles": 30000,
+        "severeMonths": 24,
+        "severeWhen": "sBCDEIK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Hybrid",
+        "years": "2027",
+        "item": "transmission-fluid",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Hybrid",
+        "years": "2027",
+        "item": "awd-check",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 40000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Hybrid",
+        "years": "2027",
+        "item": "awd-oil",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCEGHIJ",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Plug-in Hybrid",
+        "years": "2027",
+        "item": "engine-oil",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHI",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Plug-in Hybrid",
+        "years": "2027",
+        "item": "tire-rotation",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Plug-in Hybrid",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Plug-in Hybrid",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Plug-in Hybrid",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Plug-in Hybrid",
+        "years": "2027",
+        "item": "spark-plugs",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Plug-in Hybrid",
+        "years": "2027",
+        "item": "engine-coolant",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Plug-in Hybrid",
+        "years": "2027",
+        "item": "inverter-coolant",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 32000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Plug-in Hybrid",
+        "years": "2027",
+        "item": "hsg-belt",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 64000,
+        "normalMonths": 48,
+        "severeMiles": 30000,
+        "severeMonths": 24,
+        "severeWhen": "sBCDEIK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Plug-in Hybrid",
+        "years": "2027",
+        "item": "transmission-fluid",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Plug-in Hybrid",
+        "years": "2027",
+        "item": "awd-check",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 40000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Plug-in Hybrid",
+        "years": "2027",
+        "item": "awd-oil",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCEGHIJ",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5",
+        "years": "2027",
+        "item": "engine-oil",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHI",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5",
+        "years": "2027",
+        "item": "tire-rotation",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5",
+        "years": "2027",
+        "item": "spark-plugs",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 96000
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5",
+        "years": "2027",
+        "item": "engine-coolant",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5",
+        "years": "2027",
+        "item": "transmission-fluid",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5",
+        "years": "2027",
+        "item": "awd-check",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 40000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5",
+        "years": "2027",
+        "item": "awd-oil",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCEGHIJ",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5T",
+        "years": "2027",
+        "item": "engine-oil",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHI",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5T",
+        "years": "2027",
+        "item": "tire-rotation",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5T",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5T",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5T",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5T",
+        "years": "2027",
+        "item": "spark-plugs",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5T",
+        "years": "2027",
+        "item": "engine-coolant",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5T",
+        "years": "2027",
+        "item": "gear-check",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 32000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5T",
+        "years": "2027",
+        "item": "dct-fluid",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACDEFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5T",
+        "years": "2027",
+        "item": "awd-check",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 40000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento 2.5T",
+        "years": "2027",
+        "item": "awd-oil",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCEGHIJ",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Hybrid",
+        "years": "2026",
+        "item": "engine-oil",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHI",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Hybrid",
+        "years": "2026",
+        "item": "tire-rotation",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Hybrid",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Hybrid",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Hybrid",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Hybrid",
+        "years": "2026",
+        "item": "spark-plugs",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 48000
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Hybrid",
+        "years": "2026",
+        "item": "engine-coolant",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Hybrid",
+        "years": "2026",
+        "item": "inverter-coolant",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Hybrid",
+        "years": "2026",
+        "item": "hsg-belt",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 64000,
+        "normalMonths": 48,
+        "severeMiles": 30000,
+        "severeMonths": 24,
+        "severeWhen": "sBCDEIK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Hybrid",
+        "years": "2026",
+        "item": "transmission-fluid",
+        "source": "Kia 2026 web manual",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Hybrid",
+        "years": "2026",
+        "item": "awd-check",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 40000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Hybrid",
+        "years": "2026",
+        "item": "awd-oil",
+        "source": "Kia 2026 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCEGHIJ",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Plug-in Hybrid",
+        "years": "2026",
+        "item": "engine-oil",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHI",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Plug-in Hybrid",
+        "years": "2026",
+        "item": "tire-rotation",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Plug-in Hybrid",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Plug-in Hybrid",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Plug-in Hybrid",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Plug-in Hybrid",
+        "years": "2026",
+        "item": "spark-plugs",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 48000
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Plug-in Hybrid",
+        "years": "2026",
+        "item": "engine-coolant",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Plug-in Hybrid",
+        "years": "2026",
+        "item": "inverter-coolant",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 32000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Plug-in Hybrid",
+        "years": "2026",
+        "item": "hsg-belt",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 64000,
+        "normalMonths": 48,
+        "severeMiles": 30000,
+        "severeMonths": 24,
+        "severeWhen": "sBCDEIK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Plug-in Hybrid",
+        "years": "2026",
+        "item": "transmission-fluid",
+        "source": "Kia 2026 web manual",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Plug-in Hybrid",
+        "years": "2026",
+        "item": "awd-check",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 40000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Plug-in Hybrid",
+        "years": "2026",
+        "item": "awd-oil",
+        "source": "Kia 2026 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCEGHIJ",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Carnival 3.5",
+        "years": "2026",
+        "item": "engine-oil",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHI",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Carnival 3.5",
+        "years": "2026",
+        "item": "tire-rotation",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "Carnival 3.5",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "Carnival 3.5",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Carnival 3.5",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Carnival 3.5",
+        "years": "2026",
+        "item": "spark-plugs",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 96000
+      },
+      {
+        "make": "Kia",
+        "model": "Carnival 3.5",
+        "years": "2026",
+        "item": "engine-coolant",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Carnival 3.5",
+        "years": "2026",
+        "item": "transmission-fluid",
+        "source": "Kia 2026 web manual",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACEFGHIK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Carnival Hybrid",
+        "years": "2026",
+        "item": "engine-oil",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHI",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Carnival Hybrid",
+        "years": "2026",
+        "item": "tire-rotation",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "Carnival Hybrid",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "Carnival Hybrid",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Carnival Hybrid",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Carnival Hybrid",
+        "years": "2026",
+        "item": "spark-plugs",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 48000
+      },
+      {
+        "make": "Kia",
+        "model": "Carnival Hybrid",
+        "years": "2026",
+        "item": "engine-coolant",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Carnival Hybrid",
+        "years": "2026",
+        "item": "inverter-coolant",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Carnival Hybrid",
+        "years": "2026",
+        "item": "hsg-belt",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 64000,
+        "normalMonths": 48,
+        "severeMiles": 30000,
+        "severeMonths": 24,
+        "severeWhen": "sBCDEIK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Carnival Hybrid",
+        "years": "2026",
+        "item": "transmission-fluid",
+        "source": "Kia 2026 web manual",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride 2.5T",
+        "years": "2027",
+        "item": "engine-oil",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHI",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride 2.5T",
+        "years": "2027",
+        "item": "tire-rotation",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride 2.5T",
+        "years": "2027",
+        "item": "cabin-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride 2.5T",
+        "years": "2027",
+        "item": "engine-air-filter",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride 2.5T",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride 2.5T",
+        "years": "2027",
+        "item": "spark-plugs",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 48000
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride 2.5T",
+        "years": "2027",
+        "item": "engine-coolant",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride 2.5T",
+        "years": "2027",
+        "item": "transmission-fluid",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride 2.5T",
+        "years": "2027",
+        "item": "awd-check",
+        "source": "Kia 2027 web manual",
+        "normalMiles": 40000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride 2.5T",
+        "years": "2027",
+        "item": "awd-oil",
+        "source": "Kia 2027 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCEGHIJ",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride 3.8 (2025)",
+        "years": "2025",
+        "item": "engine-oil",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sABCDEFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride 3.8 (2025)",
+        "years": "2025",
+        "item": "tire-rotation",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride 3.8 (2025)",
+        "years": "2025",
+        "item": "cabin-air-filter",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride 3.8 (2025)",
+        "years": "2025",
+        "item": "engine-air-filter",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride 3.8 (2025)",
+        "years": "2025",
+        "item": "brake-fluid",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride 3.8 (2025)",
+        "years": "2025",
+        "item": "spark-plugs",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 96000
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride 3.8 (2025)",
+        "years": "2025",
+        "item": "engine-coolant",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride 3.8 (2025)",
+        "years": "2025",
+        "item": "transmission-fluid",
+        "source": "Kia 2025 web manual",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride 3.8 (2025)",
+        "years": "2025",
+        "item": "awd-check",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 40000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride 3.8 (2025)",
+        "years": "2025",
+        "item": "awd-oil",
+        "source": "Kia 2025 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCEGHIJ",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Soul 2.0 (2024)",
+        "years": "2024",
+        "item": "engine-oil",
+        "source": "Kia 2024 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sABCDEFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Soul 2.0 (2024)",
+        "years": "2024",
+        "item": "tire-rotation",
+        "source": "Kia 2024 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "Soul 2.0 (2024)",
+        "years": "2024",
+        "item": "cabin-air-filter",
+        "source": "Kia 2024 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "Soul 2.0 (2024)",
+        "years": "2024",
+        "item": "engine-air-filter",
+        "source": "Kia 2024 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Soul 2.0 (2024)",
+        "years": "2024",
+        "item": "brake-fluid",
+        "source": "Kia 2024 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Soul 2.0 (2024)",
+        "years": "2024",
+        "item": "spark-plugs",
+        "source": "Kia 2024 web manual",
+        "normalMiles": 96000
+      },
+      {
+        "make": "Kia",
+        "model": "Soul 2.0 (2024)",
+        "years": "2024",
+        "item": "engine-coolant",
+        "source": "Kia 2024 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Soul 2.0 (2024)",
+        "years": "2024",
+        "item": "ivt-fluid",
+        "source": "Kia 2024 web manual",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 2.0 (2025)",
+        "years": "2025",
+        "item": "engine-oil",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sABCDEFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 2.0 (2025)",
+        "years": "2025",
+        "item": "tire-rotation",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 2.0 (2025)",
+        "years": "2025",
+        "item": "cabin-air-filter",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 2.0 (2025)",
+        "years": "2025",
+        "item": "engine-air-filter",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 2.0 (2025)",
+        "years": "2025",
+        "item": "brake-fluid",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 2.0 (2025)",
+        "years": "2025",
+        "item": "spark-plugs",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 96000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 2.0 (2025)",
+        "years": "2025",
+        "item": "engine-coolant",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 2.0 (2025)",
+        "years": "2025",
+        "item": "ivt-fluid",
+        "source": "Kia 2025 web manual",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 2.0 (2025)",
+        "years": "2025",
+        "item": "awd-check",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 40000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 2.0 (2025)",
+        "years": "2025",
+        "item": "awd-oil",
+        "source": "Kia 2025 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCEGHIJ",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 1.6T (2025)",
+        "years": "2025",
+        "item": "engine-oil",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "sDHI",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 1.6T (2025)",
+        "years": "2025",
+        "item": "tire-rotation",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 1.6T (2025)",
+        "years": "2025",
+        "item": "cabin-air-filter",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 1.6T (2025)",
+        "years": "2025",
+        "item": "engine-air-filter",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 36
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 1.6T (2025)",
+        "years": "2025",
+        "item": "brake-fluid",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 1.6T (2025)",
+        "years": "2025",
+        "item": "spark-plugs",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 48000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 1.6T (2025)",
+        "years": "2025",
+        "item": "engine-coolant",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 1.6T (2025)",
+        "years": "2025",
+        "item": "transmission-fluid",
+        "source": "Kia 2025 web manual",
+        "noService": true,
+        "severeMiles": 56000,
+        "severeWhen": "sACFGHIJK",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 1.6T (2025)",
+        "years": "2025",
+        "item": "awd-check",
+        "source": "Kia 2025 web manual",
+        "normalMiles": 40000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos 1.6T (2025)",
+        "years": "2025",
+        "item": "awd-oil",
+        "source": "Kia 2025 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "sCEGHIJ",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "EV6",
+        "years": "2026",
+        "item": "tire-rotation",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "EV6",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "EV6",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "EV6",
+        "years": "2026",
+        "item": "coolant",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "EV6",
+        "years": "2026",
+        "item": "gear-check",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 32000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "EV6",
+        "years": "2026",
+        "item": "reducer-fluid",
+        "source": "Kia 2026 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "evBDGH",
+        "severeAfterMiles": 100000
+      },
+      {
+        "make": "Kia",
+        "model": "EV9",
+        "years": "2026",
+        "item": "tire-rotation",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 8000,
+        "normalMonths": 12
+      },
+      {
+        "make": "Kia",
+        "model": "EV9",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 16000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Kia",
+        "model": "EV9",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "EV9",
+        "years": "2026",
+        "item": "coolant",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "firstMiles": 120000,
+        "firstMonths": 120
+      },
+      {
+        "make": "Kia",
+        "model": "EV9",
+        "years": "2026",
+        "item": "gear-check",
+        "source": "Kia 2026 web manual",
+        "normalMiles": 32000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "EV9",
+        "years": "2026",
+        "item": "reducer-fluid",
+        "source": "Kia 2026 web manual",
+        "noService": true,
+        "severeMiles": 72000,
+        "severeWhen": "evBDGH",
+        "severeAfterMiles": 100000
+      }
+    ],
+    "conditionSets": {
+      "sDHI": [
+        "Areas with road salt or other corrosive materials, or very cold weather",
+        "Towing, camping or cargo on the roof",
+        "Patrol, taxi or other commercial use"
+      ],
+      "sACFGHIJK": [
+        "Repeated trips under 5 miles, or under 10 miles in freezing weather",
+        "Rough, dusty, muddy, unpaved, graveled or salted roads",
+        "Heavy traffic",
+        "Hills and mountain roads",
+        "Towing, camping or cargo on the roof",
+        "Patrol, taxi or other commercial use",
+        "Frequent high speed or hard acceleration",
+        "Frequent stop-and-go traffic"
+      ],
+      "sCEGHIJ": [
+        "Rough, dusty, muddy, unpaved, graveled or salted roads",
+        "Very dusty conditions",
+        "Hills and mountain roads",
+        "Towing, camping or cargo on the roof",
+        "Patrol, taxi or other commercial use",
+        "Frequent high speed or hard acceleration"
+      ],
+      "sACDEFGHIJK": [
+        "Repeated trips under 5 miles, or under 10 miles in freezing weather",
+        "Rough, dusty, muddy, unpaved, graveled or salted roads",
+        "Areas with road salt or other corrosive materials, or very cold weather",
+        "Very dusty conditions",
+        "Heavy traffic",
+        "Hills and mountain roads",
+        "Towing, camping or cargo on the roof",
+        "Patrol, taxi or other commercial use",
+        "Frequent high speed or hard acceleration",
+        "Frequent stop-and-go traffic"
+      ],
+      "sBCDEIK": [
+        "Long idling or low speed over long distances",
+        "Rough, dusty, muddy, unpaved, graveled or salted roads",
+        "Areas with road salt or other corrosive materials, or very cold weather",
+        "Very dusty conditions",
+        "Patrol, taxi or other commercial use",
+        "Frequent stop-and-go traffic"
+      ],
+      "sCDFGHIJ": [
+        "Rough, dusty, muddy, unpaved, graveled or salted roads",
+        "Areas with road salt or other corrosive materials, or very cold weather",
+        "Heavy traffic",
+        "Hills and mountain roads",
+        "Towing, camping or cargo on the roof",
+        "Patrol, taxi or other commercial use",
+        "Frequent high speed or hard acceleration"
+      ],
+      "sACEFGHIK": [
+        "Repeated trips under 5 miles, or under 10 miles in freezing weather",
+        "Rough, dusty, muddy, unpaved, graveled or salted roads",
+        "Very dusty conditions",
+        "Heavy traffic",
+        "Hills and mountain roads",
+        "Towing, camping or cargo on the roof",
+        "Patrol, taxi or other commercial use",
+        "Frequent stop-and-go traffic"
+      ],
+      "sABCDEFGHIJK": [
+        "Repeated trips under 5 miles, or under 10 miles in freezing weather",
+        "Long idling or low speed over long distances",
+        "Rough, dusty, muddy, unpaved, graveled or salted roads",
+        "Areas with road salt or other corrosive materials, or very cold weather",
+        "Very dusty conditions",
+        "Heavy traffic",
+        "Hills and mountain roads",
+        "Towing, camping or cargo on the roof",
+        "Patrol, taxi or other commercial use",
+        "Frequent high speed or hard acceleration",
+        "Frequent stop-and-go traffic"
+      ],
+      "evBDGH": [
+        "Rough, dusty, muddy, unpaved, graveled or salted roads",
+        "Very dusty conditions",
+        "Towing a trailer, a camper or a roof rack",
+        "Patrol, taxi or other commercial use"
+      ]
+    },
+    "itemNames": {
+      "ivt-fluid": "IVT (intelligent variable transmission) fluid",
+      "dct-fluid": "Dual-clutch transmission fluid",
+      "transmission-fluid": "Automatic transmission fluid",
+      "reducer-fluid": "Reduction gear fluid",
+      "gear-check": "Transmission or reduction gear fluid check",
+      "awd-check": "Transfer case oil check (AWD only)",
+      "awd-oil": "Transfer case oil (AWD only)",
+      "coolant": "Coolant"
+    },
+    "make": "Kia",
+    "model": "K5 2.5T",
+    "item": "all",
+    "driving": "normal",
+    "lastMiles": 40000,
+    "monthsAgo": 7,
+    "odometer": 46500,
+    "milesPerMonth": 1000,
+    "carAgeMonths": 46
+  },
+  "sections": [
+    {
+      "heading": "Which Kia service is due next on your car?",
+      "content": "<p>It depends on the engine, the odometer and the date, because most Kia intervals have a mileage limit and a month limit. Pick the car, type in the last service, and read the list from the top.</p><p>Choose the engine with care. A K4, K5, Seltos or Sorento comes with or without a turbo, and the two versions have different lists. In the EPA's 2027 data, 18 of Kia's 35 listings with an engine have a turbo (our analysis of EPA data). Listings are versions, not cars sold.</p><p>Switch to severe if one of the conditions shown fits you. Do the same once the car passes 10 years or 100,000 miles. Kia's manuals recommend the severe schedule from that point, however the car is driven.</p>"
+    },
+    {
+      "heading": "Why are 48,000 and 96,000 miles the big Kia visits?",
+      "content": "<p>Those are the stops where the filter, brake fluid and spark plug cycles meet. On a turbo K5, 5 parts or fluids are replaced at 48,000 miles and 5 again at 96,000. Most other stops replace one or two.</p><figure class=\"diagram\"><img src=\"/assets/images/kia-maintenance-schedule-diagram.webp\" alt=\"Diagram: jobs that replace a part or fluid on a turbo Kia K5 at each stop. 24,000 miles 2, 32,000 miles 2, 48,000 miles 5, 56,000 miles 1, 64,000 miles 2, 72,000 miles 2, 96,000 miles 5.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Kia spaces its visits 8,000 miles apart, so nothing lands exactly on 30,000, 60,000 or 100,000.</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>Odometer</th><th>What gets replaced</th><th>Sportage 2.5</th><th>K5 2.5T</th><th>Sorento Hybrid</th><th>EV6</th></tr></thead><tbody><tr><td>24,000</td><td>Oil, engine air filter</td><td>2</td><td>2</td><td>2</td><td>0</td></tr><tr><td>32,000</td><td>Oil, cabin filter; inverter coolant on plug-in hybrids</td><td>2</td><td>2</td><td>2</td><td>1</td></tr><tr><td>48,000</td><td>Oil, both filters, brake fluid; spark plugs on turbo engines</td><td>4</td><td>5</td><td>5</td><td>2</td></tr><tr><td>56,000</td><td>Oil only</td><td>1</td><td>1</td><td>1</td><td>0</td></tr><tr><td>64,000</td><td>Oil, cabin filter; starter-generator belt on hybrids</td><td>2</td><td>2</td><td>3</td><td>1</td></tr><tr><td>72,000</td><td>Oil, engine air filter</td><td>2</td><td>2</td><td>2</td><td>0</td></tr><tr><td>96,000</td><td>Oil, both filters, brake fluid, spark plugs on every engine; inverter coolant on plug-in hybrids</td><td>5</td><td>5</td><td>5</td><td>2</td></tr><tr><td>All visits to 96,000</td><td></td><td>25</td><td>26</td><td>27</td><td>8</td></tr></tbody></table></div><p>The counts are ours and go by miles alone. Tire rotation, done at every visit, and inspections are left out.</p><p>So a \"30,000-mile service\" on a Kia is really the 32,000-mile visit: oil, a cabin filter and a rotation. Near 60,000 there are two choices. The 56,000-mile visit is an oil change, and the 64,000-mile visit adds a cabin filter. The stop that matters near 100,000 is 96,000, when every Kia engine in our list needs spark plugs. If a shop sells you a large 30/60/90 package, compare it with this table line by line. Our <a href=\"/car-maintenance-schedule/\">schedule comparison across makers</a> shows how other makers space their stops.</p>{{product:fram-extra-guard-air-filter}}"
+    },
+    {
+      "heading": "What does a turbo Kia need that a non-turbo does not?",
+      "content": "<p>A second set of spark plugs. All 11 turbo entries ask for plugs every 48,000 miles, and all 12 non-turbo entries ask every 96,000. Through 96,000 miles that makes two sets against one.</p><div class=\"scroll\"><table><thead><tr><th>Engine</th><th>Kia models</th><th>Spark plugs</th><th>Normal transmission line</th><th>Severe transmission fluid</th></tr></thead><tbody><tr><td>2.0 non-turbo</td><td>K4, Seltos, Soul</td><td>96,000 miles</td><td>IVT: no service required</td><td>56,000 miles</td></tr><tr><td>2.5 non-turbo</td><td>K5, Sportage, Sorento</td><td>96,000 miles</td><td>Automatic: no service required</td><td>56,000 miles</td></tr><tr><td>3.5 V6 and 3.8 V6</td><td>Carnival, Telluride (2025)</td><td>96,000 miles</td><td>Automatic: no scheduled change</td><td>56,000 miles</td></tr><tr><td>1.6 turbo</td><td>K4, Seltos</td><td>48,000 miles</td><td>Automatic: no service required</td><td>56,000 miles</td></tr><tr><td>2.5 turbo</td><td>K5, Sorento</td><td>48,000 miles</td><td>Dual clutch: inspect every 32,000 miles</td><td>56,000 miles</td></tr><tr><td>2.5 turbo</td><td>Telluride (2027)</td><td>48,000 miles</td><td>Automatic: no service required</td><td>56,000 miles</td></tr><tr><td>1.6 non-turbo hybrid</td><td>Niro, Seltos Hybrid</td><td>96,000 miles</td><td>Dual clutch: no service required</td><td>72,000 miles</td></tr><tr><td>1.6 turbo hybrid</td><td>Sportage, Sorento, Carnival hybrids</td><td>48,000 miles</td><td>Automatic: no service required</td><td>56,000 miles</td></tr></tbody></table></div><p>Oil stays at 8,000 miles or 12 months on both. One small line can change: the K4 and Seltos manuals list a fuel additive every 8,000 miles for the 1.6 turbo only, and Kia suggests it where TOP TIER gasoline is not available. The 2.5 turbo in the K5 and Sorento does add a fluid check every 32,000 miles or 48 months, but that line belongs to its dual-clutch transmission. The 2027 Telluride uses a 2.5 turbo with a regular automatic and has no such check.</p><p>Watch the model year, too. The 2023 Seltos turbo manual sets oil changes 6,000 miles apart and plugs at 42,000. The 2025 Seltos turbo manual says 8,000 and 48,000. Same badge, different schedule. Worn plugs show up as rough running and lost mileage, and we cover <a href=\"/how-bad-spark-plugs-affect-gas-mileage-symptoms/\">the symptoms of bad spark plugs</a> on another page.</p>"
+    },
+    {
+      "heading": "When does Kia want oil changed every 5,000 miles?",
+      "content": "<p>Only three conditions trigger it on Kia's newer engines: road salt, corrosive materials or very cold weather; towing, camping or cargo on the roof; and taxi, patrol or other commercial use. Then oil is due every 5,000 miles or 6 months. That rule covers 20 of our 23 engine entries (our count).</p><p>The other 3 are the 2025 Telluride 3.8, the 2024 Soul and the 2025 Seltos 2.0. Their manuals list all 11 severe conditions for oil, including trips under 5 miles and stop-and-go traffic. So the same commute can put an older 2.0 Seltos on the short oil schedule and leave a 2027 Seltos on the normal one.</p><p>Over 96,000 miles, the severe schedule means 19 oil changes in place of 12. Other jobs have their own condition lists. Short trips and stop-and-go driving count for spark plugs on all of these engines, where the manual says \"more frequently\" and gives no number. Automatic and IVT fluid, with no scheduled change in normal use, is due every 56,000 miles under severe use.</p><p>Do not judge that fluid by its color. Kia's Soul manual says IVT fluid darkens as the car is driven and that the change alone is no reason to replace it. Compare the oil numbers with other brands in our <a href=\"/oil-change-interval/\">oil change interval table</a>.</p>{{product:topdon-bt100-battery-tester}}"
+    },
+    {
+      "heading": "Do Kia and Hyundai agree when they share an engine?",
+      "content": "<p>They agree on normal oil and spark plugs, and mostly differ on severe gear fluid. We matched 8 pairs. The 7 with an engine all have the same oil and spark plug intervals. In 6 of the 8, Kia asks for gear fluid sooner under severe use.</p><div class=\"scroll\"><table><thead><tr><th>Shared hardware</th><th>Kia and Hyundai compared</th><th>Spark plugs, both</th><th>Kia, severe gear fluid</th><th>Hyundai, severe gear fluid</th></tr></thead><tbody><tr><td>2.0, IVT</td><td>K4 2.0 and Elantra 2.0</td><td>96,000 miles</td><td>56,000 miles</td><td>60,000 miles</td></tr><tr><td>2.0, IVT, small SUV</td><td>Seltos 2.0 and Kona 2.0</td><td>96,000 miles</td><td>56,000 miles</td><td>55,000 miles</td></tr><tr><td>1.6 turbo, automatic</td><td>Seltos 1.6T and Kona 1.6T</td><td>48,000 miles</td><td>56,000 miles</td><td>60,000 miles</td></tr><tr><td>2.5, automatic</td><td>Sportage 2.5 and Tucson</td><td>96,000 miles</td><td>56,000 miles</td><td>60,000 miles</td></tr><tr><td>2.5 turbo, dual clutch</td><td>K5 2.5T and Sonata 2.5T</td><td>48,000 miles</td><td>56,000 miles</td><td>56,000 miles</td></tr><tr><td>2.5 turbo, automatic</td><td>Telluride 2.5T and Santa Fe</td><td>48,000 miles</td><td>56,000 miles</td><td>60,000 miles</td></tr><tr><td>1.6 turbo hybrid, automatic</td><td>Sportage Hybrid and Tucson Hybrid</td><td>48,000 miles</td><td>56,000 miles</td><td>60,000 miles</td></tr><tr><td>Electric, reduction gear</td><td>EV6 and Ioniq 5</td><td>None</td><td>72,000 miles</td><td>80,000 miles</td></tr></tbody></table></div><p>The usual gap is 4,000 miles, and it grows to 8,000 miles on the electric cars. Two pairs break the pattern. The 2.5 turbo with a dual-clutch transmission has the same number at both brands, and the Kona 2.0 asks for IVT fluid 1,000 miles before the Seltos. All-wheel drive goes the other way: Kia inspects the transfer case oil every 40,000 miles or 48 months, and Hyundai looks at it every 32,000 miles or 48 months.</p><p>We cannot tell you why the numbers differ, because neither manual explains it. Use the book for the badge on your car. The full Hyundai lists are in our <a href=\"/hyundai-maintenance-schedule/\">Hyundai schedule by model and engine</a>.</p>"
+    },
+    {
+      "heading": "What is left to service on a Kia hybrid, EV6 or EV9?",
+      "content": "<p>A hybrid keeps the whole gas-engine list and adds two items. An electric Kia drops to a cabin filter, brake fluid, tire rotation and inspections until coolant comes due at 120,000 miles or 10 years.</p><p>The first hybrid item is the starter-generator belt, due every 64,000 miles or 48 months. The time limit wins for anyone who drives less than 16,000 miles a year. At 12,000 miles a year the belt is due at 48,000 miles, not 64,000 (our arithmetic). Under severe use it drops to 30,000 miles or 24 months.</p><p>The second is inverter coolant. Regular hybrids wait until 120,000 miles or 10 years. Plug-in versions of the Niro, Sportage and Sorento need it every 32,000 miles or 36 months, and the months win below 10,667 miles a year. By miles alone, a plug-in Sorento reaches 30 replacement jobs by 96,000 miles, against 27 for the hybrid.</p><p>The EV6 and EV9 have an inspection of the reduction gear fluid every 32,000 miles. It is replaced every 72,000 miles only with towing, commercial use, heavy dust or rough, dusty or salted roads. Brake fluid still ages on a car with no engine, and the 48-month limit is the one to watch. See how that compares in our guide to the <a href=\"/brake-fluid-change-interval/\">brake fluid interval at other makers</a>.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We opened the scheduled maintenance pages in 17 Kia US web manuals for model years 2024 to 2027, the last of them on January 1, 2027. One manual can cover several engines, which gives 25 entries. A 2023 Seltos manual was read only to show the change between years. Hyundai figures come from its own US web manuals.</p><p>A job counts as a replacement when the normal schedule prints an R or says \"replace\" at that mileage. We did not count inspections, tire rotation or the fuel additive that Kia suggests when TOP TIER gasoline is not available.</p><p>Some cars are missing. We did not find US manuals for the EV3, EV4, Niro EV, Telluride Hybrid or Forte. For those cars, and for any year not listed, use the book that came with the car. Keep your receipts as well: Kia says to do so to protect the warranty.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/kia-maintenance-schedule-infographic.webp",
+    "width": 1200,
+    "height": 2862,
+    "alt": "Infographic: Kia maintenance schedule. Service every 8,000 miles or 12 months. Spark plugs at 48,000 miles on turbo engines and 96,000 on others. Replacement jobs in 96,000 miles: 30 on a plug-in hybrid, 26 on a gas turbo and 8 on an EV6. Severe use cuts oil to 5,000 miles.",
+    "caption": "Kia's normal and severe intervals, with our count of replacement jobs by powertrain."
+  },
+  "faqs": [
+    {
+      "question": "How often does a Kia need an oil change?",
+      "answer": "Every 8,000 miles or 12 months in normal use, on every gas and hybrid Kia engine in our 2024 to 2027 list. Under severe use the limit is 5,000 miles or 6 months. A 2023 Seltos with the older 1.6 turbo is on a shorter schedule, so check the year."
+    },
+    {
+      "question": "What is done at the 60,000-mile service on a Kia?",
+      "answer": "Kia has no 60,000-mile line. The visits on either side are 56,000 miles, which is an oil change and rotation, and 64,000 miles, which adds a cabin filter. Hybrids also get a new starter-generator belt by 64,000 miles or 48 months."
+    },
+    {
+      "question": "Does a Kia transmission need a fluid change?",
+      "answer": "Not in normal use, according to the manuals we read. Under severe use, automatic and IVT fluid is due every 56,000 miles. The dual-clutch gearbox in the Niro and Seltos Hybrid has a 72,000-mile severe limit. After 100,000 miles Kia recommends the severe schedule."
+    },
+    {
+      "question": "When should Kia coolant be changed?",
+      "answer": "The first change is at 120,000 miles or 120 months. After that it is every 24,000 miles or 24 months. At 12,000 miles a year both first limits arrive together, because ten years adds up to 120,000 miles."
+    },
+    {
+      "question": "Do I have to go to a Kia dealer to keep the warranty?",
+      "answer": "Kia's manual tells owners to keep receipts for all vehicle services to protect the warranty. That is the part under your control: dated receipts with the mileage and the parts used. Read the warranty booklet for your car for the exact terms before you choose a shop."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Kia: 2027 K5 scheduled maintenance",
+      "url": "https://ownersmanual.kia.com/full_webhelp/DL3/2027/en_US/topics/t00655.html"
+    },
+    {
+      "name": "Kia: 2027 Sorento scheduled maintenance",
+      "url": "https://ownersmanual.kia.com/full_webhelp/MQ4a/2027/en_US/topics/MQ4a-ICE-en_US-2027-t0777.html"
+    },
+    {
+      "name": "Kia: 2027 Sportage Hybrid and Plug-in Hybrid scheduled maintenance",
+      "url": "https://ownersmanual.kia.com/full_webhelp/NQ5KH/2027/en_US/topics/t00827.html"
+    },
+    {
+      "name": "Kia: 2025 Telluride scheduled maintenance",
+      "url": "https://ownersmanual.kia.com/full_webhelp/ON/2025/en_US/topics/chapter8_4.html"
+    },
+    {
+      "name": "Kia: 2026 EV6 scheduled maintenance",
+      "url": "https://ownersmanual.kia.com/full_webhelp/CV1/2026/en_US/topics/t00799.html"
+    },
+    {
+      "name": "Kia: 2023 Seltos scheduled maintenance",
+      "url": "https://ownersmanual.kia.com/full_webhelp/SP2/2023/en_US/topics/chapter7_4.html"
+    },
+    {
+      "name": "Hyundai: 2026 Tucson scheduled maintenance",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/NX4a/2026/en_US/topic_ybb_1yh_lwb.html"
+    },
+    {
+      "name": "Get Eco Driver arithmetic: job counts by visit and matched Kia and Hyundai engines"
+    }
+  ]
+}

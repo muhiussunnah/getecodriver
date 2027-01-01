@@ -1,0 +1,86 @@
+{
+  "file": "../assets/images/brake-fluid-change-interval-diagram.webp",
+  "slug": "brake-fluid-change-interval",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Brake fluid",
+  "title": "Brake fluid: 24 to 60 months",
+  "subtitle": "Longest time between changes in normal use, in the makers' own US schedules for 2025 to 2027 models",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Months between changes",
+          "unit": "months",
+          "max": 74,
+          "items": [
+            {
+              "label": "GM",
+              "value": 60,
+              "text": "60 months",
+              "tone": "bad"
+            },
+            {
+              "label": "Hyundai, Kia, Genesis",
+              "value": 48,
+              "text": "48 months",
+              "tone": "warn"
+            },
+            {
+              "label": "Ford",
+              "value": 36,
+              "text": "36 months",
+              "tone": "warn"
+            },
+            {
+              "label": "Subaru",
+              "value": 30,
+              "text": "30 months",
+              "tone": "teal"
+            },
+            {
+              "label": "VW, after a first 36",
+              "value": 24,
+              "text": "24 months",
+              "tone": "ok"
+            },
+            {
+              "label": "Nissan, Infiniti, Mazda*",
+              "value": 24,
+              "text": "24 months",
+              "tone": "ok"
+            },
+            {
+              "label": "Ram",
+              "value": 24,
+              "text": "24 months",
+              "tone": "ok"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "30",
+              "label": "months, the median of 11 makers",
+              "tone": "teal"
+            },
+            {
+              "value": "7",
+              "label": "Mazda and Jeep models list no change",
+              "tone": "gray"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        1
+      ]
+    }
+  ],
+  "source": "US manuals and schedules for 80 model entries, read by January 1, 2027. *Mazda: 7 of 12 entries. Tesla tests the fluid every 4 years instead."
+}

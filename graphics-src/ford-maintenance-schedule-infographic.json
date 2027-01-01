@@ -1,0 +1,118 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ford-maintenance-schedule-infographic.webp",
+  "slug": "ford-maintenance-schedule",
+  "kicker": "Ford service",
+  "title": "Ford maintenance schedule",
+  "subtitle": "What Ford's own US owner's manuals say, by model",
+  "hero": {
+    "value": "10,000 miles",
+    "label": "or 1 year between oil changes",
+    "note": "The dashboard message can ask for it sooner"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "icon": "clock",
+      "tone": "blue",
+      "title": "Normal use, gas models",
+      "columns": [
+        "Job",
+        "Interval"
+      ],
+      "rows": [
+        [
+          "Cabin air filter",
+          "20,000 mi"
+        ],
+        [
+          "Engine air filter",
+          "30,000 mi"
+        ],
+        [
+          "Brake fluid",
+          "3 years"
+        ],
+        [
+          "Spark plugs",
+          "100,000 mi"
+        ],
+        [
+          "Automatic transmission fluid",
+          "150,000 mi"
+        ],
+        [
+          "Coolant, first change",
+          "200,000 mi or 10 years"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "icon": "alert",
+      "tone": "red",
+      "title": "Severe use, by model",
+      "columns": [
+        "Model",
+        "What moves up"
+      ],
+      "rows": [
+        [
+          "Maverick, Bronco Sport",
+          "Transmission fluid 30,000; plugs 60,000"
+        ],
+        [
+          "Bronco",
+          "Front axle, transfer case 30,000; plugs 60,000"
+        ],
+        [
+          "Expedition",
+          "Transfer case and plugs 60,000"
+        ],
+        [
+          "Explorer, Mustang",
+          "Plugs 60,000"
+        ],
+        [
+          "F-150",
+          "Plugs 60,000 with a bed power outlet"
+        ]
+      ]
+    },
+    {
+      "type": "bars",
+      "icon": "car",
+      "tone": "navy",
+      "title": "Replacement jobs in 150,000 miles",
+      "unit": "jobs",
+      "max": 50,
+      "items": [
+        {
+          "label": "F-150 4WD",
+          "value": 38,
+          "text": "38"
+        },
+        {
+          "label": "Explorer or Maverick",
+          "value": 35,
+          "text": "35"
+        },
+        {
+          "label": "Lightning or Mach-E",
+          "value": 13,
+          "text": "13"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "icon": "thermo",
+      "tone": "amber",
+      "title": "Ten years beats 200,000 miles",
+      "text": "Coolant is due at 10 years if you drive under 20,000 miles a year."
+    }
+  ],
+  "sources": [
+    "Ford US owner's manuals, 2025 to 2027"
+  ]
+}

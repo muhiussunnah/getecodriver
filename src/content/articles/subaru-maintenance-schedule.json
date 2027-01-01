@@ -1,0 +1,1807 @@
+{
+  "slug": "subaru-maintenance-schedule",
+  "title": "Subaru Maintenance Schedule: 6,000-Mile Oil, CVT Check at 36,000",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "description": "Subaru wants oil every 6,000 miles or 6 months and spark plugs at 60,000. CVT fluid is checked from 36,000 miles. See what your model needs next.",
+  "datePublished": "2027-03-07T11:24:00+00:00",
+  "dateModified": "2027-03-07T11:24:00+00:00",
+  "readTime": "9 min read",
+  "products": [
+    {
+      "key": "fram-extra-guard-air-filter",
+      "score": 9.2,
+      "bestFor": "The 30,000-mile air filter change"
+    },
+    {
+      "key": "digital-tread-depth-gauge",
+      "score": 9.1,
+      "bestFor": "Checking tread at each 6,000-mile rotation"
+    },
+    {
+      "key": "lumax-lx-1341-oil-pump",
+      "score": 8.9
+    }
+  ],
+  "intro": "<p>A gas Subaru needs new engine oil every 6,000 miles or 6 months, whichever comes first. The larger visits are at 30,000 and 60,000 miles, and the spark plugs go in at 60,000.</p><p>CVT fluid is the odd one. Subaru's table tells the shop to inspect it, starting at 36,000 miles, and gives a replacement mileage only for hard use. We read Subaru booklets from eight model years, plus the 2026 hybrid and Solterra ones, to see what changed and what each model gets.</p><p>The planner shows your next job. For the rotation that comes with every oil change, {{link:digital-tread-depth-gauge|a tread depth gauge}} tells you how much rubber is left.</p>",
+  "directAnswer": "Change a gas Subaru's oil and rotate its tires every 6,000 miles or 6 months. Replace the cabin filter at 12,000 miles, the engine air filter and brake fluid at 30,000, spark plugs at 60,000 and the fuel filter at 72,000. Have CVT fluid inspected at 36,000 miles, then every 30,000. Coolant is first due at 137,500 miles or 11 years. Severe use halves the oil interval.",
+  "keyTakeaways": [
+    "<b>Oil:</b> 6,000 miles or 6 months makes 20 changes in 120,000 miles, against 12 at Ford's 10,000-mile limit (our arithmetic).",
+    "<b>CVT fluid:</b> inspected in normal use, replaced every 24,855 miles with repeated trailer towing.",
+    "<b>Towing:</b> it takes a CVT Subaru from 41 replacement jobs in 120,000 miles to 73 (our count).",
+    "<b>Time:</b> below 12,000 miles a year, months decide every visit on a gas model.",
+    "<b>Solterra:</b> 6 replacement jobs in 120,000 miles under the 2023 booklet."
+  ],
+  "calculator": "service-interval",
+  "calculatorOptions": {
+    "title": "Subaru service planner",
+    "help": "Pick your Subaru and transmission. Enter the odometer and date of the last service, the odometer now and your miles a month. The list shows the next job first.",
+    "note": "Intervals are from Subaru's US warranty and maintenance booklets for the years shown, read on January 1, 2027. Other years can differ, so check the booklet that came with your car.",
+    "items": [
+      {
+        "make": "Subaru",
+        "model": "Crosstrek",
+        "years": "2023, 2024, 2025",
+        "item": "engine-oil",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "severeMiles": 3000,
+        "severeMonths": 3,
+        "severeWhen": "oil",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Crosstrek",
+        "years": "2023, 2024, 2025",
+        "item": "tire-rotation",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Crosstrek",
+        "years": "2023, 2024, 2025",
+        "item": "cabin-air-filter",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Crosstrek",
+        "years": "2023, 2024, 2025",
+        "item": "brake-check",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "severeMiles": 6000,
+        "severeMonths": 6,
+        "severeWhen": "chk",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Crosstrek",
+        "years": "2023, 2024, 2025",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "note": "Look at it more often in extremely dusty conditions.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Crosstrek",
+        "years": "2023, 2024, 2025",
+        "item": "brake-fluid",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "wet",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Crosstrek",
+        "years": "2023, 2024, 2025",
+        "item": "belt-check",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Crosstrek",
+        "years": "2023, 2024, 2025",
+        "item": "spark-plugs",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Crosstrek",
+        "years": "2023, 2024, 2025",
+        "item": "wheel-bearing",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Crosstrek",
+        "years": "2023, 2024, 2025",
+        "item": "fuel-filter",
+        "normalMiles": 120000,
+        "normalMonths": 120,
+        "firstMiles": 72000,
+        "firstMonths": 72,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Crosstrek",
+        "years": "2023, 2024, 2025",
+        "item": "engine-coolant",
+        "normalMiles": 75000,
+        "normalMonths": 72,
+        "firstMiles": 137500,
+        "firstMonths": 132,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Crosstrek",
+        "years": "2023, 2024, 2025",
+        "item": "cvt-fluid",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "firstMiles": 36000,
+        "firstMonths": 36,
+        "severeMiles": 24855,
+        "severeWhen": "tow",
+        "note": "A check in normal use. With repeated trailer towing it is a replacement every 24,855 miles.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Crosstrek",
+        "years": "2023, 2024, 2025",
+        "item": "diff-oil",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "tow",
+        "note": "A check in normal use. With repeated trailer towing it is a replacement.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Forester",
+        "years": "2023, 2024, 2025",
+        "item": "engine-oil",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "severeMiles": 3000,
+        "severeMonths": 3,
+        "severeWhen": "oil",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Forester",
+        "years": "2023, 2024, 2025",
+        "item": "tire-rotation",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Forester",
+        "years": "2023, 2024, 2025",
+        "item": "cabin-air-filter",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Forester",
+        "years": "2023, 2024, 2025",
+        "item": "brake-check",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "severeMiles": 6000,
+        "severeMonths": 6,
+        "severeWhen": "chk",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Forester",
+        "years": "2023, 2024, 2025",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "note": "Look at it more often in extremely dusty conditions.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Forester",
+        "years": "2023, 2024, 2025",
+        "item": "brake-fluid",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "wet",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Forester",
+        "years": "2023, 2024, 2025",
+        "item": "belt-check",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Forester",
+        "years": "2023, 2024, 2025",
+        "item": "spark-plugs",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Forester",
+        "years": "2023, 2024, 2025",
+        "item": "wheel-bearing",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Forester",
+        "years": "2023, 2024, 2025",
+        "item": "fuel-filter",
+        "normalMiles": 120000,
+        "normalMonths": 120,
+        "firstMiles": 72000,
+        "firstMonths": 72,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Forester",
+        "years": "2023, 2024, 2025",
+        "item": "engine-coolant",
+        "normalMiles": 75000,
+        "normalMonths": 72,
+        "firstMiles": 137500,
+        "firstMonths": 132,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Forester",
+        "years": "2023, 2024, 2025",
+        "item": "cvt-fluid",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "firstMiles": 36000,
+        "firstMonths": 36,
+        "severeMiles": 24855,
+        "severeWhen": "tow",
+        "note": "A check in normal use. With repeated trailer towing it is a replacement every 24,855 miles.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Forester",
+        "years": "2023, 2024, 2025",
+        "item": "diff-oil",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "tow",
+        "note": "A check in normal use. With repeated trailer towing it is a replacement.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Outback",
+        "years": "2023, 2024, 2025",
+        "item": "engine-oil",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "severeMiles": 3000,
+        "severeMonths": 3,
+        "severeWhen": "oil",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Outback",
+        "years": "2023, 2024, 2025",
+        "item": "tire-rotation",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Outback",
+        "years": "2023, 2024, 2025",
+        "item": "cabin-air-filter",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Outback",
+        "years": "2023, 2024, 2025",
+        "item": "brake-check",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "severeMiles": 6000,
+        "severeMonths": 6,
+        "severeWhen": "chk",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Outback",
+        "years": "2023, 2024, 2025",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "note": "Look at it more often in extremely dusty conditions.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Outback",
+        "years": "2023, 2024, 2025",
+        "item": "brake-fluid",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "wet",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Outback",
+        "years": "2023, 2024, 2025",
+        "item": "belt-check",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Outback",
+        "years": "2023, 2024, 2025",
+        "item": "spark-plugs",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Outback",
+        "years": "2023, 2024, 2025",
+        "item": "wheel-bearing",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Outback",
+        "years": "2023, 2024, 2025",
+        "item": "fuel-filter",
+        "normalMiles": 120000,
+        "normalMonths": 120,
+        "firstMiles": 72000,
+        "firstMonths": 72,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Outback",
+        "years": "2023, 2024, 2025",
+        "item": "engine-coolant",
+        "normalMiles": 75000,
+        "normalMonths": 72,
+        "firstMiles": 137500,
+        "firstMonths": 132,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Outback",
+        "years": "2023, 2024, 2025",
+        "item": "cvt-fluid",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "firstMiles": 36000,
+        "firstMonths": 36,
+        "severeMiles": 24855,
+        "severeWhen": "tow",
+        "note": "A check in normal use. With repeated trailer towing it is a replacement every 24,855 miles.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Outback",
+        "years": "2023, 2024, 2025",
+        "item": "diff-oil",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "tow",
+        "note": "A check in normal use. With repeated trailer towing it is a replacement.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Ascent",
+        "years": "2023, 2024, 2025",
+        "item": "engine-oil",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "severeMiles": 3000,
+        "severeMonths": 3,
+        "severeWhen": "oil",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Ascent",
+        "years": "2023, 2024, 2025",
+        "item": "tire-rotation",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Ascent",
+        "years": "2023, 2024, 2025",
+        "item": "cabin-air-filter",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Ascent",
+        "years": "2023, 2024, 2025",
+        "item": "brake-check",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "severeMiles": 6000,
+        "severeMonths": 6,
+        "severeWhen": "chk",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Ascent",
+        "years": "2023, 2024, 2025",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "note": "Look at it more often in extremely dusty conditions.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Ascent",
+        "years": "2023, 2024, 2025",
+        "item": "brake-fluid",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "wet",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Ascent",
+        "years": "2023, 2024, 2025",
+        "item": "belt-check",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Ascent",
+        "years": "2023, 2024, 2025",
+        "item": "spark-plugs",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Ascent",
+        "years": "2023, 2024, 2025",
+        "item": "wheel-bearing",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Ascent",
+        "years": "2023, 2024, 2025",
+        "item": "fuel-filter",
+        "normalMiles": 120000,
+        "normalMonths": 120,
+        "firstMiles": 72000,
+        "firstMonths": 72,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Ascent",
+        "years": "2023, 2024, 2025",
+        "item": "engine-coolant",
+        "normalMiles": 75000,
+        "normalMonths": 72,
+        "firstMiles": 137500,
+        "firstMonths": 132,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Ascent",
+        "years": "2023, 2024, 2025",
+        "item": "cvt-fluid",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "firstMiles": 36000,
+        "firstMonths": 36,
+        "severeMiles": 24855,
+        "severeWhen": "tow",
+        "note": "A check in normal use. With repeated trailer towing it is a replacement every 24,855 miles.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Ascent",
+        "years": "2023, 2024, 2025",
+        "item": "diff-oil",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "tow",
+        "note": "A check in normal use. With repeated trailer towing it is a replacement.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Impreza",
+        "years": "2023, 2024, 2025",
+        "item": "engine-oil",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "severeMiles": 3000,
+        "severeMonths": 3,
+        "severeWhen": "oil",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Impreza",
+        "years": "2023, 2024, 2025",
+        "item": "tire-rotation",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Impreza",
+        "years": "2023, 2024, 2025",
+        "item": "cabin-air-filter",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Impreza",
+        "years": "2023, 2024, 2025",
+        "item": "brake-check",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "severeMiles": 6000,
+        "severeMonths": 6,
+        "severeWhen": "chk",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Impreza",
+        "years": "2023, 2024, 2025",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "note": "Look at it more often in extremely dusty conditions.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Impreza",
+        "years": "2023, 2024, 2025",
+        "item": "brake-fluid",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "wet",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Impreza",
+        "years": "2023, 2024, 2025",
+        "item": "belt-check",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Impreza",
+        "years": "2023, 2024, 2025",
+        "item": "spark-plugs",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Impreza",
+        "years": "2023, 2024, 2025",
+        "item": "wheel-bearing",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Impreza",
+        "years": "2023, 2024, 2025",
+        "item": "fuel-filter",
+        "normalMiles": 120000,
+        "normalMonths": 120,
+        "firstMiles": 72000,
+        "firstMonths": 72,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Impreza",
+        "years": "2023, 2024, 2025",
+        "item": "engine-coolant",
+        "normalMiles": 75000,
+        "normalMonths": 72,
+        "firstMiles": 137500,
+        "firstMonths": 132,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Impreza",
+        "years": "2023, 2024, 2025",
+        "item": "cvt-fluid",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "firstMiles": 36000,
+        "firstMonths": 36,
+        "severeMiles": 24855,
+        "severeWhen": "tow",
+        "note": "A check in normal use. With repeated trailer towing it is a replacement every 24,855 miles.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Impreza",
+        "years": "2023, 2024, 2025",
+        "item": "diff-oil",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "tow",
+        "note": "A check in normal use. With repeated trailer towing it is a replacement.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Legacy",
+        "years": "2023, 2024, 2025",
+        "item": "engine-oil",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "severeMiles": 3000,
+        "severeMonths": 3,
+        "severeWhen": "oil",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Legacy",
+        "years": "2023, 2024, 2025",
+        "item": "tire-rotation",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Legacy",
+        "years": "2023, 2024, 2025",
+        "item": "cabin-air-filter",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Legacy",
+        "years": "2023, 2024, 2025",
+        "item": "brake-check",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "severeMiles": 6000,
+        "severeMonths": 6,
+        "severeWhen": "chk",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Legacy",
+        "years": "2023, 2024, 2025",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "note": "Look at it more often in extremely dusty conditions.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Legacy",
+        "years": "2023, 2024, 2025",
+        "item": "brake-fluid",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "wet",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Legacy",
+        "years": "2023, 2024, 2025",
+        "item": "belt-check",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Legacy",
+        "years": "2023, 2024, 2025",
+        "item": "spark-plugs",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Legacy",
+        "years": "2023, 2024, 2025",
+        "item": "wheel-bearing",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Legacy",
+        "years": "2023, 2024, 2025",
+        "item": "fuel-filter",
+        "normalMiles": 120000,
+        "normalMonths": 120,
+        "firstMiles": 72000,
+        "firstMonths": 72,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Legacy",
+        "years": "2023, 2024, 2025",
+        "item": "engine-coolant",
+        "normalMiles": 75000,
+        "normalMonths": 72,
+        "firstMiles": 137500,
+        "firstMonths": 132,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Legacy",
+        "years": "2023, 2024, 2025",
+        "item": "cvt-fluid",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "firstMiles": 36000,
+        "firstMonths": 36,
+        "severeMiles": 24855,
+        "severeWhen": "tow",
+        "note": "A check in normal use. With repeated trailer towing it is a replacement every 24,855 miles.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Legacy",
+        "years": "2023, 2024, 2025",
+        "item": "diff-oil",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "tow",
+        "note": "A check in normal use. With repeated trailer towing it is a replacement.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (CVT)",
+        "years": "2023, 2024, 2025",
+        "item": "engine-oil",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "severeMiles": 3000,
+        "severeMonths": 3,
+        "severeWhen": "oil",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (CVT)",
+        "years": "2023, 2024, 2025",
+        "item": "tire-rotation",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (CVT)",
+        "years": "2023, 2024, 2025",
+        "item": "cabin-air-filter",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (CVT)",
+        "years": "2023, 2024, 2025",
+        "item": "brake-check",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "severeMiles": 6000,
+        "severeMonths": 6,
+        "severeWhen": "chk",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (CVT)",
+        "years": "2023, 2024, 2025",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "note": "Look at it more often in extremely dusty conditions.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (CVT)",
+        "years": "2023, 2024, 2025",
+        "item": "brake-fluid",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "wet",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (CVT)",
+        "years": "2023, 2024, 2025",
+        "item": "belt-check",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (CVT)",
+        "years": "2023, 2024, 2025",
+        "item": "spark-plugs",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (CVT)",
+        "years": "2023, 2024, 2025",
+        "item": "wheel-bearing",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (CVT)",
+        "years": "2023, 2024, 2025",
+        "item": "fuel-filter",
+        "normalMiles": 120000,
+        "normalMonths": 120,
+        "firstMiles": 72000,
+        "firstMonths": 72,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (CVT)",
+        "years": "2023, 2024, 2025",
+        "item": "engine-coolant",
+        "normalMiles": 75000,
+        "normalMonths": 72,
+        "firstMiles": 137500,
+        "firstMonths": 132,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (CVT)",
+        "years": "2023, 2024, 2025",
+        "item": "cvt-fluid",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "firstMiles": 36000,
+        "firstMonths": 36,
+        "severeMiles": 24855,
+        "severeWhen": "tow",
+        "note": "A check in normal use. With repeated trailer towing it is a replacement every 24,855 miles.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (CVT)",
+        "years": "2023, 2024, 2025",
+        "item": "diff-oil",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "tow",
+        "note": "A check in normal use. With repeated trailer towing it is a replacement.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "engine-oil",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "severeMiles": 3000,
+        "severeMonths": 3,
+        "severeWhen": "oil",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "tire-rotation",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "cabin-air-filter",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "brake-check",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "severeMiles": 6000,
+        "severeMonths": 6,
+        "severeWhen": "chk",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "note": "Look at it more often in extremely dusty conditions.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "brake-fluid",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "wet",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "belt-check",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "spark-plugs",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "wheel-bearing",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "fuel-filter",
+        "normalMiles": 120000,
+        "normalMonths": 120,
+        "firstMiles": 72000,
+        "firstMonths": 72,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "engine-coolant",
+        "normalMiles": 75000,
+        "normalMonths": 72,
+        "firstMiles": 137500,
+        "firstMonths": 132,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "gear-oil",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "tow",
+        "note": "A check in normal use. With frequent severe use it is a replacement.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "WRX (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "diff-oil",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "tow",
+        "note": "A check in normal use. With repeated trailer towing it is a replacement.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (automatic)",
+        "years": "2023, 2024, 2025",
+        "item": "engine-oil",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "severeMiles": 3000,
+        "severeMonths": 3,
+        "severeWhen": "oil",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (automatic)",
+        "years": "2023, 2024, 2025",
+        "item": "tire-rotation",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (automatic)",
+        "years": "2023, 2024, 2025",
+        "item": "cabin-air-filter",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (automatic)",
+        "years": "2023, 2024, 2025",
+        "item": "brake-check",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "severeMiles": 6000,
+        "severeMonths": 6,
+        "severeWhen": "chk",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (automatic)",
+        "years": "2023, 2024, 2025",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "note": "Look at it more often in extremely dusty conditions.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (automatic)",
+        "years": "2023, 2024, 2025",
+        "item": "brake-fluid",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "wet",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (automatic)",
+        "years": "2023, 2024, 2025",
+        "item": "belt-check",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (automatic)",
+        "years": "2023, 2024, 2025",
+        "item": "spark-plugs",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (automatic)",
+        "years": "2023, 2024, 2025",
+        "item": "wheel-bearing",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (automatic)",
+        "years": "2023, 2024, 2025",
+        "item": "fuel-filter",
+        "normalMiles": 120000,
+        "normalMonths": 120,
+        "firstMiles": 72000,
+        "firstMonths": 72,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (automatic)",
+        "years": "2023, 2024, 2025",
+        "item": "engine-coolant",
+        "normalMiles": 75000,
+        "normalMonths": 72,
+        "firstMiles": 137500,
+        "firstMonths": 132,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (automatic)",
+        "years": "2023, 2024, 2025",
+        "item": "atf",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "firstMiles": 66000,
+        "firstMonths": 66,
+        "note": "Subaru also wants it checked at 36,000 and 96,000 miles.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (automatic)",
+        "years": "2023, 2024, 2025",
+        "item": "brz-diff",
+        "normalMiles": 60000,
+        "normalMonths": 48,
+        "note": "Subaru also wants it checked every 12,000 miles.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "engine-oil",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "severeMiles": 3000,
+        "severeMonths": 3,
+        "severeWhen": "oil",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "tire-rotation",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "cabin-air-filter",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "brake-check",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "severeMiles": 6000,
+        "severeMonths": 6,
+        "severeWhen": "chk",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "note": "Look at it more often in extremely dusty conditions.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "brake-fluid",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "wet",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "belt-check",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "spark-plugs",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "wheel-bearing",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "fuel-filter",
+        "normalMiles": 120000,
+        "normalMonths": 120,
+        "firstMiles": 72000,
+        "firstMonths": 72,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "engine-coolant",
+        "normalMiles": 75000,
+        "normalMonths": 72,
+        "firstMiles": 137500,
+        "firstMonths": 132,
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "gear-oil",
+        "normalMiles": 24000,
+        "normalMonths": 24,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "tow",
+        "note": "A check in normal use. With frequent severe use it is a replacement.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "BRZ (manual)",
+        "years": "2023, 2024, 2025",
+        "item": "brz-diff",
+        "normalMiles": 60000,
+        "normalMonths": 48,
+        "note": "Subaru also wants it checked every 12,000 miles.",
+        "source": "Subaru warranty and maintenance booklets, 2023 to 2025"
+      },
+      {
+        "make": "Subaru",
+        "model": "Hybrid (Forester, Crosstrek)",
+        "years": "2026",
+        "item": "engine-oil",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "severeMiles": 3000,
+        "severeMonths": 3,
+        "severeWhen": "oil",
+        "source": "Subaru 2026 hybrid warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Hybrid (Forester, Crosstrek)",
+        "years": "2026",
+        "item": "tire-rotation",
+        "normalMiles": 6000,
+        "normalMonths": 6,
+        "source": "Subaru 2026 hybrid warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Hybrid (Forester, Crosstrek)",
+        "years": "2026",
+        "item": "cabin-air-filter",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "source": "Subaru 2026 hybrid warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Hybrid (Forester, Crosstrek)",
+        "years": "2026",
+        "item": "brake-check",
+        "normalMiles": 12000,
+        "normalMonths": 12,
+        "severeMiles": 6000,
+        "severeMonths": 6,
+        "severeWhen": "chk",
+        "source": "Subaru 2026 hybrid warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Hybrid (Forester, Crosstrek)",
+        "years": "2026",
+        "item": "engine-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "note": "Look at it more often in extremely dusty conditions.",
+        "source": "Subaru 2026 hybrid warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Hybrid (Forester, Crosstrek)",
+        "years": "2026",
+        "item": "brake-fluid",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "wet",
+        "source": "Subaru 2026 hybrid warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Hybrid (Forester, Crosstrek)",
+        "years": "2026",
+        "item": "belt-check",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "source": "Subaru 2026 hybrid warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Hybrid (Forester, Crosstrek)",
+        "years": "2026",
+        "item": "spark-plugs",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru 2026 hybrid warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Hybrid (Forester, Crosstrek)",
+        "years": "2026",
+        "item": "wheel-bearing",
+        "normalMiles": 60000,
+        "normalMonths": 60,
+        "source": "Subaru 2026 hybrid warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Hybrid (Forester, Crosstrek)",
+        "years": "2026",
+        "item": "fuel-filter",
+        "normalMiles": 120000,
+        "normalMonths": 120,
+        "firstMiles": 72000,
+        "firstMonths": 72,
+        "source": "Subaru 2026 hybrid warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Hybrid (Forester, Crosstrek)",
+        "years": "2026",
+        "item": "engine-coolant",
+        "normalMiles": 75000,
+        "normalMonths": 72,
+        "firstMiles": 137500,
+        "firstMonths": 132,
+        "source": "Subaru 2026 hybrid warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Hybrid (Forester, Crosstrek)",
+        "years": "2026",
+        "item": "hyb-atf",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "firstMiles": 36000,
+        "firstMonths": 36,
+        "note": "A check, not a replacement.",
+        "source": "Subaru 2026 hybrid warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Hybrid (Forester, Crosstrek)",
+        "years": "2026",
+        "item": "diff-oil",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": "tow",
+        "note": "A check in normal use. With repeated trailer towing it is a replacement.",
+        "source": "Subaru 2026 hybrid warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Hybrid (Forester, Crosstrek)",
+        "years": "2026",
+        "item": "inverter-coolant",
+        "normalMiles": 75000,
+        "normalMonths": 72,
+        "firstMiles": 137500,
+        "firstMonths": 132,
+        "source": "Subaru 2026 hybrid warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Solterra",
+        "years": "2023",
+        "item": "tire-rotation",
+        "normalMiles": 5000,
+        "normalMonths": 6,
+        "source": "Subaru 2023 Solterra warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Solterra",
+        "years": "2023",
+        "item": "sol-brake",
+        "normalMiles": 5000,
+        "normalMonths": 6,
+        "source": "Subaru 2023 Solterra warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Solterra",
+        "years": "2023",
+        "item": "sol-under",
+        "normalMiles": 15000,
+        "normalMonths": 18,
+        "severeMiles": 5000,
+        "severeMonths": 6,
+        "severeWhen": "dirt",
+        "source": "Subaru 2023 Solterra warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Solterra",
+        "years": "2023",
+        "item": "cabin-air-filter",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "source": "Subaru 2023 Solterra warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Solterra",
+        "years": "2023",
+        "item": "sol-drive",
+        "normalMiles": 30000,
+        "normalMonths": 36,
+        "severeMiles": 60000,
+        "severeMonths": 72,
+        "severeWhen": "sol",
+        "note": "A check in normal use. With towing or heavy loads it is a replacement at 60,000 miles.",
+        "source": "Subaru 2023 Solterra warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Solterra",
+        "years": "2023",
+        "item": "sol-bat",
+        "normalMiles": 50000,
+        "firstMiles": 120000,
+        "source": "Subaru 2023 Solterra warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Solterra",
+        "years": "2023",
+        "item": "sol-heat",
+        "normalMiles": 50000,
+        "firstMiles": 120000,
+        "source": "Subaru 2023 Solterra warranty and maintenance booklet"
+      },
+      {
+        "make": "Subaru",
+        "model": "Solterra",
+        "years": "2023",
+        "item": "sol-ac",
+        "normalMonths": 96,
+        "source": "Subaru 2023 Solterra warranty and maintenance booklet"
+      }
+    ],
+    "conditionSets": {
+      "oil": [
+        "Repeated short trips",
+        "Extremely cold weather",
+        "Repeated trailer towing"
+      ],
+      "tow": [
+        "Repeated trailer towing"
+      ],
+      "wet": [
+        "High humidity",
+        "Mountain areas"
+      ],
+      "chk": [
+        "Rough or muddy roads",
+        "Road salt",
+        "Extremely cold weather",
+        "Repeated trailer towing"
+      ],
+      "dirt": [
+        "Dirt roads or dusty roads"
+      ],
+      "sol": [
+        "Towing",
+        "Heavy loading or a roof carrier"
+      ]
+    },
+    "itemNames": {
+      "brake-check": "Brakes, axle boots and steering (check)",
+      "belt-check": "Drive belts, fuel lines and cooling hoses (check)",
+      "wheel-bearing": "Wheel bearings (check)",
+      "fuel-filter": "Fuel filter",
+      "diff-oil": "Front and rear differential oil",
+      "cvt-fluid": "CVT fluid",
+      "gear-oil": "Manual transmission gear oil",
+      "atf": "Automatic transmission fluid",
+      "brz-diff": "Rear differential oil",
+      "hyb-atf": "Hybrid transmission fluid",
+      "sol-brake": "Brake pads and discs (check)",
+      "sol-under": "Brake lines, steering, ball joints and boots (check)",
+      "sol-drive": "e-Transaxle fluid",
+      "sol-bat": "Battery coolant",
+      "sol-heat": "Heater coolant",
+      "sol-ac": "Air conditioner refrigerant"
+    },
+    "make": "Subaru",
+    "model": "Crosstrek",
+    "item": "all",
+    "driving": "normal",
+    "lastMiles": 24000,
+    "monthsAgo": 5,
+    "odometer": 29000,
+    "milesPerMonth": 1000,
+    "carAgeMonths": 29
+  },
+  "sections": [
+    {
+      "heading": "How many miles until your next Subaru service?",
+      "content": "<p>Pick the model and the transmission first. A WRX with a manual, a BRZ and a hybrid each get a different fluid line, so one chart for the whole brand would be wrong for some of them.</p><p>Then enter the last service and the odometer today. If you drive little, fill in the date with care, because the schedule pairs each 1,000 miles with one month. The planner covers 12 model and transmission choices.</p><p>Choose severe if the conditions it shows fit your driving. For each job it uses the shorter number that Subaru prints, and the reason appears next to it.</p>"
+    },
+    {
+      "heading": "What is in the Subaru 30,000 and 60,000-mile service?",
+      "content": "<p>The 30,000-mile visit replaces 3 things: oil with its filter, the engine air filter and the brake fluid. The 60,000-mile visit replaces 5, because the cabin filter and spark plugs join in.</p><figure class=\"diagram\"><img src=\"/assets/images/subaru-maintenance-schedule-diagram.webp\" alt=\"Diagram: what each Subaru visit replaces on gas models with a CVT. At 30,000 miles oil, engine air filter and brake fluid. At 36,000 oil and cabin filter, with a CVT fluid check. At 60,000 oil, cabin filter, air filter, brake fluid and spark plugs. At 66,000 oil and a CVT check. At 72,000 oil, cabin filter and fuel filter.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>The same pattern comes around again after 60,000 miles, except for the fuel filter.</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>Odometer</th><th>Replace</th><th>Inspect</th></tr></thead><tbody><tr><td>Every 6,000 or 6 months</td><td>Oil and filter</td><td>Tires, with a rotation</td></tr><tr><td>12,000</td><td>Oil and filter, cabin filter</td><td>Brake lines, pads, axle boots, steering, suspension</td></tr><tr><td>30,000</td><td>Oil and filter, engine air filter, brake fluid</td><td>Drive belts, fuel lines, cooling hoses, differential oil</td></tr><tr><td>36,000</td><td>Oil and filter, cabin filter</td><td>CVT fluid, plus the 12,000-mile checks</td></tr><tr><td>60,000</td><td>Oil and filter, cabin filter, engine air filter, brake fluid, spark plugs</td><td>Everything from 12,000 and 30,000, plus wheel bearings</td></tr><tr><td>72,000</td><td>Oil and filter, cabin filter, fuel filter</td><td>The 12,000-mile checks</td></tr><tr><td>137,500 or 11 years</td><td>Coolant, then every 75,000 miles or 6 years</td><td>-</td></tr></tbody></table></div><p>The cabin filter follows its own rhythm of 12,000 miles, so it is not due at 30,000. If a shop puts it on that bill, ask when it was last changed. Brake fluid at 30,000 miles or 30 months matches the median across makers in our <a href=\"/brake-fluid-change-interval/\">brake fluid interval table</a>.</p><p>Every Subaru engine in the 2025 booklet has the same 60,000-mile plug line, turbo or not. Ford waits until 100,000 miles, as our <a href=\"/ford-maintenance-schedule/\">Ford schedule</a> shows.</p><p>The checks matter as much as the parts. Brake pads, brake lines and axle boots are inspected every 12,000 miles, and no mileage is given for new pads. Our page on <a href=\"/how-long-do-brakes-last/\">how long brakes last</a> explains why.</p>{{product:fram-extra-guard-air-filter}}"
+    },
+    {
+      "heading": "Does Subaru CVT fluid ever need replacing?",
+      "content": "<p>Yes, but the normal table prints no mileage for it. It says inspect, and Subaru defines that as “inspect, correct or replace if necessary.” The checks fall at 36,000, 66,000, 96,000 and 126,000 miles.</p><div class=\"scroll\"><table><thead><tr><th>Fluid</th><th>Normal use</th><th>Repeated trailer towing</th></tr></thead><tbody><tr><td>CVT fluid</td><td>Check at 36,000, 66,000, 96,000 and 126,000 miles</td><td>Replace every 24,855 miles</td></tr><tr><td>Front and rear differential oil</td><td>Check every 30,000 miles</td><td>Replace every 15,000 miles or 15 months</td></tr><tr><td>Manual gear oil, WRX</td><td>Check every 30,000 miles</td><td>Replace every 15,000 miles or 15 months</td></tr><tr><td>Engine oil</td><td>Replace every 6,000 miles or 6 months</td><td>Replace every 3,000 miles or 3 months</td></tr></tbody></table></div><p>A note gives the one hard number. With frequent severe driving, CVT fluid should be replaced every 24,855 miles, which is 40,000 kilometers. Of the seven severe conditions Subaru lists, only repeated trailer towing names the transmission. That owner would change the fluid 4 times in 120,000 miles.</p><p>So “lifetime fluid” is not what the booklet says, and neither is a fixed change at 60,000 miles. If a shop recommends new fluid on a car that does not tow, ask what the inspection found and have it written on the invoice.</p><p>This covers many cars. The regular CVT is in 13 of the 18 Subaru listings with an engine for 2026 (our analysis of EPA data). Our page on <a href=\"/what-is-a-cvt-transmission/\">what a CVT is</a> covers how the belt or chain drive works.</p>{{product:lumax-lx-1341-oil-pump}}"
+    },
+    {
+      "heading": "How do low mileage and hard use change the plan?",
+      "content": "<p>Low mileage puts the calendar in charge. Each column in the table pairs 6,000 miles with 6 months, so the two meet at 12,000 miles a year. Drive 8,000 miles a year and the 60-month visit arrives at about 40,000 miles. Coolant at 11 years would come at 88,000 miles, far short of 137,500.</p><p>Hard use is more specific. Subaru ties each condition to certain jobs:</p><div class=\"scroll\"><table><thead><tr><th>Condition</th><th>What Subaru moves up</th></tr></thead><tbody><tr><td>Repeated short trips</td><td>Engine oil and filter</td></tr><tr><td>Extremely cold weather</td><td>Engine oil and filter; brake pad, axle boot, steering and suspension checks</td></tr><tr><td>Road salt</td><td>Checks of fuel lines, brake lines, pads and axle boots</td></tr><tr><td>Rough or muddy roads</td><td>Brake line checks</td></tr><tr><td>Coastal areas</td><td>Fuel line checks</td></tr><tr><td>High humidity or mountains</td><td>Brake fluid, every 15,000 miles or 15 months</td></tr><tr><td>Extreme dust</td><td>Engine air filter, looked at more often</td></tr><tr><td>Repeated trailer towing</td><td>Oil, CVT or gear oil, differential oil, brake and steering checks</td></tr></tbody></table></div><p>Brake fluid needs a note. Its shorter number, 15,000 miles or 15 months, is printed only for high humidity and mountains. The severe list also names the brake fluid row for rough roads, road salt and towing, with no number of its own.</p><p>Towing adds the most work. At 12,000 miles a year, we counted 41 replacement jobs in 120,000 miles for a CVT model in normal use and 73 with repeated towing. Most of the extra is oil at 3,000 miles instead of 6,000.</p><p>One detail can mislead you. The booklets match conditions to row numbers, and by 2023 the timing belt row was gone while those numbers stayed the same. “Dusty conditions” still points to item 8, which was the air filter in 2021 and is the cooling system now. We used the 2021 booklet for the match, where the numbers fit the rows.</p>"
+    },
+    {
+      "heading": "What changed in the Subaru booklets since 2008?",
+      "content": "<p>Oil moved from 7,500 to 6,000 miles, while coolant and plugs went the other way. The table shows miles to the first service in each booklet.</p><div class=\"scroll\"><table><thead><tr><th>Job</th><th>2008</th><th>2014 XV Crosstrek</th><th>2016</th><th>2020 and 2021</th><th>2023 to 2025</th></tr></thead><tbody><tr><td>Engine oil</td><td>7,500</td><td>7,500</td><td>6,000</td><td>6,000</td><td>6,000</td></tr><tr><td>Oil, severe use</td><td>3,750</td><td>3,750</td><td>3,000</td><td>3,000</td><td>3,000</td></tr><tr><td>First CVT check</td><td>No CVT row</td><td>30,000</td><td>30,000</td><td>36,000</td><td>36,000</td></tr><tr><td>Spark plugs</td><td>30,000; 60,000 on turbo, 3.0L and 3.6L</td><td>60,000</td><td>60,000</td><td>60,000</td><td>60,000</td></tr><tr><td>Timing belt</td><td>105,000, except 3.0L and 3.6L</td><td>Not listed</td><td>96,000, WRX and WRX STI</td><td>90,000, WRX STI</td><td>Not listed</td></tr><tr><td>First coolant change</td><td>30,000</td><td>137,500</td><td>137,500</td><td>137,500</td><td>137,500</td></tr><tr><td>Fuel filter</td><td>60,000, not on Legacy, Outback or Tribeca</td><td>75,000</td><td>72,000</td><td>72,000</td><td>72,000</td></tr></tbody></table></div><p>Leave out oil and cabin filters, and a 2008 Forester without a turbo needed 20 replacements in 120,000 miles. A 2025 gas model with a CVT needs 11 (our count). Coolant every 30,000 miles and plugs twice as often explain most of the gap.</p><p>The timing belt is the line to check on an older car. In 2008 it was due at 105,000 miles on every engine except the 3.0 and 3.6 liter, which use chains. By 2020 only the WRX STI still had one, at 90,000. No booklet we read from 2023 on lists a timing belt.</p><p>The first CVT check moved from 30,000 to 36,000 miles between the 2016 and 2020 booklets. The 24,855-mile towing number did not move. If you own an older Subaru, use the booklet for its own year, because today's chart will miss the belt.</p>"
+    },
+    {
+      "heading": "How do the BRZ, the hybrid and the Solterra differ?",
+      "content": "<p>The automatic BRZ has the most fixed fluid changes in normal use, and the Solterra has the fewest replacements. Here are the lines that are not the same:</p><div class=\"scroll\"><table><thead><tr><th>Job</th><th>Gas, CVT (2025)</th><th>BRZ automatic (2025)</th><th>Hybrid (2026)</th><th>Solterra (2023)</th></tr></thead><tbody><tr><td>Engine oil</td><td>6,000 miles</td><td>6,000 miles</td><td>6,000 miles</td><td>None</td></tr><tr><td>Transmission fluid</td><td>Check only</td><td>Replace at 66,000, then 126,000</td><td>Check only</td><td>e-Transaxle check every 30,000</td></tr><tr><td>Rear differential</td><td>Check every 30,000</td><td>Replace every 60,000 or 4 years</td><td>Check every 30,000</td><td>No row</td></tr><tr><td>Brake fluid</td><td>30,000 or 30 months</td><td>30,000 or 30 months</td><td>30,000 or 30 months</td><td>No row</td></tr><tr><td>Cabin filter</td><td>12,000</td><td>12,000</td><td>12,000</td><td>30,000 or 36 months</td></tr><tr><td>Extra coolant</td><td>None</td><td>None</td><td>Inverter, 137,500 or 11 years</td><td>Battery and heater, 120,000</td></tr></tbody></table></div><p>An automatic BRZ reaches 44 replacement jobs in 120,000 miles. Its transmission fluid is replaced at 66,000 miles and its rear differential oil every 4 years or 60,000 miles.</p><p>The 2026 hybrid booklet adds an inverter coolant and only checks the transmission fluid. That was not always so: the 2020, 2021 and 2023 booklets, from the years of the earlier Crosstrek Hybrid, had that fluid replaced at 66,000 miles. See <a href=\"/does-subaru-make-a-hybrid/\">which Subarus come as a hybrid</a> for the models.</p><p>The Solterra runs on 5,000-mile or 6-month visits for tire rotation and a brake check. It replaces a cabin filter every 30,000 miles and two coolants at 120,000, for 6 jobs in all. Towing or heavy loads add new e-Transaxle fluid at 60,000. The 2023 table has no brake fluid row, so ask the retailer about it.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We used the US warranty and maintenance booklets on Subaru's technical site for 2008, 2014, 2016, 2020, 2021, 2023, 2024 and 2025, the 2026 hybrid booklet and the 2023 Solterra booklet. All were read by January 1, 2027. We checked each table as a page image, because the marks lose their columns when the text is copied. From 2014 we used the XV Crosstrek table only.</p><p>Job counts assume 12,000 miles a year, count oil and filter as one job, and leave out rotations and checks. The towing count changes only oil, CVT fluid and differential oil, the jobs with a printed severe number that fits towing. The 2008 oil row is printed for the 3.0 and 3.6 liter engines, and a note puts every turbo on 3,750 miles. EPA counts are listings, not cars sold.</p><p>We did not find the 2026 gas booklet or a Solterra booklet newer than 2023, so those years are missing. Keep your receipts, as the booklet advises. Subaru's limited warranties do not cover a part that fails because the maintenance schedule was not followed.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/subaru-maintenance-schedule-infographic.webp",
+    "width": 1200,
+    "height": 2659,
+    "alt": "Infographic: Subaru maintenance schedule. Oil every 6,000 miles or 6 months, cabin filter 12,000, engine air filter and brake fluid 30,000, spark plugs 60,000, fuel filter 72,000, CVT fluid check at 36,000, coolant 137,500 miles or 11 years. CVT models need 41 replacement jobs in 120,000 miles, 73 with towing, and a Solterra 6.",
+    "caption": "Subaru's normal intervals, the CVT fluid rule, and our job counts."
+  },
+  "faqs": [
+    {
+      "question": "How often should you change the oil in a Subaru?",
+      "answer": "Every 6,000 miles or 6 months, whichever comes first, in the booklets from 2016 to 2025 that we read. Severe use cuts that to 3,000 miles or 3 months. Subaru counts repeated short trips, extremely cold weather and repeated trailer towing as severe for engine oil."
+    },
+    {
+      "question": "When are spark plugs due on a Subaru?",
+      "answer": "At 60,000 miles or 60 months, then again at 120,000. The booklets from 2023 to 2025 use one line for every engine, including the turbo models and the BRZ. In 2008 most engines without a turbo needed plugs every 30,000 miles."
+    },
+    {
+      "question": "Is the 60,000-mile Subaru service required for the warranty?",
+      "answer": "The limited warranties do not cover a part that fails because the maintenance schedule was not followed, so skipping it is a risk. The powertrain warranty runs 5 years or 60,000 miles. The booklet also says any repair shop or individual may maintain the emission control parts, so you are not tied to a retailer for those."
+    },
+    {
+      "question": "When does Subaru coolant need to be changed?",
+      "answer": "The first change is at 11 years or 137,500 miles, whichever comes first. After that it is every 6 years or 75,000 miles. Subaru also wants its cooling system conditioner added each time. The hoses and connections are inspected every 30,000 miles in between."
+    },
+    {
+      "question": "Does a newer Subaru have a timing belt to replace?",
+      "answer": "The 2023, 2024 and 2025 booklets list no timing belt. The last one we found is for the WRX STI, at 90,000 miles in the 2020 and 2021 booklets. In 2008, most Subaru engines had a belt due at 105,000 miles, so check the booklet for an older car."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Subaru: 2025 warranty and maintenance booklet (PDF)",
+      "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2025_war-_and_maint_112823b.pdf"
+    },
+    {
+      "name": "Subaru: 2026 hybrid warranty and maintenance booklet (PDF)",
+      "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/6710079_26a_Subaru_HYBRID_Warranty_and_Maintenance_TEXT_060625.pdf"
+    },
+    {
+      "name": "Subaru: 2023 Solterra warranty and maintenance booklet (PDF)",
+      "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/5125115-Subaru_MSA5M2301M-text.PDF"
+    },
+    {
+      "name": "Subaru: 2021 warranty and maintenance booklet (PDF)",
+      "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2021_war_and_maint__081120.pdf"
+    },
+    {
+      "name": "Subaru: 2016 warranty and maintenance booklet (PDF)",
+      "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2016_war_and_maint_101915.pdf"
+    },
+    {
+      "name": "Subaru: 2014 warranty and maintenance booklet (PDF)",
+      "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2014_war_and_maint.pdf"
+    },
+    {
+      "name": "Subaru: 2008 warranty and maintenance booklet (PDF)",
+      "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2008_war_and_maint.pdf"
+    },
+    {
+      "name": "Get Eco Driver arithmetic: job counts over 120,000 miles and EPA listing counts"
+    }
+  ]
+}

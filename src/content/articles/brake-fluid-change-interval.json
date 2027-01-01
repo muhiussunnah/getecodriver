@@ -1,0 +1,940 @@
+{
+  "slug": "brake-fluid-change-interval",
+  "title": "Brake Fluid Change Interval by Make: 24 to 60 Months",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "description": "Brake fluid is due every 24 months at Nissan, 48 at Kia and 60 at GM. We compared 80 US model entries. Find your date, miles and severe-use limit.",
+  "datePublished": "2027-02-24T14:47:00+00:00",
+  "dateModified": "2027-02-24T14:47:00+00:00",
+  "readTime": "7 min read",
+  "products": [
+    {
+      "key": "big-red-jack-stands",
+      "score": 9.2,
+      "bestFor": "Holding the car when all four bleeder screws must be reached"
+    },
+    {
+      "key": "click-torque-wrench",
+      "score": 9.1,
+      "bestFor": "Tightening the wheels after brake work"
+    },
+    {
+      "key": "maxxhaul-70472-wheel-chocks",
+      "score": 8.9
+    }
+  ],
+  "intro": "<p>Most carmakers want new brake fluid every 2 to 5 years. Nissan and Ram say 24 months, and so do 7 of the 12 Mazda entries. Hyundai and Kia say 48 months, and GM says 60.</p><p>We read the brake fluid line in 80 schedule entries from 14 brands. Counting each maker once, the median time limit is 30 months. Counting every entry, it is 48, because Hyundai, Kia and Genesis supply so many of them. Some makers add a mileage limit, and 7 entries list no change at all.</p><p>Pick your car in the tool to get your own due date. If you do the job yourself, the car needs to sit on {{link:big-red-jack-stands|four solid stands}} or a lift.</p>",
+  "directAnswer": "Change brake fluid every 24 to 60 months, depending on the maker. US schedules for 2025 to 2027 models say 24 months for Nissan, Ram and the Mazda models that list a change, 30 for Subaru, 36 for Ford, 48 for Hyundai and Kia, and 60 for GM. Volkswagen starts at 36 months, then every 24. The median of 11 makers is 30 months (our count).",
+  "keyTakeaways": [
+    "<b>Range:</b> GM allows 60 months, 2.5 times the 24 months at Nissan and Ram.",
+    "<b>Miles can win:</b> a 2026 Nissan Rogue is due at 15,000 miles, which 12,000 miles a year reaches in 15 months.",
+    "<b>Severe use:</b> most Nissans go from 24 months to 12, and Subaru asks for 15 months in humid or mountain areas.",
+    "<b>Why it ages:</b> the federal minimum boiling point of DOT 4 falls from 446°F new to 311°F after the fluid takes up water.",
+    "<b>Test first:</b> Tesla checks the fluid every 4 years and replaces it only if a strip test says so."
+  ],
+  "calculator": "service-interval",
+  "calculatorOptions": {
+    "title": "When is your brake fluid change due?",
+    "help": "Pick your car, then enter the date and odometer reading of the last brake fluid change. For a car on its original fluid, enter 0 miles and the date it was first registered.",
+    "note": "Intervals come from the makers' own US manuals and schedule pages, read between December 25, 2026 and January 1, 2027. A model year that is not listed can have another interval, so confirm it in your manual. A low fluid level, a soft pedal or a brake warning light needs a shop now.",
+    "items": [
+      {
+        "make": "Hyundai",
+        "model": "Elantra 2.0",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Hyundai 2026 Elantra web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Hyundai",
+        "model": "Elantra 1.6T",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Hyundai 2026 Elantra web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Hyundai 2027 Sonata web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata 2.5T",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Hyundai 2027 Sonata web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Hyundai",
+        "model": "Sonata Hybrid",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Hyundai 2027 Sonata Hybrid web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 2.0",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Hyundai 2026 Kona web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona 1.6T",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Hyundai 2026 Kona web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Hyundai",
+        "model": "Kona Electric",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Hyundai 2026 Kona Electric web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Hyundai 2026 Tucson web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Hybrid",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Hyundai 2026 Tucson Hybrid and Plug-in Hybrid web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Hyundai",
+        "model": "Tucson Plug-in Hybrid",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Hyundai 2026 Tucson Hybrid and Plug-in Hybrid web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Hyundai 2026 Santa Cruz web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Cruz 2.5T",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Hyundai 2026 Santa Cruz web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Hyundai 2027 Santa Fe web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Hyundai",
+        "model": "Santa Fe Hybrid",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Hyundai 2027 Santa Fe Hybrid web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.5",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Hyundai 2027 Palisade web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade Hybrid",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Hyundai 2027 Palisade Hybrid web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 5",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Hyundai 2026 Ioniq 5 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 5 N",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Hyundai 2026 Ioniq 5 N web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Hyundai",
+        "model": "Ioniq 6",
+        "years": "2025",
+        "item": "brake-fluid",
+        "source": "Hyundai 2025 Ioniq 6 web manual",
+        "normalMiles": 60000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Hyundai",
+        "model": "Palisade 3.8",
+        "years": "2025",
+        "item": "brake-fluid",
+        "source": "Hyundai 2025 Palisade web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Genesis",
+        "model": "G80",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Genesis 2026 G80 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "K4",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Kia 2026 K4 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "K5",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Kia 2026 K5 web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Seltos",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Kia 2026 Seltos web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Niro Hybrid and Plug-in Hybrid",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Kia 2026 Niro Hybrid and Plug-in Hybrid web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Kia 2027 Sportage web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage Hybrid and Plug-in Hybrid",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Kia 2026 Sportage Hybrid and Plug-in Hybrid web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Kia 2026 Sorento web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Sorento Hybrid and Plug-in Hybrid",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Kia 2026 Sorento Hybrid and Plug-in Hybrid web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Carnival",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Kia 2026 Carnival web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Carnival Hybrid",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Kia 2026 Carnival Hybrid web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Kia",
+        "model": "Telluride",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Kia 2027 Telluride web manual",
+        "normalMiles": 48000,
+        "normalMonths": 48
+      },
+      {
+        "make": "Nissan",
+        "model": "Rogue",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Nissan 2026 Rogue maintenance schedule page",
+        "normalMiles": 15000,
+        "normalMonths": 24,
+        "severeMiles": 7500,
+        "severeMonths": 12,
+        "severeWhen": [
+          "The severe conditions listed in your Nissan or Infiniti service guide"
+        ]
+      },
+      {
+        "make": "Nissan",
+        "model": "Altima",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Nissan 2026 Altima maintenance schedule page",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "severeMiles": 10000,
+        "severeMonths": 12,
+        "severeWhen": [
+          "The severe conditions listed in your Nissan or Infiniti service guide"
+        ]
+      },
+      {
+        "make": "Nissan",
+        "model": "Sentra",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Nissan 2026 Sentra maintenance schedule page",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "severeMiles": 10000,
+        "severeMonths": 12,
+        "severeWhen": [
+          "The severe conditions listed in your Nissan or Infiniti service guide"
+        ]
+      },
+      {
+        "make": "Nissan",
+        "model": "Pathfinder",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Nissan 2026 Pathfinder maintenance schedule page",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "severeMiles": 10000,
+        "severeMonths": 12,
+        "severeWhen": [
+          "The severe conditions listed in your Nissan or Infiniti service guide"
+        ]
+      },
+      {
+        "make": "Nissan",
+        "model": "Rogue Plug-in Hybrid",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Nissan 2026 Rogue Plug-in Hybrid maintenance schedule page",
+        "normalMiles": 30000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Nissan",
+        "model": "Murano",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Nissan 2026 Murano maintenance schedule page",
+        "normalMiles": 15000,
+        "normalMonths": 24,
+        "severeMiles": 7500,
+        "severeMonths": 12,
+        "severeWhen": [
+          "The severe conditions listed in your Nissan or Infiniti service guide"
+        ]
+      },
+      {
+        "make": "Nissan",
+        "model": "Kicks",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Nissan 2026 Kicks maintenance schedule page",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "severeMiles": 10000,
+        "severeMonths": 12,
+        "severeWhen": [
+          "The severe conditions listed in your Nissan or Infiniti service guide"
+        ]
+      },
+      {
+        "make": "Nissan",
+        "model": "Frontier",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Nissan 2026 Frontier maintenance schedule page",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "severeMiles": 10000,
+        "severeMonths": 12,
+        "severeWhen": [
+          "The severe conditions listed in your Nissan or Infiniti service guide"
+        ]
+      },
+      {
+        "make": "Nissan",
+        "model": "Armada",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Nissan 2026 Armada maintenance schedule page",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "severeMiles": 10000,
+        "severeMonths": 12,
+        "severeWhen": [
+          "The severe conditions listed in your Nissan or Infiniti service guide"
+        ]
+      },
+      {
+        "make": "Nissan",
+        "model": "Z",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Nissan 2026 Z maintenance schedule page",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "severeMiles": 10000,
+        "severeMonths": 12,
+        "severeWhen": [
+          "The severe conditions listed in your Nissan or Infiniti service guide"
+        ]
+      },
+      {
+        "make": "Nissan",
+        "model": "Versa",
+        "years": "2025",
+        "item": "brake-fluid",
+        "source": "Nissan 2025 Versa maintenance schedule page",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "severeMiles": 10000,
+        "severeMonths": 12,
+        "severeWhen": [
+          "The severe conditions listed in your Nissan or Infiniti service guide"
+        ]
+      },
+      {
+        "make": "Nissan",
+        "model": "Leaf",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Nissan 2026 Leaf maintenance schedule page",
+        "normalMiles": 30000,
+        "normalMonths": 24,
+        "severeMiles": 15000,
+        "severeMonths": 12,
+        "severeWhen": [
+          "The severe conditions listed in your Nissan or Infiniti service guide"
+        ]
+      },
+      {
+        "make": "Infiniti",
+        "model": "QX60",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Infiniti 2026 QX60 maintenance schedule page",
+        "normalMiles": 15000,
+        "normalMonths": 24,
+        "severeMiles": 7500,
+        "severeMonths": 12,
+        "severeWhen": [
+          "The severe conditions listed in your Nissan or Infiniti service guide"
+        ]
+      },
+      {
+        "make": "Infiniti",
+        "model": "QX80",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Infiniti 2026 QX80 maintenance schedule page",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "severeMiles": 10000,
+        "severeMonths": 12,
+        "severeWhen": [
+          "The severe conditions listed in your Nissan or Infiniti service guide"
+        ]
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Mazda 2026 CX-5 schedule PDF",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "severeMonths": 12
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Mazda 2027 CX-5 schedule PDF",
+        "normalMiles": 20000,
+        "normalMonths": 24,
+        "severeMonths": 12
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50 Hybrid",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Mazda 2026 CX-50 Hybrid schedule PDF",
+        "normalMiles": 20000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Mazda 2026 CX-70 schedule PDF",
+        "normalMiles": 20000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-70 PHEV",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Mazda 2026 CX-70 PHEV schedule PDF",
+        "normalMiles": 20000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Mazda 2026 CX-90 schedule PDF",
+        "normalMiles": 20000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-90 PHEV",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Mazda 2026 CX-90 PHEV schedule PDF",
+        "normalMiles": 20000,
+        "normalMonths": 24
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-5",
+        "years": "2025",
+        "item": "brake-fluid",
+        "source": "Mazda 2025 CX-5 schedule PDF",
+        "noService": true,
+        "note": "This schedule lists a fluid level check and no scheduled change. Ask a dealer for a moisture or strip test if the fluid is old."
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-30",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Mazda 2026 CX-30 schedule PDF",
+        "noService": true,
+        "note": "This schedule lists a fluid level check and no scheduled change. Ask a dealer for a moisture or strip test if the fluid is old."
+      },
+      {
+        "make": "Mazda",
+        "model": "Mazda3",
+        "years": "2025",
+        "item": "brake-fluid",
+        "source": "Mazda 2025 Mazda3 schedule PDF",
+        "noService": true,
+        "note": "This schedule lists a fluid level check and no scheduled change. Ask a dealer for a moisture or strip test if the fluid is old."
+      },
+      {
+        "make": "Mazda",
+        "model": "CX-50",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Mazda 2026 CX-50 schedule PDF",
+        "noService": true,
+        "note": "This schedule lists a fluid level check and no scheduled change. Ask a dealer for a moisture or strip test if the fluid is old."
+      },
+      {
+        "make": "Mazda",
+        "model": "MX-5 Miata",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Mazda 2026 MX-5 Miata schedule PDF",
+        "noService": true,
+        "note": "This schedule lists a fluid level check and no scheduled change. Ask a dealer for a moisture or strip test if the fluid is old."
+      },
+      {
+        "make": "Volkswagen",
+        "model": "Atlas",
+        "years": "2025",
+        "item": "brake-fluid",
+        "source": "Volkswagen 2025 US maintenance schedules PDF",
+        "normalMonths": 24,
+        "firstMonths": 36,
+        "note": "The first change is due 3 years after registration, then every 2 years."
+      },
+      {
+        "make": "Volkswagen",
+        "model": "Golf R",
+        "years": "2025",
+        "item": "brake-fluid",
+        "source": "Volkswagen 2025 US maintenance schedules PDF",
+        "normalMonths": 24,
+        "firstMonths": 36,
+        "note": "The first change is due 3 years after registration, then every 2 years."
+      },
+      {
+        "make": "Volkswagen",
+        "model": "GTI",
+        "years": "2025",
+        "item": "brake-fluid",
+        "source": "Volkswagen 2025 US maintenance schedules PDF",
+        "normalMonths": 24,
+        "firstMonths": 36,
+        "note": "The first change is due 3 years after registration, then every 2 years."
+      },
+      {
+        "make": "Volkswagen",
+        "model": "Jetta",
+        "years": "2025",
+        "item": "brake-fluid",
+        "source": "Volkswagen 2025 US maintenance schedules PDF",
+        "normalMonths": 24,
+        "firstMonths": 36,
+        "note": "The first change is due 3 years after registration, then every 2 years."
+      },
+      {
+        "make": "Volkswagen",
+        "model": "Taos",
+        "years": "2025",
+        "item": "brake-fluid",
+        "source": "Volkswagen 2025 US maintenance schedules PDF",
+        "normalMonths": 24,
+        "firstMonths": 36,
+        "note": "The first change is due 3 years after registration, then every 2 years."
+      },
+      {
+        "make": "Volkswagen",
+        "model": "Tiguan",
+        "years": "2025",
+        "item": "brake-fluid",
+        "source": "Volkswagen 2025 US maintenance schedules PDF",
+        "normalMonths": 24,
+        "firstMonths": 36,
+        "note": "The first change is due 3 years after registration, then every 2 years."
+      },
+      {
+        "make": "Volkswagen",
+        "model": "Electric models",
+        "years": "2025",
+        "item": "brake-fluid",
+        "source": "Volkswagen 2025 US maintenance schedules PDF",
+        "normalMonths": 24,
+        "firstMonths": 36,
+        "note": "The first change is due 3 years after registration, then every 2 years."
+      },
+      {
+        "make": "Ford",
+        "model": "F-150",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Ford 2027 F-150 owner's manual",
+        "normalMonths": 36
+      },
+      {
+        "make": "Ford",
+        "model": "Maverick",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Ford 2027 Maverick owner's manual",
+        "normalMonths": 36
+      },
+      {
+        "make": "Ford",
+        "model": "Maverick Hybrid",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Ford 2027 Maverick owner's manual",
+        "normalMonths": 36
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco Sport",
+        "years": "2027",
+        "item": "brake-fluid",
+        "source": "Ford 2027 Bronco Sport owner's manual",
+        "normalMonths": 36
+      },
+      {
+        "make": "Chevrolet",
+        "model": "Equinox",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "GM 2026 Equinox owner's manual",
+        "normalMonths": 60
+      },
+      {
+        "make": "Chevrolet",
+        "model": "Blazer",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "GM 2026 Blazer owner's manual",
+        "normalMonths": 60
+      },
+      {
+        "make": "Chevrolet",
+        "model": "Colorado",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "GM 2026 Colorado owner's manual",
+        "normalMonths": 60
+      },
+      {
+        "make": "GMC",
+        "model": "Sierra 1500",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "GM 2026 Sierra 1500 owner's manual",
+        "normalMonths": 60
+      },
+      {
+        "make": "Subaru",
+        "model": "All gas models",
+        "years": "2025",
+        "item": "brake-fluid",
+        "source": "Subaru 2025 warranty and maintenance booklet",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": [
+          "High humidity areas",
+          "Mountainous areas"
+        ]
+      },
+      {
+        "make": "Subaru",
+        "model": "Hybrid models",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Subaru 2026 hybrid warranty and maintenance booklet",
+        "normalMiles": 30000,
+        "normalMonths": 30,
+        "severeMiles": 15000,
+        "severeMonths": 15,
+        "severeWhen": [
+          "High humidity areas",
+          "Mountainous areas"
+        ]
+      },
+      {
+        "make": "Ram",
+        "model": "1500",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Ram 2026 1500 owner's handbook",
+        "normalMonths": 24
+      },
+      {
+        "make": "Jeep",
+        "model": "Grand Cherokee",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Jeep 2026 Grand Cherokee owner's handbook",
+        "noService": true,
+        "note": "This schedule lists a fluid level check and no scheduled change. Ask a dealer for a moisture or strip test if the fluid is old."
+      },
+      {
+        "make": "Jeep",
+        "model": "Wrangler",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Jeep 2026 Wrangler owner's handbook",
+        "noService": true,
+        "note": "This schedule lists a fluid level check and no scheduled change. Ask a dealer for a moisture or strip test if the fluid is old."
+      },
+      {
+        "make": "Tesla",
+        "model": "Model 3",
+        "years": "2026",
+        "item": "brake-fluid",
+        "source": "Tesla Model 3 do-it-yourself guide, service intervals",
+        "normalMonths": 48,
+        "note": "Tesla asks for a test at this point. Replace the fluid only if the test strip calls for it."
+      }
+    ],
+    "make": "Nissan",
+    "model": "Rogue",
+    "driving": "normal",
+    "lastMiles": 30000,
+    "monthsAgo": 20,
+    "odometer": 41000,
+    "milesPerMonth": 1000
+  },
+  "sections": [
+    {
+      "heading": "How often should brake fluid be changed?",
+      "content": "<p>Follow your maker's time limit, and its mileage limit if there is one. Across 11 makers with a fixed rule, the median limit is 30 months, and 5 of them use 24 months on at least some models.</p><p>Three pieces of information decide your date: the car, the last change, and your miles. Many owners do not know the last change. If the service record is silent, count from the date the car was first registered. Choose your model, and switch the driving type to severe if your manual's list fits you.</p>"
+    },
+    {
+      "heading": "Which makers change brake fluid soonest?",
+      "content": "<p>Nissan, Infiniti and Ram change it soonest, at 24 months. Mazda matches them on 7 of its 12 entries and lists no change on the other 5. Volkswagen joins them after a first change at 36 months. GM waits longest, at 60 months.</p><figure class=\"diagram\"><img src=\"/assets/images/brake-fluid-change-interval-diagram.webp\" alt=\"Diagram: longest time between brake fluid changes. GM 60 months; Hyundai, Kia and Genesis 48; Ford 36; Subaru 30; Volkswagen 24 after a first change at 36; Nissan, Infiniti and Ram 24, and Mazda 24 on 7 of its 12 entries. The median of 11 makers is 30 months.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Months are the time limit in normal use. Several makers add a mileage limit that can come first.</figcaption></figure><p>The split does not follow vehicle type. Four compact SUVs of about the same size have four different answers: 24 months for the Nissan Rogue and 2026 Mazda CX-5, 36 for the Ford Bronco Sport, 48 for the Hyundai Tucson and Kia Sportage, and 60 for the Chevrolet Equinox. Engine type matters little too. Hyundai uses the same 48 months for its gas, hybrid and electric models.</p><p>Mazda even disagrees with itself. The 2025 CX-5 schedule lists a fluid level check and no change. The 2026 CX-5 schedule asks for new fluid every second service. Our <a href=\"/mazda-maintenance-schedule/\">Mazda schedule page</a> shows what else moved that year.</p>"
+    },
+    {
+      "heading": "What is the brake fluid interval for your car?",
+      "content": "<p>The table groups all 80 entries. Limits are \"whichever comes first\" where both miles and months appear.</p><div class=\"scroll\"><table><thead><tr><th>Maker and models</th><th>Normal use</th><th>Severe use</th></tr></thead><tbody><tr><td>Nissan Rogue, Murano; Infiniti QX60</td><td>15,000 miles or 24 months</td><td>7,500 miles or 12 months</td></tr><tr><td>Nissan Altima, Sentra, Kicks, Pathfinder, Armada, Z; Infiniti QX80</td><td>20,000 miles or 24 months</td><td>10,000 miles or 12 months</td></tr><tr><td>Nissan Frontier, Versa (2025)</td><td>30,000 miles or 24 months</td><td>10,000 miles or 12 months</td></tr><tr><td>Nissan Leaf</td><td>30,000 miles or 24 months</td><td>15,000 miles or 12 months</td></tr><tr><td>Nissan Rogue Plug-in Hybrid</td><td>30,000 miles or 24 months</td><td>Same</td></tr><tr><td>Mazda CX-5 (2026, 2027)</td><td>20,000 miles or 24 months</td><td>Every year</td></tr><tr><td>Mazda CX-50 Hybrid, CX-70, CX-90</td><td>20,000 miles or 24 months</td><td>No separate number</td></tr><tr><td>Mazda CX-5 (2025), CX-30, CX-50, MX-5, Mazda3 (2025)</td><td>Level check only</td><td>Level check only</td></tr><tr><td>Ram 1500</td><td>24 months, no mileage limit</td><td>No separate number</td></tr><tr><td>Volkswagen gas and electric models</td><td>First at 36 months, then every 24</td><td>No separate number</td></tr><tr><td>Subaru gas and hybrid models</td><td>30,000 miles or 30 months</td><td>15,000 miles or 15 months</td></tr><tr><td>Ford F-150, Maverick, Bronco Sport</td><td>36 months</td><td>No separate number</td></tr><tr><td>Hyundai, Kia and Genesis, all but one</td><td>48,000 miles or 48 months</td><td>No separate number</td></tr><tr><td>Hyundai Ioniq 6 (2025)</td><td>60,000 miles or 48 months</td><td>No separate number</td></tr><tr><td>Chevrolet Equinox, Blazer, Colorado; GMC Sierra 1500</td><td>60 months</td><td>No separate number</td></tr><tr><td>Tesla Model 3</td><td>Test every 48 months, replace if needed</td><td>Test more often</td></tr><tr><td>BMW</td><td>The car shows a date</td><td>The car shows a date</td></tr><tr><td>Jeep Wrangler, Grand Cherokee</td><td>Level check only</td><td>Level check only</td></tr></tbody></table></div><p>Of the entries, 56 set miles and months, 16 set months only, and 7 list a level check without a change. 32 of the 33 Hyundai, Kia and Genesis entries share one rule. The exception is the Ioniq 6.</p><p>A schedule without a change is not a promise that the fluid lasts forever. Ask the dealer what the workshop manual says for your model, and get the fluid tested if its age is unknown.</p>{{product:click-torque-wrench}}"
+    },
+    {
+      "heading": "Do miles or years run out first?",
+      "content": "<p>It depends on how your yearly miles compare with the break-even point. Divide the mileage limit by the years. A Nissan Rogue breaks even at 7,500 miles a year, so anyone who drives more than that hits the miles first. A Hyundai or Kia breaks even at 12,000.</p><div class=\"scroll\"><table><thead><tr><th>Schedule</th><th>Miles a year where both limits meet</th><th>Changes in 10 years at 12,000 miles a year</th></tr></thead><tbody><tr><td>Nissan Rogue, 15,000 miles or 24 months</td><td>7,500</td><td>8</td></tr><tr><td>Nissan Altima, 20,000 miles or 24 months</td><td>10,000</td><td>6</td></tr><tr><td>Nissan Leaf, 30,000 miles or 24 months</td><td>15,000</td><td>5</td></tr><tr><td>Subaru, 30,000 miles or 30 months</td><td>12,000</td><td>4</td></tr><tr><td>Hyundai and Kia, 48,000 miles or 48 months</td><td>12,000</td><td>2</td></tr><tr><td>Ram 1500, 24 months</td><td>Time only</td><td>5</td></tr><tr><td>Volkswagen, 36 then 24 months</td><td>Time only</td><td>4</td></tr><tr><td>Ford, 36 months</td><td>Time only</td><td>3</td></tr><tr><td>GM, 60 months</td><td>Time only</td><td>2</td></tr></tbody></table></div><p>Over ten years at 12,000 miles a year, the Rogue schedule asks for 8 changes and the GM schedule for 2 (our arithmetic). Ram says so outright: its interval is \"time based only, mileage intervals do not apply.\" For a car that sits a lot, the calendar decides almost everywhere. That is the same pattern we found for <a href=\"/oil-change-interval/\">oil change intervals</a>.</p>"
+    },
+    {
+      "heading": "How often is a change needed in humid or mountain areas?",
+      "content": "<p>Every 12 to 15 months, on nearly all models with a severe number. Subaru halves its interval to 15,000 miles or 15 months for high humidity or mountainous areas. Nissan drops to 12 months, except on the Rogue Plug-in Hybrid, which stays at 30,000 miles or 24 months. The 2026 Mazda CX-5 asks for a change every year.</p><p>At that pace a severe-use Rogue needs 16 changes in ten years at 12,000 miles a year, because 7,500 miles go by in 7.5 months. Hyundai, Kia, Ford, GM and Volkswagen print no separate brake fluid number for severe use. Tesla says towing, mountain descents and hot, humid places may call for more frequent checks.</p><p>Long descents heat the fluid most. A lower gear takes part of that load, as our page on <a href=\"/does-engine-braking-save-fuel-or-waste-gas/\">engine braking</a> shows. A caliper that sticks also keeps one corner hot, so read <a href=\"/how-sticking-brake-caliper-ruins-gas-mileage/\">the signs of a sticking caliper</a> if one wheel smells or pulls.</p>{{product:maxxhaul-70472-wheel-chocks}}"
+    },
+    {
+      "heading": "Why does brake fluid go bad, and which DOT grade is right?",
+      "content": "<p>Brake fluid takes up water, and water lowers its boiling point. Ford's manual says the absorbed water \"degrades the effectiveness of the brake fluid.\" Federal standard 49 CFR 571.116 sets two minimum boiling points for each grade, one new and one after a humidity test.</p><div class=\"scroll\"><table><thead><tr><th>Grade</th><th>New fluid, at least</th><th>After taking up water, at least</th><th>Drop</th></tr></thead><tbody><tr><td>DOT 3</td><td>401°F</td><td>284°F</td><td>117°F</td></tr><tr><td>DOT 4</td><td>446°F</td><td>311°F</td><td>135°F</td></tr><tr><td>DOT 5 (silicone) and DOT 5.1</td><td>500°F</td><td>356°F</td><td>144°F</td></tr></tbody></table></div><p>Wet DOT 4 may boil 135°F earlier than new DOT 4 and still meet the standard. Boiling fluid makes vapor, and vapor squeezes where fluid does not, so the pedal goes soft.</p><p>Use the grade on the reservoir cap or in the manual. Ford asks for DOT 4 Low Viscosity in the 2027 Maverick, GM for its approved DOT 4, and Jeep for DOT 3 in the Grand Cherokee. Tesla approves one DOT 4 fluid even though its cap reads DOT 3. Silicone DOT 5 is a different fluid, so never pour it into a system that asks for DOT 3, 4 or 5.1.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We took the brake fluid line from 80 model entries in US owner's manuals, maintenance booklets and maker schedule pages, mostly model years 2025 to 2027. The read dates run from December 25, 2026 to January 1, 2027. One entry is one model, or one booklet when a maker prints a single table for all models.</p><p>Months are the printed time limit in normal use. For Mazda, the chart marks a change at every second service, which equals 20,000 miles or 24 months at the longest service gap. The ten-year counts assume 12,000 miles a year and a change on the exact limit.</p><p>Missing: Toyota, Lexus, Honda, Acura and Volvo, because their owner sites refuse automated requests. Ask your dealer or open your own manual for those. The 2026 Nissan Ariya page had no data when we opened it. BMW is in the table but not in the counts, since the car shows the date itself.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/brake-fluid-change-interval-infographic.webp",
+    "width": 1200,
+    "height": 3246,
+    "alt": "Infographic: brake fluid change interval by maker. GM 60 months, Hyundai, Kia and Genesis 48, Ford 36, Subaru 30, Nissan, Ram, Volkswagen and some Mazda models 24. The median of 11 makers is 30 months. DOT 4 must boil at 446°F or more when new and 311°F after taking up water.",
+    "caption": "Brake fluid time limits, ten-year change counts and federal boiling points."
+  },
+  "faqs": [
+    {
+      "question": "What happens if you never change brake fluid?",
+      "answer": "The fluid keeps taking up water and its boiling point falls. GM's manual says old fluid can lead to longer stopping distance, and Ford's says braking performance can degrade. Both set a fixed interval for that reason: five years at GM and three years at Ford."
+    },
+    {
+      "question": "Do electric cars need brake fluid changes?",
+      "answer": "Yes, in most schedules we read. Hyundai lists 48 months for the Ioniq 5 and Kona Electric, Nissan 24 months for the Leaf, and Volkswagen 36 months first and then every 24 months. Tesla asks for a fluid test every 4 years and a change only if needed."
+    },
+    {
+      "question": "Is a brake fluid flush the same as a brake fluid change?",
+      "answer": "Shops often use both words for replacing old fluid with new. Ask how it is done. A 2024 Mazda dealer bulletin says flushing should only be performed when a Mazda publication calls for it, and warns that contaminated fluid from flushing machines may damage the brake system."
+    },
+    {
+      "question": "Can you top up brake fluid instead of changing it?",
+      "answer": "Topping up does not remove the water in the old fluid. A low level is also a warning. GM's manual gives only two reasons for it: normal brake lining wear or a leak. Have the pads and lines checked before you add anything."
+    },
+    {
+      "question": "Can you tell by the color that brake fluid needs changing?",
+      "answer": "Not reliably. New DOT 3, DOT 4 and DOT 5.1 fluid may be anything from colorless to amber under the federal standard. Tesla uses a test strip instead: darker than the 100 PPM sample calls for a flush, and 30 PPM or lighter means a new check in 4 years."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Nissan: 2026 Rogue brake fluid schedule",
+      "url": "https://maintenance-schedules.nissanusa.com/maintenance-schedules/2026/rogue/components/brake-fluid/"
+    },
+    {
+      "name": "Chevrolet: 2026 Equinox owner's manual (PDF)",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/equinox/26_CHEV_Equinox_OM_en_US_U_18951079B_2025JUN20_2P.pdf"
+    },
+    {
+      "name": "Ford: 2027 Maverick owner's manual (PDF)",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Maverick-OM-EN-US-V1.pdf"
+    },
+    {
+      "name": "Subaru: 2025 warranty and maintenance booklet (PDF)",
+      "url": "https://techinfo.subaru.com/stis/doc/warrantyBooklet/2025_war-_and_maint_112823b.pdf"
+    },
+    {
+      "name": "Ram: 2026 Ram 1500 owner's handbook (PDF)",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Ram/1500/104302_26_DT_OH_EN_USC_DIGITAL_E3.pdf"
+    },
+    {
+      "name": "Tesla: Model 3 maintenance service intervals",
+      "url": "https://service.tesla.com/docs/Public/diy/model3/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html"
+    },
+    {
+      "name": "49 CFR 571.116, Standard No. 116, motor vehicle brake fluids",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol6/pdf/CFR-2025-title49-vol6-sec571-116.pdf"
+    },
+    {
+      "name": "Get Eco Driver arithmetic: medians, break-even miles and ten-year counts"
+    }
+  ]
+}

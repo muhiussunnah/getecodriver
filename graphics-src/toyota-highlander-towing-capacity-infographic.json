@@ -1,0 +1,121 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/toyota-highlander-towing-capacity-infographic.webp",
+  "slug": "toyota-highlander-towing-capacity",
+  "kicker": "Toyota Highlander",
+  "title": "Gas or hybrid: the towing trade",
+  "subtitle": "What Toyota's two tow ratings mean for the trailer, the family and the gas bill.",
+  "hero": {
+    "value": "$656",
+    "label": "more gas a year for the Highlander that tows 5,000 pounds instead of 3,500",
+    "note": "2026 all-wheel drive, 24 MPG against 35 MPG, 15,000 miles, no trailer."
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "The two Highlanders",
+      "icon": "car",
+      "left": {
+        "title": "Gas 2.4 turbo",
+        "icon": "drop",
+        "value": "5,000 lb",
+        "points": [
+          "24 MPG combined",
+          "$2,086 of gas a year",
+          "500 lb on the hitch at 10%"
+        ]
+      },
+      "right": {
+        "title": "Hybrid 2.5",
+        "icon": "spark",
+        "value": "3,500 lb",
+        "points": [
+          "35 MPG combined",
+          "$1,431 of gas a year",
+          "350 lb on the hitch at 10%"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "The hybrid that does both",
+      "icon": "spark",
+      "items": [
+        {
+          "value": "5,000 lb",
+          "label": "Grand Highlander Hybrid MAX tow rating",
+          "icon": "car",
+          "tone": "green"
+        },
+        {
+          "value": "27 MPG",
+          "label": "combined, 4 more than the gas AWD model",
+          "icon": "drop",
+          "tone": "blue"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Payload left at the full rating",
+      "icon": "layers",
+      "columns": [
+        "Version",
+        "Payload",
+        "After the hitch"
+      ],
+      "rows": [
+        [
+          "2024 XLE gas, FWD",
+          "1,671 lb",
+          "1,171 lb"
+        ],
+        [
+          "2020 Platinum V6, AWD",
+          "1,485 lb",
+          "985 lb"
+        ],
+        [
+          "2024 XLE Hybrid, FWD",
+          "1,595 lb",
+          "1,245 lb"
+        ],
+        [
+          "2024 Grand Highlander MAX",
+          "1,420 lb",
+          "920 lb"
+        ]
+      ],
+      "note": "Gross rating minus curb weight. Seven people of 150 lb weigh 1,050 lb."
+    },
+    {
+      "type": "steps",
+      "title": "Highlander tow ratings over time",
+      "icon": "clock",
+      "items": [
+        {
+          "title": "2010 to 2012",
+          "text": "V6 5,000 lb and four-cylinder 3,500 lb, each with an optional tow package."
+        },
+        {
+          "title": "2013 to 2016",
+          "text": "The V6 package becomes standard. The four-cylinder package is gone."
+        },
+        {
+          "title": "2020 to 2026",
+          "text": "Gas 5,000 lb, hybrid 3,500 lb."
+        },
+        {
+          "title": "2028",
+          "text": "Electric only. No tow rating in Toyota's release."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Toyota brochures 2020-2024",
+    "Toyota USA Newsroom",
+    "EPA and DOE data, Nov 29, 2026",
+    "AAA, Dec 31, 2026"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ram-2500-towing-capacity-infographic.webp",
+  "slug": "ram-2500-towing-capacity",
+  "kicker": "Ram 2500",
+  "title": "20,000 pounds, if the payload agrees",
+  "subtitle": "What the 2027 Ram chart gives each engine, and what is left when a fifth wheel sits in the bed.",
+  "hero": {
+    "value": "4,853",
+    "label": "more pounds of fifth wheel for the gas truck than for the diesel",
+    "note": "Crew Cab 4x4, 10,000-lb gross rating, 15% pin weight."
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "Two engines, one truck",
+      "icon": "car",
+      "left": {
+        "title": "6.4 HEMI, 4.10 axle",
+        "icon": "drop",
+        "value": "17,120 lb",
+        "points": [
+          "Payload 3,310 lb",
+          "429 lb-ft of torque",
+          "Regular gas, 87 octane"
+        ]
+      },
+      "right": {
+        "title": "6.7 Cummins",
+        "icon": "spark",
+        "value": "19,570 lb",
+        "points": [
+          "Payload 2,240 lb",
+          "1,075 lb-ft of torque",
+          "Ultra-low sulfur diesel"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "The gross rating decides",
+      "icon": "layers",
+      "columns": [
+        "Cummins Crew 4x4",
+        "Payload",
+        "Fifth wheel"
+      ],
+      "rows": [
+        [
+          "9,900 lb",
+          "2,150 lb",
+          "11,667 lb"
+        ],
+        [
+          "10,000 lb",
+          "2,240 lb",
+          "12,267 lb"
+        ],
+        [
+          "11,040 lb",
+          "3,280 lb",
+          "19,200 lb"
+        ]
+      ],
+      "note": "15% of the trailer on the truck, 400 lb of people and gear aboard."
+    },
+    {
+      "type": "stats",
+      "title": "Before you order",
+      "icon": "check",
+      "items": [
+        {
+          "value": "+2,200 lb",
+          "label": "trailer rating from the 4.10 axle on the HEMI",
+          "icon": "car",
+          "tone": "green"
+        },
+        {
+          "value": "46%",
+          "label": "more MPG a diesel needs to match gas",
+          "icon": "drop",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Three checks for your truck",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Read the door label",
+          "text": "It shows the payload of your truck with its options."
+        },
+        {
+          "title": "Subtract people and hitch",
+          "text": "What is left can carry the tongue or the pin."
+        },
+        {
+          "title": "Divide by the trailer share",
+          "text": "10% to 15% for a bumper pull, 15% to 25% for a fifth wheel."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Ram 2500 towing chart, 2027 (preliminary)",
+    "Chevrolet Trailering Guide 2026",
+    "AAA, Dec 31, 2026"
+  ]
+}

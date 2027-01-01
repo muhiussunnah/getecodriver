@@ -1,0 +1,57 @@
+{
+  "file": "../assets/images/jeep-wrangler-towing-capacity-diagram.webp",
+  "slug": "jeep-wrangler-towing-capacity",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Jeep Wrangler towing",
+  "title": "What four people leave for the trailer",
+  "subtitle": "2027 four-door Wrangler, 600 lb of people and gear. The lower of the tow rating and the combined weight limit",
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Heaviest trailer (pounds)",
+      "unit": "",
+      "max": 5000,
+      "items": [
+        {
+          "label": "Rubicon V6, 4.10 axle",
+          "value": 5000,
+          "text": "5,000",
+          "tone": "ok"
+        },
+        {
+          "label": "Sport V6",
+          "value": 3500,
+          "text": "3,500",
+          "tone": "neutral"
+        },
+        {
+          "label": "392 V8",
+          "value": 3500,
+          "text": "3,500",
+          "tone": "neutral"
+        },
+        {
+          "label": "Sahara 2.0 turbo",
+          "value": 3318,
+          "text": "3,318 (rated 3,500)",
+          "tone": "warn"
+        },
+        {
+          "label": "Rubicon V6, 4.56 axle",
+          "value": 3312,
+          "text": "3,312 (rated 3,500)",
+          "tone": "warn"
+        },
+        {
+          "label": "Sahara V6",
+          "value": 3253,
+          "text": "3,253 (rated 3,500)",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "Jeep 2027 Wrangler specifications; arithmetic by Get Eco Driver"
+}

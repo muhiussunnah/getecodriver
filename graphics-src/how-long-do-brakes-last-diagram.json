@@ -1,0 +1,85 @@
+{
+  "file": "../assets/images/how-long-do-brakes-last-diagram.webp",
+  "slug": "how-long-do-brakes-last",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Brake pad life",
+  "title": "Brake pad life: lab model vs owner reports",
+  "subtitle": "Miles on the odometer when pads were due. Complaint figures come from 55 NHTSA reports with a stated mileage.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Miles to new pads",
+          "unit": "miles",
+          "max": 92000,
+          "items": [
+            {
+              "label": "Plug-in, electric (Argonne)",
+              "value": 75000,
+              "text": "75,000",
+              "tone": "ok"
+            },
+            {
+              "label": "Hybrid (Argonne)",
+              "value": 66667,
+              "text": "66,667",
+              "tone": "ok"
+            },
+            {
+              "label": "Gas car (Argonne)",
+              "value": 50000,
+              "text": "50,000",
+              "tone": "teal"
+            },
+            {
+              "label": "Complaints, other cars",
+              "value": 29000,
+              "text": "29,000",
+              "tone": "warn"
+            },
+            {
+              "label": "Complaints, VW Jetta",
+              "value": 19000,
+              "text": "19,000",
+              "tone": "bad"
+            },
+            {
+              "label": "Complaints, Pathfinder",
+              "value": 19000,
+              "text": "19,000",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "20,000",
+              "label": "median miles in all 55 reports",
+              "tone": "bad"
+            },
+            {
+              "value": "42 of 55",
+              "label": "reports name only the rear pads",
+              "tone": "warn"
+            },
+            {
+              "value": "2/32 in",
+              "label": "common state limit, 1.6 mm",
+              "tone": "gray"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        2,
+        1
+      ]
+    }
+  ],
+  "source": "Argonne National Laboratory ANL/ESD-21/4; NHTSA complaints API, read January 1, 2027; our count."
+}

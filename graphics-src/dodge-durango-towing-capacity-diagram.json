@@ -1,0 +1,61 @@
+{
+  "file": "../assets/images/dodge-durango-towing-capacity-diagram.webp",
+  "slug": "dodge-durango-towing-capacity",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Dodge Durango towing",
+  "title": "With 700 lb on board, the 1,500 lb gap disappears",
+  "subtitle": "Rated trailer weight, and what payload still allows with 700 lb of people and gear (10% on the hitch)",
+  "blocks": [
+    {
+      "type": "table",
+      "title": "2027 models, and the last V6 (2026)",
+      "columns": [
+        "Version",
+        "Rated",
+        "With 700 lb inside",
+        "Gas a year"
+      ],
+      "rows": [
+        [
+          "GT 3.6 V6",
+          "6,200 lb",
+          "6,200 lb",
+          "$2,504"
+        ],
+        [
+          "GT HEMI 5.7",
+          "7,200 lb",
+          "6,500 lb",
+          "$3,422"
+        ],
+        [
+          "GT HEMI 5.7 + Tow N Go",
+          "8,700 lb",
+          "6,500 lb",
+          "$3,422"
+        ],
+        [
+          "R/T 392 6.4",
+          "8,700 lb",
+          "7,010 lb",
+          "$4,261"
+        ],
+        [
+          "SRT Hellcat 6.2",
+          "8,700 lb",
+          "8,700 lb",
+          "$4,917"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Turning point",
+      "text": "Above 630 lb of people and cargo, the Tow N Go Package adds nothing on paper.",
+      "tone": "warn"
+    }
+  ],
+  "source": "Dodge 2026 and 2027 specifications, EPA combined MPG, AAA prices Dec 31, 2026; arithmetic by Get Eco Driver"
+}

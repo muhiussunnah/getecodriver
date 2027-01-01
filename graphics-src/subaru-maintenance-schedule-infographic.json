@@ -1,0 +1,113 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/subaru-maintenance-schedule-infographic.webp",
+  "slug": "subaru-maintenance-schedule",
+  "kicker": "Subaru service",
+  "title": "Subaru maintenance schedule",
+  "subtitle": "From Subaru of America's own booklets",
+  "hero": {
+    "value": "6,000 miles",
+    "label": "or 6 months between oil changes",
+    "note": "3,000 miles or 3 months in severe use"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "icon": "clock",
+      "tone": "blue",
+      "title": "Normal use, 2023 to 2025 gas models",
+      "columns": [
+        "Job",
+        "Interval"
+      ],
+      "rows": [
+        [
+          "Cabin air filter",
+          "12,000 mi or 12 months"
+        ],
+        [
+          "Engine air filter, brake fluid",
+          "30,000 mi or 30 months"
+        ],
+        [
+          "Spark plugs",
+          "60,000 mi or 60 months"
+        ],
+        [
+          "Fuel filter",
+          "72,000 mi or 72 months"
+        ],
+        [
+          "CVT fluid",
+          "Check at 36,000, then every 30,000"
+        ],
+        [
+          "Coolant, first change",
+          "137,500 mi or 11 years"
+        ]
+      ]
+    },
+    {
+      "type": "compare",
+      "icon": "alert",
+      "tone": "red",
+      "title": "CVT fluid",
+      "left": {
+        "title": "Normal use",
+        "icon": "eye",
+        "points": [
+          "Inspect at set miles",
+          "No replacement mileage printed"
+        ]
+      },
+      "right": {
+        "title": "Repeated towing",
+        "icon": "alert",
+        "points": [
+          "Replace the fluid",
+          "Every 24,855 miles"
+        ]
+      }
+    },
+    {
+      "type": "bars",
+      "icon": "car",
+      "tone": "navy",
+      "title": "Replacement jobs in 120,000 miles",
+      "unit": "jobs",
+      "max": 90,
+      "items": [
+        {
+          "label": "CVT model, towing",
+          "value": 73,
+          "text": "73"
+        },
+        {
+          "label": "BRZ automatic",
+          "value": 44,
+          "text": "44"
+        },
+        {
+          "label": "CVT model, normal",
+          "value": 41,
+          "text": "41"
+        },
+        {
+          "label": "Solterra (2023)",
+          "value": 6,
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "icon": "info",
+      "tone": "amber",
+      "title": "Months count too",
+      "text": "Under 12,000 miles a year, the calendar sets every gas-model visit."
+    }
+  ],
+  "sources": [
+    "Subaru of America booklets, 2023 to 2026"
+  ]
+}

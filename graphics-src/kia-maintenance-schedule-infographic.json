@@ -1,0 +1,128 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/kia-maintenance-schedule-infographic.webp",
+  "slug": "kia-maintenance-schedule",
+  "kicker": "Kia service",
+  "title": "Kia maintenance schedule",
+  "subtitle": "What Kia's US web manuals ask for, by engine",
+  "hero": {
+    "value": "8,000 miles",
+    "label": "or 12 months per visit",
+    "note": "The same step in all 25 model and engine entries we read"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "icon": "clock",
+      "tone": "blue",
+      "title": "Normal schedule",
+      "columns": [
+        "Job",
+        "Replace every"
+      ],
+      "rows": [
+        [
+          "Engine oil and filter",
+          "8,000 mi or 12 mo"
+        ],
+        [
+          "Cabin air filter",
+          "16,000 mi or 24 mo"
+        ],
+        [
+          "Engine air filter",
+          "24,000 mi or 36 mo"
+        ],
+        [
+          "Brake fluid",
+          "48,000 mi or 48 mo"
+        ],
+        [
+          "Spark plugs, turbo",
+          "48,000 mi"
+        ],
+        [
+          "Spark plugs, non-turbo",
+          "96,000 mi"
+        ],
+        [
+          "Coolant, first change",
+          "120,000 mi or 120 mo"
+        ]
+      ]
+    },
+    {
+      "type": "bars",
+      "icon": "gear",
+      "tone": "navy",
+      "title": "Replacement jobs in the first 96,000 miles",
+      "unit": "jobs",
+      "max": 36,
+      "items": [
+        {
+          "label": "Plug-in hybrid, turbo",
+          "value": 30,
+          "text": "30"
+        },
+        {
+          "label": "Hybrid, turbo",
+          "value": 27,
+          "text": "27"
+        },
+        {
+          "label": "Gas, turbo",
+          "value": 26,
+          "text": "26"
+        },
+        {
+          "label": "Gas, non-turbo",
+          "value": 25,
+          "text": "25"
+        },
+        {
+          "label": "EV6 or EV9",
+          "value": 8,
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "icon": "alert",
+      "tone": "red",
+      "title": "Severe use",
+      "columns": [
+        "Job",
+        "Replace every"
+      ],
+      "rows": [
+        [
+          "Engine oil and filter",
+          "5,000 mi or 6 mo"
+        ],
+        [
+          "Hybrid starter belt",
+          "30,000 mi or 24 mo"
+        ],
+        [
+          "Automatic or IVT fluid",
+          "56,000 mi"
+        ],
+        [
+          "EV reduction gear fluid",
+          "72,000 mi"
+        ]
+      ]
+    },
+    {
+      "type": "fact",
+      "icon": "check",
+      "tone": "green",
+      "title": "After 10 years or 100,000 miles",
+      "text": "Kia recommends the severe schedule for an older car, whatever the driving."
+    }
+  ],
+  "sources": [
+    "Kia US web owner's manuals, 2024 to 2027"
+  ]
+}
