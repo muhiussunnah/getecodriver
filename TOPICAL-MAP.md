@@ -18,155 +18,326 @@ Machine-readable source: `src/content/topical-map.json` (build.js reads it for h
 ### Fuel-saving driving habits (pillar: fuel-economy-and-hypermiling, 10 articles)
 
 - **Lead:** `how-to-get-better-gas-mileage`
-- `coasting-in-neutral-vs-in-gear-fuel-consumption` (scheduled 2026-12-15)
+- `coasting-in-neutral-vs-in-gear-fuel-consumption`
 - `does-cruise-control-save-gas-in-hilly-terrain`
 - `does-cruise-control-waste-gas`
-- `does-drafting-a-semi-truck-save-gas-safely` (scheduled 2026-12-12)
+- `does-drafting-a-semi-truck-save-gas-safely`
 - `does-engine-braking-save-fuel-or-waste-gas` (scheduled 2027-02-02)
-- `fuel-efficiency-differences-between-eco-mode-and-normal` (scheduled 2026-12-19)
-- `how-much-does-idling-your-car-waste-gas` (scheduled 2026-12-22)
+- `fuel-efficiency-differences-between-eco-mode-and-normal`
+- `how-much-does-idling-your-car-waste-gas`
 - `pulse-and-glide-driving`
-- `pulse-and-glide-driving-technique-explained-with-automatic` (scheduled 2026-12-06)
+- `pulse-and-glide-driving-technique-explained-with-automatic`
 
 ### Speed, load and aerodynamic drag (pillar: fuel-economy-and-hypermiling, 8 articles)
 
 - **Lead:** `most-fuel-efficient-highway-speed`
-- `best-driving-speed-for-fuel-economy-in-pickup-trucks` (scheduled 2026-12-24)
+- `best-driving-speed-for-fuel-economy-in-pickup-trucks`
 - `does-tire-width-affect-gas-mileage` (scheduled 2027-01-10)
 - `driving-70-vs-80-mph-gas-mileage-difference` (scheduled 2027-01-12)
-- `driving-with-tailgate-down-gas-mileage-mythbusters` (scheduled 2026-12-08)
-- `how-driving-uphill-and-downhill-affects-mpg` (scheduled 2026-12-23)
-- `how-much-does-ac-really-reduce-gas-mileage` (scheduled 2026-12-07)
-- `how-much-weight-does-it-take-to-reduce-mpg` (scheduled 2026-12-14)
+- `driving-with-tailgate-down-gas-mileage-mythbusters`
+- `how-driving-uphill-and-downhill-affects-mpg`
+- `how-much-does-ac-really-reduce-gas-mileage`
+- `how-much-weight-does-it-take-to-reduce-mpg`
 
-### Measuring real MPG and fuel trims (pillar: fuel-economy-and-hypermiling, 10 articles)
+### Measuring real MPG and fuel trims (pillar: fuel-economy-and-hypermiling, 14 articles)
 
-- **Lead:** `mpg-calculator` (scheduled 2026-12-08)
-- `how-to-calculate-real-mpg-without-trip-computer` (scheduled 2026-12-16)
+- **Lead:** `mpg-calculator`
 - `best-bluetooth-obd2-adapter-for-real-time-mpg-tracking` (scheduled 2027-02-07)
-- `does-premium-gas-give-better-mileage-in-regular-cars` (scheduled 2026-12-18)
+- `does-premium-gas-give-better-mileage-in-regular-cars`
+- `gallons-to-liters` (scheduled 2027-01-16)
+- `gas-cost-calculator`
 - `how-cold-weather-affects-gas-car-mpg-compared-to-ev` (scheduled 2027-01-27)
-- `how-to-read-instant-fuel-economy-on-obd2-scanner` (scheduled 2026-12-11)
+- `how-to-calculate-real-mpg-without-trip-computer`
+- `how-to-read-instant-fuel-economy-on-obd2-scanner`
 - `how-to-read-long-term-fuel-trim-on-scan-tool` (scheduled 2027-02-04)
-- `scangauge-ii-vs-scangauge-3-differences-review` (scheduled 2026-12-10)
+- `mpg-to-km-per-liter`
+- `mpg-to-l-100km`
+- `scangauge-ii-vs-scangauge-3-differences-review`
 - `why-does-my-car-get-better-mileage-in-summer-than-winter` (scheduled 2027-01-28)
-- `why-is-my-gas-mileage-getting-worse-all-of-a-sudden` (scheduled 2026-12-20)
+- `why-is-my-gas-mileage-getting-worse-all-of-a-sudden`
 
-### Home charging: Level 1, Level 2 and circuits (pillar: ev-charging-and-range, 15 articles)
+### Real MPG by vehicle (EPA data) (pillar: fuel-economy-and-hypermiling, 42 articles)
+
+- **Lead:** `most-fuel-efficient-cars`
+- `acura-mdx-mpg` (scheduled 2027-02-23)
+- `camry-hybrid-mpg`
+- `chevy-blazer-mpg` (scheduled 2027-03-06)
+- `chevy-colorado-mpg`
+- `chevy-equinox-mpg`
+- `chevy-tahoe-mpg` (scheduled 2027-03-10)
+- `chevy-trax-mpg`
+- `chrysler-pacifica-mpg` (scheduled 2027-01-21)
+- `ford-bronco-mpg` (scheduled 2027-02-18)
+- `ford-edge-mpg` (scheduled 2027-03-01)
+- `ford-escape-mpg` (scheduled 2027-01-22)
+- `ford-explorer-mpg`
+- `ford-f-150-mpg` (scheduled 2027-01-14)
+- `ford-maverick-mpg`
+- `honda-accord-hybrid-mpg`
+- `honda-civic-mpg`
+- `honda-cr-v-mpg` (scheduled 2027-01-11)
+- `honda-hr-v-mpg` (scheduled 2027-01-04)
+- `honda-odyssey-mpg`
+- `honda-pilot-mpg`
+- `honda-ridgeline-mpg`
+- `hyundai-elantra-mpg` (scheduled 2027-01-07)
+- `hyundai-kona-mpg`
+- `hyundai-tucson-hybrid-mpg`
+- `jeep-wrangler-mpg` (scheduled 2027-01-03)
+- `mazda-3-mpg` (scheduled 2027-01-26)
+- `mazda-cx-5-mpg`
+- `most-fuel-efficient-trucks`
+- `most-fuel-efficient-used-cars`
+- `nissan-altima-mpg` (scheduled 2027-01-05)
+- `prius-mpg`
+- `rav4-hybrid-mpg`
+- `subaru-mpg` (scheduled 2027-01-05)
+- `toyota-4runner-mpg`
+- `toyota-corolla-mpg` (scheduled 2027-01-17)
+- `toyota-highlander-mpg`
+- `toyota-sienna-mpg`
+- `toyota-tacoma-mpg`
+- `volkswagen-atlas-mpg` (scheduled 2027-01-02)
+- `which-honda-gets-the-best-gas-mileage` (scheduled 2027-01-07)
+- `which-toyota-gets-the-best-gas-mileage` (scheduled 2027-01-01)
+
+### Fuel grade, tank size and range (EPA and maker data) (pillar: fuel-economy-and-hypermiling, 8 articles)
+
+- **Lead:** `does-lexus-require-premium-gas`
+- `does-acura-require-premium-gas`
+- `does-bmw-require-premium-gas` (scheduled 2027-01-04)
+- `ford-f-150-gas-tank-size`
+- `fuel-weight-per-gallon` (scheduled 2027-01-25)
+- `honda-cr-v-gas-tank-size` (scheduled 2027-01-06)
+- `mazda-cx-5-gas-tank-size` (scheduled 2027-01-03)
+- `toyota-tacoma-gas-tank-size`
+
+### Drivetrain and fuel choice (EPA data) (pillar: fuel-economy-and-hypermiling, 9 articles)
+
+- **Lead:** `awd-vs-fwd` (scheduled 2027-01-08)
+- `diesel-vs-gas-truck` (scheduled 2027-01-11)
+- `diesel-vs-gasoline` (scheduled 2027-01-18)
+- `e85-gas-price` (scheduled 2027-01-20)
+- `fwd-vs-rwd` (scheduled 2027-02-26)
+- `is-the-honda-civic-awd` (scheduled 2027-03-07)
+- `is-the-nissan-rogue-awd` (scheduled 2027-01-16)
+- `is-the-toyota-corolla-awd` (scheduled 2027-03-02)
+- `what-is-a-cvt-transmission` (scheduled 2027-01-22)
+
+### Power, gearing and speed calculators (pillar: fuel-economy-and-hypermiling, 4 articles)
+
+- **Lead:** `torque-calculator` (scheduled 2027-02-21)
+- `horsepower-calculator` (scheduled 2027-02-25)
+- `quarter-mile-calculator` (scheduled 2027-03-04)
+- `tire-size-gear-ratio-calculator` (scheduled 2027-03-09)
+
+### Home charging: Level 1, Level 2 and circuits (pillar: ev-charging-and-range, 20 articles)
 
 - **Lead:** `level-1-vs-level-2-charger`
-- `how-much-does-it-cost-to-charge-an-electric-car` (scheduled 2026-12-08)
+- `amps-to-kw` (scheduled 2027-02-22)
 - `best-extension-cord-for-level-2-ev-charger` (scheduled 2027-02-06)
-- `best-portable-level-2-ev-charger-for-road-trips` (scheduled 2026-12-11)
+- `best-portable-level-2-ev-charger-for-road-trips`
 - `can-an-ev-charge-in-the-rain-outside-safely` (scheduled 2027-01-27)
-- `can-you-leave-an-ev-plugged-in-when-going-on-vacation` (scheduled 2026-12-09)
-- `how-long-does-a-40-amp-level-2-charger-take-to-charge` (scheduled 2026-12-23)
-- `how-many-amps-do-i-need-for-level-2-home-charger` (scheduled 2026-12-12)
+- `can-you-leave-an-ev-plugged-in-when-going-on-vacation`
+- `how-long-does-a-40-amp-level-2-charger-take-to-charge`
+- `how-long-to-charge-an-electric-car`
+- `how-many-amps-do-i-need-for-level-2-home-charger`
+- `how-much-does-it-cost-to-charge-an-electric-car`
 - `how-much-does-level-2-charger-increase-electric-bill` (scheduled 2027-02-01)
 - `how-to-fix-j1772-ev-charging-handle-stuck-in-port` (scheduled 2027-02-08)
-- `is-hardwired-ev-charger-better-than-plug-in` (scheduled 2026-12-24)
-- `level-1-vs-level-2-charger-energy-efficiency-comparison` (scheduled 2026-12-08)
-- `nema-14-50-vs-6-50-for-ev-charging-differences` (scheduled 2026-12-19)
+- `is-hardwired-ev-charger-better-than-plug-in`
+- `level-1-vs-level-2-charger-energy-efficiency-comparison`
+- `mpg-vs-mpge`
+- `nema-14-50-vs-6-50-for-ev-charging-differences`
 - `solar-panel-setup-required-to-charge-an-electric-car` (scheduled 2027-02-03)
-- `why-is-my-ev-charging-slower-at-home` (scheduled 2026-12-17)
+- `tesla-charging-cost-calculator`
+- `watts-to-amps` (scheduled 2027-01-09)
+- `why-is-my-ev-charging-slower-at-home`
 
-### EV battery health and charging habits (pillar: ev-charging-and-range, 7 articles)
+### EV battery health and charging habits (pillar: ev-charging-and-range, 8 articles)
 
-- **Lead:** `charging-ev-to-80-vs-100-daily-degradation-difference` (scheduled 2026-12-07)
-- `does-dc-fast-charging-ruin-battery-health` (scheduled 2026-12-15)
-- `ev-battery-preconditioning-before-fast-charging-time` (scheduled 2026-12-13)
-- `how-to-test-ev-battery-health-before-buying-used` (scheduled 2026-12-16)
+- **Lead:** `charging-ev-to-80-vs-100-daily-degradation-difference`
+- `amp-hour-calculator` (scheduled 2027-03-10)
+- `does-dc-fast-charging-ruin-battery-health`
+- `ev-battery-preconditioning-before-fast-charging-time`
+- `how-to-test-ev-battery-health-before-buying-used`
 - `lfp-vs-nmc-battery-charging-habits-comparison` (scheduled 2027-01-30)
 - `phantom-drain-in-electric-cars-causes-and-prevention` (scheduled 2027-01-29)
 - `why-does-ev-charging-slow-down-after-80-percent`
 
-### EV range in cold, heat and highway driving (pillar: ev-charging-and-range, 6 articles)
+### EV range in cold, heat and highway driving (pillar: ev-charging-and-range, 11 articles)
 
 - **Lead:** `how-to-maximize-ev-range`
-- `ev-heat-pump-vs-resistive-heater-energy-consumption` (scheduled 2026-12-20)
-- `ev-tire-pressure-for-maximum-range-in-winter` (scheduled 2026-12-21)
+- `ev-heat-pump-vs-resistive-heater-energy-consumption`
+- `ev-tire-pressure-for-maximum-range-in-winter`
+- `f150-lightning-range` (scheduled 2027-01-06)
+- `honda-prologue-range`
 - `how-much-does-cold-weather-reduce-ev-range`
+- `kia-ev9-range`
+- `kw-to-hp`
+- `mustang-mach-e-range` (scheduled 2027-01-02)
 - `what-is-ev-regenerative-braking-one-pedal-driving-efficiency` (scheduled 2027-02-08)
 - `why-does-ev-range-drop-suddenly-on-the-highway` (scheduled 2027-01-12)
 
-### Hybrid battery health, codes and replacement (pillar: hybrid-powertrains, 14 articles)
+### EV types, motors and lane access (pillar: ev-charging-and-range, 4 articles)
+
+- **Lead:** `what-is-a-carpool-lane` (scheduled 2027-01-13)
+- `do-electric-cars-have-a-transmission` (scheduled 2027-01-26)
+- `tesla-horsepower` (scheduled 2027-01-25)
+- `what-is-a-bev` (scheduled 2027-01-19)
+
+### Hybrid battery health, codes and replacement (pillar: hybrid-powertrains, 18 articles)
 
 - **Lead:** `signs-hybrid-battery-is-dying`
 - `best-aftermarket-hybrid-battery-replacement-companies` (scheduled 2027-01-24)
 - `best-obd2-scanner-for-hybrid-battery-health` (scheduled 2027-01-23)
-- `dr-prius-app-battery-health-test-accuracy` (scheduled 2026-12-09)
-- `honda-civic-hybrid-ima-battery-bypass-switch` (scheduled 2026-12-12)
+- `dr-prius-app-battery-health-test-accuracy`
+- `honda-civic-hybrid-ima-battery-bypass-switch`
+- `how-long-do-hybrid-batteries-last`
 - `how-to-test-prius-hybrid-battery-with-multimeter`
+- `hybrid-battery-replacement-cost` (scheduled 2027-01-24)
+- `hybrid-battery-warning-light` (scheduled 2027-02-28)
+- `hybrid-battery-warranty`
 - `hyundai-sonata-hybrid-battery-reset-switch-location` (scheduled 2027-02-06)
-- `is-it-worth-replacing-cells-in-a-hybrid-battery` (scheduled 2026-12-20)
+- `is-it-worth-replacing-cells-in-a-hybrid-battery`
 - `nickel-metal-hydride-vs-lithium-ion-hybrid-battery-life` (scheduled 2027-01-23)
-- `p0a7f-hybrid-battery-pack-deterioration-fix` (scheduled 2026-12-21)
-- `p0a80-replace-hybrid-battery-pack-reset-procedure` (scheduled 2026-12-06)
+- `p0a7f-hybrid-battery-pack-deterioration-fix`
+- `p0a80-replace-hybrid-battery-pack-reset-procedure`
 - `phev-battery-degradation`
-- `reconditioning-hybrid-battery-cells-at-home` (scheduled 2026-12-16)
+- `reconditioning-hybrid-battery-cells-at-home`
 - `toyota-hybrid-battery-fan-cleaning-symptoms`
 
-### Hybrid system operation, warning lights and 12V care (pillar: hybrid-powertrains, 14 articles)
+### Hybrid system operation, warning lights and 12V care (pillar: hybrid-powertrains, 15 articles)
 
 - **Lead:** `can-a-hybrid-car-run-on-gas-only`
-- `camry-hybrid-check-hybrid-system-warning-light-reset` (scheduled 2026-12-14)
-- `can-you-drive-a-hybrid-car-with-a-bad-inverter` (scheduled 2026-12-10)
+- `camry-hybrid-check-hybrid-system-warning-light-reset`
+- `can-you-drive-a-hybrid-car-with-a-bad-inverter`
 - `do-hybrid-brakes-last-longer-than-regular-brakes` (scheduled 2027-01-30)
 - `ford-fusion-hybrid-wrench-light-comes-and-goes` (scheduled 2027-01-28)
-- `how-long-can-a-hybrid-sit-without-driving` (scheduled 2026-12-13)
-- `how-to-jumpstart-a-hybrid-car-dead-12v-battery` (scheduled 2026-12-24)
-- `hybrid-car-hesitates-when-switching-from-electric-to-gas` (scheduled 2026-12-18)
+- `how-long-can-a-hybrid-sit-without-driving`
+- `how-to-jumpstart-a-hybrid-car-dead-12v-battery`
+- `hybrid-car-hesitates-when-switching-from-electric-to-gas`
 - `hybrid-inverter-cooling-pump-symptoms-of-failure` (scheduled 2027-02-01)
-- `prius-catalytic-converter-theft-prevention-shield` (scheduled 2026-12-22)
+- `kia-sportage-plug-in-hybrid` (scheduled 2027-01-19)
+- `prius-catalytic-converter-theft-prevention-shield`
 - `prius-red-triangle-of-death-causes-and-fixes` (scheduled 2027-02-05)
-- `signs-of-weak-12v-battery-in-hybrid-car` (scheduled 2026-12-08)
-- `toyota-hybrid-transmission-fluid-change-interval` (scheduled 2026-12-17)
+- `signs-of-weak-12v-battery-in-hybrid-car`
+- `toyota-hybrid-transmission-fluid-change-interval`
 - `what-happens-if-hybrid-car-runs-out-of-gas` (scheduled 2027-02-03)
 
-### Tires, pressure and alignment (pillar: eco-maintenance-and-gear, 10 articles)
+### Hybrids by brand (EPA data) (pillar: hybrid-powertrains, 13 articles)
+
+- **Lead:** `lexus-hybrid` (scheduled 2027-02-09)
+- `acura-hybrid` (scheduled 2027-02-19)
+- `bmw-hybrid` (scheduled 2027-02-15)
+- `buick-hybrid` (scheduled 2027-03-09)
+- `chevy-hybrid` (scheduled 2027-02-21)
+- `does-subaru-make-a-hybrid` (scheduled 2027-03-01)
+- `kia-hybrid` (scheduled 2027-02-13)
+- `lincoln-hybrid` (scheduled 2027-02-25)
+- `mazda-cx-70-phev` (scheduled 2027-03-05)
+- `mazda-hybrid` (scheduled 2027-02-17)
+- `mercedes-hybrid` (scheduled 2027-02-27)
+- `toyota-hybrid-cars` (scheduled 2027-02-11)
+- `volvo-hybrid` (scheduled 2027-02-23)
+
+### Tires, pressure and alignment (pillar: eco-maintenance-and-gear, 19 articles)
 
 - **Lead:** `how-much-does-tire-pressure-affect-mpg`
+- `bar-to-psi`
 - `best-digital-tire-pressure-gauge-with-bleeder-valve-review` (scheduled 2027-02-05)
 - `best-low-rolling-resistance-tires-for-highway-mpg`
 - `does-cold-weather-reduce-tire-pressure`
-- `does-wheel-alignment-affect-gas-mileage` (scheduled 2026-12-14)
+- `does-wheel-alignment-affect-gas-mileage`
 - `ev-and-hybrid-wheel-alignment-specifications-differences` (scheduled 2027-02-04)
+- `hot-vs-cold-tire-pressure-calculator`
+- `how-often-to-rotate-tires`
 - `how-to-reset-tire-pressure-light`
-- `tire-pressure-light-flashing` (scheduled 2026-12-08)
+- `kpa-to-psi`
+- `nm-to-ft-lbs` (scheduled 2027-01-13)
+- `tire-load-index` (scheduled 2027-02-14)
+- `tire-load-range-chart` (scheduled 2027-01-18)
+- `tire-pressure-light-flashing`
+- `tire-size-comparison-calculator` (scheduled 2027-01-15)
+- `tire-speed-rating` (scheduled 2027-01-10)
+- `tire-tread-depth-chart` (scheduled 2027-01-21)
 - `tire-tread-depth-effect-on-gas-mileage` (scheduled 2027-01-09)
-- `how-often-to-rotate-tires` (scheduled 2026-12-07)
 
-### 12V battery: life, testing and replacement (pillar: eco-maintenance-and-gear, 2 articles)
+### 12V battery: life, testing and replacement (pillar: eco-maintenance-and-gear, 3 articles)
 
-- **Lead:** `how-long-does-a-car-battery-last` (scheduled 2026-12-07)
-- `car-battery-replacement-cost` (scheduled 2026-12-07)
+- **Lead:** `how-long-does-a-car-battery-last`
+- `car-battery-replacement-cost`
+- `cold-cranking-amps` (scheduled 2027-03-03)
 
 ### Engine, oil, filters and sensors (pillar: eco-maintenance-and-gear, 13 articles)
 
 - **Lead:** `does-synthetic-oil-improve-gas-mileage`
-- `0w-20-vs-5w-30-gas-mileage-difference-in-hybrid` (scheduled 2026-12-06)
-- `best-synthetic-0w-20-motor-oil-for-maximum-fuel-economy` (scheduled 2026-12-22)
-- `dirty-engine-air-filter-reduce-gas-mileage-modern-cars` (scheduled 2026-12-09)
+- `0w-20-vs-5w-30-gas-mileage-difference-in-hybrid`
+- `best-synthetic-0w-20-motor-oil-for-maximum-fuel-economy`
+- `dirty-engine-air-filter-reduce-gas-mileage-modern-cars`
 - `does-changing-fuel-filter-improve-gas-mileage` (scheduled 2027-01-31)
-- `fuel-injector-cleaner-do-they-really-improve-gas-mileage` (scheduled 2026-12-17)
-- `how-bad-spark-plugs-affect-gas-mileage-symptoms` (scheduled 2026-12-11)
-- `how-often-should-you-change-transmission-fluid-for-best-mpg` (scheduled 2026-12-21)
-- `how-oxygen-sensor-failure-causes-poor-gas-mileage` (scheduled 2026-12-23)
-- `how-sticking-brake-caliper-ruins-gas-mileage` (scheduled 2026-12-18)
+- `fuel-injector-cleaner-do-they-really-improve-gas-mileage`
+- `how-bad-spark-plugs-affect-gas-mileage-symptoms`
+- `how-often-should-you-change-transmission-fluid-for-best-mpg`
+- `how-oxygen-sensor-failure-causes-poor-gas-mileage`
+- `how-sticking-brake-caliper-ruins-gas-mileage`
 - `how-to-clean-egr-valve-on-toyota-hybrid-to-stop-engine-knock` (scheduled 2027-02-07)
-- `how-to-clean-mass-air-flow-sensor-to-improve-mpg` (scheduled 2026-12-10)
+- `how-to-clean-mass-air-flow-sensor-to-improve-mpg`
 - `how-to-test-for-a-dragging-brake-caliper-at-home` (scheduled 2027-01-31)
 
 ### Aerodynamic accessories and cargo carriers (pillar: eco-maintenance-and-gear, 8 articles)
 
 - **Lead:** `do-roof-racks-hurt-gas-mileage`
-- `aerodynamic-hubcaps-vs-alloy-wheels-ev-range-test` (scheduled 2026-12-15)
-- `curt-18153-folding-hitch-cargo-carrier-review-mpg-test` (scheduled 2026-12-13)
-- `do-roof-cargo-boxes-hurt-gas-mileage-more-than-hitch-carriers` (scheduled 2026-12-07)
+- `aerodynamic-hubcaps-vs-alloy-wheels-ev-range-test`
+- `curt-18153-folding-hitch-cargo-carrier-review-mpg-test`
+- `do-roof-cargo-boxes-hurt-gas-mileage-more-than-hitch-carriers`
 - `front-air-dam-removal-effect-on-highway-mpg` (scheduled 2027-02-02)
 - `how-much-mpg-do-you-lose-with-roof-rack` (scheduled 2027-01-15)
 - `thule-canyon-xt-roof-basket-wind-noise-and-mpg-review` (scheduled 2027-01-29)
-- `underbody-aerodynamic-panels-do-they-work` (scheduled 2026-12-19)
+- `underbody-aerodynamic-panels-do-they-work`
+
+### Maintenance intervals by maker (owner manuals) (pillar: eco-maintenance-and-gear, 9 articles)
+
+- **Lead:** `oil-change-interval` (scheduled 2027-01-08)
+- `brake-fluid-change-interval` (scheduled 2027-02-24)
+- `car-maintenance-schedule` (scheduled 2027-01-14)
+- `ford-maintenance-schedule` (scheduled 2027-03-05)
+- `how-long-do-brakes-last` (scheduled 2027-02-16)
+- `hyundai-maintenance-schedule` (scheduled 2027-01-17)
+- `kia-maintenance-schedule` (scheduled 2027-02-27)
+- `mazda-maintenance-schedule` (scheduled 2027-01-20)
+- `subaru-maintenance-schedule` (scheduled 2027-03-07)
+
+### Weight, payload and towing limits (pillar: eco-maintenance-and-gear, 18 articles)
+
+- **Lead:** `chevy-silverado-1500-towing-capacity` (scheduled 2027-02-22)
+- `chevy-colorado-towing-capacity` (scheduled 2027-02-28)
+- `curb-weight` (scheduled 2027-02-15)
+- `dodge-durango-towing-capacity` (scheduled 2027-02-11)
+- `ford-explorer-towing-capacity` (scheduled 2027-02-17)
+- `ford-f150-gvwr` (scheduled 2027-03-04)
+- `ford-f150-towing-capacity` (scheduled 2027-02-10)
+- `ford-f250-towing-capacity` (scheduled 2027-02-26)
+- `ford-maverick-towing-capacity` (scheduled 2027-02-12)
+- `ford-ranger-towing-capacity` (scheduled 2027-02-20)
+- `gcwr-meaning` (scheduled 2027-03-06)
+- `jeep-grand-cherokee-towing-capacity` (scheduled 2027-03-02)
+- `jeep-wrangler-towing-capacity` (scheduled 2027-02-24)
+- `payload-capacity` (scheduled 2027-02-18)
+- `ram-2500-towing-capacity` (scheduled 2027-02-19)
+- `toyota-highlander-towing-capacity` (scheduled 2027-02-13)
+- `toyota-tacoma-towing-capacity` (scheduled 2027-02-09)
+- `trailer-gvwr` (scheduled 2027-03-08)
+
+### Emissions tests, inspections and fees by state (pillar: eco-maintenance-and-gear, 7 articles)
+
+- **Lead:** `new-york-inspection-cost` (scheduled 2027-03-08)
+- `car-registration-cost` (scheduled 2027-02-16)
+- `colorado-emissions-test` (scheduled 2027-02-20)
+- `ct-emissions-testing` (scheduled 2027-03-03)
+- `emissions-test-by-state` (scheduled 2027-02-10)
+- `smog-check` (scheduled 2027-02-12)
+- `vehicle-inspection-cost` (scheduled 2027-02-14)
 
 ## Open issues
 
