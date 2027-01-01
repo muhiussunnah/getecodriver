@@ -1,0 +1,3483 @@
+{
+  "slug": "new-york-inspection-cost",
+  "title": "New York State Inspection Cost: $37 Downstate, $21 Upstate, EVs $10",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "description": "A New York State inspection costs at most $37 in the New York City area and $21 upstate. Electric cars pay $10. See fines, exemptions and 10-year totals.",
+  "datePublished": "2027-03-08T12:20:00+00:00",
+  "dateModified": "2027-03-08T12:20:00+00:00",
+  "readTime": "8 min read",
+  "products": [
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 9.2,
+      "bestFor": "Looking for stored codes before the visit"
+    },
+    {
+      "key": "digital-tread-depth-gauge",
+      "score": 9.1,
+      "bestFor": "Checking tires against the 2/32-inch limit"
+    },
+    {
+      "key": "innova-7111",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>A New York State inspection costs at most $37 for a gas car in the New York City area and $21 in the rest of the state. An electric car pays $10 in every county, because it skips the emissions test.</p><p>Those are legal maximums from the DMV fee chart. There is no sales tax on them, and a station may charge less.</p><p>The tool gives the limit for your vehicle, model year and county group. A {{link:veepeak-obdcheck-ble-plus|plug-in code reader}} can show a stored engine code before you pay for the visit.</p>",
+  "directAnswer": "New York DMV caps a car inspection at $37 in New York City, Long Island, Westchester and Rockland: $10 for safety and $27 for emissions. In all other counties the cap is $21. Electric cars, cars of model year 2026 or newer and cars of model year 2002 or older pay $10 in 2027.",
+  "keyTakeaways": [
+    "<b>Two prices:</b> $37 at a station in the metro area and $21 elsewhere, a $16 gap for the same test.",
+    "<b>Electric cars:</b> ten inspections cost $100, against $316 for a new gas car or hybrid in the metro area (our arithmetic).",
+    "<b>Who is tested:</b> 87% of 9.23 million passenger cars in the state file need the emissions test in 2027 (our count).",
+    "<b>Station’s part:</b> $31 of the $37 stays with the shop. The state sticker costs the shop $6.",
+    "<b>Late sticker:</b> the smallest ticket is $113 with the surcharge, as much as 3.1 metro inspections."
+  ],
+  "calculator": "data-tool",
+  "calculatorOptions": {
+    "title": "The most a New York inspection can cost your vehicle",
+    "help": "Choose the vehicle, its model year and where the station is. Then set how many yearly inspections to add up, starting in 2027.",
+    "note": "Maximum fees from DMV chart VS-77, read on January 1, 2027, and DMV’s exemption rules. Stations may charge less. The chart sets the price of the computer test by the county of the station, and the diesel smoke test by the county of registration. Repairs and second visits are not included. We assume the fees stay the same.",
+    "levels": [
+      "Vehicle",
+      "Model year",
+      "County group"
+    ],
+    "rows": [
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2002 or older",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 0,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2002 or older",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 0,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2003",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 1,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2003",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 1,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2004",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 2,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2004",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 2,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2005",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 3,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2005",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 3,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2006",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 4,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2006",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 4,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2007",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 5,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2007",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 5,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2008",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 6,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2008",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 6,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2009",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 7,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2009",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 7,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2010",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 8,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2010",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 8,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2011",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 9,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2011",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 9,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2012",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 10,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2012",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 10,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2013",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 11,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2013",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 11,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2014",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 12,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2014",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 12,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2015",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 13,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2015",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 13,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2016",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 14,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2016",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 14,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2017",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 15,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2017",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 15,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2018",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 16,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2018",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 16,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2019",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 17,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2019",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 17,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2020",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 18,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2020",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 18,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2021",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 19,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2021",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 19,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2022",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 20,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2022",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 20,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2023",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 21,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2023",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 21,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2024",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 22,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2024",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 22,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2025",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 23,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2025",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 23,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2026",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 24,
+        "a": 1,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2026",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 24,
+        "a": 1,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2027",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 25,
+        "a": 2,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Gas or flex-fuel car, GVWR to 8,500 lb",
+          "2027",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 25,
+        "a": 2,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "Most cars, SUVs and light trucks. The emissions part is the computer (OBD II) test."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2002 or older",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 0,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2002 or older",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 0,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2003",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 1,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2003",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 1,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2004",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 2,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2004",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 2,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2005",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 3,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2005",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 3,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2006",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 4,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2006",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 4,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2007",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 5,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2007",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 5,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2008",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 6,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2008",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 6,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2009",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 7,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2009",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 7,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2010",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 8,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2010",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 8,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2011",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 9,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2011",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 9,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2012",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 10,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2012",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 10,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2013",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 11,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2013",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 11,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2014",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 12,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2014",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 12,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2015",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 13,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2015",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 13,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2016",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 14,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2016",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 14,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2017",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 15,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2017",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 15,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2018",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 16,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2018",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 16,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2019",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 17,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2019",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 17,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2020",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 18,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2020",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 18,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2021",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 19,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2021",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 19,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2022",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 20,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2022",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 20,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2023",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 21,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2023",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 21,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2024",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 22,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2024",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 22,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2025",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 23,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2025",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 23,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2026",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 24,
+        "a": 1,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2026",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 24,
+        "a": 1,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2027",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 25,
+        "a": 2,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Hybrid or plug-in hybrid, GVWR to 8,500 lb",
+          "2027",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 25,
+        "a": 2,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "DMV’s exemption covers electric vehicles and does not name hybrids, so we count them like gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2002 or older",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 0,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2002 or older",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 0,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2003",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 1,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2003",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 1,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2004",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 2,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2004",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 2,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2005",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 3,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2005",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 3,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2006",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 4,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2006",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 4,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2007",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 5,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2007",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 5,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2008",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 6,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2008",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 6,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2009",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 7,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2009",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 7,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2010",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 8,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2010",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 8,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2011",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 9,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2011",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 9,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2012",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 10,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2012",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 10,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2013",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 11,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2013",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 11,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2014",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 12,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2014",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 12,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2015",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 13,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2015",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 13,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2016",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 14,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2016",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 14,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2017",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 15,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2017",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 15,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2018",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 16,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2018",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 16,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2019",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 17,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2019",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 17,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2020",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 18,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2020",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 18,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2021",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 19,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2021",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 19,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2022",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 20,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2022",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 20,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2023",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 21,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2023",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 21,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2024",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 22,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2024",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 22,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2025",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 23,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 37,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2025",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 23,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2026",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 24,
+        "a": 1,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2026",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 24,
+        "a": 1,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2027",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 27,
+        "r": 25,
+        "a": 2,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Diesel car, GVWR to 8,500 lb",
+          "2027",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 25,
+        "a": 2,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "Diesels from model year 1997 on take the same computer test as gas cars."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2002 or older",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 0,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2002 or older",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 0,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2003",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 1,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2003",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 1,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2004",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 2,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2004",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 2,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2005",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 3,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2005",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 3,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2006",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 4,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2006",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 4,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2007",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 5,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2007",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 5,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2008",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 6,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2008",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 6,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2009",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 7,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2009",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 7,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2010",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 8,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2010",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 8,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2011",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 9,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2011",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 9,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2012",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 10,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2012",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 10,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2013",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 11,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2013",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 11,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2014",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 12,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2014",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 12,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2015",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 13,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2015",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 13,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2016",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 14,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2016",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 14,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2017",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 15,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2017",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 15,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2018",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 16,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2018",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 16,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2019",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 17,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2019",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 17,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2020",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 18,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2020",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 18,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2021",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 19,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2021",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 19,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2022",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 20,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2022",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 20,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2023",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 21,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2023",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 21,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2024",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 22,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2024",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 22,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2025",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 23,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2025",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 23,
+        "a": 0,
+        "stk": 4,
+        "on": 1,
+        "now": 21,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2026",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 24,
+        "a": 1,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2026",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 24,
+        "a": 1,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2027",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 25,
+        "a": 2,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Heavier gas truck, MGW to 10,000 lb",
+          "2027",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 11,
+        "r": 25,
+        "a": 2,
+        "stk": 4,
+        "on": 1,
+        "now": 10,
+        "note": "GVWR over 8,500 lb: the low-enhanced test has one price statewide."
+      },
+      {
+        "k": [
+          "Electric car, any weight to 10,000 lb",
+          "Any year",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 0,
+        "r": 99,
+        "a": 0,
+        "stk": 0,
+        "on": 0,
+        "now": 10,
+        "note": "Electric vehicles need the safety inspection and no emissions test."
+      },
+      {
+        "k": [
+          "Electric car, any weight to 10,000 lb",
+          "Any year",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 0,
+        "r": 99,
+        "a": 0,
+        "stk": 0,
+        "on": 0,
+        "now": 10,
+        "note": "Electric vehicles need the safety inspection and no emissions test."
+      },
+      {
+        "k": [
+          "Diesel truck, MGW 8,501 to 10,000 lb",
+          "Any year",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 10,
+        "em": 25,
+        "r": 99,
+        "a": 0,
+        "stk": 0,
+        "on": 1,
+        "now": 35,
+        "note": "The smoke test applies to trucks registered in this area, at every age."
+      },
+      {
+        "k": [
+          "Diesel truck, MGW 8,501 to 10,000 lb",
+          "Any year",
+          "Any other county"
+        ],
+        "sf": 10,
+        "em": 0,
+        "r": 99,
+        "a": 0,
+        "stk": 0,
+        "on": 0,
+        "now": 10,
+        "note": "Outside the metro area there is no yearly smoke test, only possible roadside checks."
+      },
+      {
+        "k": [
+          "Motorcycle, or trailer under 18,001 lb",
+          "Any year",
+          "New York City, Long Island, Westchester, Rockland"
+        ],
+        "sf": 6,
+        "em": 0,
+        "r": 99,
+        "a": 0,
+        "stk": 0,
+        "on": 0,
+        "now": 6,
+        "note": "Safety inspection only. Semi-trailers have a different price."
+      },
+      {
+        "k": [
+          "Motorcycle, or trailer under 18,001 lb",
+          "Any year",
+          "Any other county"
+        ],
+        "sf": 6,
+        "em": 0,
+        "r": 99,
+        "a": 0,
+        "stk": 0,
+        "on": 0,
+        "now": 6,
+        "note": "Safety inspection only. Semi-trailers have a different price."
+      }
+    ],
+    "start": [
+      "Gas or flex-fuel car, GVWR to 8,500 lb",
+      "2020",
+      "New York City, Long Island, Westchester, Rockland"
+    ],
+    "inputs": [
+      {
+        "id": "n",
+        "label": "Yearly inspections from 2027",
+        "value": 10,
+        "step": "1",
+        "unit": "",
+        "min": 1,
+        "max": 15
+      }
+    ],
+    "outs": [
+      {
+        "id": "now",
+        "label": "most you pay in 2027",
+        "sum": [
+          [
+            1,
+            "f:now"
+          ]
+        ],
+        "pre": "$"
+      },
+      {
+        "id": "late",
+        "label": "inspections after the car is too old for the test",
+        "sum": [
+          [
+            1,
+            "i:n",
+            "f:on"
+          ],
+          [
+            -1,
+            "f:r",
+            "f:on"
+          ]
+        ],
+        "floor0": true
+      },
+      {
+        "id": "tests",
+        "label": "inspections with an emissions test",
+        "sum": [
+          [
+            1,
+            "i:n",
+            "f:on"
+          ],
+          [
+            -1,
+            "o:late"
+          ],
+          [
+            -1,
+            "f:a",
+            "f:on"
+          ]
+        ],
+        "floor0": true
+      },
+      {
+        "id": "tot",
+        "label": "most you pay for all of them",
+        "sum": [
+          [
+            1,
+            "i:n",
+            "f:sf"
+          ],
+          [
+            1,
+            "o:tests",
+            "f:em"
+          ]
+        ],
+        "pre": "$"
+      },
+      {
+        "id": "ev",
+        "label": "against an electric car",
+        "sum": [
+          [
+            1,
+            "i:n",
+            "f:sf"
+          ],
+          [
+            1,
+            "o:tests",
+            "f:em"
+          ],
+          [
+            -10,
+            "i:n"
+          ]
+        ],
+        "pre": "$",
+        "words": [
+          "more",
+          "less",
+          "the same"
+        ]
+      },
+      {
+        "id": "st",
+        "label": "of the total, sticker fees to the state",
+        "sum": [
+          [
+            2,
+            "i:n"
+          ],
+          [
+            1,
+            "o:tests",
+            "f:stk"
+          ]
+        ],
+        "pre": "$"
+      }
+    ],
+    "lines": [
+      {
+        "show": "f:note"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "How much does a New York State inspection cost?",
+      "content": "<p>No more than $37 for a normal gas car in the metro area and $21 elsewhere. The price has two parts: a safety inspection, which is $10 for cars in the whole state, and an emissions test.</p><p>The computer test for cars built since 1996 may cost $27 in the metro area and $11 outside it. DMV’s rules define the metro area as New York City, Nassau, Suffolk, Westchester and Rockland. Fishers Island is the one exception.</p><div class=\"scroll\"><table><thead><tr><th>Vehicle</th><th>Safety</th><th>Emissions</th><th>Most you pay</th></tr></thead><tbody><tr><td>Gas car or hybrid, station in the metro area</td><td>$10</td><td>$27</td><td>$37</td></tr><tr><td>Gas car or hybrid, station in another county</td><td>$10</td><td>$11</td><td>$21</td></tr><tr><td>Electric car</td><td>$10</td><td>None</td><td>$10</td></tr><tr><td>Gas truck, GVWR over 8,500 lb, MGW to 10,000 lb</td><td>$10</td><td>$11</td><td>$21</td></tr><tr><td>Diesel truck, MGW 8,501 to 10,000 lb, registered in the metro area</td><td>$10</td><td>$25</td><td>$35</td></tr><tr><td>Gas truck, MGW 10,001 to 18,000 lb</td><td>$15</td><td>$11</td><td>$26</td></tr><tr><td>Motorcycle, or trailer under 18,001 lb</td><td>$6</td><td>None</td><td>$6</td></tr></tbody></table></div><p>GVWR is the weight rating on the door label. MGW is the maximum gross weight on some registration papers. Vehicles over 18,000 pounds and buses follow a separate heavy-vehicle price of $20.</p><p>The chart sets the price of the car test by the county of the station, not by your home. A driver from Westchester who has the car inspected in Putnam County falls under the $21 limit. The $16 difference buys gas for about 113 miles in a 25 MPG car at the state’s average of $3.54 a gallon, so a long trip only for that is pointless.</p>"
+    },
+    {
+      "heading": "Which cars need the emissions test in 2027?",
+      "content": "<p>Model years 2003 to 2025, unless the car is electric. DMV exempts cars less than two model years old, which now covers 2026 and newer. It also exempts cars of 2002 or older. Both limits move up by one model year every January.</p><figure class=\"diagram\"><img src=\"/assets/images/new-york-inspection-cost-diagram.webp\" alt=\"Diagram: most a New York station may charge in 2027. Gas car or hybrid in the metro area $37, diesel truck in the metro area $35, gas car or hybrid upstate $21, electric car $10, motorcycle $6. Model years 2003 to 2025 take the emissions test.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Legal maximum by vehicle and county group, from DMV chart VS-77.</figcaption></figure><p>We counted the state’s public registration file to see how many drivers that covers. It holds 9.23 million cars with standard passenger plates in the 62 counties. Of these, 7.99 million fall in the tested model years, which is 87%.</p><div class=\"scroll\"><table><thead><tr><th>Passenger cars in the state file</th><th>Cars</th><th>Inspection in 2027</th></tr></thead><tbody><tr><td>Model years 2003 to 2025, metro counties</td><td>3,973,694</td><td>Safety and emissions</td></tr><tr><td>Model years 2003 to 2025, other counties</td><td>4,017,865</td><td>Safety and emissions</td></tr><tr><td>Model year 2026 or newer</td><td>673,236</td><td>Safety only</td></tr><tr><td>Model year 2002 or older</td><td>382,991</td><td>Safety only</td></tr><tr><td>Electric</td><td>178,624</td><td>Safety only</td></tr></tbody></table></div><p>If each car went once to a station in its own county and paid the maximum, the total would be $244 million a year. Motorcycles, cars with historical plates and vehicles that get the heavy inspection also skip the emissions test. They still need the safety check every 12 months.</p>{{product:veepeak-obdcheck-ble-plus}}<p>For cars that take the computer test, the check-engine light matters. DMV says the test looks at whether the light works and whether it is on. Our list of <a href=\"/best-bluetooth-obd2-adapter-for-real-time-mpg-tracking/\">Bluetooth code readers</a> compares models that read the same port.</p>"
+    },
+    {
+      "heading": "What do an electric car, a hybrid and a gas car pay over 10 years?",
+      "content": "<p>An electric car pays $100 for ten inspections. A new 2027 gas car pays at most $316 in the metro area and $188 upstate, and a hybrid pays the same as the gas car.</p><div class=\"scroll\"><table><thead><tr><th>Car, ten inspections from 2027</th><th>Emissions tests</th><th>Metro area</th><th>Other counties</th></tr></thead><tbody><tr><td>Electric, any model year</td><td>0</td><td>$100</td><td>$100</td></tr><tr><td>New 2027 gas car or hybrid</td><td>8</td><td>$316</td><td>$188</td></tr><tr><td>2015 gas car or hybrid</td><td>10</td><td>$370</td><td>$210</td></tr><tr><td>2008 gas car or hybrid</td><td>6</td><td>$262</td><td>$166</td></tr></tbody></table></div><p>The electric car saves $216 in ten years downstate and $88 upstate. That is $21.60 a year downstate for a new car. Against a car that takes the emissions test every year, it is $27. Neither is enough to decide which car you buy.</p><p>Hybrids get no discount. DMV’s exemption names electric-powered vehicles, and the word hybrid does not appear anywhere in the 103-page inspection regulation. A plug-in hybrid has an engine and a tailpipe too, so we count it the same way. Our page on <a href=\"/what-is-a-bev/\">what counts as a battery electric car</a> shows where the line runs.</p><p>Older cars become cheaper again. A 2008 model takes its last emissions test in 2032 and then pays $10 a year. We assumed that the fees stay as they are for the whole period.</p>"
+    },
+    {
+      "heading": "Who gets the inspection money?",
+      "content": "<p>Most of it stays with the shop. From a $37 inspection the station keeps $31, and $6 goes to the state for the sticker.</p><div class=\"scroll\"><table><thead><tr><th>Share of the fee</th><th>Metro, $37</th><th>Upstate, $21</th><th>Electric, $10</th></tr></thead><tbody><tr><td>Highway and bridge fund</td><td>$2</td><td>$2</td><td>$2</td></tr><tr><td>Clean air fund</td><td>$4</td><td>$4</td><td>$0</td></tr><tr><td>Inspection station</td><td>$31</td><td>$15</td><td>$8</td></tr></tbody></table></div><p>State law sends the $2 safety part to the highway and bridge trust fund. The emissions part, $4 under the DMV rules, goes to the clean air fund. A shop buys its stickers from DMV, and the maximum fee already includes them.</p><p>An upstate shop has $15 left for the same work, and $8 for an electric car. If every car in our count passed once a year, the state’s part would be $50 million.</p><p>The chart says it took effect on January 1, 2011, so these limits are 16 years old. A 2026 bill, A10208, asked for one price for the whole state. The Senate website still shows it in committee. A second bill, A10181, would order a study of the program. It passed the Assembly in May 2026 and was then sent to a Senate committee.</p>"
+    },
+    {
+      "heading": "What happens if the car fails or the sticker runs out?",
+      "content": "<p>A failed inspection costs the same as a passed one. You pay nothing more if the car stays at the station for the repair and is checked again there.</p><p>If you take the car away and come back, the station may charge again. Within 30 days only the failed part has to be repeated. A metro driver who fails only the emissions test could pay $64 in total. After 30 days a full inspection is due, which makes $74.</p><p>An expired sticker costs more than any of that:</p><div class=\"scroll\"><table><thead><tr><th>Sticker</th><th>Fine</th><th>With the $88 surcharge</th></tr></thead><tbody><tr><td>Expired up to 60 days</td><td>$25 to $50</td><td>$113 to $138</td></tr><tr><td>Expired more than 60 days</td><td>$50 to $100</td><td>$138 to $188</td></tr><tr><td>No sticker</td><td>$50 to $100</td><td>$138 to $188</td></tr></tbody></table></div><p>Town and village courts add $93 instead of $88. A parked car can get a ticket as well. The smallest total, $113, would pay for 11 years of inspections on an electric car. DMV also refuses to renew a registration without an inspection in the past 12 months.</p>{{product:digital-tread-depth-gauge}}<p>Tires are easy to check at home. New York wants at least 2/32 inch in two neighboring grooves, and our <a href=\"/tire-tread-depth-chart/\">tread depth chart</a> shows how that looks in millimeters. For stubborn emissions problems the rules have a repair waiver. It starts at $450 of repairs in 1989 prices and rises with inflation, so ask the station for the current amount.</p>"
+    },
+    {
+      "heading": "Can you get an extension on a New York inspection?",
+      "content": "<p>Sometimes, and in most cases for no more than 10 days. DMV’s inspection page describes two extensions, and the regulation adds two more.</p><ul><li><b>Private purchase:</b> when you register a car bought from someone who is not a dealer, you get 10 days. The old owner’s sticker does not count for you.</li><li><b>Car out of state:</b> you can apply by mail before the sticker expires. DMV asks for 14 days to handle it, and you then have 10 days after the car returns to New York.</li><li><b>On request:</b> the regulation lets any owner apply to DMV for up to 10 days. DMV decides, and it must see reasonable grounds.</li><li><b>Failed computer test:</b> the inspection system may allow extra time with the rejection notice, so that repairs can be verified.</li></ul><p>The out-of-state sticker does not protect you from a ticket in the other state, and DMV says so. It also leaves no inspection on record, which blocks a registration renewal.</p><p>Dealers must have a car inspected within 30 days of the sale and before delivery. People who move to New York can keep a valid sticker from their old state until it expires, for one year at most. A station that is too busy must give you a written appointment within eight working days.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>Fees come from DMV’s chart VS-77, which every station has to display. Exemptions, fines and extensions come from DMV’s inspection pages, and the sticker prices from its regulation, CR-79. We read all of them on January 1, 2027. Rules can change, so check the <a href=\"https://dmv.ny.gov/inspections/about-new-york-state-inspections\">DMV inspection page</a> before you go.</p><p>The ten-year totals add one inspection a year from 2027 to 2036 at the maximum fee. They leave out repairs, second visits and tickets.</p><p>The car count uses New York’s open registration file, updated on December 2, 2026. We took vehicles with standard passenger plates in the 62 counties and left out records without a clear fuel type. The file still holds registrations that expired less than two years ago, so it is somewhat larger than the number of cars on the road.</p><p>The file has no separate entry for hybrids. We also could not see how many stations charge less than the maximum, because we found no official list of actual prices.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/new-york-inspection-cost-infographic.webp",
+    "width": 1200,
+    "height": 2391,
+    "alt": "Infographic: New York State inspection cost. Gas car at most $37 in the metro area, $21 upstate, electric car $10. Ten inspections of a 2027 model: $316, $188 and $100. Station keeps $31 of $37. Expired sticker: $113 to $188 with surcharge.",
+    "caption": "Maximum fees, ten-year totals, the split of the fee and fines, from New York DMV rules."
+  },
+  "faqs": [
+    {
+      "question": "Is there sales tax on a New York State inspection?",
+      "answer": "No. The DMV fee chart says there is no sales tax on inspection fees. The maximum also includes the sticker, so a shop may not add $6 for it. A gas car in the metro area should never see more than $37 for one inspection. Repairs, and a second visit after you drive away, are billed separately."
+    },
+    {
+      "question": "Do electric cars need an inspection in New York?",
+      "answer": "Yes, every 12 months, but only the safety part. Brakes, tires, lights, steering and glass are checked like on any car. The limit is $10 in all counties. The state file lists 178,624 electric passenger cars, 118,558 of them in the metro counties and 60,066 elsewhere."
+    },
+    {
+      "question": "Can I have my car inspected in another county?",
+      "answer": "DMV says you can choose the inspection station. For cars the price limit follows the station, so a shop outside the metro area may charge at most $21. Diesel trucks over 8,500 pounds are different: their smoke test depends on the county where the truck is registered."
+    },
+    {
+      "question": "How long can I drive with an expired inspection in New York?",
+      "answer": "DMV’s page mentions no grace period, though you can apply for an extension of up to 10 days. The sticker is good until the last day of the month punched on it. After that you can be fined $25 to $50 during the first 60 days and $50 to $100 later, and a surcharge of $88 or $93 comes on top."
+    },
+    {
+      "question": "Does a brand-new car pay $37 or $10 in New York?",
+      "answer": "It pays $10 at first. Cars less than two model years old skip the emissions test, so a 2027 model has safety-only inspections in 2027 and 2028. From 2029 the limit becomes $37 in the metro area or $21 in other counties, as long as the fees stay the same."
+    }
+  ],
+  "sources": [
+    {
+      "name": "New York DMV: Inspection Groups and Fee Chart (VS-77)",
+      "url": "https://dmv.ny.gov/forms/vs77.pdf"
+    },
+    {
+      "name": "New York DMV: About New York State Inspections",
+      "url": "https://dmv.ny.gov/inspections/about-new-york-state-inspections"
+    },
+    {
+      "name": "New York DMV: Safety/Emissions Inspection Program",
+      "url": "https://dmv.ny.gov/inspection/new-york-vehicle-inspection-program-nyvip"
+    },
+    {
+      "name": "New York DMV: Motor Vehicle Inspection Regulations (CR-79)",
+      "url": "https://dmv.ny.gov/forms/cr79.pdf"
+    },
+    {
+      "name": "New York Vehicle and Traffic Law, section 305",
+      "url": "https://www.nysenate.gov/legislation/laws/VAT/305"
+    },
+    {
+      "name": "New York State open data: vehicle registrations",
+      "url": "https://data.ny.gov/d/w4pv-hbkt"
+    },
+    {
+      "name": "New York State Senate: Assembly Bill A10208",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/A10208"
+    },
+    {
+      "name": "AAA state gas price averages, December 31, 2026",
+      "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+    }
+  ]
+}

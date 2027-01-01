@@ -1,0 +1,101 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/new-york-inspection-cost-infographic.webp",
+  "slug": "new-york-inspection-cost",
+  "kicker": "New York State inspection cost",
+  "title": "One sticker, three prices",
+  "subtitle": "Legal maximum fees for passenger cars, and where the money goes",
+  "hero": {
+    "value": "$37",
+    "label": "is the most a gas car pays in the metro area",
+    "note": "$21 upstate, $10 for an electric car"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "icon": "dollar",
+      "title": "Ten inspections, 2027 model",
+      "max": 340,
+      "items": [
+        {
+          "label": "Gas or hybrid, metro",
+          "value": 316,
+          "text": "$316",
+          "tone": "red"
+        },
+        {
+          "label": "Gas or hybrid, upstate",
+          "value": 188,
+          "text": "$188",
+          "tone": "navy"
+        },
+        {
+          "label": "Electric, anywhere",
+          "value": 100,
+          "text": "$100",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "icon": "layers",
+      "title": "Who gets the $37",
+      "items": [
+        {
+          "value": "$31",
+          "label": "inspection station",
+          "icon": "info",
+          "tone": "blue"
+        },
+        {
+          "value": "$2",
+          "label": "highway and bridge fund",
+          "icon": "layers",
+          "tone": "amber"
+        },
+        {
+          "value": "$4",
+          "label": "clean air fund",
+          "icon": "spark",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "icon": "alert",
+      "title": "Price of an expired sticker",
+      "columns": [
+        "Expired for",
+        "Fine",
+        "With $88 surcharge"
+      ],
+      "rows": [
+        [
+          "Up to 60 days",
+          "$25 to $50",
+          "$113 to $138"
+        ],
+        [
+          "More than 60 days",
+          "$50 to $100",
+          "$138 to $188"
+        ]
+      ]
+    },
+    {
+      "type": "fact",
+      "icon": "spark",
+      "title": "Who takes the test",
+      "tone": "green",
+      "text": "7.99 million of 9.23 million passenger cars in the state file, or 87%, are model years 2003 to 2025 and not electric."
+    }
+  ],
+  "sources": [
+    "New York DMV chart VS-77",
+    "DMV inspection rules (CR-79)",
+    "Vehicle and Traffic Law 305",
+    "data.ny.gov registrations"
+  ]
+}

@@ -7,13 +7,13 @@
   "subtitle": "Every Toyota with a hybrid in the 2026 EPA ratings, what the switch saved and where the hybrid still costs extra.",
   "hero": {
     "value": "8 of 15",
-    "label": "Toyota models with a hybrid no longer offer a plain gas version",
-    "note": "Camry, Crown, Crown Signia, Land Cruiser, Prius, RAV4, Sequoia and Sienna, model year 2026."
+    "label": "Toyota models that offer a hybrid are hybrid only",
+    "note": "Camry, Crown, Crown Signia, Land Cruiser, Prius, RAV4, Sequoia and Sienna, model year 2026. Prius and the two Crowns never had a gas version."
   },
   "sections": [
     {
       "type": "bars",
-      "title": "Saved a year since the gas version ended",
+      "title": "Five that dropped gas: saved a year",
       "icon": "dollar",
       "unit": "",
       "max": 1150,
@@ -107,7 +107,7 @@
           "tone": "amber"
         }
       ],
-      "note": "They add 1 or 2 MPG over the gas truck."
+      "note": "They add 1 or 2 MPG over the gas truck. The Tundra Pro hybrid adds none."
     },
     {
       "type": "stats",

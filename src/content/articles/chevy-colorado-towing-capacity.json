@@ -1,0 +1,814 @@
+{
+  "slug": "chevy-colorado-towing-capacity",
+  "title": "Chevy Colorado Towing Capacity: 7,700 lb, or 3,500 Without a Package",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "description": "A 2026 Colorado tows 7,700 lb with the Trailering Package and 3,500 lb without it. At 15% tongue weight its hitch stops at 5,133 lb. Check your trailer.",
+  "datePublished": "2027-02-28T04:51:00+00:00",
+  "dateModified": "2027-02-28T04:51:00+00:00",
+  "readTime": "7 min read",
+  "products": [
+    {
+      "key": "curt-23518-hitch-lock",
+      "score": 9.2,
+      "bestFor": "Keeping the drawbar in the receiver"
+    },
+    {
+      "key": "curt-18153-hitch-cargo-carrier",
+      "score": 9.0,
+      "bestFor": "Carrying gear on the hitch without a trailer"
+    },
+    {
+      "key": "big-red-jack-stands",
+      "score": 8.8
+    },
+    {
+      "key": "astroai-pro-digital-tire-gauge",
+      "score": 8.7
+    }
+  ],
+  "intro": "<p>A 2026 Chevy Colorado tows up to 7,700 pounds with the Trailering Package and only 3,500 pounds without it. The ZR2 is rated for 6,000 pounds and the ZR2 Bison for 5,500.</p><p>A second limit gets far less attention. The hitch of the strongest Colorado may carry 770 pounds, and a trailer that puts 15% of its weight there reaches that limit at 5,133 pounds.</p><p>Put your own trailer in the tool, and fit a {{link:curt-23518-hitch-lock|locking hitch pin}} before you leave the truck parked with a drawbar in it.</p>",
+  "directAnswer": "The 2026 Chevrolet Colorado is rated to tow 7,700 lb with the Trailering Package, 6,000 lb as a ZR2, 5,500 lb as a ZR2 Bison and 3,500 lb without the package. Its tongue limit with the package is 770 lb, so a trailer with 15% of its weight on the hitch must stay under about 5,133 lb. Source: GM’s 2026 Colorado and Canyon towing supplement.",
+  "keyTakeaways": [
+    "<b>Package:</b> the Trailering Package adds 4,200 lb of rating to the same engine and the same 3.42 axle.",
+    "<b>Hitch limit:</b> 770 lb of tongue weight allows 7,700 lb at 10%, 6,160 lb at 12.5% and 5,133 lb at 15% (our arithmetic).",
+    "<b>Off-road trims:</b> the ZR2 Bison tows 2,200 lb less than a packaged 4WD Colorado and burns $494 more gas a year.",
+    "<b>Old diesel:</b> a 2021 diesel 4WD costs $690 more a year to fuel than a 2026 4WD and is rated 100 to 150 lb lower.",
+    "<b>2027:</b> Chevrolet’s site still lists a 7,700 lb maximum."
+  ],
+  "calculator": "data-tool",
+  "calculatorOptions": {
+    "title": "Does your trailer fit the hitch of a Colorado, not only its rating?",
+    "help": "Pick the truck, then enter the loaded trailer, the share of its weight that sits on the hitch, and your people and cargo.",
+    "note": "Ratings: Chevrolet and GM charts for 2021, 2023, 2024 and 2026, conventional hitch. Tongue limits by version are printed for 2026 only, so older trucks show a dash there. We found no usable 2022 or 2025 chart. Chevrolet’s 2026 guide rates a truck with two 150 lb people aboard, and we apply that to every year. Fuel is EPA combined MPG without a trailer at AAA prices of December 31, 2026, for 2021 and 2026 trucks. Your owner’s manual and door labels win over this tool.",
+    "levels": [
+      "Model year",
+      "Truck",
+      "Engine and package"
+    ],
+    "rows": [
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4WD",
+          "2.7L TurboMax, Trailering Package"
+        ],
+        "r": 7700,
+        "g": 13250,
+        "t": 770,
+        "m": 19,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4WD",
+          "2.7L TurboMax, no package"
+        ],
+        "r": 3500,
+        "g": 9100,
+        "t": 350,
+        "m": 19,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 2WD",
+          "2.7L TurboMax, Trailering Package"
+        ],
+        "r": 7700,
+        "g": 13250,
+        "t": 770,
+        "m": 21,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 2WD",
+          "2.7L TurboMax, no package"
+        ],
+        "r": 3500,
+        "g": 9100,
+        "t": 350,
+        "m": 21,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2026",
+          "ZR2 4WD",
+          "2.7L TurboMax"
+        ],
+        "r": 6000,
+        "g": 11600,
+        "t": 600,
+        "m": 17,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2026",
+          "ZR2 Bison 4WD",
+          "2.7L TurboMax"
+        ],
+        "r": 5500,
+        "g": 11600,
+        "t": 550,
+        "m": 16,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2024",
+          "Crew Cab, not ZR2",
+          "TurboMax, Trailering Package and limited-slip"
+        ],
+        "r": 7700,
+        "g": 13250
+      },
+      {
+        "k": [
+          "2024",
+          "Crew Cab, not ZR2",
+          "TurboMax, Trailering Package"
+        ],
+        "r": 6000,
+        "g": 13250
+      },
+      {
+        "k": [
+          "2024",
+          "Crew Cab, not ZR2",
+          "TurboMax, no package"
+        ],
+        "r": 3500,
+        "g": 9100
+      },
+      {
+        "k": [
+          "2024",
+          "Crew Cab, not ZR2",
+          "2.7L Turbo, no package"
+        ],
+        "r": 3500,
+        "g": 8700
+      },
+      {
+        "k": [
+          "2024",
+          "ZR2",
+          "TurboMax"
+        ],
+        "r": 6000,
+        "g": 11600
+      },
+      {
+        "k": [
+          "2024",
+          "ZR2 Bison",
+          "TurboMax"
+        ],
+        "r": 5900,
+        "g": 11600
+      },
+      {
+        "k": [
+          "2023",
+          "Crew Cab, not ZR2",
+          "Turbo Plus, Trailering Package and limited-slip"
+        ],
+        "r": 7700,
+        "g": 13250
+      },
+      {
+        "k": [
+          "2023",
+          "Crew Cab, not ZR2",
+          "Turbo High-Output, Trailering Package"
+        ],
+        "r": 7700,
+        "g": 13250
+      },
+      {
+        "k": [
+          "2023",
+          "Crew Cab, not ZR2",
+          "2.7L Turbo, no package"
+        ],
+        "r": 3500,
+        "g": 8700
+      },
+      {
+        "k": [
+          "2023",
+          "ZR2",
+          "Turbo High-Output"
+        ],
+        "r": 6000,
+        "g": 11600
+      },
+      {
+        "k": [
+          "2021",
+          "Crew Cab, short box, 2WD",
+          "2.5L 4-cylinder"
+        ],
+        "r": 3500,
+        "g": 8500,
+        "m": 22,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2021",
+          "Crew Cab, short box, 2WD",
+          "3.6L V6, no package"
+        ],
+        "r": 3500,
+        "g": 12000,
+        "m": 21,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2021",
+          "Crew Cab, short box, 2WD",
+          "3.6L V6, Trailering Package"
+        ],
+        "r": 7000,
+        "g": 12000,
+        "m": 21,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2021",
+          "Crew Cab, short box, 2WD",
+          "Duramax 2.8L diesel"
+        ],
+        "r": 7700,
+        "g": 12700,
+        "m": 23,
+        "fr": 0,
+        "fd": 1
+      },
+      {
+        "k": [
+          "2021",
+          "Crew Cab, long box, 2WD",
+          "3.6L V6, no package"
+        ],
+        "r": 3500,
+        "g": 12000,
+        "m": 21,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2021",
+          "Crew Cab, long box, 2WD",
+          "3.6L V6, Trailering Package"
+        ],
+        "r": 7000,
+        "g": 12000,
+        "m": 21,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2021",
+          "Crew Cab, long box, 2WD",
+          "Duramax 2.8L diesel"
+        ],
+        "r": 7700,
+        "g": 12700,
+        "m": 23,
+        "fr": 0,
+        "fd": 1
+      },
+      {
+        "k": [
+          "2021",
+          "Crew Cab, short box, 4WD",
+          "3.6L V6, no package"
+        ],
+        "r": 3500,
+        "g": 12000,
+        "m": 19,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2021",
+          "Crew Cab, short box, 4WD",
+          "3.6L V6, Trailering Package"
+        ],
+        "r": 7000,
+        "g": 12000,
+        "m": 19,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2021",
+          "Crew Cab, short box, 4WD",
+          "Duramax 2.8L diesel"
+        ],
+        "r": 7600,
+        "g": 12700,
+        "m": 22,
+        "fr": 0,
+        "fd": 1
+      },
+      {
+        "k": [
+          "2021",
+          "Crew Cab, long box, 4WD",
+          "3.6L V6, no package"
+        ],
+        "r": 3500,
+        "g": 12000,
+        "m": 19,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2021",
+          "Crew Cab, long box, 4WD",
+          "3.6L V6, Trailering Package"
+        ],
+        "r": 7000,
+        "g": 12000,
+        "m": 19,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2021",
+          "Crew Cab, long box, 4WD",
+          "Duramax 2.8L diesel"
+        ],
+        "r": 7550,
+        "g": 12700,
+        "m": 22,
+        "fr": 0,
+        "fd": 1
+      },
+      {
+        "k": [
+          "2021",
+          "Extended Cab, 2WD",
+          "2.5L 4-cylinder"
+        ],
+        "r": 3500,
+        "g": 8500,
+        "m": 22,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2021",
+          "Extended Cab, 2WD",
+          "3.6L V6, no package"
+        ],
+        "r": 3500,
+        "g": 12000,
+        "m": 21,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2021",
+          "Extended Cab, 2WD",
+          "3.6L V6, Trailering Package"
+        ],
+        "r": 7000,
+        "g": 12000,
+        "m": 21,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2021",
+          "Extended Cab, 4WD",
+          "2.5L 4-cylinder"
+        ],
+        "r": 3500,
+        "g": 8500,
+        "m": 21,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2021",
+          "Extended Cab, 4WD",
+          "3.6L V6, no package"
+        ],
+        "r": 3500,
+        "g": 12000,
+        "m": 19,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2021",
+          "Extended Cab, 4WD",
+          "3.6L V6, Trailering Package"
+        ],
+        "r": 7000,
+        "g": 12000,
+        "m": 19,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2021",
+          "ZR2, Crew Cab",
+          "3.6L V6, Trailering Package"
+        ],
+        "r": 5000,
+        "g": 10300,
+        "m": 17,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2021",
+          "ZR2, Crew Cab",
+          "Duramax 2.8L diesel"
+        ],
+        "r": 5000,
+        "g": 10700,
+        "m": 19,
+        "fr": 0,
+        "fd": 1
+      },
+      {
+        "k": [
+          "2021",
+          "ZR2, Extended Cab",
+          "3.6L V6, Trailering Package"
+        ],
+        "r": 5000,
+        "g": 10300,
+        "m": 17,
+        "fr": 1,
+        "fd": 0
+      },
+      {
+        "k": [
+          "2021",
+          "ZR2, Extended Cab",
+          "Duramax 2.8L diesel"
+        ],
+        "r": 5000,
+        "g": 10700,
+        "m": 19,
+        "fr": 0,
+        "fd": 1
+      }
+    ],
+    "start": [
+      "2026",
+      "Crew Cab 4WD",
+      "2.7L TurboMax, Trailering Package"
+    ],
+    "inputs": [
+      {
+        "id": "trailer",
+        "label": "Loaded trailer",
+        "value": 6000,
+        "step": "100",
+        "unit": "lb",
+        "min": 0,
+        "max": 15000
+      },
+      {
+        "id": "tw",
+        "label": "Share of it on the hitch",
+        "value": 13,
+        "step": "0.5",
+        "unit": "%",
+        "min": 1,
+        "max": 30
+      },
+      {
+        "id": "load",
+        "label": "People and cargo in the truck",
+        "value": 800,
+        "step": "10",
+        "unit": "lb",
+        "min": 0,
+        "max": 2500
+      },
+      {
+        "id": "miles",
+        "label": "Miles a year",
+        "value": 15000,
+        "step": "500",
+        "unit": "mi",
+        "min": 0,
+        "max": 99999
+      }
+    ],
+    "state": {
+      "label": "Your state",
+      "start": "US"
+    },
+    "outs": [
+      {
+        "id": "rate",
+        "label": "rated trailer",
+        "sum": [
+          [
+            1,
+            "f:r"
+          ]
+        ],
+        "suf": " lb"
+      },
+      {
+        "id": "tongue",
+        "label": "weight your trailer puts on the hitch",
+        "sum": [
+          [
+            0.01,
+            "i:trailer",
+            "i:tw"
+          ]
+        ],
+        "suf": " lb"
+      },
+      {
+        "id": "hit",
+        "label": "heaviest trailer at that hitch share",
+        "sum": [
+          [
+            100,
+            "f:t"
+          ]
+        ],
+        "over": [
+          [
+            1,
+            "i:tw"
+          ]
+        ],
+        "suf": " lb"
+      },
+      {
+        "id": "over",
+        "label": "your load past two people",
+        "sum": [
+          [
+            1,
+            "i:load"
+          ],
+          [
+            -300
+          ]
+        ],
+        "floor0": true,
+        "suf": " lb"
+      },
+      {
+        "id": "adj",
+        "label": "trailer the combined rating leaves",
+        "sum": [
+          [
+            1,
+            "f:r"
+          ],
+          [
+            -1,
+            "o:over"
+          ]
+        ],
+        "suf": " lb"
+      },
+      {
+        "id": "fuel",
+        "label": "fuel a year, no trailer",
+        "sum": [
+          [
+            1,
+            "i:miles",
+            "/f:m",
+            "f:fr",
+            "s:regular"
+          ],
+          [
+            1,
+            "i:miles",
+            "/f:m",
+            "f:fd",
+            "s:diesel"
+          ]
+        ],
+        "pre": "$"
+      }
+    ],
+    "lines": [
+      {
+        "if": [
+          [
+            1,
+            "o:tongue"
+          ],
+          [
+            -1,
+            "f:t"
+          ]
+        ],
+        "op": ">",
+        "than": 0,
+        "then": "Too much weight on the hitch: {tongue}, and this truck allows {f:t} lb. Choose a lighter trailer, or reload it so the share stays between 10% and 15% and the weight fits.",
+        "else": "The hitch weight of {tongue} is inside this truck’s {f:t} lb limit."
+      },
+      {
+        "if": [
+          [
+            1,
+            "i:tw"
+          ],
+          [
+            -10
+          ]
+        ],
+        "op": "<",
+        "than": 0,
+        "then": "A share under 10% is outside GM’s range. Poor load balance can make a trailer sway.",
+        "else": ""
+      },
+      {
+        "if": [
+          [
+            1,
+            "i:trailer"
+          ],
+          [
+            -1,
+            "o:adj"
+          ]
+        ],
+        "op": ">",
+        "than": 0,
+        "then": "The trailer is heavier than the combined rating leaves with your load.",
+        "else": "The trailer fits the combined rating with your load."
+      }
+    ],
+    "list": {
+      "match": 1,
+      "title": "Every {0} Colorado rating on file",
+      "cols": [
+        {
+          "label": "Truck",
+          "f": "k1"
+        },
+        {
+          "label": "Engine and package",
+          "f": "k2"
+        },
+        {
+          "label": "Trailer, lb",
+          "f": "r",
+          "digits": 0
+        },
+        {
+          "label": "GCWR, lb",
+          "f": "g",
+          "digits": 0
+        },
+        {
+          "label": "Tongue limit, lb",
+          "f": "t",
+          "digits": 0
+        },
+        {
+          "label": "EPA MPG",
+          "f": "m",
+          "digits": 0
+        }
+      ],
+      "max": 30
+    }
+  },
+  "sections": [
+    {
+      "heading": "How much can a Chevy Colorado tow?",
+      "content": "<p>The 2026 Colorado tows 3,500, 5,500, 6,000 or 7,700 pounds. Every version has the same 2.7-liter TurboMax four-cylinder, so the trim and one option code decide the number.</p><div class=\"scroll\"><table><thead><tr><th>2026 Colorado</th><th>Rated trailer</th><th>GCWR</th><th>Maximum tongue weight</th><th>EPA combined</th></tr></thead><tbody><tr><td>2.7L TurboMax, no package</td><td>3,500 lb</td><td>9,100 lb</td><td>350 lb</td><td>21 MPG 2WD, 19 MPG 4WD</td></tr><tr><td>2.7L TurboMax, Trailering Package</td><td>7,700 lb</td><td>13,250 lb</td><td>770 lb</td><td>21 MPG 2WD, 19 MPG 4WD</td></tr><tr><td>ZR2</td><td>6,000 lb</td><td>11,600 lb</td><td>600 lb</td><td>17 MPG</td></tr><tr><td>ZR2 Bison</td><td>5,500 lb</td><td>11,600 lb</td><td>550 lb</td><td>16 MPG</td></tr></tbody></table></div><p>GCWR is the most that truck, people, cargo and trailer may weigh together. Chevrolet says its maximum ratings assume a driver and one passenger of 150 pounds each.</p><p>The tool holds 39 official ratings from four model years. Enter how heavy your trailer is and how much of it rests on the hitch, and it tells you which limit you meet.</p>"
+    },
+    {
+      "heading": "Why can tongue weight stop a Colorado before 7,700 pounds?",
+      "content": "<p>The hitch has its own maximum. GM allows 770 pounds of tongue weight on a Colorado with the package, which is exactly 10% of 7,700 pounds. GM also says the tongue should carry 10% to 15% of the trailer. Some types, such as boat trailers, fall outside that range, and GM sends you to the trailer’s own manual for them.</p><figure class=\"diagram\"><img src=\"/assets/images/chevy-colorado-towing-capacity-diagram.webp\" alt=\"Diagram: heaviest trailer inside GM’s 2026 tongue limits. Trailering Package, 770 lb: 5,133 to 7,700 lb of trailer at 15% to 10% on the hitch. ZR2, 600 lb: 4,000 to 6,000 lb. ZR2 Bison, 550 lb: 3,667 to 5,500 lb. No package, 350 lb: 2,333 to 3,500 lb.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>GM’s tongue limits turned into trailer weight, from a 15% hitch share down to 10%.</figcaption></figure><p>Only a trailer at the very bottom of that range can weigh 7,700 pounds. At 12.5% the limit arrives at 6,160 pounds. At 15% it arrives at 5,133 pounds, or 67% of the headline rating (our arithmetic).</p><p>The same rule runs through every version. At 12.5% a ZR2 is limited to 4,800 pounds, a Bison to 4,400 and a truck without the package to 2,800. At 15% the three limits are 4,000, 3,667 and 2,333 pounds.</p><p>We found no official list of tongue shares by trailer type. Ask the trailer maker for the loaded figure and not the empty one, because water, gas bottles and bags change it.</p><p>Do not chase the rating by loading a trailer tail-heavy. GM’s towing supplement warns that incorrect load balance is a leading cause of trailer sway. Weigh the tongue on a scale, and choose a lighter trailer if the number is too high.</p>"
+    },
+    {
+      "heading": "Do you need the Trailering Package on a Colorado?",
+      "content": "<p>Yes, for anything over 3,500 pounds. The package moves the rating from 3,500 to 7,700 pounds and the GCWR from 9,100 to 13,250 pounds.</p><p>Chevrolet’s 2026 chart shows the same engine and the same 3.42 axle ratio on both rows. EPA does not list a separate mileage for the package either. On paper the extra 4,200 pounds cost nothing at the pump until a trailer is attached.</p><p>A Colorado without the package is not ready to tow from the factory. A footnote in the guide says even the 3,500-pound rating requires the accessory trailer hitch and wiring harness.</p>{{product:curt-18153-hitch-cargo-carrier}}<p>Bolting on a stronger aftermarket hitch does not raise a truck to 7,700 pounds. Chevrolet ties that number to the factory package.</p><p>Used buyers should read the option list with care. The 2024 guide gives 7,700 pounds to trucks with the package and a limited-slip differential. Its row with the package alone says 6,000 pounds.</p>"
+    },
+    {
+      "heading": "How much can the Colorado ZR2, Bison and Trail Boss tow?",
+      "content": "<p>The ZR2 is rated for 6,000 pounds and the ZR2 Bison for 5,500 pounds in GM’s 2026 supplement. A packaged Colorado beats them by 1,700 and 2,200 pounds.</p><p>You also pay for the off-road parts in gas. EPA rates the 4WD Colorado at 19 MPG, the ZR2 at 17 and the Bison at 16. At AAA’s average of $3.338 a gallon and 15,000 miles, the ZR2 costs $310 more a year than the plain 4WD truck, and the Bison $494 more.</p><div class=\"scroll\"><table><thead><tr><th>2026 Colorado</th><th>Highest rating</th><th>EPA combined</th><th>Fuel for 15,000 miles</th><th>Pounds of rating below the package truck</th></tr></thead><tbody><tr><td>2WD, Trailering Package</td><td>7,700 lb</td><td>21 MPG</td><td>$2,384</td><td>None</td></tr><tr><td>4WD, Trailering Package</td><td>7,700 lb</td><td>19 MPG</td><td>$2,635</td><td>None</td></tr><tr><td>ZR2</td><td>6,000 lb</td><td>17 MPG</td><td>$2,945</td><td>1,700</td></tr><tr><td>ZR2 Bison</td><td>5,500 lb</td><td>16 MPG</td><td>$3,129</td><td>2,200</td></tr></tbody></table></div><p>The Bison’s rating depends on the model year. Chevrolet’s 2024 guide gives it 5,900 pounds and GM’s 2026 supplement 5,500, while the 2026 guide has no row for it. Use your model year’s figure. We have no 2025 chart, so ask a dealer about that year.</p><p>No chart we found lists the Trail Boss by name. It is not a ZR2, so it falls under one of the two standard rows: 7,700 pounds with the package or 3,500 without it. The gas side of each trim is on our <a href=\"/chevy-colorado-mpg/\">Colorado mileage page</a>.</p>"
+    },
+    {
+      "heading": "Did the old Colorado diesel tow more?",
+      "content": "<p>No. The 2.8L Duramax of 2021 was rated for 7,700 pounds with two-wheel drive and 7,550 to 7,600 pounds with four-wheel drive. The gas 2026 truck with the package equals or beats all three figures.</p><div class=\"scroll\"><table><thead><tr><th>Model year of the chart</th><th>Strongest version</th><th>Without the package</th><th>ZR2</th><th>ZR2 Bison</th></tr></thead><tbody><tr><td>2021</td><td>7,700 lb, 2.8L diesel Crew Cab 2WD</td><td>3,500 lb</td><td>5,000 lb</td><td>No row</td></tr><tr><td>2023</td><td>7,700 lb, 2.7L with package</td><td>3,500 lb</td><td>6,000 lb</td><td>No row</td></tr><tr><td>2024</td><td>7,700 lb, TurboMax, package and limited-slip</td><td>3,500 lb</td><td>6,000 lb</td><td>5,900 lb</td></tr><tr><td>2026</td><td>7,700 lb, TurboMax with package</td><td>3,500 lb</td><td>6,000 lb</td><td>5,500 lb</td></tr></tbody></table></div><p>The diesel is also dearer to run at today’s prices. AAA’s national average was $4.877 for diesel and $3.338 for regular on December 31, 2026.</p><div class=\"scroll\"><table><thead><tr><th>Truck</th><th>Best 4WD rating</th><th>EPA combined</th><th>Fuel for 15,000 miles</th></tr></thead><tbody><tr><td>2021 diesel, 4WD</td><td>7,600 lb short box, 7,550 lb long box</td><td>22 MPG</td><td>$3,325</td></tr><tr><td>2021 V6 with package, 4WD</td><td>7,000 lb</td><td>19 MPG</td><td>$2,635</td></tr><tr><td>2026 TurboMax with package, 4WD</td><td>7,700 lb</td><td>19 MPG</td><td>$2,635</td></tr></tbody></table></div><p>Diesel would have to cost about $3.87 a gallon for the two 4WD trucks to tie, with regular at $3.338. With two-wheel drive the 2021 diesel burns $3,181 a year, which is about $796 more than today’s gas truck.</p><p>The figures cover driving without a trailer. Nobody publishes an EPA rating for a loaded pickup, so the diesel’s behavior under load is not in this comparison. Our comparison of <a href=\"/diesel-vs-gas-truck/\">diesel and gas pickups in every state</a> has the local prices.</p>"
+    },
+    {
+      "heading": "Which hitch and brakes does a Colorado trailer need?",
+      "content": "<p>GM’s 2026 supplement asks for brakes on each axle of any loaded trailer over 2,000 pounds. It also requires a weight-distributing hitch above a set trailer weight, and there the page contradicts itself.</p><p>The supplement prints the limit as 2,272 kg (6,000 lb). Those are not equal: 2,272 kilograms is 5,009 pounds. Until a dealer clears it up, treat 5,000 pounds as the point where you need one.</p>{{product:big-red-jack-stands}}<p>Your passengers count too. Four people of 150 pounds and 200 pounds of bags weigh 800 pounds, which is 500 more than the rating assumes. The 7,700-pound truck then has 7,200 pounds left for the trailer.</p><p>The tire and loading label at the driver’s door gives your payload, and tongue weight comes out of it together with people and bags. A Colorado can therefore run out of payload while the trailer is still inside its rating. We found no official payload figure by trim, so the number on your own door is the one to use. Even without a trailer, <a href=\"/how-much-weight-does-it-take-to-reduce-mpg/\">extra pounds cost some MPG</a>.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>The 2026 figures come from GM’s Colorado and Canyon Trailer Towing Supplement, page 7, and page 41 of Chevrolet’s 2026 Trailering Guide. Older ratings come from Chevrolet’s 2021 chart and its 2023 and 2024 guides. All were read on January 1, 2027, and each table was checked against the printed page.</p><p>We did not find a complete 2022 or 2025 chart or any 2027 chart by version, so those years are missing from the tool. Chevrolet’s Colorado page lists the 2027 maximum and an unloaded weight of 4,340 to 5,260 pounds.</p><p>Mileage is EPA combined MPG from EPA and DOE fuel economy data, copy of November 29, 2026. EPA also lists a 4WD Colorado with mud-terrain tires at 18 MPG. Fuel cost uses 15,000 miles a year.</p><p>EPA labels never include a trailer. Oak Ridge National Laboratory measured losses of 30% to 50% with a 3,500-pound enclosed trailer behind a 2009 Ford Explorer. We found no such test for a Colorado, and no official payload table by trim.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/chevy-colorado-towing-capacity-infographic.webp",
+    "width": 1200,
+    "height": 2817,
+    "alt": "Infographic: 2026 Chevy Colorado towing. Rated 7,700 lb with the Trailering Package, 6,000 lb ZR2, 5,500 lb ZR2 Bison, 3,500 lb without package. Tongue limits 770, 600, 550 and 350 lb. At 15% tongue weight the packaged truck stops at 5,133 lb.",
+    "caption": "GM’s 2026 ratings and tongue limits for the Colorado, with EPA mileage and yearly fuel cost."
+  },
+  "faqs": [
+    {
+      "question": "What is the towing capacity of the 2027 Chevy Colorado?",
+      "answer": "Chevrolet’s website lists a maximum of 7,700 lb for the 2027 Colorado, the same as 2026. We found no 2027 chart that splits the rating by trim. EPA rates the 2027 4WD truck at 19 MPG combined and the 2027 ZR2 Bison at 15 MPG."
+    },
+    {
+      "question": "Can a Chevy Colorado pull a 5,000 lb camper?",
+      "answer": "Yes, with the Trailering Package. A 5,000 lb camper puts 500 to 750 lb on the hitch at 10% to 15%, and the packaged truck allows 770 lb. A ZR2 allows 600 lb, so the same camper needs a tongue share of 12% or less. Without the package the rating is 3,500 lb."
+    },
+    {
+      "question": "Can you put a cargo carrier in a Colorado hitch?",
+      "answer": "Yes, within a lower limit. GM’s 2026 supplement says the carrier and its load may weigh no more than half of the maximum tongue weight or 500 lb, whichever is less. That is 385 lb with the Trailering Package and 175 lb without it."
+    },
+    {
+      "question": "How much can a 2021 Colorado V6 tow?",
+      "answer": "Chevrolet’s 2021 chart rates the 3.6L V6 at 7,000 lb with the Trailering Package and 3,500 lb without it, in every cab and box. The V6 ZR2 was rated for 5,000 lb. EPA lists the 2021 V6 at 19 MPG combined with four-wheel drive."
+    },
+    {
+      "question": "What is the GCWR of a Chevy Colorado?",
+      "answer": "GM lists 13,250 lb for a 2026 Colorado with the Trailering Package, 11,600 lb for the ZR2 and ZR2 Bison, and 9,100 lb without the package. GCWR covers the truck, its people and cargo, and the loaded trailer together."
+    }
+  ],
+  "sources": [
+    {
+      "name": "GM: 2026 Colorado and Canyon Trailer Towing Supplement",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/26_MUL_Colorado_Canyon_Trailer_Towing_SUP_en_US_U_19451455A_2025JUN06.pdf"
+    },
+    {
+      "name": "Chevrolet: 2026 Trailering Guide, pages 7 and 41",
+      "url": "https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/trucks/trailering-and-towing/news/v2/CH-CAT-GEN-TRBRND020_2026%20Chevrolet%20Trailering%20Guidev2.pdf"
+    },
+    {
+      "name": "Chevrolet: 2021 Colorado trailering chart",
+      "url": "https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/vehicle-groups/trailering-and-towing/trucks/02-pdfs/2021-Colorado_TraileringChart.pdf"
+    },
+    {
+      "name": "Chevrolet: 2024 Trailering Guide",
+      "url": "https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/vehicle-groups/trailering-and-towing/trucks/04-pdfs/CH-CAT-GEN-TRBRND020_2024%20Chevrolet%20Trailering%20Guide_260721.pdf"
+    },
+    {
+      "name": "Chevrolet: 2023 Trailering Guide",
+      "url": "https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/vehicle-groups/trailering-and-towing/trucks/03-pdfs/MY23-Trailering-Guide-eBrochure.pdf"
+    },
+    {
+      "name": "Chevrolet: 2027 Colorado",
+      "url": "https://www.chevrolet.com/trucks/colorado"
+    },
+    {
+      "name": "EPA and DOE fuel economy data, copy of November 29, 2026",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "AAA state gas price averages, December 31, 2026",
+      "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+    }
+  ]
+}

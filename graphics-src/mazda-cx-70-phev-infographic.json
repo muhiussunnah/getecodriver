@@ -1,0 +1,123 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/mazda-cx-70-phev-infographic.webp",
+  "slug": "mazda-cx-70-phev",
+  "kicker": "2026 Mazda CX-70 PHEV",
+  "title": "The plug-in that must be plugged in",
+  "subtitle": "Energy cost against the CX-70 mild hybrid, at US average prices",
+  "hero": {
+    "value": "46%",
+    "label": "electric miles needed to match the mild hybrid",
+    "note": "EPA ratings, premium gas, home charging"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "icon": "dollar",
+      "title": "Energy for 15,000 miles",
+      "max": 2600,
+      "items": [
+        {
+          "label": "PHEV, never charged",
+          "value": 2458,
+          "text": "$2,458",
+          "tone": "red"
+        },
+        {
+          "label": "Mild hybrid 3.3 Turbo",
+          "value": 2003,
+          "text": "$2,003",
+          "tone": "navy"
+        },
+        {
+          "label": "PHEV, 61% electric",
+          "value": 1857,
+          "text": "$1,857",
+          "tone": "cyan"
+        },
+        {
+          "label": "PHEV, all electric",
+          "value": 1476,
+          "text": "$1,476",
+          "tone": "green"
+        },
+        {
+          "label": "CX-50 Hybrid",
+          "value": 1318,
+          "text": "$1,318",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "icon": "clock",
+      "title": "What changed for 2026",
+      "columns": [
+        "CX-70 PHEV",
+        "2025",
+        "2026"
+      ],
+      "rows": [
+        [
+          "Electric range",
+          "26 miles",
+          "32 miles"
+        ],
+        [
+          "Gas only",
+          "25 MPG",
+          "26 MPG"
+        ],
+        [
+          "Power use, 100 miles",
+          "58 kWh",
+          "54 kWh"
+        ],
+        [
+          "Lowest list price",
+          "$54,400",
+          "$44,450"
+        ]
+      ]
+    },
+    {
+      "type": "stats",
+      "icon": "info",
+      "title": "Three limits to know",
+      "items": [
+        {
+          "value": "91",
+          "label": "octane Mazda recommends; 87 is allowed",
+          "icon": "info",
+          "tone": "amber"
+        },
+        {
+          "value": "3,500 lb",
+          "label": "most it may tow, 2025 manual",
+          "icon": "layers",
+          "tone": "blue"
+        },
+        {
+          "value": "7",
+          "label": "places where home power costs too much",
+          "icon": "alert",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "icon": "spark",
+      "title": "Price gap",
+      "tone": "green",
+      "text": "The cheapest PHEV lists for $1,700 more than the cheapest mild hybrid. At EPA’s electric share the energy saving is $146 a year."
+    }
+  ],
+  "sources": [
+    "EPA data",
+    "Mazda news releases and manual",
+    "AAA, Dec. 31, 2026",
+    "EIA, Jan. to Oct. 2026"
+  ]
+}

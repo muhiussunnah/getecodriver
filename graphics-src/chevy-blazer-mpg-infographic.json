@@ -1,0 +1,134 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/chevy-blazer-mpg-infographic.webp",
+  "slug": "chevy-blazer-mpg",
+  "kicker": "Chevy Blazer MPG",
+  "title": "Gas Blazer or Blazer EV: the cost of a mile",
+  "subtitle": "US average prices: regular $3.338 a gallon, home power 18.22 cents per kWh",
+  "hero": {
+    "value": "$1,120",
+    "label": "a year less for fuel in a Blazer EV FWD than in a 2.0L gas Blazer",
+    "note": "15,000 miles, all charging at home"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Cents per mile",
+      "icon": "dollar",
+      "unit": "",
+      "max": 30,
+      "items": [
+        {
+          "label": "Blazer EV FWD",
+          "value": 5.88320156,
+          "text": "5.9",
+          "tone": "green"
+        },
+        {
+          "label": "Blazer EV SS",
+          "value": 7.22807442,
+          "text": "7.2",
+          "tone": "green"
+        },
+        {
+          "label": "Blazer 2.0L FWD",
+          "value": 13.352,
+          "text": "13.4",
+          "tone": "blue"
+        },
+        {
+          "label": "Blazer 3.6L V6 AWD",
+          "value": 15.895238095238096,
+          "text": "15.9",
+          "tone": "amber"
+        },
+        {
+          "label": "1984 K5 Blazer 5.7L",
+          "value": 27.816666666666666,
+          "text": "27.8",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "What 22-inch tires do to the EV",
+      "icon": "alert",
+      "items": [
+        {
+          "value": "-29 mi",
+          "label": "range: 312 to 283 miles",
+          "icon": "car",
+          "tone": "red"
+        },
+        {
+          "value": "+10%",
+          "label": "energy per mile",
+          "icon": "spark",
+          "tone": "amber"
+        },
+        {
+          "value": "$92",
+          "label": "more home power a year",
+          "icon": "dollar",
+          "tone": "amber"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Which Blazer is it?",
+      "icon": "info",
+      "columns": [
+        "Name in the EPA file",
+        "Years",
+        "Combined MPG"
+      ],
+      "rows": [
+        [
+          "K5, K10, V10, 1500 Blazer",
+          "1984-1994",
+          "12 to 14"
+        ],
+        [
+          "S-10 and T-10 Blazer",
+          "1984-1994",
+          "16 to 23"
+        ],
+        [
+          "Blazer 2WD, 4WD, AWD",
+          "1995-2005",
+          "14 to 19"
+        ],
+        [
+          "TrailBlazer",
+          "2002-2009",
+          "13 to 17"
+        ],
+        [
+          "Blazer FWD, AWD",
+          "2019-2026",
+          "21 to 25"
+        ],
+        [
+          "Trailblazer",
+          "2021-2027",
+          "27 to 31"
+        ]
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "The break-even price",
+      "icon": "shield",
+      "tone": "amber",
+      "text": "Above about 41 cents per kWh, a mile in the Blazer EV FWD costs more than a mile in the 2.0L gas Blazer."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data, copy of Nov 29, 2026",
+    "AAA average for regular, Dec 31, 2026",
+    "EIA residential power, Jan-Oct 2026",
+    "Get Eco Driver arithmetic"
+  ]
+}

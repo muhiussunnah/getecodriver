@@ -1,0 +1,106 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ford-edge-mpg-infographic.webp",
+  "slug": "ford-edge-mpg",
+  "kicker": "Ford Edge MPG",
+  "title": "Shopping for a used Ford Edge? Check these 4 things",
+  "subtitle": "All 2007-2024 EPA ratings in dollars: 15,000 miles a year, regular at $3.338",
+  "hero": {
+    "value": "25 MPG",
+    "label": "the best rating any Ford Edge got: the 2019 model, 2.0L, front-wheel drive",
+    "note": "1 listing out of 75"
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "What to check in the ad",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Engine first",
+          "text": "With front-wheel drive in 2018, the 2.0L gets 24 MPG and the 3.5L V6 gets 20. The V6 costs $417 more a year.",
+          "icon": "tool"
+        },
+        {
+          "title": "Then the driven wheels",
+          "text": "AWD cost 1 MPG in 17 of 26 pairs and 2 MPG in 8.",
+          "icon": "car"
+        },
+        {
+          "title": "ST or not",
+          "text": "The 2.7L V6 gets 21 MPG against 23 for the 2.0L AWD: $207 a year.",
+          "icon": "dollar"
+        },
+        {
+          "title": "Year last",
+          "text": "The 2.0L FWD has been rated at 24 or 25 MPG since 2012.",
+          "icon": "clock"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "The V6 got thirstier: 3.5L FWD",
+      "icon": "drop",
+      "unit": " MPG",
+      "max": 26,
+      "items": [
+        {
+          "label": "2012-2014",
+          "value": 22,
+          "text": "22 MPG",
+          "tone": "green"
+        },
+        {
+          "label": "2015-2016",
+          "value": 21,
+          "text": "21 MPG",
+          "tone": "amber"
+        },
+        {
+          "label": "2017-2018",
+          "value": 20,
+          "text": "20 MPG",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Five years of gas",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "$2,086",
+          "label": "2018 V6 over the 2.0L",
+          "icon": "alert",
+          "tone": "red"
+        },
+        {
+          "value": "$1,037",
+          "label": "ST over the 2.0L AWD",
+          "icon": "info",
+          "tone": "amber"
+        },
+        {
+          "value": "$3,894",
+          "label": "worst Edge over the best",
+          "icon": "drop",
+          "tone": "navy"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "No FWD after 2021",
+      "icon": "info",
+      "tone": "blue",
+      "text": "EPA lists no front-wheel-drive Edge for 2022, 2023 or 2024. The newest Edge tops out at 23 MPG, 1 below a 2012 model."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data, copy of Nov 29, 2026",
+    "AAA average for regular, Dec 31, 2026",
+    "Get Eco Driver arithmetic"
+  ]
+}

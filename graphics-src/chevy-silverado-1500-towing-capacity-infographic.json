@@ -1,0 +1,155 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/chevy-silverado-1500-towing-capacity-infographic.webp",
+  "slug": "chevy-silverado-1500-towing-capacity",
+  "kicker": "2026 Chevy Silverado 1500",
+  "title": "One setup in 50 tows the advertised 13,300 lb",
+  "subtitle": "Our count of every row in Chevrolet’s conventional trailer chart",
+  "hero": {
+    "value": "1 of 50",
+    "label": "chart rows reach 13,300 lb",
+    "note": "Double Cab, 2WD, diesel, Max package, 20-inch wheels"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "icon": "layers",
+      "title": "Best rating by engine, pounds",
+      "unit": "lb",
+      "max": 14000,
+      "items": [
+        {
+          "label": "TurboMax 2.7L",
+          "value": 9500,
+          "text": "9,500",
+          "tone": "cyan"
+        },
+        {
+          "label": "5.3L V8",
+          "value": 11300,
+          "text": "11,300",
+          "tone": "blue"
+        },
+        {
+          "label": "6.2L V8",
+          "value": 13200,
+          "text": "13,200",
+          "tone": "amber"
+        },
+        {
+          "label": "3.0L diesel",
+          "value": 13300,
+          "text": "13,300",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "icon": "wiper",
+      "title": "The package decides, not the engine",
+      "left": {
+        "title": "No Max package",
+        "icon": "alert",
+        "tone": "amber",
+        "points": [
+          "28 of 50 rows",
+          "8,700 to 9,900 lb",
+          "Any of 4 engines"
+        ]
+      },
+      "right": {
+        "title": "Max package",
+        "icon": "check",
+        "tone": "green",
+        "points": [
+          "22 of 50 rows",
+          "11,000 to 13,300 lb",
+          "No TurboMax rows"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "icon": "dollar",
+      "title": "Fuel for 15,000 miles, 4WD",
+      "columns": [
+        "Engine",
+        "EPA MPG",
+        "Cost"
+      ],
+      "rows": [
+        [
+          "TurboMax 2.7L",
+          "19",
+          "$2,635"
+        ],
+        [
+          "5.3L V8",
+          "17",
+          "$2,945"
+        ],
+        [
+          "Duramax 3.0L diesel",
+          "23",
+          "$3,181"
+        ],
+        [
+          "6.2L V8",
+          "17",
+          "$3,760"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "icon": "check",
+      "title": "Check your own truck",
+      "items": [
+        {
+          "icon": "eye",
+          "title": "Read the door pillar",
+          "text": "The Trailering Information Label shows your GCWR and maximum tongue weight."
+        },
+        {
+          "icon": "layers",
+          "title": "Subtract people and cargo past 300 lb",
+          "text": "The rating already counts a driver and one passenger of 150 lb each."
+        },
+        {
+          "icon": "alert",
+          "title": "Take tongue weight off the payload",
+          "text": "It is 10% to 15% of the loaded trailer and counts as payload."
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "icon": "info",
+      "title": "Announced for 2027",
+      "items": [
+        {
+          "value": "13,700 lb",
+          "label": "5.7L V8",
+          "tone": "green"
+        },
+        {
+          "value": "12,000 lb",
+          "label": "3.0L diesel",
+          "tone": "amber"
+        },
+        {
+          "value": "9,700 lb",
+          "label": "6.6L V8",
+          "tone": "red"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Chevrolet 2026 Trailering Guide",
+    "GM news release, 2027 Silverado",
+    "EPA fuel economy data",
+    "AAA prices, Dec. 31, 2026"
+  ]
+}

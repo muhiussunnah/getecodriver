@@ -1,0 +1,133 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/acura-mdx-mpg-infographic.webp",
+  "slug": "acura-mdx-mpg",
+  "kicker": "Acura MDX MPG",
+  "title": "Acura MDX: what really sets the fuel bill",
+  "subtitle": "15,000 miles a year, premium at $4.261 and regular at $3.338 a gallon",
+  "hero": {
+    "value": "$659",
+    "label": "a year is what premium adds to the fuel bill of an AWD MDX",
+    "note": "714 gallons x ($4.261 - $3.338)"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "What each choice adds per year",
+      "icon": "dollar",
+      "unit": "",
+      "max": 720,
+      "items": [
+        {
+          "label": "Premium over regular",
+          "value": 659,
+          "text": "$659",
+          "tone": "red"
+        },
+        {
+          "label": "Type S over AWD",
+          "value": 320,
+          "text": "$320",
+          "tone": "amber"
+        },
+        {
+          "label": "AWD over FWD",
+          "value": 138,
+          "text": "$138",
+          "tone": "blue"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Combined MPG by era",
+      "icon": "clock",
+      "columns": [
+        "Model years",
+        "FWD",
+        "AWD"
+      ],
+      "rows": [
+        [
+          "2001-2009",
+          "none",
+          "17"
+        ],
+        [
+          "2010-2013",
+          "none",
+          "18"
+        ],
+        [
+          "2014-2015",
+          "23",
+          "21"
+        ],
+        [
+          "2016-2018",
+          "22 to 23",
+          "21 to 22"
+        ],
+        [
+          "2019-2020",
+          "23",
+          "21 to 22"
+        ],
+        [
+          "2022-2026",
+          "22",
+          "21"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Same roads, other SUVs",
+      "icon": "car",
+      "columns": [
+        "2026 AWD model",
+        "MPG",
+        "Fuel",
+        "Per year"
+      ],
+      "rows": [
+        [
+          "Acura MDX",
+          "21",
+          "premium",
+          "$3,044"
+        ],
+        [
+          "Lexus TX 350",
+          "23",
+          "premium",
+          "$2,779"
+        ],
+        [
+          "Lincoln Aviator",
+          "20",
+          "regular",
+          "$2,504"
+        ],
+        [
+          "Honda Pilot",
+          "21",
+          "regular",
+          "$2,384"
+        ]
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "What idle-stop is worth",
+      "icon": "info",
+      "tone": "green",
+      "text": "EPA rated the 2016-2018 MDX with and without idle-stop. The gap was 1 MPG in all 6 pairs: about $138 of premium a year."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data, copy of Nov 29, 2026",
+    "AAA averages, Dec 31, 2026",
+    "Get Eco Driver arithmetic"
+  ]
+}

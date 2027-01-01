@@ -1,0 +1,138 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/chevy-tahoe-mpg-infographic.webp",
+  "slug": "chevy-tahoe-mpg",
+  "kicker": "Chevrolet Tahoe MPG",
+  "title": "Which Tahoe costs the least to fuel?",
+  "subtitle": "15,000 miles a year at US average fuel prices of December 31, 2026",
+  "hero": {
+    "value": "$4.71",
+    "label": "a gallon is the diesel price at which a 2WD diesel Tahoe ties with the 5.3L V8",
+    "note": "With regular at $3.338. The US diesel average was $4.877."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "EPA combined MPG",
+      "icon": "car",
+      "unit": "",
+      "max": 30,
+      "items": [
+        {
+          "label": "2027 diesel, 2WD",
+          "value": 24,
+          "text": "24",
+          "tone": "green"
+        },
+        {
+          "label": "2027 diesel, 4WD",
+          "value": 22,
+          "text": "22",
+          "tone": "green"
+        },
+        {
+          "label": "2013 Hybrid",
+          "value": 21,
+          "text": "21",
+          "tone": "cyan"
+        },
+        {
+          "label": "2027 5.3L V8",
+          "value": 17,
+          "text": "17",
+          "tone": "blue"
+        },
+        {
+          "label": "2027 6.2L V8, 4WD",
+          "value": 16,
+          "text": "16",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Where the diesel is cheaper to fuel",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "8",
+          "label": "states, 2WD against the 5.3L",
+          "icon": "car",
+          "tone": "amber"
+        },
+        {
+          "value": "1",
+          "label": "state (California), 4WD against the 5.3L",
+          "icon": "car",
+          "tone": "red"
+        },
+        {
+          "value": "All",
+          "label": "states and DC, against the 6.2L",
+          "icon": "check",
+          "tone": "green"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fuel for a year",
+      "icon": "info",
+      "columns": [
+        "Tahoe",
+        "MPG",
+        "Cost a year"
+      ],
+      "rows": [
+        [
+          "2010 Hybrid, 2WD",
+          "22",
+          "$2,276"
+        ],
+        [
+          "2013 Hybrid",
+          "21",
+          "$2,384"
+        ],
+        [
+          "2027 5.3L V8",
+          "17",
+          "$2,945"
+        ],
+        [
+          "2027 diesel, 2WD",
+          "24",
+          "$3,048"
+        ],
+        [
+          "2027 diesel, 4WD",
+          "22",
+          "$3,325"
+        ],
+        [
+          "2027 6.2L V8, 2WD",
+          "17",
+          "$3,760"
+        ],
+        [
+          "2027 6.2L V8, 4WD",
+          "16",
+          "$3,995"
+        ]
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "The old hybrid still wins",
+      "icon": "spark",
+      "tone": "green",
+      "text": "A 2013 Tahoe Hybrid costs $664 a year less to fuel than a 2027 diesel 2WD, because it runs on regular."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data, copy of Nov 29, 2026",
+    "AAA averages, Dec 31, 2026",
+    "Get Eco Driver arithmetic"
+  ]
+}

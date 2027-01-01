@@ -1,0 +1,123 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ford-bronco-mpg-infographic.webp",
+  "slug": "ford-bronco-mpg",
+  "kicker": "Ford Bronco gas mileage",
+  "title": "What each Bronco choice costs in gas",
+  "subtitle": "EPA ratings turned into dollars: 15,000 miles a year, regular at $3.338 a gallon",
+  "hero": {
+    "value": "20 MPG",
+    "label": "combined for the 2026 Bronco 2.3L automatic on its standard line",
+    "note": "EPA: 18 city, 22 highway"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Gas a year by Bronco",
+      "icon": "dollar",
+      "unit": "",
+      "max": 3600,
+      "items": [
+        {
+          "label": "Bronco Sport 1.5L (27 MPG)",
+          "value": 1854.4444444444443,
+          "text": "$1,854",
+          "tone": "green"
+        },
+        {
+          "label": "Bronco 2.3L (20 MPG)",
+          "value": 2503.5,
+          "text": "$2,504",
+          "tone": "blue"
+        },
+        {
+          "label": "Sasquatch 2.3L (18 MPG)",
+          "value": 2781.666666666667,
+          "text": "$2,782",
+          "tone": "amber"
+        },
+        {
+          "label": "Other V6 versions (17 MPG)",
+          "value": 2945.294117647059,
+          "text": "$2,945",
+          "tone": "amber"
+        },
+        {
+          "label": "Raptor (15 MPG)",
+          "value": 3338.0,
+          "text": "$3,338",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "What the choices cost per year",
+      "icon": "car",
+      "items": [
+        {
+          "value": "$278",
+          "label": "Sasquatch tires and axle, 2.3L",
+          "icon": "wiper",
+          "tone": "amber"
+        },
+        {
+          "value": "$0",
+          "label": "V6 in the Outer Banks against the 2.3L",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "$834",
+          "label": "Raptor against the 2.3L",
+          "icon": "alert",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Old Bronco, new Bronco",
+      "icon": "clock",
+      "columns": [
+        "EPA combined MPG",
+        "1984-1996",
+        "2021-2026"
+      ],
+      "rows": [
+        [
+          "Typical (median)",
+          "13",
+          "18"
+        ],
+        [
+          "Best",
+          "17",
+          "21"
+        ],
+        [
+          "Worst",
+          "10",
+          "15"
+        ],
+        [
+          "EPA listings",
+          "86",
+          "66"
+        ]
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "The highway oddity",
+      "icon": "info",
+      "tone": "amber",
+      "text": "Only 7 of 5,485 gas and diesel listings since 2021 have a highway rating below the city rating. 4 of the 7 are Broncos on off-road tires."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data, copy of Nov 29, 2026",
+    "AAA average for regular, Dec 31, 2026",
+    "Get Eco Driver arithmetic"
+  ]
+}

@@ -97,7 +97,12 @@
         "toyota-corolla-mpg",
         "chrysler-pacifica-mpg",
         "ford-escape-mpg",
-        "mazda-3-mpg"
+        "mazda-3-mpg",
+        "ford-bronco-mpg",
+        "acura-mdx-mpg",
+        "ford-edge-mpg",
+        "chevy-blazer-mpg",
+        "chevy-tahoe-mpg"
       ]
     },
     {
@@ -254,7 +259,8 @@
       "support": [
         "toyota-hybrid-cars",
         "kia-hybrid",
-        "mazda-hybrid"
+        "mazda-hybrid",
+        "mazda-cx-70-phev"
       ]
     },
     {
@@ -336,6 +342,22 @@
         "hyundai-maintenance-schedule",
         "mazda-maintenance-schedule"
       ]
+    },
+    {
+      "id": "weight-and-towing",
+      "pillar": "eco-maintenance-and-gear",
+      "name": "Weight, payload and towing limits",
+      "lead": "chevy-silverado-1500-towing-capacity",
+      "support": [
+        "chevy-colorado-towing-capacity"
+      ]
+    },
+    {
+      "id": "emissions-and-fees",
+      "pillar": "eco-maintenance-and-gear",
+      "name": "Emissions tests, inspections and fees by state",
+      "lead": "new-york-inspection-cost",
+      "support": []
     }
   ]
 }

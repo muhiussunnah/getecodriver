@@ -1,0 +1,70 @@
+{
+  "file": "../assets/images/chevy-blazer-mpg-diagram.webp",
+  "slug": "chevy-blazer-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Chevy Blazer MPG",
+  "title": "One name, very different vehicles",
+  "subtitle": "Lowest and highest EPA combined MPG of every gas Chevrolet sold with a Blazer name since 1984",
+  "blocks": [
+    {
+      "type": "ranges",
+      "title": "Combined MPG, gas versions",
+      "unit": " MPG",
+      "min": 0,
+      "max": 35,
+      "items": [
+        {
+          "label": "Full-size Blazer, 1984-1994",
+          "lo": 12,
+          "hi": 14,
+          "text": "12 to 14",
+          "tone": "bad"
+        },
+        {
+          "label": "S-10 Blazer, 1984-1994",
+          "lo": 16,
+          "hi": 23,
+          "text": "16 to 23",
+          "tone": "warn"
+        },
+        {
+          "label": "Midsize Blazer, 1995-2005",
+          "lo": 14,
+          "hi": 19,
+          "text": "14 to 19",
+          "tone": "bad"
+        },
+        {
+          "label": "TrailBlazer, 2002-2009",
+          "lo": 13,
+          "hi": 17,
+          "text": "13 to 17",
+          "tone": "bad"
+        },
+        {
+          "label": "Blazer crossover, 2019-2026",
+          "lo": 21,
+          "hi": 25,
+          "text": "21 to 25",
+          "tone": "teal"
+        },
+        {
+          "label": "Trailblazer, 2021-2027",
+          "lo": 27,
+          "hi": 31,
+          "text": "27 to 31",
+          "tone": "ok"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Blazer EV, 2024-2027:",
+      "tone": "ok",
+      "text": "rated in kWh. The FWD version uses 32.3 kWh per 100 miles, about $882 of home power a year."
+    }
+  ],
+  "source": "EPA and DOE fuel economy data, copy of Nov 29, 2026; EIA home power price 18.22 cents per kWh; Get Eco Driver arithmetic"
+}

@@ -1,0 +1,81 @@
+{
+  "file": "../assets/images/mazda-cx-70-phev-diagram.webp",
+  "slug": "mazda-cx-70-phev",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "2026 Mazda CX-70",
+  "title": "How much electric driving the plug-in needs",
+  "subtitle": "Share of miles on home electricity at which the CX-70 PHEV costs the same as the 280 hp mild hybrid",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Break-even share by state",
+          "unit": "%",
+          "max": 100,
+          "items": [
+            {
+              "label": "Nevada",
+              "value": 15,
+              "text": "15%",
+              "tone": "ok"
+            },
+            {
+              "label": "California",
+              "value": 21,
+              "text": "21%",
+              "tone": "ok"
+            },
+            {
+              "label": "US",
+              "value": 46,
+              "text": "46%",
+              "tone": "gray"
+            },
+            {
+              "label": "Texas",
+              "value": 50,
+              "text": "50%",
+              "tone": "teal"
+            },
+            {
+              "label": "Ohio",
+              "value": 73,
+              "text": "73%",
+              "tone": "warn"
+            },
+            {
+              "label": "New Jersey",
+              "value": 88,
+              "text": "88%",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "7 of 51",
+              "label": "places where 100% electric driving still costs more",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Why",
+      "text": "EPA rates the plug-in on premium gas and the mild hybrid on regular. Home power must make up that gap.",
+      "tone": "warn"
+    }
+  ],
+  "source": "EPA data; AAA prices of Dec. 31, 2026; EIA home electricity prices, Jan. to Oct. 2026"
+}

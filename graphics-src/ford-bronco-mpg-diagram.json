@@ -1,0 +1,87 @@
+{
+  "file": "../assets/images/ford-bronco-mpg-diagram.webp",
+  "slug": "ford-bronco-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Ford Bronco gas mileage",
+  "title": "Bronco MPG depends on the version",
+  "subtitle": "EPA combined MPG, 2026 Bronco and 2027 Bronco Sport. Yearly gas at 15,000 miles and $3.338 a gallon",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Combined MPG",
+          "unit": " MPG",
+          "max": 30,
+          "items": [
+            {
+              "label": "Bronco Sport 1.5L",
+              "value": 27,
+              "text": "27 ($1,854 a year)",
+              "tone": "ok"
+            },
+            {
+              "label": "Bronco 2.3L automatic",
+              "value": 20,
+              "text": "20 ($2,504)",
+              "tone": "teal"
+            },
+            {
+              "label": "Outer Banks 2.7L V6",
+              "value": 20,
+              "text": "20 ($2,504)",
+              "tone": "teal"
+            },
+            {
+              "label": "Sasquatch 2.3L automatic",
+              "value": 18,
+              "text": "18 ($2,782)",
+              "tone": "warn"
+            },
+            {
+              "label": "Other 2.7L V6 Broncos",
+              "value": 17,
+              "text": "17 ($2,945)",
+              "tone": "warn"
+            },
+            {
+              "label": "Bronco Raptor 3.0L V6",
+              "value": 15,
+              "text": "15 ($3,338)",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "title": "The cost of Sasquatch",
+          "items": [
+            {
+              "value": "$278",
+              "label": "a year against a standard 2.3L",
+              "tone": "warn"
+            },
+            {
+              "value": "$1,391",
+              "label": "over five years",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        2,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Same V6, two ratings:",
+      "tone": "teal",
+      "text": "20 MPG in the Outer Banks, 17 in the other V6 versions. That is $442 a year."
+    }
+  ],
+  "source": "EPA and DOE fuel economy data, copy of Nov 29, 2026; AAA average for regular, Dec 31, 2026; Get Eco Driver arithmetic"
+}

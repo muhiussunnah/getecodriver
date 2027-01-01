@@ -1,0 +1,142 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/chevy-colorado-towing-capacity-infographic.webp",
+  "slug": "chevy-colorado-towing-capacity",
+  "kicker": "Chevy Colorado towing",
+  "title": "Rated 7,700 lb, if the hitch carries only 770",
+  "subtitle": "What GM’s 2026 towing supplement allows, and what each version burns",
+  "hero": {
+    "value": "5,133 lb",
+    "label": "heaviest trailer at 15% tongue weight",
+    "note": "Colorado with Trailering Package, rated 7,700 lb"
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "icon": "layers",
+      "title": "Rated trailer, pounds",
+      "max": 8000,
+      "items": [
+        {
+          "label": "With Trailering Package",
+          "value": 7700,
+          "text": "7,700",
+          "tone": "green"
+        },
+        {
+          "label": "ZR2",
+          "value": 6000,
+          "text": "6,000",
+          "tone": "blue"
+        },
+        {
+          "label": "ZR2 Bison",
+          "value": 5500,
+          "text": "5,500",
+          "tone": "amber"
+        },
+        {
+          "label": "No package",
+          "value": 3500,
+          "text": "3,500",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "icon": "alert",
+      "title": "The limit on the hitch itself",
+      "columns": [
+        "Version",
+        "Tongue limit",
+        "Trailer at 15%"
+      ],
+      "rows": [
+        [
+          "Trailering Package",
+          "770 lb",
+          "5,133 lb"
+        ],
+        [
+          "ZR2",
+          "600 lb",
+          "4,000 lb"
+        ],
+        [
+          "ZR2 Bison",
+          "550 lb",
+          "3,667 lb"
+        ],
+        [
+          "No package",
+          "350 lb",
+          "2,333 lb"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "icon": "dollar",
+      "title": "Fuel for 15,000 miles, no trailer",
+      "columns": [
+        "2026 version",
+        "EPA MPG",
+        "Cost"
+      ],
+      "rows": [
+        [
+          "2WD",
+          "21",
+          "$2,384"
+        ],
+        [
+          "4WD",
+          "19",
+          "$2,635"
+        ],
+        [
+          "ZR2",
+          "17",
+          "$2,945"
+        ],
+        [
+          "ZR2 Bison",
+          "16",
+          "$3,129"
+        ]
+      ]
+    },
+    {
+      "type": "compare",
+      "icon": "clock",
+      "title": "Old diesel against today’s gas engine",
+      "left": {
+        "title": "2021 diesel 4WD",
+        "icon": "dollar",
+        "tone": "amber",
+        "points": [
+          "7,550 to 7,600 lb",
+          "22 MPG on diesel",
+          "$3,325 of fuel a year"
+        ]
+      },
+      "right": {
+        "title": "2026 gas 4WD",
+        "icon": "check",
+        "tone": "green",
+        "points": [
+          "7,700 lb with package",
+          "19 MPG on regular",
+          "$2,635 of fuel a year"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    "GM 2026 Colorado/Canyon towing supplement",
+    "Chevrolet 2021 and 2026 charts",
+    "EPA data",
+    "AAA prices, Dec. 31, 2026"
+  ]
+}

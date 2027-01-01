@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/acura-mdx-mpg-diagram.webp",
+  "slug": "acura-mdx-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Acura MDX fuel economy",
+  "title": "The MDX gained 4 MPG in 25 years, most of it in 2014",
+  "subtitle": "EPA combined MPG of all-wheel-drive MDX versions, and premium fuel for 15,000 miles at $4.261 a gallon",
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Combined MPG, all-wheel drive",
+      "unit": " MPG",
+      "max": 30,
+      "items": [
+        {
+          "label": "2001-2009",
+          "value": 17,
+          "text": "17 ($3,760 a year)",
+          "tone": "bad"
+        },
+        {
+          "label": "2010-2013",
+          "value": 18,
+          "text": "18",
+          "tone": "warn"
+        },
+        {
+          "label": "2014-2020",
+          "value": 22,
+          "text": "21 to 22",
+          "tone": "teal"
+        },
+        {
+          "label": "2022-2026",
+          "value": 21,
+          "text": "21 ($3,044)",
+          "tone": "teal"
+        },
+        {
+          "label": "Type S, 2022-2026",
+          "value": 19,
+          "text": "19 ($3,364)",
+          "tone": "warn"
+        },
+        {
+          "label": "Sport Hybrid, 2017-2020",
+          "value": 27,
+          "text": "27 ($2,367)",
+          "tone": "ok"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "The bigger cost is the pump:",
+      "tone": "bad",
+      "text": "premium instead of regular adds $659 a year at 21 MPG, more than AWD and the Type S engine together."
+    }
+  ],
+  "source": "EPA and DOE fuel economy data, copy of Nov 29, 2026; AAA averages, Dec 31, 2026; Get Eco Driver arithmetic"
+}

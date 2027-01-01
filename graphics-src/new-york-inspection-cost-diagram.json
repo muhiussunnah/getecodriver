@@ -1,0 +1,75 @@
+{
+  "file": "../assets/images/new-york-inspection-cost-diagram.webp",
+  "slug": "new-york-inspection-cost",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "New York State inspection",
+  "title": "The most a station may charge in 2027",
+  "subtitle": "Safety inspection plus the emissions test, if the vehicle needs one",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Legal maximum",
+          "unit": "$",
+          "max": 44,
+          "items": [
+            {
+              "label": "Gas car or hybrid, metro",
+              "value": 37,
+              "text": "$37",
+              "tone": "bad"
+            },
+            {
+              "label": "Diesel truck, metro",
+              "value": 35,
+              "text": "$35",
+              "tone": "warn"
+            },
+            {
+              "label": "Gas car or hybrid, upstate",
+              "value": 21,
+              "text": "$21",
+              "tone": "teal"
+            },
+            {
+              "label": "Electric car",
+              "value": 10,
+              "text": "$10",
+              "tone": "ok"
+            },
+            {
+              "label": "Motorcycle",
+              "value": 6,
+              "text": "$6",
+              "tone": "ok"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "2003–2025",
+              "label": "model years that take the emissions test in 2027",
+              "tone": "teal"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Metro",
+      "text": "New York City, Nassau, Suffolk, Westchester and Rockland. The county of the station sets the car price.",
+      "tone": "warn"
+    }
+  ],
+  "source": "New York DMV fee chart VS-77 and inspection rules, read January 1, 2027"
+}

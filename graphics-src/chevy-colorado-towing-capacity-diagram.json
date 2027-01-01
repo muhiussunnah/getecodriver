@@ -1,0 +1,56 @@
+{
+  "file": "../assets/images/chevy-colorado-towing-capacity-diagram.webp",
+  "slug": "chevy-colorado-towing-capacity",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "2026 Chevy Colorado",
+  "title": "The hitch limit shrinks the trailer",
+  "subtitle": "Heaviest trailer that keeps the tongue weight inside GM’s limit for each version",
+  "blocks": [
+    {
+      "type": "ranges",
+      "title": "Heaviest trailer with 15% to 10% of its weight on the hitch",
+      "unit": "lb",
+      "min": 0,
+      "max": 8000,
+      "items": [
+        {
+          "label": "Package, 770 lb hitch limit",
+          "lo": 5133,
+          "hi": 7700,
+          "text": "5,133 to 7,700 lb",
+          "tone": "ok"
+        },
+        {
+          "label": "ZR2, 600 lb hitch limit",
+          "lo": 4000,
+          "hi": 6000,
+          "text": "4,000 to 6,000 lb",
+          "tone": "teal"
+        },
+        {
+          "label": "ZR2 Bison, 550 lb hitch limit",
+          "lo": 3667,
+          "hi": 5500,
+          "text": "3,667 to 5,500 lb",
+          "tone": "warn"
+        },
+        {
+          "label": "No package, 350 lb hitch limit",
+          "lo": 2333,
+          "hi": 3500,
+          "text": "2,333 to 3,500 lb",
+          "tone": "bad"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "What it says",
+      "text": "GM advises 10% to 15% of the trailer on the hitch. Only the lowest share reaches the advertised rating.",
+      "tone": "warn"
+    }
+  ],
+  "source": "GM 2026 Colorado and Canyon Trailer Towing Supplement; Get Eco Driver arithmetic"
+}

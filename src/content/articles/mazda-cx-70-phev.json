@@ -1,0 +1,870 @@
+{
+  "slug": "mazda-cx-70-phev",
+  "title": "Mazda CX-70 PHEV: 46% Electric Miles Needed to Beat the Mild Hybrid",
+  "categorySlug": "hybrid-powertrains",
+  "categoryName": "Hybrid Powertrains",
+  "type": "info",
+  "description": "The 2026 Mazda CX-70 PHEV drives 32 miles on a charge, then gets 26 MPG on premium. Below 46% electric miles the mild hybrid costs less to run.",
+  "datePublished": "2027-03-05T12:47:00+00:00",
+  "dateModified": "2027-03-05T12:47:00+00:00",
+  "readTime": "7 min read",
+  "products": [
+    {
+      "key": "lectron-explorer-level-1-2-charger",
+      "score": 9.3,
+      "bestFor": "Charging from either kind of home outlet"
+    },
+    {
+      "key": "emporia-level-2-charger",
+      "score": 9.2,
+      "bestFor": "A fixed 240-volt charger in the garage"
+    },
+    {
+      "key": "emporia-vue-3-energy-monitor",
+      "score": 8.9
+    },
+    {
+      "key": "lectron-j1772-holster-dock",
+      "score": 8.7
+    }
+  ],
+  "intro": "<p>The 2026 Mazda CX-70 PHEV goes 32 miles on electricity and then 26 MPG on gas, and it pays off only if you charge it. At average US prices, 46% of your miles must be electric before it costs less to run than the CX-70 mild hybrid.</p><p>The reason is the gas pump. EPA rates the plug-in on premium and the standard mild hybrid on regular, and their mileage is almost the same.</p><p>The tool has every state’s prices, the CX-90 PHEV and the CX-50 Hybrid. A {{link:lectron-explorer-level-1-2-charger|dual-voltage home charger}} is the accessory that makes this car pay off.</p>",
+  "directAnswer": "The 2026 Mazda CX-70 PHEV is rated for 32 electric miles, 61 MPGe and 26 MPG on gas by EPA. Energy for 15,000 miles costs $1,476 if every mile is electric and $2,458 if none is. The CX-70 3.3 Turbo mild hybrid costs $2,003, so the plug-in breaks even at 46% electric miles at average US prices.",
+  "keyTakeaways": [
+    "<b>Break-even:</b> 46% of miles on home electricity, or one full charge a day for a 69-mile day (our arithmetic).",
+    "<b>Never charged:</b> the PHEV costs $455 more a year than the mild hybrid, because EPA rates it on premium gas.",
+    "<b>Costly power:</b> in 7 of 51 places, even 100% electric driving costs more than the mild hybrid.",
+    "<b>New for 2026:</b> electric range rose from 26 to 32 miles, and the lowest list price fell by $9,950.",
+    "<b>Cheaper Mazda:</b> a CX-50 Hybrid uses $1,318 of gas a year, less than an all-electric CX-70 PHEV."
+  ],
+  "calculator": "data-tool",
+  "calculatorOptions": {
+    "title": "CX-70 PHEV or mild hybrid: which one costs less for your miles?",
+    "help": "Pick two cars and your state, then guess how many of your miles would run on electricity charged at home.",
+    "note": "EPA combined ratings, AAA fuel prices of December 31, 2026 and EIA average home electricity prices for January to October 2026. The electric share counts only for plug-in cars. EPA rated the CX-70 PHEV on premium, so the regular-gas rows assume the same MPG. Insurance, tires, fees, resale value and charger costs are not included.",
+    "levels": [
+      "Brand",
+      "Model",
+      "Fuel"
+    ],
+    "rows": [
+      {
+        "k": [
+          "Mazda",
+          "2026 CX-70 PHEV",
+          "Premium, recommended"
+        ],
+        "m": 26,
+        "E": 54.0,
+        "cd": 0.0,
+        "pl": 1,
+        "fr": 0,
+        "fp": 1,
+        "rg": 32
+      },
+      {
+        "k": [
+          "Mazda",
+          "2026 CX-70 PHEV",
+          "Regular, allowed by the manual"
+        ],
+        "m": 26,
+        "E": 54.0,
+        "cd": 0.0,
+        "pl": 1,
+        "fr": 1,
+        "fp": 0,
+        "rg": 32
+      },
+      {
+        "k": [
+          "Mazda",
+          "2026 CX-70 3.3 Turbo mild hybrid",
+          "Regular"
+        ],
+        "m": 25,
+        "E": 0,
+        "cd": 0,
+        "pl": 0,
+        "fr": 1,
+        "fp": 0,
+        "rg": 0
+      },
+      {
+        "k": [
+          "Mazda",
+          "2026 CX-70 3.3 Turbo S mild hybrid",
+          "Premium"
+        ],
+        "m": 25,
+        "E": 0,
+        "cd": 0,
+        "pl": 0,
+        "fr": 0,
+        "fp": 1,
+        "rg": 0
+      },
+      {
+        "k": [
+          "Mazda",
+          "2025 CX-70 PHEV",
+          "Premium, recommended"
+        ],
+        "m": 25,
+        "E": 58.0,
+        "cd": 0.1,
+        "pl": 1,
+        "fr": 0,
+        "fp": 1,
+        "rg": 26
+      },
+      {
+        "k": [
+          "Mazda",
+          "2025 CX-70 PHEV",
+          "Regular, allowed by the manual"
+        ],
+        "m": 25,
+        "E": 58.0,
+        "cd": 0.1,
+        "pl": 1,
+        "fr": 1,
+        "fp": 0,
+        "rg": 26
+      },
+      {
+        "k": [
+          "Mazda",
+          "2026 CX-90 PHEV",
+          "Premium"
+        ],
+        "m": 26,
+        "E": 56.0,
+        "cd": 0.1,
+        "pl": 1,
+        "fr": 0,
+        "fp": 1,
+        "rg": 27
+      },
+      {
+        "k": [
+          "Mazda",
+          "2026 CX-90 3.3 Turbo mild hybrid",
+          "Regular"
+        ],
+        "m": 25,
+        "E": 0,
+        "cd": 0,
+        "pl": 0,
+        "fr": 1,
+        "fp": 0,
+        "rg": 0
+      },
+      {
+        "k": [
+          "Mazda",
+          "2026 CX-90 3.3 Turbo S mild hybrid",
+          "Premium"
+        ],
+        "m": 25,
+        "E": 0,
+        "cd": 0,
+        "pl": 0,
+        "fr": 0,
+        "fp": 1,
+        "rg": 0
+      },
+      {
+        "k": [
+          "Mazda",
+          "2026 CX-50 Hybrid",
+          "Regular"
+        ],
+        "m": 38,
+        "E": 0,
+        "cd": 0,
+        "pl": 0,
+        "fr": 1,
+        "fp": 0,
+        "rg": 0
+      },
+      {
+        "k": [
+          "Mazda",
+          "2026 CX-50 2.5 S",
+          "Regular"
+        ],
+        "m": 26,
+        "E": 0,
+        "cd": 0,
+        "pl": 0,
+        "fr": 1,
+        "fp": 0,
+        "rg": 0
+      },
+      {
+        "k": [
+          "Mazda",
+          "2026 CX-50 2.5 Turbo",
+          "Regular"
+        ],
+        "m": 25,
+        "E": 0,
+        "cd": 0,
+        "pl": 0,
+        "fr": 1,
+        "fp": 0,
+        "rg": 0
+      },
+      {
+        "k": [
+          "Mazda",
+          "2027 CX-5 2.5 S",
+          "Regular"
+        ],
+        "m": 26,
+        "E": 0,
+        "cd": 0,
+        "pl": 0,
+        "fr": 1,
+        "fp": 0,
+        "rg": 0
+      },
+      {
+        "k": [
+          "Mazda",
+          "2026 CX-30 2.5 S",
+          "Regular"
+        ],
+        "m": 27,
+        "E": 0,
+        "cd": 0,
+        "pl": 0,
+        "fr": 1,
+        "fp": 0,
+        "rg": 0
+      },
+      {
+        "k": [
+          "BMW",
+          "2026 X5 xDrive50e",
+          "Premium"
+        ],
+        "m": 22,
+        "E": 56.0,
+        "cd": 0.0,
+        "pl": 1,
+        "fr": 0,
+        "fp": 1,
+        "rg": 40
+      },
+      {
+        "k": [
+          "Ford",
+          "2026 Escape PHEV",
+          "Regular"
+        ],
+        "m": 40,
+        "E": 33.0,
+        "cd": 0.0,
+        "pl": 1,
+        "fr": 1,
+        "fp": 0,
+        "rg": 37
+      },
+      {
+        "k": [
+          "Hyundai",
+          "2026 Tucson Plug-in Hybrid",
+          "Regular"
+        ],
+        "m": 35,
+        "E": 44.0,
+        "cd": 0.0,
+        "pl": 1,
+        "fr": 1,
+        "fp": 0,
+        "rg": 32
+      },
+      {
+        "k": [
+          "Jeep",
+          "2026 Grand Cherokee 4xe",
+          "Regular"
+        ],
+        "m": 23,
+        "E": 58.0,
+        "cd": 0.0,
+        "pl": 1,
+        "fr": 1,
+        "fp": 0,
+        "rg": 26
+      },
+      {
+        "k": [
+          "Jeep",
+          "2026 Wrangler 4dr 4xe",
+          "Regular"
+        ],
+        "m": 20,
+        "E": 68.0,
+        "cd": 0.0,
+        "pl": 1,
+        "fr": 1,
+        "fp": 0,
+        "rg": 22
+      },
+      {
+        "k": [
+          "Kia",
+          "2026 Niro Plug-in Hybrid",
+          "Regular"
+        ],
+        "m": 48,
+        "E": 31.0,
+        "cd": 0.0,
+        "pl": 1,
+        "fr": 1,
+        "fp": 0,
+        "rg": 33
+      },
+      {
+        "k": [
+          "Kia",
+          "2026 Sorento Plug-in Hybrid",
+          "Regular"
+        ],
+        "m": 33,
+        "E": 45.0,
+        "cd": 0.0,
+        "pl": 1,
+        "fr": 1,
+        "fp": 0,
+        "rg": 30
+      },
+      {
+        "k": [
+          "Kia",
+          "2027 Sportage Plug-in Hybrid",
+          "Regular"
+        ],
+        "m": 36,
+        "E": 43.0,
+        "cd": 0.0,
+        "pl": 1,
+        "fr": 1,
+        "fp": 0,
+        "rg": 33
+      },
+      {
+        "k": [
+          "Lincoln",
+          "2026 Corsair PHEV",
+          "Regular"
+        ],
+        "m": 33,
+        "E": 44.0,
+        "cd": 0.0,
+        "pl": 1,
+        "fr": 1,
+        "fp": 0,
+        "rg": 27
+      },
+      {
+        "k": [
+          "Mitsubishi",
+          "2026 Outlander PHEV",
+          "Regular"
+        ],
+        "m": 27,
+        "E": 47.0,
+        "cd": 0.0,
+        "pl": 1,
+        "fr": 1,
+        "fp": 0,
+        "rg": 44
+      },
+      {
+        "k": [
+          "Volvo",
+          "2026 XC60 T8",
+          "Premium"
+        ],
+        "m": 28,
+        "E": 50.0,
+        "cd": 0.0,
+        "pl": 1,
+        "fr": 0,
+        "fp": 1,
+        "rg": 36
+      },
+      {
+        "k": [
+          "Volvo",
+          "2026 XC90 T8",
+          "Premium"
+        ],
+        "m": 27,
+        "E": 55.0,
+        "cd": 0.0,
+        "pl": 1,
+        "fr": 0,
+        "fp": 1,
+        "rg": 33
+      }
+    ],
+    "picks": 2,
+    "pickLabels": [
+      "First car",
+      "Second car"
+    ],
+    "start": [
+      "Mazda",
+      "2026 CX-70 PHEV",
+      "Premium, recommended"
+    ],
+    "start2": [
+      "Mazda",
+      "2026 CX-70 3.3 Turbo mild hybrid",
+      "Regular"
+    ],
+    "inputs": [
+      {
+        "id": "miles",
+        "label": "Miles a year",
+        "value": 15000,
+        "step": "500",
+        "unit": "mi",
+        "min": 0,
+        "max": 99999
+      },
+      {
+        "id": "share",
+        "label": "Miles on electricity",
+        "value": 60,
+        "step": "5",
+        "unit": "%",
+        "min": 0,
+        "max": 100
+      },
+      {
+        "id": "extra",
+        "label": "First car costs more by",
+        "value": 1700,
+        "step": "100",
+        "unit": "$",
+        "min": 0,
+        "max": 99999
+      }
+    ],
+    "state": {
+      "label": "Your state",
+      "start": "US"
+    },
+    "outs": [
+      {
+        "id": "ca",
+        "label": "first car, energy a year",
+        "sum": [
+          [
+            1,
+            "i:miles",
+            "/f:m",
+            "f:fr",
+            "s:regular"
+          ],
+          [
+            -0.01,
+            "i:miles",
+            "i:share",
+            "f:pl",
+            "/f:m",
+            "f:fr",
+            "s:regular"
+          ],
+          [
+            0.0001,
+            "i:miles",
+            "i:share",
+            "f:pl",
+            "f:cd",
+            "f:fr",
+            "s:regular"
+          ],
+          [
+            1,
+            "i:miles",
+            "/f:m",
+            "f:fp",
+            "s:premium"
+          ],
+          [
+            -0.01,
+            "i:miles",
+            "i:share",
+            "f:pl",
+            "/f:m",
+            "f:fp",
+            "s:premium"
+          ],
+          [
+            0.0001,
+            "i:miles",
+            "i:share",
+            "f:pl",
+            "f:cd",
+            "f:fp",
+            "s:premium"
+          ],
+          [
+            1e-06,
+            "i:miles",
+            "i:share",
+            "f:pl",
+            "f:E",
+            "s:kwh"
+          ]
+        ],
+        "pre": "$"
+      },
+      {
+        "id": "cb",
+        "label": "second car, energy a year",
+        "sum": [
+          [
+            1,
+            "i:miles",
+            "/g:m",
+            "g:fr",
+            "s:regular"
+          ],
+          [
+            -0.01,
+            "i:miles",
+            "i:share",
+            "g:pl",
+            "/g:m",
+            "g:fr",
+            "s:regular"
+          ],
+          [
+            0.0001,
+            "i:miles",
+            "i:share",
+            "g:pl",
+            "g:cd",
+            "g:fr",
+            "s:regular"
+          ],
+          [
+            1,
+            "i:miles",
+            "/g:m",
+            "g:fp",
+            "s:premium"
+          ],
+          [
+            -0.01,
+            "i:miles",
+            "i:share",
+            "g:pl",
+            "/g:m",
+            "g:fp",
+            "s:premium"
+          ],
+          [
+            0.0001,
+            "i:miles",
+            "i:share",
+            "g:pl",
+            "g:cd",
+            "g:fp",
+            "s:premium"
+          ],
+          [
+            1e-06,
+            "i:miles",
+            "i:share",
+            "g:pl",
+            "g:E",
+            "s:kwh"
+          ]
+        ],
+        "pre": "$"
+      },
+      {
+        "id": "d",
+        "label": "first car against second",
+        "sum": [
+          [
+            1,
+            "o:ca"
+          ],
+          [
+            -1,
+            "o:cb"
+          ]
+        ],
+        "pre": "$",
+        "words": [
+          "more a year",
+          "less a year",
+          "the same"
+        ]
+      },
+      {
+        "id": "be",
+        "label": "electric share where both cost the same (0 to 100% only)",
+        "sum": [
+          [
+            100,
+            "/f:m",
+            "f:fr",
+            "s:regular"
+          ],
+          [
+            100,
+            "/f:m",
+            "f:fp",
+            "s:premium"
+          ],
+          [
+            -100,
+            "/g:m",
+            "g:fr",
+            "s:regular"
+          ],
+          [
+            -100,
+            "/g:m",
+            "g:fp",
+            "s:premium"
+          ]
+        ],
+        "over": [
+          [
+            1,
+            "f:pl",
+            "/f:m",
+            "f:fr",
+            "s:regular"
+          ],
+          [
+            -0.01,
+            "f:pl",
+            "f:cd",
+            "f:fr",
+            "s:regular"
+          ],
+          [
+            1,
+            "f:pl",
+            "/f:m",
+            "f:fp",
+            "s:premium"
+          ],
+          [
+            -0.01,
+            "f:pl",
+            "f:cd",
+            "f:fp",
+            "s:premium"
+          ],
+          [
+            -0.0001,
+            "f:pl",
+            "f:E",
+            "s:kwh"
+          ],
+          [
+            -1,
+            "g:pl",
+            "/g:m",
+            "g:fr",
+            "s:regular"
+          ],
+          [
+            0.01,
+            "g:pl",
+            "g:cd",
+            "g:fr",
+            "s:regular"
+          ],
+          [
+            -1,
+            "g:pl",
+            "/g:m",
+            "g:fp",
+            "s:premium"
+          ],
+          [
+            0.01,
+            "g:pl",
+            "g:cd",
+            "g:fp",
+            "s:premium"
+          ],
+          [
+            0.0001,
+            "g:pl",
+            "g:E",
+            "s:kwh"
+          ]
+        ],
+        "suf": "%"
+      },
+      {
+        "id": "yrs",
+        "label": "years to earn back the price gap (below 0: never)",
+        "sum": [
+          [
+            1,
+            "i:extra"
+          ]
+        ],
+        "over": [
+          [
+            1,
+            "o:cb"
+          ],
+          [
+            -1,
+            "o:ca"
+          ]
+        ],
+        "digits": 1
+      }
+    ],
+    "lines": [
+      {
+        "if": [
+          [
+            1,
+            "o:be"
+          ]
+        ],
+        "op": ">",
+        "than": 100,
+        "then": "No electric share makes the two equal at these prices: the same car stays cheaper from 0% to 100%.",
+        "else": ""
+      },
+      {
+        "if": [
+          [
+            1,
+            "o:be"
+          ]
+        ],
+        "op": "<",
+        "than": 0,
+        "then": "No electric share makes the two equal at these prices: the same car stays cheaper from 0% to 100%.",
+        "else": ""
+      },
+      {
+        "if": [
+          [
+            1,
+            "o:d"
+          ]
+        ],
+        "op": "<",
+        "than": 0,
+        "then": "At your share the first car is the cheaper one to run.",
+        "else": "At your share the first car does not save energy money, so a higher price is never earned back."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Is the Mazda CX-70 PHEV cheaper to run than the mild hybrid?",
+      "content": "<p>It is cheaper only when at least 46% of the miles are electric, at average US prices. Driven like a normal gas car, the plug-in costs $455 more a year than the 3.3 Turbo mild hybrid.</p><p>An electric mile costs about 9.8 cents. A gas mile in the same car costs 16.4 cents on premium. The 280-horsepower mild hybrid needs 13.4 cents of regular for a mile.</p><div class=\"scroll\"><table><thead><tr><th>Miles on electricity</th><th>CX-70 PHEV, a year</th><th>Against the mild hybrid at $2,003</th></tr></thead><tbody><tr><td>0%</td><td>$2,458</td><td>$455 more</td></tr><tr><td>25%</td><td>$2,213</td><td>$210 more</td></tr><tr><td>50%</td><td>$1,967</td><td>$36 less</td></tr><tr><td>61%, EPA’s assumption</td><td>$1,857</td><td>$146 less</td></tr><tr><td>80%</td><td>$1,672</td><td>$330 less</td></tr><tr><td>100%</td><td>$1,476</td><td>$527 less</td></tr></tbody></table></div><p>The table is for 15,000 miles a year, home charging and prices of late December 2026. EPA assumes that owners of this model drive 61% of their miles on electricity. At that share the plug-in saves $146 a year.</p><p>Mazda lists the cheapest PHEV at $44,450, which is $1,700 more than the cheapest mild hybrid. Energy savings alone cover that gap in 11.7 years at EPA’s share, 5.1 years at 80% and 3.2 years with every mile electric. Put your own state, miles and price gap in the tool.</p>"
+    },
+    {
+      "heading": "How much electric driving does your state demand?",
+      "content": "<p>From 15% in Nevada to 88% in New Jersey, and in 7 places no amount is enough. Cheap power and expensive gas help the plug-in. Costly power or a wide gap between premium and regular works against it.</p><figure class=\"diagram\"><img src=\"/assets/images/mazda-cx-70-phev-diagram.webp\" alt=\"Diagram: electric share the 2026 Mazda CX-70 PHEV needs to match the mild hybrid. Nevada 15%, California 21%, US 46%, Texas 50%, Ohio 73%, New Jersey 88%. In 7 of 51 places 100% electric driving still costs more.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Break-even share of electric miles by state, at average home electricity prices.</figcaption></figure><p>The 7 places are Connecticut, Hawaii, Maine, Massachusetts, New Hampshire, New York and Rhode Island. A home electric mile there costs more than a mile of regular gas in the mild hybrid. These are state averages, so a cheap overnight rate or your own solar panels can change the answer.</p><div class=\"scroll\"><table><thead><tr><th>State</th><th>PHEV, electric mile</th><th>PHEV, gas mile</th><th>Mild hybrid mile</th><th>Electric share needed</th></tr></thead><tbody><tr><td>Nevada</td><td>7.2¢</td><td>18.5¢</td><td>16.8¢</td><td>15%</td></tr><tr><td>Washington</td><td>7.8¢</td><td>17.8¢</td><td>16.3¢</td><td>16%</td></tr><tr><td>California</td><td>17.5¢</td><td>21.6¢</td><td>20.7¢</td><td>21%</td></tr><tr><td>Florida</td><td>8.2¢</td><td>15.6¢</td><td>12.9¢</td><td>36%</td></tr><tr><td>Texas</td><td>8.7¢</td><td>14.8¢</td><td>11.8¢</td><td>50%</td></tr><tr><td>Illinois</td><td>10.4¢</td><td>18.4¢</td><td>14.5¢</td><td>49%</td></tr><tr><td>Pennsylvania</td><td>11.5¢</td><td>17.2¢</td><td>14.4¢</td><td>50%</td></tr><tr><td>Ohio</td><td>10.2¢</td><td>15.4¢</td><td>11.6¢</td><td>73%</td></tr><tr><td>New Jersey</td><td>13.0¢</td><td>16.6¢</td><td>13.5¢</td><td>88%</td></tr><tr><td>New York</td><td>15.7¢</td><td>17.4¢</td><td>14.2¢</td><td>None is enough</td></tr><tr><td>Massachusetts</td><td>16.4¢</td><td>17.1¢</td><td>13.4¢</td><td>None is enough</td></tr><tr><td>Hawaii</td><td>25.4¢</td><td>23.3¢</td><td>22.0¢</td><td>None is enough</td></tr></tbody></table></div><p>In 36 of the 51 places the break-even is at or under the 61% that EPA expects from a typical owner. A commute you can cover on one charge usually gets you there.</p>"
+    },
+    {
+      "heading": "Does the CX-70 PHEV take premium or regular gas?",
+      "content": "<p>Mazda recommends premium of 91 octane or higher, and its manual allows regular. The 2025 CX-70 PHEV manual says 87 to 90 octane can be used but will reduce performance slightly, with less engine output and some knocking.</p><p>The pump decides the comparison. On regular at the same 26 MPG, a gas mile costs 12.8 cents instead of 16.4 cents. A PHEV that is never charged would then cost $1,926 a year, which is $532 less than on premium and slightly under the mild hybrid.</p><p>EPA’s 26 MPG was set on premium, so we cannot say how many miles a gallon the car gets on regular. Mazda’s 323 horsepower figure is also for premium. Check the fuel page of your own manual, because we could open only the 2025 PHEV edition.</p>{{product:emporia-vue-3-energy-monitor}}<p>The mild hybrid comes in a regular-gas version and a premium version. The 3.3 Turbo makes 280 horsepower on regular. The Turbo S makes 340 on premium, and at 25 MPG that costs $554 more a year. Our page on <a href=\"/does-premium-gas-give-better-mileage-in-regular-cars/\">premium gas in cars rated for regular</a> covers the opposite case.</p>"
+    },
+    {
+      "heading": "What changed on the CX-70 PHEV for 2026?",
+      "content": "<p>It goes farther on a charge and costs far less. EPA’s electric range rose from 26 to 32 miles, and the lowest list price fell from $54,400 to $44,450.</p><div class=\"scroll\"><table><thead><tr><th>CX-70 PHEV</th><th>2025</th><th>2026</th></tr></thead><tbody><tr><td>Electric range, EPA</td><td>26 miles</td><td>32 miles</td></tr><tr><td>MPG on gas only</td><td>25</td><td>26</td></tr><tr><td>Electricity for 100 miles</td><td>58 kWh</td><td>54 kWh</td></tr><tr><td>MPGe</td><td>56</td><td>61</td></tr><tr><td>Share of miles EPA assumes electric</td><td>54%</td><td>61%</td></tr><tr><td>Lowest list price</td><td>$54,400 (Premium)</td><td>$44,450 (SC)</td></tr></tbody></table></div><p>The two prices are for different trims: PHEV Premium in 2025 and PHEV SC in 2026. Their equipment differs, so the $9,950 gap is not a plain discount. Destination and handling add $1,645. Mazda’s release also announced increases of $200 to $500 from May 4, 2026. Its headline still gives $42,250 for the cheapest CX-70, but its price table says $42,750, exactly $500 more. The table therefore seems to include the increase, and all 2026 CX-70 prices on this page come from it.</p><p>Mazda’s release speaks of a 30-mile range, while EPA’s data file says 32. We use EPA’s number. A used 2025 car needs more electricity for each mile, and our tool lists it separately.</p>{{product:emporia-level-2-charger}}<p>Mazda gave the 2025 battery as 17.8 kilowatt-hours. Its 2026 release does not mention a size, so we cannot say whether the longer range comes from a bigger pack. Our guide to <a href=\"/phev-battery-degradation/\">how plug-in hybrid batteries age</a> explains what happens to range later.</p>"
+    },
+    {
+      "heading": "Which Mazda SUV costs the least: CX-70, CX-90 or CX-50?",
+      "content": "<p>The CX-50 Hybrid, by a wide margin. EPA rates it at 38 MPG on regular, which costs 8.8 cents a mile. That beats the CX-70 PHEV’s electric mile of 9.8 cents at average US prices.</p><div class=\"scroll\"><table><thead><tr><th>2026 Mazda</th><th>Rows of seats</th><th>EPA rating</th><th>Lowest list price</th><th>Energy a year</th></tr></thead><tbody><tr><td>CX-50 Hybrid</td><td>Two</td><td>38 MPG, regular</td><td>Not compared here</td><td>$1,318</td></tr><tr><td>CX-70 PHEV</td><td>Two</td><td>32 miles electric, then 26 MPG, premium</td><td>$44,450</td><td>$1,967 at half electric</td></tr><tr><td>CX-90 PHEV</td><td>Three</td><td>27 miles electric, then 26 MPG, premium</td><td>$50,695</td><td>$2,026 at half electric</td></tr><tr><td>CX-70 3.3 Turbo</td><td>Two</td><td>25 MPG, regular</td><td>$42,750</td><td>$2,003</td></tr><tr><td>CX-70 3.3 Turbo S</td><td>Two</td><td>25 MPG, premium</td><td>$53,440</td><td>$2,557</td></tr></tbody></table></div><p>Over 15,000 miles the CX-50 Hybrid uses $158 less energy money than a CX-70 PHEV that never burns a drop of gas. EPA files the CX-50 under small SUVs and the CX-70 under standard SUVs, so it is a rival only if you do not need the CX-70’s size.</p><p>EPA lists the same 2.5-liter engine and 68 kW motor in the CX-90 PHEV, which adds a third row. It lists for $6,245 more and is rated 5 MPGe lower. Buyers who want a smaller plug-in can read our <a href=\"/kia-sportage-plug-in-hybrid/\">Kia Sportage Plug-in Hybrid numbers</a>, and the plain gas choice is on our <a href=\"/mazda-cx-5-mpg/\">CX-5 mileage page</a>.</p>"
+    },
+    {
+      "heading": "How much can the Mazda CX-70 PHEV tow?",
+      "content": "<p>Mazda rates the CX-70 PHEV for 3,500 pounds. The 2025 manual gives the same maximum trailer weight and a combined limit of 9,148 pounds for car, people, cargo and trailer.</p><p>The mild hybrid tows more. Mazda’s 2026 release gives up to 5,000 pounds for the 3.3 Turbo from the Premium trim upward and for the Turbo S, with Mazda’s own towing accessories. Campers and boats over 3,500 pounds rule the plug-in out.</p><p>The manual wants 10% to 15% of the trailer’s weight on the hitch. The towing page of the 2026 PHEV manual did not open for us, so confirm the figure for a new car with the dealer. The label on your own door has the weight limits for the axles and the whole car.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>Mileage, range and electricity use come from EPA and DOE fuel economy data, copy of November 29, 2026. EPA lists the 2026 plug-in as “CX-70 SC 4WD” and shows no 2027 CX-70 in that copy. Its electricity figures already include charging losses, as our page on <a href=\"/mpg-vs-mpge/\">MPG and MPGe</a> explains.</p><p>Gas prices are AAA averages of December 31, 2026: $3.338 for regular and $4.261 for premium. Electricity is the EIA average home price for January to October 2026, 18.22 cents per kilowatt-hour. The break-even share is the premium-gas mile minus the mild-hybrid mile, divided by the premium-gas mile minus the electric mile.</p><p>The CX-90 PHEV also uses 0.1 gallon of gas per 100 miles while it runs on its battery, and our math includes that. Public charging, insurance, tires, state fees for plug-in cars and resale value are left out.</p><p>Prices, power and towing come from Mazda’s news releases, website and 2025 manual, read on January 1, 2027. Mazda’s own CX-70 PHEV page opened without its content, so we did not use it.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/mazda-cx-70-phev-infographic.webp",
+    "width": 1200,
+    "height": 2650,
+    "alt": "Infographic: 2026 Mazda CX-70 PHEV needs 46% electric miles to match the mild hybrid. Energy for 15,000 miles: PHEV never charged $2,458, mild hybrid $2,003, PHEV all electric $1,476, CX-50 Hybrid $1,318. Range 26 miles in 2025, 32 in 2026.",
+    "caption": "Energy cost, yearly changes and limits of the CX-70 PHEV, from EPA ratings and late 2026 prices."
+  },
+  "faqs": [
+    {
+      "question": "What is the electric range of the Mazda CX-70 PHEV?",
+      "answer": "EPA lists 32 miles for the 2026 CX-70 PHEV and 26 miles for the 2025 model. Mazda’s 2026 news release says 30 miles. With a full battery and a full tank, EPA gives the 2026 model a total range of 520 miles."
+    },
+    {
+      "question": "How long does a CX-70 PHEV take to charge, and what does it cost?",
+      "answer": "EPA lists 2 hours at 240 volts. A full charge draws about 17.3 kWh from the wall for 32 miles, which costs $3.15 at the US average home price of 18.22 cents per kWh. A 120-volt outlet takes much longer, and EPA gives no figure for it."
+    },
+    {
+      "question": "How much horsepower does the CX-70 PHEV have?",
+      "answer": "Mazda gives 323 horsepower and 369 lb-ft of torque with premium gas. The CX-70 3.3 Turbo mild hybrid makes 280 horsepower on regular, and the 3.3 Turbo S makes 340 horsepower on premium. The plug-in pairs a 2.5-liter four-cylinder engine with an electric motor."
+    },
+    {
+      "question": "Does the Mazda CX-70 PHEV have all-wheel drive and a third row?",
+      "answer": "All-wheel drive is standard on every 2026 CX-70, including the PHEV. There is no third row: the CX-70 is a two-row SUV. Mazda sells the CX-90 PHEV for families that need three rows, with a list price from $50,695 before destination."
+    },
+    {
+      "question": "Is the Mazda CX-70 PHEV good for long highway trips?",
+      "answer": "It works, but it loses its cost advantage. After about 32 miles the car runs at 26 MPG, rated on premium gas, or 16.4 cents a mile. The 3.3 Turbo mild hybrid costs 13.4 cents a mile on regular. At US average prices, owners who mostly take long trips pay less with the mild hybrid."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EPA and DOE fuel economy data, copy of November 29, 2026",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "Mazda: 2026 CX-70 pricing and packaging",
+      "url": "https://news.mazdausa.com/2025-10-07-2026-Mazda-CX-70-Pricing-and-Packaging"
+    },
+    {
+      "name": "Mazda: 2025 CX-70 pricing and packaging",
+      "url": "https://news.mazdausa.com/2024-02-21-Mazda-Announces-Pricing-and-Packaging-For-All-New-2025-Mazda-CX-70"
+    },
+    {
+      "name": "Mazda: 2025 CX-70 PHEV owner’s manual, refueling",
+      "url": "https://www.mazdausa.com/static/manuals/2025/cx-70-phev/contents/65280300.html"
+    },
+    {
+      "name": "Mazda: 2025 CX-70 PHEV owner’s manual, towing",
+      "url": "https://www.mazdausa.com/static/manuals/2025/cx-70-phev/contents/67220300.html"
+    },
+    {
+      "name": "Mazda: 2026 CX-90 PHEV",
+      "url": "https://www.mazdausa.com/vehicles/cx-90-phev"
+    },
+    {
+      "name": "AAA state gas price averages, December 31, 2026",
+      "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+    },
+    {
+      "name": "EIA Electric Power Monthly, table 5.6.B",
+      "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b"
+    }
+  ]
+}

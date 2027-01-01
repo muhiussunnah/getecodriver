@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/ford-edge-mpg-diagram.webp",
+  "slug": "ford-edge-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Used Ford Edge MPG",
+  "title": "The engine matters more than the year on a used Edge",
+  "subtitle": "EPA combined MPG and yearly gas at 15,000 miles and $3.338 a gallon",
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Combined MPG, best to worst",
+      "unit": " MPG",
+      "max": 28,
+      "items": [
+        {
+          "label": "2.0L FWD, 2019",
+          "value": 25,
+          "text": "25 ($2,003 a year)",
+          "tone": "ok"
+        },
+        {
+          "label": "2.0L FWD, 2012-2018, 2020-2021",
+          "value": 24,
+          "text": "24 ($2,086)",
+          "tone": "ok"
+        },
+        {
+          "label": "2.0L AWD, 2015-2024",
+          "value": 23,
+          "text": "23 ($2,177)",
+          "tone": "teal"
+        },
+        {
+          "label": "3.5L V6 FWD, 2012-2014",
+          "value": 22,
+          "text": "22 ($2,276)",
+          "tone": "teal"
+        },
+        {
+          "label": "2.7L V6 AWD, 2019-2024 (ST)",
+          "value": 21,
+          "text": "21 ($2,384)",
+          "tone": "warn"
+        },
+        {
+          "label": "3.5L V6 FWD, 2017-2018",
+          "value": 20,
+          "text": "20 ($2,504)",
+          "tone": "warn"
+        },
+        {
+          "label": "3.5L V6 AWD, 2007-2009",
+          "value": 18,
+          "text": "18 ($2,782)",
+          "tone": "bad"
+        }
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data, copy of Nov 29, 2026; AAA average for regular, Dec 31, 2026; Get Eco Driver arithmetic"
+}

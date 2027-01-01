@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/chevy-tahoe-mpg-diagram.webp",
+  "slug": "chevy-tahoe-mpg",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Chevrolet Tahoe MPG",
+  "title": "The diesel Tahoe: more MPG, not a smaller bill",
+  "subtitle": "Fuel for 15,000 miles in a 2027 Tahoe at US average prices of December 31, 2026",
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Fuel cost a year",
+      "unit": "",
+      "max": 4600,
+      "items": [
+        {
+          "label": "5.3L V8, 2WD, 17 MPG",
+          "value": 2945.294117647059,
+          "text": "$2,945",
+          "tone": "ok"
+        },
+        {
+          "label": "Diesel, 2WD, 24 MPG",
+          "value": 3048.125,
+          "text": "$3,048",
+          "tone": "teal"
+        },
+        {
+          "label": "6.2L V8, 2WD, 17 MPG",
+          "value": 3759.7058823529414,
+          "text": "$3,760",
+          "tone": "bad"
+        },
+        {
+          "label": "5.3L V8, 4WD, 17 MPG",
+          "value": 2945.294117647059,
+          "text": "$2,945",
+          "tone": "ok"
+        },
+        {
+          "label": "Diesel, 4WD, 22 MPG",
+          "value": 3325.227272727273,
+          "text": "$3,325",
+          "tone": "teal"
+        },
+        {
+          "label": "6.2L V8, 4WD, 16 MPG",
+          "value": 3994.6875,
+          "text": "$3,995",
+          "tone": "bad"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Tie price:",
+      "tone": "warn",
+      "text": "with regular at $3.338, diesel must cost $4.71 a gallon (2WD) or $4.32 (4WD) to match the 5.3L."
+    }
+  ],
+  "source": "EPA and DOE fuel economy data, copy of Nov 29, 2026; AAA prices; Get Eco Driver arithmetic"
+}

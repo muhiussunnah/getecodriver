@@ -1,0 +1,89 @@
+{
+  "file": "../assets/images/chevy-silverado-1500-towing-capacity-diagram.webp",
+  "slug": "chevy-silverado-1500-towing-capacity",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "2026 Crew Cab, short bed, 4x4",
+  "title": "Silverado 1500: trailer rating against yearly fuel",
+  "subtitle": "Highest conventional rating each engine reaches in this body, and fuel for 15,000 miles without a trailer",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Highest trailer rating",
+          "unit": "lb",
+          "max": 14000,
+          "items": [
+            {
+              "label": "TurboMax 2.7L",
+              "value": 9000,
+              "text": "9,000 lb",
+              "tone": "teal"
+            },
+            {
+              "label": "5.3L V8, Max pkg",
+              "value": 11000,
+              "text": "11,000 lb",
+              "tone": "teal"
+            },
+            {
+              "label": "Diesel, Max + 20-inch",
+              "value": 13000,
+              "text": "13,000 lb",
+              "tone": "ok"
+            },
+            {
+              "label": "6.2L V8, Max + 20-inch",
+              "value": 13200,
+              "text": "13,200 lb",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Engine",
+            "EPA MPG",
+            "Fuel a year"
+          ],
+          "rows": [
+            [
+              "TurboMax",
+              "19",
+              "$2,635"
+            ],
+            [
+              "5.3L V8",
+              "17",
+              "$2,945"
+            ],
+            [
+              "Diesel",
+              "23",
+              "$3,181"
+            ],
+            [
+              "6.2L V8",
+              "17",
+              "$3,760"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Last step",
+      "text": "The 6.2L V8 adds 200 lb over the diesel and $579 a year in premium gas.",
+      "tone": "warn"
+    }
+  ],
+  "source": "Chevrolet 2026 Trailering Guide, EPA data, AAA prices of Dec. 31, 2026"
+}
