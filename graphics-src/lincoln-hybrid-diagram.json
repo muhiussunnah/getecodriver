@@ -1,0 +1,61 @@
+{
+  "file": "../assets/images/lincoln-hybrid-diagram.webp",
+  "slug": "lincoln-hybrid",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Lincoln hybrids",
+  "title": "Gallons a Lincoln hybrid saves in 15,000 miles",
+  "subtitle": "Against the best-rated gas version of the same model, year and drive",
+  "blocks": [
+    {
+      "type": "bars",
+      "max": 350,
+      "items": [
+        {
+          "label": "MKZ Hybrid, 2011-2012 (38 vs 21 MPG)",
+          "value": 320,
+          "text": "320",
+          "tone": "ok"
+        },
+        {
+          "label": "MKZ Hybrid, 2019-2020 (41 vs 24)",
+          "value": 259,
+          "text": "259",
+          "tone": "ok"
+        },
+        {
+          "label": "MKZ Hybrid, 2013-2014 (38 vs 26)",
+          "value": 182,
+          "text": "182",
+          "tone": "ok"
+        },
+        {
+          "label": "Corsair plug-in on gas (33 vs 24)",
+          "value": 170,
+          "text": "170",
+          "tone": "teal"
+        },
+        {
+          "label": "Nautilus Hybrid, 2024-2026 (30 vs 24)",
+          "value": 125,
+          "text": "125",
+          "tone": "teal"
+        },
+        {
+          "label": "Aviator plug-in on gas (23 vs 20)",
+          "value": 98,
+          "text": "98",
+          "tone": "warn"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "teal",
+      "label": "City miles decide it",
+      "text": "The 2026 Nautilus Hybrid saves $658 a year in all-city driving and $111 a year on the highway."
+    }
+  ],
+  "source": "EPA and DOE fuel economy data, copy of November 29, 2026; AAA prices, December 31, 2026; our arithmetic"
+}

@@ -1,0 +1,142 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/bmw-hybrid-infographic.webp",
+  "slug": "bmw-hybrid",
+  "kicker": "BMW HYBRID GUIDE",
+  "title": "What the hybrid label on a BMW is worth",
+  "subtitle": "EPA ratings, BMW press pages, AAA premium and EIA power prices",
+  "hero": {
+    "value": "6 of 40",
+    "label": "BMW hybrids for 2026 can go electric",
+    "note": "The other 34 are 48-volt mild hybrids."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "MPG change when a badge went mild hybrid",
+      "icon": "drop",
+      "tone": "blue",
+      "unit": "",
+      "max": 5.5,
+      "items": [
+        {
+          "label": "M340i xDrive, 2021",
+          "value": 0.05,
+          "text": "0 MPG"
+        },
+        {
+          "label": "X5 xDrive40i, 2021",
+          "value": 1,
+          "text": "+1 MPG"
+        },
+        {
+          "label": "X5 M Competition, 2024",
+          "value": 0.05,
+          "text": "0 MPG"
+        },
+        {
+          "label": "330i, 2025",
+          "value": 2,
+          "text": "+2 MPG"
+        },
+        {
+          "label": "X3 xDrive30i, 2025",
+          "value": 5,
+          "text": "+5 MPG"
+        },
+        {
+          "label": "M240i Coupe, 2027",
+          "value": 4,
+          "text": "+4 MPG"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Plug-in beside its mild sibling, 2026",
+      "icon": "car",
+      "tone": "green",
+      "columns": [
+        "Plug-in",
+        "MPG on gas",
+        "Mild car",
+        "Break-even share"
+      ],
+      "rows": [
+        [
+          "X5 xDrive50e",
+          "22",
+          "25",
+          "25%"
+        ],
+        [
+          "550e xDrive",
+          "25",
+          "28",
+          "22%"
+        ],
+        [
+          "750e xDrive",
+          "24",
+          "27",
+          "22%"
+        ]
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "X5 plug-in, electric miles by year",
+      "icon": "spark",
+      "tone": "cyan",
+      "unit": "",
+      "max": 48,
+      "items": [
+        {
+          "label": "2016 xDrive40e",
+          "value": 14,
+          "text": "14 miles"
+        },
+        {
+          "label": "2021 xDrive45e",
+          "value": 31,
+          "text": "31 miles"
+        },
+        {
+          "label": "2026 xDrive50e",
+          "value": 40,
+          "text": "40 miles"
+        },
+        {
+          "label": "2027 50e, BMW estimate",
+          "value": 44,
+          "text": "44 miles"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "New X5: plug-in against mild hybrid",
+      "icon": "dollar",
+      "tone": "amber",
+      "items": [
+        {
+          "value": "$5,400",
+          "label": "more to buy the plug-in"
+        },
+        {
+          "value": "$485",
+          "label": "fuel saved a year"
+        },
+        {
+          "value": "11 years",
+          "label": "to repay the price on fuel"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data, copy of November 29, 2026",
+    "BMW of North America press pages",
+    "AAA premium $4.261, December 31, 2026; EIA 18.22 cents per kWh"
+  ]
+}

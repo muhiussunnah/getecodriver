@@ -1,0 +1,62 @@
+{
+  "file": "../assets/images/does-subaru-make-a-hybrid-diagram.webp",
+  "slug": "does-subaru-make-a-hybrid",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Subaru hybrids",
+  "title": "Where a Subaru hybrid gains MPG: city, not highway",
+  "subtitle": "MPG added over the gas version of the same model and year",
+  "blocks": [
+    {
+      "type": "bars",
+      "unit": " MPG",
+      "max": 14,
+      "items": [
+        {
+          "label": "2027 Crosstrek, city (39 vs 26)",
+          "value": 13,
+          "text": "+13",
+          "tone": "ok"
+        },
+        {
+          "label": "2027 Forester, city (38 vs 26)",
+          "value": 12,
+          "text": "+12",
+          "tone": "ok"
+        },
+        {
+          "label": "2027 Forester Wilderness, city (33 vs 24)",
+          "value": 9,
+          "text": "+9",
+          "tone": "ok"
+        },
+        {
+          "label": "2027 Crosstrek, highway (36 vs 33)",
+          "value": 3,
+          "text": "+3",
+          "tone": "warn"
+        },
+        {
+          "label": "2027 Forester, highway (34 vs 33)",
+          "value": 1,
+          "text": "+1",
+          "tone": "bad"
+        },
+        {
+          "label": "2027 Forester Wilderness, highway (29 vs 28)",
+          "value": 1,
+          "text": "+1",
+          "tone": "bad"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "teal",
+      "label": "In money",
+      "text": "A 2027 Forester Hybrid saves $608 a year in all-city driving and $45 on the highway, at 15,000 miles and $3.338 a gallon."
+    }
+  ],
+  "source": "EPA and DOE fuel economy data, copy of November 29, 2026; AAA prices, December 31, 2026; our arithmetic"
+}

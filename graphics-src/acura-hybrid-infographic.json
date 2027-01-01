@@ -1,0 +1,121 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/acura-hybrid-infographic.webp",
+  "slug": "acura-hybrid",
+  "kicker": "ACURA HYBRID GUIDE",
+  "title": "No new Acura hybrid: what it costs to go without",
+  "subtitle": "EPA ratings priced with AAA averages of December 31, 2026",
+  "hero": {
+    "value": "0",
+    "label": "hybrids in the 2026 Acura lineup",
+    "note": "EPA lists 11 gas and 3 electric versions."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Gas for 15,000 miles, 2026 models",
+      "icon": "dollar",
+      "tone": "red",
+      "unit": "",
+      "max": 3300,
+      "items": [
+        {
+          "label": "Acura MDX AWD",
+          "value": 3043.571428571429,
+          "text": "$3,044"
+        },
+        {
+          "label": "Grand Highlander Hybrid",
+          "value": 1472.6470588235295,
+          "text": "$1,473"
+        },
+        {
+          "label": "Acura RDX AWD",
+          "value": 2778.913043478261,
+          "text": "$2,779"
+        },
+        {
+          "label": "Honda CR-V Hybrid",
+          "value": 1353.2432432432433,
+          "text": "$1,353"
+        },
+        {
+          "label": "Acura ADX AWD",
+          "value": 2367.222222222222,
+          "text": "$2,367"
+        },
+        {
+          "label": "Lexus UX 300h AWD",
+          "value": 1192.1428571428573,
+          "text": "$1,192"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The four past Acura hybrids",
+      "icon": "car",
+      "tone": "green",
+      "columns": [
+        "Model",
+        "Years",
+        "MPG",
+        "Over gas"
+      ],
+      "rows": [
+        [
+          "ILX Hybrid",
+          "2013-2014",
+          "38",
+          "+11"
+        ],
+        [
+          "RLX Hybrid",
+          "2014-2020",
+          "28 to 30",
+          "+5 to +7"
+        ],
+        [
+          "MDX Hybrid",
+          "2017-2020",
+          "27",
+          "+5"
+        ],
+        [
+          "NSX Hybrid",
+          "2017-2022",
+          "21",
+          "No gas version"
+        ]
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "The premium penalty, 2013 models",
+      "icon": "drop",
+      "tone": "amber",
+      "items": [
+        {
+          "value": "$1,682",
+          "label": "ILX Hybrid: 38 MPG on premium"
+        },
+        {
+          "value": "$1,138",
+          "label": "Civic Hybrid: 44 MPG on regular"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Check recalls by VIN",
+      "icon": "shield",
+      "tone": "navy",
+      "text": "NHTSA files the hybrid MDX under two names, MDX Hybrid and MDX Sport Hybrid, and each name shows different recalls. Search by VIN instead."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data, copy of November 29, 2026",
+    "AAA: regular $3.338, premium $4.261",
+    "NHTSA recall data, January 1, 2027"
+  ]
+}

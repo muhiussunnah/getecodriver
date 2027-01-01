@@ -1,0 +1,91 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/does-subaru-make-a-hybrid-infographic.webp",
+  "slug": "does-subaru-make-a-hybrid",
+  "kicker": "Subaru hybrid guide",
+  "title": "Does Subaru make a hybrid? Yes, two of them",
+  "subtitle": "Crosstrek and Forester, what they save, when they pay back, and the older ones to know about.",
+  "hero": {
+    "value": "38 MPG",
+    "label": "2027 Crosstrek Hybrid, EPA combined. The gas version gets 29.",
+    "note": "The 2027 Forester Hybrid is rated 36 and the Forester Wilderness Hybrid 31."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Subaru hybrids and their gas versions",
+      "icon": "car",
+      "columns": [
+        "2027 model",
+        "Hybrid MPG",
+        "Gas MPG",
+        "Years to pay back"
+      ],
+      "rows": [
+        [
+          "Forester Wilderness",
+          "31",
+          "26",
+          "3.2"
+        ],
+        [
+          "Forester Limited",
+          "36",
+          "29",
+          "4.2"
+        ],
+        [
+          "Crosstrek Limited",
+          "38",
+          "29",
+          "7.3"
+        ]
+      ],
+      "note": "Combined MPG. Payback from subaru.com list prices, 15,000 miles a year and $3.338 gas."
+    },
+    {
+      "type": "compare",
+      "title": "Forester Hybrid: city vs highway",
+      "icon": "dollar",
+      "left": {
+        "title": "All city",
+        "icon": "car",
+        "value": "$608",
+        "points": [
+          "38 vs 26 MPG",
+          "Pays back in 2.3 years"
+        ]
+      },
+      "right": {
+        "title": "All highway",
+        "icon": "car",
+        "value": "$45",
+        "points": [
+          "34 vs 33 MPG",
+          "Pays back in 31 years"
+        ]
+      },
+      "note": "Gas money saved a year, 2027 Forester Limited Hybrid against the gas Limited, $1,400 apart."
+    },
+    {
+      "type": "fact",
+      "title": "The plug-in is a used car",
+      "icon": "info",
+      "tone": "amber",
+      "text": "Subaru sold a plug-in Crosstrek Hybrid from model year 2019 to 2023. EPA rated it at 17 electric miles, then 35 MPG on gas."
+    },
+    {
+      "type": "fact",
+      "title": "No Outback hybrid",
+      "icon": "alert",
+      "tone": "red",
+      "text": "EPA lists the 2026-2027 Outback as gas only, 23 to 27 MPG. A Forester Hybrid burns 139 gallons less than the 27 MPG one in 15,000 miles."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data",
+    "subaru.com",
+    "AAA",
+    "our arithmetic"
+  ]
+}

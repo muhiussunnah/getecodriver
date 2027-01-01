@@ -1,0 +1,74 @@
+{
+  "file": "../assets/images/horsepower-calculator-diagram.webp",
+  "slug": "horsepower-calculator",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Horsepower calculator",
+  "title": "The median gas vehicle needs 26.3 hp to hold 65 mph",
+  "subtitle": "Power at the tires on a flat road, median of 1,858 gasoline test vehicles, model years 2022-2027",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Power needed by speed",
+          "unit": " hp",
+          "max": 50,
+          "items": [
+            {
+              "label": "55 mph",
+              "value": 17.9,
+              "text": "17.9 hp",
+              "tone": "ok"
+            },
+            {
+              "label": "65 mph",
+              "value": 26.3,
+              "text": "26.3 hp",
+              "tone": "teal"
+            },
+            {
+              "label": "75 mph",
+              "value": 37.3,
+              "text": "37.3 hp",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "title": "At highway speed",
+          "items": [
+            {
+              "value": "+42%",
+              "label": "power at 75 mph, against 65",
+              "tone": "bad"
+            },
+            {
+              "value": "+23%",
+              "label": "energy per mile at 75",
+              "tone": "warn"
+            },
+            {
+              "value": "10%",
+              "label": "of rated power used at 65",
+              "tone": "ok"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "How it works:",
+      "text": "Force at the tires = A + B × mph + C × mph². Horsepower = force × mph ÷ 375.",
+      "tone": "teal"
+    }
+  ],
+  "source": "EPA test car lists, model years 2022-2027; before transmission loss and wind; our arithmetic"
+}

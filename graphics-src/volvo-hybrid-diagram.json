@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/volvo-hybrid-diagram.webp",
+  "slug": "volvo-hybrid",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "VOLVO XC60 AND XC90 PLUG-INS",
+  "title": "The 2022 update almost doubled the electric range",
+  "subtitle": "EPA electric miles of the T8 plug-in hybrids by model year",
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Electric miles on a full charge",
+      "unit": "",
+      "max": 40,
+      "items": [
+        {
+          "label": "2016 XC90",
+          "value": 14,
+          "text": "14 miles",
+          "tone": "gray"
+        },
+        {
+          "label": "2021 XC60",
+          "value": 19,
+          "text": "19 miles",
+          "tone": "gray"
+        },
+        {
+          "label": "2022 XC60, first",
+          "value": 19,
+          "text": "19 miles",
+          "tone": "warn"
+        },
+        {
+          "label": "2022 XC60, extended",
+          "value": 36,
+          "text": "36 miles",
+          "tone": "teal"
+        },
+        {
+          "label": "2026 XC90",
+          "value": 33,
+          "text": "33 miles",
+          "tone": "teal"
+        },
+        {
+          "label": "2026 XC60",
+          "value": 36,
+          "text": "36 miles",
+          "tone": "teal"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Same badge, two ranges",
+      "tone": "warn",
+      "text": "EPA lists two T8 versions of the 2022 XC60: an 87 hp electric motor with 19 miles, or 143 hp with 36 miles."
+    }
+  ],
+  "source": "EPA and DOE fuel economy data, copy of November 29, 2026; NHTSA VIN decoder."
+}

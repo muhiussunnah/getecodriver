@@ -1,0 +1,158 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/horsepower-calculator-infographic.webp",
+  "slug": "horsepower-calculator",
+  "kicker": "Horsepower calculator",
+  "title": "How little power cruising takes",
+  "subtitle": "Road-load figures from EPA test cars, turned into horsepower.",
+  "hero": {
+    "value": "26 hp",
+    "label": "holds 65 mph in the median gas vehicle",
+    "note": "26.3 hp at the tires, about 10% of rated power. 1,858 test vehicles."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Power to hold 65 mph",
+      "icon": "car",
+      "unit": " hp",
+      "max": 60,
+      "items": [
+        {
+          "label": "Tesla Model Y AWD",
+          "value": 17.4,
+          "text": "17.4 hp",
+          "tone": "green"
+        },
+        {
+          "label": "Toyota Corolla",
+          "value": 19.9,
+          "text": "19.9 hp",
+          "tone": "green"
+        },
+        {
+          "label": "Honda Accord",
+          "value": 21.5,
+          "text": "21.5 hp",
+          "tone": "green"
+        },
+        {
+          "label": "Subaru Outback 2.5",
+          "value": 25.0,
+          "text": "25.0 hp",
+          "tone": "cyan"
+        },
+        {
+          "label": "Ford F-150 4WD",
+          "value": 32.1,
+          "text": "32.1 hp",
+          "tone": "amber"
+        },
+        {
+          "label": "Jeep Wrangler",
+          "value": 35.7,
+          "text": "35.7 hp",
+          "tone": "amber"
+        },
+        {
+          "label": "Ram 1500 TRX",
+          "value": 54.3,
+          "text": "54.3 hp",
+          "tone": "red"
+        }
+      ],
+      "note": "2026 and 2027 test vehicles, flat road, no wind."
+    },
+    {
+      "type": "stats",
+      "title": "What speed adds",
+      "icon": "clock",
+      "note": "Median gasoline test vehicle.",
+      "items": [
+        {
+          "value": "17.9 hp",
+          "label": "at 55 mph",
+          "icon": "drop",
+          "tone": "green"
+        },
+        {
+          "value": "26.3 hp",
+          "label": "at 65 mph",
+          "icon": "drop",
+          "tone": "cyan"
+        },
+        {
+          "value": "37.3 hp",
+          "label": "at 75 mph",
+          "icon": "drop",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Same road load, more power, less MPG",
+      "icon": "percent",
+      "unit": " MPG",
+      "max": 42,
+      "items": [
+        {
+          "label": "under 200 hp",
+          "value": 36.1,
+          "text": "36.1",
+          "tone": "green"
+        },
+        {
+          "label": "200 to 299 hp",
+          "value": 32.7,
+          "text": "32.7",
+          "tone": "cyan"
+        },
+        {
+          "label": "300 to 399 hp",
+          "value": 29.7,
+          "text": "29.7",
+          "tone": "amber"
+        },
+        {
+          "label": "400 hp and more",
+          "value": 25.1,
+          "text": "25.1",
+          "tone": "red"
+        }
+      ],
+      "note": "Median lab MPG, city and highway combined, of gasoline vehicles that need 24 to 27 hp at 65 mph. Lab results run higher than window stickers."
+    },
+    {
+      "type": "stats",
+      "title": "Median horsepower per liter",
+      "icon": "spark",
+      "note": "Distinct gasoline engine ratings, 2022-2027, hybrids left out.",
+      "items": [
+        {
+          "value": "126",
+          "label": "turbocharged",
+          "icon": "spark",
+          "tone": "red"
+        },
+        {
+          "value": "114",
+          "label": "supercharged",
+          "icon": "spark",
+          "tone": "amber"
+        },
+        {
+          "value": "80",
+          "label": "no boost",
+          "icon": "spark",
+          "tone": "green"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "EPA test car lists 2022-2027",
+    "40 CFR 1066.210",
+    "our arithmetic"
+  ]
+}

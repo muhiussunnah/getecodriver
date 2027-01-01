@@ -1,0 +1,86 @@
+{
+  "file": "../assets/images/acura-hybrid-diagram.webp",
+  "slug": "acura-hybrid",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "EVERY ACURA HYBRID, 2013 TO 2022",
+  "title": "Four Acura hybrids, and what each added in MPG",
+  "subtitle": "EPA combined MPG of each hybrid (teal) and of the gas version beside it (gray)",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Combined MPG, all on premium",
+          "unit": "",
+          "max": 46,
+          "items": [
+            {
+              "label": "ILX Hybrid 2013",
+              "value": 38,
+              "text": "38, or +11",
+              "tone": "teal"
+            },
+            {
+              "label": "ILX 2.0 2013",
+              "value": 27,
+              "text": "27",
+              "tone": "gray"
+            },
+            {
+              "label": "RLX Hybrid 2020",
+              "value": 28,
+              "text": "28, or +5",
+              "tone": "teal"
+            },
+            {
+              "label": "RLX 2020",
+              "value": 23,
+              "text": "23",
+              "tone": "gray"
+            },
+            {
+              "label": "MDX Hybrid 2020",
+              "value": 27,
+              "text": "27, or +5",
+              "tone": "teal"
+            },
+            {
+              "label": "MDX AWD 2020",
+              "value": 22,
+              "text": "22",
+              "tone": "gray"
+            },
+            {
+              "label": "NSX 2022",
+              "value": 21,
+              "text": "21, hybrid only",
+              "tone": "teal"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "2022",
+              "label": "last Acura hybrid, the NSX",
+              "tone": "gray"
+            },
+            {
+              "value": "0",
+              "label": "hybrids among 2026 Acuras",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        2,
+        1
+      ]
+    }
+  ],
+  "source": "EPA and DOE fuel economy data, copy of November 29, 2026; hybrid bars name the gain in MPG."
+}

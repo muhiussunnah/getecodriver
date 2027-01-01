@@ -1,0 +1,92 @@
+{
+  "file": "../assets/images/quarter-mile-calculator-diagram.webp",
+  "slug": "quarter-mile-calculator",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Quarter mile calculator",
+  "title": "Estimated quarter-mile times of current cars",
+  "subtitle": "Worked out from EPA test weight and rated horsepower. Estimates, not strip results.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Seconds, lower is quicker",
+          "unit": " s",
+          "max": 20,
+          "items": [
+            {
+              "label": "Mustang EcoBoost",
+              "value": 13.3,
+              "text": "13.3 s",
+              "tone": "ok"
+            },
+            {
+              "label": "Elantra N",
+              "value": 13.4,
+              "text": "13.4 s",
+              "tone": "ok"
+            },
+            {
+              "label": "F-150 5.0L",
+              "value": 13.7,
+              "text": "13.7 s",
+              "tone": "teal"
+            },
+            {
+              "label": "Accord",
+              "value": 15.2,
+              "text": "15.2 s",
+              "tone": "warn"
+            },
+            {
+              "label": "Corolla",
+              "value": 15.5,
+              "text": "15.5 s",
+              "tone": "warn"
+            },
+            {
+              "label": "Outback",
+              "value": 16.4,
+              "text": "16.4 s",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "title": "For a 4,000 lb, 250 hp car",
+          "items": [
+            {
+              "value": "14.36 s",
+              "label": "quarter mile",
+              "tone": "teal"
+            },
+            {
+              "value": "+0.12 s",
+              "label": "with 100 lb more",
+              "tone": "warn"
+            },
+            {
+              "value": "-0.36 s",
+              "label": "with 20 hp more",
+              "tone": "ok"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Formula:",
+      "text": "Quarter mile (s) = 5.7 × cube root of (weight ÷ horsepower)",
+      "tone": "teal"
+    }
+  ],
+  "source": "EPA test car lists 2026-2027; constants fitted to figures from five carmakers; our arithmetic"
+}

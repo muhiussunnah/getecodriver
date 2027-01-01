@@ -1,0 +1,3684 @@
+{
+  "slug": "quarter-mile-calculator",
+  "title": "Quarter Mile Calculator With 0-60: What 20 More HP Is Worth",
+  "categorySlug": "fuel-economy-and-hypermiling",
+  "categoryName": "Fuel Economy & Hypermiling",
+  "type": "info",
+  "description": "Quarter mile calculator with trap speed and 0-60 from weight and horsepower. In a 4,000 lb, 250 hp car, 20 more hp saves 0.36 seconds.",
+  "datePublished": "2027-03-04T10:31:00+00:00",
+  "dateModified": "2027-03-04T10:31:00+00:00",
+  "readTime": "9 min read",
+  "products": [
+    {
+      "key": "obdlink-mx-plus",
+      "score": 9.5,
+      "bestFor": "Logging speed and engine data at a track day"
+    },
+    {
+      "key": "digital-tread-depth-gauge",
+      "score": 9.1,
+      "bestFor": "Checking tread before a track day"
+    },
+    {
+      "key": "astroai-digital-tire-gauge",
+      "score": 9.2
+    }
+  ],
+  "intro": "<p>A 4,000 lb car with 250 hp runs the quarter mile in about 14.36 seconds at 95 mph, and reaches 60 mph in about 6.0 seconds. Those figures come from weight and power alone.</p><p>The calculator gives you the same three numbers for your own car. It also shows what extra weight or power would change, and sets your result next to any of 351 entries built from EPA's test car list.</p><p>These are estimates for a good launch on a dry strip. To record what your car really does on a track day, {{link:obdlink-mx-plus|an OBD2 adapter that logs to your phone}} can keep the data.</p>",
+  "directAnswer": "Quarter-mile time in seconds ≈ 5.7 × the cube root of (weight ÷ horsepower). Trap speed in mph ≈ 240 × the cube root of (horsepower ÷ weight). For 0-60 mph, use 0.36 × weight ÷ hp + 3.1 × hp ÷ weight. We fitted these to carmakers' published figures. They land within 6% of the seven quarter-mile times and 13% of the 14 0-60 times used for the fit.",
+  "keyTakeaways": [
+    "<b>Example:</b> 4,000 lb and 250 hp gives 14.36 seconds, 95 mph and 0-60 in 6.0 seconds (our model).",
+    "<b>20 hp:</b> in that car it saves 0.36 seconds, the same as removing 296 lb.",
+    "<b>100 lb:</b> it costs that car 0.12 seconds.",
+    "<b>Where power goes:</b> only about 60% of rated power ends up as speed over a full quarter mile (our arithmetic).",
+    "<b>Fuel:</b> the quickest tenth of gasoline test vehicles scores 33% lower in lab MPG than the rest (our analysis of EPA data)."
+  ],
+  "calculator": "data-tool",
+  "calculatorOptions": {
+    "title": "Quarter mile and 0-60 calculator",
+    "help": "Type the weight with driver and the horsepower. Add pounds or horsepower to see what a change is worth, and pick a car from EPA's list to compare.",
+    "note": "Estimates, not test results. Quarter mile = 5.7 x (weight / hp)<sup>1/3</sup>; trap speed = 240 x (hp / weight)<sup>1/3</sup>; 0-60 = 0.36 x weight / hp + 3.1 x hp / weight. We fitted the constants to figures published by BMW, Chevrolet, Dodge, Lexus and Toyota, with weights from EPA's test car lists (2022-2027). They assume a good launch, full power and a sea-level strip. At 4 lb per hp or less the tool shows no result: no car behind the formula is lighter for its power, tire grip sets the time there, and the 0-60 formula would wrongly turn slower with added power. Cars with more than 20 lb per hp, diesels and EVs are outside the data we fitted. Run any car only at a track.",
+    "rows": [
+      {
+        "k": [
+          "Acura",
+          "ADX AWD, 190 hp (2026)"
+        ],
+        "e": 15.57,
+        "s": 7.49,
+        "n": "Acura ADX AWD: EPA test weight 3,875 lb, rated 190 hp."
+      },
+      {
+        "k": [
+          "Acura",
+          "ADX FWD, 190 hp (2026)"
+        ],
+        "e": 15.4,
+        "s": 7.26,
+        "n": "Acura ADX FWD: EPA test weight 3,750 lb, rated 190 hp."
+      },
+      {
+        "k": [
+          "Acura",
+          "INTEGRA, 200 hp (2026)"
+        ],
+        "e": 14.62,
+        "s": 6.26,
+        "n": "Acura INTEGRA: EPA test weight 3,375 lb, rated 200 hp."
+      },
+      {
+        "k": [
+          "Acura",
+          "INTEGRA, 320 hp (2026)"
+        ],
+        "e": 12.65,
+        "s": 4.22,
+        "n": "Acura INTEGRA: EPA test weight 3,500 lb, rated 320 hp."
+      },
+      {
+        "k": [
+          "Acura",
+          "INTEGRA A-SPEC, 200 hp (2026)"
+        ],
+        "e": 14.62,
+        "s": 6.26,
+        "n": "Acura INTEGRA A-SPEC: EPA test weight 3,375 lb, rated 200 hp."
+      },
+      {
+        "k": [
+          "Acura",
+          "MDX AWD, 290 hp (2026)"
+        ],
+        "e": 14.48,
+        "s": 6.09,
+        "n": "Acura MDX AWD: EPA test weight 4,750 lb, rated 290 hp."
+      },
+      {
+        "k": [
+          "Acura",
+          "MDX AWD Type-S, 355 hp (2026)"
+        ],
+        "e": 13.77,
+        "s": 5.29,
+        "n": "Acura MDX AWD Type-S: EPA test weight 5,000 lb, rated 355 hp."
+      },
+      {
+        "k": [
+          "Acura",
+          "MDX FWD, 290 hp (2026)"
+        ],
+        "e": 14.22,
+        "s": 5.79,
+        "n": "Acura MDX FWD: EPA test weight 4,500 lb, rated 290 hp."
+      },
+      {
+        "k": [
+          "Acura",
+          "RDX AWD, 272 hp (2026)"
+        ],
+        "e": 14.25,
+        "s": 5.82,
+        "n": "Acura RDX AWD: EPA test weight 4,250 lb, rated 272 hp."
+      },
+      {
+        "k": [
+          "Acura",
+          "RDX AWD A-SPEC, 272 hp (2026)"
+        ],
+        "e": 14.25,
+        "s": 5.82,
+        "n": "Acura RDX AWD A-SPEC: EPA test weight 4,250 lb, rated 272 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "228 Gran Coupe, 241 hp (2027)"
+        ],
+        "e": 14.23,
+        "s": 5.8,
+        "n": "BMW 228 Gran Coupe: EPA test weight 3,750 lb, rated 241 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "228 xDrive Gran Coupe, 241 hp (2027)"
+        ],
+        "e": 14.39,
+        "s": 5.98,
+        "n": "BMW 228 xDrive Gran Coupe: EPA test weight 3,875 lb, rated 241 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "230i xDrive Coupe, 255 hp (2026)"
+        ],
+        "e": 14.12,
+        "s": 5.67,
+        "n": "BMW 230i xDrive Coupe: EPA test weight 3,875 lb, rated 255 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "840i Convertible, 335 hp (2026)"
+        ],
+        "e": 13.55,
+        "s": 5.07,
+        "n": "BMW 840i Convertible: EPA test weight 4,500 lb, rated 335 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "840i xDrive Convertible, 335 hp (2026)"
+        ],
+        "e": 13.55,
+        "s": 5.07,
+        "n": "BMW 840i xDrive Convertible: EPA test weight 4,500 lb, rated 335 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "840i xDrive Convertible, 523 hp (2026)"
+        ],
+        "e": 12.1,
+        "s": 3.77,
+        "n": "BMW 840i xDrive Convertible: EPA test weight 5,000 lb, rated 523 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "M2 Coupe, 473 hp (2027)"
+        ],
+        "e": 11.61,
+        "s": 3.41,
+        "n": "BMW M2 Coupe: EPA test weight 4,000 lb, rated 473 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "M2 Coupe CS, 523 hp (2026)"
+        ],
+        "e": 11.23,
+        "s": 3.16,
+        "n": "BMW M2 Coupe CS: EPA test weight 4,000 lb, rated 523 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "M2 M xDrive Coupe, 473 hp (2027)"
+        ],
+        "e": 11.85,
+        "s": 3.58,
+        "n": "BMW M2 M xDrive Coupe: EPA test weight 4,250 lb, rated 473 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "M235 xDrive Gran Coupe, 295 hp (2027)"
+        ],
+        "e": 13.45,
+        "s": 4.96,
+        "n": "BMW M235 xDrive Gran Coupe: EPA test weight 3,875 lb, rated 295 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "M240i Coupe, 382 hp (2026)"
+        ],
+        "e": 12.47,
+        "s": 4.07,
+        "n": "BMW M240i Coupe: EPA test weight 4,000 lb, rated 382 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "M240i xDrive Coupe, 382 hp (2026)"
+        ],
+        "e": 12.72,
+        "s": 4.28,
+        "n": "BMW M240i xDrive Coupe: EPA test weight 4,250 lb, rated 382 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "M3 Competition M xDrive Sedan, 523 hp (2027)"
+        ],
+        "e": 11.46,
+        "s": 3.31,
+        "n": "BMW M3 Competition M xDrive Sedan: EPA test weight 4,250 lb, rated 523 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "M3 CS Sedan, 473 hp (2027)"
+        ],
+        "e": 11.61,
+        "s": 3.41,
+        "n": "BMW M3 CS Sedan: EPA test weight 4,000 lb, rated 473 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "M4 Competition Coupe, 503 hp (2027)"
+        ],
+        "e": 11.61,
+        "s": 3.41,
+        "n": "BMW M4 Competition Coupe: EPA test weight 4,250 lb, rated 503 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "M4 Competition M xDrive Convertible, 523 hp (2027)"
+        ],
+        "e": 11.68,
+        "s": 3.46,
+        "n": "BMW M4 Competition M xDrive Convertible: EPA test weight 4,500 lb, rated 523 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "M4 Competition M xDrive Coupe, 523 hp (2027)"
+        ],
+        "e": 11.46,
+        "s": 3.31,
+        "n": "BMW M4 Competition M xDrive Coupe: EPA test weight 4,250 lb, rated 523 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "M4 Coupe, 473 hp (2027)"
+        ],
+        "e": 11.85,
+        "s": 3.58,
+        "n": "BMW M4 Coupe: EPA test weight 4,250 lb, rated 473 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "X1 xDrive28i, 241 hp (2027)"
+        ],
+        "e": 14.54,
+        "s": 6.16,
+        "n": "BMW X1 xDrive28i: EPA test weight 4,000 lb, rated 241 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "X2 xDrive28i, 241 hp (2027)"
+        ],
+        "e": 14.54,
+        "s": 6.16,
+        "n": "BMW X2 xDrive28i: EPA test weight 4,000 lb, rated 241 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "Z4 M40i, 382 hp (2026)"
+        ],
+        "e": 12.34,
+        "s": 3.96,
+        "n": "BMW Z4 M40i: EPA test weight 3,875 lb, rated 382 hp."
+      },
+      {
+        "k": [
+          "BMW",
+          "Z4 sDrive30i, 255 hp (2026)"
+        ],
+        "e": 13.81,
+        "s": 5.34,
+        "n": "BMW Z4 sDrive30i: EPA test weight 3,625 lb, rated 255 hp."
+      },
+      {
+        "k": [
+          "Buick",
+          "ENCLAVE FWD, 328 hp (2027)"
+        ],
+        "e": 14.13,
+        "s": 5.69,
+        "n": "Buick ENCLAVE FWD: EPA test weight 5,000 lb, rated 328 hp."
+      },
+      {
+        "k": [
+          "Buick",
+          "ENCORE GX AWD, 155 hp (2027)"
+        ],
+        "e": 16.11,
+        "s": 8.27,
+        "n": "Buick ENCORE GX AWD: EPA test weight 3,500 lb, rated 155 hp."
+      },
+      {
+        "k": [
+          "Buick",
+          "ENCORE GX FWD, 137 hp (2027)"
+        ],
+        "e": 16.59,
+        "s": 8.99,
+        "n": "Buick ENCORE GX FWD: EPA test weight 3,375 lb, rated 137 hp."
+      },
+      {
+        "k": [
+          "Buick",
+          "ENCORE GX FWD, 155 hp (2027)"
+        ],
+        "e": 15.92,
+        "s": 7.98,
+        "n": "Buick ENCORE GX FWD: EPA test weight 3,375 lb, rated 155 hp."
+      },
+      {
+        "k": [
+          "Buick",
+          "ENVISION AWD, 228 hp (2027)"
+        ],
+        "e": 15.11,
+        "s": 6.88,
+        "n": "Buick ENVISION AWD: EPA test weight 4,250 lb, rated 228 hp."
+      },
+      {
+        "k": [
+          "Buick",
+          "ENVISTA, 137 hp (2026)"
+        ],
+        "e": 16.59,
+        "s": 8.99,
+        "n": "Buick ENVISTA: EPA test weight 3,375 lb, rated 137 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "CT4, 237 hp (2026)"
+        ],
+        "e": 14.31,
+        "s": 5.89,
+        "n": "Cadillac CT4: EPA test weight 3,750 lb, rated 237 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "CT4, 309 hp (2026)"
+        ],
+        "e": 13.24,
+        "s": 4.76,
+        "n": "Cadillac CT4: EPA test weight 3,875 lb, rated 309 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "CT4 AWD, 237 hp (2026)"
+        ],
+        "e": 14.62,
+        "s": 6.26,
+        "n": "Cadillac CT4 AWD: EPA test weight 4,000 lb, rated 237 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "CT4 AWD, 309 hp (2026)"
+        ],
+        "e": 13.38,
+        "s": 4.9,
+        "n": "Cadillac CT4 AWD: EPA test weight 4,000 lb, rated 309 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "CT4 V, 320 hp (2026)"
+        ],
+        "e": 13.23,
+        "s": 4.75,
+        "n": "Cadillac CT4 V: EPA test weight 4,000 lb, rated 320 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "CT4 V, 470 hp (2026)"
+        ],
+        "e": 11.88,
+        "s": 3.6,
+        "n": "Cadillac CT4 V: EPA test weight 4,250 lb, rated 470 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "CT4 V, 472 hp (2026)"
+        ],
+        "e": 11.86,
+        "s": 3.59,
+        "n": "Cadillac CT4 V: EPA test weight 4,250 lb, rated 472 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "CT4 V AWD, 320 hp (2026)"
+        ],
+        "e": 13.23,
+        "s": 4.75,
+        "n": "Cadillac CT4 V AWD: EPA test weight 4,000 lb, rated 320 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "CT5, 237 hp (2026)"
+        ],
+        "e": 14.62,
+        "s": 6.26,
+        "n": "Cadillac CT5: EPA test weight 4,000 lb, rated 237 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "CT5, 360 hp (2026)"
+        ],
+        "e": 12.98,
+        "s": 4.51,
+        "n": "Cadillac CT5: EPA test weight 4,250 lb, rated 360 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "CT5 AWD, 237 hp (2026)"
+        ],
+        "e": 14.92,
+        "s": 6.63,
+        "n": "Cadillac CT5 AWD: EPA test weight 4,250 lb, rated 237 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "CT5 AWD, 360 hp (2026)"
+        ],
+        "e": 13.23,
+        "s": 4.75,
+        "n": "Cadillac CT5 AWD: EPA test weight 4,500 lb, rated 360 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "CT5 V, 360 hp (2026)"
+        ],
+        "e": 12.98,
+        "s": 4.51,
+        "n": "Cadillac CT5 V: EPA test weight 4,250 lb, rated 360 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "CT5 V, 668 hp (2026)"
+        ],
+        "e": 10.77,
+        "s": 2.89,
+        "n": "Cadillac CT5 V: EPA test weight 4,500 lb, rated 668 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "CT5 V AWD, 360 hp (2026)"
+        ],
+        "e": 13.23,
+        "s": 4.75,
+        "n": "Cadillac CT5 V AWD: EPA test weight 4,500 lb, rated 360 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "ESCALADE V AWD, 682 hp (2027)"
+        ],
+        "e": 12.39,
+        "s": 4.0,
+        "n": "Cadillac ESCALADE V AWD: EPA test weight 7,000 lb, rated 682 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "XT5 AWD, 237 hp (2026)"
+        ],
+        "e": 15.21,
+        "s": 7.0,
+        "n": "Cadillac XT5 AWD: EPA test weight 4,500 lb, rated 237 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "XT5 AWD, 310 hp (2026)"
+        ],
+        "e": 14.16,
+        "s": 5.72,
+        "n": "Cadillac XT5 AWD: EPA test weight 4,750 lb, rated 310 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "XT5 FWD, 237 hp (2026)"
+        ],
+        "e": 14.92,
+        "s": 6.63,
+        "n": "Cadillac XT5 FWD: EPA test weight 4,250 lb, rated 237 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "XT5 FWD, 310 hp (2026)"
+        ],
+        "e": 13.9,
+        "s": 5.44,
+        "n": "Cadillac XT5 FWD: EPA test weight 4,500 lb, rated 310 hp."
+      },
+      {
+        "k": [
+          "Cadillac",
+          "XT6 AWD, 237 hp (2026)"
+        ],
+        "e": 15.75,
+        "s": 7.74,
+        "n": "Cadillac XT6 AWD: EPA test weight 5,000 lb, rated 237 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "BLAZER AWD, 237 hp (2026)"
+        ],
+        "e": 15.21,
+        "s": 7.0,
+        "n": "Chevrolet BLAZER AWD: EPA test weight 4,500 lb, rated 237 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "BLAZER AWD, 308 hp (2026)"
+        ],
+        "e": 13.93,
+        "s": 5.47,
+        "n": "Chevrolet BLAZER AWD: EPA test weight 4,500 lb, rated 308 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "BLAZER FWD, 237 hp (2026)"
+        ],
+        "e": 14.92,
+        "s": 6.63,
+        "n": "Chevrolet BLAZER FWD: EPA test weight 4,250 lb, rated 237 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "COLORADO 2WD, 310 hp (2026)"
+        ],
+        "e": 14.16,
+        "s": 5.72,
+        "n": "Chevrolet COLORADO 2WD: EPA test weight 4,750 lb, rated 310 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "COLORADO 4WD, 310 hp (2026)"
+        ],
+        "e": 14.4,
+        "s": 6.0,
+        "n": "Chevrolet COLORADO 4WD: EPA test weight 5,000 lb, rated 310 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "COLORADO ZR2 4WD, 310 hp (2026)"
+        ],
+        "e": 14.64,
+        "s": 6.28,
+        "n": "Chevrolet COLORADO ZR2 4WD: EPA test weight 5,250 lb, rated 310 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "CORVETTE, 495 hp (2026)"
+        ],
+        "e": 11.32,
+        "s": 3.21,
+        "n": "Chevrolet CORVETTE: EPA test weight 3,875 lb, rated 495 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "CORVETTE, 535 hp (2027)"
+        ],
+        "e": 11.15,
+        "s": 3.11,
+        "n": "Chevrolet CORVETTE: EPA test weight 4,000 lb, rated 535 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "CORVETTE GRAND SPORT, 535 hp (2027)"
+        ],
+        "e": 11.15,
+        "s": 3.11,
+        "n": "Chevrolet CORVETTE GRAND SPORT: EPA test weight 4,000 lb, rated 535 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "CORVETTE Z06, 670 hp (2027)"
+        ],
+        "e": 10.34,
+        "s": 2.67,
+        "n": "Chevrolet CORVETTE Z06: EPA test weight 4,000 lb, rated 670 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "CORVETTE ZR1, 1064 hp (2027)"
+        ],
+        "e": 9.04,
+        "s": 2.21,
+        "n": "Chevrolet CORVETTE ZR1: EPA test weight 4,250 lb, rated 1064 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "EQUINOX AWD, 175 hp (2027)"
+        ],
+        "e": 16.01,
+        "s": 8.11,
+        "n": "Chevrolet EQUINOX AWD: EPA test weight 3,875 lb, rated 175 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "EQUINOX FWD, 175 hp (2027)"
+        ],
+        "e": 15.83,
+        "s": 7.86,
+        "n": "Chevrolet EQUINOX FWD: EPA test weight 3,750 lb, rated 175 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 2WD, 310 hp (2026)"
+        ],
+        "e": 14.4,
+        "s": 6.0,
+        "n": "Chevrolet SILVERADO 2WD: EPA test weight 5,000 lb, rated 310 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 2WD, 355 hp (2026)"
+        ],
+        "e": 13.99,
+        "s": 5.53,
+        "n": "Chevrolet SILVERADO 2WD: EPA test weight 5,250 lb, rated 355 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 2WD, 402 hp (2027)"
+        ],
+        "e": 14.03,
+        "s": 5.58,
+        "n": "Chevrolet SILVERADO 2WD: EPA test weight 6,000 lb, rated 402 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 4WD, 310 hp (2026)"
+        ],
+        "e": 14.64,
+        "s": 6.28,
+        "n": "Chevrolet SILVERADO 4WD: EPA test weight 5,250 lb, rated 310 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 4WD, 355 hp (2026)"
+        ],
+        "e": 13.99,
+        "s": 5.53,
+        "n": "Chevrolet SILVERADO 4WD: EPA test weight 5,250 lb, rated 355 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 4WD, 420 hp (2026)"
+        ],
+        "e": 13.44,
+        "s": 4.95,
+        "n": "Chevrolet SILVERADO 4WD: EPA test weight 5,500 lb, rated 420 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 4WD MUD TERRAIN TIRES, 310 hp (2026)"
+        ],
+        "e": 14.87,
+        "s": 6.56,
+        "n": "Chevrolet SILVERADO 4WD MUD TERRAIN TIRES: EPA test weight 5,500 lb, rated 310 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 4WD MUD TERRAIN TIRES, 355 hp (2026)"
+        ],
+        "e": 14.21,
+        "s": 5.78,
+        "n": "Chevrolet SILVERADO 4WD MUD TERRAIN TIRES: EPA test weight 5,500 lb, rated 355 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 4WD MUD TERRAIN TIRES, 420 hp (2026)"
+        ],
+        "e": 13.44,
+        "s": 4.95,
+        "n": "Chevrolet SILVERADO 4WD MUD TERRAIN TIRES: EPA test weight 5,500 lb, rated 420 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SUBURBAN 4WD, 355 hp (2027)"
+        ],
+        "e": 15.02,
+        "s": 6.76,
+        "n": "Chevrolet SUBURBAN 4WD: EPA test weight 6,500 lb, rated 355 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SUBURBAN 4WD, 420 hp (2027)"
+        ],
+        "e": 14.2,
+        "s": 5.77,
+        "n": "Chevrolet SUBURBAN 4WD: EPA test weight 6,500 lb, rated 420 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "TAHOE 2WD, 420 hp (2027)"
+        ],
+        "e": 13.83,
+        "s": 5.36,
+        "n": "Chevrolet TAHOE 2WD: EPA test weight 6,000 lb, rated 420 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "TAHOE 4WD, 355 hp (2027)"
+        ],
+        "e": 14.63,
+        "s": 6.27,
+        "n": "Chevrolet TAHOE 4WD: EPA test weight 6,000 lb, rated 355 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "TRAILBLAZER AWD, 155 hp (2027)"
+        ],
+        "e": 16.11,
+        "s": 8.27,
+        "n": "Chevrolet TRAILBLAZER AWD: EPA test weight 3,500 lb, rated 155 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "TRAILBLAZER FWD, 137 hp (2027)"
+        ],
+        "e": 16.59,
+        "s": 8.99,
+        "n": "Chevrolet TRAILBLAZER FWD: EPA test weight 3,375 lb, rated 137 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "TRAILBLAZER FWD, 155 hp (2027)"
+        ],
+        "e": 15.92,
+        "s": 7.98,
+        "n": "Chevrolet TRAILBLAZER FWD: EPA test weight 3,375 lb, rated 155 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "TRAVERSE AWD, 328 hp (2027)"
+        ],
+        "e": 14.13,
+        "s": 5.69,
+        "n": "Chevrolet TRAVERSE AWD: EPA test weight 5,000 lb, rated 328 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "TRAVERSE FWD, 328 hp (2027)"
+        ],
+        "e": 13.89,
+        "s": 5.43,
+        "n": "Chevrolet TRAVERSE FWD: EPA test weight 4,750 lb, rated 328 hp."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "TRAX, 137 hp (2026)"
+        ],
+        "e": 16.38,
+        "s": 8.67,
+        "n": "Chevrolet TRAX: EPA test weight 3,250 lb, rated 137 hp."
+      },
+      {
+        "k": [
+          "Chrysler",
+          "Pacifica, 287 hp (2027)"
+        ],
+        "e": 14.53,
+        "s": 6.15,
+        "n": "Chrysler Pacifica: EPA test weight 4,750 lb, rated 287 hp."
+      },
+      {
+        "k": [
+          "Chrysler",
+          "Pacifica AWD, 287 hp (2027)"
+        ],
+        "e": 15.02,
+        "s": 6.75,
+        "n": "Chrysler Pacifica AWD: EPA test weight 5,250 lb, rated 287 hp."
+      },
+      {
+        "k": [
+          "Dodge",
+          "Charger R/T AWD, 420 hp (2026)"
+        ],
+        "e": 13.23,
+        "s": 4.75,
+        "n": "Dodge Charger R/T AWD: EPA test weight 5,250 lb, rated 420 hp."
+      },
+      {
+        "k": [
+          "Dodge",
+          "Charger Scat Pack AWD, 550 hp (2026)"
+        ],
+        "e": 12.09,
+        "s": 3.76,
+        "n": "Dodge Charger Scat Pack AWD: EPA test weight 5,250 lb, rated 550 hp."
+      },
+      {
+        "k": [
+          "Dodge",
+          "Durango AWD, 295 hp (2027)"
+        ],
+        "e": 14.88,
+        "s": 6.58,
+        "n": "Dodge Durango AWD: EPA test weight 5,250 lb, rated 295 hp."
+      },
+      {
+        "k": [
+          "Dodge",
+          "Durango AWD, 360 hp (2027)"
+        ],
+        "e": 14.14,
+        "s": 5.7,
+        "n": "Dodge Durango AWD: EPA test weight 5,500 lb, rated 360 hp."
+      },
+      {
+        "k": [
+          "Dodge",
+          "Durango RWD, 360 hp (2026)"
+        ],
+        "e": 14.14,
+        "s": 5.7,
+        "n": "Dodge Durango RWD: EPA test weight 5,500 lb, rated 360 hp."
+      },
+      {
+        "k": [
+          "Dodge",
+          "Durango SRT AWD, 470 hp (2027)"
+        ],
+        "e": 13.32,
+        "s": 4.84,
+        "n": "Dodge Durango SRT AWD: EPA test weight 6,000 lb, rated 470 hp."
+      },
+      {
+        "k": [
+          "Dodge",
+          "Durango SRT AWD, 707 hp (2027)"
+        ],
+        "e": 11.63,
+        "s": 3.42,
+        "n": "Dodge Durango SRT AWD: EPA test weight 6,000 lb, rated 707 hp."
+      },
+      {
+        "k": [
+          "Dodge",
+          "Hornet AWD, 270 hp (2026)"
+        ],
+        "e": 14.0,
+        "s": 5.54,
+        "n": "Dodge Hornet AWD: EPA test weight 4,000 lb, rated 270 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Bronco, 275 hp (2026)"
+        ],
+        "e": 14.99,
+        "s": 6.72,
+        "n": "Ford Bronco: EPA test weight 5,000 lb, rated 275 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Bronco, 315 hp (2026)"
+        ],
+        "e": 14.56,
+        "s": 6.19,
+        "n": "Ford Bronco: EPA test weight 5,250 lb, rated 315 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Bronco Badlands, 275 hp (2026)"
+        ],
+        "e": 15.47,
+        "s": 7.35,
+        "n": "Ford Bronco Badlands: EPA test weight 5,500 lb, rated 275 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "BRONCO RAPTOR 4WD, 400 hp (2026)"
+        ],
+        "e": 14.06,
+        "s": 5.61,
+        "n": "Ford BRONCO RAPTOR 4WD: EPA test weight 6,000 lb, rated 400 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "BRONCO SPORT, 250 hp (2026)"
+        ],
+        "e": 14.66,
+        "s": 6.3,
+        "n": "Ford BRONCO SPORT: EPA test weight 4,250 lb, rated 250 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "BRONCO SPORT BADLANDS 4X4 4DR, 250 hp (2026)"
+        ],
+        "e": 14.66,
+        "s": 6.3,
+        "n": "Ford BRONCO SPORT BADLANDS 4X4 4DR: EPA test weight 4,250 lb, rated 250 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Escape, 180 hp (2026)"
+        ],
+        "e": 15.68,
+        "s": 7.65,
+        "n": "Ford Escape: EPA test weight 3,750 lb, rated 180 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Escape AWD, 180 hp (2026)"
+        ],
+        "e": 15.68,
+        "s": 7.65,
+        "n": "Ford Escape AWD: EPA test weight 3,750 lb, rated 180 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Escape AWD, 250 hp (2026)"
+        ],
+        "e": 14.21,
+        "s": 5.78,
+        "n": "Ford Escape AWD: EPA test weight 3,875 lb, rated 250 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Escape FWD, 180 hp (2026)"
+        ],
+        "e": 15.51,
+        "s": 7.4,
+        "n": "Ford Escape FWD: EPA test weight 3,625 lb, rated 180 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Expedition, 380 hp (2027)"
+        ],
+        "e": 14.3,
+        "s": 5.88,
+        "n": "Ford Expedition: EPA test weight 6,000 lb, rated 380 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Explorer, 385 hp (2027)"
+        ],
+        "e": 13.4,
+        "s": 4.91,
+        "n": "Ford Explorer: EPA test weight 5,000 lb, rated 385 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Explorer AWD, 275 hp (2027)"
+        ],
+        "e": 14.73,
+        "s": 6.4,
+        "n": "Ford Explorer AWD: EPA test weight 4,750 lb, rated 275 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Explorer AWD, 300 hp (2027)"
+        ],
+        "e": 14.31,
+        "s": 5.9,
+        "n": "Ford Explorer AWD: EPA test weight 4,750 lb, rated 300 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Explorer AWD, 385 hp (2027)"
+        ],
+        "e": 13.4,
+        "s": 4.91,
+        "n": "Ford Explorer AWD: EPA test weight 5,000 lb, rated 385 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Explorer AWD, 400 hp (2026)"
+        ],
+        "e": 13.23,
+        "s": 4.75,
+        "n": "Ford Explorer AWD: EPA test weight 5,000 lb, rated 400 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Explorer RWD, 300 hp (2026)"
+        ],
+        "e": 14.06,
+        "s": 5.61,
+        "n": "Ford Explorer RWD: EPA test weight 4,500 lb, rated 300 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Explorer RWD, 400 hp (2027)"
+        ],
+        "e": 13.23,
+        "s": 4.75,
+        "n": "Ford Explorer RWD: EPA test weight 5,000 lb, rated 400 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Explorer Tremor, 275 hp (2027)"
+        ],
+        "e": 14.73,
+        "s": 6.4,
+        "n": "Ford Explorer Tremor: EPA test weight 4,750 lb, rated 275 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "EXPLORER TREMOR AWD, 400 hp (2027)"
+        ],
+        "e": 13.23,
+        "s": 4.75,
+        "n": "Ford EXPLORER TREMOR AWD: EPA test weight 5,000 lb, rated 400 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "F150, 325 hp (2026)"
+        ],
+        "e": 14.18,
+        "s": 5.74,
+        "n": "Ford F150: EPA test weight 5,000 lb, rated 325 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 PICKUP 2WD, 400 hp (2026)"
+        ],
+        "e": 13.66,
+        "s": 5.18,
+        "n": "Ford F150 PICKUP 2WD: EPA test weight 5,500 lb, rated 400 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 PICKUP 4WD, 400 hp (2026)"
+        ],
+        "e": 13.23,
+        "s": 4.75,
+        "n": "Ford F150 PICKUP 4WD: EPA test weight 5,000 lb, rated 400 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 PICKUP TREMOR 4WD, 400 hp (2026)"
+        ],
+        "e": 13.66,
+        "s": 5.18,
+        "n": "Ford F150 PICKUP TREMOR 4WD: EPA test weight 5,500 lb, rated 400 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 Raptor, 450 hp (2026)"
+        ],
+        "e": 13.88,
+        "s": 5.41,
+        "n": "Ford F150 Raptor: EPA test weight 6,500 lb, rated 450 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 Raptor R, 700 hp (2027)"
+        ],
+        "e": 11.98,
+        "s": 3.68,
+        "n": "Ford F150 Raptor R: EPA test weight 6,500 lb, rated 700 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "FORD MAVERICK AWD, 250 hp (2026)"
+        ],
+        "e": 14.36,
+        "s": 5.95,
+        "n": "Ford FORD MAVERICK AWD: EPA test weight 4,000 lb, rated 250 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "FORD MAVERICK LOBO AWD, 250 hp (2026)"
+        ],
+        "e": 14.66,
+        "s": 6.3,
+        "n": "Ford FORD MAVERICK LOBO AWD: EPA test weight 4,250 lb, rated 250 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Maverik FWD, 236 hp (2026)"
+        ],
+        "e": 14.49,
+        "s": 6.1,
+        "n": "Ford Maverik FWD: EPA test weight 3,875 lb, rated 236 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "MUSTANG, 315 hp (2026)"
+        ],
+        "e": 13.3,
+        "s": 4.82,
+        "n": "Ford MUSTANG: EPA test weight 4,000 lb, rated 315 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Mustang, 450 hp (2026)"
+        ],
+        "e": 12.05,
+        "s": 3.73,
+        "n": "Ford Mustang: EPA test weight 4,250 lb, rated 450 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Mustang, 470 hp (2026)"
+        ],
+        "e": 11.88,
+        "s": 3.6,
+        "n": "Ford Mustang: EPA test weight 4,250 lb, rated 470 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Mustang Dark Horse SC, 775 hp (2026)"
+        ],
+        "e": 10.24,
+        "s": 2.62,
+        "n": "Ford Mustang Dark Horse SC: EPA test weight 4,500 lb, rated 775 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Mustang GTD, 800 hp (2026)"
+        ],
+        "e": 10.32,
+        "s": 2.66,
+        "n": "Ford Mustang GTD: EPA test weight 4,750 lb, rated 800 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "MUSTANG PERFORMANCE PACK, 315 hp (2026)"
+        ],
+        "e": 13.3,
+        "s": 4.82,
+        "n": "Ford MUSTANG PERFORMANCE PACK: EPA test weight 4,000 lb, rated 315 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "RANGER 2WD, 300 hp (2026)"
+        ],
+        "e": 14.06,
+        "s": 5.61,
+        "n": "Ford RANGER 2WD: EPA test weight 4,500 lb, rated 300 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "RANGER 4WD, 300 hp (2026)"
+        ],
+        "e": 14.31,
+        "s": 5.9,
+        "n": "Ford RANGER 4WD: EPA test weight 4,750 lb, rated 300 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "Ranger 4WD, 315 hp (2026)"
+        ],
+        "e": 14.33,
+        "s": 5.91,
+        "n": "Ford Ranger 4WD: EPA test weight 5,000 lb, rated 315 hp."
+      },
+      {
+        "k": [
+          "Ford",
+          "RANGER RAPTOR 4WD, 400 hp (2026)"
+        ],
+        "e": 13.66,
+        "s": 5.18,
+        "n": "Ford RANGER RAPTOR 4WD: EPA test weight 5,500 lb, rated 400 hp."
+      },
+      {
+        "k": [
+          "GMC",
+          "ACADIA AWD, 328 hp (2027)"
+        ],
+        "e": 14.36,
+        "s": 5.96,
+        "n": "GMC ACADIA AWD: EPA test weight 5,250 lb, rated 328 hp."
+      },
+      {
+        "k": [
+          "GMC",
+          "CANYON 4WD MUD TERRAIN TIRES, 310 hp (2026)"
+        ],
+        "e": 14.4,
+        "s": 6.0,
+        "n": "GMC CANYON 4WD MUD TERRAIN TIRES: EPA test weight 5,000 lb, rated 310 hp."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 2WD, 310 hp (2026)"
+        ],
+        "e": 14.64,
+        "s": 6.28,
+        "n": "GMC SIERRA 2WD: EPA test weight 5,250 lb, rated 310 hp."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 2WD, 402 hp (2027)"
+        ],
+        "e": 13.63,
+        "s": 5.15,
+        "n": "GMC SIERRA 2WD: EPA test weight 5,500 lb, rated 402 hp."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD, 310 hp (2026)"
+        ],
+        "e": 14.87,
+        "s": 6.56,
+        "n": "GMC SIERRA 4WD: EPA test weight 5,500 lb, rated 310 hp."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD, 355 hp (2026)"
+        ],
+        "e": 14.63,
+        "s": 6.27,
+        "n": "GMC SIERRA 4WD: EPA test weight 6,000 lb, rated 355 hp."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD, 402 hp (2027)"
+        ],
+        "e": 14.03,
+        "s": 5.58,
+        "n": "GMC SIERRA 4WD: EPA test weight 6,000 lb, rated 402 hp."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD, 420 hp (2026)"
+        ],
+        "e": 13.83,
+        "s": 5.36,
+        "n": "GMC SIERRA 4WD: EPA test weight 6,000 lb, rated 420 hp."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD, 481 hp (2027)"
+        ],
+        "e": 13.22,
+        "s": 4.74,
+        "n": "GMC SIERRA 4WD: EPA test weight 6,000 lb, rated 481 hp."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD AT4X, 420 hp (2026)"
+        ],
+        "e": 13.83,
+        "s": 5.36,
+        "n": "GMC SIERRA 4WD AT4X: EPA test weight 6,000 lb, rated 420 hp."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD AT4X, 481 hp (2027)"
+        ],
+        "e": 13.58,
+        "s": 5.09,
+        "n": "GMC SIERRA 4WD AT4X: EPA test weight 6,500 lb, rated 481 hp."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD CAB CHASSIS, 355 hp (2026)"
+        ],
+        "e": 14.21,
+        "s": 5.78,
+        "n": "GMC SIERRA 4WD CAB CHASSIS: EPA test weight 5,500 lb, rated 355 hp."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD MUD TERRAIN TIRES, 355 hp (2026)"
+        ],
+        "e": 14.21,
+        "s": 5.78,
+        "n": "GMC SIERRA 4WD MUD TERRAIN TIRES: EPA test weight 5,500 lb, rated 355 hp."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD MUD TERRAIN TIRES, 402 hp (2027)"
+        ],
+        "e": 14.41,
+        "s": 6.01,
+        "n": "GMC SIERRA 4WD MUD TERRAIN TIRES: EPA test weight 6,500 lb, rated 402 hp."
+      },
+      {
+        "k": [
+          "GMC",
+          "TERRAIN AWD, 175 hp (2027)"
+        ],
+        "e": 16.18,
+        "s": 8.36,
+        "n": "GMC TERRAIN AWD: EPA test weight 4,000 lb, rated 175 hp."
+      },
+      {
+        "k": [
+          "GMC",
+          "YUKON XL 2WD, 420 hp (2027)"
+        ],
+        "e": 14.2,
+        "s": 5.77,
+        "n": "GMC YUKON XL 2WD: EPA test weight 6,500 lb, rated 420 hp."
+      },
+      {
+        "k": [
+          "Honda",
+          "ACCORD, 192 hp (2026)"
+        ],
+        "e": 15.0,
+        "s": 6.73,
+        "n": "Honda ACCORD: EPA test weight 3,500 lb, rated 192 hp."
+      },
+      {
+        "k": [
+          "Honda",
+          "ACCORD SE, 192 hp (2026)"
+        ],
+        "e": 15.18,
+        "s": 6.96,
+        "n": "Honda ACCORD SE: EPA test weight 3,625 lb, rated 192 hp."
+      },
+      {
+        "k": [
+          "Honda",
+          "CIVIC 4Dr, 150 hp (2027)"
+        ],
+        "e": 15.68,
+        "s": 7.65,
+        "n": "Honda CIVIC 4Dr: EPA test weight 3,125 lb, rated 150 hp."
+      },
+      {
+        "k": [
+          "Honda",
+          "CIVIC 4DR, 200 hp (2026)"
+        ],
+        "e": 14.44,
+        "s": 6.04,
+        "n": "Honda CIVIC 4DR: EPA test weight 3,250 lb, rated 200 hp."
+      },
+      {
+        "k": [
+          "Honda",
+          "CIVIC 5Dr, 150 hp (2027)"
+        ],
+        "e": 15.89,
+        "s": 7.94,
+        "n": "Honda CIVIC 5Dr: EPA test weight 3,250 lb, rated 150 hp."
+      },
+      {
+        "k": [
+          "Honda",
+          "CIVIC 5Dr, 315 hp (2027)"
+        ],
+        "e": 12.72,
+        "s": 4.28,
+        "n": "Honda CIVIC 5Dr: EPA test weight 3,500 lb, rated 315 hp."
+      },
+      {
+        "k": [
+          "Honda",
+          "CR-V AWD, 190 hp (2027)"
+        ],
+        "e": 15.57,
+        "s": 7.49,
+        "n": "Honda CR-V AWD: EPA test weight 3,875 lb, rated 190 hp."
+      },
+      {
+        "k": [
+          "Honda",
+          "CR-V FWD, 190 hp (2027)"
+        ],
+        "e": 15.4,
+        "s": 7.26,
+        "n": "Honda CR-V FWD: EPA test weight 3,750 lb, rated 190 hp."
+      },
+      {
+        "k": [
+          "Honda",
+          "HR-V AWD, 158 hp (2027)"
+        ],
+        "e": 16.2,
+        "s": 8.39,
+        "n": "Honda HR-V AWD: EPA test weight 3,625 lb, rated 158 hp."
+      },
+      {
+        "k": [
+          "Honda",
+          "HR-V FWD, 158 hp (2027)"
+        ],
+        "e": 16.01,
+        "s": 8.11,
+        "n": "Honda HR-V FWD: EPA test weight 3,500 lb, rated 158 hp."
+      },
+      {
+        "k": [
+          "Honda",
+          "ODYSSEY FWD, 280 hp (2027)"
+        ],
+        "e": 14.65,
+        "s": 6.29,
+        "n": "Honda ODYSSEY FWD: EPA test weight 4,750 lb, rated 280 hp."
+      },
+      {
+        "k": [
+          "Honda",
+          "PASSPORT AWD, 285 hp (2027)"
+        ],
+        "e": 14.56,
+        "s": 6.19,
+        "n": "Honda PASSPORT AWD: EPA test weight 4,750 lb, rated 285 hp."
+      },
+      {
+        "k": [
+          "Honda",
+          "Passport AWD Trailsport, 280 hp (2027)"
+        ],
+        "e": 14.9,
+        "s": 6.6,
+        "n": "Honda Passport AWD Trailsport: EPA test weight 5,000 lb, rated 280 hp."
+      },
+      {
+        "k": [
+          "Honda",
+          "PASSPORT AWD Trailsport, 285 hp (2026)"
+        ],
+        "e": 14.81,
+        "s": 6.49,
+        "n": "Honda PASSPORT AWD Trailsport: EPA test weight 5,000 lb, rated 285 hp."
+      },
+      {
+        "k": [
+          "Honda",
+          "Pilot AWD, 285 hp (2026)"
+        ],
+        "e": 14.56,
+        "s": 6.19,
+        "n": "Honda Pilot AWD: EPA test weight 4,750 lb, rated 285 hp."
+      },
+      {
+        "k": [
+          "Honda",
+          "Pilot AWD Touring/Elite/Black, 285 hp (2026)"
+        ],
+        "e": 14.81,
+        "s": 6.49,
+        "n": "Honda Pilot AWD Touring/Elite/Black: EPA test weight 5,000 lb, rated 285 hp."
+      },
+      {
+        "k": [
+          "Honda",
+          "Pilot AWD TRAILSPORT, 285 hp (2026)"
+        ],
+        "e": 14.81,
+        "s": 6.49,
+        "n": "Honda Pilot AWD TRAILSPORT: EPA test weight 5,000 lb, rated 285 hp."
+      },
+      {
+        "k": [
+          "Honda",
+          "Pilot FWD, 285 hp (2026)"
+        ],
+        "e": 14.56,
+        "s": 6.19,
+        "n": "Honda Pilot FWD: EPA test weight 4,750 lb, rated 285 hp."
+      },
+      {
+        "k": [
+          "Honda",
+          "RIDGELINE AWD, 280 hp (2026)"
+        ],
+        "e": 14.65,
+        "s": 6.29,
+        "n": "Honda RIDGELINE AWD: EPA test weight 4,750 lb, rated 280 hp."
+      },
+      {
+        "k": [
+          "Honda",
+          "RIDGELINE AWD TRAILSPORT, 280 hp (2026)"
+        ],
+        "e": 14.65,
+        "s": 6.29,
+        "n": "Honda RIDGELINE AWD TRAILSPORT: EPA test weight 4,750 lb, rated 280 hp."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Elantra, 147 hp (2026)"
+        ],
+        "e": 15.79,
+        "s": 7.8,
+        "n": "Hyundai Elantra: EPA test weight 3,125 lb, rated 147 hp."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Elantra, 195 hp (2026)"
+        ],
+        "e": 14.74,
+        "s": 6.41,
+        "n": "Hyundai Elantra: EPA test weight 3,375 lb, rated 195 hp."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Elantra N, 280 hp (2026)"
+        ],
+        "e": 13.38,
+        "s": 4.9,
+        "n": "Hyundai Elantra N: EPA test weight 3,625 lb, rated 280 hp."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Kona, 147 hp (2027)"
+        ],
+        "e": 16.4,
+        "s": 8.7,
+        "n": "Hyundai Kona: EPA test weight 3,500 lb, rated 147 hp."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Kona, 190 hp (2027)"
+        ],
+        "e": 15.05,
+        "s": 6.8,
+        "n": "Hyundai Kona: EPA test weight 3,500 lb, rated 190 hp."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Palisade, 287 hp (2027)"
+        ],
+        "e": 14.78,
+        "s": 6.45,
+        "n": "Hyundai Palisade: EPA test weight 5,000 lb, rated 287 hp."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Santa Cruz, 191 hp (2027)"
+        ],
+        "e": 16.03,
+        "s": 8.15,
+        "n": "Hyundai Santa Cruz: EPA test weight 4,250 lb, rated 191 hp."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Santa Cruz, 281 hp (2027)"
+        ],
+        "e": 14.37,
+        "s": 5.96,
+        "n": "Hyundai Santa Cruz: EPA test weight 4,500 lb, rated 281 hp."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Santa Fe, 281 hp (2027)"
+        ],
+        "e": 14.63,
+        "s": 6.27,
+        "n": "Hyundai Santa Fe: EPA test weight 4,750 lb, rated 281 hp."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Sonata, 186 hp (2027)"
+        ],
+        "e": 15.51,
+        "s": 7.41,
+        "n": "Hyundai Sonata: EPA test weight 3,750 lb, rated 186 hp."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Sonata, 191 hp (2026)"
+        ],
+        "e": 15.38,
+        "s": 7.23,
+        "n": "Hyundai Sonata: EPA test weight 3,750 lb, rated 191 hp."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Sonata, 290 hp (2027)"
+        ],
+        "e": 13.53,
+        "s": 5.04,
+        "n": "Hyundai Sonata: EPA test weight 3,875 lb, rated 290 hp."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Tucson, 187 hp (2026)"
+        ],
+        "e": 15.66,
+        "s": 7.61,
+        "n": "Hyundai Tucson: EPA test weight 3,875 lb, rated 187 hp."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Venue, 121 hp (2027)"
+        ],
+        "e": 16.62,
+        "s": 9.05,
+        "n": "Hyundai Venue: EPA test weight 3,000 lb, rated 121 hp."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Compass 4X4, 200 hp (2026)"
+        ],
+        "e": 15.31,
+        "s": 7.13,
+        "n": "Jeep Compass 4X4: EPA test weight 3,875 lb, rated 200 hp."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Compass 4X4, 270 hp (2027)"
+        ],
+        "e": 13.85,
+        "s": 5.38,
+        "n": "Jeep Compass 4X4: EPA test weight 3,875 lb, rated 270 hp."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Gladiator 4X4, 285 hp (2027)"
+        ],
+        "e": 14.81,
+        "s": 6.49,
+        "n": "Jeep Gladiator 4X4: EPA test weight 5,000 lb, rated 285 hp."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Gladiator Pickup 4x4, 285 hp (2027)"
+        ],
+        "e": 14.81,
+        "s": 6.49,
+        "n": "Jeep Gladiator Pickup 4x4: EPA test weight 5,000 lb, rated 285 hp."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Grand Cherokee L 4X2, 295 hp (2027)"
+        ],
+        "e": 14.64,
+        "s": 6.28,
+        "n": "Jeep Grand Cherokee L 4X2: EPA test weight 5,000 lb, rated 295 hp."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Grand Cherokee L 4X4, 200 hp (2027)"
+        ],
+        "e": 16.94,
+        "s": 9.57,
+        "n": "Jeep Grand Cherokee L 4X4: EPA test weight 5,250 lb, rated 200 hp."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Grand Cherokee L 4X4, 295 hp (2027)"
+        ],
+        "e": 14.64,
+        "s": 6.28,
+        "n": "Jeep Grand Cherokee L 4X4: EPA test weight 5,000 lb, rated 295 hp."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Grand Wagoneer 4x2, 420 hp (2027)"
+        ],
+        "e": 13.83,
+        "s": 5.36,
+        "n": "Jeep Grand Wagoneer 4x2: EPA test weight 6,000 lb, rated 420 hp."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Grand Wagoneer 4x4, 420 hp (2027)"
+        ],
+        "e": 13.83,
+        "s": 5.36,
+        "n": "Jeep Grand Wagoneer 4x4: EPA test weight 6,000 lb, rated 420 hp."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Grand Wagoneer 4x4, 510 hp (2027)"
+        ],
+        "e": 13.31,
+        "s": 4.83,
+        "n": "Jeep Grand Wagoneer 4x4: EPA test weight 6,500 lb, rated 510 hp."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Wagoneer 4x2, 420 hp (2026)"
+        ],
+        "e": 13.83,
+        "s": 5.36,
+        "n": "Jeep Wagoneer 4x2: EPA test weight 6,000 lb, rated 420 hp."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Wrangler 4dr 4X4, 270 hp (2027)"
+        ],
+        "e": 14.82,
+        "s": 6.51,
+        "n": "Jeep Wrangler 4dr 4X4: EPA test weight 4,750 lb, rated 270 hp."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Wrangler 4dr 4X4, 285 hp (2027)"
+        ],
+        "e": 14.56,
+        "s": 6.19,
+        "n": "Jeep Wrangler 4dr 4X4: EPA test weight 4,750 lb, rated 285 hp."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Wrangler 4dr 4X4, 470 hp (2027)"
+        ],
+        "e": 12.94,
+        "s": 4.48,
+        "n": "Jeep Wrangler 4dr 4X4: EPA test weight 5,500 lb, rated 470 hp."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Wrangler Unlimited 4X4, 285 hp (2027)"
+        ],
+        "e": 14.3,
+        "s": 5.88,
+        "n": "Jeep Wrangler Unlimited 4X4: EPA test weight 4,500 lb, rated 285 hp."
+      },
+      {
+        "k": [
+          "Kia",
+          "CARNIVAL, 287 hp (2027)"
+        ],
+        "e": 14.78,
+        "s": 6.45,
+        "n": "Kia CARNIVAL: EPA test weight 5,000 lb, rated 287 hp."
+      },
+      {
+        "k": [
+          "Kia",
+          "K4, 147 hp (2027)"
+        ],
+        "e": 16.0,
+        "s": 8.1,
+        "n": "Kia K4: EPA test weight 3,250 lb, rated 147 hp."
+      },
+      {
+        "k": [
+          "Kia",
+          "K4, 190 hp (2027)"
+        ],
+        "e": 15.23,
+        "s": 7.03,
+        "n": "Kia K4: EPA test weight 3,625 lb, rated 190 hp."
+      },
+      {
+        "k": [
+          "Kia",
+          "K5, 186 hp (2027)"
+        ],
+        "e": 15.34,
+        "s": 7.18,
+        "n": "Kia K5: EPA test weight 3,625 lb, rated 186 hp."
+      },
+      {
+        "k": [
+          "Kia",
+          "K5, 191 hp (2027)"
+        ],
+        "e": 15.2,
+        "s": 7.0,
+        "n": "Kia K5: EPA test weight 3,625 lb, rated 191 hp."
+      },
+      {
+        "k": [
+          "Kia",
+          "K5, 290 hp (2027)"
+        ],
+        "e": 13.53,
+        "s": 5.04,
+        "n": "Kia K5: EPA test weight 3,875 lb, rated 290 hp."
+      },
+      {
+        "k": [
+          "Kia",
+          "Seltos, 147 hp (2027)"
+        ],
+        "e": 16.4,
+        "s": 8.7,
+        "n": "Kia Seltos: EPA test weight 3,500 lb, rated 147 hp."
+      },
+      {
+        "k": [
+          "Kia",
+          "Seltos, 190 hp (2027)"
+        ],
+        "e": 15.74,
+        "s": 7.73,
+        "n": "Kia Seltos: EPA test weight 4,000 lb, rated 190 hp."
+      },
+      {
+        "k": [
+          "Kia",
+          "Sorento, 186 hp (2027)"
+        ],
+        "e": 16.17,
+        "s": 8.36,
+        "n": "Kia Sorento: EPA test weight 4,250 lb, rated 186 hp."
+      },
+      {
+        "k": [
+          "Kia",
+          "Sorento, 191 hp (2027)"
+        ],
+        "e": 16.03,
+        "s": 8.15,
+        "n": "Kia Sorento: EPA test weight 4,250 lb, rated 191 hp."
+      },
+      {
+        "k": [
+          "Kia",
+          "Sorento, 274 hp (2027)"
+        ],
+        "e": 14.49,
+        "s": 6.1,
+        "n": "Kia Sorento: EPA test weight 4,500 lb, rated 274 hp."
+      },
+      {
+        "k": [
+          "Kia",
+          "Sorento, 281 hp (2027)"
+        ],
+        "e": 14.37,
+        "s": 5.96,
+        "n": "Kia Sorento: EPA test weight 4,500 lb, rated 281 hp."
+      },
+      {
+        "k": [
+          "Kia",
+          "Sportage, 188 hp (2027)"
+        ],
+        "e": 15.79,
+        "s": 7.81,
+        "n": "Kia Sportage: EPA test weight 4,000 lb, rated 188 hp."
+      },
+      {
+        "k": [
+          "Kia",
+          "Telluride, 274 hp (2027)"
+        ],
+        "e": 15.01,
+        "s": 6.74,
+        "n": "Kia Telluride: EPA test weight 5,000 lb, rated 274 hp."
+      },
+      {
+        "k": [
+          "Lexus",
+          "GX 550, 349 hp (2027)"
+        ],
+        "e": 14.71,
+        "s": 6.37,
+        "n": "Lexus GX 550: EPA test weight 6,000 lb, rated 349 hp."
+      },
+      {
+        "k": [
+          "Lexus",
+          "LC 500, 471 hp (2026)"
+        ],
+        "e": 12.31,
+        "s": 3.94,
+        "n": "Lexus LC 500: EPA test weight 4,750 lb, rated 471 hp."
+      },
+      {
+        "k": [
+          "Lexus",
+          "LS 500, 416 hp (2026)"
+        ],
+        "e": 13.06,
+        "s": 4.58,
+        "n": "Lexus LS 500: EPA test weight 5,000 lb, rated 416 hp."
+      },
+      {
+        "k": [
+          "Lexus",
+          "LS 500 AWD, 416 hp (2026)"
+        ],
+        "e": 13.27,
+        "s": 4.79,
+        "n": "Lexus LS 500 AWD: EPA test weight 5,250 lb, rated 416 hp."
+      },
+      {
+        "k": [
+          "Lexus",
+          "LX 600, 409 hp (2027)"
+        ],
+        "e": 13.95,
+        "s": 5.49,
+        "n": "Lexus LX 600: EPA test weight 6,000 lb, rated 409 hp."
+      },
+      {
+        "k": [
+          "Lexus",
+          "NX 350 AWD, 275 hp (2026)"
+        ],
+        "e": 14.2,
+        "s": 5.76,
+        "n": "Lexus NX 350 AWD: EPA test weight 4,250 lb, rated 275 hp."
+      },
+      {
+        "k": [
+          "Lexus",
+          "NX 350 AWD F SPORT, 275 hp (2026)"
+        ],
+        "e": 14.2,
+        "s": 5.76,
+        "n": "Lexus NX 350 AWD F SPORT: EPA test weight 4,250 lb, rated 275 hp."
+      },
+      {
+        "k": [
+          "Lexus",
+          "RX 350, 275 hp (2027)"
+        ],
+        "e": 14.47,
+        "s": 6.08,
+        "n": "Lexus RX 350: EPA test weight 4,500 lb, rated 275 hp."
+      },
+      {
+        "k": [
+          "Lexus",
+          "RX 350 AWD, 275 hp (2027)"
+        ],
+        "e": 14.47,
+        "s": 6.08,
+        "n": "Lexus RX 350 AWD: EPA test weight 4,500 lb, rated 275 hp."
+      },
+      {
+        "k": [
+          "Lexus",
+          "TX 350, 275 hp (2027)"
+        ],
+        "e": 14.73,
+        "s": 6.4,
+        "n": "Lexus TX 350: EPA test weight 4,750 lb, rated 275 hp."
+      },
+      {
+        "k": [
+          "Lexus",
+          "TX 350 AWD, 275 hp (2027)"
+        ],
+        "e": 14.99,
+        "s": 6.72,
+        "n": "Lexus TX 350 AWD: EPA test weight 5,000 lb, rated 275 hp."
+      },
+      {
+        "k": [
+          "Mazda",
+          "CX-30, 227 hp (2026)"
+        ],
+        "e": 14.68,
+        "s": 6.33,
+        "n": "Mazda CX-30: EPA test weight 3,875 lb, rated 227 hp."
+      },
+      {
+        "k": [
+          "Mazda",
+          "CX-50, 227 hp (2026)"
+        ],
+        "e": 15.14,
+        "s": 6.91,
+        "n": "Mazda CX-50: EPA test weight 4,250 lb, rated 227 hp."
+      },
+      {
+        "k": [
+          "Mazda",
+          "MAZDA CX-30, 186 hp (2026)"
+        ],
+        "e": 15.51,
+        "s": 7.41,
+        "n": "Mazda MAZDA CX-30: EPA test weight 3,750 lb, rated 186 hp."
+      },
+      {
+        "k": [
+          "Mazda",
+          "MAZDA CX-5, 187 hp (2027)"
+        ],
+        "e": 16.15,
+        "s": 8.32,
+        "n": "Mazda MAZDA CX-5: EPA test weight 4,250 lb, rated 187 hp."
+      },
+      {
+        "k": [
+          "Mazda",
+          "MAZDA CX-50, 186 hp (2026)"
+        ],
+        "e": 15.85,
+        "s": 7.89,
+        "n": "Mazda MAZDA CX-50: EPA test weight 4,000 lb, rated 186 hp."
+      },
+      {
+        "k": [
+          "Mazda",
+          "MAZDA3, 186 hp (2027)"
+        ],
+        "e": 14.98,
+        "s": 6.7,
+        "n": "Mazda MAZDA3: EPA test weight 3,375 lb, rated 186 hp."
+      },
+      {
+        "k": [
+          "Mazda",
+          "MAZDA3, 227 hp (2027)"
+        ],
+        "e": 14.52,
+        "s": 6.13,
+        "n": "Mazda MAZDA3: EPA test weight 3,750 lb, rated 227 hp."
+      },
+      {
+        "k": [
+          "Mazda",
+          "MX-5, 181 hp (2026)"
+        ],
+        "e": 14.12,
+        "s": 5.67,
+        "n": "Mazda MX-5: EPA test weight 2,750 lb, rated 181 hp."
+      },
+      {
+        "k": [
+          "Mitsubishi",
+          "ECLIPSE CROSS 4WD, 152 hp (2026)"
+        ],
+        "e": 16.78,
+        "s": 9.3,
+        "n": "Mitsubishi ECLIPSE CROSS 4WD: EPA test weight 3,875 lb, rated 152 hp."
+      },
+      {
+        "k": [
+          "Mitsubishi",
+          "ECLIPSE CROSS ES 4WD, 152 hp (2026)"
+        ],
+        "e": 16.59,
+        "s": 9.01,
+        "n": "Mitsubishi ECLIPSE CROSS ES 4WD: EPA test weight 3,750 lb, rated 152 hp."
+      },
+      {
+        "k": [
+          "Mitsubishi",
+          "OUTLANDER SPORT 2WD, 148 hp (2027)"
+        ],
+        "e": 16.36,
+        "s": 8.64,
+        "n": "Mitsubishi OUTLANDER SPORT 2WD: EPA test weight 3,500 lb, rated 148 hp."
+      },
+      {
+        "k": [
+          "Mitsubishi",
+          "OUTLANDER SPORT 4WD, 148 hp (2027)"
+        ],
+        "e": 16.55,
+        "s": 8.94,
+        "n": "Mitsubishi OUTLANDER SPORT 4WD: EPA test weight 3,625 lb, rated 148 hp."
+      },
+      {
+        "k": [
+          "Mitsubishi",
+          "OUTLANDER SPORT 4WD, 168 hp (2027)"
+        ],
+        "e": 15.87,
+        "s": 7.91,
+        "n": "Mitsubishi OUTLANDER SPORT 4WD: EPA test weight 3,625 lb, rated 168 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ALTIMA AWD SV, 182 hp (2027)"
+        ],
+        "e": 15.63,
+        "s": 7.57,
+        "n": "Nissan ALTIMA AWD SV: EPA test weight 3,750 lb, rated 182 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ALTIMA SR, 188 hp (2027)"
+        ],
+        "e": 15.28,
+        "s": 7.1,
+        "n": "Nissan ALTIMA SR: EPA test weight 3,625 lb, rated 188 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ALTIMA SV, 188 hp (2027)"
+        ],
+        "e": 15.28,
+        "s": 7.1,
+        "n": "Nissan ALTIMA SV: EPA test weight 3,625 lb, rated 188 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 2WD PLATINUM RESERVE, 425 hp (2026)"
+        ],
+        "e": 13.78,
+        "s": 5.3,
+        "n": "Nissan ARMADA 2WD PLATINUM RESERVE: EPA test weight 6,000 lb, rated 425 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 2WD SL, 425 hp (2027)"
+        ],
+        "e": 13.78,
+        "s": 5.3,
+        "n": "Nissan ARMADA 2WD SL: EPA test weight 6,000 lb, rated 425 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 2WD SV, 425 hp (2027)"
+        ],
+        "e": 13.78,
+        "s": 5.3,
+        "n": "Nissan ARMADA 2WD SV: EPA test weight 6,000 lb, rated 425 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 4WD PLATINUM RESERVE, 425 hp (2027)"
+        ],
+        "e": 14.15,
+        "s": 5.71,
+        "n": "Nissan ARMADA 4WD PLATINUM RESERVE: EPA test weight 6,500 lb, rated 425 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 4WD PRO4X, 425 hp (2027)"
+        ],
+        "e": 14.15,
+        "s": 5.71,
+        "n": "Nissan ARMADA 4WD PRO4X: EPA test weight 6,500 lb, rated 425 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 4WD SL, 425 hp (2027)"
+        ],
+        "e": 14.15,
+        "s": 5.71,
+        "n": "Nissan ARMADA 4WD SL: EPA test weight 6,500 lb, rated 425 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 4WD SV, 425 hp (2026)"
+        ],
+        "e": 13.78,
+        "s": 5.3,
+        "n": "Nissan ARMADA 4WD SV: EPA test weight 6,000 lb, rated 425 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 2WD S, 310 hp (2027)"
+        ],
+        "e": 14.16,
+        "s": 5.72,
+        "n": "Nissan FRONTIER 2WD S: EPA test weight 4,750 lb, rated 310 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 2WD SV, 310 hp (2027)"
+        ],
+        "e": 14.4,
+        "s": 6.0,
+        "n": "Nissan FRONTIER 2WD SV: EPA test weight 5,000 lb, rated 310 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 4WD LIFTED PRO-4X, 310 hp (2026)"
+        ],
+        "e": 14.64,
+        "s": 6.28,
+        "n": "Nissan FRONTIER 4WD LIFTED PRO-4X: EPA test weight 5,250 lb, rated 310 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 4WD PRO-4X, 310 hp (2027)"
+        ],
+        "e": 14.64,
+        "s": 6.28,
+        "n": "Nissan FRONTIER 4WD PRO-4X: EPA test weight 5,250 lb, rated 310 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 4WD PRO-4X R, 310 hp (2027)"
+        ],
+        "e": 14.64,
+        "s": 6.28,
+        "n": "Nissan FRONTIER 4WD PRO-4X R: EPA test weight 5,250 lb, rated 310 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 4WD SL, 310 hp (2026)"
+        ],
+        "e": 14.64,
+        "s": 6.28,
+        "n": "Nissan FRONTIER 4WD SL: EPA test weight 5,250 lb, rated 310 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 4WD SV, 310 hp (2027)"
+        ],
+        "e": 14.4,
+        "s": 6.0,
+        "n": "Nissan FRONTIER 4WD SV: EPA test weight 5,000 lb, rated 310 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "KICKS AWD S, 141 hp (2027)"
+        ],
+        "e": 16.63,
+        "s": 9.06,
+        "n": "Nissan KICKS AWD S: EPA test weight 3,500 lb, rated 141 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "KICKS AWD SR, 141 hp (2027)"
+        ],
+        "e": 16.63,
+        "s": 9.06,
+        "n": "Nissan KICKS AWD SR: EPA test weight 3,500 lb, rated 141 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "KICKS AWD SV, 141 hp (2027)"
+        ],
+        "e": 16.63,
+        "s": 9.06,
+        "n": "Nissan KICKS AWD SV: EPA test weight 3,500 lb, rated 141 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "KICKS S, 142 hp (2027)"
+        ],
+        "e": 16.18,
+        "s": 8.37,
+        "n": "Nissan KICKS S: EPA test weight 3,250 lb, rated 142 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "KICKS SR, 142 hp (2027)"
+        ],
+        "e": 16.39,
+        "s": 8.69,
+        "n": "Nissan KICKS SR: EPA test weight 3,375 lb, rated 142 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "KICKS SV, 142 hp (2027)"
+        ],
+        "e": 16.39,
+        "s": 8.69,
+        "n": "Nissan KICKS SV: EPA test weight 3,375 lb, rated 142 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "MURANO AWD PLATINUM, 241 hp (2027)"
+        ],
+        "e": 15.4,
+        "s": 7.25,
+        "n": "Nissan MURANO AWD PLATINUM: EPA test weight 4,750 lb, rated 241 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "MURANO AWD SL, 241 hp (2026)"
+        ],
+        "e": 15.4,
+        "s": 7.25,
+        "n": "Nissan MURANO AWD SL: EPA test weight 4,750 lb, rated 241 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "MURANO AWD SV, 241 hp (2027)"
+        ],
+        "e": 15.12,
+        "s": 6.89,
+        "n": "Nissan MURANO AWD SV: EPA test weight 4,500 lb, rated 241 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "PATHFINDER 4WD ROCK CREEK, 295 hp (2027)"
+        ],
+        "e": 14.64,
+        "s": 6.28,
+        "n": "Nissan PATHFINDER 4WD ROCK CREEK: EPA test weight 5,000 lb, rated 295 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "PATHFINDER 4WD S, 284 hp (2027)"
+        ],
+        "e": 14.58,
+        "s": 6.21,
+        "n": "Nissan PATHFINDER 4WD S: EPA test weight 4,750 lb, rated 284 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "PATHFINDER 4WD SL/PLATINUM PLATINUM, 284 hp (2027)"
+        ],
+        "e": 14.83,
+        "s": 6.51,
+        "n": "Nissan PATHFINDER 4WD SL/PLATINUM PLATINUM: EPA test weight 5,000 lb, rated 284 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "PATHFINDER 4WD SL/PLATINUM SL, 284 hp (2027)"
+        ],
+        "e": 14.83,
+        "s": 6.51,
+        "n": "Nissan PATHFINDER 4WD SL/PLATINUM SL: EPA test weight 5,000 lb, rated 284 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ROGUE AWD DARK ARMOR, 201 hp (2026)"
+        ],
+        "e": 15.45,
+        "s": 7.32,
+        "n": "Nissan ROGUE AWD DARK ARMOR: EPA test weight 4,000 lb, rated 201 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ROGUE AWD PLATINUM, 201 hp (2027)"
+        ],
+        "e": 15.45,
+        "s": 7.32,
+        "n": "Nissan ROGUE AWD PLATINUM: EPA test weight 4,000 lb, rated 201 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ROGUE AWD ROCK CREEK, 201 hp (2027)"
+        ],
+        "e": 15.45,
+        "s": 7.32,
+        "n": "Nissan ROGUE AWD ROCK CREEK: EPA test weight 4,000 lb, rated 201 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ROGUE AWD S, 201 hp (2027)"
+        ],
+        "e": 15.28,
+        "s": 7.1,
+        "n": "Nissan ROGUE AWD S: EPA test weight 3,875 lb, rated 201 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ROGUE AWD SV, 201 hp (2027)"
+        ],
+        "e": 15.28,
+        "s": 7.1,
+        "n": "Nissan ROGUE AWD SV: EPA test weight 3,875 lb, rated 201 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ROGUE e-POWER e-4ORCE SR, 149 hp (2027)"
+        ],
+        "e": 17.75,
+        "s": 10.98,
+        "n": "Nissan ROGUE e-POWER e-4ORCE SR: EPA test weight 4,500 lb, rated 149 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ROGUE FWD DARK ARMOR, 201 hp (2027)"
+        ],
+        "e": 15.28,
+        "s": 7.1,
+        "n": "Nissan ROGUE FWD DARK ARMOR: EPA test weight 3,875 lb, rated 201 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ROGUE FWD S, 201 hp (2026)"
+        ],
+        "e": 15.12,
+        "s": 6.88,
+        "n": "Nissan ROGUE FWD S: EPA test weight 3,750 lb, rated 201 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ROGUE FWD SV, 201 hp (2027)"
+        ],
+        "e": 15.12,
+        "s": 6.88,
+        "n": "Nissan ROGUE FWD SV: EPA test weight 3,750 lb, rated 201 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "SENTRA S, 147 hp (2027)"
+        ],
+        "e": 16.2,
+        "s": 8.4,
+        "n": "Nissan SENTRA S: EPA test weight 3,375 lb, rated 147 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "SENTRA SL/SR SL, 147 hp (2027)"
+        ],
+        "e": 16.4,
+        "s": 8.7,
+        "n": "Nissan SENTRA SL/SR SL: EPA test weight 3,500 lb, rated 147 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "SENTRA SL/SR SR, 147 hp (2027)"
+        ],
+        "e": 16.4,
+        "s": 8.7,
+        "n": "Nissan SENTRA SL/SR SR: EPA test weight 3,500 lb, rated 147 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "SENTRA SV, 147 hp (2027)"
+        ],
+        "e": 16.2,
+        "s": 8.4,
+        "n": "Nissan SENTRA SV: EPA test weight 3,375 lb, rated 147 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "Z BASE, 400 hp (2027)"
+        ],
+        "e": 12.15,
+        "s": 3.81,
+        "n": "Nissan Z BASE: EPA test weight 3,875 lb, rated 400 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "Z NISMO, 420 hp (2027)"
+        ],
+        "e": 12.08,
+        "s": 3.75,
+        "n": "Nissan Z NISMO: EPA test weight 4,000 lb, rated 420 hp."
+      },
+      {
+        "k": [
+          "Nissan",
+          "Z SPORT, 400 hp (2027)"
+        ],
+        "e": 12.15,
+        "s": 3.81,
+        "n": "Nissan Z SPORT: EPA test weight 3,875 lb, rated 400 hp."
+      },
+      {
+        "k": [
+          "Ram",
+          "1500 4X2, 392 hp (2027)"
+        ],
+        "e": 13.75,
+        "s": 5.27,
+        "n": "Ram 1500 4X2: EPA test weight 5,500 lb, rated 392 hp."
+      },
+      {
+        "k": [
+          "Ram",
+          "1500 4X4, 392 hp (2027)"
+        ],
+        "e": 13.75,
+        "s": 5.27,
+        "n": "Ram 1500 4X4: EPA test weight 5,500 lb, rated 392 hp."
+      },
+      {
+        "k": [
+          "Ram",
+          "1500 4X4, 395 hp (2027)"
+        ],
+        "e": 13.71,
+        "s": 5.24,
+        "n": "Ram 1500 4X4: EPA test weight 5,500 lb, rated 395 hp."
+      },
+      {
+        "k": [
+          "Ram",
+          "1500 4X4, 420 hp (2027)"
+        ],
+        "e": 13.44,
+        "s": 4.95,
+        "n": "Ram 1500 4X4: EPA test weight 5,500 lb, rated 420 hp."
+      },
+      {
+        "k": [
+          "Ram",
+          "1500 RHO 4x4, 540 hp (2027)"
+        ],
+        "e": 13.06,
+        "s": 4.59,
+        "n": "Ram 1500 RHO 4x4: EPA test weight 6,500 lb, rated 540 hp."
+      },
+      {
+        "k": [
+          "Ram",
+          "1500 TRX 4x4, 707 hp (2027)"
+        ],
+        "e": 12.24,
+        "s": 3.88,
+        "n": "Ram 1500 TRX 4x4: EPA test weight 7,000 lb, rated 707 hp."
+      },
+      {
+        "k": [
+          "Subaru",
+          "ASCENT AWD, 260 hp (2027)"
+        ],
+        "e": 15.01,
+        "s": 6.75,
+        "n": "Subaru ASCENT AWD: EPA test weight 4,750 lb, rated 260 hp."
+      },
+      {
+        "k": [
+          "Subaru",
+          "ASCENT LIMITED / TOURING / ONYX EDITION AWD, 260 hp (2027)"
+        ],
+        "e": 15.27,
+        "s": 7.08,
+        "n": "Subaru ASCENT LIMITED / TOURING / ONYX EDITION AWD: EPA test weight 5,000 lb, rated 260 hp."
+      },
+      {
+        "k": [
+          "Subaru",
+          "BRZ, 228 hp (2027)"
+        ],
+        "e": 13.64,
+        "s": 5.16,
+        "n": "Subaru BRZ: EPA test weight 3,125 lb, rated 228 hp."
+      },
+      {
+        "k": [
+          "Subaru",
+          "CROSSTREK AWD, 180 hp (2027)"
+        ],
+        "e": 15.51,
+        "s": 7.4,
+        "n": "Subaru CROSSTREK AWD: EPA test weight 3,625 lb, rated 180 hp."
+      },
+      {
+        "k": [
+          "Subaru",
+          "CROSSTREK WILDERNESS AWD, 180 hp (2027)"
+        ],
+        "e": 15.68,
+        "s": 7.65,
+        "n": "Subaru CROSSTREK WILDERNESS AWD: EPA test weight 3,750 lb, rated 180 hp."
+      },
+      {
+        "k": [
+          "Subaru",
+          "FORESTER SPORT/TOURING AWD, 180 hp (2027)"
+        ],
+        "e": 15.86,
+        "s": 7.89,
+        "n": "Subaru FORESTER SPORT/TOURING AWD: EPA test weight 3,875 lb, rated 180 hp."
+      },
+      {
+        "k": [
+          "Subaru",
+          "FORESTER WILDERNESS AWD, 182 hp (2027)"
+        ],
+        "e": 15.97,
+        "s": 8.05,
+        "n": "Subaru FORESTER WILDERNESS AWD: EPA test weight 4,000 lb, rated 182 hp."
+      },
+      {
+        "k": [
+          "Subaru",
+          "IMPREZA, 152 hp (2026)"
+        ],
+        "e": 16.41,
+        "s": 8.72,
+        "n": "Subaru IMPREZA: EPA test weight 3,625 lb, rated 152 hp."
+      },
+      {
+        "k": [
+          "Subaru",
+          "IMPREZA, 180 hp (2027)"
+        ],
+        "e": 15.51,
+        "s": 7.4,
+        "n": "Subaru IMPREZA: EPA test weight 3,625 lb, rated 180 hp."
+      },
+      {
+        "k": [
+          "Subaru",
+          "OUTBACK AWD, 180 hp (2027)"
+        ],
+        "e": 16.03,
+        "s": 8.14,
+        "n": "Subaru OUTBACK AWD: EPA test weight 4,000 lb, rated 180 hp."
+      },
+      {
+        "k": [
+          "Subaru",
+          "OUTBACK AWD, 260 hp (2027)"
+        ],
+        "e": 14.47,
+        "s": 6.07,
+        "n": "Subaru OUTBACK AWD: EPA test weight 4,250 lb, rated 260 hp."
+      },
+      {
+        "k": [
+          "Subaru",
+          "OUTBACK WILDERNESS AWD, 260 hp (2027)"
+        ],
+        "e": 14.47,
+        "s": 6.07,
+        "n": "Subaru OUTBACK WILDERNESS AWD: EPA test weight 4,250 lb, rated 260 hp."
+      },
+      {
+        "k": [
+          "Subaru",
+          "WRX, 271 hp (2026)"
+        ],
+        "e": 13.68,
+        "s": 5.21,
+        "n": "Subaru WRX: EPA test weight 3,750 lb, rated 271 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "4RUNNER 2WD, 278 hp (2027)"
+        ],
+        "e": 14.68,
+        "s": 6.33,
+        "n": "Toyota 4RUNNER 2WD: EPA test weight 4,750 lb, rated 278 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "4RUNNER 4WD, 278 hp (2027)"
+        ],
+        "e": 14.93,
+        "s": 6.65,
+        "n": "Toyota 4RUNNER 4WD: EPA test weight 5,000 lb, rated 278 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "COROLLA, 169 hp (2027)"
+        ],
+        "e": 15.46,
+        "s": 7.34,
+        "n": "Toyota COROLLA: EPA test weight 3,375 lb, rated 169 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "COROLLA CROSS, 169 hp (2027)"
+        ],
+        "e": 15.65,
+        "s": 7.61,
+        "n": "Toyota COROLLA CROSS: EPA test weight 3,500 lb, rated 169 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "COROLLA CROSS AWD, 169 hp (2027)"
+        ],
+        "e": 15.84,
+        "s": 7.87,
+        "n": "Toyota COROLLA CROSS AWD: EPA test weight 3,625 lb, rated 169 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "COROLLA HATCHBACK, 169 hp (2027)"
+        ],
+        "e": 15.46,
+        "s": 7.34,
+        "n": "Toyota COROLLA HATCHBACK: EPA test weight 3,375 lb, rated 169 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "COROLLA XSE, 169 hp (2026)"
+        ],
+        "e": 15.65,
+        "s": 7.61,
+        "n": "Toyota COROLLA XSE: EPA test weight 3,500 lb, rated 169 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "GR COROLLA, 300 hp (2026)"
+        ],
+        "e": 13.08,
+        "s": 4.61,
+        "n": "Toyota GR COROLLA: EPA test weight 3,625 lb, rated 300 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "GRAND HIGHLANDER AWD LE/XLE, 265 hp (2027)"
+        ],
+        "e": 14.92,
+        "s": 6.63,
+        "n": "Toyota GRAND HIGHLANDER AWD LE/XLE: EPA test weight 4,750 lb, rated 265 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "GRAND HIGHLANDER AWD LIMITED/PLATINUM, 265 hp (2027)"
+        ],
+        "e": 15.17,
+        "s": 6.96,
+        "n": "Toyota GRAND HIGHLANDER AWD LIMITED/PLATINUM: EPA test weight 5,000 lb, rated 265 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "GRAND HIGHLANDER LE/XLE, 265 hp (2027)"
+        ],
+        "e": 14.92,
+        "s": 6.63,
+        "n": "Toyota GRAND HIGHLANDER LE/XLE: EPA test weight 4,750 lb, rated 265 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "GRAND HIGHLANDER LIMITED, 265 hp (2027)"
+        ],
+        "e": 14.92,
+        "s": 6.63,
+        "n": "Toyota GRAND HIGHLANDER LIMITED: EPA test weight 4,750 lb, rated 265 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "HIGHLANDER AWD, 264 hp (2026)"
+        ],
+        "e": 14.94,
+        "s": 6.65,
+        "n": "Toyota HIGHLANDER AWD: EPA test weight 4,750 lb, rated 264 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "LC 500 CONVERTIBLE, 471 hp (2026)"
+        ],
+        "e": 12.31,
+        "s": 3.94,
+        "n": "Toyota LC 500 CONVERTIBLE: EPA test weight 4,750 lb, rated 471 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "TACOMA 2WD, 228 hp (2027)"
+        ],
+        "e": 15.4,
+        "s": 7.26,
+        "n": "Toyota TACOMA 2WD: EPA test weight 4,500 lb, rated 228 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "TACOMA 2WD, 278 hp (2027)"
+        ],
+        "e": 14.68,
+        "s": 6.33,
+        "n": "Toyota TACOMA 2WD: EPA test weight 4,750 lb, rated 278 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "TACOMA 4WD, 228 hp (2027)"
+        ],
+        "e": 15.68,
+        "s": 7.65,
+        "n": "Toyota TACOMA 4WD: EPA test weight 4,750 lb, rated 228 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "TACOMA 4WD, 270 hp (2027)"
+        ],
+        "e": 15.08,
+        "s": 6.83,
+        "n": "Toyota TACOMA 4WD: EPA test weight 5,000 lb, rated 270 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "TACOMA 4WD, 278 hp (2027)"
+        ],
+        "e": 14.68,
+        "s": 6.33,
+        "n": "Toyota TACOMA 4WD: EPA test weight 4,750 lb, rated 278 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "TUNDRA 2WD, 358 hp (2027)"
+        ],
+        "e": 14.59,
+        "s": 6.22,
+        "n": "Toyota TUNDRA 2WD: EPA test weight 6,000 lb, rated 358 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "TUNDRA 2WD, 389 hp (2027)"
+        ],
+        "e": 13.78,
+        "s": 5.31,
+        "n": "Toyota TUNDRA 2WD: EPA test weight 5,500 lb, rated 389 hp."
+      },
+      {
+        "k": [
+          "Toyota",
+          "TUNDRA 4WD, 389 hp (2027)"
+        ],
+        "e": 14.19,
+        "s": 5.75,
+        "n": "Toyota TUNDRA 4WD: EPA test weight 6,000 lb, rated 389 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Atlas, 269 hp (2026)"
+        ],
+        "e": 14.84,
+        "s": 6.53,
+        "n": "Volkswagen Atlas: EPA test weight 4,750 lb, rated 269 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Atlas, 282 hp (2027)"
+        ],
+        "e": 14.61,
+        "s": 6.25,
+        "n": "Volkswagen Atlas: EPA test weight 4,750 lb, rated 282 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Atlas 4Motion, 282 hp (2027)"
+        ],
+        "e": 14.86,
+        "s": 6.56,
+        "n": "Volkswagen Atlas 4Motion: EPA test weight 5,000 lb, rated 282 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Atlas 4Motion Peak Edition, 269 hp (2026)"
+        ],
+        "e": 15.1,
+        "s": 6.86,
+        "n": "Volkswagen Atlas 4Motion Peak Edition: EPA test weight 5,000 lb, rated 269 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Atlas Cross Sport, 269 hp (2026)"
+        ],
+        "e": 14.58,
+        "s": 6.21,
+        "n": "Volkswagen Atlas Cross Sport: EPA test weight 4,500 lb, rated 269 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Atlas Cross Sport 4Motion, 269 hp (2026)"
+        ],
+        "e": 14.84,
+        "s": 6.53,
+        "n": "Volkswagen Atlas Cross Sport 4Motion: EPA test weight 4,750 lb, rated 269 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Atlas SE 4Motion, 269 hp (2026)"
+        ],
+        "e": 14.84,
+        "s": 6.53,
+        "n": "Volkswagen Atlas SE 4Motion: EPA test weight 4,750 lb, rated 269 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Atlas SE w/Tech 4Motion, 282 hp (2027)"
+        ],
+        "e": 14.61,
+        "s": 6.25,
+        "n": "Volkswagen Atlas SE w/Tech 4Motion: EPA test weight 4,750 lb, rated 282 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Atlas SEL 4Motion, 269 hp (2026)"
+        ],
+        "e": 15.1,
+        "s": 6.86,
+        "n": "Volkswagen Atlas SEL 4Motion: EPA test weight 5,000 lb, rated 269 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "GLI, 228 hp (2026)"
+        ],
+        "e": 14.17,
+        "s": 5.73,
+        "n": "Volkswagen GLI: EPA test weight 3,500 lb, rated 228 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Golf R, 315 hp (2026)"
+        ],
+        "e": 13.02,
+        "s": 4.55,
+        "n": "Volkswagen Golf R: EPA test weight 3,750 lb, rated 315 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Golf-R, 333 hp (2027)"
+        ],
+        "e": 12.78,
+        "s": 4.33,
+        "n": "Volkswagen Golf-R: EPA test weight 3,750 lb, rated 333 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "GTI, 241 hp (2027)"
+        ],
+        "e": 13.91,
+        "s": 5.44,
+        "n": "Volkswagen GTI: EPA test weight 3,500 lb, rated 241 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Jetta, 158 hp (2027)"
+        ],
+        "e": 15.62,
+        "s": 7.56,
+        "n": "Volkswagen Jetta: EPA test weight 3,250 lb, rated 158 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Jetta GLI, 228 hp (2027)"
+        ],
+        "e": 14.33,
+        "s": 5.92,
+        "n": "Volkswagen Jetta GLI: EPA test weight 3,625 lb, rated 228 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Taos, 174 hp (2027)"
+        ],
+        "e": 15.5,
+        "s": 7.4,
+        "n": "Volkswagen Taos: EPA test weight 3,500 lb, rated 174 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Taos 4Motion, 174 hp (2027)"
+        ],
+        "e": 16.04,
+        "s": 8.16,
+        "n": "Volkswagen Taos 4Motion: EPA test weight 3,875 lb, rated 174 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Tiguan, 201 hp (2027)"
+        ],
+        "e": 15.28,
+        "s": 7.1,
+        "n": "Volkswagen Tiguan: EPA test weight 3,875 lb, rated 201 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Tiguan 4Motion, 201 hp (2027)"
+        ],
+        "e": 15.76,
+        "s": 7.76,
+        "n": "Volkswagen Tiguan 4Motion: EPA test weight 4,250 lb, rated 201 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Tiguan S, 201 hp (2026)"
+        ],
+        "e": 15.28,
+        "s": 7.1,
+        "n": "Volkswagen Tiguan S: EPA test weight 3,875 lb, rated 201 hp."
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Tiguan SEL 4Motion, 268 hp (2027)"
+        ],
+        "e": 14.32,
+        "s": 5.9,
+        "n": "Volkswagen Tiguan SEL 4Motion: EPA test weight 4,250 lb, rated 268 hp."
+      }
+    ],
+    "levels": [
+      "Compare with: make",
+      "Model, power (model year)"
+    ],
+    "start": [
+      "Toyota",
+      "COROLLA, 169 hp (2027)"
+    ],
+    "inputs": [
+      {
+        "id": "w",
+        "label": "Weight with driver",
+        "value": 4000,
+        "step": "50",
+        "unit": "lb",
+        "min": 500,
+        "max": 12000
+      },
+      {
+        "id": "h",
+        "label": "Horsepower",
+        "value": 250,
+        "step": "5",
+        "unit": "hp",
+        "min": 20,
+        "max": 2500
+      },
+      {
+        "id": "dw",
+        "label": "Add weight (minus to remove)",
+        "value": 100,
+        "step": "25",
+        "unit": "lb",
+        "min": -3000,
+        "max": 5000
+      },
+      {
+        "id": "dh",
+        "label": "Add horsepower",
+        "value": 0,
+        "step": "5",
+        "unit": "hp",
+        "min": -1000,
+        "max": 1500
+      }
+    ],
+    "outs": [
+      {
+        "id": "y",
+        "label": "pounds per horsepower",
+        "sum": [
+          [
+            1,
+            "i:w",
+            "/i:h"
+          ]
+        ],
+        "digits": 1
+      },
+      {
+        "id": "q1",
+        "label": "horsepower you can add before the formula stops (4 lb per hp)",
+        "sum": [
+          [
+            0.25,
+            "i:w"
+          ],
+          [
+            -1,
+            "i:h"
+          ]
+        ],
+        "floor0": true,
+        "digits": 0,
+        "suf": " hp"
+      },
+      {
+        "id": "e",
+        "label": "quarter mile",
+        "sum": [
+          [
+            3.444168,
+            "o:q1",
+            "/o:q1"
+          ],
+          [
+            5.1445578,
+            "o:y"
+          ],
+          [
+            0.59530743,
+            "o:y",
+            "o:y"
+          ],
+          [
+            0.006800385,
+            "o:y",
+            "o:y",
+            "o:y"
+          ]
+        ],
+        "over": [
+          [
+            1.0
+          ],
+          [
+            0.562153,
+            "o:y"
+          ],
+          [
+            0.031157400000000002,
+            "o:y",
+            "o:y"
+          ],
+          [
+            0.00013411,
+            "o:y",
+            "o:y",
+            "o:y"
+          ]
+        ],
+        "digits": 2,
+        "suf": " s"
+      },
+      {
+        "id": "t",
+        "label": "trap speed",
+        "sum": [
+          [
+            240.0,
+            "o:q1",
+            "/o:q1"
+          ],
+          [
+            134.91672,
+            "o:y"
+          ],
+          [
+            7.477776,
+            "o:y",
+            "o:y"
+          ],
+          [
+            0.032186400000000004,
+            "o:y",
+            "o:y",
+            "o:y"
+          ]
+        ],
+        "over": [
+          [
+            0.60424
+          ],
+          [
+            0.902554,
+            "o:y"
+          ],
+          [
+            0.10443989999999999,
+            "o:y",
+            "o:y"
+          ],
+          [
+            0.00119305,
+            "o:y",
+            "o:y",
+            "o:y"
+          ]
+        ],
+        "digits": 0,
+        "suf": " mph"
+      },
+      {
+        "id": "s",
+        "label": "0 to 60 mph",
+        "sum": [
+          [
+            0.36,
+            "o:y",
+            "o:q1",
+            "/o:q1"
+          ],
+          [
+            3.1,
+            "/o:y"
+          ]
+        ],
+        "digits": 1,
+        "suf": " s"
+      },
+      {
+        "id": "y2",
+        "label": "pounds per horsepower after the change",
+        "sum": [
+          [
+            1,
+            "i:w"
+          ],
+          [
+            1,
+            "i:dw"
+          ]
+        ],
+        "over": [
+          [
+            1,
+            "i:h"
+          ],
+          [
+            1,
+            "i:dh"
+          ]
+        ],
+        "digits": 1
+      },
+      {
+        "id": "q2",
+        "label": "horsepower still to add after the change",
+        "sum": [
+          [
+            0.25,
+            "i:w"
+          ],
+          [
+            0.25,
+            "i:dw"
+          ],
+          [
+            -1,
+            "i:h"
+          ],
+          [
+            -1,
+            "i:dh"
+          ]
+        ],
+        "floor0": true,
+        "digits": 0,
+        "suf": " hp"
+      },
+      {
+        "id": "e2",
+        "label": "quarter mile after the change",
+        "sum": [
+          [
+            3.444168,
+            "o:q2",
+            "/o:q2"
+          ],
+          [
+            5.1445578,
+            "o:y2"
+          ],
+          [
+            0.59530743,
+            "o:y2",
+            "o:y2"
+          ],
+          [
+            0.006800385,
+            "o:y2",
+            "o:y2",
+            "o:y2"
+          ]
+        ],
+        "over": [
+          [
+            1.0
+          ],
+          [
+            0.562153,
+            "o:y2"
+          ],
+          [
+            0.031157400000000002,
+            "o:y2",
+            "o:y2"
+          ],
+          [
+            0.00013411,
+            "o:y2",
+            "o:y2",
+            "o:y2"
+          ]
+        ],
+        "digits": 2,
+        "suf": " s"
+      },
+      {
+        "id": "s2",
+        "label": "0 to 60 mph after the change",
+        "sum": [
+          [
+            0.36,
+            "o:y2",
+            "o:q2",
+            "/o:q2"
+          ],
+          [
+            3.1,
+            "/o:y2"
+          ]
+        ],
+        "digits": 1,
+        "suf": " s"
+      },
+      {
+        "id": "pe",
+        "label": "quarter mile, car you picked",
+        "sum": [
+          [
+            1,
+            "f:e"
+          ]
+        ],
+        "digits": 2,
+        "suf": " s"
+      },
+      {
+        "id": "ps",
+        "label": "0 to 60 mph, car you picked",
+        "sum": [
+          [
+            1,
+            "f:s"
+          ]
+        ],
+        "digits": 1,
+        "suf": " s"
+      }
+    ],
+    "lines": [
+      {
+        "show": "f:n"
+      },
+      {
+        "if": [
+          [
+            1,
+            "o:y"
+          ]
+        ],
+        "op": ">",
+        "than": 20,
+        "then": "Above 20 pounds per horsepower the formula is a rough guess: none of the cars we checked it against was that slow."
+      },
+      {
+        "if": [
+          [
+            1,
+            "o:q1"
+          ]
+        ],
+        "op": "=",
+        "than": 0,
+        "then": "No result at 4 pounds per horsepower or less. No car behind the formula is lighter for its power, and tire grip decides the run there, not power."
+      },
+      {
+        "if": [
+          [
+            1,
+            "o:q2"
+          ]
+        ],
+        "op": "=",
+        "than": 0,
+        "then": "After the change you are at 4 pounds per horsepower or less, so no changed time is shown."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "How do you calculate quarter mile time from horsepower?",
+      "content": "<p>Divide the weight in pounds by horsepower, take the cube root and multiply by 5.7. For 4,000 lb and 250 hp the ratio is 16, its cube root is 2.52, and the answer is 14.36 seconds.</p><p>The cube root is why big gains get small. Twice the power does not halve the time. It cuts it by about 21%.</p><p>Use the real weight with you, fuel and cargo on board. Curb weight on a spec sheet leaves the driver out. Enter brochure horsepower, since the formula was fitted to brochure ratings. If you only know torque and rpm, our <a href=\"/horsepower-calculator/\">horsepower calculator</a> turns them into power first.</p>"
+    },
+    {
+      "heading": "What quarter mile time do normal cars run?",
+      "content": "<p>The Civic, Corolla, Accord, CR-V and Outback in this table land between 15 and 16.5 seconds by the formula. The two full-size pickups with a V8 are quicker, near 14 seconds, in spite of their weight.</p><figure class=\"diagram\"><img src=\"/assets/images/quarter-mile-calculator-diagram.webp\" alt=\"Diagram: estimated quarter-mile times. Mustang EcoBoost 13.3 s, Elantra N 13.4 s, F-150 5.0L 13.7 s, Accord 15.2 s, Corolla 15.5 s, Outback 16.4 s. In a 4,000 lb, 250 hp car, 100 lb adds 0.12 s and 20 hp saves 0.36 s.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Our estimates from EPA test weight and rated horsepower. Nobody timed these cars for this page.</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>Type</th><th>Test car</th><th>EPA test weight</th><th>Rated power</th><th>Quarter mile</th><th>Trap speed</th><th>0-60 mph</th><th>Lab MPG, combined</th></tr></thead><tbody><tr><td>Car</td><td>2027 Honda Civic sedan 2.0</td><td>3,125 lb</td><td>150 hp</td><td>15.7 s</td><td>87 mph</td><td>7.6 s</td><td>50.3 MPG</td></tr><tr><td>Car</td><td>2027 Toyota Corolla sedan</td><td>3,375 lb</td><td>169 hp</td><td>15.5 s</td><td>88 mph</td><td>7.3 s</td><td>45.4 MPG</td></tr><tr><td>Car</td><td>2026 Honda Accord 1.5T</td><td>3,625 lb</td><td>192 hp</td><td>15.2 s</td><td>90 mph</td><td>7.0 s</td><td>42.0 MPG</td></tr><tr><td>Car</td><td>2026 Ford Mustang EcoBoost</td><td>4,000 lb</td><td>315 hp</td><td>13.3 s</td><td>103 mph</td><td>4.8 s</td><td>36.0 MPG</td></tr><tr><td>Car</td><td>2026 Hyundai Elantra N</td><td>3,625 lb</td><td>280 hp</td><td>13.4 s</td><td>102 mph</td><td>4.9 s</td><td>31.4 MPG</td></tr><tr><td>SUV</td><td>2027 Honda CR-V AWD 1.5T</td><td>4,000 lb</td><td>190 hp</td><td>15.7 s</td><td>87 mph</td><td>7.7 s</td><td>39.3 MPG</td></tr><tr><td>SUV</td><td>2027 Subaru Outback 2.5</td><td>4,250 lb</td><td>180 hp</td><td>16.4 s</td><td>84 mph</td><td>8.6 s</td><td>35.4 MPG</td></tr><tr><td>SUV</td><td>2027 Jeep Wrangler 4-door 3.6L</td><td>4,750 lb</td><td>285 hp</td><td>14.6 s</td><td>94 mph</td><td>6.2 s</td><td>24.4 MPG</td></tr><tr><td>Pickup</td><td>2026 Chevrolet Silverado 4WD 5.3L</td><td>5,500 lb</td><td>355 hp</td><td>14.2 s</td><td>96 mph</td><td>5.8 s</td><td>23.6 MPG</td></tr><tr><td>Pickup</td><td>2026 Ford F-150 4WD 5.0L</td><td>5,500 lb</td><td>400 hp</td><td>13.7 s</td><td>100 mph</td><td>5.2 s</td><td>24.3 MPG</td></tr></tbody></table></div><p>The weight here is EPA's test weight, a class close to curb weight plus 300 pounds, so it already stands for a car with people in it. The rated power is also from EPA's list. The formula misses by up to 6% on the cars it was fitted to, which is about 0.9 seconds on a 15.5-second run. Treat neighbors in the table as equals.</p>{{product:digital-tread-depth-gauge}}"
+    },
+    {
+      "heading": "How do you calculate 0-60 time from horsepower and weight?",
+      "content": "<p>Multiply pounds per horsepower by 0.36, then add 3.1 divided by the same ratio. The first part is the power-limited run. The second part is the launch, where tires slip and extra power cannot be used.</p><p>We chose the two constants to fit 14 times that BMW, Chevrolet, Lexus and Toyota publish for the US. The result lands within 10% for 11 of them.</p><div class=\"scroll\"><table><thead><tr><th>Car</th><th>EPA test weight</th><th>Pounds per hp</th><th>0-60, carmaker</th><th>0-60, formula</th><th>Difference</th></tr></thead><tbody><tr><td>Lexus NX 250 FWD</td><td>4,000 lb</td><td>19.7</td><td>8.2 s</td><td>7.3 s</td><td>-12%</td></tr><tr><td>Lexus NX 350 AWD</td><td>4,250 lb</td><td>15.5</td><td>6.6 s</td><td>5.8 s</td><td>-13%</td></tr><tr><td>BMW X3 30 xDrive</td><td>4,500 lb</td><td>17.6</td><td>6.0 s</td><td>6.5 s</td><td>+9%</td></tr><tr><td>BMW 330i</td><td>4,000 lb</td><td>15.7</td><td>5.6 s</td><td>5.8 s</td><td>+4%</td></tr><tr><td>BMW 330i xDrive</td><td>4,000 lb</td><td>15.7</td><td>5.4 s</td><td>5.8 s</td><td>+8%</td></tr><tr><td>BMW 230i</td><td>3,750 lb</td><td>14.7</td><td>5.5 s</td><td>5.5 s</td><td>+0%</td></tr><tr><td>BMW 230i xDrive</td><td>3,875 lb</td><td>15.2</td><td>5.3 s</td><td>5.7 s</td><td>+7%</td></tr><tr><td>Toyota GR Corolla</td><td>3,625 lb</td><td>12.1</td><td>about 5 s</td><td>4.6 s</td><td>-8%</td></tr><tr><td>BMW M340i</td><td>4,250 lb</td><td>11.0</td><td>4.4 s</td><td>4.2 s</td><td>-4%</td></tr><tr><td>BMW M340i xDrive</td><td>4,250 lb</td><td>11.0</td><td>4.1 s</td><td>4.2 s</td><td>+4%</td></tr><tr><td>Toyota GR Supra 3.0</td><td>3,750 lb</td><td>9.8</td><td>3.9 s</td><td>3.8 s</td><td>-1%</td></tr><tr><td>2027 Corvette Stingray</td><td>4,000 lb</td><td>7.5</td><td>2.8 s</td><td>3.1 s</td><td>+11%</td></tr><tr><td>2027 Corvette Z06</td><td>4,000 lb</td><td>6.0</td><td>2.6 s</td><td>2.7 s</td><td>+3%</td></tr><tr><td>2027 Corvette ZR1</td><td>4,250 lb</td><td>4.0</td><td>2.3 s</td><td>2.2 s</td><td>-4%</td></tr></tbody></table></div><p>The misses follow a pattern. Both Lexus crossovers are slower than their power suggests, by 12% and 13%. BMW's X3 and its other all-wheel-drive models are quicker. The Corvette Stingray beats the formula too. Carmakers pick their own conditions: BMW calls its figures preliminary test results, and Toyota gives the GR Corolla only \"about five seconds\".</p>"
+    },
+    {
+      "heading": "How much does 100 pounds or 20 horsepower change the quarter mile?",
+      "content": "<p>In a 4,000 lb car with 250 hp, 100 extra pounds cost 0.12 seconds and 20 extra horsepower save 0.36. So 20 hp equals about 296 lb in that car.</p><div class=\"scroll\"><table><thead><tr><th>Starting point</th><th>Quarter mile</th><th>100 lb more</th><th>20 hp more</th></tr></thead><tbody><tr><td>3,400 lb, 160 hp</td><td>15.79 s</td><td>+0.15 s</td><td>-0.61 s</td></tr><tr><td>4,000 lb, 250 hp</td><td>14.36 s</td><td>+0.12 s</td><td>-0.36 s</td></tr><tr><td>5,500 lb, 400 hp</td><td>13.66 s</td><td>+0.08 s</td><td>-0.22 s</td></tr><tr><td>4,000 lb, 535 hp</td><td>11.15 s</td><td>+0.09 s</td><td>-0.14 s</td></tr></tbody></table></div><p>The same 20 hp is worth 0.61 s in a light 160 hp car and only 0.14 s in one with 535 hp. Weight is steadier, at 0.08 to 0.15 seconds per 100 pounds.</p><p>Taking weight out also helps fuel economy a little, as our page on <a href=\"/how-much-weight-does-it-take-to-reduce-mpg/\">how much weight reduces MPG</a> works out. Added power has no such benefit. Changing the axle ratio is a third route, and the <a href=\"/torque-calculator/\">wheel torque calculator</a> shows what it does to the pull at the wheels.</p>"
+    },
+    {
+      "heading": "How accurate is a quarter mile calculator?",
+      "content": "<p>Ours is within 6% on time and 1% on trap speed for seven cars whose makers publish both. Those same seven cars set the constants, so expect a larger miss on any other car. The largest miss is the Corvette ZR1, which has the most power for its weight here.</p><div class=\"scroll\"><table><thead><tr><th>Car</th><th>EPA test weight</th><th>Rated power</th><th>Carmaker</th><th>Formula</th><th>Time difference</th></tr></thead><tbody><tr><td>2027 Corvette Stingray</td><td>4,000 lb</td><td>535 hp</td><td>11.0 s at 124 mph</td><td>11.15 s at 123 mph</td><td>+1.3%</td></tr><tr><td>2027 Corvette Grand Sport</td><td>4,000 lb</td><td>535 hp</td><td>10.95 s at 124 mph</td><td>11.15 s at 123 mph</td><td>+1.8%</td></tr><tr><td>2027 Corvette Grand Sport X, hybrid</td><td>4,500 lb</td><td>721 hp</td><td>10.4 s at 131 mph</td><td>10.49 s at 130 mph</td><td>+0.9%</td></tr><tr><td>2027 Corvette Z06</td><td>4,000 lb</td><td>670 hp</td><td>10.6 s at 131 mph</td><td>10.34 s at 132 mph</td><td>-2.4%</td></tr><tr><td>2027 Corvette ZR1</td><td>4,250 lb</td><td>1,064 hp</td><td>9.6 s at 150 mph</td><td>9.04 s at 151 mph</td><td>-5.8%</td></tr><tr><td>Dodge Charger SRT Hellcat Widebody</td><td>5,000 lb</td><td>717 hp</td><td>10.96 s at 125 mph</td><td>10.89 s at 126 mph</td><td>-0.6%</td></tr><tr><td>Dodge Challenger Scat Pack 1320</td><td>4,500 lb</td><td>485 hp</td><td>11.7 s at 115 mph</td><td>11.98 s at 114 mph</td><td>+2.4%</td></tr></tbody></table></div><p>Physics explains the 5.7. A car that turned every horsepower into speed, with perfect grip and no air, would need 4.8 seconds times the same cube root. Going from 4.8 to 5.7 means that about 60% of the rated power ends up as speed. The 0-60 rule points to the same share: 0.22 in theory against 0.36 in the fit, or 61% (our arithmetic).</p><p>The quarter-mile fit covers 4 to 9 pounds per horsepower, because makers of slower cars rarely print a time. The 0-60 fit reaches almost 20. The calculator gives no result at 4 or less, because tire grip decides the run there. Expect wider errors for anything beyond that, for diesels, and for electric cars, which pull hardest from a standstill. Our page on <a href=\"/tesla-horsepower/\">Tesla horsepower ratings</a> shows why their power figures need extra care.</p>"
+    },
+    {
+      "heading": "Do quicker cars use more gas?",
+      "content": "<p>Yes, by a wide margin. We ranked 1,843 gasoline test configurations by estimated 0-60 time. The quickest tenth, 184 cars at 3.6 seconds or less, has a median of 21.2 MPG in EPA's lab tests. The other nine tenths have 31.5 MPG, so the quick group is 33% lower (our analysis of EPA data).</p><div class=\"scroll\"><table><thead><tr><th>Group</th><th>Median 0-60, formula</th><th>Median power</th><th>Power needed at 65 mph</th><th>Median lab MPG, combined</th></tr></thead><tbody><tr><td>Quickest tenth</td><td>3.1 s</td><td>591 hp</td><td>27.5 hp</td><td>21.2 MPG</td></tr><tr><td>All the others</td><td>6.2 s</td><td>271 hp</td><td>26.0 hp</td><td>31.5 MPG</td></tr></tbody></table></div><p>Both groups need nearly the same power to hold 65 mph. The gap comes from large engines loafing at a small part of their output, plus wide tires and short gearing. Lab MPG is higher than the window sticker, so use the gap and not the absolute numbers.</p><p>Driving style sits on top of this. The test cycle is the same for every car, so a strong engine that is used hard will fall further behind than the table shows.</p>{{product:astroai-digital-tire-gauge}}"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>Weights, ratings and lab MPG come from EPA's \"Data on Cars used for Testing Fuel Economy\", model years 2022-2027, newest files dated November 24, 2026. We kept one record per test vehicle configuration, removed repeats, police cars and impossible horsepower entries, and left hybrids out of the MPG ranking.</p><p>Times and trap speeds come from the makers' own US pages, read on January 1, 2027. Each was paired with the matching car in EPA's list. Horsepower is the maker's figure. Some pairs mix years: Lexus published its times for 2024 models and Toyota its GR Corolla time for 2023, and we used 2025 and 2026 list entries. The Dodge times use 2023 entries for the same body and engine, and the stripped-down Scat Pack 1320 may be lighter than the standard car. We then chose round constants, 5.7, 240, 0.36 and 3.1, that keep the errors small on both sides.</p><p>The theory figures assume constant power: time = (9 ÷ 8 × mass × distance² ÷ power) to the power of one third. Missing from the model: altitude, heat, tire type, drive layout and gear changes. Run your car only at a track or drag strip, never on a public road.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/quarter-mile-calculator-infographic.webp",
+    "width": 1200,
+    "height": 2880,
+    "alt": "Infographic: quarter mile = 5.7 × cube root of weight ÷ hp; 20 hp equals 296 lb in a 4,000 lb, 250 hp car; estimated 0-60 times from 4.8 s for a Mustang EcoBoost to 8.6 s for an Outback; quickest tenth of cars 21.2 MPG in the lab, the others 31.5 MPG.",
+    "caption": "Quarter-mile, trap speed and 0-60 estimates from weight and power, fitted to carmaker figures."
+  },
+  "faqs": [
+    {
+      "question": "What is a good quarter mile time for a street car?",
+      "answer": "By our formula, an everyday car with 19 to 24 pounds per horsepower runs about 15.2 to 16.4 seconds, so a time under 15 seconds beats the five family models in our table. A time under 13 seconds needs roughly 12 pounds per horsepower or fewer, which is sports car territory."
+    },
+    {
+      "question": "How much horsepower do I need to run 12 seconds?",
+      "answer": "Divide 12 by 5.7 and cube it, which gives 9.3 pounds per horsepower. A car that weighs 4,000 lb with driver therefore needs about 429 hp, and a 3,400 lb car about 364 hp. Both also need tires that hold at the launch."
+    },
+    {
+      "question": "Can I get horsepower from my quarter mile time?",
+      "answer": "Yes, but trap speed is the better input because a bad launch hardly changes it. Divide the trap speed by 240, cube it and multiply by weight. A 4,000 lb car at 110 mph shows about 385 hp."
+    },
+    {
+      "question": "Is the eighth mile time half of the quarter mile time?",
+      "answer": "No. At constant power, time grows with distance to the power of two thirds, so the first half takes about 63% of the total. A 14.36 second car would pass the eighth mile near 9.0 seconds. A slow launch makes that share larger."
+    },
+    {
+      "question": "Does altitude change a quarter mile time?",
+      "answer": "Yes. Thin air takes power from an engine without a turbo, so the same car is slower at a high track. Turbo engines lose less. Our calculator has no altitude setting, so lower the horsepower yourself if you know the loss, or compare only runs from the same strip."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EPA: Data on Cars used for Testing Fuel Economy, model years 2022-2027",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy"
+    },
+    {
+      "name": "Chevrolet: Corvette lineup, acceleration figures",
+      "url": "https://www.chevrolet.com/performance/corvette"
+    },
+    {
+      "name": "Dodge: 2021 Charger SRT Hellcat Redeye release",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=21813&mid="
+    },
+    {
+      "name": "Dodge: 2023 Challenger fact sheet",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=24117&mid=1"
+    },
+    {
+      "name": "BMW USA: 3 Series sedan acceleration figures",
+      "url": "https://www.bmwusa.com/vehicles/3-series/3-series-sedan/bmw-3-series-sedan.html"
+    },
+    {
+      "name": "BMW USA: 2 Series coupe acceleration figures",
+      "url": "https://www.bmwusa.com/vehicles/2-series/2-series-coupe/bmw-2er-coupe.html"
+    },
+    {
+      "name": "BMW USA: X3 30 xDrive acceleration figure",
+      "url": "https://www.bmwusa.com/vehicles/x-series/x3/bmw-x3.html"
+    },
+    {
+      "name": "BMW USA: M340i acceleration figures",
+      "url": "https://www.bmwusa.com/vehicles/m-series/m3-series/bmw-m3-sedan.html"
+    },
+    {
+      "name": "Lexus: 2024 NX 250 and NX 350",
+      "url": "https://pressroom.lexus.com/whats-new-2024-lexus-nx-250-350-350h-450h/"
+    },
+    {
+      "name": "Toyota: GR Supra acceleration figure",
+      "url": "https://www.toyota.com/grsupra/"
+    },
+    {
+      "name": "Toyota: 2023 GR Corolla release",
+      "url": "https://pressroom.toyota.com/first-ever-gr-corolla-rockets-out-this-fall/"
+    },
+    {
+      "name": "40 CFR 86.1803-01: loaded vehicle weight and equivalent test weight",
+      "url": "https://www.law.cornell.edu/cfr/text/40/86.1803-01"
+    },
+    {
+      "name": "Get Eco Driver arithmetic"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "file": "../assets/images/buick-hybrid-diagram.webp",
+  "slug": "buick-hybrid",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Buick hybrids",
+  "title": "Buick's small gas SUVs beat its old hybrids",
+  "subtitle": "EPA combined MPG, front-wheel-drive Buicks",
+  "blocks": [
+    {
+      "type": "bars",
+      "unit": " MPG",
+      "max": 34,
+      "items": [
+        {
+          "label": "2020-2021 Encore GX, gas",
+          "value": 31,
+          "text": "31",
+          "tone": "ok"
+        },
+        {
+          "label": "2026-2027 Encore GX, gas",
+          "value": 30,
+          "text": "30",
+          "tone": "ok"
+        },
+        {
+          "label": "2026 Envista, gas",
+          "value": 30,
+          "text": "30",
+          "tone": "ok"
+        },
+        {
+          "label": "2018-2019 LaCrosse eAssist",
+          "value": 29,
+          "text": "29",
+          "tone": "warn"
+        },
+        {
+          "label": "2013 LaCrosse and Regal eAssist",
+          "value": 29,
+          "text": "29",
+          "tone": "warn"
+        },
+        {
+          "label": "2012 LaCrosse and Regal eAssist",
+          "value": 28,
+          "text": "28",
+          "tone": "warn"
+        },
+        {
+          "label": "2012-2016 Regal 2.4L, gas",
+          "value": 23,
+          "text": "23",
+          "tone": "bad"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "teal",
+      "label": "Same engine, with and without",
+      "text": "In 2013 eAssist took the 2.4L Regal from 23 to 29 MPG. That is 135 gallons, or $450, in 15,000 miles at $3.338 a gallon."
+    }
+  ],
+  "source": "EPA and DOE fuel economy data, copy of November 29, 2026; AAA prices, December 31, 2026; our arithmetic"
+}

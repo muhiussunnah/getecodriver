@@ -1,0 +1,100 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/buick-hybrid-infographic.webp",
+  "slug": "buick-hybrid",
+  "kicker": "Buick hybrid guide",
+  "title": "Buick hybrids: none new, 29 MPG used",
+  "subtitle": "What eAssist was, which years had it, and what the hybrid SUVs from other brands would save.",
+  "hero": {
+    "value": "0 hybrids",
+    "label": "in Buick's 2026 and 2027 model years",
+    "note": "We checked all 13 Buick listings for both years in EPA data."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Buicks that had eAssist",
+      "icon": "car",
+      "columns": [
+        "Years",
+        "Model",
+        "eAssist MPG",
+        "Without it"
+      ],
+      "rows": [
+        [
+          "2012",
+          "LaCrosse, Regal",
+          "28",
+          "23"
+        ],
+        [
+          "2013",
+          "LaCrosse, Regal",
+          "29",
+          "23"
+        ],
+        [
+          "2014-2016",
+          "LaCrosse, Regal",
+          "28",
+          "23"
+        ],
+        [
+          "2018-2019",
+          "LaCrosse",
+          "29",
+          "24 (V6)"
+        ]
+      ],
+      "note": "Combined MPG. The 23 is the Regal with the same 2.4L engine and no eAssist."
+    },
+    {
+      "type": "fact",
+      "title": "The best-rated Buick is a gas car",
+      "icon": "info",
+      "tone": "green",
+      "text": "The 2020-2021 Encore GX with front-wheel drive is rated 31 MPG, the highest of 733 Buick listings since 1984."
+    },
+    {
+      "type": "table",
+      "title": "What a hybrid SUV would save",
+      "icon": "dollar",
+      "columns": [
+        "Instead of",
+        "Hybrid",
+        "Saved a year"
+      ],
+      "rows": [
+        [
+          "Encore GX FWD, 30",
+          "Kia Niro FE, 53",
+          "$724"
+        ],
+        [
+          "Envision AWD, 25",
+          "RAV4 AWD, 42",
+          "$811"
+        ],
+        [
+          "Enclave FWD, 22",
+          "Grand Highlander, 36",
+          "$885"
+        ],
+        [
+          "Enclave AWD, 21",
+          "Highlander AWD, 35",
+          "$954"
+        ]
+      ],
+      "note": "MPG after each name. 15,000 miles a year at $3.338 a gallon."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data",
+    "buick.com",
+    "GM manuals",
+    "AAA",
+    "our arithmetic"
+  ]
+}

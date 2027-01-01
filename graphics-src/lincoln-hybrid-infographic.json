@@ -1,0 +1,116 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/lincoln-hybrid-infographic.webp",
+  "slug": "lincoln-hybrid",
+  "kicker": "Lincoln hybrid guide",
+  "title": "Lincoln hybrids: 32 MPG new, 41 MPG used",
+  "subtitle": "Current hybrid SUVs, the plug-ins Lincoln dropped, and the MKZ sedan that still holds the record.",
+  "hero": {
+    "value": "41 MPG",
+    "label": "The 2019-2020 MKZ Hybrid is the best-rated gasoline Lincoln in EPA data",
+    "note": "The best new one, the 2027 Corsair Hybrid, is rated 32 MPG combined."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Lincoln hybrids you can buy new",
+      "icon": "car",
+      "columns": [
+        "Model",
+        "Hybrid MPG",
+        "Gas version"
+      ],
+      "rows": [
+        [
+          "2026 Nautilus Hybrid",
+          "30",
+          "24"
+        ],
+        [
+          "2027 Nautilus Hybrid",
+          "30",
+          "24"
+        ],
+        [
+          "2027 Corsair Hybrid",
+          "32",
+          "None"
+        ]
+      ],
+      "note": "The 2027 Nautilus figures come from lincoln.com; the others from EPA data."
+    },
+    {
+      "type": "compare",
+      "title": "Nautilus Hybrid savings by road",
+      "icon": "dollar",
+      "left": {
+        "title": "All city",
+        "icon": "car",
+        "value": "$658",
+        "points": [
+          "29 MPG hybrid",
+          "21 MPG gas",
+          "Saved in 15,000 miles"
+        ]
+      },
+      "right": {
+        "title": "All highway",
+        "icon": "car",
+        "value": "$111",
+        "points": [
+          "31 MPG hybrid",
+          "29 MPG gas",
+          "Saved in 15,000 miles"
+        ]
+      },
+      "note": "Regular gas at $3.338 a gallon, US average of December 31, 2026."
+    },
+    {
+      "type": "bars",
+      "title": "Yearly fuel: Lincoln vs Lexus hybrids",
+      "icon": "drop",
+      "max": 1900,
+      "items": [
+        {
+          "label": "Corsair Hybrid, 32",
+          "value": 1565,
+          "text": "$1,565",
+          "tone": "green"
+        },
+        {
+          "label": "NX 350h AWD, 39",
+          "value": 1639,
+          "text": "$1,639",
+          "tone": "amber"
+        },
+        {
+          "label": "Nautilus Hybrid, 30",
+          "value": 1669,
+          "text": "$1,669",
+          "tone": "green"
+        },
+        {
+          "label": "RX 350h AWD, 36",
+          "value": 1775,
+          "text": "$1,775",
+          "tone": "amber"
+        }
+      ],
+      "note": "MPG after each name. 15,000 miles. EPA rates the Lincolns on regular, these two Lexus hybrids on premium."
+    },
+    {
+      "type": "fact",
+      "title": "Plug-in Lincolns are used cars now",
+      "icon": "alert",
+      "tone": "amber",
+      "text": "Lincoln no longer offers plug-in hybrids. In 9 states, home power costs more per mile than gas in the 2026 Corsair plug-in."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data",
+    "lincoln.com",
+    "AAA",
+    "EIA",
+    "our arithmetic"
+  ]
+}

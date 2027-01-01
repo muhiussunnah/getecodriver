@@ -1,0 +1,79 @@
+{
+  "file": "../assets/images/tire-size-gear-ratio-calculator-diagram.webp",
+  "slug": "tire-size-gear-ratio-calculator",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Tire size and gear ratio",
+  "title": "What bigger tires do to a 3.73 axle",
+  "subtitle": "Truck that came on 275/65R18 tires (32.1 inches), top gear 0.64.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Axle ratio that keeps the original rpm",
+          "max": 5,
+          "items": [
+            {
+              "label": "32.1 in, stock",
+              "value": 3.73,
+              "text": "3.73",
+              "tone": "gray"
+            },
+            {
+              "label": "33 in",
+              "value": 3.84,
+              "text": "3.84",
+              "tone": "ok"
+            },
+            {
+              "label": "35 in",
+              "value": 4.07,
+              "text": "4.07",
+              "tone": "teal"
+            },
+            {
+              "label": "37 in",
+              "value": 4.3,
+              "text": "4.30",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "title": "On 35s without new gears",
+          "items": [
+            {
+              "value": "3.42",
+              "label": "what 3.73 acts like",
+              "tone": "warn"
+            },
+            {
+              "value": "1,490",
+              "label": "rpm at 65 mph, down from 1,626",
+              "tone": "teal"
+            },
+            {
+              "value": "71 mph",
+              "label": "true speed with the dial at 65",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        1,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Formula:",
+      "text": "New axle ratio = old axle ratio × new tire diameter ÷ old tire diameter",
+      "tone": "teal"
+    }
+  ],
+  "source": "Ford tire sizes and gear ratios, 2027 F-150; our arithmetic"
+}

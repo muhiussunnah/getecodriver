@@ -1,0 +1,179 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/tire-size-gear-ratio-calculator-infographic.webp",
+  "slug": "tire-size-gear-ratio-calculator",
+  "kicker": "Tire size and gear ratio",
+  "title": "Bigger tires, axle ratio and rpm",
+  "subtitle": "The math, and what EPA test trucks show about it.",
+  "hero": {
+    "value": "4.07",
+    "label": "axle ratio that 35-inch tires need",
+    "note": "For a truck with a 3.73 axle that came on 32.1-inch tires."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Axle ratio that restores the rpm",
+      "icon": "tool",
+      "columns": [
+        "Axle now",
+        "33 in",
+        "35 in",
+        "37 in"
+      ],
+      "rows": [
+        [
+          "3.21",
+          "3.30",
+          "3.50",
+          "3.70"
+        ],
+        [
+          "3.31",
+          "3.41",
+          "3.61",
+          "3.82"
+        ],
+        [
+          "3.55",
+          "3.65",
+          "3.87",
+          "4.10"
+        ],
+        [
+          "3.73",
+          "3.84",
+          "4.07",
+          "4.30"
+        ],
+        [
+          "4.10",
+          "4.22",
+          "4.47",
+          "4.73"
+        ]
+      ],
+      "note": "Original tire: 275/65R18, 32.1 inches."
+    },
+    {
+      "type": "bars",
+      "title": "Engine rpm at 65 mph in top gear",
+      "icon": "clock",
+      "max": 2300,
+      "items": [
+        {
+          "label": "Toyota Tundra",
+          "value": 1398.0,
+          "text": "1,398",
+          "tone": "green"
+        },
+        {
+          "label": "Ford F-150, 3.31 axle",
+          "value": 1482.0,
+          "text": "1,482",
+          "tone": "green"
+        },
+        {
+          "label": "Ford F-150, 3.73 axle",
+          "value": 1696.0,
+          "text": "1,696",
+          "tone": "cyan"
+        },
+        {
+          "label": "Ford Ranger",
+          "value": 1722.0,
+          "text": "1,722",
+          "tone": "cyan"
+        },
+        {
+          "label": "Jeep Gladiator",
+          "value": 1794.0,
+          "text": "1,794",
+          "tone": "amber"
+        },
+        {
+          "label": "Toyota Tacoma, manual",
+          "value": 2008.0,
+          "text": "2,008",
+          "tone": "red"
+        }
+      ],
+      "note": "Four-wheel-drive test trucks, EPA test car lists 2026-2027."
+    },
+    {
+      "type": "table",
+      "title": "Mud-terrain tires on GM trucks",
+      "icon": "drop",
+      "columns": [
+        "Engine",
+        "Power at 65 mph",
+        "Lab highway MPG"
+      ],
+      "rows": [
+        [
+          "2.7L turbo",
+          "+22%",
+          "-15%"
+        ],
+        [
+          "5.3L V8",
+          "+11%",
+          "-9%"
+        ],
+        [
+          "6.2L V8",
+          "+15%",
+          "-9%"
+        ],
+        [
+          "3.0L diesel",
+          "+14%",
+          "-13%"
+        ]
+      ],
+      "note": "2026 Silverado and Sierra 4WD, same axle ratio on both."
+    },
+    {
+      "type": "table",
+      "title": "Do carmakers change the axle?",
+      "icon": "car",
+      "columns": [
+        "Off-road version",
+        "Axle",
+        "rpm at 65"
+      ],
+      "rows": [
+        [
+          "Ram 1500 RHO",
+          "3.55 → 3.92",
+          "+1%"
+        ],
+        [
+          "F-150 Raptor",
+          "3.55 → 4.10",
+          "+11%"
+        ],
+        [
+          "Ranger Raptor 3.0L",
+          "3.73 → 4.27",
+          "+9%"
+        ],
+        [
+          "Frontier PRO-4X",
+          "3.69, same",
+          "-4%"
+        ],
+        [
+          "Colorado ZR2",
+          "3.42, same",
+          "-9% and -13%"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    "EPA test car lists 2026-2027",
+    "Ford",
+    "our arithmetic"
+  ]
+}

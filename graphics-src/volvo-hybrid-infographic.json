@@ -1,0 +1,123 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/volvo-hybrid-infographic.webp",
+  "slug": "volvo-hybrid",
+  "kicker": "VOLVO HYBRID GUIDE",
+  "title": "B badge or T8: two kinds of Volvo hybrid",
+  "subtitle": "EPA ratings, NHTSA VIN data, AAA premium and EIA power prices",
+  "hero": {
+    "value": "36 vs 0",
+    "label": "electric miles in the 2026 XC60",
+    "note": "T8 plug-in hybrid against B5 mild hybrid"
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "What the badge tells you",
+      "icon": "info",
+      "tone": "blue",
+      "left": {
+        "title": "B4, B5, B6",
+        "icon": "drop",
+        "value": "0 miles",
+        "points": [
+          "Mild hybrid",
+          "No charge port",
+          "23 to 28 MPG in 2026"
+        ]
+      },
+      "right": {
+        "title": "T8",
+        "icon": "spark",
+        "value": "33+ miles",
+        "points": [
+          "Plug-in hybrid",
+          "33 to 36 electric miles",
+          "27 to 28 MPG after that"
+        ]
+      }
+    },
+    {
+      "type": "bars",
+      "title": "A year of fuel, 2026 SUVs",
+      "icon": "dollar",
+      "tone": "green",
+      "unit": "",
+      "max": 2900,
+      "items": [
+        {
+          "label": "XC60 B5",
+          "value": 2458.269230769231,
+          "text": "$2,458"
+        },
+        {
+          "label": "XC60 T8, never charged",
+          "value": 2282.678571428571,
+          "text": "$2,283"
+        },
+        {
+          "label": "XC60 T8, half electric",
+          "value": 1824.5892857142856,
+          "text": "$1,825"
+        },
+        {
+          "label": "XC90 B5",
+          "value": 2663.125,
+          "text": "$2,663"
+        },
+        {
+          "label": "XC90 T8, never charged",
+          "value": 2367.222222222222,
+          "text": "$2,367"
+        },
+        {
+          "label": "XC90 T8, half electric",
+          "value": 1935.1861111111111,
+          "text": "$1,935"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "MPG change, old T badge to new B badge",
+      "icon": "drop",
+      "tone": "cyan",
+      "unit": "",
+      "max": 3.4,
+      "items": [
+        {
+          "label": "S60, front drive",
+          "value": 3,
+          "text": "+3 MPG"
+        },
+        {
+          "label": "XC60 AWD",
+          "value": 0.03,
+          "text": "0 MPG"
+        },
+        {
+          "label": "XC90 AWD",
+          "value": 2,
+          "text": "+2 MPG"
+        },
+        {
+          "label": "XC40, front drive",
+          "value": 1,
+          "text": "+1 MPG"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Used 2022 T8: decode the VIN",
+      "icon": "check",
+      "tone": "amber",
+      "text": "NHTSA's free decoder shows +87 hp for the short-range car and +143 hp for the extended-range car. We checked five S60 and V60 VIN patterns, so confirm it with the window sticker."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data, copy of November 29, 2026",
+    "NHTSA VIN decoder, January 1, 2027",
+    "AAA premium $4.261; EIA 18.22 cents per kWh"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/chevy-hybrid-infographic.webp",
+  "slug": "chevy-hybrid",
+  "kicker": "Chevy hybrid guide",
+  "title": "Chevy hybrids: what exists now and what saved gas",
+  "subtitle": "Every Chevrolet hybrid in EPA data since 2004, paired with the best gas version of the same model, year and drive.",
+  "hero": {
+    "value": "16 of 52",
+    "label": "Chevrolet hybrid listings are rated no better than the gas version",
+    "note": "EPA combined MPG, model years 2004 to 2027. Listings are EPA entries, not cars sold."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Chevy hybrids on sale: all Corvettes",
+      "icon": "car",
+      "columns": [
+        "Hybrid",
+        "MPG",
+        "Gas version MPG"
+      ],
+      "rows": [
+        [
+          "2026 Corvette E-Ray",
+          "19",
+          "19"
+        ],
+        [
+          "2026 Corvette ZR1X",
+          "14",
+          "14"
+        ],
+        [
+          "2027 Corvette Grand Sport X",
+          "18",
+          "17"
+        ],
+        [
+          "2027 Corvette ZR1X",
+          "14",
+          "14"
+        ]
+      ],
+      "note": "All four need premium gasoline. Chevrolet says the E-Ray is no longer available."
+    },
+    {
+      "type": "bars",
+      "title": "Gallons saved in 15,000 miles",
+      "icon": "drop",
+      "max": 240,
+      "items": [
+        {
+          "label": "2008 Tahoe Hybrid 2WD",
+          "value": 223,
+          "text": "223",
+          "tone": "green"
+        },
+        {
+          "label": "2016-2018 Malibu Hybrid",
+          "value": 174,
+          "text": "174",
+          "tone": "green"
+        },
+        {
+          "label": "2014 Impala eAssist",
+          "value": 89,
+          "text": "89",
+          "tone": "cyan"
+        },
+        {
+          "label": "2027 Corvette Grand Sport X",
+          "value": 49,
+          "text": "49",
+          "tone": "amber"
+        },
+        {
+          "label": "2026 Corvette E-Ray",
+          "value": 0,
+          "text": "0",
+          "tone": "red"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "The swap Chevrolet offers today",
+      "icon": "spark",
+      "left": {
+        "title": "2027 Equinox FWD, gas",
+        "icon": "drop",
+        "value": "$1,854",
+        "points": [
+          "27 MPG combined",
+          "Starts at $29,700",
+          "Fuel for 15,000 miles"
+        ]
+      },
+      "right": {
+        "title": "2027 Equinox EV FWD",
+        "icon": "spark",
+        "value": "$849",
+        "points": [
+          "31.1 kWh per 100 miles",
+          "Starts at $35,395",
+          "Home power for 15,000 miles"
+        ]
+      },
+      "note": "The $5,695 price gap is repaid in 5.7 years at US average prices."
+    },
+    {
+      "type": "fact",
+      "title": "Where a 40 MPG hybrid still wins",
+      "icon": "info",
+      "tone": "amber",
+      "text": "In 6 of 51 places (50 states and DC), home power costs so much that a 40 MPG hybrid SUV from another brand is cheaper to fuel than an Equinox EV."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data",
+    "AAA",
+    "EIA",
+    "chevrolet.com",
+    "our arithmetic"
+  ]
+}

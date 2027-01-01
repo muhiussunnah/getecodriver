@@ -1,0 +1,68 @@
+{
+  "file": "../assets/images/mercedes-hybrid-diagram.webp",
+  "slug": "mercedes-hybrid",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "MERCEDES PLUG-IN HYBRIDS",
+  "title": "One plug, 54 electric miles or 1",
+  "subtitle": "EPA electric range, model year 2025 (AMG E 53 Hybrid: 2026)",
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Electric miles on a full charge",
+      "unit": "",
+      "max": 60,
+      "items": [
+        {
+          "label": "GLC 350e",
+          "value": 54,
+          "text": "54 miles",
+          "tone": "teal"
+        },
+        {
+          "label": "GLE 450e",
+          "value": 50,
+          "text": "50 miles",
+          "tone": "teal"
+        },
+        {
+          "label": "S 580e",
+          "value": 48,
+          "text": "48 miles",
+          "tone": "teal"
+        },
+        {
+          "label": "AMG E 53 Hybrid",
+          "value": 44,
+          "text": "44 miles",
+          "tone": "teal"
+        },
+        {
+          "label": "AMG SL 63 S E Perf.",
+          "value": 11,
+          "text": "11 miles",
+          "tone": "warn"
+        },
+        {
+          "label": "AMG GT 63 S E Perf.",
+          "value": 10,
+          "text": "10 miles",
+          "tone": "warn"
+        },
+        {
+          "label": "AMG C 63 S E Perf.",
+          "value": 1,
+          "text": "1 mile",
+          "tone": "bad"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "gray",
+      "text": "No plug, 0 electric miles: the C 300, E 350, GLC 300 and GLE 450 are 48-volt mild hybrids."
+    }
+  ],
+  "source": "EPA and DOE fuel economy data, copy of November 29, 2026."
+}

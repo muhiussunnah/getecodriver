@@ -1,0 +1,2175 @@
+{
+  "slug": "tire-size-gear-ratio-calculator",
+  "title": "Tire Size Gear Ratio Calculator: 35s Turn a 3.73 Into a 3.42",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "description": "Tire size and gear ratio calculator: rpm at any speed and the axle ratio bigger tires need. On 35s, a 3.73 axle acts like 3.42 and needs 4.07.",
+  "datePublished": "2027-03-09T08:57:00+00:00",
+  "dateModified": "2027-03-09T08:57:00+00:00",
+  "readTime": "9 min read",
+  "products": [
+    {
+      "key": "scangauge-3",
+      "score": 9.6,
+      "bestFor": "Seeing live gauge readings before and after a tire change"
+    },
+    {
+      "key": "click-torque-wrench",
+      "score": 9.5,
+      "bestFor": "Tightening lug nuts to spec after a wheel swap"
+    },
+    {
+      "key": "astroai-pro-digital-tire-gauge",
+      "score": 9.3
+    }
+  ],
+  "intro": "<p>Put 35-inch tires on a truck that came with 275/65R18s and a 3.73 axle, and it drives as if it had a 3.42 axle. To get the original engine speed back you need about 4.07 gears.</p><p>Pick your old and new tires to get the same answer for your truck. The calculator also shows engine rpm at your speed, and it holds 163 pickup and SUV entries from EPA's test car lists.</p><p>If your dash has no exact rpm figure, {{link:scangauge-3|a plug-in live gauge}} can help you compare before and after.</p>",
+  "directAnswer": "New axle ratio = old axle ratio × new tire diameter ÷ old tire diameter. Going from a 275/65R18 tire (32.1 inches) to a 35-inch tire, a 3.73 axle needs 4.07 gears to keep the same engine speed. Without new gears, rpm at 65 mph falls from 1,626 to 1,490 with a 0.64 top gear. Engine rpm = mph × axle ratio × top gear ratio × 336.1 ÷ tire diameter in inches.",
+  "keyTakeaways": [
+    "<b>35-inch tires:</b> a 3.73 axle acts like 3.42, and 4.07 restores it, if the truck came on 32.1-inch tires (our arithmetic).",
+    "<b>Typical highway rpm:</b> the median full-size pickup turns 1,443 rpm at 65 mph, the median midsize 1,664 (our analysis of EPA data).",
+    "<b>Tires cost more fuel than gears:</b> mud-terrain tires go with 9-15% lower lab highway MPG on GM trucks. A 3.73 axle in place of 3.31 goes with 2% lower on a Ford F-150.",
+    "<b>Window stickers:</b> 35 of 40 off-road versions have a lower combined MPG than the plain model, and none is higher (our count)."
+  ],
+  "calculator": "data-tool",
+  "calculatorOptions": {
+    "title": "Tire size and gear ratio calculator",
+    "help": "Choose the old and the new tire, then type your axle ratio, top gear ratio and speed. Pick a truck or SUV from EPA's list to see its own numbers.",
+    "note": "Engine rpm = mph x axle ratio x top gear ratio x 336.13 / tire diameter in inches. Tire diameters are nominal: a loaded tire rolls a little shorter, so a real engine turns roughly 3% faster than the first two rpm results. The two truck results start from the rpm per mph in EPA's test car lists (model years 2026-2027) and treat your old tire as the one it was tested on. Your size is missing? Choose the closest diameter. Ask the vehicle maker or an axle shop about clearance, load rating and electronics before you change tires or gears.",
+    "rows": [
+      {
+        "k": [
+          "Chevrolet",
+          "COLORADO 2WD 2.7L, 3.42 axle (2026)"
+        ],
+        "v": 25.6,
+        "a": 3.42,
+        "n": "Chevrolet COLORADO 2WD 2.7L: EPA lists a 3.42 axle and 25.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "COLORADO 4WD 2.7L, 3.42 axle (2026)"
+        ],
+        "v": 25.6,
+        "a": 3.42,
+        "n": "Chevrolet COLORADO 4WD 2.7L: EPA lists a 3.42 axle and 25.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "COLORADO ZR2 4WD 2.7L, 3.42 axle (2026)"
+        ],
+        "v": 22.3,
+        "a": 3.42,
+        "n": "Chevrolet COLORADO ZR2 4WD 2.7L: EPA lists a 3.42 axle and 22.3 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 2WD 2.7L, 3.42 axle (2026)"
+        ],
+        "v": 23.3,
+        "a": 3.42,
+        "n": "Chevrolet SILVERADO 2WD 2.7L: EPA lists a 3.42 axle and 23.3 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 2WD 3.0L diesel, 3.23 axle (2027)"
+        ],
+        "v": 21.8,
+        "a": 3.23,
+        "n": "Chevrolet SILVERADO 2WD 3.0L: EPA lists a 3.23 axle and 21.8 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 2WD 5.3L, 3.23 axle (2026)"
+        ],
+        "v": 23.1,
+        "a": 3.23,
+        "n": "Chevrolet SILVERADO 2WD 5.3L: EPA lists a 3.23 axle and 23.1 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 2WD 5.7L, 3.23 axle (2027)"
+        ],
+        "v": 21.8,
+        "a": 3.23,
+        "n": "Chevrolet SILVERADO 2WD 5.7L: EPA lists a 3.23 axle and 21.8 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 4WD 2.7L, 3.42 axle (2026)"
+        ],
+        "v": 24.4,
+        "a": 3.42,
+        "n": "Chevrolet SILVERADO 4WD 2.7L: EPA lists a 3.42 axle and 24.4 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 4WD 3.0L diesel, 3.23 axle (2027)"
+        ],
+        "v": 20.9,
+        "a": 3.23,
+        "n": "Chevrolet SILVERADO 4WD 3.0L: EPA lists a 3.23 axle and 20.9 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 4WD 5.3L, 3.23 axle (2026)"
+        ],
+        "v": 23.1,
+        "a": 3.23,
+        "n": "Chevrolet SILVERADO 4WD 5.3L: EPA lists a 3.23 axle and 23.1 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 4WD 6.2L, 3.23 axle (2026)"
+        ],
+        "v": 21.6,
+        "a": 3.23,
+        "n": "Chevrolet SILVERADO 4WD 6.2L: EPA lists a 3.23 axle and 21.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 4WD MUD TERRAIN TIRES 2.7L, 3.42 axle (2026)"
+        ],
+        "v": 23.5,
+        "a": 3.42,
+        "n": "Chevrolet SILVERADO 4WD MUD TERRAIN TIRES 2.7L: EPA lists a 3.42 axle and 23.5 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 4WD MUD TERRAIN TIRES 3.0L diesel, 3.23 axle (2027)"
+        ],
+        "v": 21.1,
+        "a": 3.23,
+        "n": "Chevrolet SILVERADO 4WD MUD TERRAIN TIRES 3.0L: EPA lists a 3.23 axle and 21.1 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 4WD MUD TERRAIN TIRES 5.3L, 3.23 axle (2026)"
+        ],
+        "v": 21.9,
+        "a": 3.23,
+        "n": "Chevrolet SILVERADO 4WD MUD TERRAIN TIRES 5.3L: EPA lists a 3.23 axle and 21.9 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 4WD MUD TERRAIN TIRES 6.2L, 3.23 axle (2026)"
+        ],
+        "v": 21.9,
+        "a": 3.23,
+        "n": "Chevrolet SILVERADO 4WD MUD TERRAIN TIRES 6.2L: EPA lists a 3.23 axle and 21.9 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 4WD ZR2 3.0L diesel, 3.23 axle (2027)"
+        ],
+        "v": 20.4,
+        "a": 3.23,
+        "n": "Chevrolet SILVERADO 4WD ZR2 3.0L: EPA lists a 3.23 axle and 20.4 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SUBURBAN 2WD 3.0L diesel, 3.23 axle (2027)"
+        ],
+        "v": 21.8,
+        "a": 3.23,
+        "n": "Chevrolet SUBURBAN 2WD 3.0L: EPA lists a 3.23 axle and 21.8 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SUBURBAN 4WD 3.0L diesel, 3.23 axle (2027)"
+        ],
+        "v": 21.6,
+        "a": 3.23,
+        "n": "Chevrolet SUBURBAN 4WD 3.0L: EPA lists a 3.23 axle and 21.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SUBURBAN 4WD 5.3L, 3.23 axle (2027)"
+        ],
+        "v": 21.6,
+        "a": 3.23,
+        "n": "Chevrolet SUBURBAN 4WD 5.3L: EPA lists a 3.23 axle and 21.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SUBURBAN 4WD 6.2L, 3.23 axle (2027)"
+        ],
+        "v": 21.6,
+        "a": 3.23,
+        "n": "Chevrolet SUBURBAN 4WD 6.2L: EPA lists a 3.23 axle and 21.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "TAHOE 2WD 3.0L diesel, 3.23 axle (2027)"
+        ],
+        "v": 21.8,
+        "a": 3.23,
+        "n": "Chevrolet TAHOE 2WD 3.0L: EPA lists a 3.23 axle and 21.8 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "TAHOE 2WD 6.2L, 3.23 axle (2027)"
+        ],
+        "v": 21.8,
+        "a": 3.23,
+        "n": "Chevrolet TAHOE 2WD 6.2L: EPA lists a 3.23 axle and 21.8 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "TAHOE 4WD 5.3L, 3.23 axle (2027)"
+        ],
+        "v": 21.7,
+        "a": 3.23,
+        "n": "Chevrolet TAHOE 4WD 5.3L: EPA lists a 3.23 axle and 21.7 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "TRAVERSE AWD 2.5L, 3.49 axle (2027)"
+        ],
+        "v": 23.6,
+        "a": 3.49,
+        "n": "Chevrolet TRAVERSE AWD 2.5L: EPA lists a 3.49 axle and 23.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "TRAVERSE FWD 2.5L, 3.49 axle (2027)"
+        ],
+        "v": 24.2,
+        "a": 3.49,
+        "n": "Chevrolet TRAVERSE FWD 2.5L: EPA lists a 3.49 axle and 24.2 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Dodge",
+          "Durango AWD 3.6L, 3.45 axle (2027)"
+        ],
+        "v": 26.4,
+        "a": 3.45,
+        "n": "Dodge Durango AWD 3.6L: EPA lists a 3.45 axle and 26.4 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Dodge",
+          "Durango AWD 5.7L, 3.09 axle (2027)"
+        ],
+        "v": 23.7,
+        "a": 3.09,
+        "n": "Dodge Durango AWD 5.7L: EPA lists a 3.09 axle and 23.7 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Dodge",
+          "Durango RWD 5.7L, 3.09 axle (2026)"
+        ],
+        "v": 23.7,
+        "a": 3.09,
+        "n": "Dodge Durango RWD 5.7L: EPA lists a 3.09 axle and 23.7 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Dodge",
+          "Durango SRT AWD 6.2L, 3.70 axle (2027)"
+        ],
+        "v": 28.3,
+        "a": 3.7,
+        "n": "Dodge Durango SRT AWD 6.2L: EPA lists a 3.70 axle and 28.3 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Dodge",
+          "Durango SRT AWD 6.4L, 3.70 axle (2027)"
+        ],
+        "v": 28.3,
+        "a": 3.7,
+        "n": "Dodge Durango SRT AWD 6.4L: EPA lists a 3.70 axle and 28.3 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "Bronco 2.3L, 3.73 axle (2026)"
+        ],
+        "v": 25.7,
+        "a": 3.73,
+        "n": "Ford Bronco 2.3L: EPA lists a 3.73 axle and 25.7 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "Bronco 2.3L, 4.46 axle (2026)"
+        ],
+        "v": 31.2,
+        "a": 4.46,
+        "n": "Ford Bronco 2.3L: EPA lists a 4.46 axle and 31.2 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "Bronco 2.3L, 4.70 axle (2026)"
+        ],
+        "v": 30.2,
+        "a": 4.7,
+        "n": "Ford Bronco 2.3L: EPA lists a 4.70 axle and 30.2 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "Bronco 2.7L, 4.46 axle (2026)"
+        ],
+        "v": 30.1,
+        "a": 4.46,
+        "n": "Ford Bronco 2.7L: EPA lists a 4.46 axle and 30.1 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "Bronco 2.7L, 4.70 axle (2026)"
+        ],
+        "v": 30.2,
+        "a": 4.7,
+        "n": "Ford Bronco 2.7L: EPA lists a 4.70 axle and 30.2 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "Bronco Badlands 2.3L, 4.70 axle (2026)"
+        ],
+        "v": 30.2,
+        "a": 4.7,
+        "n": "Ford Bronco Badlands 2.3L: EPA lists a 4.70 axle and 30.2 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "BRONCO RAPTOR 4WD 3.0L, 4.70 axle (2026)"
+        ],
+        "v": 28.2,
+        "a": 4.7,
+        "n": "Ford BRONCO RAPTOR 4WD 3.0L: EPA lists a 4.70 axle and 28.2 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "BRONCO SPORT 2.0L, 3.80 axle (2026)"
+        ],
+        "v": 28.1,
+        "a": 3.8,
+        "n": "Ford BRONCO SPORT 2.0L: EPA lists a 3.80 axle and 28.1 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "BRONCO SPORT BADLANDS 4X4 4DR 2.0L, 3.80 axle (2026)"
+        ],
+        "v": 28.1,
+        "a": 3.8,
+        "n": "Ford BRONCO SPORT BADLANDS 4X4 4DR 2.0L: EPA lists a 3.80 axle and 28.1 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "Expedition 3.5L, 3.31 axle (2027)"
+        ],
+        "v": 22.2,
+        "a": 3.31,
+        "n": "Ford Expedition 3.5L: EPA lists a 3.31 axle and 22.2 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "Expedition 3.5L, 3.73 axle (2026)"
+        ],
+        "v": 25.1,
+        "a": 3.73,
+        "n": "Ford Expedition 3.5L: EPA lists a 3.73 axle and 25.1 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "Explorer 3.0L, 3.31 axle (2027)"
+        ],
+        "v": 23.8,
+        "a": 3.31,
+        "n": "Ford Explorer 3.0L: EPA lists a 3.31 axle and 23.8 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "Explorer AWD 2.3L, 3.58 axle (2027)"
+        ],
+        "v": 25.5,
+        "a": 3.58,
+        "n": "Ford Explorer AWD 2.3L: EPA lists a 3.58 axle and 25.5 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "Explorer AWD 3.0L, 3.58 axle (2027)"
+        ],
+        "v": 25.7,
+        "a": 3.58,
+        "n": "Ford Explorer AWD 3.0L: EPA lists a 3.58 axle and 25.7 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "Explorer RWD 2.3L, 3.58 axle (2026)"
+        ],
+        "v": 25.5,
+        "a": 3.58,
+        "n": "Ford Explorer RWD 2.3L: EPA lists a 3.58 axle and 25.5 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "Explorer RWD 3.0L, 3.58 axle (2027)"
+        ],
+        "v": 25.7,
+        "a": 3.58,
+        "n": "Ford Explorer RWD 3.0L: EPA lists a 3.58 axle and 25.7 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "Explorer Tremor 2.3L, 3.58 axle (2027)"
+        ],
+        "v": 25.1,
+        "a": 3.58,
+        "n": "Ford Explorer Tremor 2.3L: EPA lists a 3.58 axle and 25.1 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "EXPLORER TREMOR AWD 3.0L, 3.58 axle (2027)"
+        ],
+        "v": 25.1,
+        "a": 3.58,
+        "n": "Ford EXPLORER TREMOR AWD 3.0L: EPA lists a 3.58 axle and 25.1 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 2.7L, 3.55 axle (2026)"
+        ],
+        "v": 23.8,
+        "a": 3.55,
+        "n": "Ford F150 2.7L: EPA lists a 3.55 axle and 23.8 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 HEV 3.5L, 3.73 axle (2026)"
+        ],
+        "v": 25.3,
+        "a": 3.73,
+        "n": "Ford F150 HEV 3.5L: EPA lists a 3.73 axle and 25.3 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 PICKUP 2WD 3.5L, 3.55 axle (2026)"
+        ],
+        "v": 23.8,
+        "a": 3.55,
+        "n": "Ford F150 PICKUP 2WD 3.5L: EPA lists a 3.55 axle and 23.8 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 PICKUP 2WD HEV 3.5L, 3.55 axle (2026)"
+        ],
+        "v": 23.8,
+        "a": 3.55,
+        "n": "Ford F150 PICKUP 2WD HEV 3.5L: EPA lists a 3.55 axle and 23.8 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 PICKUP 4WD 5.0L, 3.31 axle (2026)"
+        ],
+        "v": 22.8,
+        "a": 3.31,
+        "n": "Ford F150 PICKUP 4WD 5.0L: EPA lists a 3.31 axle and 22.8 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 PICKUP 4WD 5.0L, 3.73 axle (2026)"
+        ],
+        "v": 26.1,
+        "a": 3.73,
+        "n": "Ford F150 PICKUP 4WD 5.0L: EPA lists a 3.73 axle and 26.1 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 PICKUP 4WD HEV 3.5L, 3.73 axle (2026)"
+        ],
+        "v": 25.0,
+        "a": 3.73,
+        "n": "Ford F150 PICKUP 4WD HEV 3.5L: EPA lists a 3.73 axle and 25.0 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 PICKUP TREMOR 4WD 3.5L, 3.73 axle (2026)"
+        ],
+        "v": 24.9,
+        "a": 3.73,
+        "n": "Ford F150 PICKUP TREMOR 4WD 3.5L: EPA lists a 3.73 axle and 24.9 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 Raptor 3.5L, 4.10 axle (2026)"
+        ],
+        "v": 26.4,
+        "a": 4.1,
+        "n": "Ford F150 Raptor 3.5L: EPA lists a 4.10 axle and 26.4 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 Raptor R 5.2L, 4.10 axle (2027)"
+        ],
+        "v": 24.6,
+        "a": 4.1,
+        "n": "Ford F150 Raptor R 5.2L: EPA lists a 4.10 axle and 24.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "MAVERICK AWD 2.0L, 3.81 axle (2026)"
+        ],
+        "v": 28.6,
+        "a": 3.81,
+        "n": "Ford MAVERICK AWD 2.0L: EPA lists a 3.81 axle and 28.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "MAVERICK LOBO AWD 2.0L, 3.81 axle (2026)"
+        ],
+        "v": 28.4,
+        "a": 3.81,
+        "n": "Ford MAVERICK LOBO AWD 2.0L: EPA lists a 3.81 axle and 28.4 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "RANGER 2WD 2.3L, 3.73 axle (2026)"
+        ],
+        "v": 26.5,
+        "a": 3.73,
+        "n": "Ford RANGER 2WD 2.3L: EPA lists a 3.73 axle and 26.5 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "RANGER 4WD 2.3L, 3.73 axle (2026)"
+        ],
+        "v": 26.5,
+        "a": 3.73,
+        "n": "Ford RANGER 4WD 2.3L: EPA lists a 3.73 axle and 26.5 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "Ranger 4WD 2.7L, 3.73 axle (2026)"
+        ],
+        "v": 26.5,
+        "a": 3.73,
+        "n": "Ford Ranger 4WD 2.7L: EPA lists a 3.73 axle and 26.5 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ford",
+          "RANGER RAPTOR 4WD 3.0L, 4.27 axle (2026)"
+        ],
+        "v": 28.8,
+        "a": 4.27,
+        "n": "Ford RANGER RAPTOR 4WD 3.0L: EPA lists a 4.27 axle and 28.8 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "GMC",
+          "ACADIA AWD 2.5L, 3.49 axle (2027)"
+        ],
+        "v": 23.6,
+        "a": 3.49,
+        "n": "GMC ACADIA AWD 2.5L: EPA lists a 3.49 axle and 23.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "GMC",
+          "CANYON 4WD MUD TERRAIN TIRES 2.7L, 3.42 axle (2026)"
+        ],
+        "v": 25.6,
+        "a": 3.42,
+        "n": "GMC CANYON 4WD MUD TERRAIN TIRES 2.7L: EPA lists a 3.42 axle and 25.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 2WD 2.7L, 3.42 axle (2026)"
+        ],
+        "v": 23.3,
+        "a": 3.42,
+        "n": "GMC SIERRA 2WD 2.7L: EPA lists a 3.42 axle and 23.3 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 2WD 5.7L, 3.23 axle (2027)"
+        ],
+        "v": 21.6,
+        "a": 3.23,
+        "n": "GMC SIERRA 2WD 5.7L: EPA lists a 3.23 axle and 21.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD 2.7L, 3.42 axle (2026)"
+        ],
+        "v": 23.3,
+        "a": 3.42,
+        "n": "GMC SIERRA 4WD 2.7L: EPA lists a 3.42 axle and 23.3 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD 3.0L diesel, 3.23 axle (2026)"
+        ],
+        "v": 21.7,
+        "a": 3.23,
+        "n": "GMC SIERRA 4WD 3.0L: EPA lists a 3.23 axle and 21.7 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD 5.3L, 3.23 axle (2026)"
+        ],
+        "v": 21.6,
+        "a": 3.23,
+        "n": "GMC SIERRA 4WD 5.3L: EPA lists a 3.23 axle and 21.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD 5.7L, 3.23 axle (2027)"
+        ],
+        "v": 21.6,
+        "a": 3.23,
+        "n": "GMC SIERRA 4WD 5.7L: EPA lists a 3.23 axle and 21.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD 6.2L, 3.23 axle (2026)"
+        ],
+        "v": 21.8,
+        "a": 3.23,
+        "n": "GMC SIERRA 4WD 6.2L: EPA lists a 3.23 axle and 21.8 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD 6.6L, 3.23 axle (2027)"
+        ],
+        "v": 21.8,
+        "a": 3.23,
+        "n": "GMC SIERRA 4WD 6.6L: EPA lists a 3.23 axle and 21.8 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD AT4X 3.0L diesel, 3.23 axle (2026)"
+        ],
+        "v": 21.4,
+        "a": 3.23,
+        "n": "GMC SIERRA 4WD AT4X 3.0L: EPA lists a 3.23 axle and 21.4 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD AT4X 6.2L, 3.23 axle (2026)"
+        ],
+        "v": 21.4,
+        "a": 3.23,
+        "n": "GMC SIERRA 4WD AT4X 6.2L: EPA lists a 3.23 axle and 21.4 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD AT4X 6.6L, 3.23 axle (2027)"
+        ],
+        "v": 20.4,
+        "a": 3.23,
+        "n": "GMC SIERRA 4WD AT4X 6.6L: EPA lists a 3.23 axle and 20.4 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD CAB CHASSIS 5.3L, 3.23 axle (2026)"
+        ],
+        "v": 22.5,
+        "a": 3.23,
+        "n": "GMC SIERRA 4WD CAB CHASSIS 5.3L: EPA lists a 3.23 axle and 22.5 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD MUD TERRAIN TIRES 3.0L diesel, 3.23 axle (2026)"
+        ],
+        "v": 21.9,
+        "a": 3.23,
+        "n": "GMC SIERRA 4WD MUD TERRAIN TIRES 3.0L: EPA lists a 3.23 axle and 21.9 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD MUD TERRAIN TIRES 5.3L, 3.23 axle (2026)"
+        ],
+        "v": 22.2,
+        "a": 3.23,
+        "n": "GMC SIERRA 4WD MUD TERRAIN TIRES 5.3L: EPA lists a 3.23 axle and 22.2 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD MUD TERRAIN TIRES 5.7L, 3.23 axle (2027)"
+        ],
+        "v": 21.1,
+        "a": 3.23,
+        "n": "GMC SIERRA 4WD MUD TERRAIN TIRES 5.7L: EPA lists a 3.23 axle and 21.1 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "GMC",
+          "YUKON XL 2WD 6.2L, 3.23 axle (2027)"
+        ],
+        "v": 21.8,
+        "a": 3.23,
+        "n": "GMC YUKON XL 2WD 6.2L: EPA lists a 3.23 axle and 21.8 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Honda",
+          "PASSPORT AWD 3.5L, 4.17 axle (2027)"
+        ],
+        "v": 32.5,
+        "a": 4.17,
+        "n": "Honda PASSPORT AWD 3.5L: EPA lists a 4.17 axle and 32.5 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Honda",
+          "Passport AWD Trailsport 3.5L, 4.17 axle (2027)"
+        ],
+        "v": 24.7,
+        "a": 4.17,
+        "n": "Honda Passport AWD Trailsport 3.5L: EPA lists a 4.17 axle and 24.7 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Honda",
+          "Pilot AWD 3.5L, 4.17 axle (2026)"
+        ],
+        "v": 29.7,
+        "a": 4.17,
+        "n": "Honda Pilot AWD 3.5L: EPA lists a 4.17 axle and 29.7 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Honda",
+          "Pilot AWD Touring/Elite/Black 3.5L, 4.17 axle (2026)"
+        ],
+        "v": 29.7,
+        "a": 4.17,
+        "n": "Honda Pilot AWD Touring/Elite/Black 3.5L: EPA lists a 4.17 axle and 29.7 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Honda",
+          "Pilot AWD TRAILSPORT 3.5L, 4.17 axle (2026)"
+        ],
+        "v": 29.7,
+        "a": 4.17,
+        "n": "Honda Pilot AWD TRAILSPORT 3.5L: EPA lists a 4.17 axle and 29.7 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Honda",
+          "Pilot FWD 3.5L, 4.17 axle (2026)"
+        ],
+        "v": 29.7,
+        "a": 4.17,
+        "n": "Honda Pilot FWD 3.5L: EPA lists a 4.17 axle and 29.7 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Honda",
+          "RIDGELINE AWD 3.5L, 4.33 axle (2026)"
+        ],
+        "v": 24.6,
+        "a": 4.33,
+        "n": "Honda RIDGELINE AWD 3.5L: EPA lists a 4.33 axle and 24.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Honda",
+          "RIDGELINE AWD TRAILSPORT 3.5L, 4.33 axle (2026)"
+        ],
+        "v": 24.6,
+        "a": 4.33,
+        "n": "Honda RIDGELINE AWD TRAILSPORT 3.5L: EPA lists a 4.33 axle and 24.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Palisade 3.5L, 3.51 axle (2027)"
+        ],
+        "v": 26.2,
+        "a": 3.51,
+        "n": "Hyundai Palisade 3.5L: EPA lists a 3.51 axle and 26.2 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Palisade 3.5L, 3.65 axle (2027)"
+        ],
+        "v": 27.2,
+        "a": 3.65,
+        "n": "Hyundai Palisade 3.5L: EPA lists a 3.65 axle and 27.2 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Palisade Hybrid 2.5L, 3.76 axle (2027)"
+        ],
+        "v": 34.2,
+        "a": 3.76,
+        "n": "Hyundai Palisade Hybrid 2.5L: EPA lists a 3.76 axle and 34.2 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Santa Cruz 2.5L, 3.51 axle (2027)"
+        ],
+        "v": 27.0,
+        "a": 3.51,
+        "n": "Hyundai Santa Cruz 2.5L: EPA lists a 3.51 axle and 27.0 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Santa Cruz 2.5L, 4.08 axle (2027)"
+        ],
+        "v": 30.3,
+        "a": 4.08,
+        "n": "Hyundai Santa Cruz 2.5L: EPA lists a 4.08 axle and 30.3 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Santa Fe 2.5L, 3.51 axle (2027)"
+        ],
+        "v": 27.1,
+        "a": 3.51,
+        "n": "Hyundai Santa Fe 2.5L: EPA lists a 3.51 axle and 27.1 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Hyundai",
+          "SANTA FE HYBRID 1.6L, 3.51 axle (2027)"
+        ],
+        "v": 32.3,
+        "a": 3.51,
+        "n": "Hyundai SANTA FE HYBRID 1.6L: EPA lists a 3.51 axle and 32.3 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Gladiator 4X4 3.6L, 3.73 axle (2027)"
+        ],
+        "v": 27.6,
+        "a": 3.73,
+        "n": "Jeep Gladiator 4X4 3.6L: EPA lists a 3.73 axle and 27.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Gladiator Pickup 4x4 3.6L, 3.73 axle (2027)"
+        ],
+        "v": 27.7,
+        "a": 3.73,
+        "n": "Jeep Gladiator Pickup 4x4 3.6L: EPA lists a 3.73 axle and 27.7 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Grand Cherokee 4xe 2.0L, 3.70 axle (2026)"
+        ],
+        "v": 28.3,
+        "a": 3.7,
+        "n": "Jeep Grand Cherokee 4xe 2.0L: EPA lists a 3.70 axle and 28.3 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Grand Cherokee L 4X2 3.6L, 3.45 axle (2027)"
+        ],
+        "v": 26.4,
+        "a": 3.45,
+        "n": "Jeep Grand Cherokee L 4X2 3.6L: EPA lists a 3.45 axle and 26.4 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Grand Cherokee L 4X4 2.0L, 3.70 axle (2027)"
+        ],
+        "v": 27.1,
+        "a": 3.7,
+        "n": "Jeep Grand Cherokee L 4X4 2.0L: EPA lists a 3.70 axle and 27.1 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Grand Cherokee L 4X4 3.6L, 3.45 axle (2027)"
+        ],
+        "v": 26.4,
+        "a": 3.45,
+        "n": "Jeep Grand Cherokee L 4X4 3.6L: EPA lists a 3.45 axle and 26.4 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Grand Wagoneer 4x2 3.0L, 3.55 axle (2027)"
+        ],
+        "v": 24.8,
+        "a": 3.55,
+        "n": "Jeep Grand Wagoneer 4x2 3.0L: EPA lists a 3.55 axle and 24.8 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Grand Wagoneer 4x4 3.0L, 3.55 axle (2027)"
+        ],
+        "v": 24.9,
+        "a": 3.55,
+        "n": "Jeep Grand Wagoneer 4x4 3.0L: EPA lists a 3.55 axle and 24.9 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Grand Wagoneer 4x4 3.0L, 3.92 axle (2027)"
+        ],
+        "v": 28.0,
+        "a": 3.92,
+        "n": "Jeep Grand Wagoneer 4x4 3.0L: EPA lists a 3.92 axle and 28.0 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Wagoneer 4x2 3.0L, 3.55 axle (2026)"
+        ],
+        "v": 26.0,
+        "a": 3.55,
+        "n": "Jeep Wagoneer 4x2 3.0L: EPA lists a 3.55 axle and 26.0 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Wrangler 4dr 4X4 2.0L, 3.45 axle (2027)"
+        ],
+        "v": 25.5,
+        "a": 3.45,
+        "n": "Jeep Wrangler 4dr 4X4 2.0L: EPA lists a 3.45 axle and 25.5 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Wrangler 4dr 4X4 3.6L, 3.45 axle (2027)"
+        ],
+        "v": 25.0,
+        "a": 3.45,
+        "n": "Jeep Wrangler 4dr 4X4 3.6L: EPA lists a 3.45 axle and 25.0 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Wrangler 4dr 4X4 6.4L, 4.56 axle (2027)"
+        ],
+        "v": 30.8,
+        "a": 4.56,
+        "n": "Jeep Wrangler 4dr 4X4 6.4L: EPA lists a 4.56 axle and 30.8 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Wrangler 4dr 4xe 2.0L, 3.73 axle (2026)"
+        ],
+        "v": 27.3,
+        "a": 3.73,
+        "n": "Jeep Wrangler 4dr 4xe 2.0L: EPA lists a 3.73 axle and 27.3 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Jeep",
+          "Wrangler Unlimited 4X4 3.6L, 3.45 axle (2027)"
+        ],
+        "v": 27.5,
+        "a": 3.45,
+        "n": "Jeep Wrangler Unlimited 4X4 3.6L: EPA lists a 3.45 axle and 27.5 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Kia",
+          "Telluride 2.5L, 3.51 axle (2027)"
+        ],
+        "v": 26.2,
+        "a": 3.51,
+        "n": "Kia Telluride 2.5L: EPA lists a 3.51 axle and 26.2 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Kia",
+          "Telluride Hybrid 2.5L, 3.76 axle (2027)"
+        ],
+        "v": 34.2,
+        "a": 3.76,
+        "n": "Kia Telluride Hybrid 2.5L: EPA lists a 3.76 axle and 34.2 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 2WD PLATINUM RESERVE 3.5L, 3.36 axle (2026)"
+        ],
+        "v": 21.1,
+        "a": 3.36,
+        "n": "Nissan ARMADA 2WD PLATINUM RESERVE 3.5L: EPA lists a 3.36 axle and 21.1 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 2WD SL 3.5L, 3.36 axle (2027)"
+        ],
+        "v": 21.0,
+        "a": 3.36,
+        "n": "Nissan ARMADA 2WD SL 3.5L: EPA lists a 3.36 axle and 21.0 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 2WD SV 3.5L, 3.36 axle (2027)"
+        ],
+        "v": 21.3,
+        "a": 3.36,
+        "n": "Nissan ARMADA 2WD SV 3.5L: EPA lists a 3.36 axle and 21.3 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 4WD PLATINUM RESERVE 3.5L, 3.36 axle (2027)"
+        ],
+        "v": 21.1,
+        "a": 3.36,
+        "n": "Nissan ARMADA 4WD PLATINUM RESERVE 3.5L: EPA lists a 3.36 axle and 21.1 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 4WD PRO4X 3.5L, 3.36 axle (2027)"
+        ],
+        "v": 21.0,
+        "a": 3.36,
+        "n": "Nissan ARMADA 4WD PRO4X 3.5L: EPA lists a 3.36 axle and 21.0 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 4WD SL 3.5L, 3.36 axle (2027)"
+        ],
+        "v": 21.0,
+        "a": 3.36,
+        "n": "Nissan ARMADA 4WD SL 3.5L: EPA lists a 3.36 axle and 21.0 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 4WD SV 3.5L, 3.36 axle (2026)"
+        ],
+        "v": 21.3,
+        "a": 3.36,
+        "n": "Nissan ARMADA 4WD SV 3.5L: EPA lists a 3.36 axle and 21.3 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 2WD S 3.8L, 3.69 axle (2027)"
+        ],
+        "v": 25.2,
+        "a": 3.69,
+        "n": "Nissan FRONTIER 2WD S 3.8L: EPA lists a 3.69 axle and 25.2 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 2WD SV 3.8L, 3.69 axle (2027)"
+        ],
+        "v": 25.6,
+        "a": 3.69,
+        "n": "Nissan FRONTIER 2WD SV 3.8L: EPA lists a 3.69 axle and 25.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 4WD LIFTED PRO-4X 3.8L, 3.69 axle (2026)"
+        ],
+        "v": 24.6,
+        "a": 3.69,
+        "n": "Nissan FRONTIER 4WD LIFTED PRO-4X 3.8L: EPA lists a 3.69 axle and 24.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 4WD PRO-4X 3.8L, 3.69 axle (2027)"
+        ],
+        "v": 24.6,
+        "a": 3.69,
+        "n": "Nissan FRONTIER 4WD PRO-4X 3.8L: EPA lists a 3.69 axle and 24.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 4WD PRO-4X R 3.8L, 3.69 axle (2027)"
+        ],
+        "v": 24.6,
+        "a": 3.69,
+        "n": "Nissan FRONTIER 4WD PRO-4X R 3.8L: EPA lists a 3.69 axle and 24.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 4WD SL 3.8L, 3.69 axle (2026)"
+        ],
+        "v": 25.6,
+        "a": 3.69,
+        "n": "Nissan FRONTIER 4WD SL 3.8L: EPA lists a 3.69 axle and 25.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 4WD SV 3.8L, 3.69 axle (2027)"
+        ],
+        "v": 25.6,
+        "a": 3.69,
+        "n": "Nissan FRONTIER 4WD SV 3.8L: EPA lists a 3.69 axle and 25.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Nissan",
+          "PATHFINDER 4WD ROCK CREEK 3.5L, 4.33 axle (2027)"
+        ],
+        "v": 23.6,
+        "a": 4.33,
+        "n": "Nissan PATHFINDER 4WD ROCK CREEK 3.5L: EPA lists a 4.33 axle and 23.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Nissan",
+          "PATHFINDER 4WD S 3.5L, 4.33 axle (2027)"
+        ],
+        "v": 24.0,
+        "a": 4.33,
+        "n": "Nissan PATHFINDER 4WD S 3.5L: EPA lists a 4.33 axle and 24.0 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Nissan",
+          "PATHFINDER 4WD SL/PLATINUM PLATINUM 3.5L, 4.33 axle (2027)"
+        ],
+        "v": 23.9,
+        "a": 4.33,
+        "n": "Nissan PATHFINDER 4WD SL/PLATINUM PLATINUM 3.5L: EPA lists a 4.33 axle and 23.9 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Nissan",
+          "PATHFINDER 4WD SL/PLATINUM SL 3.5L, 4.33 axle (2027)"
+        ],
+        "v": 24.0,
+        "a": 4.33,
+        "n": "Nissan PATHFINDER 4WD SL/PLATINUM SL 3.5L: EPA lists a 4.33 axle and 24.0 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ram",
+          "1500 4X2 3.6L, 3.21 axle (2027)"
+        ],
+        "v": 23.5,
+        "a": 3.21,
+        "n": "Ram 1500 4X2 3.6L: EPA lists a 3.21 axle and 23.5 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ram",
+          "1500 4X2 5.7L, 3.21 axle (2027)"
+        ],
+        "v": 23.6,
+        "a": 3.21,
+        "n": "Ram 1500 4X2 5.7L: EPA lists a 3.21 axle and 23.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ram",
+          "1500 4X4 3.0L, 3.55 axle (2027)"
+        ],
+        "v": 25.9,
+        "a": 3.55,
+        "n": "Ram 1500 4X4 3.0L: EPA lists a 3.55 axle and 25.9 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ram",
+          "1500 4X4 3.6L, 3.21 axle (2027)"
+        ],
+        "v": 23.5,
+        "a": 3.21,
+        "n": "Ram 1500 4X4 3.6L: EPA lists a 3.21 axle and 23.5 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ram",
+          "1500 4X4 3.6L, 3.55 axle (2027)"
+        ],
+        "v": 24.9,
+        "a": 3.55,
+        "n": "Ram 1500 4X4 3.6L: EPA lists a 3.55 axle and 24.9 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ram",
+          "1500 4X4 5.7L, 3.21 axle (2027)"
+        ],
+        "v": 23.4,
+        "a": 3.21,
+        "n": "Ram 1500 4X4 5.7L: EPA lists a 3.21 axle and 23.4 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ram",
+          "1500 RHO 4x4 3.0L, 3.92 axle (2027)"
+        ],
+        "v": 26.2,
+        "a": 3.92,
+        "n": "Ram 1500 RHO 4x4 3.0L: EPA lists a 3.92 axle and 26.2 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Ram",
+          "1500 TRX 4x4 6.2L, 3.55 axle (2027)"
+        ],
+        "v": 23.7,
+        "a": 3.55,
+        "n": "Ram 1500 TRX 4x4 6.2L: EPA lists a 3.55 axle and 23.7 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Subaru",
+          "FORESTER SPORT/TOURING AWD 2.5L, 3.70 axle (2027)"
+        ],
+        "v": 23.7,
+        "a": 3.7,
+        "n": "Subaru FORESTER SPORT/TOURING AWD 2.5L: EPA lists a 3.70 axle and 23.7 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Subaru",
+          "FORESTER WILDERNESS AWD 2.5L, 4.11 axle (2027)"
+        ],
+        "v": 24.7,
+        "a": 4.11,
+        "n": "Subaru FORESTER WILDERNESS AWD 2.5L: EPA lists a 4.11 axle and 24.7 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Subaru",
+          "OUTBACK AWD 2.4L, 4.11 axle (2027)"
+        ],
+        "v": 23.4,
+        "a": 4.11,
+        "n": "Subaru OUTBACK AWD 2.4L: EPA lists a 4.11 axle and 23.4 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Subaru",
+          "OUTBACK AWD 2.5L, 4.11 axle (2027)"
+        ],
+        "v": 25.3,
+        "a": 4.11,
+        "n": "Subaru OUTBACK AWD 2.5L: EPA lists a 4.11 axle and 25.3 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Subaru",
+          "OUTBACK WILDERNESS AWD 2.4L, 4.11 axle (2027)"
+        ],
+        "v": 25.7,
+        "a": 4.11,
+        "n": "Subaru OUTBACK WILDERNESS AWD 2.4L: EPA lists a 4.11 axle and 25.7 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Toyota",
+          "4RUNNER 2WD 2.4L, 3.58 axle (2027)"
+        ],
+        "v": 25.6,
+        "a": 3.58,
+        "n": "Toyota 4RUNNER 2WD 2.4L: EPA lists a 3.58 axle and 25.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Toyota",
+          "4RUNNER 4WD 2.4L, 3.58 axle (2027)"
+        ],
+        "v": 25.6,
+        "a": 3.58,
+        "n": "Toyota 4RUNNER 4WD 2.4L: EPA lists a 3.58 axle and 25.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Toyota",
+          "GRAND HIGHLANDER AWD LE/XLE 2.4L, 3.33 axle (2027)"
+        ],
+        "v": 25.0,
+        "a": 3.33,
+        "n": "Toyota GRAND HIGHLANDER AWD LE/XLE 2.4L: EPA lists a 3.33 axle and 25.0 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Toyota",
+          "GRAND HIGHLANDER AWD LIMITED/PLATINUM 2.4L, 3.33 axle (2027)"
+        ],
+        "v": 25.4,
+        "a": 3.33,
+        "n": "Toyota GRAND HIGHLANDER AWD LIMITED/PLATINUM 2.4L: EPA lists a 3.33 axle and 25.4 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Toyota",
+          "GRAND HIGHLANDER HYBRID AWD 2.4L, 3.74 axle (2027)"
+        ],
+        "v": 28.4,
+        "a": 3.74,
+        "n": "Toyota GRAND HIGHLANDER HYBRID AWD 2.4L: EPA lists a 3.74 axle and 28.4 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Toyota",
+          "GRAND HIGHLANDER LE/XLE 2.4L, 3.33 axle (2027)"
+        ],
+        "v": 25.0,
+        "a": 3.33,
+        "n": "Toyota GRAND HIGHLANDER LE/XLE 2.4L: EPA lists a 3.33 axle and 25.0 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Toyota",
+          "GRAND HIGHLANDER LIMITED 2.4L, 3.33 axle (2027)"
+        ],
+        "v": 25.4,
+        "a": 3.33,
+        "n": "Toyota GRAND HIGHLANDER LIMITED 2.4L: EPA lists a 3.33 axle and 25.4 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Toyota",
+          "HIGHLANDER AWD 2.4L, 3.33 axle (2026)"
+        ],
+        "v": 26.3,
+        "a": 3.33,
+        "n": "Toyota HIGHLANDER AWD 2.4L: EPA lists a 3.33 axle and 26.3 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Toyota",
+          "LAND CRUISER 2.4L, 3.58 axle (2027)"
+        ],
+        "v": 25.2,
+        "a": 3.58,
+        "n": "Toyota LAND CRUISER 2.4L: EPA lists a 3.58 axle and 25.2 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Toyota",
+          "SEQUOIA 2WD 3.4L, 3.31 axle (2026)"
+        ],
+        "v": 21.6,
+        "a": 3.31,
+        "n": "Toyota SEQUOIA 2WD 3.4L: EPA lists a 3.31 axle and 21.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Toyota",
+          "SEQUOIA 4WD 3.4L, 3.31 axle (2027)"
+        ],
+        "v": 21.6,
+        "a": 3.31,
+        "n": "Toyota SEQUOIA 4WD 3.4L: EPA lists a 3.31 axle and 21.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Toyota",
+          "TACOMA 2WD 2.4L, 3.58 axle (2027)"
+        ],
+        "v": 26.9,
+        "a": 3.58,
+        "n": "Toyota TACOMA 2WD 2.4L: EPA lists a 3.58 axle and 26.9 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Toyota",
+          "TACOMA 4WD 2.4L, 3.58 axle (2027)"
+        ],
+        "v": 26.9,
+        "a": 3.58,
+        "n": "Toyota TACOMA 4WD 2.4L: EPA lists a 3.58 axle and 26.9 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Toyota",
+          "TACOMA 4WD 2.4L, 4.30 axle (2027)"
+        ],
+        "v": 30.9,
+        "a": 4.3,
+        "n": "Toyota TACOMA 4WD 2.4L: EPA lists a 4.30 axle and 30.9 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Toyota",
+          "TACOMA HYBRID 4WD 2.4L, 3.58 axle (2027)"
+        ],
+        "v": 24.7,
+        "a": 3.58,
+        "n": "Toyota TACOMA HYBRID 4WD 2.4L: EPA lists a 3.58 axle and 24.7 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Toyota",
+          "TUNDRA 2WD 3.4L, 3.31 axle (2027)"
+        ],
+        "v": 21.6,
+        "a": 3.31,
+        "n": "Toyota TUNDRA 2WD 3.4L: EPA lists a 3.31 axle and 21.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Toyota",
+          "TUNDRA 4WD 3.4L, 3.31 axle (2027)"
+        ],
+        "v": 21.6,
+        "a": 3.31,
+        "n": "Toyota TUNDRA 4WD 3.4L: EPA lists a 3.31 axle and 21.6 engine rpm per mph in top gear."
+      },
+      {
+        "k": [
+          "Toyota",
+          "TUNDRA 4WD PRO 3.4L, 3.31 axle (2027)"
+        ],
+        "v": 21.6,
+        "a": 3.31,
+        "n": "Toyota TUNDRA 4WD PRO 3.4L: EPA lists a 3.31 axle and 21.6 engine rpm per mph in top gear."
+      }
+    ],
+    "levels": [
+      "Truck or SUV: make",
+      "Model, engine and axle (model year)"
+    ],
+    "start": [
+      "Ford",
+      "F150 PICKUP 4WD 5.0L, 3.31 axle (2026)"
+    ],
+    "selects": [
+      {
+        "id": "o",
+        "label": "Old tire",
+        "options": [
+          {
+            "value": 24.878,
+            "label": "205/55R16 (24.9 in)"
+          },
+          {
+            "value": 24.98,
+            "label": "195/65R15 (25.0 in)"
+          },
+          {
+            "value": 26.311,
+            "label": "215/55R17 (26.3 in)"
+          },
+          {
+            "value": 27.252,
+            "label": "235/50R18 (27.3 in)"
+          },
+          {
+            "value": 28.516,
+            "label": "225/65R17 (28.5 in)"
+          },
+          {
+            "value": 29.102,
+            "label": "235/60R18 (29.1 in)"
+          },
+          {
+            "value": 29.287,
+            "label": "225/75R16 (29.3 in)"
+          },
+          {
+            "value": 30.028,
+            "label": "235/65R18 (30.0 in)"
+          },
+          {
+            "value": 30.433,
+            "label": "265/50R20 (30.4 in)"
+          },
+          {
+            "value": 30.469,
+            "label": "245/75R16 (30.5 in)"
+          },
+          {
+            "value": 30.504,
+            "label": "245/70R17 (30.5 in)"
+          },
+          {
+            "value": 30.52,
+            "label": "265/60R18 (30.5 in)"
+          },
+          {
+            "value": 30.606,
+            "label": "265/70R16 (30.6 in)"
+          },
+          {
+            "value": 31.0,
+            "label": "31x10.50 (31.0 in)"
+          },
+          {
+            "value": 31.055,
+            "label": "255/70R17 (31.1 in)"
+          },
+          {
+            "value": 31.563,
+            "label": "265/65R18 (31.6 in)"
+          },
+          {
+            "value": 31.606,
+            "label": "265/70R17 (31.6 in)"
+          },
+          {
+            "value": 31.65,
+            "label": "265/75R16 (31.6 in)"
+          },
+          {
+            "value": 31.803,
+            "label": "235/80R17 (31.8 in)"
+          },
+          {
+            "value": 31.909,
+            "label": "275/55R20 (31.9 in)"
+          },
+          {
+            "value": 32.0,
+            "label": "32x11.50 (32.0 in)"
+          },
+          {
+            "value": 32.055,
+            "label": "255/70R18 (32.1 in)"
+          },
+          {
+            "value": 32.075,
+            "label": "275/65R18 (32.1 in)",
+            "selected": true
+          },
+          {
+            "value": 32.098,
+            "label": "285/45R22 (32.1 in)"
+          },
+          {
+            "value": 32.343,
+            "label": "285/55R20 (32.3 in)"
+          },
+          {
+            "value": 32.587,
+            "label": "285/65R18 (32.6 in)"
+          },
+          {
+            "value": 32.606,
+            "label": "265/70R18 (32.6 in)"
+          },
+          {
+            "value": 32.709,
+            "label": "285/70R17 (32.7 in)"
+          },
+          {
+            "value": 32.827,
+            "label": "275/50R22 (32.8 in)"
+          },
+          {
+            "value": 32.831,
+            "label": "285/75R16 (32.8 in)"
+          },
+          {
+            "value": 32.992,
+            "label": "275/60R20 (33.0 in)"
+          },
+          {
+            "value": 33.0,
+            "label": "33x12.50 (33.0 in)"
+          },
+          {
+            "value": 33.063,
+            "label": "255/80R17 (33.1 in)"
+          },
+          {
+            "value": 33.157,
+            "label": "275/70R18 (33.2 in)"
+          },
+          {
+            "value": 33.209,
+            "label": "305/55R20 (33.2 in)"
+          },
+          {
+            "value": 33.26,
+            "label": "295/70R17 (33.3 in)"
+          },
+          {
+            "value": 33.61,
+            "label": "305/65R18 (33.6 in)"
+          },
+          {
+            "value": 33.709,
+            "label": "285/70R18 (33.7 in)"
+          },
+          {
+            "value": 33.831,
+            "label": "285/75R17 (33.8 in)"
+          },
+          {
+            "value": 33.937,
+            "label": "295/60R20 (33.9 in)"
+          },
+          {
+            "value": 34.0,
+            "label": "34x12.50 (34.0 in)"
+          },
+          {
+            "value": 34.26,
+            "label": "295/70R18 (34.3 in)"
+          },
+          {
+            "value": 34.362,
+            "label": "315/70R17 (34.4 in)"
+          },
+          {
+            "value": 35.0,
+            "label": "35x12.50 (35.0 in)"
+          },
+          {
+            "value": 37.0,
+            "label": "37x12.50 (37.0 in)"
+          },
+          {
+            "value": 38.0,
+            "label": "38x13.50 (38.0 in)"
+          },
+          {
+            "value": 40.0,
+            "label": "40x13.50 (40.0 in)"
+          }
+        ]
+      },
+      {
+        "id": "n",
+        "label": "New tire",
+        "options": [
+          {
+            "value": 24.878,
+            "label": "205/55R16 (24.9 in)"
+          },
+          {
+            "value": 24.98,
+            "label": "195/65R15 (25.0 in)"
+          },
+          {
+            "value": 26.311,
+            "label": "215/55R17 (26.3 in)"
+          },
+          {
+            "value": 27.252,
+            "label": "235/50R18 (27.3 in)"
+          },
+          {
+            "value": 28.516,
+            "label": "225/65R17 (28.5 in)"
+          },
+          {
+            "value": 29.102,
+            "label": "235/60R18 (29.1 in)"
+          },
+          {
+            "value": 29.287,
+            "label": "225/75R16 (29.3 in)"
+          },
+          {
+            "value": 30.028,
+            "label": "235/65R18 (30.0 in)"
+          },
+          {
+            "value": 30.433,
+            "label": "265/50R20 (30.4 in)"
+          },
+          {
+            "value": 30.469,
+            "label": "245/75R16 (30.5 in)"
+          },
+          {
+            "value": 30.504,
+            "label": "245/70R17 (30.5 in)"
+          },
+          {
+            "value": 30.52,
+            "label": "265/60R18 (30.5 in)"
+          },
+          {
+            "value": 30.606,
+            "label": "265/70R16 (30.6 in)"
+          },
+          {
+            "value": 31.0,
+            "label": "31x10.50 (31.0 in)"
+          },
+          {
+            "value": 31.055,
+            "label": "255/70R17 (31.1 in)"
+          },
+          {
+            "value": 31.563,
+            "label": "265/65R18 (31.6 in)"
+          },
+          {
+            "value": 31.606,
+            "label": "265/70R17 (31.6 in)"
+          },
+          {
+            "value": 31.65,
+            "label": "265/75R16 (31.6 in)"
+          },
+          {
+            "value": 31.803,
+            "label": "235/80R17 (31.8 in)"
+          },
+          {
+            "value": 31.909,
+            "label": "275/55R20 (31.9 in)"
+          },
+          {
+            "value": 32.0,
+            "label": "32x11.50 (32.0 in)"
+          },
+          {
+            "value": 32.055,
+            "label": "255/70R18 (32.1 in)"
+          },
+          {
+            "value": 32.075,
+            "label": "275/65R18 (32.1 in)"
+          },
+          {
+            "value": 32.098,
+            "label": "285/45R22 (32.1 in)"
+          },
+          {
+            "value": 32.343,
+            "label": "285/55R20 (32.3 in)"
+          },
+          {
+            "value": 32.587,
+            "label": "285/65R18 (32.6 in)"
+          },
+          {
+            "value": 32.606,
+            "label": "265/70R18 (32.6 in)"
+          },
+          {
+            "value": 32.709,
+            "label": "285/70R17 (32.7 in)"
+          },
+          {
+            "value": 32.827,
+            "label": "275/50R22 (32.8 in)"
+          },
+          {
+            "value": 32.831,
+            "label": "285/75R16 (32.8 in)"
+          },
+          {
+            "value": 32.992,
+            "label": "275/60R20 (33.0 in)"
+          },
+          {
+            "value": 33.0,
+            "label": "33x12.50 (33.0 in)"
+          },
+          {
+            "value": 33.063,
+            "label": "255/80R17 (33.1 in)"
+          },
+          {
+            "value": 33.157,
+            "label": "275/70R18 (33.2 in)"
+          },
+          {
+            "value": 33.209,
+            "label": "305/55R20 (33.2 in)"
+          },
+          {
+            "value": 33.26,
+            "label": "295/70R17 (33.3 in)"
+          },
+          {
+            "value": 33.61,
+            "label": "305/65R18 (33.6 in)"
+          },
+          {
+            "value": 33.709,
+            "label": "285/70R18 (33.7 in)"
+          },
+          {
+            "value": 33.831,
+            "label": "285/75R17 (33.8 in)"
+          },
+          {
+            "value": 33.937,
+            "label": "295/60R20 (33.9 in)"
+          },
+          {
+            "value": 34.0,
+            "label": "34x12.50 (34.0 in)"
+          },
+          {
+            "value": 34.26,
+            "label": "295/70R18 (34.3 in)"
+          },
+          {
+            "value": 34.362,
+            "label": "315/70R17 (34.4 in)"
+          },
+          {
+            "value": 35.0,
+            "label": "35x12.50 (35.0 in)",
+            "selected": true
+          },
+          {
+            "value": 37.0,
+            "label": "37x12.50 (37.0 in)"
+          },
+          {
+            "value": 38.0,
+            "label": "38x13.50 (38.0 in)"
+          },
+          {
+            "value": 40.0,
+            "label": "40x13.50 (40.0 in)"
+          }
+        ]
+      }
+    ],
+    "inputs": [
+      {
+        "id": "a",
+        "label": "Axle ratio now",
+        "value": 3.73,
+        "step": "0.01",
+        "min": 1.5,
+        "max": 8
+      },
+      {
+        "id": "g",
+        "label": "Top gear ratio",
+        "value": 0.64,
+        "step": "0.01",
+        "min": 0.3,
+        "max": 2
+      },
+      {
+        "id": "s",
+        "label": "Speed",
+        "value": 65,
+        "step": "5",
+        "unit": "mph",
+        "min": 5,
+        "max": 120
+      }
+    ],
+    "outs": [
+      {
+        "id": "x",
+        "label": "axle ratio that restores the old rpm",
+        "sum": [
+          [
+            1,
+            "i:a",
+            "i:n",
+            "/i:o"
+          ]
+        ],
+        "digits": 2
+      },
+      {
+        "id": "e",
+        "label": "what your axle acts like on the new tire",
+        "sum": [
+          [
+            1,
+            "i:a",
+            "i:o",
+            "/i:n"
+          ]
+        ],
+        "digits": 2
+      },
+      {
+        "id": "r1",
+        "label": "engine rpm, old tire",
+        "sum": [
+          [
+            336.13,
+            "i:s",
+            "i:a",
+            "i:g",
+            "/i:o"
+          ]
+        ],
+        "digits": 0
+      },
+      {
+        "id": "r2",
+        "label": "engine rpm, new tire",
+        "sum": [
+          [
+            336.13,
+            "i:s",
+            "i:a",
+            "i:g",
+            "/i:n"
+          ]
+        ],
+        "digits": 0
+      },
+      {
+        "id": "m",
+        "label": "true speed when the old speedometer setting shows your speed",
+        "sum": [
+          [
+            1,
+            "i:s",
+            "i:n",
+            "/i:o"
+          ]
+        ],
+        "digits": 1,
+        "suf": " mph"
+      },
+      {
+        "id": "t1",
+        "label": "the truck you picked: rpm as tested by EPA",
+        "sum": [
+          [
+            1,
+            "f:v",
+            "i:s"
+          ]
+        ],
+        "digits": 0
+      },
+      {
+        "id": "t2",
+        "label": "the truck you picked: rpm on the new tire",
+        "sum": [
+          [
+            1,
+            "f:v",
+            "i:s",
+            "i:o",
+            "/i:n"
+          ]
+        ],
+        "digits": 0
+      },
+      {
+        "id": "t3",
+        "label": "the truck you picked: axle ratio that restores rpm",
+        "sum": [
+          [
+            1,
+            "f:a",
+            "i:n",
+            "/i:o"
+          ]
+        ],
+        "digits": 2
+      },
+      {
+        "id": "pv",
+        "label": "the truck you picked: rpm per mph on the new tire",
+        "sum": [
+          [
+            1,
+            "f:v",
+            "i:o",
+            "/i:n"
+          ]
+        ],
+        "digits": 1
+      }
+    ],
+    "lines": [
+      {
+        "show": "f:n"
+      },
+      {
+        "if": [
+          [
+            1,
+            "o:pv"
+          ]
+        ],
+        "op": "<",
+        "than": 20.4,
+        "then": "On the new tire this truck's engine would turn slower than in any 2026-2027 midsize or full-size pickup on EPA's list. The lowest there is 20.4 rpm per mph, or 1,326 rpm at 65 mph."
+      },
+      {
+        "if": [
+          [
+            1,
+            "i:n",
+            "/i:o"
+          ]
+        ],
+        "op": "<",
+        "than": 1,
+        "then": "The new tire is shorter, so the engine turns faster and the ratio that restores the old rpm is a lower number."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "How do you calculate gear ratio for a new tire size?",
+      "content": "<p>Multiply your axle ratio by the new tire diameter, then divide by the old one. The result is the axle ratio that keeps engine speed, and pull in every gear, the same as before.</p><p>For a metric tire, diameter in inches is the wheel size plus 2 × width × height percentage ÷ 25.4. A 275/65R18 comes to 32.1 inches. Sizes such as 37x12.5R17 state the diameter first.</p><p>You need your axle ratio and your top gear ratio for the rpm result. Ford lists 0.64 for tenth gear in both the 2027 F-150 and the automatic 2026 Mustang. Other transmissions differ, so look yours up on the maker's specification sheet.</p>"
+    },
+    {
+      "heading": "What gear ratio do you need for 33, 35 or 37 inch tires?",
+      "content": "<p>It depends on the tire the truck came with. From a 275/65R18, one of the sizes Ford fits to the F-150 4x4, a 3.73 axle needs 3.84 for 33s, 4.07 for 35s and 4.30 for 37s.</p><figure class=\"diagram\"><img src=\"/assets/images/tire-size-gear-ratio-calculator-diagram.webp\" alt=\"Diagram: axle ratio that keeps the rpm of a 3.73 axle on 32.1-inch tires: 3.84 on 33-inch, 4.07 on 35-inch, 4.30 on 37-inch tires. On 35s without new gears, 3.73 acts like 3.42, rpm at 65 mph falls from 1,626 to 1,490, and a 65 mph reading is really 71 mph.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Worked out from nominal tire diameters, for a truck that came on 275/65R18 tires.</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>Axle ratio now</th><th>Needed on 33-inch tires</th><th>Needed on 35-inch tires</th><th>Needed on 37-inch tires</th></tr></thead><tbody><tr><td>3.21</td><td>3.30</td><td>3.50</td><td>3.70</td></tr><tr><td>3.31</td><td>3.41</td><td>3.61</td><td>3.82</td></tr><tr><td>3.55</td><td>3.65</td><td>3.87</td><td>4.10</td></tr><tr><td>3.73</td><td>3.84</td><td>4.07</td><td>4.30</td></tr><tr><td>4.10</td><td>4.22</td><td>4.47</td><td>4.73</td></tr></tbody></table></div><p>Gears come in fixed steps, so you choose the nearest one made for your axle. For a guide to what is common, current pickups on EPA's list use these ratios: 3.21, 3.23, 3.31, 3.42, 3.55, 3.58, 3.69, 3.73, 3.92, 4.10, 4.27, 4.30, 4.33.</p><p>A 33-inch tire is only 3% taller than the stock tire here, which is a small step. On 35s the loss is 8% in every gear. First gear shows it best: 4.70 in the F-150 times a 3.73 axle gives 17.5 to 1, and 35s cut that to 16.1. Our <a href=\"/torque-calculator/\">torque calculator</a> turns that ratio into pull at the wheels.</p>"
+    },
+    {
+      "heading": "What rpm should a truck turn at 65 mph?",
+      "content": "<p>About 1,443 rpm for a full-size pickup and 1,664 for a midsize one. Those are medians over 92 full-size and 35 midsize test trucks from model years 2025-2027 (our analysis of EPA data).</p><div class=\"scroll\"><table><thead><tr><th>Truck</th><th>Axle ratio</th><th>Engine rpm per mph</th><th>rpm at 65 mph</th><th>rpm at 75 mph</th><th>Lab highway MPG</th></tr></thead><tbody><tr><td>2026 Ford F-150 4WD 5.0L</td><td>3.31</td><td>22.8</td><td>1,482</td><td>1,710</td><td>33.5 MPG</td></tr><tr><td>2026 Ford F-150 4WD 5.0L</td><td>3.73</td><td>26.1</td><td>1,696</td><td>1,958</td><td>32.8 MPG</td></tr><tr><td>2026 Chevrolet Silverado 4WD 5.3L</td><td>3.23</td><td>23.1</td><td>1,502</td><td>1,732</td><td>29.8 MPG</td></tr><tr><td>2026 Chevrolet Silverado 4WD 2.7L</td><td>3.42</td><td>24.4</td><td>1,586</td><td>1,830</td><td>31.3 MPG</td></tr><tr><td>2027 Ram 1500 4x4 5.7L</td><td>3.21</td><td>23.4</td><td>1,521</td><td>1,755</td><td>30.5 MPG</td></tr><tr><td>2027 Ram 1500 4x4 3.0L</td><td>3.55</td><td>25.9</td><td>1,684</td><td>1,942</td><td>33.0 MPG</td></tr><tr><td>2027 Toyota Tundra 4WD</td><td>3.31</td><td>21.5</td><td>1,398</td><td>1,612</td><td>31.1 MPG</td></tr><tr><td>2026 Ford Ranger 4WD 2.3L</td><td>3.73</td><td>26.5</td><td>1,722</td><td>1,988</td><td>36.7 MPG</td></tr><tr><td>2026 Chevrolet Colorado 4WD</td><td>3.42</td><td>25.6</td><td>1,664</td><td>1,920</td><td>33.6 MPG</td></tr><tr><td>2027 Toyota Tacoma 4WD, automatic</td><td>3.58</td><td>26.0</td><td>1,690</td><td>1,950</td><td>31.8 MPG</td></tr><tr><td>2027 Toyota Tacoma 4WD, manual</td><td>4.30</td><td>30.9</td><td>2,008</td><td>2,318</td><td>31.6 MPG</td></tr><tr><td>2027 Nissan Frontier 4WD SV</td><td>3.69</td><td>25.6</td><td>1,664</td><td>1,920</td><td>30.1 MPG</td></tr><tr><td>2027 Jeep Gladiator 4x4</td><td>3.73</td><td>27.6</td><td>1,794</td><td>2,070</td><td>29.0 MPG</td></tr></tbody></table></div><p>Two Tacomas show how much gearing can differ within one model. The six-speed manual turns 19% more rpm than this automatic at the same speed.</p><p>Use the table as a check on your plan. If bigger tires drop your truck far under the others here, the engine has less pull left in top gear and the transmission will shift down more often. Lab MPG is higher than the window sticker, so compare trucks with it and do not expect it on the road.</p>"
+    },
+    {
+      "heading": "Do carmakers change the axle ratio when they fit bigger tires?",
+      "content": "<p>Some do and some do not. Ram gives the 1500 RHO a 3.92 axle where the regular 3.0-liter truck has 3.55. The engine then turns almost the same rpm at 65 mph, 1,703 against 1,684.</p><div class=\"scroll\"><table><thead><tr><th>Regular truck → off-road version</th><th>Axle ratio</th><th>Axle change</th><th>Engine rpm per mph</th><th>rpm at 65 mph</th><th>rpm change</th></tr></thead><tbody><tr><td>Ram 1500 3.0L → RHO</td><td>3.55 → 3.92</td><td>+10%</td><td>25.9 → 26.2</td><td>1,684 → 1,703</td><td>+1%</td></tr><tr><td>Ford F-150 2WD 3.5L → Raptor</td><td>3.55 → 4.10</td><td>+15%</td><td>23.8 → 26.4</td><td>1,547 → 1,716</td><td>+11%</td></tr><tr><td>Ford Ranger 2.7L → Ranger Raptor 3.0L</td><td>3.73 → 4.27</td><td>+14%</td><td>26.5 → 28.8</td><td>1,722 → 1,872</td><td>+9%</td></tr><tr><td>Nissan Frontier 4WD SV → PRO-4X</td><td>3.69 → 3.69</td><td>none</td><td>25.6 → 24.6</td><td>1,664 → 1,599</td><td>-4%</td></tr><tr><td>Chevrolet Colorado 4WD → ZR2, test truck 1</td><td>3.42 → 3.42</td><td>none</td><td>25.6 → 23.4</td><td>1,664 → 1,521</td><td>-9%</td></tr><tr><td>Chevrolet Colorado 4WD → ZR2, test truck 2</td><td>3.42 → 3.42</td><td>none</td><td>25.6 → 22.3</td><td>1,664 → 1,450</td><td>-13%</td></tr></tbody></table></div><p>Ford goes further. Both Raptors have much shorter axles and turn more rpm than the regular trucks. Chevrolet leaves the Colorado ZR2 at 3.42, and its engine speed drops by 9% on one 2026 test truck and 13% on the other. EPA does not say why the two differ. Nissan also keeps the axle of the Frontier PRO-4X, with a smaller drop.</p><p>So a drop of 4% to 13% without new gears is something two truck makers sell from the factory. A 35-inch tire on our example truck costs 8%, which is inside that range. The engines differ in the two Ranger versions, and Ford's 37-inch Raptor package, 37x12.5R17, is not listed separately, so we could not compare it.</p>{{product:click-torque-wrench}}"
+    },
+    {
+      "heading": "How much MPG do bigger off-road tires cost?",
+      "content": "<p>On 2026 Silverado and Sierra 4WD test trucks, mud-terrain tires go with 9% to 15% lower lab highway MPG. The axle ratio is the same on both sides, so the gears are not the reason.</p><div class=\"scroll\"><table><thead><tr><th>Engine</th><th>Test trucks, regular / mud-terrain</th><th>Axle, both</th><th>rpm at 65 mph</th><th>rpm change</th><th>Power needed at 65 mph</th><th>Power change</th><th>Lab highway MPG</th><th>MPG change</th></tr></thead><tbody><tr><td>2.7L turbo</td><td>3 / 2</td><td>3.42</td><td>1,514 → 1,528</td><td>1%</td><td>37.0 → 45.2 hp</td><td>+22%</td><td>30.6 → 26.0</td><td>-15%</td></tr><tr><td>5.3L V8</td><td>3 / 8</td><td>3.23</td><td>1,502 → 1,443</td><td>-4%</td><td>36.6 → 40.5 hp</td><td>+11%</td><td>29.8 → 27.0</td><td>-9%</td></tr><tr><td>6.2L V8</td><td>2 / 2</td><td>3.23</td><td>1,410 → 1,424</td><td>1%</td><td>37.1 → 42.6 hp</td><td>+15%</td><td>29.1 → 26.5</td><td>-9%</td></tr><tr><td>3.0L diesel</td><td>3 / 3</td><td>3.23</td><td>1,410 → 1,424</td><td>1%</td><td>37.9 → 43.3 hp</td><td>+14%</td><td>41.4 → 36.0</td><td>-13%</td></tr></tbody></table></div><p>The main cause is road load, which is rolling resistance plus air drag. These trucks need 11% to 22% more power to hold 65 mph. Engine speed hardly moves. Shorter gears cannot win that power back.</p><p>Gearing alone is cheap by comparison. Ford's two 5.0-liter F-150 test trucks differ in axle ratio, 3.31 and 3.73. The second turns 14% more rpm at 65 mph and scores 2% lower. It was also tested in a lighter weight class, so the true gap may be a bit wider.</p><div class=\"scroll\"><table><thead><tr><th>Off-road version</th><th>Regular model, combined</th><th>Off-road version, combined</th><th>Loss</th><th>Extra gas cost a year</th></tr></thead><tbody><tr><td>2027 Ram 1500 Warlock 4WD 3.6L</td><td>21 MPG</td><td>17 MPG</td><td>19%</td><td>$561</td></tr><tr><td>2026 Chevrolet Silverado 4WD 2.7L, mud-terrain tires</td><td>19 MPG</td><td>17 MPG</td><td>11%</td><td>$310</td></tr><tr><td>2026 Ford Bronco Badlands 2.3L automatic</td><td>20 MPG</td><td>18 MPG</td><td>10%</td><td>$278</td></tr><tr><td>2027 Ford F-150 Tremor 4WD 5.0L</td><td>17 MPG</td><td>17 MPG</td><td>0%</td><td>$0</td></tr><tr><td>2027 Ford Bronco Sport Sasquatch 1.5L</td><td>27 MPG</td><td>24 MPG</td><td>11%</td><td>$232</td></tr><tr><td>2027 Subaru Forester Wilderness 2.5L</td><td>29 MPG</td><td>26 MPG</td><td>10%</td><td>$199</td></tr><tr><td>2027 Honda CR-V TrailSport hybrid</td><td>37 MPG</td><td>35 MPG</td><td>5%</td><td>$77</td></tr></tbody></table></div><p>Window stickers agree. We paired 40 off-road versions from model years 2026 and 2027 with the plain model that has the same engine and transmission. The rating is lower in 35 pairs, equal in 5 and higher in none. The median loss is 5%. These packages often add height and weight too, so tires are only part of it. Cost is for 15,000 miles at $3.338 a gallon, AAA's US average for regular on December 31, 2026.</p><p>Your odometer also counts too few miles on taller tires, which makes the loss look worse than it is. The <a href=\"/tire-size-comparison-calculator/\">tire size comparison calculator</a> corrects for that.</p>{{product:astroai-pro-digital-tire-gauge}}"
+    },
+    {
+      "heading": "How do you find your axle ratio if you do not know it?",
+      "content": "<p>Work it out from the tachometer. In top gear with the converter locked, multiply rpm by tire diameter, then divide by mph × 336.1. That gives axle ratio × top gear ratio. Divide by your top gear ratio to get the axle.</p><p>An example: 1,600 rpm at a true 65 mph on 32.1-inch tires gives 2.35. With a 0.64 top gear, that is 3.67. Real tires roll a little shorter than their nominal size, so this method reads high by about 3%, and 3.67 points to a 3.55 axle. Have a passenger read the dash, and take the speed from a GPS.</p><p>US rules define axle ratio as \"the number of times the input shaft to the differential (or equivalent) turns for each turn of the drive wheels\". A higher number therefore means more engine turns per mile. People call that a shorter or lower gear, which is confusing but standard.</p><p>Before you buy gears or tires, confirm fit, clearance and load capacity with the vehicle maker or an axle shop. Our <a href=\"/tire-load-range-chart/\">tire load range chart</a> explains the load letters, and the page on <a href=\"/does-tire-width-affect-gas-mileage/\">tire width and gas mileage</a> covers width.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>Axle ratios, engine rpm per mph, road load and lab MPG come from EPA's \"Data on Cars used for Testing Fuel Economy\", newest files dated November 24, 2026. EPA's column is called N/V ratio, and we read it as engine rpm per mph in top gear. We merged repeat entries. Each row is one test truck, not a count of trucks sold.</p><p>To check that reading, we ran the formula on three 2026 Mustangs, using the tire sizes and gear ratios Ford publishes.</p><div class=\"scroll\"><table><thead><tr><th>2026 Mustang</th><th>Tire</th><th>Top gear</th><th>rpm per mph, formula</th><th>rpm per mph, EPA list</th><th>Difference</th></tr></thead><tbody><tr><td>EcoBoost automatic, 3.15 axle</td><td>235/50R18</td><td>0.64</td><td>24.9</td><td>25.5</td><td>-2.5%</td></tr><tr><td>GT automatic, 3.15 axle</td><td>255/45R18</td><td>0.64</td><td>25.1</td><td>25.7</td><td>-2.5%</td></tr><tr><td>GT manual, 3.55 axle</td><td>255/45R18</td><td>0.62</td><td>27.4</td><td>28.3</td><td>-3.3%</td></tr></tbody></table></div><p>The formula comes out about 3% low each time, which fits a loaded tire that rolls shorter than its nominal size. Power at 65 mph is computed from EPA's target road-load coefficients: (A + B × mph + C × mph²) × mph ÷ 375.</p><p>The window sticker pairs come from the fueleconomy.gov data file, copy of November 29, 2026. We matched make, year, engine, transmission, fuel and four-wheel drive, and counted each version once, in its newest year. Missing: EPA does not publish the tire size of each test truck, and we found no official test of a truck before and after an axle swap.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/tire-size-gear-ratio-calculator-infographic.webp",
+    "width": 1200,
+    "height": 3173,
+    "alt": "Infographic: a truck with a 3.73 axle and 32.1-inch tires needs 4.07 gears on 35-inch tires; rpm at 65 mph from 1,398 in a Toyota Tundra to 2,008 in a manual Tacoma; mud-terrain tires go with 9-15% lower lab highway MPG on GM trucks; Ram and Ford shorten the axle on off-road versions, Chevrolet and Nissan do not.",
+    "caption": "Axle ratios for bigger tires, highway rpm of current trucks, and the fuel cost of mud-terrain tires."
+  },
+  "faqs": [
+    {
+      "question": "Should I get 3.73 or 4.10 gears for 35 inch tires?",
+      "answer": "If the truck came on 32.1-inch tires, compare with the axle it has now. A 3.55 axle needs about 3.87 and a 3.73 needs about 4.07. So 4.10 gears bring a 3.73 truck almost exactly back to stock engine speed, while 3.73 gears do not quite restore a 3.55 truck."
+    },
+    {
+      "question": "How much does rpm go up from 3.73 to 4.10 gears?",
+      "answer": "By 10%, at any speed and with any tire, as long as the tire stays the same. On 32.1-inch tires with a 0.64 top gear, 65 mph takes 1,787 rpm with 4.10 gears and 1,626 rpm with 3.73 gears."
+    },
+    {
+      "question": "Does regearing bring back lost MPG after bigger tires?",
+      "answer": "We found no official test that answers it. EPA's list shows that mud-terrain tires go with more power needed at 65 mph, and gears cannot remove that load. New gears do restore pull and normal shifting. Treat them as a drivability repair and not as a fuel saver."
+    },
+    {
+      "question": "How low can highway rpm go before top gear stops working?",
+      "answer": "There is no single limit. The lowest gearing among 109 current midsize and full-size pickups on EPA's list is 20.4 rpm per mph, or 1,326 rpm at 65 mph. A plan that lands under that figure asks more of top gear than any truck maker on the list does."
+    },
+    {
+      "question": "Does a wider tire change the effective gear ratio?",
+      "answer": "Only when the diameter changes with it. A 285/65R18 is 1.6% taller than a 275/65R18, because the sidewall height is a percentage of the width. Going to 275/60R18 makes the tire 3.4% shorter, and that raises engine rpm by nearly the same amount."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EPA: Data on Cars used for Testing Fuel Economy, model years 2025-2027",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy"
+    },
+    {
+      "name": "EPA and DOE fuel economy data, copy of November 29, 2026",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "Ford: 2027 F-150 technical specifications",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2027/specs/2027_Ford_F-150_Tech_Specs.pdf"
+    },
+    {
+      "name": "Ford: 2026 Mustang technical specifications",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/specs/2026_Mustang_Technical_Specs.pdf"
+    },
+    {
+      "name": "40 CFR 600.002: definition of axle ratio",
+      "url": "https://www.law.cornell.edu/cfr/text/40/600.002"
+    },
+    {
+      "name": "AAA: average gas prices, December 31, 2026",
+      "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+    },
+    {
+      "name": "Get Eco Driver arithmetic"
+    }
+  ]
+}

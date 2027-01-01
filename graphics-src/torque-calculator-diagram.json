@@ -1,0 +1,80 @@
+{
+  "file": "../assets/images/torque-calculator-diagram.webp",
+  "slug": "torque-calculator",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Torque calculator",
+  "title": "How much torque holds 65 mph?",
+  "subtitle": "Engine torque on a flat road in top gear, medians of 1,517 gasoline test vehicles, 2022-2027",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Torque needed at 65 mph",
+          "unit": " lb-ft",
+          "max": 180,
+          "items": [
+            {
+              "label": "Cars",
+              "value": 68.0,
+              "text": "68 lb-ft",
+              "tone": "ok"
+            },
+            {
+              "label": "SUVs and vans",
+              "value": 90.0,
+              "text": "90 lb-ft",
+              "tone": "teal"
+            },
+            {
+              "label": "Midsize pickups",
+              "value": 104.0,
+              "text": "104 lb-ft",
+              "tone": "warn"
+            },
+            {
+              "label": "Full-size pickups",
+              "value": 131.0,
+              "text": "131 lb-ft",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "title": "2026 F-150 5.0L V8",
+          "items": [
+            {
+              "value": "114 lb-ft",
+              "label": "used at 65 mph and 1,482 rpm",
+              "tone": "teal"
+            },
+            {
+              "value": "410 lb-ft",
+              "label": "peak torque, at 4,250 rpm",
+              "tone": "gray"
+            },
+            {
+              "value": "28%",
+              "label": "share of the peak that cruising takes",
+              "tone": "ok"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Formula:",
+      "text": "Torque (lb-ft) = horsepower × 5,252 ÷ rpm",
+      "tone": "teal"
+    }
+  ],
+  "source": "EPA test car lists, model years 2022-2027; Ford 2027 F-150 specifications; before transmission losses, our arithmetic"
+}

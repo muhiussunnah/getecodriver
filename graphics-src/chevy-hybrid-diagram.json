@@ -1,0 +1,68 @@
+{
+  "file": "../assets/images/chevy-hybrid-diagram.webp",
+  "slug": "chevy-hybrid",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Chevy hybrids",
+  "title": "Gallons Chevrolet hybrids saved in 15,000 miles",
+  "subtitle": "Against the best-rated gas version of the same model, year and drive",
+  "blocks": [
+    {
+      "type": "bars",
+      "unit": " gal",
+      "max": 240,
+      "items": [
+        {
+          "label": "Tahoe Hybrid 2WD, 2008 (21 vs 16 MPG)",
+          "value": 223,
+          "text": "223",
+          "tone": "ok"
+        },
+        {
+          "label": "Malibu Hybrid, 2016-2018 (46 vs 30)",
+          "value": 174,
+          "text": "174",
+          "tone": "ok"
+        },
+        {
+          "label": "Silverado Hybrid 2WD, 2011-2013 (21 vs 18)",
+          "value": 119,
+          "text": "119",
+          "tone": "ok"
+        },
+        {
+          "label": "Impala eAssist, 2014 (28 vs 24)",
+          "value": 89,
+          "text": "89",
+          "tone": "teal"
+        },
+        {
+          "label": "Corvette Grand Sport X, 2027 (18 vs 17)",
+          "value": 49,
+          "text": "49",
+          "tone": "warn"
+        },
+        {
+          "label": "Corvette E-Ray, 2024-2026 (19 vs 19)",
+          "value": 0,
+          "text": "0",
+          "tone": "bad"
+        },
+        {
+          "label": "Malibu eAssist, 2014 (28 vs 29)",
+          "value": 0,
+          "text": "19 more used",
+          "tone": "bad"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "teal",
+      "label": "Our count",
+      "text": "16 of 52 Chevrolet hybrid listings are rated no better than the best gas version sold that year."
+    }
+  ],
+  "source": "EPA and DOE fuel economy data, copy of November 29, 2026; our arithmetic"
+}

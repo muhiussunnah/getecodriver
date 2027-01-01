@@ -1,0 +1,142 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/torque-calculator-infographic.webp",
+  "slug": "torque-calculator",
+  "kicker": "Torque calculator",
+  "title": "Engine torque, wheel torque, cruise torque",
+  "subtitle": "Three numbers people mix up, from Ford specifications and EPA test cars.",
+  "hero": {
+    "value": "28%",
+    "label": "of peak torque holds 65 mph in an F-150 5.0L",
+    "note": "114 of 410 lb-ft at 1,482 rpm, 2026 EPA test truck."
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "The three formulas",
+      "icon": "tool",
+      "items": [
+        {
+          "title": "Torque",
+          "text": "horsepower × 5,252 ÷ rpm"
+        },
+        {
+          "title": "Horsepower",
+          "text": "torque × rpm ÷ 5,252"
+        },
+        {
+          "title": "Wheel torque",
+          "text": "engine torque × gear ratio × axle ratio"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Torque used at 65 mph",
+      "icon": "car",
+      "unit": " lb-ft",
+      "max": 180,
+      "items": [
+        {
+          "label": "Cars",
+          "value": 68.0,
+          "text": "68 lb-ft",
+          "tone": "green"
+        },
+        {
+          "label": "SUVs and vans",
+          "value": 90.0,
+          "text": "90 lb-ft",
+          "tone": "cyan"
+        },
+        {
+          "label": "Midsize pickups",
+          "value": 104.0,
+          "text": "104 lb-ft",
+          "tone": "amber"
+        },
+        {
+          "label": "Full-size pickups",
+          "value": 131.0,
+          "text": "131 lb-ft",
+          "tone": "red"
+        }
+      ],
+      "note": "Median test vehicle of each type, flat road, top gear, before transmission losses."
+    },
+    {
+      "type": "table",
+      "title": "Mustang GT manual: torque at the wheels",
+      "icon": "layers",
+      "columns": [
+        "Gear",
+        "Gear × axle",
+        "Wheel torque"
+      ],
+      "rows": [
+        [
+          "First",
+          "11.47",
+          "4,759 lb-ft"
+        ],
+        [
+          "Second",
+          "7.46",
+          "3,094 lb-ft"
+        ],
+        [
+          "Third",
+          "5.04",
+          "2,092 lb-ft"
+        ],
+        [
+          "Fourth",
+          "3.55",
+          "1,473 lb-ft"
+        ],
+        [
+          "Fifth",
+          "2.88",
+          "1,193 lb-ft"
+        ],
+        [
+          "Sixth",
+          "2.20",
+          "913 lb-ft"
+        ]
+      ],
+      "note": "415 lb-ft engine torque, 3.55 axle, before losses."
+    },
+    {
+      "type": "stats",
+      "title": "F-150 5.0L: 3.73 axle against 3.31",
+      "icon": "percent",
+      "note": "Two 2026 EPA test trucks with nearly the same road load.",
+      "items": [
+        {
+          "value": "+13%",
+          "label": "wheel torque with the 3.73",
+          "icon": "tool",
+          "tone": "green"
+        },
+        {
+          "value": "-2%",
+          "label": "highway lab MPG with the 3.73",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "+214",
+          "label": "engine rpm at 65 mph with the 3.73",
+          "icon": "car",
+          "tone": "cyan"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "EPA test car lists 2022-2027",
+    "Ford 2026 Mustang and 2027 F-150 specifications",
+    "NIST SP 811"
+  ]
+}

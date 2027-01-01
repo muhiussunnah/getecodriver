@@ -1,0 +1,303 @@
+{
+  "slug": "torque-calculator",
+  "title": "Torque Calculator: The Median Gas Vehicle Uses 81 lb-ft at 65 MPH",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "description": "Torque calculator for hp and rpm, plus wheel torque through gear and axle. The median gas vehicle uses 81 lb-ft to hold 65 mph, by EPA test data.",
+  "datePublished": "2027-02-21T16:49:00+00:00",
+  "dateModified": "2027-02-21T16:49:00+00:00",
+  "readTime": "8 min read",
+  "products": [
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 9.4,
+      "bestFor": "Reading live engine rpm on a phone"
+    },
+    {
+      "key": "click-torque-wrench",
+      "score": 9.3,
+      "bestFor": "Setting wheel nut torque, a separate job from engine torque"
+    },
+    {
+      "key": "scangauge-ii",
+      "score": 9.1
+    }
+  ],
+  "intro": "<p>Torque in pound-feet equals horsepower times 5,252, divided by engine rpm. An engine that makes 400 hp at 6,250 rpm makes 336 lb-ft at that speed.</p><p>The calculator also runs the formula the other way and carries engine torque through your gear and axle to the wheels. To use the rpm your own car turns, read it from the tachometer or from a {{link:veepeak-obdcheck-ble-plus|phone OBD2 adapter with live sensor data}}.</p><p>We then used EPA's test car list to answer a question the formula leaves open: how much of that torque does a vehicle use on the highway?</p>",
+  "directAnswer": "Torque (lb-ft) = horsepower × 5,252 ÷ rpm. Horsepower = torque × rpm ÷ 5,252. Wheel torque = engine torque × gear ratio × axle ratio, less driveline loss. In EPA's test car lists for 2022-2027, the median gasoline vehicle needs about 26.3 hp at the tires to hold 65 mph, which is 81 lb-ft from the engine at 1,703 rpm.",
+  "keyTakeaways": [
+    "<b>Formula:</b> 5,252 links the two units: torque × rpm ÷ 5,252 = horsepower.",
+    "<b>Cruise torque:</b> the median gasoline vehicle uses 81 lb-ft at 65 mph, the median car 68 and the median full-size pickup 131 (our analysis of EPA data).",
+    "<b>Peaks differ:</b> in eight current Ford engines, torque at the horsepower peak is 11% to 22% below peak torque (our arithmetic).",
+    "<b>Gearing multiplies:</b> a Mustang GT manual turns 415 lb-ft into 4,759 lb-ft at the wheels in first gear, before losses.",
+    "<b>Axle and MPG:</b> on two 2026 F-150 5.0L test trucks with nearly equal road load, the 3.73 axle scored 2% lower in highway lab MPG than the 3.31."
+  ],
+  "calculator": "data-tool",
+  "calculatorOptions": {
+    "title": "Torque calculator: engine, wheels and tires",
+    "help": "Type a horsepower figure with its rpm, a torque figure with its rpm, then your gear and axle ratio.",
+    "note": "Formula: lb-ft = hp x 5,252 / rpm, from 550 foot-pounds per second per horsepower (NIST). The start values are Ford's figures for the 2027 F-150 5.0L: 400 hp at 6,250 rpm, 410 lb-ft at 4,250 rpm, 4.70 first gear; the 3.31 axle is from EPA's test car list. Driveline loss starts at 0 because neither source gives one. Wheel torque is the total for all driven wheels. Locked converter or clutch, no wheelspin.",
+    "inputs": [
+      {
+        "id": "hp",
+        "label": "Horsepower",
+        "value": 400,
+        "step": "5",
+        "unit": "hp",
+        "max": 5000
+      },
+      {
+        "id": "r1",
+        "label": "at engine speed",
+        "value": 6250,
+        "step": "50",
+        "unit": "rpm",
+        "max": 30000
+      },
+      {
+        "id": "tq",
+        "label": "Engine torque",
+        "value": 410,
+        "step": "5",
+        "unit": "lb-ft",
+        "max": 10000
+      },
+      {
+        "id": "r2",
+        "label": "at engine speed",
+        "value": 4250,
+        "step": "50",
+        "unit": "rpm",
+        "max": 30000
+      },
+      {
+        "id": "gr",
+        "label": "Gear ratio",
+        "value": 4.7,
+        "step": "0.01",
+        "unit": ":1",
+        "max": 30
+      },
+      {
+        "id": "ax",
+        "label": "Axle ratio",
+        "value": 3.31,
+        "step": "0.01",
+        "unit": ":1",
+        "max": 20
+      },
+      {
+        "id": "ls",
+        "label": "Driveline loss you assume",
+        "value": 0,
+        "step": "1",
+        "unit": "%",
+        "max": 60
+      },
+      {
+        "id": "di",
+        "label": "Tire height",
+        "value": 32.1,
+        "step": "0.1",
+        "unit": "in",
+        "min": 10,
+        "max": 80
+      }
+    ],
+    "outs": [
+      {
+        "id": "t",
+        "label": "torque at the horsepower rpm",
+        "sum": [
+          [
+            5252.113,
+            "i:hp",
+            "/i:r1"
+          ]
+        ],
+        "digits": 0,
+        "suf": " lb-ft"
+      },
+      {
+        "id": "h",
+        "label": "horsepower at the torque rpm",
+        "sum": [
+          [
+            0.00019039955918694057,
+            "i:tq",
+            "i:r2"
+          ]
+        ],
+        "digits": 0,
+        "suf": " hp"
+      },
+      {
+        "id": "w",
+        "label": "torque at the driven wheels",
+        "sum": [
+          [
+            1,
+            "i:tq",
+            "i:gr",
+            "i:ax"
+          ],
+          [
+            -0.01,
+            "i:tq",
+            "i:gr",
+            "i:ax",
+            "i:ls"
+          ]
+        ],
+        "digits": 0,
+        "suf": " lb-ft"
+      },
+      {
+        "id": "f",
+        "label": "push at the road",
+        "sum": [
+          [
+            24,
+            "o:w",
+            "/i:di"
+          ]
+        ],
+        "digits": 0,
+        "suf": " lb"
+      },
+      {
+        "id": "d",
+        "label": "torque change from the torque peak to the power peak",
+        "sum": [
+          [
+            100,
+            "o:t",
+            "/i:tq"
+          ],
+          [
+            -100
+          ]
+        ],
+        "digits": 0,
+        "suf": "%"
+      }
+    ],
+    "lines": [
+      {
+        "if": [
+          [
+            1,
+            "o:d"
+          ]
+        ],
+        "op": "<",
+        "than": 0,
+        "then": "At the horsepower rpm this engine makes {t}, less than the torque figure you typed. Power still peaks there because rpm rises faster than torque falls."
+      },
+      {
+        "if": [
+          [
+            1,
+            "o:d"
+          ]
+        ],
+        "op": ">",
+        "than": 2,
+        "then": "These two figures do not fit one engine: torque at the horsepower rpm cannot be higher than peak torque. Check the numbers."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "How do you calculate torque from horsepower and rpm?",
+      "content": "<p>Multiply horsepower by 5,252 and divide by the rpm at which that horsepower was measured. The rpm matters as much as the power: 400 hp at 6,250 rpm is 336 lb-ft, while 400 hp at 5,250 rpm is 400 lb-ft.</p><p>The constant comes from the definition of the unit. NIST lists one horsepower as 550 foot-pounds per second. One turn of a shaft covers 2π radians, and a minute has 60 seconds, so 550 × 60 ÷ 2π = 5,252.1. An MIT course handout prints the same relation as T = 5252.0 × HP / RPM.</p><p>The calculator opens with Ford's published figures for the 2027 F-150 5.0L V8. Replace them with your own numbers. Each box works alone, so you can leave the ones you do not need.</p>"
+    },
+    {
+      "heading": "How much torque does a vehicle use at 65 mph?",
+      "content": "<p>The median gasoline vehicle uses about 81 lb-ft to hold 65 mph on a flat road. That is the middle of 1,858 test configurations without hybrid drive in EPA's lists, with cars, SUVs, vans and pickups together. Cars alone need 68 lb-ft (our analysis of EPA data).</p><figure class=\"diagram\"><img src=\"/assets/images/torque-calculator-diagram.webp\" alt=\"Diagram: median engine torque needed to hold 65 mph: cars 68 lb-ft, SUVs and vans 90, midsize pickups 104, full-size pickups 131. A 2026 F-150 5.0L uses 114 of its 410 lb-ft.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Torque at the engine in top gear on a flat road, before transmission losses. Our arithmetic from EPA test car data.</figcaption></figure><p>EPA's list gives three road-load numbers for each test vehicle, called A, B and C, and the engine speed per mph in top gear. Together they give the push at the tires, then the power, then the torque. The 2026 F-150 4WD with the 5.0L V8 and 3.31 axle needs 32.1 hp at 65 mph. Its engine turns 1,482 rpm there, so it makes 114 lb-ft, or 28% of the 410 lb-ft Ford lists.</p><p>A 2026 Mustang GT automatic needs less: 21.4 hp, 1,670 rpm and 67 lb-ft. That is 16% of its 415 lb-ft peak. Peak torque is for hills, passing and trailers. Steady cruising runs on a small part of it. Road load sets that part, so <a href=\"/most-fuel-efficient-highway-speed/\">your highway speed</a> is the lever you control.</p><div class=\"scroll\"><table><thead><tr><th>Vehicle type</th><th>Test configurations</th><th>Power at the tires, 65 mph</th><th>Engine speed</th><th>Engine torque</th></tr></thead><tbody><tr><td>Cars</td><td>710</td><td>24.2 hp</td><td>1,742 rpm</td><td>68 lb-ft</td></tr><tr><td>SUVs, crossovers and vans</td><td>628</td><td>28.5 hp</td><td>1,690 rpm</td><td>90 lb-ft</td></tr><tr><td>Midsize pickups</td><td>73</td><td>33.9 hp</td><td>1,690 rpm</td><td>104 lb-ft</td></tr><tr><td>Full-size pickups</td><td>106</td><td>37.0 hp</td><td>1,502 rpm</td><td>131 lb-ft</td></tr></tbody></table></div><p>The type column follows EPA's car and truck labels. The four rows hold 1,517 configurations. Another 326 that EPA labels \"Both\" and 15 small pickups are left out of the table but count in the overall median. Each column is its own median, so a row does not describe one vehicle.</p>"
+    },
+    {
+      "heading": "Why is torque lower at peak horsepower?",
+      "content": "<p>Power keeps rising after the torque peak because rpm climbs faster than torque falls. In the eight Ford engines we checked, torque at the horsepower peak is 11% to 22% below the maximum (our arithmetic from Ford's 2026 and 2027 specifications).</p><div class=\"scroll\"><table><thead><tr><th>Engine</th><th>Peak torque</th><th>Power at that rpm</th><th>Peak horsepower</th><th>Torque at that rpm</th><th>Drop</th></tr></thead><tbody><tr><td>F-150 3.0L EcoBoost V6</td><td>400 lb-ft at 2,250 rpm</td><td>171 hp</td><td>325 hp at 5,500 rpm</td><td>310 lb-ft</td><td>22%</td></tr><tr><td>F-150 5.0L V8</td><td>410 lb-ft at 4,250 rpm</td><td>332 hp</td><td>400 hp at 6,250 rpm</td><td>336 lb-ft</td><td>18%</td></tr><tr><td>F-150 3.5L EcoBoost V6</td><td>500 lb-ft at 3,500 rpm</td><td>333 hp</td><td>400 hp at 5,250 rpm</td><td>400 lb-ft</td><td>20%</td></tr><tr><td>F-150 3.5L High-Output V6</td><td>510 lb-ft at 3,500 rpm</td><td>340 hp</td><td>450 hp at 5,250 rpm</td><td>450 lb-ft</td><td>12%</td></tr><tr><td>F-150 Raptor R 5.2L supercharged V8</td><td>640 lb-ft at 4,300 rpm</td><td>524 hp</td><td>720 hp at 6,650 rpm</td><td>569 lb-ft</td><td>11%</td></tr><tr><td>Mustang 2.3L EcoBoost</td><td>350 lb-ft at 3,000 rpm</td><td>200 hp</td><td>315 hp at 5,500 rpm</td><td>301 lb-ft</td><td>14%</td></tr><tr><td>Mustang GT 5.0L V8</td><td>415 lb-ft at 4,900 rpm</td><td>387 hp</td><td>480 hp at 7,150 rpm</td><td>353 lb-ft</td><td>15%</td></tr><tr><td>Mustang Dark Horse 5.0L V8</td><td>418 lb-ft at 4,900 rpm</td><td>390 hp</td><td>500 hp at 7,250 rpm</td><td>362 lb-ft</td><td>13%</td></tr></tbody></table></div><p>The F-150's 3.0L EcoBoost shows why both numbers are printed with an rpm. Its 400 lb-ft arrives at 2,250 rpm, where the engine makes only 171 hp. At the 325 hp peak, torque is down to 310 lb-ft.</p><p>Use peak torque and its rpm to judge low-speed pull. Use peak horsepower and its rpm to judge acceleration at full throttle. Mixing the torque of one peak with the rpm of the other gives a number the engine never makes.</p>{{product:veepeak-obdcheck-ble-plus}}"
+    },
+    {
+      "heading": "How do you calculate wheel torque?",
+      "content": "<p>Multiply engine torque by the gear ratio, then by the axle ratio. A 2026 Mustang GT with the six-speed manual has a 3.23 first gear and a 3.55 axle, so 415 lb-ft becomes 4,759 lb-ft at the rear wheels before losses.</p><div class=\"scroll\"><table><thead><tr><th>Gear</th><th>Ratio</th><th>Ratio × 3.55 axle</th><th>Wheel torque at 415 lb-ft</th></tr></thead><tbody><tr><td>First</td><td>3.23</td><td>11.47</td><td>4,759 lb-ft</td></tr><tr><td>Second</td><td>2.10</td><td>7.46</td><td>3,094 lb-ft</td></tr><tr><td>Third</td><td>1.42</td><td>5.04</td><td>2,092 lb-ft</td></tr><tr><td>Fourth</td><td>1.00</td><td>3.55</td><td>1,473 lb-ft</td></tr><tr><td>Fifth</td><td>0.81</td><td>2.88</td><td>1,193 lb-ft</td></tr><tr><td>Sixth</td><td>0.62</td><td>2.20</td><td>913 lb-ft</td></tr></tbody></table></div><p>The ten-speed automatic gets more despite its taller (lower-number) axle, because its first gear is 4.70. With the 3.15 axle that gives 6,144 lb-ft from the same engine. Power does not grow on the way: the wheels turn slower by the same factor.</p><p>To get the push at the road, divide wheel torque by the tire radius in feet. With a 410 lb-ft F-150 5.0L, 4.70 first gear, a 3.31 axle and tires 32.1 inches tall, the result is about 4,769 lb at the two rear tires. Real figures are lower. Ford rates engines to SAE J1349 and prints no driveline loss, so the calculator lets you enter your own percentage. A <a href=\"/what-is-a-cvt-transmission/\">CVT has no fixed gear steps</a>, so use its lowest or highest ratio instead.</p>"
+    },
+    {
+      "heading": "Does a 3.73 axle give more torque than a 3.31?",
+      "content": "<p>Yes: wheel torque rises by 13% in every gear, because 3.73 ÷ 3.31 is 1.13. The engine's own torque does not change. The price is engine speed.</p><p>EPA's 2026 list has a fair pair: two F-150 4WD test trucks with the 5.0L V8 and nearly equal road load, 32.1 hp and 32.9 hp at 65 mph. The 3.31 truck turns 1,482 rpm there and the 3.73 truck 1,696 rpm, or 214 more. It needs less torque, 102 against 114 lb-ft, but makes it more often. Their highway-cycle results are 33.5 and 32.8 MPG, a 2% difference. The 3.73 truck had the easier job, with a test weight 500 lb lower. These are unadjusted lab results; the window sticker of the 2026 F-150 4WD 5.0L says 24 MPG highway.</p><div class=\"scroll\"><table><thead><tr><th>Axle, F-150 5.0L</th><th>Test trucks</th><th>Engine speed at 65 mph</th><th>Power at the tires, 65 mph</th><th>Highway lab MPG</th><th>First-gear wheel torque</th></tr></thead><tbody><tr><td>3.15</td><td>3</td><td>1,482 rpm</td><td>30.5 hp</td><td>34.5 MPG</td><td>6,070 lb-ft</td></tr><tr><td>3.31</td><td>3</td><td>1,508 rpm</td><td>33.0 hp</td><td>32.3 MPG</td><td>6,378 lb-ft</td></tr><tr><td>3.73</td><td>4</td><td>1,631 rpm</td><td>38.9 hp</td><td>28.6 MPG</td><td>7,188 lb-ft</td></tr></tbody></table></div><p>The table groups all ten F-150 5.0L test trucks from 2022-2026, and it is not a fair axle test. Every 3.15 truck is two-wheel drive and every 3.73 truck is four-wheel drive, one of them a Tremor. The 3.73 group needs 28% more power at 65 mph and turns 10% more rpm, so its 17% lower highway MPG belongs to the whole truck. The matched pair puts the axle's own share near 2%.</p>{{product:scangauge-ii}}"
+    },
+    {
+      "heading": "What axle ratio do full-size pickups have?",
+      "content": "<p>The most common ratio is 3.23, on 30 of 75 full-size gasoline and hybrid test trucks for 2025-2027, or 40% (our count). All of those are Chevrolet and GMC trucks.</p><div class=\"scroll\"><table><thead><tr><th>Axle ratio</th><th>Test configurations</th><th>Makes</th></tr></thead><tbody><tr><td>3.15</td><td>1</td><td>Ford</td></tr><tr><td>3.21</td><td>7</td><td>Ram</td></tr><tr><td>3.23</td><td>30</td><td>Chevrolet, GMC</td></tr><tr><td>3.31</td><td>11</td><td>Ford, Toyota</td></tr><tr><td>3.42</td><td>8</td><td>Chevrolet, GMC</td></tr><tr><td>3.55</td><td>8</td><td>Ford, Ram</td></tr><tr><td>3.73</td><td>7</td><td>Ford</td></tr><tr><td>3.92</td><td>1</td><td>Ram</td></tr><tr><td>4.10</td><td>2</td><td>Ford</td></tr></tbody></table></div><p>Ratios of 3.55 and higher appear on 18 of the 75, or 24%. The count covers EPA test configurations, not trucks sold, and heavy-duty pickups are missing because EPA gives them no MPG label. Check the window sticker of your own truck, because two trucks with the same engine often differ.</p><p>Electric trucks skip most of this. Nearly all EVs use <a href=\"/do-electric-cars-have-a-transmission/\">one fixed gear</a>, so wheel torque is motor torque times a single number.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We read EPA's \"Data on Cars used for Testing Fuel Economy\" for model years 2022-2027, with the newest files dated November 24, 2026. We kept one record per test vehicle configuration from the newest file, removed exact repeats and police vehicles, and dropped six gasoline records with an impossible horsepower entry. Hybrids, diesels and vehicles whose drive type we could not confirm are outside the cruise medians.</p><p>Cruise power is (A + B × mph + C × mph²) × mph ÷ 375, where 375 pounds of push at 1 mph equal one horsepower. EPA's test rules define those terms as friction, speed-related drag and aerodynamic load. Cruise torque divides that power by the listed engine speed per mph. It leaves out gearbox loss, wind, hills and air conditioning, so a real engine works harder. Test weights in the list are curb weight plus 300 pounds, rounded to EPA's weight classes.</p><p>What is missing: EPA's list has no engine torque, so peak torque comes only from the Ford sheets we opened on January 1, 2027. We found no official driveline loss figure.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/torque-calculator-infographic.webp",
+    "width": 1200,
+    "height": 3119,
+    "alt": "Infographic: torque formulas with 5,252; median engine torque used at 65 mph is 68 lb-ft in cars, 90 in SUVs and vans, 104 in midsize and 131 in full-size pickups; Mustang GT wheel torque by gear from 4,759 lb-ft in first to 913 lb-ft in sixth.",
+    "caption": "Engine torque, wheel torque and cruise torque from Ford specifications and EPA test cars, before losses."
+  },
+  "faqs": [
+    {
+      "question": "At what rpm are horsepower and torque equal?",
+      "answer": "They are equal at 5,252 rpm when torque is in pound-feet and power is in horsepower. Below that speed the torque number is larger, and above it the horsepower number is larger. In newton-meters and kilowatts the crossing point is elsewhere, so the crossing says nothing about the engine itself."
+    },
+    {
+      "question": "How do I get torque in newton-meters from horsepower?",
+      "answer": "Multiply horsepower by 7,121 and divide by rpm. For 400 hp at 6,250 rpm that is 456 Nm. If you already have pound-feet, use our <a href=\"/nm-to-ft-lbs/\">Nm to ft-lb converter</a> instead."
+    },
+    {
+      "question": "Is wheel torque the same as axle torque?",
+      "answer": "Yes, in this calculator both mean torque after the differential. It is the total for the driven wheels, so a rear-drive car splits it between two tires. A chassis dynamometer usually reports a figure divided back to engine speed, so its wheel torque number looks much smaller."
+    },
+    {
+      "question": "Can I use this calculator for lug nut torque?",
+      "answer": "No. Lug nut torque is a tightening value set by the carmaker for the stud and wheel. It has no link to engine power or rpm. Look it up in the owner's manual and set it with a torque wrench."
+    },
+    {
+      "question": "Does more torque always mean faster acceleration?",
+      "answer": "No. At a given road speed, push at the tires depends on power at that moment. An engine with less torque but more rpm can use a shorter gear and reach the same wheel torque. Weight, tire grip and gearing decide the rest."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EPA: Data on Cars used for Testing Fuel Economy, model years 2022-2027",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy"
+    },
+    {
+      "name": "NIST Guide to the SI, Appendix B.8: horsepower (550 ft·lbf/s)",
+      "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+    },
+    {
+      "name": "MIT 2.016 Hydrodynamics, Reading 10: power and torque",
+      "url": "https://web.mit.edu/2.016/www/handouts/2005Reading10.pdf"
+    },
+    {
+      "name": "40 CFR 1066.210: road-load force and the A, B, C terms",
+      "url": "https://www.law.cornell.edu/cfr/text/40/1066.210"
+    },
+    {
+      "name": "Ford: 2027 F-150 technical specifications",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2027/specs/2027_Ford_F-150_Tech_Specs.pdf"
+    },
+    {
+      "name": "Ford: 2026 Mustang technical specifications",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/specs/2026_Mustang_Technical_Specs.pdf"
+    },
+    {
+      "name": "EPA and DOE fuel economy data, copy of November 29, 2026",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "Get Eco Driver arithmetic"
+    }
+  ]
+}

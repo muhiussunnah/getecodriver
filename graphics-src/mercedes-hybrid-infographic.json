@@ -1,0 +1,125 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/mercedes-hybrid-infographic.webp",
+  "slug": "mercedes-hybrid",
+  "kicker": "MERCEDES HYBRID GUIDE",
+  "title": "Which Mercedes hybrid pays you back?",
+  "subtitle": "EPA ratings, Mercedes-Benz USA prices, AAA premium and EIA power prices",
+  "hero": {
+    "value": "$0",
+    "label": "price gap between the S 580e and the S 580",
+    "note": "Both start at $134,600 for 2027"
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Read the name first",
+      "icon": "eye",
+      "tone": "blue",
+      "columns": [
+        "Name",
+        "Plug",
+        "Electric miles"
+      ],
+      "rows": [
+        [
+          "EQ Boost, mild hybrid",
+          "No",
+          "0"
+        ],
+        [
+          "CLA 220 Hybrid",
+          "No",
+          "None listed"
+        ],
+        [
+          "GLC 350e, S 580e",
+          "Yes",
+          "48 to 54"
+        ],
+        [
+          "AMG E 53 Hybrid",
+          "Yes",
+          "41 to 44"
+        ],
+        [
+          "AMG E Performance",
+          "Yes",
+          "1 to 16"
+        ]
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "GLC 350e against GLC 300 4MATIC",
+      "icon": "dollar",
+      "tone": "green",
+      "items": [
+        {
+          "value": "$8,300",
+          "label": "more to buy"
+        },
+        {
+          "value": "$469",
+          "label": "saved a year, half of the miles electric"
+        },
+        {
+          "value": "18 years",
+          "label": "to repay the gap"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "A year of fuel, Mercedes SUVs",
+      "icon": "drop",
+      "tone": "amber",
+      "unit": "",
+      "max": 3400,
+      "items": [
+        {
+          "label": "2025 GLC 350e, half electric",
+          "value": 1988.88,
+          "text": "$1,989"
+        },
+        {
+          "label": "2025 GLE 450e, half electric",
+          "value": 2154.6965217391307,
+          "text": "$2,155"
+        },
+        {
+          "label": "2027 GLA 250",
+          "value": 2203.9655172413795,
+          "text": "$2,204"
+        },
+        {
+          "label": "2027 GLC 300 4MATIC",
+          "value": 2458.269230769231,
+          "text": "$2,458"
+        },
+        {
+          "label": "2027 GLE 450 4MATIC",
+          "value": 3043.571428571429,
+          "text": "$3,044"
+        },
+        {
+          "label": "2027 G 550",
+          "value": 3363.947368421053,
+          "text": "$3,364"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Used GLC 350e: check the year",
+      "icon": "check",
+      "tone": "navy",
+      "text": "The same badge stands for 10 electric miles in 2018 and 2019, 22 in 2020 and 54 in 2025."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data, copy of November 29, 2026",
+    "Mercedes-Benz USA, January 1, 2027",
+    "AAA premium $4.261; EIA 18.22 cents per kWh"
+  ]
+}

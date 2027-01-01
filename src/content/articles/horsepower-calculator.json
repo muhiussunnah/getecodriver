@@ -1,0 +1,4517 @@
+{
+  "slug": "horsepower-calculator",
+  "title": "Horsepower Calculator: Median Gas Vehicle Needs 26 HP at 65 MPH",
+  "categorySlug": "fuel-economy-and-hypermiling",
+  "categoryName": "Fuel Economy & Hypermiling",
+  "type": "info",
+  "description": "Horsepower calculator for torque, trap speed and cruising. EPA test data shows the median gas vehicle uses 26.3 hp at 65 mph, about 10% of its rating.",
+  "datePublished": "2027-02-25T10:46:00+00:00",
+  "dateModified": "2027-02-25T10:46:00+00:00",
+  "readTime": "7 min read",
+  "products": [
+    {
+      "key": "scangauge-3",
+      "score": 9.4,
+      "bestFor": "Watching instant MPG change with speed"
+    },
+    {
+      "key": "obdlink-cx",
+      "score": 9.2,
+      "bestFor": "Logging engine data from a phone"
+    },
+    {
+      "key": "jaco-elitepro-digital-tire-gauge",
+      "score": 9.1
+    }
+  ],
+  "intro": "<p>Engine horsepower is torque in pound-feet times rpm, divided by 5,252. From a drag strip slip, it is roughly the car's weight times the cube of its trap speed over 240.</p><p>A third kind of horsepower matters more for your fuel bill: the power needed to hold a steady speed. The calculator works all three out. For the cruising part, pick your car from 391 current models and try your usual highway speed.</p><p>To see the effect live, {{link:scangauge-3|a gauge that shows instant MPG}} makes the jump from 65 to 75 mph easy to spot.</p>",
+  "directAnswer": "Horsepower = torque (lb-ft) × rpm ÷ 5,252. From the quarter mile, horsepower ≈ weight (lb) × (trap speed ÷ 240)³. To hold 65 mph on a flat road, the median gasoline vehicle in EPA's 2022-2027 test car lists needs 26.3 hp at the tires, about 10% of its rated power. At 75 mph it needs 37.3 hp.",
+  "keyTakeaways": [
+    "<b>Cruising:</b> 26.3 hp holds 65 mph in the median gasoline vehicle (our analysis of EPA data).",
+    "<b>Ten mph more:</b> 75 mph takes 42% more power than 65 and 23% more energy for every mile.",
+    "<b>Power and MPG:</b> among gasoline vehicles with the same highway load, those with 400 hp or more score 30% lower in lab MPG than those under 200 hp.",
+    "<b>Per liter:</b> the median turbo engine makes 126 hp per liter; the median engine without boost makes 80 (our count of engine ratings).",
+    "<b>Trap speed:</b> the 240 constant lands within about 3% of Chevrolet's own ratings for the five Corvettes we fitted it to."
+  ],
+  "calculator": "data-tool",
+  "calculatorOptions": {
+    "title": "Horsepower calculator: engine, trap speed and cruising",
+    "help": "Pick a car to see the power it takes to hold your speed, and type torque or a trap speed to get engine horsepower.",
+    "note": "Engine horsepower = torque x rpm / 5,252. Trap-speed horsepower = weight x (mph / 240)<sup>3</sup>, a constant we fitted to five sets of Chevrolet figures; it assumes full power and good grip. Cruise power uses the A, B and C road-load terms and test weight from EPA's test car lists (2026 and 2027 model years, names as EPA prints them, one middle entry per name, luxury brands other than Tesla left out to keep the list short). It is power at the tires, without transmission loss or wind. No share is shown where the car is a hybrid or we could not rule that out, because EPA lists the gas engine alone for hybrids.",
+    "rows": [
+      {
+        "k": [
+          "Buick",
+          "ENCLAVE FWD (2027)"
+        ],
+        "A": 29.69,
+        "B": 0.2877,
+        "C": 0.02794,
+        "t": 5000,
+        "p": 328.0
+      },
+      {
+        "k": [
+          "Buick",
+          "ENCORE GX AWD (2027)"
+        ],
+        "A": 27.03,
+        "B": 0.3126,
+        "C": 0.0227,
+        "t": 3500,
+        "p": 155.0
+      },
+      {
+        "k": [
+          "Buick",
+          "ENCORE GX FWD (2027)"
+        ],
+        "A": 28.66,
+        "B": -0.0957,
+        "C": 0.02773,
+        "t": 3375,
+        "p": 155.0
+      },
+      {
+        "k": [
+          "Buick",
+          "ENVISION AWD (2027)"
+        ],
+        "A": 29.02,
+        "B": 0.4258,
+        "C": 0.02116,
+        "t": 4250,
+        "p": 228.0
+      },
+      {
+        "k": [
+          "Buick",
+          "ENVISTA (2026)"
+        ],
+        "A": 23.57,
+        "B": 0.1925,
+        "C": 0.02191,
+        "t": 3375,
+        "p": 137.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "BLAZER AWD (2026)"
+        ],
+        "A": 27.78,
+        "B": 0.4178,
+        "C": 0.02506,
+        "t": 4500,
+        "p": 308.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "BLAZER EV AWD (2027)"
+        ],
+        "A": 36.25,
+        "B": 0.1638,
+        "C": 0.02484,
+        "t": 5500,
+        "p": 300.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "BLAZER EV FWD (2027)"
+        ],
+        "A": 33.98,
+        "B": 0.0736,
+        "C": 0.0239,
+        "t": 5250,
+        "p": 220.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "BLAZER FWD (2026)"
+        ],
+        "A": 25.72,
+        "B": 0.4283,
+        "C": 0.0233,
+        "t": 4250,
+        "p": 237.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "BOLT (2027)"
+        ],
+        "A": 28.39,
+        "B": 0.3691,
+        "C": 0.01647,
+        "t": 4000,
+        "p": 241.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "COLORADO 2WD (2026)"
+        ],
+        "A": 25.89,
+        "B": 0.3525,
+        "C": 0.03097,
+        "t": 4750,
+        "p": 310.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "COLORADO 4WD (2026)"
+        ],
+        "A": 33.04,
+        "B": 0.5559,
+        "C": 0.02934,
+        "t": 5000,
+        "p": 310.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "COLORADO ZR2 4WD (2026)"
+        ],
+        "A": 46.53,
+        "B": 0.5962,
+        "C": 0.04078,
+        "t": 5250,
+        "p": 310.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "CORVETTE (2027)"
+        ],
+        "A": 32.44,
+        "B": 0.5605,
+        "C": 0.01608,
+        "t": 4000
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "CORVETTE E-RAY (2026)"
+        ],
+        "A": 42.89,
+        "B": 0.5939,
+        "C": 0.02028,
+        "t": 4250
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "CORVETTE GRAND SPORT (2027)"
+        ],
+        "A": 40.87,
+        "B": 0.7643,
+        "C": 0.01719,
+        "t": 4000
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "CORVETTE GRAND SPORT X (2027)"
+        ],
+        "A": 44.99,
+        "B": 0.5966,
+        "C": 0.02,
+        "t": 4500
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "CORVETTE Z06 (2027)"
+        ],
+        "A": 38.41,
+        "B": 0.7926,
+        "C": 0.02215,
+        "t": 4000,
+        "p": 670.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "CORVETTE ZR1 (2027)"
+        ],
+        "A": 43.21,
+        "B": 0.6745,
+        "C": 0.02548,
+        "t": 4250,
+        "p": 1064.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "CORVETTE ZR1X (2027)"
+        ],
+        "A": 43.74,
+        "B": 0.8105,
+        "C": 0.02416,
+        "t": 4500
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "EQUINOX AWD (2027)"
+        ],
+        "A": 22.25,
+        "B": 0.3108,
+        "C": 0.02366,
+        "t": 3875,
+        "p": 175.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "EQUINOX EV AWD (2027)"
+        ],
+        "A": 30.51,
+        "B": 0.2261,
+        "C": 0.02212,
+        "t": 5250,
+        "p": 295.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "EQUINOX EV FWD (2027)"
+        ],
+        "A": 27.81,
+        "B": 0.2538,
+        "C": 0.02079,
+        "t": 5250,
+        "p": 212.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "EQUINOX FWD (2027)"
+        ],
+        "A": 20.21,
+        "B": 0.2465,
+        "C": 0.02456,
+        "t": 3750,
+        "p": 175.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 2WD (2027)"
+        ],
+        "A": 37.83,
+        "B": 0.2904,
+        "C": 0.03686,
+        "t": 6000,
+        "p": 305.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 4WD (2027)"
+        ],
+        "A": 42.3,
+        "B": 0.3853,
+        "C": 0.04143,
+        "t": 6500,
+        "p": 305.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 4WD MUD TERRAIN TIRES (2027)"
+        ],
+        "A": 49.38,
+        "B": 0.4037,
+        "C": 0.04136,
+        "t": 6000,
+        "p": 305.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO 4WD ZR2 (2027)"
+        ],
+        "A": 52.22,
+        "B": 0.3781,
+        "C": 0.04364,
+        "t": 6500,
+        "p": 305.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SILVERADO EV (2027)"
+        ],
+        "A": 51.31,
+        "B": 0.225,
+        "C": 0.0346,
+        "t": 8500,
+        "p": 510.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SUBURBAN 2WD (2027)"
+        ],
+        "A": 39.45,
+        "B": 0.6176,
+        "C": 0.03128,
+        "t": 6500,
+        "p": 305.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "SUBURBAN 4WD (2027)"
+        ],
+        "A": 45.16,
+        "B": 0.7546,
+        "C": 0.0327,
+        "t": 6500,
+        "p": 305.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "TAHOE 2WD (2027)"
+        ],
+        "A": 36.46,
+        "B": 0.6073,
+        "C": 0.03019,
+        "t": 6000,
+        "p": 305.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "TAHOE 4WD (2027)"
+        ],
+        "A": 41.27,
+        "B": 0.7255,
+        "C": 0.02909,
+        "t": 6000,
+        "p": 355.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "TRAILBLAZER AWD (2027)"
+        ],
+        "A": 24.72,
+        "B": 0.2988,
+        "C": 0.02267,
+        "t": 3500,
+        "p": 155.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "TRAILBLAZER FWD (2027)"
+        ],
+        "A": 30.13,
+        "B": -0.1277,
+        "C": 0.02603,
+        "t": 3375,
+        "p": 155.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "TRAVERSE AWD (2027)"
+        ],
+        "A": 28.98,
+        "B": 0.4395,
+        "C": 0.0294,
+        "t": 5000,
+        "p": 328.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "TRAVERSE FWD (2027)"
+        ],
+        "A": 26.51,
+        "B": 0.2611,
+        "C": 0.02801,
+        "t": 4750,
+        "p": 328.0
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "TRAX (2026)"
+        ],
+        "A": 20.87,
+        "B": 0.1994,
+        "C": 0.02321,
+        "t": 3250,
+        "p": 137.0
+      },
+      {
+        "k": [
+          "Chrysler",
+          "Pacifica (2027)"
+        ],
+        "A": 27.15,
+        "B": 0.2778,
+        "C": 0.02345,
+        "t": 4750,
+        "p": 287.0
+      },
+      {
+        "k": [
+          "Chrysler",
+          "Pacifica AWD (2027)"
+        ],
+        "A": 44.4,
+        "B": 0.0735,
+        "C": 0.02769,
+        "t": 5250,
+        "p": 287.0
+      },
+      {
+        "k": [
+          "Chrysler",
+          "Pacifica Hybrid (2026)"
+        ],
+        "A": 31.4,
+        "B": 0.4851,
+        "C": 0.02263,
+        "t": 5250
+      },
+      {
+        "k": [
+          "Dodge",
+          "Charger 2-Dr Daytona Scat Pack Track Pack AWD A/S (2027)"
+        ],
+        "A": 45.18,
+        "B": 0.297,
+        "C": 0.0253,
+        "t": 6000,
+        "p": 670.0
+      },
+      {
+        "k": [
+          "Dodge",
+          "Charger Daytona R/T AWD 255/45R20 (2026)"
+        ],
+        "A": 49.45,
+        "B": -0.2733,
+        "C": 0.02733,
+        "t": 6000,
+        "p": 670.0
+      },
+      {
+        "k": [
+          "Dodge",
+          "Charger Daytona Scat Pack AWD 305/35ZR20 (2027)"
+        ],
+        "A": 49.42,
+        "B": -0.0519,
+        "C": 0.02784,
+        "t": 6000,
+        "p": 670.0
+      },
+      {
+        "k": [
+          "Dodge",
+          "Charger Daytona Scat Pack AWD 325/35ZR20 Rear (2027)"
+        ],
+        "A": 54.12,
+        "B": 0.3205,
+        "C": 0.02496,
+        "t": 6000,
+        "p": 670.0
+      },
+      {
+        "k": [
+          "Dodge",
+          "Charger R/T AWD (2026)"
+        ],
+        "A": 37.39,
+        "B": -0.0292,
+        "C": 0.0271,
+        "t": 5250,
+        "p": 420.0
+      },
+      {
+        "k": [
+          "Dodge",
+          "Charger Scat Pack AWD (2026)"
+        ],
+        "A": 50.32,
+        "B": 0.0066,
+        "C": 0.02693,
+        "t": 5250,
+        "p": 550.0
+      },
+      {
+        "k": [
+          "Dodge",
+          "Durango AWD (2027)"
+        ],
+        "A": 53.68,
+        "B": -0.0764,
+        "C": 0.03086,
+        "t": 5500,
+        "p": 360.0
+      },
+      {
+        "k": [
+          "Dodge",
+          "Durango RWD (2026)"
+        ],
+        "A": 52.0,
+        "B": -0.1016,
+        "C": 0.02922,
+        "t": 5500,
+        "p": 360.0
+      },
+      {
+        "k": [
+          "Dodge",
+          "Durango SRT AWD (2027)"
+        ],
+        "A": 73.66,
+        "B": -0.2692,
+        "C": 0.03679,
+        "t": 6000,
+        "p": 707.0
+      },
+      {
+        "k": [
+          "Dodge",
+          "Hornet AWD (2026)"
+        ],
+        "A": 23.62,
+        "B": 0.4926,
+        "C": 0.0218,
+        "t": 4000,
+        "p": 270.0
+      },
+      {
+        "k": [
+          "Ford",
+          "Bronco (2026)"
+        ],
+        "A": 44.63,
+        "B": 0.2676,
+        "C": 0.04293,
+        "t": 5250,
+        "p": 275.0
+      },
+      {
+        "k": [
+          "Ford",
+          "Bronco Badlands (2026)"
+        ],
+        "A": 46.04,
+        "B": 0.2731,
+        "C": 0.04223,
+        "t": 5500,
+        "p": 275.0
+      },
+      {
+        "k": [
+          "Ford",
+          "BRONCO RAPTOR 4WD (2026)"
+        ],
+        "A": 48.29,
+        "B": 0.4081,
+        "C": 0.04996,
+        "t": 6000,
+        "p": 400.0
+      },
+      {
+        "k": [
+          "Ford",
+          "BRONCO SPORT (2026)"
+        ],
+        "A": 32.35,
+        "B": 0.1914,
+        "C": 0.02808,
+        "t": 4250,
+        "p": 250.0
+      },
+      {
+        "k": [
+          "Ford",
+          "BRONCO SPORT BADLANDS 4X4 4DR (2026)"
+        ],
+        "A": 32.11,
+        "B": 0.1968,
+        "C": 0.02763,
+        "t": 4250,
+        "p": 250.0
+      },
+      {
+        "k": [
+          "Ford",
+          "Escape (2026)"
+        ],
+        "A": 27.86,
+        "B": 0.061,
+        "C": 0.02528,
+        "t": 3750,
+        "p": 180.0
+      },
+      {
+        "k": [
+          "Ford",
+          "Escape AWD (2026)"
+        ],
+        "A": 27.85,
+        "B": 0.061,
+        "C": 0.02528,
+        "t": 3750,
+        "p": 180.0
+      },
+      {
+        "k": [
+          "Ford",
+          "Escape FWD (2026)"
+        ],
+        "A": 21.72,
+        "B": 0.12,
+        "C": 0.02501,
+        "t": 3625,
+        "p": 180.0
+      },
+      {
+        "k": [
+          "Ford",
+          "Escape FWD HEV (2026)"
+        ],
+        "A": 25.01,
+        "B": 0.2003,
+        "C": 0.025,
+        "t": 4000
+      },
+      {
+        "k": [
+          "Ford",
+          "Escape PHEV (2026)"
+        ],
+        "A": 25.69,
+        "B": 0.2308,
+        "C": 0.02425,
+        "t": 4250
+      },
+      {
+        "k": [
+          "Ford",
+          "Expedition (2027)"
+        ],
+        "A": 33.93,
+        "B": 0.1953,
+        "C": 0.0316,
+        "t": 6000,
+        "p": 380.0
+      },
+      {
+        "k": [
+          "Ford",
+          "Explorer (2027)"
+        ],
+        "A": 39.35,
+        "B": 0.089,
+        "C": 0.02786,
+        "t": 5000,
+        "p": 385.0
+      },
+      {
+        "k": [
+          "Ford",
+          "Explorer AWD (2027)"
+        ],
+        "A": 38.66,
+        "B": 0.1694,
+        "C": 0.02657,
+        "t": 4750,
+        "p": 275.0
+      },
+      {
+        "k": [
+          "Ford",
+          "Explorer RWD (2027)"
+        ],
+        "A": 33.74,
+        "B": 0.3025,
+        "C": 0.0258,
+        "t": 5000,
+        "p": 400.0
+      },
+      {
+        "k": [
+          "Ford",
+          "Explorer Tremor (2027)"
+        ],
+        "A": 39.62,
+        "B": 0.2865,
+        "C": 0.02778,
+        "t": 4750,
+        "p": 275.0
+      },
+      {
+        "k": [
+          "Ford",
+          "EXPLORER TREMOR AWD (2027)"
+        ],
+        "A": 43.76,
+        "B": 0.1764,
+        "C": 0.03106,
+        "t": 5000,
+        "p": 400.0
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 (2026)"
+        ],
+        "A": 24.68,
+        "B": 0.1954,
+        "C": 0.03384,
+        "t": 5000,
+        "p": 325.0
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 HEV (2026)"
+        ],
+        "A": 36.08,
+        "B": 0.58,
+        "C": 0.03296,
+        "t": 6000
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 PICKUP 2WD (2026)"
+        ],
+        "A": 26.03,
+        "B": 0.1535,
+        "C": 0.03393,
+        "t": 5500
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 PICKUP 2WD HEV (2026)"
+        ],
+        "A": 27.93,
+        "B": 0.3522,
+        "C": 0.03225,
+        "t": 6000
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 PICKUP 4WD (2026)"
+        ],
+        "A": 23.83,
+        "B": 0.2944,
+        "C": 0.0337,
+        "t": 5500,
+        "p": 400.0
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 PICKUP 4WD HEV (2026)"
+        ],
+        "A": 28.25,
+        "B": 0.6901,
+        "C": 0.02943,
+        "t": 6000
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 PICKUP TREMOR 4WD (2026)"
+        ],
+        "A": 32.79,
+        "B": 0.5898,
+        "C": 0.03402,
+        "t": 5500,
+        "p": 400.0
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 Raptor (2026)"
+        ],
+        "A": 46.7,
+        "B": 0.4381,
+        "C": 0.04347,
+        "t": 6500,
+        "p": 450.0
+      },
+      {
+        "k": [
+          "Ford",
+          "F150 Raptor R (2027)"
+        ],
+        "A": 56.5,
+        "B": 0.4079,
+        "C": 0.0489,
+        "t": 6500,
+        "p": 700.0
+      },
+      {
+        "k": [
+          "Ford",
+          "FORD MAVERICK AWD (2026)"
+        ],
+        "A": 25.64,
+        "B": -0.0114,
+        "C": 0.02584,
+        "t": 4000,
+        "p": 250.0
+      },
+      {
+        "k": [
+          "Ford",
+          "FORD MAVERICK LOBO AWD (2026)"
+        ],
+        "A": 28.04,
+        "B": 0.0309,
+        "C": 0.02496,
+        "t": 4250,
+        "p": 250.0
+      },
+      {
+        "k": [
+          "Ford",
+          "Mach-E (2026)"
+        ],
+        "A": 32.56,
+        "B": 0.3149,
+        "C": 0.0176,
+        "t": 5250,
+        "p": 325.0
+      },
+      {
+        "k": [
+          "Ford",
+          "Maverik FWD (2026)"
+        ],
+        "A": 22.69,
+        "B": 0.014,
+        "C": 0.0259,
+        "t": 3875,
+        "p": 236.0
+      },
+      {
+        "k": [
+          "Ford",
+          "Maverik XL AWD (2027)"
+        ],
+        "A": 29.92,
+        "B": 0.0466,
+        "C": 0.02604,
+        "t": 4250
+      },
+      {
+        "k": [
+          "Ford",
+          "Maverik XL FWD (2027)"
+        ],
+        "A": 25.88,
+        "B": 0.0763,
+        "C": 0.02501,
+        "t": 4000
+      },
+      {
+        "k": [
+          "Ford",
+          "MUSTANG (2026)"
+        ],
+        "A": 37.45,
+        "B": -0.073,
+        "C": 0.02516,
+        "t": 4000,
+        "p": 315.0
+      },
+      {
+        "k": [
+          "Ford",
+          "Mustang Dark Horse SC (2026)"
+        ],
+        "A": 52.05,
+        "B": 0.3369,
+        "C": 0.02848,
+        "t": 4500,
+        "p": 775.0
+      },
+      {
+        "k": [
+          "Ford",
+          "Mustang GTD (2026)"
+        ],
+        "A": 55.82,
+        "B": 0.3301,
+        "C": 0.03031,
+        "t": 4750,
+        "p": 800.0
+      },
+      {
+        "k": [
+          "Ford",
+          "Mustang Mach-E Extended Range AWD (2026)"
+        ],
+        "A": 31.47,
+        "B": 0.2998,
+        "C": 0.01775,
+        "t": 5000,
+        "p": 258.0
+      },
+      {
+        "k": [
+          "Ford",
+          "Mustang Mach-E GT (2026)"
+        ],
+        "A": 38.42,
+        "B": 0.2578,
+        "C": 0.0199,
+        "t": 5250,
+        "p": 480.0
+      },
+      {
+        "k": [
+          "Ford",
+          "Mustang Mach-E GT Rally (2026)"
+        ],
+        "A": 42.27,
+        "B": 0.3572,
+        "C": 0.02088,
+        "t": 5250,
+        "p": 480.0
+      },
+      {
+        "k": [
+          "Ford",
+          "MUSTANG MACH-E RWD (2026)"
+        ],
+        "A": 28.78,
+        "B": 0.1856,
+        "C": 0.01845,
+        "t": 5000,
+        "p": 264.0
+      },
+      {
+        "k": [
+          "Ford",
+          "Mustang Mach-E RWD Extended (2026)"
+        ],
+        "A": 30.25,
+        "B": 0.1785,
+        "C": 0.01835,
+        "t": 5000,
+        "p": 290.0
+      },
+      {
+        "k": [
+          "Ford",
+          "MUSTANG PERFORMANCE PACK (2026)"
+        ],
+        "A": 37.45,
+        "B": -0.073,
+        "C": 0.02516,
+        "t": 4000,
+        "p": 315.0
+      },
+      {
+        "k": [
+          "Ford",
+          "RANGER 2WD (2026)"
+        ],
+        "A": 30.27,
+        "B": -0.1237,
+        "C": 0.03594,
+        "t": 4500,
+        "p": 300.0
+      },
+      {
+        "k": [
+          "Ford",
+          "RANGER 4WD (2026)"
+        ],
+        "A": 30.43,
+        "B": 0.2405,
+        "C": 0.03219,
+        "t": 4750,
+        "p": 300.0
+      },
+      {
+        "k": [
+          "Ford",
+          "RANGER RAPTOR 4WD (2026)"
+        ],
+        "A": 52.3,
+        "B": 0.1867,
+        "C": 0.04169,
+        "t": 5500,
+        "p": 400.0
+      },
+      {
+        "k": [
+          "GMC",
+          "ACADIA AWD (2027)"
+        ],
+        "A": 36.79,
+        "B": 0.4757,
+        "C": 0.02759,
+        "t": 5250,
+        "p": 328.0
+      },
+      {
+        "k": [
+          "GMC",
+          "CANYON 4WD MUD TERRAIN TIRES (2026)"
+        ],
+        "A": 39.88,
+        "B": 0.6061,
+        "C": 0.03501,
+        "t": 5000,
+        "p": 310.0
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 2WD (2027)"
+        ],
+        "A": 39.48,
+        "B": 0.3168,
+        "C": 0.03905,
+        "t": 5500,
+        "p": 402.0
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD (2027)"
+        ],
+        "A": 39.9,
+        "B": 0.3446,
+        "C": 0.03911,
+        "t": 6000,
+        "p": 481.0
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD AT4X (2027)"
+        ],
+        "A": 36.94,
+        "B": 0.9248,
+        "C": 0.04225,
+        "t": 6500,
+        "p": 481.0
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD CAB CHASSIS (2026)"
+        ],
+        "A": 32.47,
+        "B": 0.8789,
+        "C": 0.0417,
+        "t": 5500,
+        "p": 355.0
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA 4WD MUD TERRAIN TIRES (2027)"
+        ],
+        "A": 52.14,
+        "B": 0.4158,
+        "C": 0.04323,
+        "t": 6500,
+        "p": 402.0
+      },
+      {
+        "k": [
+          "GMC",
+          "SIERRA EV (2027)"
+        ],
+        "A": 55.49,
+        "B": 0.2857,
+        "C": 0.03634,
+        "t": 9000,
+        "p": 645.0
+      },
+      {
+        "k": [
+          "GMC",
+          "TERRAIN AWD (2027)"
+        ],
+        "A": 27.7,
+        "B": 0.3123,
+        "C": 0.02749,
+        "t": 4000,
+        "p": 175.0
+      },
+      {
+        "k": [
+          "GMC",
+          "YUKON XL 2WD (2027)"
+        ],
+        "A": 39.45,
+        "B": 0.6176,
+        "C": 0.03122,
+        "t": 6500,
+        "p": 420.0
+      },
+      {
+        "k": [
+          "Honda",
+          "ACCORD (2026)"
+        ],
+        "A": 41.74,
+        "B": -0.5262,
+        "C": 0.0247,
+        "t": 3500,
+        "p": 192.0
+      },
+      {
+        "k": [
+          "Honda",
+          "ACCORD SE (2026)"
+        ],
+        "A": 47.48,
+        "B": -0.5372,
+        "C": 0.02526,
+        "t": 3625,
+        "p": 192.0
+      },
+      {
+        "k": [
+          "Honda",
+          "ACCORD SPORT/TOURING (2026)"
+        ],
+        "A": 27.64,
+        "B": 0.1896,
+        "C": 0.01787,
+        "t": 3875
+      },
+      {
+        "k": [
+          "Honda",
+          "CIVIC 4Dr (2027)"
+        ],
+        "A": 16.14,
+        "B": 0.2698,
+        "C": 0.01724,
+        "t": 3500
+      },
+      {
+        "k": [
+          "Honda",
+          "CIVIC 5Dr (2027)"
+        ],
+        "A": 18.45,
+        "B": 0.2662,
+        "C": 0.01818,
+        "t": 3625
+      },
+      {
+        "k": [
+          "Honda",
+          "CR-V AWD (2027)"
+        ],
+        "A": 39.23,
+        "B": -0.0445,
+        "C": 0.02568,
+        "t": 4000,
+        "p": 190.0
+      },
+      {
+        "k": [
+          "Honda",
+          "CR-V AWD TrailSport (2027)"
+        ],
+        "A": 31.47,
+        "B": 0.4397,
+        "C": 0.02239,
+        "t": 4250
+      },
+      {
+        "k": [
+          "Honda",
+          "CR-V FWD (2027)"
+        ],
+        "A": 38.57,
+        "B": -0.2101,
+        "C": 0.02588,
+        "t": 3875,
+        "p": 190.0
+      },
+      {
+        "k": [
+          "Honda",
+          "HR-V AWD (2027)"
+        ],
+        "A": 37.65,
+        "B": -0.0204,
+        "C": 0.02551,
+        "t": 3625,
+        "p": 158.0
+      },
+      {
+        "k": [
+          "Honda",
+          "HR-V FWD (2027)"
+        ],
+        "A": 34.25,
+        "B": -0.0358,
+        "C": 0.0236,
+        "t": 3500,
+        "p": 158.0
+      },
+      {
+        "k": [
+          "Honda",
+          "ODYSSEY FWD (2027)"
+        ],
+        "A": 36.27,
+        "B": -0.0613,
+        "C": 0.02726,
+        "t": 4750,
+        "p": 280.0
+      },
+      {
+        "k": [
+          "Honda",
+          "PASSPORT AWD (2027)"
+        ],
+        "A": 28.75,
+        "B": 0.1673,
+        "C": 0.03158,
+        "t": 4750,
+        "p": 285.0
+      },
+      {
+        "k": [
+          "Honda",
+          "Passport AWD Trailsport (2027)"
+        ],
+        "A": 35.26,
+        "B": 0.1839,
+        "C": 0.03455,
+        "t": 5000,
+        "p": 280.0
+      },
+      {
+        "k": [
+          "Honda",
+          "Pilot AWD (2026)"
+        ],
+        "A": 28.71,
+        "B": 0.3279,
+        "C": 0.02875,
+        "t": 4750,
+        "p": 285.0
+      },
+      {
+        "k": [
+          "Honda",
+          "Pilot AWD Touring/Elite/Black (2026)"
+        ],
+        "A": 33.62,
+        "B": 0.1922,
+        "C": 0.03038,
+        "t": 5000,
+        "p": 285.0
+      },
+      {
+        "k": [
+          "Honda",
+          "Pilot AWD TRAILSPORT (2026)"
+        ],
+        "A": 49.88,
+        "B": 0.2018,
+        "C": 0.03105,
+        "t": 5000,
+        "p": 285.0
+      },
+      {
+        "k": [
+          "Honda",
+          "Pilot FWD (2026)"
+        ],
+        "A": 31.12,
+        "B": 0.0614,
+        "C": 0.02959,
+        "t": 4750,
+        "p": 285.0
+      },
+      {
+        "k": [
+          "Honda",
+          "PRELUDE (2027)"
+        ],
+        "A": 26.63,
+        "B": 0.2076,
+        "C": 0.01877,
+        "t": 3625
+      },
+      {
+        "k": [
+          "Honda",
+          "PROLOGUE AWD (2026)"
+        ],
+        "A": 34.21,
+        "B": 0.1553,
+        "C": 0.02441,
+        "t": 5500,
+        "p": 300.0
+      },
+      {
+        "k": [
+          "Honda",
+          "PROLOGUE FWD (2026)"
+        ],
+        "A": 33.56,
+        "B": 0.0718,
+        "C": 0.02445,
+        "t": 5250,
+        "p": 220.0
+      },
+      {
+        "k": [
+          "Honda",
+          "RIDGELINE AWD (2026)"
+        ],
+        "A": 33.46,
+        "B": 0.4324,
+        "C": 0.0288,
+        "t": 4750,
+        "p": 280.0
+      },
+      {
+        "k": [
+          "Honda",
+          "RIDGELINE AWD TRAILSPORT (2026)"
+        ],
+        "A": 30.91,
+        "B": 0.6178,
+        "C": 0.02842,
+        "t": 4750,
+        "p": 280.0
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Elantra (2026)"
+        ],
+        "A": 31.946,
+        "B": -0.03343,
+        "C": 0.019322,
+        "t": 3250,
+        "p": 147.0
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Elantra Hybrid (2026)"
+        ],
+        "A": 21.092,
+        "B": 0.40195,
+        "C": 0.015805,
+        "t": 3375
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Elantra Hybrid Blue (2026)"
+        ],
+        "A": 18.448,
+        "B": 0.44948,
+        "C": 0.014744,
+        "t": 3375
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Elantra N (2026)"
+        ],
+        "A": 42.718,
+        "B": 0.04262,
+        "C": 0.020538,
+        "t": 3625,
+        "p": 280.0
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Ioniq 5 (2027)"
+        ],
+        "A": 30.437,
+        "B": 0.12091,
+        "C": 0.023022,
+        "t": 5000,
+        "p": 321.0
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Ioniq 5 N (2026)"
+        ],
+        "A": 44.306,
+        "B": 0.25372,
+        "C": 0.02423,
+        "t": 5250,
+        "p": 601.0
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Ioniq 5 Robotaxi (2027)"
+        ],
+        "A": 27.416,
+        "B": 0.25282,
+        "C": 0.030048,
+        "t": 5250,
+        "p": 225.0
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Ioniq 6 N (2027)"
+        ],
+        "A": 37.885,
+        "B": 0.40111,
+        "C": 0.018591,
+        "t": 5000,
+        "p": 601.0
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Ioniq 9 AWD (2027)"
+        ],
+        "A": 35.178,
+        "B": 0.18607,
+        "C": 0.025684,
+        "t": 6000,
+        "p": 304.0
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Ioniq 9 AWD Performance (2027)"
+        ],
+        "A": 42.55,
+        "B": 0.13241,
+        "C": 0.025578,
+        "t": 6500,
+        "p": 422.0
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Ioniq 9 RWD (2027)"
+        ],
+        "A": 32.786,
+        "B": 0.30509,
+        "C": 0.022655,
+        "t": 6000,
+        "p": 215.0
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Kona (2027)"
+        ],
+        "A": 33.099,
+        "B": 0.05072,
+        "C": 0.024593,
+        "t": 3625,
+        "p": 147.0
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Palisade (2027)"
+        ],
+        "A": 32.361,
+        "B": 0.27973,
+        "C": 0.027456,
+        "t": 5000,
+        "p": 287.0
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Palisade Hybrid (2027)"
+        ],
+        "A": 41.325,
+        "B": 0.02098,
+        "C": 0.029129,
+        "t": 5250
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Santa Cruz (2027)"
+        ],
+        "A": 29.828,
+        "B": 0.40332,
+        "C": 0.023776,
+        "t": 4250,
+        "p": 191.0
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Santa Fe (2027)"
+        ],
+        "A": 32.078,
+        "B": 0.5239,
+        "C": 0.022283,
+        "t": 4750,
+        "p": 281.0
+      },
+      {
+        "k": [
+          "Hyundai",
+          "SANTA FE HYBRID (2027)"
+        ],
+        "A": 35.974,
+        "B": 0.06386,
+        "C": 0.024986,
+        "t": 4750
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Sonata (2027)"
+        ],
+        "A": 27.488,
+        "B": 0.26132,
+        "C": 0.016394,
+        "t": 3750,
+        "p": 186.0
+      },
+      {
+        "k": [
+          "Hyundai",
+          "SONATA HYBRID (2027)"
+        ],
+        "A": 28.394,
+        "B": -0.05608,
+        "C": 0.018524,
+        "t": 3750
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Tucson (2026)"
+        ],
+        "A": 25.039,
+        "B": 0.29316,
+        "C": 0.02309,
+        "t": 3750,
+        "p": 187.0
+      },
+      {
+        "k": [
+          "Hyundai",
+          "TUCSON HYBRID (2026)"
+        ],
+        "A": 36.345,
+        "B": 0.00188,
+        "C": 0.026309,
+        "t": 4000
+      },
+      {
+        "k": [
+          "Hyundai",
+          "TUCSON PHEV (2026)"
+        ],
+        "A": 40.144,
+        "B": 0.06639,
+        "C": 0.026767,
+        "t": 4500
+      },
+      {
+        "k": [
+          "Hyundai",
+          "Venue (2027)"
+        ],
+        "A": 26.73,
+        "B": -0.06201,
+        "C": 0.024434,
+        "t": 3000,
+        "p": 121.0
+      },
+      {
+        "k": [
+          "Jeep",
+          "Cherokee AWD (2026)"
+        ],
+        "A": 25.92,
+        "B": 0.2688,
+        "C": 0.02518,
+        "t": 4500
+      },
+      {
+        "k": [
+          "Jeep",
+          "Compass 4X4 (2027)"
+        ],
+        "A": 21.21,
+        "B": 0.3516,
+        "C": 0.02363,
+        "t": 3875,
+        "p": 270.0
+      },
+      {
+        "k": [
+          "Jeep",
+          "Gladiator 4X4 (2027)"
+        ],
+        "A": 43.77,
+        "B": 0.1268,
+        "C": 0.0379,
+        "t": 5000,
+        "p": 285.0
+      },
+      {
+        "k": [
+          "Jeep",
+          "Gladiator Pickup 4x4 (2027)"
+        ],
+        "A": 43.77,
+        "B": 0.1268,
+        "C": 0.0379,
+        "t": 5000,
+        "p": 285.0
+      },
+      {
+        "k": [
+          "Jeep",
+          "Grand Cherokee 4xe (2026)"
+        ],
+        "A": 51.52,
+        "B": -0.0126,
+        "C": 0.03019,
+        "t": 5500
+      },
+      {
+        "k": [
+          "Jeep",
+          "Grand Cherokee L 4X2 (2027)"
+        ],
+        "A": 36.39,
+        "B": 0.1536,
+        "C": 0.02955,
+        "t": 5000,
+        "p": 295.0
+      },
+      {
+        "k": [
+          "Jeep",
+          "Grand Cherokee L 4X4 (2027)"
+        ],
+        "A": 36.39,
+        "B": 0.0507,
+        "C": 0.03156,
+        "t": 5250,
+        "p": 200.0
+      },
+      {
+        "k": [
+          "Jeep",
+          "Grand Wagoneer 4x2 (2027)"
+        ],
+        "A": 57.0,
+        "B": -0.3981,
+        "C": 0.03931,
+        "t": 6000,
+        "p": 420.0
+      },
+      {
+        "k": [
+          "Jeep",
+          "Grand Wagoneer 4x4 (2027)"
+        ],
+        "A": 55.24,
+        "B": -0.1471,
+        "C": 0.03899,
+        "t": 6000,
+        "p": 420.0
+      },
+      {
+        "k": [
+          "Jeep",
+          "Recon 4x4 (2026)"
+        ],
+        "A": 35.88,
+        "B": 0.7102,
+        "C": 0.03066,
+        "t": 6500,
+        "p": 670.0
+      },
+      {
+        "k": [
+          "Jeep",
+          "Wagoneer 4x2 (2026)"
+        ],
+        "A": 44.53,
+        "B": 0.1734,
+        "C": 0.03148,
+        "t": 6000,
+        "p": 420.0
+      },
+      {
+        "k": [
+          "Jeep",
+          "Wagoneer S AWD (2026)"
+        ],
+        "A": 37.02,
+        "B": 0.1444,
+        "C": 0.02525,
+        "t": 6000,
+        "p": 600.0
+      },
+      {
+        "k": [
+          "Jeep",
+          "Wrangler 4dr 4X4 (2027)"
+        ],
+        "A": 39.01,
+        "B": 0.2567,
+        "C": 0.03556,
+        "t": 4750,
+        "p": 285.0
+      },
+      {
+        "k": [
+          "Jeep",
+          "Wrangler 4dr 4xe (2026)"
+        ],
+        "A": 56.9,
+        "B": 0.1097,
+        "C": 0.04144,
+        "t": 5500
+      },
+      {
+        "k": [
+          "Jeep",
+          "Wrangler Unlimited 4X4 (2027)"
+        ],
+        "A": 27.42,
+        "B": 0.5418,
+        "C": 0.03192,
+        "t": 4500,
+        "p": 285.0
+      },
+      {
+        "k": [
+          "Kia",
+          "CARNIVAL (2027)"
+        ],
+        "A": 36.127,
+        "B": 0.1487,
+        "C": 0.026135,
+        "t": 5000,
+        "p": 287.0
+      },
+      {
+        "k": [
+          "Kia",
+          "Carnival Hybrid (2027)"
+        ],
+        "A": 37.307,
+        "B": 0.11273,
+        "C": 0.026808,
+        "t": 5250
+      },
+      {
+        "k": [
+          "Kia",
+          "EV3 (2027)"
+        ],
+        "A": 25.021,
+        "B": 0.24764,
+        "C": 0.01963,
+        "t": 4500,
+        "p": 201.0
+      },
+      {
+        "k": [
+          "Kia",
+          "EV6 (2027)"
+        ],
+        "A": 27.144,
+        "B": 0.31595,
+        "C": 0.018193,
+        "t": 4750,
+        "p": 225.0
+      },
+      {
+        "k": [
+          "Kia",
+          "EV6 AWD GT (2026)"
+        ],
+        "A": 38.449,
+        "B": 0.33046,
+        "C": 0.020218,
+        "t": 5250,
+        "p": 641.0
+      },
+      {
+        "k": [
+          "Kia",
+          "EV9 GT (2026)"
+        ],
+        "A": 36.745,
+        "B": 0.34688,
+        "C": 0.024212,
+        "t": 6000,
+        "p": 501.0
+      },
+      {
+        "k": [
+          "Kia",
+          "EV9 Long Range AWD (2027)"
+        ],
+        "A": 35.369,
+        "B": 0.24225,
+        "C": 0.024504,
+        "t": 6000,
+        "p": 378.0
+      },
+      {
+        "k": [
+          "Kia",
+          "EV9 Long Range AWD GT-Line (2027)"
+        ],
+        "A": 34.837,
+        "B": 0.29656,
+        "C": 0.024462,
+        "t": 6000,
+        "p": 378.0
+      },
+      {
+        "k": [
+          "Kia",
+          "EV9 Long Range RWD (2027)"
+        ],
+        "A": 35.498,
+        "B": 0.28997,
+        "C": 0.0228,
+        "t": 5500,
+        "p": 200.0
+      },
+      {
+        "k": [
+          "Kia",
+          "EV9 Standard Range RWD (2027)"
+        ],
+        "A": 33.955,
+        "B": 0.39102,
+        "C": 0.023021,
+        "t": 5500,
+        "p": 215.0
+      },
+      {
+        "k": [
+          "Kia",
+          "K4 (2027)"
+        ],
+        "A": 30.882,
+        "B": -0.04757,
+        "C": 0.019679,
+        "t": 3375,
+        "p": 147.0
+      },
+      {
+        "k": [
+          "Kia",
+          "K5 (2027)"
+        ],
+        "A": 30.835,
+        "B": 0.06921,
+        "C": 0.019174,
+        "t": 3625,
+        "p": 186.0
+      },
+      {
+        "k": [
+          "Kia",
+          "NIRO (2027)"
+        ],
+        "A": 18.246,
+        "B": 0.34283,
+        "C": 0.01737,
+        "t": 3500
+      },
+      {
+        "k": [
+          "Kia",
+          "Niro Electric (2026)"
+        ],
+        "A": 24.889,
+        "B": 0.1738,
+        "C": 0.020328,
+        "t": 4000,
+        "p": 201.0
+      },
+      {
+        "k": [
+          "Kia",
+          "NIRO HYBRID (2026)"
+        ],
+        "A": 18.648,
+        "B": 0.27366,
+        "C": 0.018706,
+        "t": 3375
+      },
+      {
+        "k": [
+          "Kia",
+          "Niro PHEV (2026)"
+        ],
+        "A": 18.084,
+        "B": 0.35253,
+        "C": 0.018525,
+        "t": 3625
+      },
+      {
+        "k": [
+          "Kia",
+          "Seltos (2027)"
+        ],
+        "A": 30.624,
+        "B": -0.00156,
+        "C": 0.025205,
+        "t": 3625,
+        "p": 147.0
+      },
+      {
+        "k": [
+          "Kia",
+          "Seltos Hybrid (2027)"
+        ],
+        "A": 23.313,
+        "B": 0.35806,
+        "C": 0.01995,
+        "t": 3875
+      },
+      {
+        "k": [
+          "Kia",
+          "Sorento (2027)"
+        ],
+        "A": 34.942,
+        "B": 0.17435,
+        "C": 0.025913,
+        "t": 4500,
+        "p": 281.0
+      },
+      {
+        "k": [
+          "Kia",
+          "Sorento Hybrid AWD (2027)"
+        ],
+        "A": 37.925,
+        "B": 0.15857,
+        "C": 0.026145,
+        "t": 4750
+      },
+      {
+        "k": [
+          "Kia",
+          "Sorento Hybrid FWD (2027)"
+        ],
+        "A": 33.607,
+        "B": 0.11364,
+        "C": 0.026025,
+        "t": 4500
+      },
+      {
+        "k": [
+          "Kia",
+          "Sorento PHEV (2027)"
+        ],
+        "A": 38.076,
+        "B": 0.24971,
+        "C": 0.025151,
+        "t": 5000
+      },
+      {
+        "k": [
+          "Kia",
+          "Sportage (2027)"
+        ],
+        "A": 29.844,
+        "B": 0.13686,
+        "C": 0.026585,
+        "t": 4000,
+        "p": 188.0
+      },
+      {
+        "k": [
+          "Kia",
+          "SPORTAGE HYBRID (2027)"
+        ],
+        "A": 27.751,
+        "B": 0.13415,
+        "C": 0.023538,
+        "t": 4000
+      },
+      {
+        "k": [
+          "Kia",
+          "Sportage PHEV (2027)"
+        ],
+        "A": 36.129,
+        "B": 0.33896,
+        "C": 0.022125,
+        "t": 4500
+      },
+      {
+        "k": [
+          "Kia",
+          "Telluride (2027)"
+        ],
+        "A": 30.129,
+        "B": 0.60433,
+        "C": 0.022653,
+        "t": 5000
+      },
+      {
+        "k": [
+          "Kia",
+          "Telluride Hybrid (2027)"
+        ],
+        "A": 38.409,
+        "B": 0.16588,
+        "C": 0.027024,
+        "t": 5250
+      },
+      {
+        "k": [
+          "Mazda",
+          "CX-30 (2026)"
+        ],
+        "A": 31.472,
+        "B": 0.29103,
+        "C": 0.02121,
+        "t": 3875,
+        "p": 227.0
+      },
+      {
+        "k": [
+          "Mazda",
+          "CX-50 (2026)"
+        ],
+        "A": 27.912,
+        "B": 0.16707,
+        "C": 0.025944,
+        "t": 4250
+      },
+      {
+        "k": [
+          "Mazda",
+          "MAZDA CX-30 (2026)"
+        ],
+        "A": 34.202,
+        "B": 0.10729,
+        "C": 0.022322,
+        "t": 3750,
+        "p": 186.0
+      },
+      {
+        "k": [
+          "Mazda",
+          "MAZDA CX-5 (2027)"
+        ],
+        "A": 33.106,
+        "B": 0.1224,
+        "C": 0.023976,
+        "t": 4250,
+        "p": 187.0
+      },
+      {
+        "k": [
+          "Mazda",
+          "MAZDA CX-50 (2026)"
+        ],
+        "A": 40.958,
+        "B": 0.06682,
+        "C": 0.026124,
+        "t": 4000
+      },
+      {
+        "k": [
+          "Mazda",
+          "MAZDA CX-70 SC (2026)"
+        ],
+        "A": 36.072,
+        "B": 0.60994,
+        "C": 0.021049,
+        "t": 5250
+      },
+      {
+        "k": [
+          "Mazda",
+          "MAZDA CX-90 (2027)"
+        ],
+        "A": 44.683,
+        "B": 0.28102,
+        "C": 0.024875,
+        "t": 5250
+      },
+      {
+        "k": [
+          "Mazda",
+          "MAZDA3 (2027)"
+        ],
+        "A": 30.948,
+        "B": 0.25727,
+        "C": 0.016235,
+        "t": 3625,
+        "p": 186.0
+      },
+      {
+        "k": [
+          "Mazda",
+          "MX-5 (2026)"
+        ],
+        "A": 32.914,
+        "B": 0.11588,
+        "C": 0.019952,
+        "t": 2750,
+        "p": 181.0
+      },
+      {
+        "k": [
+          "Mitsubishi",
+          "ECLIPSE CROSS 4WD (2026)"
+        ],
+        "A": 40.328,
+        "B": 0.00729,
+        "C": 0.026226,
+        "t": 3875,
+        "p": 152.0
+      },
+      {
+        "k": [
+          "Mitsubishi",
+          "ECLIPSE CROSS ES 4WD (2026)"
+        ],
+        "A": 37.16,
+        "B": -0.0146,
+        "C": 0.025991,
+        "t": 3750,
+        "p": 152.0
+      },
+      {
+        "k": [
+          "Mitsubishi",
+          "ECLIPSE SPORTBACK SE (2027)"
+        ],
+        "A": 30.6,
+        "B": 0.3925,
+        "C": 0.01765,
+        "t": 4500,
+        "p": 214.0
+      },
+      {
+        "k": [
+          "Mitsubishi",
+          "Outlander 2WD (2027)"
+        ],
+        "A": 48.336,
+        "B": -0.17064,
+        "C": 0.026221,
+        "t": 4250
+      },
+      {
+        "k": [
+          "Mitsubishi",
+          "Outlander 4WD (2027)"
+        ],
+        "A": 56.186,
+        "B": -0.25129,
+        "C": 0.026522,
+        "t": 4250
+      },
+      {
+        "k": [
+          "Mitsubishi",
+          "Outlander PHEV (2026)"
+        ],
+        "A": 41.575,
+        "B": 0.20266,
+        "C": 0.023401,
+        "t": 5250
+      },
+      {
+        "k": [
+          "Mitsubishi",
+          "OUTLANDER SPORT 2WD (2027)"
+        ],
+        "A": 36.881,
+        "B": -0.13134,
+        "C": 0.026482,
+        "t": 3500,
+        "p": 148.0
+      },
+      {
+        "k": [
+          "Mitsubishi",
+          "OUTLANDER SPORT 4WD (2027)"
+        ],
+        "A": 38.961,
+        "B": 0.0074,
+        "C": 0.02484,
+        "t": 3625,
+        "p": 148.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ALTIMA AWD SV (2027)"
+        ],
+        "A": 41.03,
+        "B": -0.0837,
+        "C": 0.02089,
+        "t": 3750,
+        "p": 182.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ALTIMA SR (2027)"
+        ],
+        "A": 39.79,
+        "B": -0.1964,
+        "C": 0.02138,
+        "t": 3625,
+        "p": 188.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ALTIMA SV (2027)"
+        ],
+        "A": 35.56,
+        "B": -0.1617,
+        "C": 0.02039,
+        "t": 3625,
+        "p": 188.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARIYA ENGAGE (2026)"
+        ],
+        "A": 28.51,
+        "B": -0.072,
+        "C": 0.02522,
+        "t": 4750,
+        "p": 214.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARIYA ENGAGE e-4ORCE (2026)"
+        ],
+        "A": 27.99,
+        "B": 0.0097,
+        "C": 0.02521,
+        "t": 5000,
+        "p": 335.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARIYA EVOLVE (2026)"
+        ],
+        "A": 30.75,
+        "B": -0.0143,
+        "C": 0.02463,
+        "t": 5000,
+        "p": 239.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARIYA EVOLVE+e-4ORCE (2026)"
+        ],
+        "A": 31.23,
+        "B": 0.0097,
+        "C": 0.02521,
+        "t": 5250,
+        "p": 389.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARIYA PLATINUM+ e-4ORCE (2026)"
+        ],
+        "A": 31.23,
+        "B": 0.0097,
+        "C": 0.02521,
+        "t": 5250,
+        "p": 389.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 2WD PLATINUM RESERVE (2026)"
+        ],
+        "A": 46.49,
+        "B": 0.313,
+        "C": 0.03259,
+        "t": 6000,
+        "p": 425.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 2WD SL (2027)"
+        ],
+        "A": 47.12,
+        "B": 0.2675,
+        "C": 0.03283,
+        "t": 6000,
+        "p": 425.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 2WD SV (2027)"
+        ],
+        "A": 48.02,
+        "B": 0.2675,
+        "C": 0.03266,
+        "t": 6000,
+        "p": 425.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 4WD PLATINUM RESERVE (2027)"
+        ],
+        "A": 49.22,
+        "B": 0.3194,
+        "C": 0.03496,
+        "t": 6500,
+        "p": 425.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 4WD PRO4X (2027)"
+        ],
+        "A": 55.52,
+        "B": 0.5672,
+        "C": 0.03722,
+        "t": 6500,
+        "p": 425.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 4WD SL (2027)"
+        ],
+        "A": 49.86,
+        "B": 0.2741,
+        "C": 0.03519,
+        "t": 6500,
+        "p": 425.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ARMADA 4WD SV (2026)"
+        ],
+        "A": 47.24,
+        "B": 0.2741,
+        "C": 0.03502,
+        "t": 6000,
+        "p": 425.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 2WD S (2027)"
+        ],
+        "A": 29.23,
+        "B": 0.0996,
+        "C": 0.03101,
+        "t": 4750,
+        "p": 310.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 2WD SV (2027)"
+        ],
+        "A": 30.43,
+        "B": 0.1107,
+        "C": 0.03103,
+        "t": 5000,
+        "p": 310.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 4WD LIFTED PRO-4X (2026)"
+        ],
+        "A": 71.76,
+        "B": 0.5229,
+        "C": 0.026,
+        "t": 5250,
+        "p": 310.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 4WD PRO-4X (2027)"
+        ],
+        "A": 71.76,
+        "B": 0.5229,
+        "C": 0.0236,
+        "t": 5250,
+        "p": 310.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 4WD PRO-4X R (2027)"
+        ],
+        "A": 71.76,
+        "B": 0.5229,
+        "C": 0.026,
+        "t": 5250,
+        "p": 310.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 4WD SL (2026)"
+        ],
+        "A": 44.08,
+        "B": 0.4228,
+        "C": 0.03219,
+        "t": 5250,
+        "p": 310.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "FRONTIER 4WD SV (2027)"
+        ],
+        "A": 41.9,
+        "B": 0.6208,
+        "C": 0.02869,
+        "t": 5000,
+        "p": 310.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "KICKS AWD S (2027)"
+        ],
+        "A": 40.34,
+        "B": -0.0587,
+        "C": 0.02384,
+        "t": 3500,
+        "p": 141.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "KICKS AWD SR (2027)"
+        ],
+        "A": 36.75,
+        "B": -0.0505,
+        "C": 0.02517,
+        "t": 3500,
+        "p": 141.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "KICKS AWD SV (2027)"
+        ],
+        "A": 37.18,
+        "B": -0.0588,
+        "C": 0.02421,
+        "t": 3500,
+        "p": 141.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "KICKS S (2027)"
+        ],
+        "A": 33.98,
+        "B": -0.0513,
+        "C": 0.02345,
+        "t": 3250,
+        "p": 142.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "KICKS SR (2027)"
+        ],
+        "A": 31.02,
+        "B": -0.0111,
+        "C": 0.02435,
+        "t": 3375,
+        "p": 142.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "KICKS SV (2027)"
+        ],
+        "A": 30.69,
+        "B": -0.0279,
+        "C": 0.0236,
+        "t": 3375,
+        "p": 142.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "LEAF 75kWh PLATINUM+ (2026)"
+        ],
+        "A": 38.98,
+        "B": 0.4005,
+        "C": 0.01691,
+        "t": 4750,
+        "p": 214.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "LEAF 75kWh S+ (2026)"
+        ],
+        "A": 26.28,
+        "B": 0.3984,
+        "C": 0.01628,
+        "t": 4500,
+        "p": 214.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "LEAF 75kWh SV+ (2026)"
+        ],
+        "A": 30.6,
+        "B": 0.3925,
+        "C": 0.0165,
+        "t": 4500,
+        "p": 214.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "MURANO AWD PLATINUM (2027)"
+        ],
+        "A": 35.95,
+        "B": 0.2099,
+        "C": 0.02868,
+        "t": 4750,
+        "p": 241.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "MURANO AWD SL (2026)"
+        ],
+        "A": 35.95,
+        "B": 0.2099,
+        "C": 0.0283,
+        "t": 4750,
+        "p": 241.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "MURANO AWD SV (2027)"
+        ],
+        "A": 34.15,
+        "B": 0.2099,
+        "C": 0.0283,
+        "t": 4500,
+        "p": 241.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "PATHFINDER 4WD ROCK CREEK (2027)"
+        ],
+        "A": 49.61,
+        "B": -0.4653,
+        "C": 0.03963,
+        "t": 5000,
+        "p": 295.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "PATHFINDER 4WD S (2027)"
+        ],
+        "A": 42.55,
+        "B": -0.526,
+        "C": 0.03683,
+        "t": 4750,
+        "p": 284.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "PATHFINDER 4WD SL/PLATINUM PLATINUM (2027)"
+        ],
+        "A": 44.23,
+        "B": -0.4148,
+        "C": 0.035,
+        "t": 5000,
+        "p": 284.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "PATHFINDER 4WD SL/PLATINUM SL (2027)"
+        ],
+        "A": 44.23,
+        "B": -0.4148,
+        "C": 0.03424,
+        "t": 5000,
+        "p": 284.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ROGUE AWD DARK ARMOR (2026)"
+        ],
+        "A": 41.46,
+        "B": -0.1932,
+        "C": 0.02743,
+        "t": 4000,
+        "p": 201.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ROGUE AWD PLATINUM (2027)"
+        ],
+        "A": 41.46,
+        "B": -0.1932,
+        "C": 0.02784,
+        "t": 4000,
+        "p": 201.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ROGUE AWD ROCK CREEK (2027)"
+        ],
+        "A": 44.88,
+        "B": -0.2806,
+        "C": 0.02996,
+        "t": 4000,
+        "p": 201.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ROGUE AWD S (2027)"
+        ],
+        "A": 35.02,
+        "B": -0.2337,
+        "C": 0.02881,
+        "t": 3875,
+        "p": 201.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ROGUE AWD SV (2027)"
+        ],
+        "A": 36.22,
+        "B": -0.167,
+        "C": 0.02816,
+        "t": 3875,
+        "p": 201.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ROGUE e-POWER e-4ORCE SR (2027)"
+        ],
+        "A": 29.9,
+        "B": 0.2711,
+        "C": 0.02277,
+        "t": 4500,
+        "p": 149.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ROGUE FWD DARK ARMOR (2027)"
+        ],
+        "A": 37.61,
+        "B": -0.0673,
+        "C": 0.02539,
+        "t": 3875,
+        "p": 201.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ROGUE FWD S (2026)"
+        ],
+        "A": 34.62,
+        "B": -0.111,
+        "C": 0.02585,
+        "t": 3750,
+        "p": 201.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "ROGUE FWD SV (2027)"
+        ],
+        "A": 34.62,
+        "B": -0.111,
+        "C": 0.02626,
+        "t": 3750,
+        "p": 201.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "SENTRA S (2027)"
+        ],
+        "A": 38.42,
+        "B": -0.2543,
+        "C": 0.02019,
+        "t": 3375,
+        "p": 147.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "SENTRA SL/SR SL (2027)"
+        ],
+        "A": 40.03,
+        "B": -0.246,
+        "C": 0.02108,
+        "t": 3500,
+        "p": 147.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "SENTRA SL/SR SR (2027)"
+        ],
+        "A": 41.57,
+        "B": -0.2263,
+        "C": 0.02126,
+        "t": 3500,
+        "p": 147.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "SENTRA SV (2027)"
+        ],
+        "A": 40.19,
+        "B": -0.2424,
+        "C": 0.01992,
+        "t": 3375,
+        "p": 147.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "Z BASE (2027)"
+        ],
+        "A": 44.61,
+        "B": 0.1382,
+        "C": 0.02125,
+        "t": 3875,
+        "p": 400.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "Z NISMO (2027)"
+        ],
+        "A": 54.11,
+        "B": 0.1248,
+        "C": 0.02149,
+        "t": 4000,
+        "p": 420.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "Z SPORT (2027)"
+        ],
+        "A": 45.99,
+        "B": 0.1425,
+        "C": 0.02039,
+        "t": 4000,
+        "p": 400.0
+      },
+      {
+        "k": [
+          "Ram",
+          "1500 4X2 (2027)"
+        ],
+        "A": 42.03,
+        "B": -0.0013,
+        "C": 0.03625,
+        "t": 5500
+      },
+      {
+        "k": [
+          "Ram",
+          "1500 4X4 (2027)"
+        ],
+        "A": 46.31,
+        "B": 0.1995,
+        "C": 0.03351,
+        "t": 5500
+      },
+      {
+        "k": [
+          "Ram",
+          "1500 RHO 4x4 (2027)"
+        ],
+        "A": 74.24,
+        "B": 0.5241,
+        "C": 0.04888,
+        "t": 6500,
+        "p": 540.0
+      },
+      {
+        "k": [
+          "Ram",
+          "1500 TRX 4x4 (2027)"
+        ],
+        "A": 83.25,
+        "B": -0.2067,
+        "C": 0.05757,
+        "t": 7000,
+        "p": 707.0
+      },
+      {
+        "k": [
+          "Subaru",
+          "ASCENT AWD (2027)"
+        ],
+        "A": 36.29,
+        "B": 0.253,
+        "C": 0.02772,
+        "t": 4750,
+        "p": 260.0
+      },
+      {
+        "k": [
+          "Subaru",
+          "ASCENT LIMITED / TOURING / ONYX EDITION AWD (2027)"
+        ],
+        "A": 40.99,
+        "B": 0.2462,
+        "C": 0.02747,
+        "t": 5000,
+        "p": 260.0
+      },
+      {
+        "k": [
+          "Subaru",
+          "BRZ (2027)"
+        ],
+        "A": 32.85,
+        "B": 0.2562,
+        "C": 0.01812,
+        "t": 3250,
+        "p": 228.0
+      },
+      {
+        "k": [
+          "Subaru",
+          "CROSSTREK AWD (2027)"
+        ],
+        "A": 32.5,
+        "B": 0.1902,
+        "C": 0.02082,
+        "t": 3750
+      },
+      {
+        "k": [
+          "Subaru",
+          "CROSSTREK HYBRID AWD (2027)"
+        ],
+        "A": 27.02,
+        "B": 0.3582,
+        "C": 0.01994,
+        "t": 4000
+      },
+      {
+        "k": [
+          "Subaru",
+          "CROSSTREK WILDERNESS AWD (2027)"
+        ],
+        "A": 46.01,
+        "B": 0.0202,
+        "C": 0.02537,
+        "t": 3750,
+        "p": 180.0
+      },
+      {
+        "k": [
+          "Subaru",
+          "FORESTER HYBRID AWD (2027)"
+        ],
+        "A": 27.53,
+        "B": 0.3052,
+        "C": 0.0214,
+        "t": 4250
+      },
+      {
+        "k": [
+          "Subaru",
+          "FORESTER SPORT/TOURING AWD (2027)"
+        ],
+        "A": 35.34,
+        "B": 0.0579,
+        "C": 0.02345,
+        "t": 3875
+      },
+      {
+        "k": [
+          "Subaru",
+          "FORESTER WILDERNESS AWD (2027)"
+        ],
+        "A": 48.92,
+        "B": 0.1143,
+        "C": 0.02618,
+        "t": 4000
+      },
+      {
+        "k": [
+          "Subaru",
+          "FORESTER WILDERNESS HYBRID AWD (2027)"
+        ],
+        "A": 35.74,
+        "B": 0.4527,
+        "C": 0.02356,
+        "t": 4250
+      },
+      {
+        "k": [
+          "Subaru",
+          "IMPREZA (2027)"
+        ],
+        "A": 38.3,
+        "B": 0.1194,
+        "C": 0.01943,
+        "t": 3625,
+        "p": 180.0
+      },
+      {
+        "k": [
+          "Subaru",
+          "OUTBACK AWD (2027)"
+        ],
+        "A": 36.92,
+        "B": 0.164,
+        "C": 0.02288,
+        "t": 4250,
+        "p": 180.0
+      },
+      {
+        "k": [
+          "Subaru",
+          "OUTBACK WILDERNESS AWD (2027)"
+        ],
+        "A": 35.36,
+        "B": 0.3908,
+        "C": 0.02329,
+        "t": 4250,
+        "p": 260.0
+      },
+      {
+        "k": [
+          "Subaru",
+          "SOLTERRA (2027)"
+        ],
+        "A": 19.077,
+        "B": 0.71152,
+        "C": 0.010272,
+        "t": 4750,
+        "p": 98.0
+      },
+      {
+        "k": [
+          "Subaru",
+          "TRAILSEEKER 20inch AWD (2027)"
+        ],
+        "A": 27.051,
+        "B": 0.32254,
+        "C": 0.016511,
+        "t": 4750,
+        "p": 86.0
+      },
+      {
+        "k": [
+          "Subaru",
+          "TRAILSEEKER AWD (2027)"
+        ],
+        "A": 25.45,
+        "B": 0.32247,
+        "C": 0.015906,
+        "t": 4750,
+        "p": 86.0
+      },
+      {
+        "k": [
+          "Subaru",
+          "UNCHARTED (2027)"
+        ],
+        "A": 27.359,
+        "B": 0.17619,
+        "C": 0.016319,
+        "t": 4500,
+        "p": 86.0
+      },
+      {
+        "k": [
+          "Subaru",
+          "UNCHARTED 20inch AWD (2027)"
+        ],
+        "A": 22.179,
+        "B": 0.59682,
+        "C": 0.013549,
+        "t": 4750,
+        "p": 182.0
+      },
+      {
+        "k": [
+          "Subaru",
+          "UNCHARTED AWD (2027)"
+        ],
+        "A": 20.478,
+        "B": 0.61169,
+        "C": 0.011448,
+        "t": 4750,
+        "p": 182.0
+      },
+      {
+        "k": [
+          "Subaru",
+          "WRX (2026)"
+        ],
+        "A": 41.79,
+        "B": 0.3521,
+        "C": 0.01801,
+        "t": 3750,
+        "p": 271.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "Cybertruck AWD (2027)"
+        ],
+        "A": 38.64,
+        "B": 0.411,
+        "C": 0.0265,
+        "t": 7000,
+        "p": 621.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "Cybertruck Dual Motor AWD (2027)"
+        ],
+        "A": 34.31,
+        "B": 0.475,
+        "C": 0.02638,
+        "t": 7000,
+        "p": 621.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "Cybertruck Long Range (2026)"
+        ],
+        "A": 32.17,
+        "B": 0.2041,
+        "C": 0.032,
+        "t": 6500,
+        "p": 321.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "Model 3 Long Range AWD-E (2027)"
+        ],
+        "A": 30.98,
+        "B": 0.1596,
+        "C": 0.0141,
+        "t": 4250,
+        "p": 397.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "Model 3 Long Range RWD (2027)"
+        ],
+        "A": 27.02,
+        "B": 0.2873,
+        "C": 0.0122,
+        "t": 4250,
+        "p": 302.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "Model 3 Performance (2026)"
+        ],
+        "A": 36.82,
+        "B": 0.1386,
+        "C": 0.01545,
+        "t": 4250,
+        "p": 510.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "Model 3 Performance AWD (2027)"
+        ],
+        "A": 36.82,
+        "B": 0.1386,
+        "C": 0.01545,
+        "t": 4250,
+        "p": 510.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "Model 3 Standard RWD (2027)"
+        ],
+        "A": 27.99,
+        "B": 0.1172,
+        "C": 0.01335,
+        "t": 4000,
+        "p": 305.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "Model S Long Range (2026)"
+        ],
+        "A": 26.37,
+        "B": 0.3082,
+        "C": 0.0139,
+        "t": 4750,
+        "p": 658.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "Model S Plaid (2026)"
+        ],
+        "A": 32.1,
+        "B": 0.3202,
+        "C": 0.01396,
+        "t": 5000,
+        "p": 1006.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "Model X (2026)"
+        ],
+        "A": 33.38,
+        "B": 0.2674,
+        "C": 0.01659,
+        "t": 5500,
+        "p": 666.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "Model X Plaid (2026)"
+        ],
+        "A": 31.45,
+        "B": 0.3973,
+        "C": 0.0162,
+        "t": 5500,
+        "p": 925.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "Model Y All-Wheel Drive (2027)"
+        ],
+        "A": 21.58,
+        "B": 0.2004,
+        "C": 0.01562,
+        "t": 4500,
+        "p": 404.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "Model Y L (2027)"
+        ],
+        "A": 25.88,
+        "B": 0.2876,
+        "C": 0.0154,
+        "t": 5000,
+        "p": 528.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "Model Y Long Range AWD (2027)"
+        ],
+        "A": 26.62,
+        "B": 0.275,
+        "C": 0.0153,
+        "t": 4750,
+        "p": 397.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "Model Y Long Range RWD (2027)"
+        ],
+        "A": 23.94,
+        "B": 0.2504,
+        "C": 0.01533,
+        "t": 4500,
+        "p": 326.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "Model Y Performance (2027)"
+        ],
+        "A": 30.12,
+        "B": 0.292,
+        "C": 0.01561,
+        "t": 4750,
+        "p": 510.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "Model Y Rear-Wheel Drive (2027)"
+        ],
+        "A": 23.65,
+        "B": 0.0651,
+        "C": 0.01603,
+        "t": 4500,
+        "p": 305.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "Model Y Standard AWD (2027)"
+        ],
+        "A": 22.77,
+        "B": 0.2221,
+        "C": 0.01536,
+        "t": 4500,
+        "p": 416.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "Model Y Standard RWD (2027)"
+        ],
+        "A": 20.28,
+        "B": 0.1874,
+        "C": 0.01525,
+        "t": 4250,
+        "p": 305.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "4RUNNER 2WD (2027)"
+        ],
+        "A": 30.866,
+        "B": 0.30583,
+        "C": 0.031754,
+        "t": 4750,
+        "p": 278.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "4RUNNER 4WD (2027)"
+        ],
+        "A": 38.511,
+        "B": 0.43185,
+        "C": 0.032231,
+        "t": 5500,
+        "p": 278.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "bZ (2027)"
+        ],
+        "A": 22.179,
+        "B": 0.30239,
+        "C": 0.01558,
+        "t": 4500,
+        "p": 98.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "bZ AWD (2027)"
+        ],
+        "A": 19.077,
+        "B": 0.71156,
+        "C": 0.010249,
+        "t": 4750,
+        "p": 98.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "bZ Limited (2027)"
+        ],
+        "A": 23.784,
+        "B": 0.29309,
+        "C": 0.016948,
+        "t": 4500,
+        "p": 98.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "bZ Limited AWD (2027)"
+        ],
+        "A": 20.549,
+        "B": 0.71026,
+        "C": 0.011494,
+        "t": 4750,
+        "p": 98.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "bZ Woodland AWD 235/60R18 (2027)"
+        ],
+        "A": 25.446,
+        "B": 0.32261,
+        "C": 0.016098,
+        "t": 4750,
+        "p": 86.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "bZ Woodland AWD 235/65R18 (2027)"
+        ],
+        "A": 31.68,
+        "B": 0.31809,
+        "C": 0.016261,
+        "t": 4750,
+        "p": 86.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "C-HR AWD (2027)"
+        ],
+        "A": 24.495,
+        "B": 0.42136,
+        "C": 0.015184,
+        "t": 4750,
+        "p": 182.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "CAMRY HEV AWD LE (2027)"
+        ],
+        "A": 23.805,
+        "B": 0.24336,
+        "C": 0.015498,
+        "t": 3875
+      },
+      {
+        "k": [
+          "Toyota",
+          "CAMRY HEV AWD SE/XLE (2027)"
+        ],
+        "A": 30.252,
+        "B": 0.24936,
+        "C": 0.015563,
+        "t": 4000
+      },
+      {
+        "k": [
+          "Toyota",
+          "CAMRY HEV FF LE (2027)"
+        ],
+        "A": 21.055,
+        "B": 0.18592,
+        "C": 0.016342,
+        "t": 3750
+      },
+      {
+        "k": [
+          "Toyota",
+          "CAMRY HEV FF SE/XLE/XSE (2027)"
+        ],
+        "A": 28.451,
+        "B": 0.18125,
+        "C": 0.017233,
+        "t": 3875
+      },
+      {
+        "k": [
+          "Toyota",
+          "COROLLA (2027)"
+        ],
+        "A": 24.989,
+        "B": 0.19062,
+        "C": 0.018321,
+        "t": 3375
+      },
+      {
+        "k": [
+          "Toyota",
+          "COROLLA CROSS (2027)"
+        ],
+        "A": 24.256,
+        "B": 0.09473,
+        "C": 0.024543,
+        "t": 3500
+      },
+      {
+        "k": [
+          "Toyota",
+          "COROLLA CROSS AWD (2027)"
+        ],
+        "A": 24.85,
+        "B": 0.2851,
+        "C": 0.023361,
+        "t": 3625
+      },
+      {
+        "k": [
+          "Toyota",
+          "COROLLA CROSS HYBRID AWD (2027)"
+        ],
+        "A": 23.2,
+        "B": 0.19876,
+        "C": 0.02392,
+        "t": 3750
+      },
+      {
+        "k": [
+          "Toyota",
+          "COROLLA HATCHBACK (2027)"
+        ],
+        "A": 25.318,
+        "B": 0.28637,
+        "C": 0.01714,
+        "t": 3500,
+        "p": 169.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "COROLLA HYBRID (2027)"
+        ],
+        "A": 24.25,
+        "B": 0.27439,
+        "C": 0.01629,
+        "t": 3500
+      },
+      {
+        "k": [
+          "Toyota",
+          "COROLLA HYBRID AWD (2027)"
+        ],
+        "A": 23.883,
+        "B": 0.32724,
+        "C": 0.014468,
+        "t": 3500
+      },
+      {
+        "k": [
+          "Toyota",
+          "COROLLA XSE (2026)"
+        ],
+        "A": 25.922,
+        "B": 0.19178,
+        "C": 0.018379,
+        "t": 3500,
+        "p": 169.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "GR COROLLA (2026)"
+        ],
+        "A": 42.616,
+        "B": 0.3033,
+        "C": 0.019602,
+        "t": 3625,
+        "p": 300.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "GRAND HIGHLANDER AWD LE/XLE (2027)"
+        ],
+        "A": 34.397,
+        "B": 0.13908,
+        "C": 0.028733,
+        "t": 4750,
+        "p": 265.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "GRAND HIGHLANDER AWD LIMITED/PLATINUM (2027)"
+        ],
+        "A": 37.266,
+        "B": 0.13991,
+        "C": 0.029041,
+        "t": 5000
+      },
+      {
+        "k": [
+          "Toyota",
+          "GRAND HIGHLANDER HYBRID (2027)"
+        ],
+        "A": 33.817,
+        "B": -0.0378,
+        "C": 0.030392,
+        "t": 4750
+      },
+      {
+        "k": [
+          "Toyota",
+          "GRAND HIGHLANDER HYBRID AWD (2027)"
+        ],
+        "A": 36.263,
+        "B": 0.45525,
+        "C": 0.024589,
+        "t": 5250
+      },
+      {
+        "k": [
+          "Toyota",
+          "GRAND HIGHLANDER LE/XLE (2027)"
+        ],
+        "A": 30.52,
+        "B": 0.11564,
+        "C": 0.029187,
+        "t": 4750,
+        "p": 265.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "GRAND HIGHLANDER LIMITED (2027)"
+        ],
+        "A": 31.758,
+        "B": 0.11694,
+        "C": 0.029484,
+        "t": 4750,
+        "p": 265.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "HIGHLANDER AWD (2026)"
+        ],
+        "A": 41.326,
+        "B": 0.26466,
+        "C": 0.024339,
+        "t": 4750
+      },
+      {
+        "k": [
+          "Toyota",
+          "HIGHLANDER HYBRID AWD (2026)"
+        ],
+        "A": 37.194,
+        "B": 0.22014,
+        "C": 0.025049,
+        "t": 4750
+      },
+      {
+        "k": [
+          "Toyota",
+          "HIGHLANDER HYBRID AWD LTD/PLAT (2026)"
+        ],
+        "A": 39.862,
+        "B": 0.21746,
+        "C": 0.024793,
+        "t": 5000
+      },
+      {
+        "k": [
+          "Toyota",
+          "LAND CRUISER (2027)"
+        ],
+        "A": 38.988,
+        "B": 0.54893,
+        "C": 0.028849,
+        "t": 5500
+      },
+      {
+        "k": [
+          "Toyota",
+          "LC 500 CONVERTIBLE (2026)"
+        ],
+        "A": 53.627,
+        "B": -0.06167,
+        "C": 0.022535,
+        "t": 4750
+      },
+      {
+        "k": [
+          "Toyota",
+          "PRIUS (2027)"
+        ],
+        "A": 18.506,
+        "B": 0.15561,
+        "C": 0.015126,
+        "t": 3375
+      },
+      {
+        "k": [
+          "Toyota",
+          "PRIUS AWD (2027)"
+        ],
+        "A": 23.129,
+        "B": 0.26543,
+        "C": 0.015064,
+        "t": 3500
+      },
+      {
+        "k": [
+          "Toyota",
+          "PRIUS AWD XLE/LTD (2027)"
+        ],
+        "A": 27.354,
+        "B": 0.24709,
+        "C": 0.014067,
+        "t": 3625
+      },
+      {
+        "k": [
+          "Toyota",
+          "PRIUS PHEV (2027)"
+        ],
+        "A": 22.892,
+        "B": 0.39705,
+        "C": 0.01384,
+        "t": 3875
+      },
+      {
+        "k": [
+          "Toyota",
+          "PRIUS PHEV SE (2027)"
+        ],
+        "A": 16.368,
+        "B": 0.39918,
+        "C": 0.013118,
+        "t": 3750
+      },
+      {
+        "k": [
+          "Toyota",
+          "PRIUS PRIME (2026)"
+        ],
+        "A": 22.892,
+        "B": 0.39705,
+        "C": 0.01384,
+        "t": 3875
+      },
+      {
+        "k": [
+          "Toyota",
+          "PRIUS PRIME SE (2026)"
+        ],
+        "A": 16.368,
+        "B": 0.39918,
+        "C": 0.013118,
+        "t": 3750
+      },
+      {
+        "k": [
+          "Toyota",
+          "PRIUS XLE/LTD (2027)"
+        ],
+        "A": 21.748,
+        "B": 0.28185,
+        "C": 0.014468,
+        "t": 3500
+      },
+      {
+        "k": [
+          "Toyota",
+          "RAV4 (2027)"
+        ],
+        "A": 23.434,
+        "B": 0.05574,
+        "C": 0.024193,
+        "t": 4000
+      },
+      {
+        "k": [
+          "Toyota",
+          "RAV4 AWD (2027)"
+        ],
+        "A": 23.922,
+        "B": 0.15836,
+        "C": 0.023489,
+        "t": 4000
+      },
+      {
+        "k": [
+          "Toyota",
+          "RAV4 AWD LTD/XSE (2027)"
+        ],
+        "A": 26.336,
+        "B": 0.15655,
+        "C": 0.024892,
+        "t": 4250
+      },
+      {
+        "k": [
+          "Toyota",
+          "RAV4 AWD WOODLAND EDITION (2027)"
+        ],
+        "A": 30.621,
+        "B": 0.15329,
+        "C": 0.026358,
+        "t": 4250
+      },
+      {
+        "k": [
+          "Toyota",
+          "RAV4 AWD XLE (2027)"
+        ],
+        "A": 25.252,
+        "B": 0.15836,
+        "C": 0.024159,
+        "t": 4250
+      },
+      {
+        "k": [
+          "Toyota",
+          "RAV4 PHEV AWD (2026)"
+        ],
+        "A": 28.793,
+        "B": 0.07469,
+        "C": 0.024031,
+        "t": 4750
+      },
+      {
+        "k": [
+          "Toyota",
+          "RAV4 PHEV AWD ADV (2026)"
+        ],
+        "A": 35.117,
+        "B": 0.06442,
+        "C": 0.026684,
+        "t": 4750
+      },
+      {
+        "k": [
+          "Toyota",
+          "RAV4 PHEV AWD GR-S (2026)"
+        ],
+        "A": 35.281,
+        "B": 0.0688,
+        "C": 0.027616,
+        "t": 4750
+      },
+      {
+        "k": [
+          "Toyota",
+          "SEQUOIA 2WD (2026)"
+        ],
+        "A": 38.916,
+        "B": 0.30937,
+        "C": 0.034512,
+        "t": 6000
+      },
+      {
+        "k": [
+          "Toyota",
+          "SEQUOIA 4WD (2027)"
+        ],
+        "A": 42.347,
+        "B": 0.53609,
+        "C": 0.032045,
+        "t": 6500
+      },
+      {
+        "k": [
+          "Toyota",
+          "SIENNA (2026)"
+        ],
+        "A": 33.269,
+        "B": 0.35907,
+        "C": 0.021935,
+        "t": 5000
+      },
+      {
+        "k": [
+          "Toyota",
+          "SIENNA AWD (2026)"
+        ],
+        "A": 38.956,
+        "B": 0.28554,
+        "C": 0.022296,
+        "t": 5000
+      },
+      {
+        "k": [
+          "Toyota",
+          "TACOMA 2WD (2027)"
+        ],
+        "A": 33.433,
+        "B": 0.47272,
+        "C": 0.029385,
+        "t": 4750,
+        "p": 278.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "TACOMA 4WD (2027)"
+        ],
+        "A": 40.58,
+        "B": 0.4482,
+        "C": 0.031439,
+        "t": 4750,
+        "p": 228.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "TACOMA HYBRID 4WD (2027)"
+        ],
+        "A": 43.574,
+        "B": 0.46205,
+        "C": 0.033732,
+        "t": 5500
+      },
+      {
+        "k": [
+          "Toyota",
+          "TOYOTA CROWN AWD (2027)"
+        ],
+        "A": 28.296,
+        "B": 0.45583,
+        "C": 0.015743,
+        "t": 4250
+      },
+      {
+        "k": [
+          "Toyota",
+          "TOYOTA CROWN SIGNIA AWD (2027)"
+        ],
+        "A": 38.109,
+        "B": 0.06963,
+        "C": 0.026427,
+        "t": 4500
+      },
+      {
+        "k": [
+          "Toyota",
+          "TUNDRA 2WD (2027)"
+        ],
+        "A": 40.242,
+        "B": 0.46415,
+        "C": 0.032295,
+        "t": 6000,
+        "p": 358.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "TUNDRA 4WD (2027)"
+        ],
+        "A": 49.594,
+        "B": 0.36746,
+        "C": 0.033395,
+        "t": 6500
+      },
+      {
+        "k": [
+          "Toyota",
+          "TUNDRA 4WD PRO (2027)"
+        ],
+        "A": 52.964,
+        "B": 0.36359,
+        "C": 0.039808,
+        "t": 6500
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Atlas (2027)"
+        ],
+        "A": 36.05,
+        "B": 0.2815,
+        "C": 0.02385,
+        "t": 4750,
+        "p": 282.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Atlas 4Motion (2027)"
+        ],
+        "A": 38.87,
+        "B": 0.2639,
+        "C": 0.025,
+        "t": 5000,
+        "p": 282.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Atlas 4Motion Peak Edition (2026)"
+        ],
+        "A": 53.99,
+        "B": 0.0229,
+        "C": 0.0286,
+        "t": 5000,
+        "p": 269.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Atlas Cross Sport (2026)"
+        ],
+        "A": 38.27,
+        "B": 0.1424,
+        "C": 0.02747,
+        "t": 4500,
+        "p": 269.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Atlas Cross Sport 4Motion (2026)"
+        ],
+        "A": 47.16,
+        "B": 0.0133,
+        "C": 0.03002,
+        "t": 4750,
+        "p": 269.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Atlas SE 4Motion (2026)"
+        ],
+        "A": 47.16,
+        "B": 0.0133,
+        "C": 0.029,
+        "t": 4750,
+        "p": 269.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Atlas SE w/Tech 4Motion (2027)"
+        ],
+        "A": 38.08,
+        "B": 0.2542,
+        "C": 0.02481,
+        "t": 4750,
+        "p": 282.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Atlas SEL 4Motion (2026)"
+        ],
+        "A": 48.11,
+        "B": 0.0229,
+        "C": 0.03002,
+        "t": 5000,
+        "p": 269.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "GLI (2026)"
+        ],
+        "A": 19.38,
+        "B": 0.4243,
+        "C": 0.01604,
+        "t": 3500,
+        "p": 228.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Golf R (2026)"
+        ],
+        "A": 40.17,
+        "B": 0.3878,
+        "C": 0.02082,
+        "t": 3750,
+        "p": 315.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Golf-R (2027)"
+        ],
+        "A": 35.35,
+        "B": 0.3526,
+        "C": 0.01892,
+        "t": 3750,
+        "p": 333.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "GTI (2027)"
+        ],
+        "A": 34.68,
+        "B": 0.1319,
+        "C": 0.01881,
+        "t": 3500,
+        "p": 241.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "ID. Buzz (2026)"
+        ],
+        "A": 43.42,
+        "B": 0.3101,
+        "C": 0.02395,
+        "t": 6500,
+        "p": 282.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "ID. Buzz 4Motion (2026)"
+        ],
+        "A": 47.26,
+        "B": 0.1723,
+        "C": 0.02505,
+        "t": 6500,
+        "p": 335.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "ID.4 AWD Pro (2026)"
+        ],
+        "A": 29.65,
+        "B": 0.2534,
+        "C": 0.01836,
+        "t": 5250,
+        "p": 335.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "ID.4 Pro (2026)"
+        ],
+        "A": 27.83,
+        "B": 0.2217,
+        "C": 0.01799,
+        "t": 5000,
+        "p": 210.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Jetta (2027)"
+        ],
+        "A": 28.05,
+        "B": 0.0956,
+        "C": 0.01497,
+        "t": 3250,
+        "p": 158.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Jetta GLI (2027)"
+        ],
+        "A": 29.47,
+        "B": 0.1368,
+        "C": 0.01832,
+        "t": 3625,
+        "p": 228.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Taos (2027)"
+        ],
+        "A": 23.17,
+        "B": 0.3057,
+        "C": 0.01898,
+        "t": 3500,
+        "p": 174.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Taos 4Motion (2027)"
+        ],
+        "A": 33.95,
+        "B": 0.1204,
+        "C": 0.02278,
+        "t": 3875,
+        "p": 174.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Tiguan (2027)"
+        ],
+        "A": 20.21,
+        "B": 0.259,
+        "C": 0.02059,
+        "t": 3875,
+        "p": 201.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Tiguan 4Motion (2027)"
+        ],
+        "A": 25.7,
+        "B": 0.3834,
+        "C": 0.02317,
+        "t": 4250,
+        "p": 201.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Tiguan S (2026)"
+        ],
+        "A": 22.49,
+        "B": 0.259,
+        "C": 0.02066,
+        "t": 3875,
+        "p": 201.0
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "Tiguan SEL 4Motion (2027)"
+        ],
+        "A": 25.7,
+        "B": 0.3834,
+        "C": 0.02351,
+        "t": 4250,
+        "p": 268.0
+      }
+    ],
+    "levels": [
+      "Make",
+      "Model (model year)"
+    ],
+    "start": [
+      "Ford",
+      "F150 PICKUP 4WD (2026)"
+    ],
+    "inputs": [
+      {
+        "id": "v",
+        "label": "Cruising speed",
+        "value": 65,
+        "step": "5",
+        "unit": "mph",
+        "max": 150
+      },
+      {
+        "id": "g",
+        "label": "Uphill grade",
+        "value": 0,
+        "step": "1",
+        "unit": "%",
+        "max": 30
+      },
+      {
+        "id": "tq",
+        "label": "Engine torque",
+        "value": 300,
+        "step": "5",
+        "unit": "lb-ft",
+        "max": 10000
+      },
+      {
+        "id": "r",
+        "label": "at engine speed",
+        "value": 4000,
+        "step": "50",
+        "unit": "rpm",
+        "max": 30000
+      },
+      {
+        "id": "w",
+        "label": "Weight with driver",
+        "value": 4000,
+        "step": "50",
+        "unit": "lb",
+        "max": 30000
+      },
+      {
+        "id": "t",
+        "label": "Quarter-mile trap speed",
+        "value": 100,
+        "step": "1",
+        "unit": "mph",
+        "max": 350
+      }
+    ],
+    "outs": [
+      {
+        "id": "c",
+        "label": "to hold that speed in this car",
+        "sum": [
+          [
+            0.0026666666666666666,
+            "f:A",
+            "i:v"
+          ],
+          [
+            0.0026666666666666666,
+            "f:B",
+            "i:v",
+            "i:v"
+          ],
+          [
+            0.0026666666666666666,
+            "f:C",
+            "i:v",
+            "i:v",
+            "i:v"
+          ],
+          [
+            2.6666666666666667e-05,
+            "f:t",
+            "i:g",
+            "i:v"
+          ]
+        ],
+        "digits": 1,
+        "suf": " hp"
+      },
+      {
+        "id": "s",
+        "label": "of its rated horsepower",
+        "sum": [
+          [
+            100,
+            "o:c",
+            "/f:p"
+          ]
+        ],
+        "digits": 0,
+        "suf": "%"
+      },
+      {
+        "id": "m",
+        "label": "energy per mile than at 65 mph, flat road",
+        "sum": [
+          [
+            100,
+            "f:B",
+            "i:v"
+          ],
+          [
+            -6500,
+            "f:B"
+          ],
+          [
+            100,
+            "f:C",
+            "i:v",
+            "i:v"
+          ],
+          [
+            -422500,
+            "f:C"
+          ]
+        ],
+        "over": [
+          [
+            1,
+            "f:A"
+          ],
+          [
+            65,
+            "f:B"
+          ],
+          [
+            4225,
+            "f:C"
+          ]
+        ],
+        "digits": 0,
+        "suf": "%",
+        "words": [
+          "more",
+          "less",
+          "the same"
+        ]
+      },
+      {
+        "id": "e",
+        "label": "engine horsepower from torque and rpm",
+        "sum": [
+          [
+            0.00019039955918694057,
+            "i:tq",
+            "i:r"
+          ]
+        ],
+        "digits": 0,
+        "suf": " hp"
+      },
+      {
+        "id": "x",
+        "label": "engine horsepower from weight and trap speed",
+        "sum": [
+          [
+            7.233796296296296e-08,
+            "i:w",
+            "i:t",
+            "i:t",
+            "i:t"
+          ]
+        ],
+        "digits": 0,
+        "suf": " hp"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "How do you calculate horsepower from torque and rpm?",
+      "content": "<p>Multiply torque by rpm and divide by 5,252. An engine that makes 300 lb-ft at 4,000 rpm makes 228 hp at that moment. Both numbers must come from the same point on the power curve.</p><p>Going the other way, from horsepower to torque, or on to the wheels through gears and axle, is the job of our <a href=\"/torque-calculator/\">torque calculator</a>. Here the same formula sits next to two others: horsepower from a drag strip result, and horsepower spent on the road.</p><p>Choose a make and model first. The list uses EPA's own spelling, so the Ford truck reads \"F150 PICKUP 4WD\". Then change the speed, and add a grade if you want to see what a hill does.</p>"
+    },
+    {
+      "heading": "How much horsepower does it take to hold 65 mph?",
+      "content": "<p>About 26.3 hp at the tires for the median gasoline vehicle, on a flat road without wind. Its median rating is 281 hp, so highway cruising uses about a tenth of what the engine can give (our analysis of 1,858 EPA test configurations).</p><figure class=\"diagram\"><img src=\"/assets/images/horsepower-calculator-diagram.webp\" alt=\"Diagram: horsepower at the tires for the median gasoline test vehicle: 17.9 hp at 55 mph, 26.3 hp at 65 mph and 37.3 hp at 75 mph. Going from 65 to 75 takes 42% more power and 23% more energy per mile.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Median of each speed across gasoline test vehicles without hybrid drive, 2022-2027. Our arithmetic from EPA road-load terms.</figcaption></figure><p>The spread between models is wide. A 2027 Tesla Model Y All-Wheel Drive needs 17.4 hp, and a 2027 Ram 1500 TRX needs 54.3. The shape and tires explain it, not the engine: the F-150 and the Wrangler in this table differ by 115 rated hp, yet the less powerful Wrangler needs more to keep 65 mph.</p><div class=\"scroll\"><table><thead><tr><th>Test vehicle</th><th>Rated power</th><th>55 mph</th><th>65 mph</th><th>75 mph</th><th>Share of rating at 65 mph</th><th>Highway lab MPG</th></tr></thead><tbody><tr><td>2027 Toyota Corolla sedan</td><td>169 hp</td><td>13.3 hp</td><td>19.9 hp</td><td>28.5 hp</td><td>12%</td><td>55.3 MPG</td></tr><tr><td>2026 Honda Accord 1.5T</td><td>192 hp</td><td>14.6 hp</td><td>21.5 hp</td><td>30.9 hp</td><td>11%</td><td>51.0 MPG</td></tr><tr><td>2027 Honda CR-V AWD 1.5T</td><td>190 hp</td><td>16.8 hp</td><td>25.1 hp</td><td>36.1 hp</td><td>13%</td><td>46.0 MPG</td></tr><tr><td>2027 Subaru Outback 2.5</td><td>180 hp</td><td>16.9 hp</td><td>25.0 hp</td><td>35.6 hp</td><td>14%</td><td>43.7 MPG</td></tr><tr><td>2027 Tesla Model Y All-Wheel Drive</td><td>404 hp</td><td>11.7 hp</td><td>17.4 hp</td><td>24.9 hp</td><td>4%</td><td>electric</td></tr><tr><td>2026 Ford F-150 4WD 5.0L</td><td>400 hp</td><td>20.8 hp</td><td>32.1 hp</td><td>47.1 hp</td><td>8%</td><td>33.5 MPG</td></tr><tr><td>2027 Jeep Wrangler 4-door 3.6L</td><td>285 hp</td><td>23.6 hp</td><td>35.7 hp</td><td>51.7 hp</td><td>13%</td><td>30.5 MPG</td></tr><tr><td>2027 Ram 1500 TRX</td><td>707 hp</td><td>36.1 hp</td><td>54.3 hp</td><td>78.3 hp</td><td>8%</td><td>19.3 MPG</td></tr></tbody></table></div><p>Electric vehicles have a small edge. The median of 817 EV test configurations is 23.4 hp at 65 mph. Makers also rate EVs in more than one way, as our page on <a href=\"/tesla-horsepower/\">Tesla horsepower by model</a> shows.</p>{{product:scangauge-3}}"
+    },
+    {
+      "heading": "Why does 75 mph take so much more power than 65?",
+      "content": "<p>Air resistance grows with the square of speed, and power is that force times speed. The median gasoline vehicle goes from 26.3 to 37.3 hp between 65 and 75 mph, which is 42% more.</p><p>You cover each mile faster at 75, so the cost per mile rises less than the power: 23% more energy. Slowing from 65 to 55 cuts the power by 32% and the energy per mile by 20%. Between 55 and 75 mph the power need grows 2.1 times.</p><p>Fuel use does not follow these figures exactly, because an engine works more efficiently under a higher load. That is why <a href=\"/most-fuel-efficient-highway-speed/\">real MPG peaks at a moderate speed</a> and not at walking pace. Tire pressure, roof boxes and open windows change the same road load. <a href=\"/underbody-aerodynamic-panels-do-they-work/\">Underbody panels</a> work on it too.</p>{{product:jaco-elitepro-digital-tire-gauge}}"
+    },
+    {
+      "heading": "How do you calculate horsepower from weight and trap speed?",
+      "content": "<p>Divide the quarter-mile trap speed by 240, cube the result and multiply by the weight in pounds with driver and fuel. A 4,000 lb car that crosses the line at 100 mph shows about 289 hp.</p><p>The 240 is ours. Physics gives a ceiling of 281: a car that turned all its power into speed from the first inch, with no drag, would trap at that constant. Real cars lose time to grip, shifts and air. We put Chevrolet's current Corvette figures next to EPA's test weights, and chose 240 because it lands within about 3% of every rating (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>Car</th><th>EPA test weight</th><th>Trap speed, Chevrolet</th><th>Rated power</th><th>Formula</th><th>Error</th></tr></thead><tbody><tr><td>2027 Corvette Stingray</td><td>4,000 lb</td><td>124 mph</td><td>535 hp</td><td>552 hp</td><td>+3%</td></tr><tr><td>2027 Corvette Grand Sport X</td><td>4,500 lb</td><td>131 mph</td><td>721 hp</td><td>732 hp</td><td>+2%</td></tr><tr><td>2027 Corvette Z06</td><td>4,000 lb</td><td>131 mph</td><td>670 hp</td><td>650 hp</td><td>-3%</td></tr><tr><td>2027 Corvette ZR1</td><td>4,250 lb</td><td>150 mph</td><td>1,064 hp</td><td>1,038 hp</td><td>-2%</td></tr><tr><td>2027 Corvette ZR1X</td><td>4,500 lb</td><td>157 mph</td><td>1,250 hp</td><td>1,260 hp</td><td>+1%</td></tr></tbody></table></div><p>Chevrolet publishes the speeds and ratings itself, and the ZR1X and Grand Sport X are hybrids with combined ratings. All five are quick cars, so expect a larger error with a slow or heavy one. Measure only at a drag strip, never on a public road.</p>"
+    },
+    {
+      "heading": "Does more horsepower mean worse gas mileage?",
+      "content": "<p>Usually yes, even when the body needs no more power on the highway. We took gasoline vehicles that need 24 to 27 hp at 65 mph and sorted them by rated power. Lab MPG falls from 36.1 under 200 hp to 25.1 at 400 hp and more, a 30% gap (our analysis of EPA data).</p><div class=\"scroll\"><table><thead><tr><th>Rated power</th><th>Test configurations</th><th>Median test weight</th><th>Median need at 65 mph</th><th>Median lab MPG, combined</th></tr></thead><tbody><tr><td>under 200 hp</td><td>151</td><td>3,875 lb</td><td>25.2 hp</td><td>36.1 MPG</td></tr><tr><td>200 to 299 hp</td><td>141</td><td>4,250 lb</td><td>25.7 hp</td><td>32.7 MPG</td></tr><tr><td>300 to 399 hp</td><td>103</td><td>4,250 lb</td><td>25.3 hp</td><td>29.7 MPG</td></tr><tr><td>400 hp and more</td><td>110</td><td>4,250 lb</td><td>25.7 hp</td><td>25.1 MPG</td></tr></tbody></table></div><p>Bigger engines spend more fuel on their own friction and on running far below their best load. The table shows a link, not a proof: powerful vehicles also get wider tires, shorter gearing and other tuning. Lab MPG runs higher than the window sticker. Test weight is EPA's loaded weight class, close to curb weight plus 300 pounds.</p><p><a href=\"/how-much-weight-does-it-take-to-reduce-mpg/\">Extra weight</a> is a smaller lever at steady speed. It counts mainly when you accelerate or climb.</p>"
+    },
+    {
+      "heading": "How much horsepower does an engine make per liter?",
+      "content": "<p>The median turbocharged gasoline engine is rated at 126 hp per liter and the median engine without boost at 80, a 57% difference. We counted each distinct rating once, from EPA's 2022-2027 lists.</p><div class=\"scroll\"><table><thead><tr><th>Engine type</th><th>Distinct ratings</th><th>Low (10th percentile)</th><th>Median</th><th>High (90th percentile)</th></tr></thead><tbody><tr><td>Turbocharged</td><td>275</td><td>105 hp/L</td><td>126 hp/L</td><td>166 hp/L</td></tr><tr><td>Supercharged</td><td>19</td><td>100 hp/L</td><td>114 hp/L</td><td>154 hp/L</td></tr><tr><td>No boost</td><td>122</td><td>68 hp/L</td><td>80 hp/L</td><td>108 hp/L</td></tr></tbody></table></div><p>The ranges overlap, so engine size alone cannot give horsepower. A 2.0-liter engine at the turbo median makes about 252 hp, and one at the median without boost about 160. Motorcycle, mower and boat engines are not in EPA's list.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>The source is EPA's \"Data on Cars used for Testing Fuel Economy\" for 2022-2027, newest files dated November 24, 2026. We used one record per test vehicle configuration and left out police cars, repeats and entries with an impossible rating, such as 1 hp or a kilowatt figure in the horsepower column. The medians cover 1,858 gasoline configurations that are not hybrids.</p><p>EPA's test rules give road load as A for friction, B for drag and rolling resistance that grow with speed, and C for air, which grows with speed squared. Force times mph divided by 375 gives horsepower. To tell turbo engines and hybrids apart, we matched each test car to EPA and DOE's fuel economy file by make, year, engine size and cylinders, and dropped the unclear ones from that count.</p><p>Limits: the results are for the tires, so the engine has to add transmission loss, and the lists show test cars, not sales. We found no official figure for wheelspin or driver skill at the strip.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/horsepower-calculator-infographic.webp",
+    "width": 1200,
+    "height": 2942,
+    "alt": "Infographic: the median gasoline vehicle needs 26.3 hp to hold 65 mph, 17.9 at 55 and 37.3 at 75; Tesla Model Y 17.4 hp, F-150 32.1 hp, Ram TRX 54.3 hp; lab MPG falls from 36.1 under 200 hp to 25.1 above 400 hp.",
+    "caption": "Power needed at highway speed and what extra rated power does to lab MPG, from EPA test car data."
+  },
+  "faqs": [
+    {
+      "question": "How much horsepower does a hill add?",
+      "answer": "Multiply weight by grade and speed, then divide by 375. A 5,500 lb pickup on a 6% grade at 65 mph needs about 57 hp extra, on top of the 32.1 hp an F-150 4WD uses on the flat. That is why towing trucks carry far more power than cruising requires."
+    },
+    {
+      "question": "Is wheel horsepower the same as engine horsepower?",
+      "answer": "No. Engine horsepower is measured at the crankshaft, and wheel horsepower is what is left after the transmission, axle and tires. The loss differs by car, and EPA's list does not state it. The trap-speed result here is fitted to crankshaft ratings, so compare it with the brochure number."
+    },
+    {
+      "question": "How do I convert torque and rpm to horsepower in metric units?",
+      "answer": "Multiply newton-meters by rpm and divide by 7,121 to get horsepower. For 400 Nm at 4,000 rpm the result is 225 hp. The constant follows from the MIT form of the torque formula, T = 7121 × HP ÷ RPM."
+    },
+    {
+      "question": "How much horsepower does a car use in the city?",
+      "answer": "Holding a steady city speed takes very little power, because air drag is small. Speeding up is what costs fuel in town: the car needs extra power for its weight, and the brakes turn that energy into heat. Enter a low speed in the calculator to see the steady part."
+    },
+    {
+      "question": "Can a car with 100 horsepower drive on the highway?",
+      "answer": "Yes. Even 75 mph takes only 37.3 hp at the tires in the median gasoline vehicle and 28.5 hp in a 2027 Corolla. The spare power is for merging, passing, hills and loads, so a 100 hp car is slower in those moments but not short of cruising power."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EPA: Data on Cars used for Testing Fuel Economy, model years 2022-2027",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy"
+    },
+    {
+      "name": "40 CFR 1066.210: road-load force and the A, B, C terms",
+      "url": "https://www.law.cornell.edu/cfr/text/40/1066.210"
+    },
+    {
+      "name": "40 CFR 86.1803-01: loaded vehicle weight and equivalent test weight",
+      "url": "https://www.law.cornell.edu/cfr/text/40/86.1803-01"
+    },
+    {
+      "name": "NIST Guide to the SI, Appendix B.8: horsepower",
+      "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+    },
+    {
+      "name": "MIT 2.016 Hydrodynamics, Reading 10: power and torque",
+      "url": "https://web.mit.edu/2.016/www/handouts/2005Reading10.pdf"
+    },
+    {
+      "name": "Chevrolet: Corvette lineup, power and acceleration figures",
+      "url": "https://www.chevrolet.com/performance/corvette"
+    },
+    {
+      "name": "EPA and DOE fuel economy data, copy of November 29, 2026",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "Get Eco Driver arithmetic"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "file": "../assets/images/bmw-hybrid-diagram.webp",
+  "slug": "bmw-hybrid",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "BMW HYBRIDS, MODEL YEAR 2026",
+  "title": "40 BMW listings say hybrid. Six can drive on electricity.",
+  "subtitle": "EPA electric range of each 2026 plug-in, and its MPG once the battery is empty",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Electric miles on a full charge",
+          "unit": "",
+          "max": 44,
+          "items": [
+            {
+              "label": "X5 xDrive50e",
+              "value": 40,
+              "text": "40 mi, then 22 MPG",
+              "tone": "teal"
+            },
+            {
+              "label": "750e xDrive",
+              "value": 35,
+              "text": "35 mi, then 24 MPG",
+              "tone": "teal"
+            },
+            {
+              "label": "550e xDrive",
+              "value": 34,
+              "text": "34 mi, then 25 MPG",
+              "tone": "teal"
+            },
+            {
+              "label": "XM Label",
+              "value": 30,
+              "text": "30 mi, then 14 MPG",
+              "tone": "warn"
+            },
+            {
+              "label": "M5",
+              "value": 29,
+              "text": "29 mi, then 14 MPG",
+              "tone": "warn"
+            },
+            {
+              "label": "M5 Touring",
+              "value": 25,
+              "text": "25 mi, then 13 MPG",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "34",
+              "label": "mild hybrids, 0 electric miles",
+              "tone": "gray"
+            },
+            {
+              "value": "6",
+              "label": "plug-in hybrids",
+              "tone": "teal"
+            },
+            {
+              "value": "0",
+              "label": "full hybrids without a plug",
+              "tone": "gray"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        2,
+        1
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Mild hybrid",
+      "tone": "teal",
+      "text": "A 48-volt motor helps the gas engine and restarts it. EPA rates these cars for zero electric miles."
+    }
+  ],
+  "source": "EPA and DOE fuel economy data, copy of November 29, 2026; counts are EPA listings."
+}
