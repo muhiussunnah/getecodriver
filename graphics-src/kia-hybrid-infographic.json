@@ -1,0 +1,163 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/kia-hybrid-infographic.webp",
+  "slug": "kia-hybrid",
+  "kicker": "Kia hybrid",
+  "title": "The $100 hybrid in the Kia range",
+  "subtitle": "Every 2027 Kia sold as gas and hybrid, trim against trim: what the hybrid adds to the price and what it takes off the gas bill.",
+  "hero": {
+    "value": "$100",
+    "label": "more for a 2027 Sorento X-Line EX Hybrid than for the gas X-Line EX",
+    "note": "34 MPG against 23, both with all-wheel drive. That saves $704 a year at 15,000 miles."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Same trim name, hybrid against gas",
+      "icon": "dollar",
+      "columns": [
+        "2027 Kia",
+        "MPG",
+        "Extra price",
+        "Payback"
+      ],
+      "rows": [
+        [
+          "Sorento X-Line EX AWD",
+          "34 vs 23",
+          "$100",
+          "2 months"
+        ],
+        [
+          "Sorento EX FWD",
+          "37 vs 23",
+          "$400",
+          "6 months"
+        ],
+        [
+          "Sportage X-Line AWD",
+          "35 vs 26",
+          "$1,000",
+          "24 months"
+        ],
+        [
+          "Carnival LXS FWD",
+          "33 vs 21",
+          "$2,000",
+          "28 months"
+        ],
+        [
+          "Telluride EX FWD",
+          "35 vs 22",
+          "$2,700",
+          "38 months"
+        ],
+        [
+          "Seltos S FWD",
+          "43 vs 30",
+          "$2,000",
+          "48 months"
+        ]
+      ],
+      "note": "List prices on Kia.com without delivery. 15,000 miles a year, US average regular."
+    },
+    {
+      "type": "bars",
+      "title": "MPG lost by choosing all-wheel drive",
+      "icon": "car",
+      "unit": "",
+      "max": 7,
+      "items": [
+        {
+          "label": "Sportage Hybrid",
+          "value": 6,
+          "text": "6 MPG",
+          "tone": "red"
+        },
+        {
+          "label": "Seltos Hybrid",
+          "value": 3,
+          "text": "3 MPG",
+          "tone": "amber"
+        },
+        {
+          "label": "Sorento Hybrid",
+          "value": 3,
+          "text": "3 MPG",
+          "tone": "amber"
+        },
+        {
+          "label": "Telluride Hybrid",
+          "value": 2,
+          "text": "2 MPG",
+          "tone": "blue"
+        },
+        {
+          "label": "Sportage gas",
+          "value": 2,
+          "text": "2 MPG",
+          "tone": "blue"
+        }
+      ],
+      "note": "2027 EPA combined ratings, front-wheel drive minus all-wheel drive. Telluride: standard Hybrid, not the FE."
+    },
+    {
+      "type": "compare",
+      "title": "Plug-in versions: a long wait",
+      "icon": "spark",
+      "left": {
+        "title": "Sportage plug-in",
+        "icon": "spark",
+        "value": "23 years",
+        "points": [
+          "$4,800 over the hybrid X-Line",
+          "33 electric miles",
+          "$205 saved a year"
+        ]
+      },
+      "right": {
+        "title": "Sorento plug-in",
+        "icon": "spark",
+        "value": "36 years",
+        "points": [
+          "$6,300 over the same hybrid trim",
+          "30 electric miles",
+          "$177 saved a year"
+        ]
+      },
+      "note": "Payback against the regular hybrid with one full charge used every day, at 18.22 cents per kWh."
+    },
+    {
+      "type": "stats",
+      "title": "Kia Niro 2026, one body, three drives",
+      "icon": "layers",
+      "items": [
+        {
+          "value": "53 MPG",
+          "label": "Niro FE hybrid",
+          "icon": "drop",
+          "tone": "green"
+        },
+        {
+          "value": "33 miles",
+          "label": "on a charge in the plug-in hybrid, then 48 MPG",
+          "icon": "spark",
+          "tone": "blue"
+        },
+        {
+          "value": "113 MPGe",
+          "label": "Niro Electric",
+          "icon": "sun",
+          "tone": "cyan"
+        }
+      ],
+      "note": "EPA combined ratings."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data, Nov 29, 2026 copy",
+    "Kia.com, read Jan 1, 2027",
+    "AAA and EIA prices, 2026",
+    "Our arithmetic"
+  ]
+}

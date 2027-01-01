@@ -1,0 +1,106 @@
+{
+  "file": "../assets/images/kia-hybrid-diagram.webp",
+  "slug": "kia-hybrid",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "2027 Kia hybrids",
+  "title": "How long a Kia hybrid takes to pay back",
+  "subtitle": "Hybrid against the gas car of the same trim name, 15,000 miles a year at $3.338 a gallon",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Months of driving",
+          "unit": "",
+          "max": 64,
+          "items": [
+            {
+              "label": "Sorento X-Line EX AWD",
+              "value": 2,
+              "text": "2 months",
+              "tone": "ok"
+            },
+            {
+              "label": "Sorento EX FWD",
+              "value": 6,
+              "text": "6 months",
+              "tone": "ok"
+            },
+            {
+              "label": "Sportage X-Line AWD",
+              "value": 24,
+              "text": "24 months",
+              "tone": "teal"
+            },
+            {
+              "label": "Carnival LXS FWD",
+              "value": 28,
+              "text": "28 months",
+              "tone": "teal"
+            },
+            {
+              "label": "Telluride EX FWD",
+              "value": 38,
+              "text": "38 months",
+              "tone": "warn"
+            },
+            {
+              "label": "Seltos S FWD",
+              "value": 48,
+              "text": "48 months",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Price step and yearly saving",
+          "columns": [
+            "Model",
+            "Extra",
+            "Saved"
+          ],
+          "rows": [
+            [
+              "Sorento X-Line",
+              "$100",
+              "$704"
+            ],
+            [
+              "Sorento",
+              "$400",
+              "$824"
+            ],
+            [
+              "Sportage X-Line",
+              "$1,000",
+              "$495"
+            ],
+            [
+              "Carnival",
+              "$2,000",
+              "$867"
+            ],
+            [
+              "Telluride",
+              "$2,700",
+              "$845"
+            ],
+            [
+              "Seltos",
+              "$2,000",
+              "$505"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "Kia.com list prices, Jan 1, 2027; EPA 2027 combined MPG; AAA regular, Dec 31, 2026. Our arithmetic"
+}

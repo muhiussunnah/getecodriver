@@ -1,0 +1,95 @@
+{
+  "file": "../assets/images/toyota-hybrid-cars-diagram.webp",
+  "slug": "toyota-hybrid-cars",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Toyota hybrid cars",
+  "title": "What buyers gained when the gas version ended",
+  "subtitle": "Fuel saved a year, last gas model against the newest rated hybrid, 15,000 miles",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Fuel money saved a year",
+          "unit": "",
+          "max": 1150,
+          "items": [
+            {
+              "label": "Sequoia 4WD",
+              "value": 1073,
+              "text": "$1,073",
+              "tone": "ok"
+            },
+            {
+              "label": "Sienna FWD",
+              "value": 993,
+              "text": "$993",
+              "tone": "ok"
+            },
+            {
+              "label": "Land Cruiser",
+              "value": 798,
+              "text": "$798",
+              "tone": "teal"
+            },
+            {
+              "label": "Camry FWD",
+              "value": 583,
+              "text": "$583",
+              "tone": "teal"
+            },
+            {
+              "label": "RAV4 FWD",
+              "value": 505,
+              "text": "$505",
+              "tone": "teal"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Combined MPG",
+          "columns": [
+            "Model",
+            "Gas",
+            "Hybrid"
+          ],
+          "rows": [
+            [
+              "Sequoia",
+              "14",
+              "20"
+            ],
+            [
+              "Sienna",
+              "21",
+              "36"
+            ],
+            [
+              "Land Cruiser",
+              "14",
+              "23"
+            ],
+            [
+              "Camry",
+              "32",
+              "51"
+            ],
+            [
+              "RAV4",
+              "30",
+              "43"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "EPA combined MPG (Nov 29, 2026 copy); AAA prices, Dec 31, 2026; Land Cruiser hybrid on premium. Our arithmetic"
+}

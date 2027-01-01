@@ -1,0 +1,139 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/toyota-hybrid-cars-infographic.webp",
+  "slug": "toyota-hybrid-cars",
+  "kicker": "Toyota hybrid cars",
+  "title": "Gas, hybrid or no choice at all?",
+  "subtitle": "Every Toyota with a hybrid in the 2026 EPA ratings, what the switch saved and where the hybrid still costs extra.",
+  "hero": {
+    "value": "8 of 15",
+    "label": "Toyota models with a hybrid no longer offer a plain gas version",
+    "note": "Camry, Crown, Crown Signia, Land Cruiser, Prius, RAV4, Sequoia and Sienna, model year 2026."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Saved a year since the gas version ended",
+      "icon": "dollar",
+      "unit": "",
+      "max": 1150,
+      "items": [
+        {
+          "label": "Sequoia 4WD, 14 to 20 MPG",
+          "value": 1073,
+          "text": "$1,073",
+          "tone": "green"
+        },
+        {
+          "label": "Sienna FWD, 21 to 36 MPG",
+          "value": 993,
+          "text": "$993",
+          "tone": "green"
+        },
+        {
+          "label": "Land Cruiser, 14 to 23 MPG",
+          "value": 798,
+          "text": "$798",
+          "tone": "blue"
+        },
+        {
+          "label": "Camry FWD, 32 to 51 MPG",
+          "value": 583,
+          "text": "$583",
+          "tone": "blue"
+        },
+        {
+          "label": "RAV4 FWD, 30 to 43 MPG",
+          "value": 505,
+          "text": "$505",
+          "tone": "blue"
+        }
+      ],
+      "note": "15,000 miles at US average prices. The Land Cruiser hybrid is listed on premium, the old V8 on regular."
+    },
+    {
+      "type": "table",
+      "title": "Where you can still choose",
+      "icon": "layers",
+      "columns": [
+        "Model",
+        "MPG, gas vs hybrid",
+        "Extra price",
+        "Payback"
+      ],
+      "rows": [
+        [
+          "Highlander XLE AWD",
+          "24 vs 35",
+          "$1,750",
+          "2.7 years"
+        ],
+        [
+          "Corolla LE",
+          "35 vs 50",
+          "$1,850",
+          "4.3 years"
+        ],
+        [
+          "Grand Highlander LE",
+          "24 vs 36",
+          "$3,350",
+          "4.8 years"
+        ]
+      ],
+      "note": "Toyota US list prices without delivery: 2026 Highlander, 2027 Corolla and Grand Highlander."
+    },
+    {
+      "type": "stats",
+      "title": "Truck hybrids: power, not MPG",
+      "icon": "car",
+      "items": [
+        {
+          "value": "$132",
+          "label": "saved a year by the Tundra Hybrid 4WD",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "$207",
+          "label": "saved a year by the Tacoma Hybrid 4WD",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "$207",
+          "label": "saved a year by the 4Runner Hybrid 4WD",
+          "icon": "drop",
+          "tone": "amber"
+        }
+      ],
+      "note": "They add 1 or 2 MPG over the gas truck."
+    },
+    {
+      "type": "stats",
+      "title": "Hybrid listings keep growing",
+      "icon": "percent",
+      "items": [
+        {
+          "value": "19%",
+          "label": "of Toyota listings were hybrids in 2019",
+          "icon": "clock",
+          "tone": "blue"
+        },
+        {
+          "value": "56%",
+          "label": "in 2026, the first year above half",
+          "icon": "check",
+          "tone": "green"
+        }
+      ],
+      "note": "EPA listings of gas, hybrid and plug-in Toyotas, not cars sold."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data, Nov 29, 2026 copy",
+    "Toyota USA Newsroom, read Jan 1, 2027",
+    "AAA gas prices, Dec 31, 2026",
+    "Get Eco Driver arithmetic"
+  ]
+}

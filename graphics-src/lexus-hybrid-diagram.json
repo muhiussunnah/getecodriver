@@ -1,0 +1,95 @@
+{
+  "file": "../assets/images/lexus-hybrid-diagram.webp",
+  "slug": "lexus-hybrid",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Lexus hybrid vs gas",
+  "title": "Two Lexus hybrids save money, three add power",
+  "subtitle": "Fuel saved a year against the gas version with the same drive, 15,000 miles on premium",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Fuel money saved a year",
+          "unit": "",
+          "max": 1100,
+          "items": [
+            {
+              "label": "NX 350h AWD",
+              "value": 1024,
+              "text": "$1,024",
+              "tone": "ok"
+            },
+            {
+              "label": "RX 350h AWD",
+              "value": 888,
+              "text": "$888",
+              "tone": "ok"
+            },
+            {
+              "label": "TX 500h AWD",
+              "value": 412,
+              "text": "$412",
+              "tone": "warn"
+            },
+            {
+              "label": "RX 500h AWD",
+              "value": 296,
+              "text": "$296",
+              "tone": "bad"
+            },
+            {
+              "label": "LX 700h",
+              "value": 168,
+              "text": "$168",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Extra price and payback",
+          "columns": [
+            "Hybrid",
+            "Extra price",
+            "Years"
+          ],
+          "rows": [
+            [
+              "NX 350h",
+              "$900",
+              "0.9"
+            ],
+            [
+              "RX 350h",
+              "$700",
+              "0.8"
+            ],
+            [
+              "TX 500h",
+              "$4,250",
+              "10"
+            ],
+            [
+              "RX 500h",
+              "$6,900",
+              "23"
+            ],
+            [
+              "LX 700h",
+              "$4,000",
+              "24"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "EPA combined MPG (Nov 29, 2026 copy); Lexus US MSRP, 2026 NX and LX, 2027 RX and TX; AAA prices, Dec 31, 2026. Our arithmetic"
+}

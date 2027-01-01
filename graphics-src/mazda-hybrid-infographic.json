@@ -1,0 +1,145 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/mazda-hybrid-infographic.webp",
+  "slug": "mazda-hybrid",
+  "kicker": "Mazda hybrid",
+  "title": "One word, three kinds of Mazda",
+  "subtitle": "Full hybrid, 48-volt mild hybrid and plug-in: what each Mazda saves, and how much you must charge before a plug-in wins.",
+  "hero": {
+    "value": "38 MPG",
+    "label": "for the CX-50 Hybrid, the only full hybrid Mazda sells in the US",
+    "note": "The gas CX-50 rates 26 MPG. The gap is worth $608 a year at 15,000 miles."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "What the label really means",
+      "icon": "layers",
+      "columns": [
+        "2026 Mazda",
+        "System",
+        "MPG on gas",
+        "Listed fuel"
+      ],
+      "rows": [
+        [
+          "CX-50 Hybrid",
+          "Full hybrid, Toyota system",
+          "38",
+          "Regular"
+        ],
+        [
+          "CX-70, CX-90 Turbo",
+          "48-volt mild hybrid",
+          "25",
+          "Regular"
+        ],
+        [
+          "CX-70, CX-90 Turbo S",
+          "48-volt mild hybrid",
+          "25",
+          "Premium"
+        ],
+        [
+          "CX-70 PHEV",
+          "Plug-in, 32 miles",
+          "26",
+          "Premium"
+        ],
+        [
+          "CX-90 PHEV",
+          "Plug-in, 27 miles",
+          "26",
+          "Premium"
+        ]
+      ],
+      "note": "EPA combined ratings and electric range."
+    },
+    {
+      "type": "bars",
+      "title": "Saved a year against the nearest Mazda",
+      "icon": "dollar",
+      "unit": "",
+      "max": 760,
+      "items": [
+        {
+          "label": "CX-50 Hybrid",
+          "value": 608,
+          "text": "$608",
+          "tone": "green"
+        },
+        {
+          "label": "CX-70 PHEV, charged daily",
+          "value": 310,
+          "text": "$310",
+          "tone": "blue"
+        },
+        {
+          "label": "CX-90 Turbo vs CX-9",
+          "value": 174,
+          "text": "$174",
+          "tone": "amber"
+        },
+        {
+          "label": "CX-90 PHEV, charged daily",
+          "value": 154,
+          "text": "$154",
+          "tone": "amber"
+        }
+      ],
+      "note": "15,000 miles at US average prices, one full charge used every day for the PHEVs."
+    },
+    {
+      "type": "compare",
+      "title": "Same plug-in system, very different price",
+      "icon": "spark",
+      "left": {
+        "title": "CX-70 PHEV SC",
+        "icon": "check",
+        "value": "5.5 years",
+        "points": [
+          "$1,700 over the Turbo Preferred",
+          "32 electric miles",
+          "$310 saved a year"
+        ]
+      },
+      "right": {
+        "title": "CX-90 PHEV Preferred",
+        "icon": "alert",
+        "value": "44 years",
+        "points": [
+          "$6,845 over the Turbo Preferred",
+          "27 electric miles",
+          "$154 saved a year"
+        ]
+      },
+      "note": "Payback with a full charge every day. Mazda list prices without delivery."
+    },
+    {
+      "type": "stats",
+      "title": "Skip the charger and the PHEV loses",
+      "icon": "alert",
+      "items": [
+        {
+          "value": "49%",
+          "label": "of CX-90 PHEV miles must be electric just to match the Turbo",
+          "icon": "percent",
+          "tone": "amber"
+        },
+        {
+          "value": "$455",
+          "label": "more fuel a year for a CX-90 PHEV that is never plugged in",
+          "icon": "drop",
+          "tone": "red"
+        }
+      ],
+      "note": "On premium, which Mazda recommends for the PHEV."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data, Nov 29, 2026 copy",
+    "Mazda USA newsroom, read Jan 1, 2027",
+    "AAA and EIA prices, 2026",
+    "Our arithmetic"
+  ]
+}

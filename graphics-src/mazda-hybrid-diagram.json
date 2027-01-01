@@ -1,0 +1,84 @@
+{
+  "file": "../assets/images/mazda-hybrid-diagram.webp",
+  "slug": "mazda-hybrid",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Mazda hybrid",
+  "title": "Three Mazdas say hybrid. One saves real gas",
+  "subtitle": "Fuel money saved a year at 15,000 miles, against the closest Mazda without that system",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Saved a year",
+          "unit": "",
+          "max": 760,
+          "items": [
+            {
+              "label": "CX-50 Hybrid",
+              "value": 608,
+              "text": "$608",
+              "tone": "ok"
+            },
+            {
+              "label": "CX-70 PHEV, charged daily",
+              "value": 310,
+              "text": "$310",
+              "tone": "teal"
+            },
+            {
+              "label": "CX-90 Turbo, mild hybrid",
+              "value": 174,
+              "text": "$174",
+              "tone": "warn"
+            },
+            {
+              "label": "CX-90 PHEV, charged daily",
+              "value": 154,
+              "text": "$154",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "What each one is",
+          "columns": [
+            "Mazda",
+            "Type",
+            "MPG"
+          ],
+          "rows": [
+            [
+              "CX-50",
+              "Full hybrid",
+              "38"
+            ],
+            [
+              "CX-70",
+              "Plug-in",
+              "26"
+            ],
+            [
+              "CX-90",
+              "48-volt mild",
+              "25"
+            ],
+            [
+              "CX-90",
+              "Plug-in",
+              "26"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    }
+  ],
+  "source": "EPA 2026 ratings (PHEV: MPG on gas). Against: gas CX-50, CX-70 and CX-90 Turbo, 2023 CX-9. AAA and EIA prices, 2026"
+}

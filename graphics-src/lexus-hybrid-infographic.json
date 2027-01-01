@@ -1,0 +1,151 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/lexus-hybrid-infographic.webp",
+  "slug": "lexus-hybrid",
+  "kicker": "Lexus hybrid",
+  "title": "Which Lexus hybrid pays you back?",
+  "subtitle": "The five current Lexus hybrids that still had a gas version in 2026, from EPA ratings, Lexus list prices and AAA gas prices.",
+  "hero": {
+    "value": "9 months",
+    "label": "to earn back the $700 a 2027 RX 350h costs over the same-trim RX 350",
+    "note": "15,000 miles a year: 36 MPG against 24, both listed on premium at $4.261 a gallon."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Fuel money saved a year",
+      "icon": "dollar",
+      "unit": "",
+      "max": 1100,
+      "items": [
+        {
+          "label": "NX 350h AWD",
+          "value": 1024,
+          "text": "$1,024",
+          "tone": "green"
+        },
+        {
+          "label": "RX 350h AWD",
+          "value": 888,
+          "text": "$888",
+          "tone": "green"
+        },
+        {
+          "label": "TX 500h AWD",
+          "value": 412,
+          "text": "$412",
+          "tone": "amber"
+        },
+        {
+          "label": "RX 500h AWD",
+          "value": 296,
+          "text": "$296",
+          "tone": "red"
+        },
+        {
+          "label": "LX 700h",
+          "value": 168,
+          "text": "$168",
+          "tone": "red"
+        }
+      ],
+      "note": "Against the NX 350, RX 350, TX 350 and LX 600 with all-wheel drive. 15,000 miles, US average premium."
+    },
+    {
+      "type": "table",
+      "title": "What the hybrid badge costs",
+      "icon": "layers",
+      "columns": [
+        "Hybrid",
+        "MPG vs gas",
+        "Extra price",
+        "Payback"
+      ],
+      "rows": [
+        [
+          "NX 350h AWD",
+          "39 vs 24",
+          "$900",
+          "0.9 years"
+        ],
+        [
+          "RX 350h AWD",
+          "36 vs 24",
+          "$700",
+          "0.8 years"
+        ],
+        [
+          "TX 500h AWD",
+          "27 vs 23",
+          "$4,250",
+          "10 years"
+        ],
+        [
+          "RX 500h AWD",
+          "27 vs 24",
+          "$6,900",
+          "23 years"
+        ],
+        [
+          "LX 700h",
+          "20 vs 19",
+          "$4,000",
+          "24 years"
+        ]
+      ],
+      "note": "Lexus US list prices with delivery. 2026 NX and LX, 2027 RX and TX, closest trims."
+    },
+    {
+      "type": "compare",
+      "title": "Same badge, two jobs",
+      "icon": "car",
+      "left": {
+        "title": "RX 350h: saves fuel",
+        "icon": "drop",
+        "value": "36 MPG",
+        "points": [
+          "246 hp",
+          "12 MPG better than gas",
+          "2.5-liter engine"
+        ]
+      },
+      "right": {
+        "title": "RX 500h: adds power",
+        "icon": "spark",
+        "value": "27 MPG",
+        "points": [
+          "366 hp",
+          "3 MPG better than gas",
+          "2.4-liter turbo engine"
+        ]
+      },
+      "note": "The gas RX 350 AWD has 275 hp and 24 MPG."
+    },
+    {
+      "type": "stats",
+      "title": "Used: check the fuel grade first",
+      "icon": "alert",
+      "items": [
+        {
+          "value": "$1,048",
+          "label": "a year saved by a 2019 NX 300h AWD, listed on regular gas",
+          "icon": "dollar",
+          "tone": "green"
+        },
+        {
+          "value": "$145",
+          "label": "a year saved by a 2019 RX 450h AWD, listed on premium gas",
+          "icon": "alert",
+          "tone": "amber"
+        }
+      ],
+      "note": "Both gain 7 or 8 MPG. The gas RX 350 of 2012-2022 ran on regular, the gas NX on premium."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data, Nov 29, 2026 copy",
+    "Lexus USA Newsroom, read Jan 1, 2027",
+    "AAA gas prices, Dec 31, 2026",
+    "Get Eco Driver arithmetic"
+  ]
+}
