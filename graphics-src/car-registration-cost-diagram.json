@@ -1,0 +1,88 @@
+{
+  "file": "../assets/images/car-registration-cost-diagram.webp",
+  "slug": "car-registration-cost",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Car registration cost",
+  "title": "Same new car: $48 or at least $584 to register",
+  "subtitle": "State fee in year one, $30,000 gas car of 3,600 pounds. A selection of states (our arithmetic).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "First-year state fee",
+          "unit": "",
+          "max": 690,
+          "items": [
+            {
+              "label": "Colorado",
+              "value": 584.8,
+              "text": "$584+",
+              "tone": "warn"
+            },
+            {
+              "label": "Arizona",
+              "value": 511.99999999999994,
+              "text": "$512",
+              "tone": "warn"
+            },
+            {
+              "label": "Minnesota",
+              "value": 482.5,
+              "text": "$483",
+              "tone": "warn"
+            },
+            {
+              "label": "Nevada",
+              "value": 453.0,
+              "text": "$453",
+              "tone": "warn"
+            },
+            {
+              "label": "California",
+              "value": 437.0,
+              "text": "$437",
+              "tone": "warn"
+            },
+            {
+              "label": "Montana",
+              "value": 217,
+              "text": "$217",
+              "tone": "ok"
+            },
+            {
+              "label": "Texas",
+              "value": 50.75,
+              "text": "$51",
+              "tone": "ok"
+            },
+            {
+              "label": "Pennsylvania",
+              "value": 48,
+              "text": "$48",
+              "tone": "ok"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "title": "Electric cars",
+          "items": [
+            {
+              "value": "$143",
+              "label": "is the middle extra fee a year in 39 states that charge one",
+              "tone": "teal"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        7,
+        3
+      ]
+    }
+  ],
+  "source": "State laws and DMV pages, read January 1, 2027; county fees and sales tax not included"
+}

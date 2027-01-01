@@ -1,0 +1,132 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/tire-load-index-infographic.webp",
+  "slug": "tire-load-index",
+  "kicker": "Replacement tires",
+  "title": "Same load index, less load",
+  "subtitle": "Why the number on the sidewall is only half of the answer.",
+  "hero": {
+    "value": "11%",
+    "label": "less load at 35 psi for an XL tire than for a standard tire with the same index",
+    "note": "Median of index 80 to 120, metric sizes."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Load of one tire at 35 psi",
+      "icon": "chart",
+      "columns": [
+        "Load index",
+        "Standard",
+        "Extra load"
+      ],
+      "rows": [
+        [
+          "91",
+          "1,312 lb",
+          "1,168 lb"
+        ],
+        [
+          "95",
+          "1,477 lb",
+          "1,312 lb"
+        ],
+        [
+          "99",
+          "1,653 lb",
+          "1,466 lb"
+        ],
+        [
+          "103",
+          "1,863 lb",
+          "1,653 lb"
+        ],
+        [
+          "107",
+          "2,083 lb",
+          "1,852 lb"
+        ]
+      ],
+      "note": "The gap closes when the XL tire gets about 6 psi more."
+    },
+    {
+      "type": "bars",
+      "title": "Least room at the door pressure",
+      "icon": "car",
+      "unit": "%",
+      "max": 10,
+      "items": [
+        {
+          "label": "Subaru Forester",
+          "value": 1.2,
+          "text": "1.2%"
+        },
+        {
+          "label": "Ford F-150 Lightning",
+          "value": 1.5,
+          "text": "1.5%"
+        },
+        {
+          "label": "Kia Telluride",
+          "value": 3.4,
+          "text": "3.4%"
+        },
+        {
+          "label": "Kia Niro Hybrid",
+          "value": 5.0,
+          "text": "5.0%"
+        },
+        {
+          "label": "Kia Niro EV",
+          "value": 5.0,
+          "text": "5.0%"
+        }
+      ],
+      "note": "Load of two tires above the axle rating, tighter axle."
+    },
+    {
+      "type": "stats",
+      "title": "What the numbers are worth",
+      "icon": "info",
+      "items": [
+        {
+          "value": "55 lb",
+          "label": "per tire for one index step"
+        },
+        {
+          "value": "17%",
+          "label": "of the load is lost at 28 instead of 35 psi"
+        },
+        {
+          "value": "13 of 40",
+          "label": "cars would miss the axle rating on same-index XL"
+        }
+      ],
+      "note": "XL count: same index, at the factory door pressure."
+    },
+    {
+      "type": "steps",
+      "title": "Before you buy",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Read the door placard",
+          "text": "Note size and cold pressure."
+        },
+        {
+          "title": "Match the index or go higher",
+          "text": "Never choose a lower number."
+        },
+        {
+          "title": "Check for XL",
+          "text": "Ask for the pressure that carries the same load."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Toyo Tires' load guide, 2017 edition",
+    "NHTSA crash test reports",
+    "Get Eco Driver arithmetic, January 1, 2027"
+  ]
+}

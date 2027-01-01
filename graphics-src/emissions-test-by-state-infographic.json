@@ -1,0 +1,132 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/emissions-test-by-state-infographic.webp",
+  "slug": "emissions-test-by-state",
+  "kicker": "Emissions tests",
+  "title": "Who needs an emissions test in 2027",
+  "subtitle": "Programs, exemptions and the ten-year bill for a gas car.",
+  "hero": {
+    "value": "29 of 51",
+    "label": "states and DC test car emissions",
+    "note": "EPA list, December 18, 2026. 22 states have none."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Ten-year bill for a new gas car",
+      "icon": "dollar",
+      "tone": "amber",
+      "unit": "",
+      "max": 760,
+      "items": [
+        {
+          "label": "Las Vegas area",
+          "value": 676.0,
+          "text": "$676"
+        },
+        {
+          "label": "New York City area",
+          "value": 243,
+          "text": "$243"
+        },
+        {
+          "label": "Metro Atlanta",
+          "value": 200,
+          "text": "$200"
+        },
+        {
+          "label": "Northern Virginia",
+          "value": 120,
+          "text": "$120"
+        },
+        {
+          "label": "Connecticut",
+          "value": 80,
+          "text": "$80"
+        },
+        {
+          "label": "Denver area",
+          "value": 70,
+          "text": "$70"
+        },
+        {
+          "label": "Delaware, Illinois, Ohio",
+          "value": 0,
+          "text": "$0"
+        }
+      ],
+      "note": "Tests in model-year ages 0 to 10 at the top legal fee (our arithmetic)."
+    },
+    {
+      "type": "table",
+      "title": "Exempt by type of vehicle",
+      "icon": "car",
+      "columns": [
+        "Vehicle",
+        "No test in"
+      ],
+      "rows": [
+        [
+          "Electric",
+          "22 programs, confirmed"
+        ],
+        [
+          "Plug-in hybrid",
+          "Missouri, Ohio (by name)"
+        ],
+        [
+          "Hybrid, 50+ city MPG",
+          "Virginia"
+        ],
+        [
+          "Diesel",
+          "DC, GA, IN, MD, NC, NM, TX"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Before you pay for a test",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Read the renewal notice",
+          "text": "It says whether your address and car are in the program.",
+          "icon": "info"
+        },
+        {
+          "title": "Check the model year",
+          "text": "New cars wait 2 to 8 years in most programs.",
+          "icon": "clock"
+        },
+        {
+          "title": "Look at the dash",
+          "text": "A lit check engine light needs a repair first.",
+          "icon": "alert"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "What a neglected car burns",
+      "icon": "drop",
+      "tone": "red",
+      "items": [
+        {
+          "value": "$120",
+          "label": "a year at 6% extra fuel cost"
+        },
+        {
+          "value": "$260",
+          "label": "a year at 13% extra fuel cost"
+        }
+      ],
+      "note": "NJ MVC range on 15,000 miles at 25 MPG, $3.338 a gallon (our arithmetic)."
+    }
+  ],
+  "sources": [
+    "EPA list of state I/M programs, December 18, 2026",
+    "State program pages, read January 1, 2027",
+    "AFDC electric vehicle laws; AAA gas price, December 31, 2026"
+  ]
+}

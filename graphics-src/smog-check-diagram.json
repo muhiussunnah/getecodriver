@@ -1,0 +1,81 @@
+{
+  "file": "../assets/images/smog-check-diagram.webp",
+  "slug": "smog-check",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "California Smog Check",
+  "title": "Renewal check: add 8 to the model year",
+  "subtitle": "Years before the first Smog Check, by fuel and event.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Model years of exemption",
+          "unit": "",
+          "max": 10,
+          "items": [
+            {
+              "label": "Gas and hybrid, renewal",
+              "value": 8,
+              "text": "8 years",
+              "tone": "ok"
+            },
+            {
+              "label": "Gas and hybrid, sale",
+              "value": 4,
+              "text": "4 years",
+              "tone": "teal"
+            },
+            {
+              "label": "Gas, from another state",
+              "value": 0,
+              "text": "none",
+              "tone": "warn"
+            },
+            {
+              "label": "Diesel, any event",
+              "value": 0,
+              "text": "none",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Outside the program",
+          "columns": [
+            "Vehicle",
+            "Exempt"
+          ],
+          "rows": [
+            [
+              "Electric",
+              "All years"
+            ],
+            [
+              "Gas, hybrid",
+              "1975 and older"
+            ],
+            [
+              "Diesel",
+              "1997 and older"
+            ]
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "In 2027:",
+      "text": "renewals of 2019 and older gas cars need a check.",
+      "tone": "teal"
+    }
+  ],
+  "source": "California Bureau of Automotive Repair, read January 1, 2027"
+}

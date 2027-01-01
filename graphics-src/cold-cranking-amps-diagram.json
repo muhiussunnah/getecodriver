@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/cold-cranking-amps-diagram.webp",
+  "slug": "cold-cranking-amps",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Cold cranking amps",
+  "title": "A small stop-start engine can need more CCA than a V8",
+  "subtitle": "Factory battery ratings from GM's own service bulletin, model years 2016-2018.",
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Cold cranking amps of the factory battery",
+      "unit": " CCA",
+      "max": 1000,
+      "items": [
+        {
+          "label": "Chevrolet Spark, 1.4 L",
+          "value": 410,
+          "text": "410",
+          "tone": "teal"
+        },
+        {
+          "label": "Chevrolet Bolt EV, no engine",
+          "value": 520,
+          "text": "520",
+          "tone": "teal"
+        },
+        {
+          "label": "Chevrolet Corvette, 6.2 L V8",
+          "value": 615,
+          "text": "615",
+          "tone": "warn"
+        },
+        {
+          "label": "Chevrolet Malibu, 1.5 L, stop-start",
+          "value": 700,
+          "text": "700",
+          "tone": "teal"
+        },
+        {
+          "label": "Buick Encore, 1.4 L, stop-start",
+          "value": 760,
+          "text": "760",
+          "tone": "teal"
+        },
+        {
+          "label": "Chevrolet Colorado, 2.8 L diesel",
+          "value": 850,
+          "text": "850",
+          "tone": "teal"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "What the number promises",
+      "tone": "ok",
+      "text": "The amps a new battery can hold for 30 seconds at 0°F without falling below 7.2 volts."
+    }
+  ],
+  "source": "GM bulletin 15-06-03-002M, April 2018; Battery Council International glossary."
+}

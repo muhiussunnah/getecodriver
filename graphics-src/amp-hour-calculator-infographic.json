@@ -1,0 +1,150 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/amp-hour-calculator-infographic.webp",
+  "slug": "amp-hour-calculator",
+  "kicker": "Battery math",
+  "title": "Amp hours tell half the story",
+  "subtitle": "We read the Ah and volts of 47 car packs in EPA filings.",
+  "hero": {
+    "value": "33%",
+    "label": "more energy from the same 120.6 amp hours in two Hyundai Ioniq 5 packs",
+    "note": "63.1 kWh at 523 volts, 84.1 kWh at 697 volts."
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Three formulas",
+      "icon": "info",
+      "items": [
+        {
+          "title": "Amp hours",
+          "text": "Amps × hours. 5 A for 10 hours is 50 Ah.",
+          "icon": "check"
+        },
+        {
+          "title": "Watt hours",
+          "text": "Amp hours × volts. 70 Ah at 12 V is 840 Wh.",
+          "icon": "check"
+        },
+        {
+          "title": "Back to Ah",
+          "text": "Watt hours ÷ volts. 1,000 Wh at 12 V is 83.3 Ah.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Ah and energy in cars",
+      "icon": "car",
+      "columns": [
+        "Pack",
+        "Ah",
+        "Volts",
+        "kWh"
+      ],
+      "rows": [
+        [
+          "Toyota Prius",
+          "4.08",
+          "222",
+          "0.9"
+        ],
+        [
+          "Hyundai Santa Fe Hybrid",
+          "5.5",
+          "270",
+          "1.5"
+        ],
+        [
+          "Toyota Prius PHEV",
+          "49",
+          "266",
+          "13.0"
+        ],
+        [
+          "Nissan LEAF 75 kWh",
+          "222",
+          "353",
+          "78.4"
+        ],
+        [
+          "Kia EV9 Long Range",
+          "180.9",
+          "552",
+          "99.9"
+        ],
+        [
+          "Tesla Cybertruck",
+          "174",
+          "710",
+          "123.5"
+        ],
+        [
+          "Rivian R1S Quad",
+          "382",
+          "392",
+          "149.7"
+        ]
+      ],
+      "note": "Ah × volts from each maker's EPA certification report."
+    },
+    {
+      "type": "compare",
+      "title": "2026 Toyota bZ: one Ah label, two ranges",
+      "icon": "car",
+      "left": {
+        "title": "200 Ah bZ",
+        "icon": "alert",
+        "tone": "amber",
+        "value": "236 mi",
+        "caption": "EPA range",
+        "points": [
+          "Front-wheel drive"
+        ]
+      },
+      "right": {
+        "title": "200 Ah bZ Limited",
+        "icon": "check",
+        "tone": "green",
+        "value": "296 mi",
+        "caption": "EPA range",
+        "points": [
+          "Front-wheel drive"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "A 70 Ah battery under load",
+      "icon": "clock",
+      "items": [
+        {
+          "value": "70 Ah",
+          "label": "on the label, at 3.5 amps for 20 hours"
+        },
+        {
+          "value": "50 Ah",
+          "label": "at 25 amps, from its 120-minute reserve"
+        },
+        {
+          "value": "73%",
+          "label": "typical share left at 25 amps, 11 AGM sizes"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "One 84 kWh pack in 12-volt terms",
+      "icon": "spark",
+      "tone": "blue",
+      "text": "It equals 7,005 Ah at 12 volts. That is 100 group 48 batteries, or 4,750 pounds of them."
+    }
+  ],
+  "sources": [
+    "Certification reports in the EPA document index, read January 1, 2027",
+    "East Penn Deka spec sheet, April 2026; BCI glossary; MIT battery guide",
+    "EPA and DOE fuel economy data, copy of November 29, 2026",
+    "Get Eco Driver arithmetic"
+  ]
+}

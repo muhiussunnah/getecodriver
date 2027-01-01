@@ -1,0 +1,57 @@
+{
+  "file": "../assets/images/amps-to-kw-diagram.webp",
+  "slug": "amps-to-kw",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Amps to kilowatts",
+  "title": "The same 32 amps can be 3.84 or 26.60 kW",
+  "subtitle": "Voltage and phase decide the power, not the amps alone.",
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Power at 32 amps, power factor 1",
+      "unit": " kW",
+      "max": 28,
+      "items": [
+        {
+          "label": "120 V",
+          "value": 3.84,
+          "text": "3.84 kW",
+          "tone": "gray"
+        },
+        {
+          "label": "208 V, single-phase",
+          "value": 6.66,
+          "text": "6.66 kW",
+          "tone": "warn"
+        },
+        {
+          "label": "240 V, single-phase",
+          "value": 7.68,
+          "text": "7.68 kW",
+          "tone": "teal"
+        },
+        {
+          "label": "208 V, three-phase",
+          "value": 11.53,
+          "text": "11.53 kW",
+          "tone": "gray"
+        },
+        {
+          "label": "480 V, three-phase",
+          "value": 26.6,
+          "text": "26.60 kW",
+          "tone": "gray"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "208 V vs 240 V",
+      "tone": "warn",
+      "text": "Same amps, 13.3% less power. A charging stop takes 15.4% longer."
+    }
+  ],
+  "source": "DOE motor load equation; AFDC on 208 and 240 V service. Get Eco Driver arithmetic."
+}

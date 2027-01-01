@@ -1,0 +1,64 @@
+{
+  "file": "../assets/images/colorado-emissions-test-diagram.webp",
+  "slug": "colorado-emissions-test",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Colorado emissions test",
+  "title": "Tests in the first 20 years of a car",
+  "subtitle": "For a car registered in the Front Range program area (our count from the 2027 rules).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Number of tests, new 2027 car",
+          "unit": "",
+          "max": 15,
+          "items": [
+            {
+              "label": "Diesel",
+              "value": 13,
+              "text": "13",
+              "tone": "warn"
+            },
+            {
+              "label": "Gas",
+              "value": 7,
+              "text": "7",
+              "tone": "teal"
+            },
+            {
+              "label": "Hybrid",
+              "value": 7,
+              "text": "7",
+              "tone": "teal"
+            },
+            {
+              "label": "Electric",
+              "value": 0,
+              "text": "0",
+              "tone": "ok"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "title": "Price of one gas test",
+          "items": [
+            {
+              "value": "$35",
+              "label": "since March 2, 2026, up from $25 before (a rise of 40%)",
+              "tone": "teal"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        6,
+        4
+      ]
+    }
+  ],
+  "source": "Colorado DMV and Air Care Colorado, read January 1, 2027"
+}

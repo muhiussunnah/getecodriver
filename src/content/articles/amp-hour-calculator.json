@@ -1,0 +1,759 @@
+{
+  "slug": "amp-hour-calculator",
+  "title": "Amp Hour Calculator: Why 120.6 Ah Can Be 63 or 84 kWh",
+  "categorySlug": "ev-charging-and-range",
+  "categoryName": "EV Charging & Range",
+  "type": "info",
+  "description": "Amp hour calculator for Ah, Wh, kWh and run time. Ah × volts gives energy: the same 120.6 Ah is 63.1 kWh in one Ioniq 5 and 84.1 kWh in another.",
+  "datePublished": "2027-03-10T17:02:00+00:00",
+  "dateModified": "2027-03-10T17:02:00+00:00",
+  "readTime": "10 min read",
+  "products": [
+    {
+      "key": "noco-genius5-battery-maintainer",
+      "score": 9.3,
+      "bestFor": "Putting amp hours back into a 12-volt battery"
+    },
+    {
+      "key": "topdon-bt100-battery-tester",
+      "score": 9.1,
+      "bestFor": "Checking what an older 12-volt battery can still do"
+    },
+    {
+      "key": "astroai-dm6000ar-multimeter",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>To calculate amp hours, multiply amps by hours: 5 amps for 10 hours is 50 amp hours (Ah). Multiply Ah by the voltage and you get watt hours, the real measure of stored energy.</p><p>That second step is where most comparisons go wrong. We read the Ah and voltage of 47 car packs in EPA certification reports. Two versions of the Hyundai Ioniq 5 list the same 120.6 Ah, yet one holds 33% more energy. For a 12-volt battery at home, a {{link:noco-genius5-battery-maintainer|battery charger and maintainer}} works in the same unit: amps times hours.</p>",
+  "directAnswer": "Amp hours = amps × hours. Watt hours = amp hours × volts, and kWh = Ah × V ÷ 1,000. To go back, divide watt hours by volts. A 70 Ah, 12-volt car battery holds 840 Wh. A Toyota Prius hybrid pack lists only 4.08 Ah but runs at 222 volts, so it holds 906 Wh, according to Toyota's EPA certification report.",
+  "keyTakeaways": [
+    "<b>Formula:</b> Ah = amps × hours, and Ah × volts ÷ 1,000 = kWh.",
+    "<b>Same Ah, different energy:</b> 120.6 Ah is 63.1 kWh at 523 volts and 84.1 kWh at 697 volts in the Ioniq 5.",
+    "<b>Hybrids are tiny in Ah:</b> the 12 full hybrids we read list 4.0 to 5.5 Ah.",
+    "<b>Load matters:</b> a 70 Ah battery delivers about 50 Ah at 25 amps, by its maker's reserve rating.",
+    "<b>In 12-volt terms:</b> an 84 kWh pack equals 7,005 Ah, or 100 group 48 batteries."
+  ],
+  "calculator": "data-tool",
+  "calculatorOptions": {
+    "title": "Amp hour calculator: Ah, Wh, kWh and run time",
+    "help": "Enter amps and hours to get amp hours, or your battery's Ah and volts to get its energy. Then pick a car to compare its pack with your battery.",
+    "rows": [
+      {
+        "k": [
+          "12-volt car battery (AGM)",
+          "Group 47 (H5)"
+        ],
+        "ah": 60,
+        "v": 12
+      },
+      {
+        "k": [
+          "12-volt car battery (AGM)",
+          "Group 48 (H6)"
+        ],
+        "ah": 70,
+        "v": 12
+      },
+      {
+        "k": [
+          "12-volt car battery (AGM)",
+          "Group 49 (H8)"
+        ],
+        "ah": 92,
+        "v": 12
+      },
+      {
+        "k": [
+          "12-volt car battery (AGM)",
+          "Group 51R"
+        ],
+        "ah": 46,
+        "v": 12
+      },
+      {
+        "k": [
+          "12-volt car battery (AGM)",
+          "Group 94R (H7)"
+        ],
+        "ah": 80,
+        "v": 12
+      },
+      {
+        "k": [
+          "12-volt car battery (AGM)",
+          "Group 95R (H9)"
+        ],
+        "ah": 105,
+        "v": 12
+      },
+      {
+        "k": [
+          "12-volt car battery (AGM)",
+          "Group 140R (H4)"
+        ],
+        "ah": 50,
+        "v": 12
+      },
+      {
+        "k": [
+          "12-volt car battery (AGM)",
+          "Group 24F"
+        ],
+        "ah": 65,
+        "v": 12
+      },
+      {
+        "k": [
+          "12-volt car battery (AGM)",
+          "Group 34"
+        ],
+        "ah": 55,
+        "v": 12
+      },
+      {
+        "k": [
+          "12-volt car battery (AGM)",
+          "Group 35"
+        ],
+        "ah": 50,
+        "v": 12
+      },
+      {
+        "k": [
+          "12-volt car battery (AGM)",
+          "Group 65"
+        ],
+        "ah": 75,
+        "v": 12
+      },
+      {
+        "k": [
+          "Electric car",
+          "2027 Hyundai Ioniq 5 Standard Range"
+        ],
+        "ah": 120.6,
+        "v": 523.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2027 Hyundai Ioniq 5 RWD and AWD"
+        ],
+        "ah": 120.6,
+        "v": 697.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2027 Kia EV6 Standard Range"
+        ],
+        "ah": 120.6,
+        "v": 523.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2027 Kia EV6 Long Range RWD"
+        ],
+        "ah": 120.6,
+        "v": 697.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2027 Kia EV9 Standard Range"
+        ],
+        "ah": 120.6,
+        "v": 632.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2027 Kia EV9 Long Range AWD"
+        ],
+        "ah": 180.9,
+        "v": 552.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2027 Hyundai Ioniq 9 RWD"
+        ],
+        "ah": 180.9,
+        "v": 610.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2027 Nissan LEAF 53 kWh"
+        ],
+        "ah": 148.0,
+        "v": 372.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2027 Nissan LEAF 75 kWh"
+        ],
+        "ah": 222.0,
+        "v": 353.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2027 Nissan Ariya 63 kWh"
+        ],
+        "ah": 187.0,
+        "v": 352.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2027 Nissan Ariya 87 kWh e-4ORCE"
+        ],
+        "ah": 258.0,
+        "v": 352.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2027 Tesla Model 3 Premium AWD"
+        ],
+        "ah": 228.0,
+        "v": 358.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2027 Tesla Model Y Premium RWD"
+        ],
+        "ah": 228.0,
+        "v": 358.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2027 Tesla Cybertruck Dual Motor AWD"
+        ],
+        "ah": 174.0,
+        "v": 710.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2026 Volkswagen ID.4"
+        ],
+        "ah": 233.0,
+        "v": 350.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2026 BMW i4 eDrive35"
+        ],
+        "ah": 198.6,
+        "v": 353.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2026 BMW i4 xDrive40"
+        ],
+        "ah": 210.6,
+        "v": 399.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2027 Toyota bZ (191 Ah pack)"
+        ],
+        "ah": 191.0,
+        "v": 391.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2026 Ford Mustang Mach-E AWD"
+        ],
+        "ah": 223.0,
+        "v": 325.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2027 Rivian R1S Premium"
+        ],
+        "ah": 286.0,
+        "v": 406.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2027 Rivian R1S Quad"
+        ],
+        "ah": 382.0,
+        "v": 392.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2027 Lucid Air Pure"
+        ],
+        "ah": 155.0,
+        "v": 580.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2027 Lucid Air Sapphire"
+        ],
+        "ah": 147.0,
+        "v": 810.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2027 Polestar 3 Dual Motor"
+        ],
+        "ah": 147.0,
+        "v": 718.0
+      },
+      {
+        "k": [
+          "Electric car",
+          "2026 Polestar 4 Single Motor"
+        ],
+        "ah": 248.0,
+        "v": 407.0
+      },
+      {
+        "k": [
+          "Plug-in hybrid",
+          "2026 Mitsubishi Outlander PHEV"
+        ],
+        "ah": 64.0,
+        "v": 355.0
+      },
+      {
+        "k": [
+          "Plug-in hybrid",
+          "2027 Toyota RAV4 PHEV"
+        ],
+        "ah": 49.0,
+        "v": 385.0
+      },
+      {
+        "k": [
+          "Plug-in hybrid",
+          "2026 Chrysler Pacifica Hybrid"
+        ],
+        "ah": 47.0,
+        "v": 360.0
+      },
+      {
+        "k": [
+          "Plug-in hybrid",
+          "2026 Ford Escape PHEV"
+        ],
+        "ah": 48.0,
+        "v": 302.0
+      },
+      {
+        "k": [
+          "Plug-in hybrid",
+          "2026 Hyundai Tucson PHEV"
+        ],
+        "ah": 38.3,
+        "v": 360.0
+      },
+      {
+        "k": [
+          "Plug-in hybrid",
+          "2027 Toyota Prius PHEV"
+        ],
+        "ah": 49.0,
+        "v": 266.0
+      },
+      {
+        "k": [
+          "Full hybrid",
+          "2027 Hyundai Santa Fe Hybrid"
+        ],
+        "ah": 5.5,
+        "v": 270.0
+      },
+      {
+        "k": [
+          "Full hybrid",
+          "2026 Hyundai Tucson Hybrid"
+        ],
+        "ah": 5.5,
+        "v": 270.0
+      },
+      {
+        "k": [
+          "Full hybrid",
+          "2027 Toyota Grand Highlander Hybrid MAX (NiMH)"
+        ],
+        "ah": 5.0,
+        "v": 288.0
+      },
+      {
+        "k": [
+          "Full hybrid",
+          "2027 Ford F-150 Hybrid"
+        ],
+        "ah": 5.0,
+        "v": 281.0
+      },
+      {
+        "k": [
+          "Full hybrid",
+          "2027 Ford Maverick Hybrid"
+        ],
+        "ah": 5.0,
+        "v": 234.0
+      },
+      {
+        "k": [
+          "Full hybrid",
+          "2027 Toyota Sienna"
+        ],
+        "ah": 4.2,
+        "v": 277.0
+      },
+      {
+        "k": [
+          "Full hybrid",
+          "2026 Ford Escape Hybrid"
+        ],
+        "ah": 5.0,
+        "v": 216.0
+      },
+      {
+        "k": [
+          "Full hybrid",
+          "2027 Honda CR-V Hybrid"
+        ],
+        "ah": 4.07,
+        "v": 263.0
+      },
+      {
+        "k": [
+          "Full hybrid",
+          "2027 Toyota RAV4"
+        ],
+        "ah": 4.2,
+        "v": 248.0
+      },
+      {
+        "k": [
+          "Full hybrid",
+          "2027 Honda Accord Hybrid"
+        ],
+        "ah": 4.0,
+        "v": 259.0
+      },
+      {
+        "k": [
+          "Full hybrid",
+          "2027 Toyota Camry"
+        ],
+        "ah": 4.0,
+        "v": 248.0
+      },
+      {
+        "k": [
+          "Full hybrid",
+          "2027 Toyota Prius"
+        ],
+        "ah": 4.08,
+        "v": 222.0
+      }
+    ],
+    "levels": [
+      "Compare with",
+      "Battery or car"
+    ],
+    "start": [
+      "Full hybrid",
+      "2027 Toyota Prius"
+    ],
+    "inputs": [
+      {
+        "id": "amps",
+        "label": "Current",
+        "value": 5,
+        "step": "0.5",
+        "unit": "A",
+        "max": 2000
+      },
+      {
+        "id": "h",
+        "label": "Time",
+        "value": 10,
+        "step": "0.5",
+        "unit": "hours",
+        "max": 10000
+      },
+      {
+        "id": "ah",
+        "label": "Your battery",
+        "value": 70,
+        "step": "1",
+        "unit": "Ah",
+        "max": 100000
+      },
+      {
+        "id": "v",
+        "label": "Battery voltage (nominal)",
+        "value": 12,
+        "step": "1",
+        "unit": "V",
+        "max": 1500
+      },
+      {
+        "id": "w",
+        "label": "Load to run",
+        "value": 60,
+        "step": "5",
+        "unit": "W",
+        "max": 1000000
+      },
+      {
+        "id": "kwh",
+        "label": "kWh to turn into Ah",
+        "value": 1,
+        "step": "0.5",
+        "unit": "kWh",
+        "max": 100000
+      }
+    ],
+    "outs": [
+      {
+        "id": "used",
+        "label": "amp hours = amps × hours",
+        "sum": [
+          [
+            1,
+            "i:amps",
+            "i:h"
+          ]
+        ],
+        "digits": 1,
+        "suf": " Ah"
+      },
+      {
+        "id": "wh",
+        "label": "energy in your battery",
+        "sum": [
+          [
+            1,
+            "i:ah",
+            "i:v"
+          ]
+        ],
+        "digits": 0,
+        "suf": " Wh"
+      },
+      {
+        "id": "run",
+        "label": "run time at that load, on paper",
+        "sum": [
+          [
+            1,
+            "i:ah",
+            "i:v",
+            "/i:w"
+          ]
+        ],
+        "digits": 1,
+        "suf": " hours"
+      },
+      {
+        "id": "need",
+        "label": "amp hours for the kWh you typed, at your voltage",
+        "sum": [
+          [
+            1000,
+            "i:kwh",
+            "/i:v"
+          ]
+        ],
+        "digits": 1,
+        "suf": " Ah"
+      },
+      {
+        "id": "pack",
+        "label": "energy in the battery you picked (Ah × V)",
+        "sum": [
+          [
+            0.001,
+            "f:ah",
+            "f:v"
+          ]
+        ],
+        "digits": 2,
+        "suf": " kWh"
+      },
+      {
+        "id": "x",
+        "label": "picked battery ÷ your battery",
+        "sum": [
+          [
+            1,
+            "f:ah",
+            "f:v",
+            "/i:ah",
+            "/i:v"
+          ]
+        ],
+        "digits": 1,
+        "suf": " times"
+      },
+      {
+        "id": "match",
+        "label": "amp hours you would need at your voltage to match it",
+        "sum": [
+          [
+            1,
+            "f:ah",
+            "f:v",
+            "/i:v"
+          ]
+        ],
+        "digits": 0,
+        "suf": " Ah"
+      }
+    ],
+    "lines": [
+      {
+        "if": [
+          [
+            1,
+            "f:ah"
+          ]
+        ],
+        "op": "<",
+        "than": [
+          [
+            1,
+            "i:ah"
+          ]
+        ],
+        "then": "The {f:k1} lists {f:ah} Ah at {f:v} volts. That is fewer amp hours than yours, so compare the energy, not the Ah.",
+        "else": "The {f:k1} lists {f:ah} Ah at {f:v} volts."
+      }
+    ],
+    "list": {
+      "match": 1,
+      "title": "All entries: {0}",
+      "cols": [
+        {
+          "label": "Battery or car",
+          "f": "k1"
+        },
+        {
+          "label": "Ah",
+          "f": "ah",
+          "digits": 1
+        },
+        {
+          "label": "Volts",
+          "f": "v",
+          "digits": 0
+        }
+      ]
+    },
+    "note": "Formulas: Ah = amps × hours and Wh = Ah × nominal volts (<a href=\"https://batterycouncil.org/battery-facts-and-applications/battery-terms/\">Battery Council International glossary</a>; <a href=\"http://web.mit.edu/evt/summary_battery_specifications.pdf\">MIT battery guide</a>). Car packs: voltage and Ah from the makers' certification reports to the <a href=\"https://dis.epa.gov/otaqpub/\">EPA document index</a>, read January 1, 2027. 12-volt sizes: <a href=\"https://www.eastpennmanufacturing.com/wp-content/uploads/0007-DEKA-SLI-Spec-Sheet.pdf\">East Penn Deka spec sheet</a>, 20-hour rate. Real run time is shorter at high loads, in the cold and with age."
+  },
+  "sections": [
+    {
+      "heading": "How do you calculate amp hours?",
+      "content": "<p>Multiply the current by the time it flows. Battery Council International, the US trade group that defines battery sizes, gives the example of 5 amperes for 20 hours, which makes 100 Ah.</p><div class=\"scroll\"><table><thead><tr><th>You know</th><th>You want</th><th>Formula</th><th>Example</th></tr></thead><tbody><tr><td>Amps and hours</td><td>Amp hours</td><td>A × h</td><td>5 A × 10 h = 50 Ah</td></tr><tr><td>Ah and volts</td><td>Watt hours</td><td>Ah × V</td><td>70 Ah × 12 V = 840 Wh</td></tr><tr><td>Ah and volts</td><td>kWh</td><td>Ah × V ÷ 1,000</td><td>228 Ah × 358 V = 81.6 kWh</td></tr><tr><td>Watt hours and volts</td><td>Amp hours</td><td>Wh ÷ V</td><td>1,000 Wh ÷ 12 V = 83.3 Ah</td></tr><tr><td>Ah, volts and load</td><td>Hours of run time</td><td>Ah × V ÷ W</td><td>840 Wh ÷ 60 W = 14 h</td></tr></tbody></table></div><p>Amps and amp hours are different things. Amps tell you how fast charge flows. Amp hours tell you how much has flowed, like gallons per minute and gallons. The calculator does all five steps and compares your battery with 54 car batteries and packs.</p>"
+    },
+    {
+      "heading": "How do you convert amp hours to kWh?",
+      "content": "<p>Multiply the amp hours by the battery's nominal voltage and divide by 1,000. A group 48 car battery with 70 Ah at 12 volts holds 0.84 kWh. A Tesla Model Y pack with 228 Ah at 358 volts holds 81.6 kWh.</p><figure class=\"diagram\"><img src=\"/assets/images/amp-hour-calculator-diagram.webp\" alt=\"Diagram: energy from amp hours and volts. Hyundai Ioniq 5 Standard Range, 120.6 Ah at 523 volts, 63.1 kWh. Ioniq 5 RWD, 120.6 Ah at 697 volts, 84.1 kWh. Tesla Model Y, 228 Ah at 358 volts, 81.6 kWh. Cybertruck, 174 Ah at 710 volts, 123.5 kWh. Rivian R1S Quad, 382 Ah at 392 volts, 149.7 kWh. A Prius pack with 4.08 Ah holds 906 Wh, more than a 70 Ah 12-volt battery with 840 Wh.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Amp hours alone do not rank batteries. Volts count just as much (our arithmetic from EPA filings).</figcaption></figure><p>The voltage does the heavy lifting. Hyundai lists 120.6 Ah for both Ioniq 5 packs, at 523 and 697 volts. The second holds 33% more energy. The Prius shows it at the small end: 4.08 Ah at 222 volts is 906 Wh, more than the 840 Wh in a 70 Ah battery under the hood (our arithmetic).</p><p>Turn it around and the numbers look absurd. One 84.1 kWh pack equals 7,005 Ah at 12 volts. You would need 100 group 48 batteries, 4,750 pounds of them at East Penn's listed weight of 47.5 pounds each.</p>"
+    },
+    {
+      "heading": "How do you convert watt hours to amp hours?",
+      "content": "<p>Divide the watt hours by the voltage. A 500 Wh power station equals 41.7 Ah at 12 volts but only 10.4 Ah at 48 volts (our arithmetic). For kWh, multiply by 1,000 first.</p><div class=\"scroll\"><table><thead><tr><th>Energy</th><th>Ah at 12 V</th><th>Ah at 48 V</th><th>Ah at 222 V (Prius)</th><th>Ah at 358 V (Model Y)</th><th>Ah at 697 V (EV6)</th></tr></thead><tbody><tr><td>100 Wh</td><td>8.3 Ah</td><td>2.1 Ah</td><td>0.5 Ah</td><td>0.3 Ah</td><td>0.1 Ah</td></tr><tr><td>500 Wh</td><td>41.7 Ah</td><td>10.4 Ah</td><td>2.3 Ah</td><td>1.4 Ah</td><td>0.7 Ah</td></tr><tr><td>1 kWh</td><td>83.3 Ah</td><td>20.8 Ah</td><td>4.5 Ah</td><td>2.8 Ah</td><td>1.4 Ah</td></tr><tr><td>5 kWh</td><td>416.7 Ah</td><td>104.2 Ah</td><td>22.5 Ah</td><td>14.0 Ah</td><td>7.2 Ah</td></tr><tr><td>10 kWh</td><td>833.3 Ah</td><td>208.3 Ah</td><td>45.0 Ah</td><td>27.9 Ah</td><td>14.3 Ah</td></tr><tr><td>50 kWh</td><td>4,166.7 Ah</td><td>1,041.7 Ah</td><td>225.2 Ah</td><td>139.7 Ah</td><td>71.7 Ah</td></tr><tr><td>84 kWh</td><td>7,000.0 Ah</td><td>1,750.0 Ah</td><td>378.4 Ah</td><td>234.6 Ah</td><td>120.5 Ah</td></tr></tbody></table></div><p class=\"note\">Our arithmetic. The voltages in the last three columns are the pack voltages in the EPA filings.</p><p>Always ask which voltage an Ah figure belongs to. Two products can only be compared in Ah when their voltage is the same. In every other case, compare watt hours.</p><p>The same step turns a charger's output into time. A 5-amp charger needs 10 hours for 50 Ah on paper, and longer in practice because current falls near the end. Our <a href=\"/watts-to-amps/\">watts to amps converter</a> covers the power side.</p>{{product:noco-genius5-battery-maintainer}}"
+    },
+    {
+      "heading": "How many amp hours does an EV or hybrid battery have?",
+      "content": "<p>The 47 packs we read fall into three groups: full hybrids with 4.0 to 5.5 Ah, plug-in hybrids with 38.3 to 64 Ah, and electric cars with 120.6 to 382 Ah. Voltage adds the rest.</p><div class=\"scroll\"><table><thead><tr><th>Vehicle</th><th>Type</th><th>Amp hours</th><th>Volts</th><th>Ah × V</th><th>Same energy at 12 V</th></tr></thead><tbody><tr><td>2027 Toyota Prius</td><td>Hybrid</td><td>4.08</td><td>222</td><td>0.91 kWh</td><td>75 Ah</td></tr><tr><td>2027 Toyota Camry</td><td>Hybrid</td><td>4</td><td>248</td><td>0.99 kWh</td><td>83 Ah</td></tr><tr><td>2027 Honda CR-V Hybrid</td><td>Hybrid</td><td>4.07</td><td>263</td><td>1.07 kWh</td><td>89 Ah</td></tr><tr><td>2027 Toyota Sienna</td><td>Hybrid</td><td>4.2</td><td>277</td><td>1.16 kWh</td><td>97 Ah</td></tr><tr><td>2027 Ford F-150 Hybrid</td><td>Hybrid</td><td>5</td><td>281</td><td>1.41 kWh</td><td>117 Ah</td></tr><tr><td>2027 Hyundai Santa Fe Hybrid</td><td>Hybrid</td><td>5.5</td><td>270</td><td>1.49 kWh</td><td>124 Ah</td></tr><tr><td>2026 Chrysler Pacifica Hybrid</td><td>Plug-in</td><td>47</td><td>360</td><td>16.9 kWh</td><td>1,410 Ah</td></tr><tr><td>2027 Toyota Prius PHEV</td><td>Plug-in</td><td>49</td><td>266</td><td>13.0 kWh</td><td>1,086 Ah</td></tr><tr><td>2026 Mitsubishi Outlander PHEV</td><td>Plug-in</td><td>64</td><td>355</td><td>22.7 kWh</td><td>1,893 Ah</td></tr><tr><td>2027 Kia EV6 Standard Range</td><td>EV</td><td>120.6</td><td>523</td><td>63.1 kWh</td><td>5,256 Ah</td></tr><tr><td>2027 Kia EV6 Long Range RWD</td><td>EV</td><td>120.6</td><td>697</td><td>84.1 kWh</td><td>7,005 Ah</td></tr><tr><td>2027 Kia EV9 Long Range AWD</td><td>EV</td><td>180.9</td><td>552</td><td>99.9 kWh</td><td>8,321 Ah</td></tr><tr><td>2027 Nissan LEAF 53 kWh</td><td>EV</td><td>148</td><td>372</td><td>55.1 kWh</td><td>4,588 Ah</td></tr><tr><td>2027 Nissan LEAF 75 kWh</td><td>EV</td><td>222</td><td>353</td><td>78.4 kWh</td><td>6,530 Ah</td></tr><tr><td>2026 BMW i4 xDrive40</td><td>EV</td><td>210.6</td><td>399</td><td>84.0 kWh</td><td>7,002 Ah</td></tr><tr><td>2026 Volkswagen ID.4</td><td>EV</td><td>233</td><td>350</td><td>81.5 kWh</td><td>6,796 Ah</td></tr><tr><td>2027 Tesla Model Y Premium RWD</td><td>EV</td><td>228</td><td>358</td><td>81.6 kWh</td><td>6,802 Ah</td></tr><tr><td>2027 Tesla Cybertruck Dual Motor AWD</td><td>EV</td><td>174</td><td>710</td><td>123.5 kWh</td><td>10,295 Ah</td></tr><tr><td>2027 Lucid Air Sapphire</td><td>EV</td><td>147</td><td>810</td><td>119.1 kWh</td><td>9,922 Ah</td></tr><tr><td>2027 Rivian R1S Quad</td><td>EV</td><td>382</td><td>392</td><td>149.7 kWh</td><td>12,479 Ah</td></tr></tbody></table></div><p class=\"note\">Volts and amp hours from the makers' certification reports to the EPA. Ah × V and the last column are our arithmetic.</p><p><b>A trap we found in the filings.</b> Ah × V gives the right energy only with the nominal voltage. We compared 28 EVs with EPA data. For 24 of them, the wall energy for a full charge was 1.06 to 1.18 times Ah × V, with a median of 1.12. That gap is normal, because charging has losses.</p><p>Four filings failed. Their Ah × V is more than the wall supplied, which cannot be the stored energy:</p><div class=\"scroll\"><table><thead><tr><th>Filing</th><th>Listed volts × Ah</th><th>Result</th><th>Wall energy for a full charge (EPA)</th></tr></thead><tbody><tr><td>2027 Porsche Taycan 4 Performance Battery Plus</td><td>850 × 144</td><td>122.4 kWh</td><td>113.9 kWh</td></tr><tr><td>2027 Chevrolet Bolt</td><td>426 × 181.1</td><td>77.2 kWh</td><td>73.9 kWh</td></tr><tr><td>2026 Ford Mustang Mach-E RWD</td><td>410 × 229</td><td>93.9 kWh</td><td>81.7 kWh</td></tr><tr><td>2026 Ford Mustang Mach-E GT</td><td>370 × 285.4</td><td>105.6 kWh</td><td>104.7 kWh</td></tr></tbody></table></div><p>A voltage nearer to a full charge would explain it. Porsche publishes 105 kWh gross for this Taycan pack. Divide that by 144 Ah and you get 729 volts, not 850. So when a data sheet says \"maximum\" or \"up to\" before the volts, look for the nominal figure. What happens as a hybrid pack loses capacity is covered in <a href=\"/how-long-do-hybrid-batteries-last/\">how long hybrid batteries last</a>.</p>"
+    },
+    {
+      "heading": "Does a battery with more amp hours give more range?",
+      "content": "<p>Not by itself. EPA data lists the 2026 Toyota bZ with front-wheel drive by amp hours. The same 200 Ah label covers a bZ rated at 236 miles and a bZ Limited rated at 296. Another bZ, with 191 Ah, goes 314 miles. So the Ah figure does not tell you the range.</p><p>Voltage is one reason. Three pairs from the EPA filings show how much energy the Ah figure can hide (our arithmetic):</p><ul><li><b>Cybertruck vs Model Y.</b> The truck has fewer amp hours, 174 against 228, and 51% more energy.</li><li><b>R1S Quad vs Lucid Air Sapphire.</b> The Rivian lists 2.6 times the amp hours but only 1.26 times the energy.</li><li><b>EV6 Standard vs EV9 Standard.</b> Both list 120.6 Ah. The EV9 pack runs at 632 volts instead of 523 and holds 21% more.</li></ul><p>For range you need kWh and consumption: miles = kWh ÷ kWh per 100 miles × 100. Our guide to <a href=\"/how-long-to-charge-an-electric-car/\">EV charging time</a> uses the same two numbers.</p>{{product:astroai-dm6000ar-multimeter}}"
+    },
+    {
+      "heading": "How long will a 70 amp-hour car battery last?",
+      "content": "<p>On paper, a 70 Ah battery runs a 60-watt load for 14 hours: 840 Wh ÷ 60 W. At a heavy 25-amp draw it lasts 120 minutes, by its maker's reserve rating, and delivers about 50 Ah instead of 70.</p><p>The label figure is a slow test. East Penn rates its car batteries over 20 hours, so 70 Ah means 3.5 amps for 20 hours. Reserve capacity is a faster test: BCI defines it as the minutes a new battery supplies 25 amps at 80°F before it drops to 1.75 volts per cell. Multiply those minutes by 25 and divide by 60 to get amp hours at that load.</p><div class=\"scroll\"><table><thead><tr><th>12-volt AGM size</th><th>Ah (20-hour rate)</th><th>Energy at 12 V</th><th>Reserve capacity</th><th>Ah at 25 amps</th><th>Share of label</th><th>Weight</th></tr></thead><tbody><tr><td>Group 51R</td><td>46 Ah</td><td>552 Wh</td><td>75 min</td><td>31.2 Ah</td><td>68%</td><td>31.5 lb</td></tr><tr><td>Group 140R (H4)</td><td>50 Ah</td><td>600 Wh</td><td>80 min</td><td>33.3 Ah</td><td>67%</td><td>34 lb</td></tr><tr><td>Group 35</td><td>50 Ah</td><td>600 Wh</td><td>100 min</td><td>41.7 Ah</td><td>83%</td><td>40 lb</td></tr><tr><td>Group 34</td><td>55 Ah</td><td>660 Wh</td><td>120 min</td><td>50.0 Ah</td><td>91%</td><td>42.5 lb</td></tr><tr><td>Group 47 (H5)</td><td>60 Ah</td><td>720 Wh</td><td>100 min</td><td>41.7 Ah</td><td>69%</td><td>39 lb</td></tr><tr><td>Group 24F</td><td>65 Ah</td><td>780 Wh</td><td>110 min</td><td>45.8 Ah</td><td>71%</td><td>44.5 lb</td></tr><tr><td>Group 48 (H6)</td><td>70 Ah</td><td>840 Wh</td><td>120 min</td><td>50.0 Ah</td><td>71%</td><td>47.5 lb</td></tr><tr><td>Group 65</td><td>75 Ah</td><td>900 Wh</td><td>150 min</td><td>62.5 Ah</td><td>83%</td><td>47.5 lb</td></tr><tr><td>Group 94R (H7)</td><td>80 Ah</td><td>960 Wh</td><td>140 min</td><td>58.3 Ah</td><td>73%</td><td>52 lb</td></tr><tr><td>Group 49 (H8)</td><td>92 Ah</td><td>1,104 Wh</td><td>170 min</td><td>70.8 Ah</td><td>77%</td><td>58 lb</td></tr><tr><td>Group 95R (H9)</td><td>105 Ah</td><td>1,260 Wh</td><td>190 min</td><td>79.2 Ah</td><td>75%</td><td>65 lb</td></tr></tbody></table></div><p class=\"note\">Ratings from the East Penn Deka spec sheet of April 2026. Energy, Ah at 25 amps and share are our arithmetic.</p><p>Across these 11 AGM sizes, a 25-amp load leaves 67% to 91% of the label amp hours, with a median of 73%. MIT's battery guide states the rule behind it: capacity decreases as the discharge rate goes up. A car battery is also built to start engines, not to be emptied. Draining it flat to get every amp hour shortens its life, as our page on <a href=\"/how-long-does-a-car-battery-last/\">car battery life</a> explains.</p>{{product:topdon-bt100-battery-tester}}"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We opened 47 Certificate Summary Information reports in the EPA document index on January 1, 2027, and copied two fields: total voltage of the battery packs and battery energy capacity, which is given in amp hours.</p><ul><li><b>Which cars.</b> 2026 and 2027 models: 25 electric cars, 6 plug-in hybrids and 12 full hybrids, plus the four filings that failed our check. One report covers a test group, so it can include several trims.</li><li><b>The check.</b> Wall energy = EPA range × combined kWh per 100 miles, from EPA and DOE fuel economy data, copy of November 29, 2026. We compared it with Ah × V for every EV with a matching EPA listing. Three Nissan packs and the Polestar 3 use the 2026 listing.</li><li><b>12-volt batteries.</b> The 11 AGM sizes come from the East Penn Deka spec sheet, effective April 1, 2026.</li><li><b>Left out.</b> We skipped reports where one entry covers several pack sizes, such as the Chevrolet Silverado EV, and the 2027 Toyota Highlander, whose entry is too small for its class.</li></ul><p>Missing: the reports do not say whether the voltage is nominal or maximum, or how much of the pack the car lets you use. Ah × V is therefore the gross energy at best, not usable energy.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/amp-hour-calculator-infographic.webp",
+    "width": 1200,
+    "height": 3462,
+    "alt": "Infographic: amp hours and energy. The same 120.6 Ah is 63.1 kWh at 523 volts and 84.1 kWh at 697 volts in two Hyundai Ioniq 5 packs. A Prius pack lists 4.08 Ah and a Rivian R1S Quad 382 Ah. Two Toyota bZ versions with a 200 Ah label are rated at 236 and 296 miles. A 70 Ah battery delivers 50 Ah at 25 amps.",
+    "caption": "Amp hours, volts and energy in car batteries, from 47 EPA filings and one battery maker's spec sheet."
+  },
+  "faqs": [
+    {
+      "question": "How many amp hours is 1 kWh?",
+      "answer": "It depends on the voltage. 1 kWh is 83.3 Ah at 12 volts, 41.7 Ah at 24 volts and 20.8 Ah at 48 volts. In a 400-volt EV pack it is just 2.5 Ah. Divide 1,000 by the nominal voltage to get your own figure."
+    },
+    {
+      "question": "How do you convert mAh to Ah and Wh?",
+      "answer": "Divide mAh by 1,000 to get Ah, then multiply by the cell voltage. A pack marked 20,000 mAh at 3.7 volts holds 20 Ah × 3.7 V = 74 Wh. Use the voltage printed next to the mAh figure. Next to it, a 70 Ah car battery at 12 volts holds 840 Wh, more than 11 times as much."
+    },
+    {
+      "question": "Do amp hours add up when you connect batteries?",
+      "answer": "In parallel they do. Two 12-volt, 70 Ah batteries in parallel give 140 Ah at 12 volts. In series the voltage doubles and the amp hours stay at 70. The energy is the same both ways, 1,680 Wh. EV makers combine both layouts inside one pack."
+    },
+    {
+      "question": "What is the difference between Ah and CCA?",
+      "answer": "Amp hours measure how long a battery can supply a small current. Cold cranking amps measure a short burst: the amps it can hold for 30 seconds at 0°F. A group 34 AGM battery from East Penn lists 55 Ah and 750 CCA, while its group 24F lists 65 Ah and 710 CCA."
+    },
+    {
+      "question": "Is a higher Ah battery safe to fit in my car?",
+      "answer": "Usually, if the size, terminals, type and CCA match what the owner's manual asks for. More Ah at the same 12 volts means more stored energy, not more voltage. Many cars with start-stop need the same battery type as the original, so check the manual before you change anything else."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EPA document index: Certificate Summary Information reports (pack voltage and Ah)",
+      "url": "https://dis.epa.gov/otaqpub/"
+    },
+    {
+      "name": "EPA filing for the 2027 Hyundai Ioniq 5 (697 V, 120.6 Ah)",
+      "url": "https://dis.epa.gov/otaqpub/display_file.jsp?docid=65714&flag=1"
+    },
+    {
+      "name": "EPA and DOE fuel economy data (copy of November 29, 2026)",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "Battery Council International: battery terms (ampere-hour, reserve capacity)",
+      "url": "https://batterycouncil.org/battery-facts-and-applications/battery-terms/"
+    },
+    {
+      "name": "East Penn Deka SLI spec sheet, effective April 1, 2026",
+      "url": "https://www.eastpennmanufacturing.com/wp-content/uploads/0007-DEKA-SLI-Spec-Sheet.pdf"
+    },
+    {
+      "name": "MIT Electric Vehicle Team: A guide to understanding battery specifications",
+      "url": "http://web.mit.edu/evt/summary_battery_specifications.pdf"
+    },
+    {
+      "name": "Porsche: Taycan Performance Battery Plus technical data (105 kWh gross)",
+      "url": "https://newsroom.porsche.com/dam/jcr:5d8aa8e0-5628-4fea-8c7c-2e4abf3cf828/pag-taycan-performance-battery-plus-td-en.pdf"
+    }
+  ]
+}

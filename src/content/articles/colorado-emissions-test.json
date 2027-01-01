@@ -1,0 +1,1775 @@
+{
+  "slug": "colorado-emissions-test",
+  "title": "Colorado Emissions Test: 2027 Rules, $35 Fee and Exempt Cars",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "description": "A Colorado emissions test costs $35 every two years in nine Front Range counties. In 2027, gas cars from 2022 and newer are exempt. Check your model year.",
+  "datePublished": "2027-02-20T12:48:00+00:00",
+  "dateModified": "2027-02-20T12:48:00+00:00",
+  "readTime": "8 min read",
+  "products": [
+    {
+      "key": "obdlink-cx",
+      "score": 9.3,
+      "bestFor": "Reading stored codes on a phone before the test"
+    },
+    {
+      "key": "innova-7111",
+      "score": 9.2,
+      "bestFor": "A tablet scan tool for several cars in the household"
+    },
+    {
+      "key": "lisle-12100-oxygen-sensor-socket",
+      "score": 8.9
+    },
+    {
+      "key": "topdon-bt100-battery-tester",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>A Colorado emissions test costs $35, and a gas or hybrid car on the Front Range needs one every two years from its eighth model year. For registrations in 2027, model years 2022 and newer are exempt and electric cars never go.</p><p>A dashboard warning light is one of the reasons a car fails, so {{link:obdlink-cx|a Bluetooth code reader}} can save you a wasted trip. The rules on this page were read on January 1, 2027, and they change.</p>",
+  "directAnswer": "Colorado requires an emissions test every two years for gas and hybrid cars more than seven model years old in nine Front Range counties. The Air Care Colorado fee is $35, up from $25 before March 2, 2026. In 2027, model years 2022 and newer are exempt, 2021 cars need a test only when they change owner, and electric cars are never tested, according to the Colorado DMV.",
+  "keyTakeaways": [
+    "<b>Price:</b> $35 for a gas or hybrid car from 1982 on, $20 a year for 1976 to 1981.",
+    "<b>Exempt in 2027:</b> gas and hybrid 2022 and newer, light-duty diesel 2025 and newer, every electric car.",
+    "<b>Diesel pays most often:</b> 13 tests in the first 20 years against 7 for a gas car (our count).",
+    "<b>Treadmill:</b> a gas car gets a plug-in test at 8 to 11 model years and a treadmill test from year 12.",
+    "<b>Waiver:</b> possible after $715 of repairs, the price of 20 tests (our arithmetic)."
+  ],
+  "calculator": "data-tool",
+  "calculatorOptions": {
+    "title": "Colorado emissions test checker",
+    "help": "Choose the model year on your registration card and the fuel. Then enter the distance to the station and back.",
+    "levels": [
+      "Model year",
+      "Fuel"
+    ],
+    "rows": [
+      {
+        "k": [
+          "2027",
+          "Gas"
+        ],
+        "n": 2,
+        "z": 1,
+        "s": "Exempt in 2027",
+        "y": "2034",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2027",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 2,
+        "z": 1,
+        "s": "Exempt in 2027",
+        "y": "2034",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2027",
+          "Diesel (light-duty)"
+        ],
+        "n": 3,
+        "z": 1,
+        "s": "Exempt in 2027",
+        "y": "2031",
+        "t": "Smoke opacity test"
+      },
+      {
+        "k": [
+          "2027",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2026",
+          "Gas"
+        ],
+        "n": 2,
+        "z": 1,
+        "s": "Exempt in 2027",
+        "y": "2033",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2026",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 2,
+        "z": 1,
+        "s": "Exempt in 2027",
+        "y": "2033",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2026",
+          "Diesel (light-duty)"
+        ],
+        "n": 4,
+        "z": 1,
+        "s": "Exempt in 2027",
+        "y": "2030",
+        "t": "Smoke opacity test"
+      },
+      {
+        "k": [
+          "2026",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2025",
+          "Gas"
+        ],
+        "n": 3,
+        "z": 1,
+        "s": "Exempt in 2027",
+        "y": "2032",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2025",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 3,
+        "z": 1,
+        "s": "Exempt in 2027",
+        "y": "2032",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2025",
+          "Diesel (light-duty)"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Exempt in 2027",
+        "y": "2029",
+        "t": "Smoke opacity test"
+      },
+      {
+        "k": [
+          "2025",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2024",
+          "Gas"
+        ],
+        "n": 3,
+        "z": 1,
+        "s": "Exempt in 2027",
+        "y": "2031",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2024",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 3,
+        "z": 1,
+        "s": "Exempt in 2027",
+        "y": "2031",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2024",
+          "Diesel (light-duty)"
+        ],
+        "n": 6,
+        "z": 1,
+        "s": "Exempt in 2027",
+        "y": "2028",
+        "t": "Smoke opacity test",
+        "m": "A 2024 model is exempt at renewal in 2027, but it needs a test if the car changes owner."
+      },
+      {
+        "k": [
+          "2024",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2023",
+          "Gas"
+        ],
+        "n": 4,
+        "z": 1,
+        "s": "Exempt in 2027",
+        "y": "2030",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2023",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 4,
+        "z": 1,
+        "s": "Exempt in 2027",
+        "y": "2030",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2023",
+          "Diesel (light-duty)"
+        ],
+        "n": 7,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2023",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2022",
+          "Gas"
+        ],
+        "n": 4,
+        "z": 1,
+        "s": "Exempt in 2027",
+        "y": "2029",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2022",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 4,
+        "z": 1,
+        "s": "Exempt in 2027",
+        "y": "2029",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2022",
+          "Diesel (light-duty)"
+        ],
+        "n": 7,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2022",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2021",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Exempt in 2027",
+        "y": "2028",
+        "t": "Plug-in (OBD) test",
+        "f": 35,
+        "m": "A 2021 model is exempt at renewal in 2027, but it needs a test if the car changes owner."
+      },
+      {
+        "k": [
+          "2021",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Exempt in 2027",
+        "y": "2028",
+        "t": "Plug-in (OBD) test",
+        "f": 35,
+        "m": "A 2021 model is exempt at renewal in 2027, but it needs a test if the car changes owner."
+      },
+      {
+        "k": [
+          "2021",
+          "Diesel (light-duty)"
+        ],
+        "n": 8,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2021",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2020",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2020",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2020",
+          "Diesel (light-duty)"
+        ],
+        "n": 8,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2020",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2019",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2019",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2019",
+          "Diesel (light-duty)"
+        ],
+        "n": 9,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2019",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2018",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2018",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2018",
+          "Diesel (light-duty)"
+        ],
+        "n": 9,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2018",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2017",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "2017",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2017",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2017",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2016",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "2016",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2016",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2016",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2015",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "2015",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2015",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2015",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2014",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "2014",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2014",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2014",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2013",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "2013",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2013",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2013",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2012",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "2012",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2012",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2012",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2011",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "2011",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2011",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2011",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2010",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "2010",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2010",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2010",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2009",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "2009",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2009",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2009",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2008",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "2008",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2008",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2008",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2007",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "2007",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2007",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2007",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2006",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "2006",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2006",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2006",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2005",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "2005",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2005",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2005",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2004",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "2004",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2004",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2004",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2003",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "2003",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2003",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2003",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2002",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "2002",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2002",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2002",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2001",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "2001",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2001",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2001",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "2000",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "2000",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "2000",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "2000",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "1999",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "1999",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "1999",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "1999",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "1998",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "1998",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "1998",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "1998",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "1997",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "1997",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2028",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "1997",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "1997",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      },
+      {
+        "k": [
+          "1996",
+          "Gas"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Treadmill (I/M 240)",
+        "f": 35
+      },
+      {
+        "k": [
+          "1996",
+          "Hybrid or plug-in hybrid"
+        ],
+        "n": 5,
+        "z": 1,
+        "s": "Every two years",
+        "y": "2027",
+        "t": "Plug-in (OBD) test",
+        "f": 35
+      },
+      {
+        "k": [
+          "1996",
+          "Diesel (light-duty)"
+        ],
+        "n": 10,
+        "z": 1,
+        "s": "Every year",
+        "y": "2027",
+        "t": "Smoke opacity test",
+        "m": "Diesel stations set their own price, up to one hour of labor, so the calculator shows no fee."
+      },
+      {
+        "k": [
+          "1996",
+          "Electric"
+        ],
+        "n": 0,
+        "z": 1,
+        "s": "No test",
+        "y": "none",
+        "t": "none",
+        "f": 0
+      }
+    ],
+    "start": [
+      "2020",
+      "Gas"
+    ],
+    "note": "Rules for registrations in 2027 from the Colorado DMV and Air Care Colorado, read January 1, 2027. The schedule assumes that the car stays on the standard cycle, that it is registered in the program area and that it does not change owner. Your renewal card decides.",
+    "inputs": [
+      {
+        "id": "d",
+        "label": "Miles to the station and back",
+        "value": 20,
+        "step": "1",
+        "min": 0,
+        "max": 300
+      },
+      {
+        "id": "mpg",
+        "label": "Your MPG",
+        "value": 25,
+        "step": "1",
+        "min": 1,
+        "max": 150
+      },
+      {
+        "id": "g",
+        "label": "Gas price ($ per gallon)",
+        "value": 3.07,
+        "step": "0.05",
+        "min": 0,
+        "max": 15
+      }
+    ],
+    "outs": [
+      {
+        "id": "s",
+        "label": "rule in 2027",
+        "text": "f:s"
+      },
+      {
+        "id": "y",
+        "label": "next test on the standard cycle",
+        "text": "f:y"
+      },
+      {
+        "id": "t",
+        "label": "type of that test",
+        "text": "f:t"
+      },
+      {
+        "id": "n",
+        "label": "tests from 2027 through 2036",
+        "sum": [
+          [
+            1,
+            "f:n"
+          ]
+        ],
+        "digits": 0
+      },
+      {
+        "id": "fee",
+        "label": "test fees in those ten years",
+        "sum": [
+          [
+            1,
+            "f:n",
+            "f:f"
+          ]
+        ],
+        "digits": 0,
+        "pre": "$"
+      },
+      {
+        "id": "all",
+        "label": "fees plus gas for the trips",
+        "sum": [
+          [
+            1,
+            "f:n",
+            "f:f"
+          ],
+          [
+            1,
+            "f:n",
+            "i:d",
+            "/i:mpg",
+            "i:g"
+          ]
+        ],
+        "digits": 2,
+        "pre": "$"
+      }
+    ],
+    "lines": [
+      {
+        "show": "f:m"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "When is your next Colorado emissions test?",
+      "content": "<p>Select your model year and fuel. The checker gives the rule for 2027, the next test year on the standard cycle, the type of test and the cost of ten years of visits.</p><p>The state counts model years, not birthdays. A car needs its first test once it reaches its eighth model year, which for a 2020 car is 2027. If you bought the car used, the cycle can be shifted by a year, because every sale to a new owner needs its own test. The renewal card in your mailbox has the last word.</p>"
+    },
+    {
+      "heading": "How much is a Colorado emissions test now?",
+      "content": "<p>It is $35 for a gas or hybrid car of model year 1982 or newer, and $20 a year for model years 1976 to 1981. For a 1975 or older car without collector plates the DMV chart says $35 a year and the station price list says $20, so ask first. <a href=\"https://aircarecolorado.com/about/aircare-colorado-blog\">Air Care Colorado raised the fee</a> from $25 on March 2, 2026, a rise of 40%. The company says it was only the second change in 30 years, after 75 cents in 2003.</p><figure class=\"diagram\"><img src=\"/assets/images/colorado-emissions-test-diagram.webp\" alt=\"Diagram: number of emissions tests in the first 20 years of a new 2027 car in the Colorado program area. Diesel 13, gas 7, hybrid 7, electric 0. One gas test costs $35 since March 2, 2026, up from $25.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>The bars count station visits, with the 2027 rules repeated for all 20 years.</figcaption></figure><p>Over the first 20 years a gas car goes 7 times and pays $245 at today's price (our arithmetic). You may still see $25 on an older DMV page, but the DMV's 2027 chart and the station price list both say $35. Cards cost 2% extra.</p><p>Divided over all 20 years, that is $12.25 a year. Our <a href=\"/emissions-test-by-state/\">emissions test table for all states</a> shows the fee and the first test year elsewhere.</p>"
+    },
+    {
+      "heading": "Which counties and drivers have to test?",
+      "content": "<p>Nine counties are in the gas program: Adams, Arapahoe, Boulder, Broomfield, Denver, Douglas, Jefferson, Larimer and Weld. In <a href=\"https://dmv.colorado.gov/gas-vehicles\">Adams, Arapahoe, Larimer and Weld</a> only a part of the county counts. Diesel rules also reach a part of El Paso County.</p><p>Your address is not the only trigger:</p><ul><li><b>Commuters:</b> a car from outside that is driven into the area at least 90 days a year for work or school needs a test.</li><li><b>New residents:</b> you have 90 days. A car past the exempt years needs the $35 test and may need a $25 VIN check, $60 in total.</li><li><b>Sellers:</b> the seller provides a fresh passing test, even if the old one is still valid. The exception is a used car with at least 365 days left of its first seven-model-year exemption.</li><li><b>Late renewers:</b> there is a 30-day grace period, and after that a $50 ticket is possible.</li></ul><p>If the car is in another state when the renewal is due, you can ask for an extension with form DR 2376. Colorado accepts a passing test from the other state, and it names 22 states that have none, the same 22 as in our own count. If the car is in one of those, a law enforcement officer fills in a VIN form, DR 2698, in place of the test. The car must then be tested within 15 days of its return.</p>"
+    },
+    {
+      "heading": "Can RapidScreen or a kiosk replace the station visit?",
+      "content": "<p>RapidScreen can. It is a roadside unit that measures your exhaust as you drive past, and two clean readings let you skip the station. <a href=\"https://aircarecolorado.com/how-it-works/rapidscreen\">The rule</a> asks for both readings within 14 months and at least 60 days before your renewal month, which leaves a window of 12 months. We worked out that window for every renewal month of 2027.</p><div class=\"scroll\"><table><thead><tr><th>Renewal month in 2027</th><th>Both clean readings from</th><th>To</th></tr></thead><tbody><tr><td>January</td><td>November 1, 2025</td><td>November 1, 2026</td></tr><tr><td>February</td><td>December 1, 2025</td><td>December 1, 2026</td></tr><tr><td>March</td><td>January 1, 2026</td><td>January 1, 2027</td></tr><tr><td>April</td><td>February 1, 2026</td><td>February 1, 2027</td></tr><tr><td>May</td><td>March 1, 2026</td><td>March 1, 2027</td></tr><tr><td>June</td><td>April 1, 2026</td><td>April 1, 2027</td></tr><tr><td>July</td><td>May 1, 2026</td><td>May 1, 2027</td></tr><tr><td>August</td><td>June 1, 2026</td><td>June 1, 2027</td></tr><tr><td>September</td><td>July 1, 2026</td><td>July 1, 2027</td></tr><tr><td>October</td><td>August 1, 2026</td><td>August 1, 2027</td></tr><tr><td>November</td><td>September 1, 2026</td><td>September 1, 2027</td></tr><tr><td>December</td><td>October 1, 2026</td><td>October 1, 2027</td></tr></tbody></table></div><p>For renewals from January through March 2027, the window is already closed. Later in the year you still have time. There are 18 units, they move between highway on-ramps, and they work from 5:30 a.m. to 7 p.m. when the weather allows.</p><p>Kiosks are at an earlier stage. Air Care Colorado listed a pilot program for self-service kiosks as one use of the higher fee, but its location page shows none so far. Do not mix them up with the DMV kiosks, which only renew registrations.</p>"
+    },
+    {
+      "heading": "What are the rules for diesel, hybrid and electric cars?",
+      "content": "<p>Diesels have the strictest schedule. They lose the exemption three years before gas cars do, and once they are ten years old they go every year.</p><div class=\"scroll\"><table><thead><tr><th>Fuel</th><th>No test at renewal in 2027</th><th>Test only on a change of owner</th><th>Tested</th><th>Price</th></tr></thead><tbody><tr><td>Gas</td><td>2022 and newer</td><td>2021</td><td>Every two years, 1982 to 2020; every year, 1981 and older</td><td>$35; $20 for 1976 to 1981</td></tr><tr><td>Hybrid and plug-in hybrid</td><td>2022 and newer</td><td>2021</td><td>Every two years, 2020 and older</td><td>$35</td></tr><tr><td>Light-duty diesel</td><td>2025 and newer</td><td>2024</td><td>Every two years 2018 to 2023, every year 1996 to 2017</td><td>Set by the station</td></tr><tr><td>Electric</td><td>All years</td><td>None</td><td>Never</td><td>$0</td></tr></tbody></table></div><p>A diesel station may charge up to one hour of its posted labor rate, so call before you go. The smoke limit is 20% opacity for five seconds. If you are still choosing between fuels, our <a href=\"/diesel-vs-gasoline/\">diesel and gasoline comparison</a> covers the running cost.</p><p>Hybrids follow the gas calendar under a law of January 2015 and get the plug-in test. EPA lists 128 hybrid and plug-in hybrid versions for 2020, and all of them reach their first Colorado test in 2027 (our analysis of EPA data).</p><p>Electric cars skip the test but not the bill. They pay $89.05 a year in extra registration fees, or $1,781 over 20 years at the 2026 to 2027 rate, against $245 in tests for a gas car. The $26 part is set to rise every July, to $96 by 2031. Our <a href=\"/car-registration-cost/\">registration fee calculator</a> shows where that fee stands next to other states.</p>"
+    },
+    {
+      "heading": "What happens if your car fails in Colorado?",
+      "content": "<p>You repair it and come back for a free retest. Common reasons are a warning light that stays on, emissions over the limit, missing equipment, visible smoke or a leaking gas cap. A bad gas cap means the full inspection again with a new cap.</p>{{product:obdlink-cx}}<p>A waiver is possible if the car still fails after $715 of documented repairs, the price of 20 tests. Parts such as an oxygen sensor or a converter count toward that amount, and so does labor if a professional mechanic did it. Your own hours do not. A waiver is never given for smoke, a bad gas cap or tampered parts. It lasts one cycle. Before you spend that much, use the state's Emissions Technical Center: after a failed retest it examines the car for free.</p><p>The repair can also matter at the pump. The middle 2020 gas car in EPA's list is rated 22 MPG and burns $1,676 of gas in 12,000 miles at Colorado's average price. A fault that cuts its MPG by 10% adds $186 a year, more than five test fees (our arithmetic). A worn <a href=\"/how-oxygen-sensor-failure-causes-poor-gas-mileage/\">oxygen sensor</a> and <a href=\"/how-bad-spark-plugs-affect-gas-mileage-symptoms/\">bad spark plugs</a> are two faults that hurt both.</p><p>Removing or disabling emissions equipment is illegal under the federal <a href=\"https://www.epa.gov/enforcement/national-enforcement-and-compliance-initiative-stopping-aftermarket-defeat-devices-vehicles-and\">Clean Air Act</a>. If a dealer sold you a gas car and it fails, you can take it back for repair or repurchase within five business days of the purchase.</p>{{product:lisle-12100-oxygen-sensor-socket}}"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>The rules come from the Colorado DMV charts for 2027 and the pages of Air Care Colorado, the contractor that runs the stations, all read on January 1, 2027. We turned the two charts into a year-by-year schedule for model years 1996 to 2027.</p><p>The schedule repeats the 2027 rules for later years: gas and hybrid first in the eighth model year and then every two years, diesel first in the fifth model year, every two years to age nine and every year from age ten. Fees stay at $35. The RapidScreen table moves the DMV renewal month back by 14 and by two months, as in the example on the official page.</p><p>Fuel cost uses <a href=\"https://www.fueleconomy.gov/feg/download.shtml\">EPA ratings</a> for 2020 gasoline cars without hybrids and the AAA average for Colorado, $3.073 a gallon. The 10% loss is an example, not a measured figure. Missing: collector plates, heavy diesels, the price at each diesel station, and whether a RapidScreen pass changes what you pay at renewal, which the pages do not say.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/colorado-emissions-test-infographic.webp",
+    "width": 1200,
+    "height": 2668,
+    "alt": "Infographic: Colorado emissions test in 2027. $35 for a gas or hybrid car every two years, $25 until March 2, 2026. Gas and hybrid cars from 2022 and newer are exempt, diesels from 2025 and newer, electric cars always. Plug-in test at 8 to 11 model years, treadmill from 12. First retest free, waiver possible after $715 of repairs.",
+    "caption": "Colorado emissions rules for registrations in 2027, read January 1, 2027."
+  },
+  "faqs": [
+    {
+      "question": "What time do Air Care Colorado stations open?",
+      "answer": "Stations open Monday to Friday from 8 a.m. to 5:30 p.m. and Saturday from 8 a.m. to 1 p.m. They close on Sundays and state holidays, and also below 15 degrees Fahrenheit. The quietest times are the middle two weeks of the month, late afternoons and Saturdays."
+    },
+    {
+      "question": "Do I need an appointment for an emissions test in Colorado?",
+      "answer": "No. All 18 Air Care Colorado stations work on a first-come, first-served basis. You do not need paperwork either, only the car and the payment. Most inspections take less than 20 minutes from arrival, according to the company."
+    },
+    {
+      "question": "Do cars in Colorado Springs need an emissions test?",
+      "answer": "Gas cars registered there do not, because El Paso County is not in the gas program. Diesels in a part of El Paso County do. A gas car that is driven into the Denver area at least 90 days a year for work or school also needs a test."
+    },
+    {
+      "question": "Can large wheels be a problem at the station?",
+      "answer": "Yes, for the treadmill test. Front-wheel and all-wheel drive cars with low-profile rims of 17 inches or larger need a special treadmill, and only four stations have one: Sheridan, Boulder, Ken Caryl and Fort Collins."
+    },
+    {
+      "question": "Does an emissions test check brakes, lights or tires?",
+      "answer": "No. Colorado does not require a safety inspection. Staff only look for conditions that would make the test unsafe, such as worn tires or an obvious fluid leak. In that case you get an \"Unable to Test\" form and come back after the repair."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Colorado DMV: gas emissions requirements, 2027",
+      "url": "https://dmv.colorado.gov/gas-emissions-requirements"
+    },
+    {
+      "name": "Colorado DMV: diesel emissions requirements, 2027",
+      "url": "https://dmv.colorado.gov/diesel-emissions-requirements"
+    },
+    {
+      "name": "Colorado DMV: emissions questions and waivers",
+      "url": "https://dmv.colorado.gov/emissions"
+    },
+    {
+      "name": "Air Care Colorado: need to know, fees and waivers",
+      "url": "https://aircarecolorado.com/need-know"
+    },
+    {
+      "name": "Air Care Colorado: RapidScreen",
+      "url": "https://aircarecolorado.com/how-it-works/rapidscreen"
+    },
+    {
+      "name": "Colorado DMV: taxes and fees, electric vehicles",
+      "url": "https://dmv.colorado.gov/taxes-and-fees"
+    },
+    {
+      "name": "AAA state gas price averages, December 31, 2026",
+      "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+    },
+    {
+      "name": "Get Eco Driver arithmetic"
+    }
+  ]
+}

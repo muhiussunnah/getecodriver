@@ -1,0 +1,92 @@
+{
+  "file": "../assets/images/emissions-test-by-state-diagram.webp",
+  "slug": "emissions-test-by-state",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Emissions test by state",
+  "title": "First emissions test: 2 to 8 years after the model year",
+  "subtitle": "Gas cars, by program (our count). Massachusetts and Vermont have no new-car break.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Years before the first test",
+          "unit": "",
+          "max": 10,
+          "items": [
+            {
+              "label": "California",
+              "value": 8,
+              "text": "8 years",
+              "tone": "ok"
+            },
+            {
+              "label": "Colorado, Delaware",
+              "value": 7,
+              "text": "7 years",
+              "tone": "ok"
+            },
+            {
+              "label": "Arizona, Maryland, Ohio",
+              "value": 6,
+              "text": "6 years",
+              "tone": "teal"
+            },
+            {
+              "label": "Illinois, New Jersey",
+              "value": 5,
+              "text": "5 years",
+              "tone": "teal"
+            },
+            {
+              "label": "CT, DC, IN, NM, OR, VA",
+              "value": 4,
+              "text": "4 years",
+              "tone": "teal"
+            },
+            {
+              "label": "Georgia, Nevada, N. Carolina",
+              "value": 3,
+              "text": "3 years",
+              "tone": "warn"
+            },
+            {
+              "label": "NY, Rhode Island, Texas",
+              "value": 2,
+              "text": "2 years",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "title": "The map in numbers",
+          "items": [
+            {
+              "value": "22",
+              "label": "states with no program on the EPA list",
+              "tone": "ok"
+            },
+            {
+              "value": "29",
+              "label": "programs: 28 states and DC",
+              "tone": "teal"
+            },
+            {
+              "value": "22",
+              "label": "programs with a confirmed electric exemption",
+              "tone": "ok"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        5,
+        3
+      ]
+    }
+  ],
+  "source": "EPA program list, December 18, 2026; state program pages read January 1, 2027"
+}

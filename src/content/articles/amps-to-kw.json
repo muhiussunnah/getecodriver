@@ -1,0 +1,3002 @@
+{
+  "slug": "amps-to-kw",
+  "title": "Amps to kW: Formula, Chart and Why 208 Volts Slows Your EV",
+  "categorySlug": "ev-charging-and-range",
+  "categoryName": "EV Charging & Range",
+  "type": "info",
+  "description": "Amps to kW is amps × volts ÷ 1,000. At 32 amps you get 7.68 kW on 240 volts but 6.66 kW on 208, so an EV needs 15.4% more time.",
+  "datePublished": "2027-02-22T13:20:00+00:00",
+  "dateModified": "2027-02-22T13:20:00+00:00",
+  "readTime": "9 min read",
+  "products": [
+    {
+      "key": "emporia-vue-3-energy-monitor",
+      "score": 9.3,
+      "bestFor": "Seeing the amps and kW of each circuit"
+    },
+    {
+      "key": "emporia-level-2-charger",
+      "score": 9.2,
+      "bestFor": "Home charging with an adjustable current"
+    },
+    {
+      "key": "chargepoint-home-flex",
+      "score": 9.0
+    },
+    {
+      "key": "astroai-dm6000ar-multimeter",
+      "score": 8.7
+    }
+  ],
+  "intro": "<p>To convert amps to kW, multiply amps by volts and divide by 1,000: 32 amps at 240 volts is 7.68 kW. Three-phase power adds a factor of 1.732.</p><p>The voltage matters more than most EV drivers expect. Public Level 2 chargers often run on 208 volts, and the same current then carries 13.3% less power. We put 577 EV listings through the formula to show what that costs in hours. To watch amps and kW on your own circuits, a {{link:emporia-vue-3-energy-monitor|home energy monitor}} shows both.</p>",
+  "directAnswer": "Amps to kW: multiply amps by volts, multiply by the power factor, and divide by 1,000. On three-phase supply, multiply by 1.732 as well. At 32 amps that gives 3.84 kW at 120 volts, 6.66 kW at 208 volts and 7.68 kW at 240 volts. The three-phase equation comes from a US Department of Energy fact sheet. An EV on 208 volts needs 15.4% more time than on 240 volts at the same current.",
+  "keyTakeaways": [
+    "<b>Formula:</b> kW = amps × volts ÷ 1,000 for DC and for single-phase loads with a power factor of 1.",
+    "<b>The 208-volt penalty:</b> 13.3% less power and 15.4% more charging time at the same amps.",
+    "<b>Hotel overnight:</b> only 4 of 577 EV listings go from empty to full in 10 hours at 30 amps and 208 volts.",
+    "<b>Federally funded ports:</b> the 6 kW minimum for these chargers means 28.8 amps at 208 volts.",
+    "<b>Fast charging:</b> 150 kW is 375 amps at 400 volts and 187.5 amps at 800 volts."
+  ],
+  "calculator": "data-tool",
+  "calculatorOptions": {
+    "title": "Amps to kW calculator, with your EV",
+    "help": "Enter the amps and choose the supply to get kilowatts, then pick an EV to see what that power adds per hour. The last box converts kW back to amps on the same supply.",
+    "rows": [
+      {
+        "k": [
+          "Acura",
+          "2026 ZDX AWD"
+        ],
+        "e": 37.7,
+        "a": 10.9
+      },
+      {
+        "k": [
+          "Acura",
+          "2026 ZDX AWD Type S"
+        ],
+        "e": 40.6,
+        "a": 10.7
+      },
+      {
+        "k": [
+          "Acura",
+          "2026 ZDX RWD"
+        ],
+        "e": 36.9,
+        "a": 10.8
+      },
+      {
+        "k": [
+          "Audi",
+          "2027 A6 e-tron"
+        ],
+        "e": 30.3,
+        "a": 8.8
+      },
+      {
+        "k": [
+          "Audi",
+          "2027 A6 e-tron quattro"
+        ],
+        "e": 32.0,
+        "a": 8.7
+      },
+      {
+        "k": [
+          "Audi",
+          "2027 A6 e-tron quattro ultra"
+        ],
+        "e": 28.7,
+        "a": 8.6
+      },
+      {
+        "k": [
+          "Audi",
+          "2027 A6 e-tron ultra"
+        ],
+        "e": 26.5,
+        "a": 8.7
+      },
+      {
+        "k": [
+          "Audi",
+          "2026 Q4 45 e-tron"
+        ],
+        "e": 29.4,
+        "a": 7.1
+      },
+      {
+        "k": [
+          "Audi",
+          "2026 Q4 55 e-tron quattro"
+        ],
+        "e": 34.6,
+        "a": 9.1
+      },
+      {
+        "k": [
+          "Audi",
+          "2026 Q4 Sportback 55 e-tron quattro"
+        ],
+        "e": 34.6,
+        "a": 9.1
+      },
+      {
+        "k": [
+          "Audi",
+          "2027 Q6 Sportback e-tron quattro"
+        ],
+        "e": 32.5,
+        "a": 8.8
+      },
+      {
+        "k": [
+          "Audi",
+          "2027 Q6 e-tron SB quattro (20 inch Tires)"
+        ],
+        "e": 35.1,
+        "a": 8.8
+      },
+      {
+        "k": [
+          "Audi",
+          "2027 Q6 e-tron quattro (19 inch Tires)"
+        ],
+        "e": 32.5,
+        "a": 8.8
+      },
+      {
+        "k": [
+          "Audi",
+          "2027 Q6 e-tron quattro (20 inch Tires)"
+        ],
+        "e": 35.1,
+        "a": 8.8
+      },
+      {
+        "k": [
+          "Audi",
+          "2027 RS e-tron GT Performance"
+        ],
+        "e": 40.2,
+        "a": 7.2
+      },
+      {
+        "k": [
+          "Audi",
+          "2027 S e-tron GT (20 inch wheels)"
+        ],
+        "e": 37.6,
+        "a": 7.3
+      },
+      {
+        "k": [
+          "Audi",
+          "2027 S e-tron GT (21 inch wheels)"
+        ],
+        "e": 38.5,
+        "a": 7.3
+      },
+      {
+        "k": [
+          "Audi",
+          "2027 S6 e-tron (20 inch wheels)"
+        ],
+        "e": 32.7,
+        "a": 8.9
+      },
+      {
+        "k": [
+          "Audi",
+          "2027 S6 e-tron (21 inch wheels)"
+        ],
+        "e": 33.8,
+        "a": 8.8
+      },
+      {
+        "k": [
+          "Audi",
+          "2027 SQ6 Sportback e-tron (20 inch Tires)"
+        ],
+        "e": 36.6,
+        "a": 8.7
+      },
+      {
+        "k": [
+          "Audi",
+          "2027 SQ6 Sportback e-tron (21 inch Tires)"
+        ],
+        "e": 39.7,
+        "a": 8.7
+      },
+      {
+        "k": [
+          "Audi",
+          "2027 SQ6 e-tron (20 inch Tires)"
+        ],
+        "e": 36.6,
+        "a": 8.7
+      },
+      {
+        "k": [
+          "Audi",
+          "2027 SQ6 e-tron (21 inch Tires)"
+        ],
+        "e": 39.7,
+        "a": 8.7
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i3 50 xDrive Sedan (19 inch All-Season Tires)"
+        ],
+        "e": 28.3,
+        "a": 15.9
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i3 50 xDrive Sedan (20 inch All-Season Tires)"
+        ],
+        "e": 28.6,
+        "a": 16.0
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i3 50 xDrive Sedan (20 inch Summer Tires)"
+        ],
+        "e": 27.2,
+        "a": 15.9
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i3 50 xDrive Sedan (21 inch Summer Tires)"
+        ],
+        "e": 27.7,
+        "a": 16.0
+      },
+      {
+        "k": [
+          "BMW",
+          "2026 i4 M60 xDrive Gran Coupe (19 inch Wheels)"
+        ],
+        "e": 34.4,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "BMW",
+          "2026 i4 M60 xDrive Gran Coupe (20 inch Wheels)"
+        ],
+        "e": 41.4,
+        "a": 10.7
+      },
+      {
+        "k": [
+          "BMW",
+          "2026 i4 eDrive35 Gran Coupe (19 inch Wheels)"
+        ],
+        "e": 30.8,
+        "a": 11.1
+      },
+      {
+        "k": [
+          "BMW",
+          "2026 i4 eDrive40 Gran Coupe (18 inch wheels)"
+        ],
+        "e": 28.5,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "BMW",
+          "2026 i4 eDrive40 Gran Coupe (19 inch Wheels)"
+        ],
+        "e": 31.1,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "BMW",
+          "2026 i4 xDrive40 Gran Coupe (18 inch Wheels)"
+        ],
+        "e": 33.4,
+        "a": 12.0
+      },
+      {
+        "k": [
+          "BMW",
+          "2026 i4 xDrive40 Gran Coupe (19 inch Wheels)"
+        ],
+        "e": 36.0,
+        "a": 12.1
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i5 M60 xDrive Sedan (19 inch Wheels)"
+        ],
+        "e": 34.1,
+        "a": 11.8
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i5 M60 xDrive Sedan (20 inch Wheels)"
+        ],
+        "e": 35.8,
+        "a": 11.9
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i5 M60 xDrive Sedan (21 inch Wheels)"
+        ],
+        "e": 37.1,
+        "a": 12.0
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i5 eDrive40 Sedan (19 inch Wheels)"
+        ],
+        "e": 28.9,
+        "a": 11.9
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i5 eDrive40 Sedan (20 inch Wheels)"
+        ],
+        "e": 31.9,
+        "a": 11.9
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i5 eDrive40 Sedan (21 inch Wheels)"
+        ],
+        "e": 33.9,
+        "a": 11.9
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i5 xDrive40 Sedan (19 inch Wheels)"
+        ],
+        "e": 33.8,
+        "a": 12.0
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i5 xDrive40 Sedan (20 inch Wheels)"
+        ],
+        "e": 35.0,
+        "a": 11.9
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i5 xDrive40 Sedan (21 inch Wheels)"
+        ],
+        "e": 36.5,
+        "a": 12.0
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i7 xDrive50 Sedan (20 inch All-Season Tires)"
+        ],
+        "e": 37.4,
+        "a": 12.0
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i7 xDrive50 Sedan (20 inch Summer Tires)"
+        ],
+        "e": 35.5,
+        "a": 12.0
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i7 xDrive50 Sedan (21 inch All-Season Tires)"
+        ],
+        "e": 37.4,
+        "a": 12.0
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i7 xDrive50 Sedan (21 inch Summer Tires)"
+        ],
+        "e": 36.8,
+        "a": 12.2
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i7 xDrive60 Sedan (20 inch All-Season Tires)"
+        ],
+        "e": 38.4,
+        "a": 12.0
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i7 xDrive60 Sedan (20 inch Summer Tires)"
+        ],
+        "e": 36.5,
+        "a": 12.0
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i7 xDrive60 Sedan (21 inch All-Season Tires)"
+        ],
+        "e": 38.4,
+        "a": 12.0
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 i7 xDrive60 Sedan (21 inch Summer Tires)"
+        ],
+        "e": 38.3,
+        "a": 12.1
+      },
+      {
+        "k": [
+          "BMW",
+          "2026 iX M70 (21 inch Wheels)"
+        ],
+        "e": 42.0,
+        "a": 11.6
+      },
+      {
+        "k": [
+          "BMW",
+          "2026 iX M70 (22 inch Wheels)"
+        ],
+        "e": 44.5,
+        "a": 11.5
+      },
+      {
+        "k": [
+          "BMW",
+          "2026 iX M70 (23 inch Wheels)"
+        ],
+        "e": 44.8,
+        "a": 11.5
+      },
+      {
+        "k": [
+          "BMW",
+          "2026 iX xDrive45 (20 inch Wheels)"
+        ],
+        "e": 36.0,
+        "a": 11.2
+      },
+      {
+        "k": [
+          "BMW",
+          "2026 iX xDrive45 (21 inch Wheels)"
+        ],
+        "e": 37.7,
+        "a": 11.2
+      },
+      {
+        "k": [
+          "BMW",
+          "2026 iX xDrive45 (22 inch Wheels)"
+        ],
+        "e": 40.3,
+        "a": 11.2
+      },
+      {
+        "k": [
+          "BMW",
+          "2026 iX xDrive45 (23 inch Wheels)"
+        ],
+        "e": 38.6,
+        "a": 11.2
+      },
+      {
+        "k": [
+          "BMW",
+          "2026 iX xDrive60 (20 inch Wheels)"
+        ],
+        "e": 34.7,
+        "a": 11.5
+      },
+      {
+        "k": [
+          "BMW",
+          "2026 iX xDrive60 (21 inch Wheels)"
+        ],
+        "e": 37.2,
+        "a": 11.5
+      },
+      {
+        "k": [
+          "BMW",
+          "2026 iX xDrive60 (22 inch Wheels)"
+        ],
+        "e": 38.5,
+        "a": 11.5
+      },
+      {
+        "k": [
+          "BMW",
+          "2026 iX xDrive60 (23 inch Wheels)"
+        ],
+        "e": 39.6,
+        "a": 11.4
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 iX3 50 xDrive (20 inch All-Season Tires)"
+        ],
+        "e": 33.1,
+        "a": 15.8
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 iX3 50 xDrive (20 inch Summer Tires)"
+        ],
+        "e": 28.6,
+        "a": 15.5
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 iX3 50 xDrive (21 inch All-Season Tires)"
+        ],
+        "e": 32.2,
+        "a": 16.1
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 iX3 50 xDrive (21 inch Summer Tires)"
+        ],
+        "e": 32.0,
+        "a": 15.9
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 iX3 50 xDrive (22 inch Summer Tires)"
+        ],
+        "e": 32.5,
+        "a": 15.9
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 iX4 50 xDrive (20 inch All-Season Tires)"
+        ],
+        "e": 31.0,
+        "a": 15.8
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 iX4 50 xDrive (20 inch Summer Tires)"
+        ],
+        "e": 29.4,
+        "a": 15.8
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 iX4 50 xDrive (21 inch All-Season Tires)"
+        ],
+        "e": 33.4,
+        "a": 16.0
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 iX4 50 xDrive (21 inch Summer Tires)"
+        ],
+        "e": 31.0,
+        "a": 15.8
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 iX4 50 xDrive (22 inch Summer Tires)"
+        ],
+        "e": 31.3,
+        "a": 16.1
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 iX5 60 xDrive (21 inch All-Season Tires)"
+        ],
+        "e": 38.4,
+        "a": 15.6
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 iX5 60 xDrive (21 inch Summer Tires)"
+        ],
+        "e": 37.7,
+        "a": 15.6
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 iX5 60 xDrive (22 inch All-Season Tires)"
+        ],
+        "e": 41.2,
+        "a": 15.6
+      },
+      {
+        "k": [
+          "BMW",
+          "2027 iX5 60 xDrive (22 inch Summer Tires)"
+        ],
+        "e": 40.3,
+        "a": 15.6
+      },
+      {
+        "k": [
+          "Bugatti Rimac",
+          "2026 Nevera R"
+        ],
+        "e": 66.5,
+        "a": 6.6
+      },
+      {
+        "k": [
+          "Cadillac",
+          "2026 CELESTIQ"
+        ],
+        "e": 41.7,
+        "a": 15.8
+      },
+      {
+        "k": [
+          "Cadillac",
+          "2027 LYRIQ 11kW Charger"
+        ],
+        "e": 36.8,
+        "a": 10.7
+      },
+      {
+        "k": [
+          "Cadillac",
+          "2027 LYRIQ 19kW Charger"
+        ],
+        "e": 36.8,
+        "a": 17.1
+      },
+      {
+        "k": [
+          "Cadillac",
+          "2027 LYRIQ AWD 11kW Charger"
+        ],
+        "e": 38.0,
+        "a": 10.8
+      },
+      {
+        "k": [
+          "Cadillac",
+          "2027 LYRIQ AWD 19kW Charger"
+        ],
+        "e": 39.7,
+        "a": 17.2
+      },
+      {
+        "k": [
+          "Cadillac",
+          "2027 LYRIQ AWD V SERIES 11kW Charger"
+        ],
+        "e": 42.4,
+        "a": 10.8
+      },
+      {
+        "k": [
+          "Cadillac",
+          "2027 LYRIQ AWD V SERIES 19kW Charger"
+        ],
+        "e": 42.4,
+        "a": 17.2
+      },
+      {
+        "k": [
+          "Cadillac",
+          "2027 LYRIQ Hearse"
+        ],
+        "e": 44.4,
+        "a": 10.8
+      },
+      {
+        "k": [
+          "Cadillac",
+          "2027 OPTIQ AWD 11kW Charger"
+        ],
+        "e": 34.0,
+        "a": 10.9
+      },
+      {
+        "k": [
+          "Cadillac",
+          "2027 OPTIQ AWD 19kW Charger"
+        ],
+        "e": 34.0,
+        "a": 17.5
+      },
+      {
+        "k": [
+          "Cadillac",
+          "2027 OPTIQ AWD V SERIES 11kW Charger"
+        ],
+        "e": 36.7,
+        "a": 10.7
+      },
+      {
+        "k": [
+          "Cadillac",
+          "2027 OPTIQ AWD V SERIES 19kW Charger"
+        ],
+        "e": 41.0,
+        "a": 17.4
+      },
+      {
+        "k": [
+          "Cadillac",
+          "2027 OPTIQ RWD 11kW Charger"
+        ],
+        "e": 32.1,
+        "a": 10.7
+      },
+      {
+        "k": [
+          "Cadillac",
+          "2027 OPTIQ RWD 19kW Charger"
+        ],
+        "e": 32.1,
+        "a": 17.2
+      },
+      {
+        "k": [
+          "Cadillac",
+          "2027 VISTIQ 11kW Charger"
+        ],
+        "e": 39.3,
+        "a": 10.7
+      },
+      {
+        "k": [
+          "Cadillac",
+          "2027 VISTIQ 19kW Charger"
+        ],
+        "e": 39.3,
+        "a": 16.9
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "2027 BOLT"
+        ],
+        "e": 28.2,
+        "a": 10.9
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "2027 Blazer EV AWD"
+        ],
+        "e": 35.7,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "2027 Blazer EV AWD SS"
+        ],
+        "e": 39.7,
+        "a": 10.7
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "2027 Blazer EV FWD"
+        ],
+        "e": 32.3,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "2027 Blazer EV FWD 22 inch tire"
+        ],
+        "e": 35.6,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "2027 Equinox EV AWD"
+        ],
+        "e": 32.6,
+        "a": 10.5
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "2027 Equinox EV FWD"
+        ],
+        "e": 31.1,
+        "a": 10.4
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "2027 Silverado EV Ext Range (11kW Chgr)"
+        ],
+        "e": 51.1,
+        "a": 10.9
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "2027 Silverado EV Ext Range WT (19kW Chgr)"
+        ],
+        "e": 47.8,
+        "a": 17.6
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "2027 Silverado EV Max Range WT (19kW Chgr)"
+        ],
+        "e": 49.5,
+        "a": 17.7
+      },
+      {
+        "k": [
+          "Chevrolet",
+          "2027 Silverado EV Std Range WT (11kW Chgr)"
+        ],
+        "e": 49.6,
+        "a": 10.7
+      },
+      {
+        "k": [
+          "Dodge",
+          "2027 Charger Daytona Scat Pack AWD 305/35ZR20"
+        ],
+        "e": 39.1,
+        "a": 10.5
+      },
+      {
+        "k": [
+          "Dodge",
+          "2027 Charger Daytona Scat Pack AWD 325/35ZR20 Rear"
+        ],
+        "e": 44.8,
+        "a": 10.3
+      },
+      {
+        "k": [
+          "Dodge",
+          "2027 Charger Daytona Scat Pack AWD 325/35ZR20 Rear A/S"
+        ],
+        "e": 43.4,
+        "a": 10.5
+      },
+      {
+        "k": [
+          "Fiat",
+          "2026 500e"
+        ],
+        "e": 29.2,
+        "a": 7.0
+      },
+      {
+        "k": [
+          "Fiat",
+          "2026 500e All Season"
+        ],
+        "e": 30.5,
+        "a": 6.9
+      },
+      {
+        "k": [
+          "Ford",
+          "2026 Mustang Mach-E AWD"
+        ],
+        "e": 33.6,
+        "a": 10.5
+      },
+      {
+        "k": [
+          "Ford",
+          "2026 Mustang Mach-E AWD Extended"
+        ],
+        "e": 32.3,
+        "a": 9.5
+      },
+      {
+        "k": [
+          "Ford",
+          "2026 Mustang Mach-E GT"
+        ],
+        "e": 37.4,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "Ford",
+          "2026 Mustang Mach-E RWD"
+        ],
+        "e": 31.4,
+        "a": 10.5
+      },
+      {
+        "k": [
+          "Ford",
+          "2026 Mustang Mach-E RWD Extended"
+        ],
+        "e": 30.7,
+        "a": 10.2
+      },
+      {
+        "k": [
+          "Ford",
+          "2026 Mustang Mach-E Rally"
+        ],
+        "e": 40.2,
+        "a": 10.2
+      },
+      {
+        "k": [
+          "GMC",
+          "2027 Sierra EV Ext Range (11kW Chgr)"
+        ],
+        "e": 51.1,
+        "a": 10.9
+      },
+      {
+        "k": [
+          "Genesis",
+          "2026 Electrified G80"
+        ],
+        "e": 35.0,
+        "a": 10.2
+      },
+      {
+        "k": [
+          "Genesis",
+          "2027 Electrified GV70 AWD"
+        ],
+        "e": 37.3,
+        "a": 10.4
+      },
+      {
+        "k": [
+          "Genesis",
+          "2027 GV60 AWD (19 inch Wheels)"
+        ],
+        "e": 33.6,
+        "a": 10.3
+      },
+      {
+        "k": [
+          "Genesis",
+          "2027 GV60 AWD Prestige (20 inch Wheels)"
+        ],
+        "e": 35.2,
+        "a": 10.2
+      },
+      {
+        "k": [
+          "Genesis",
+          "2027 GV60 Magma"
+        ],
+        "e": 43.0,
+        "a": 10.4
+      },
+      {
+        "k": [
+          "Genesis",
+          "2027 GV60 RWD"
+        ],
+        "e": 30.6,
+        "a": 11.5
+      },
+      {
+        "k": [
+          "Honda",
+          "2026 Prologue AWD Elite"
+        ],
+        "e": 35.3,
+        "a": 10.5
+      },
+      {
+        "k": [
+          "Honda",
+          "2026 Prologue AWD Touring"
+        ],
+        "e": 34.1,
+        "a": 10.5
+      },
+      {
+        "k": [
+          "Honda",
+          "2026 Prologue FWD"
+        ],
+        "e": 32.5,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "Hyundai",
+          "2027 Ioniq 5 AWD (19inch Wheels)"
+        ],
+        "e": 31.7,
+        "a": 11.2
+      },
+      {
+        "k": [
+          "Hyundai",
+          "2027 Ioniq 5 AWD (20inch Wheels)"
+        ],
+        "e": 34.5,
+        "a": 11.3
+      },
+      {
+        "k": [
+          "Hyundai",
+          "2027 Ioniq 5 AWD XRT"
+        ],
+        "e": 35.8,
+        "a": 11.3
+      },
+      {
+        "k": [
+          "Hyundai",
+          "2027 Ioniq 5 RWD"
+        ],
+        "e": 30.0,
+        "a": 10.5
+      },
+      {
+        "k": [
+          "Hyundai",
+          "2027 Ioniq 5 Robo taxi"
+        ],
+        "e": 47.5,
+        "a": 7.8
+      },
+      {
+        "k": [
+          "Hyundai",
+          "2027 Ioniq 5 Standard range"
+        ],
+        "e": 29.0,
+        "a": 11.3
+      },
+      {
+        "k": [
+          "Hyundai",
+          "2027 Ioniq 6 N"
+        ],
+        "e": 37.9,
+        "a": 10.2
+      },
+      {
+        "k": [
+          "Hyundai",
+          "2027 Ioniq 9 AWD"
+        ],
+        "e": 38.0,
+        "a": 10.5
+      },
+      {
+        "k": [
+          "Hyundai",
+          "2027 Ioniq 9 AWD Performance"
+        ],
+        "e": 40.0,
+        "a": 10.8
+      },
+      {
+        "k": [
+          "Hyundai",
+          "2027 Ioniq 9 RWD"
+        ],
+        "e": 37.0,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "Jeep",
+          "2026 Recon MOAB 4WD"
+        ],
+        "e": 47.6,
+        "a": 11.2
+      },
+      {
+        "k": [
+          "Jeep",
+          "2026 Wagoneer S AWD (Falken tire)"
+        ],
+        "e": 36.2,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "Jeep",
+          "2026 Wagoneer S AWD (Pirelli tire)"
+        ],
+        "e": 39.1,
+        "a": 10.5
+      },
+      {
+        "k": [
+          "Kia",
+          "2027 EV3 Long Range AWD"
+        ],
+        "e": 33.0,
+        "a": 11.7
+      },
+      {
+        "k": [
+          "Kia",
+          "2027 EV3 Long Range FWD"
+        ],
+        "e": 29.0,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "Kia",
+          "2027 EV3 Long Range GT AWD"
+        ],
+        "e": 33.0,
+        "a": 10.5
+      },
+      {
+        "k": [
+          "Kia",
+          "2027 EV3 Standard Range FWD"
+        ],
+        "e": 28.8,
+        "a": 10.3
+      },
+      {
+        "k": [
+          "Kia",
+          "2027 EV6 Long Range AWD (19 inch Wheels)"
+        ],
+        "e": 31.6,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "Kia",
+          "2027 EV6 Long Range AWD (20 inch Wheels)"
+        ],
+        "e": 34.6,
+        "a": 10.5
+      },
+      {
+        "k": [
+          "Kia",
+          "2027 EV6 Long Range RWD"
+        ],
+        "e": 29.6,
+        "a": 10.5
+      },
+      {
+        "k": [
+          "Kia",
+          "2027 EV6 Standard Range RWD"
+        ],
+        "e": 29.2,
+        "a": 11.2
+      },
+      {
+        "k": [
+          "Kia",
+          "2027 EV9 Long Range AWD"
+        ],
+        "e": 40.0,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "Kia",
+          "2027 EV9 Long Range AWD GT-Line"
+        ],
+        "e": 41.0,
+        "a": 10.9
+      },
+      {
+        "k": [
+          "Kia",
+          "2027 EV9 Long Range RWD"
+        ],
+        "e": 38.0,
+        "a": 10.8
+      },
+      {
+        "k": [
+          "Kia",
+          "2027 EV9 Standard Range RWD"
+        ],
+        "e": 38.0,
+        "a": 10.8
+      },
+      {
+        "k": [
+          "Kia",
+          "2026 Niro Electric"
+        ],
+        "e": 30.0,
+        "a": 10.1
+      },
+      {
+        "k": [
+          "Lexus",
+          "2027 ES 350e (19 inch Wheels)"
+        ],
+        "e": 27.0,
+        "a": 10.4
+      },
+      {
+        "k": [
+          "Lexus",
+          "2027 ES 350e (21 inch Wheels)"
+        ],
+        "e": 27.5,
+        "a": 10.0
+      },
+      {
+        "k": [
+          "Lexus",
+          "2027 ES 500e AWD (19 inch Wheels)"
+        ],
+        "e": 30.0,
+        "a": 10.3
+      },
+      {
+        "k": [
+          "Lexus",
+          "2027 ES 500e AWD (21 inch Wheels)"
+        ],
+        "e": 30.0,
+        "a": 10.2
+      },
+      {
+        "k": [
+          "Lexus",
+          "2026 RZ 350e FWD (18 inch wheels)"
+        ],
+        "e": 26.6,
+        "a": 10.0
+      },
+      {
+        "k": [
+          "Lexus",
+          "2026 RZ 350e FWD (20 inch wheels)"
+        ],
+        "e": 28.1,
+        "a": 10.0
+      },
+      {
+        "k": [
+          "Lexus",
+          "2026 RZ 450e AWD (18 inch wheels)"
+        ],
+        "e": 30.5,
+        "a": 10.1
+      },
+      {
+        "k": [
+          "Lexus",
+          "2026 RZ 450e AWD (20 inch wheels - 235/50R20)"
+        ],
+        "e": 31.2,
+        "a": 10.0
+      },
+      {
+        "k": [
+          "Lexus",
+          "2026 RZ 450e AWD (20 inch wheels - 235/50R20,255/45R20)"
+        ],
+        "e": 35.2,
+        "a": 10.0
+      },
+      {
+        "k": [
+          "Lexus",
+          "2026 RZ 550e AWD"
+        ],
+        "e": 35.3,
+        "a": 10.1
+      },
+      {
+        "k": [
+          "Lexus",
+          "2027 TZ 450e 11kW  (20 inch Wheels)"
+        ],
+        "e": 32.0,
+        "a": 10.1
+      },
+      {
+        "k": [
+          "Lexus",
+          "2027 TZ 450e 19kW (20 inch Wheels)"
+        ],
+        "e": 31.8,
+        "a": 10.1
+      },
+      {
+        "k": [
+          "Lucid",
+          "2027 Air G Touring XR AWD with 20 inch wheels"
+        ],
+        "e": 28.2,
+        "a": 10.4
+      },
+      {
+        "k": [
+          "Lucid",
+          "2027 Air G Touring XR AWD with 21 inch wheels"
+        ],
+        "e": 30.1,
+        "a": 10.3
+      },
+      {
+        "k": [
+          "Lucid",
+          "2027 Air G Touring XR AWD with19 inch wheels"
+        ],
+        "e": 26.4,
+        "a": 10.4
+      },
+      {
+        "k": [
+          "Lucid",
+          "2027 Air Pure RWD with 19 inch wheels"
+        ],
+        "e": 23.1,
+        "a": 9.7
+      },
+      {
+        "k": [
+          "Lucid",
+          "2027 Air Pure RWD with 20 inch wheels"
+        ],
+        "e": 26.1,
+        "a": 9.7
+      },
+      {
+        "k": [
+          "Lucid",
+          "2027 Air Sapphire AWD"
+        ],
+        "e": 32.1,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "Lucid",
+          "2027 Air Touring AWD with 19 inch wheels"
+        ],
+        "e": 25.2,
+        "a": 10.9
+      },
+      {
+        "k": [
+          "Lucid",
+          "2027 Air Touring AWD with 20 inch wheels"
+        ],
+        "e": 27.3,
+        "a": 10.8
+      },
+      {
+        "k": [
+          "Lucid",
+          "2027 Gravity GT w/20F21R wheels (2R)"
+        ],
+        "e": 31.1,
+        "a": 14.7
+      },
+      {
+        "k": [
+          "Lucid",
+          "2027 Gravity GT w/20F21R wheels (3R)"
+        ],
+        "e": 32.4,
+        "a": 14.9
+      },
+      {
+        "k": [
+          "Lucid",
+          "2027 Gravity GT w/21F22R wheels (2R)"
+        ],
+        "e": 34.3,
+        "a": 14.7
+      },
+      {
+        "k": [
+          "Lucid",
+          "2027 Gravity GT w/21F22R wheels (3R)"
+        ],
+        "e": 36.5,
+        "a": 14.8
+      },
+      {
+        "k": [
+          "Lucid",
+          "2027 Gravity GT w/22F23R wheels (2R)"
+        ],
+        "e": 34.3,
+        "a": 14.7
+      },
+      {
+        "k": [
+          "Lucid",
+          "2027 Gravity GT w/22F23R wheels (3R)"
+        ],
+        "e": 36.5,
+        "a": 14.8
+      },
+      {
+        "k": [
+          "Lucid",
+          "2027 Gravity Touring w/20F21R wheels"
+        ],
+        "e": 30.3,
+        "a": 10.8
+      },
+      {
+        "k": [
+          "MINI",
+          "2027 Countryman SE ALL4 (18 inch Wheels)"
+        ],
+        "e": 34.6,
+        "a": 10.7
+      },
+      {
+        "k": [
+          "MINI",
+          "2027 Countryman SE ALL4 (19 inch Wheels)"
+        ],
+        "e": 34.9,
+        "a": 10.7
+      },
+      {
+        "k": [
+          "Maserati",
+          "2027 Grancabrio Folgore"
+        ],
+        "e": 37.8,
+        "a": 10.7
+      },
+      {
+        "k": [
+          "Maserati",
+          "2027 Granturismo Folgore"
+        ],
+        "e": 38.3,
+        "a": 10.8
+      },
+      {
+        "k": [
+          "Maserati",
+          "2027 Grecale Folgore (19 inch wheels)"
+        ],
+        "e": 41.7,
+        "a": 10.2
+      },
+      {
+        "k": [
+          "Maserati",
+          "2027 Grecale Folgore (20 inch Wheels)"
+        ],
+        "e": 41.7,
+        "a": 10.2
+      },
+      {
+        "k": [
+          "Maserati",
+          "2027 Grecale Folgore (21 inch wheels)"
+        ],
+        "e": 46.7,
+        "a": 10.1
+      },
+      {
+        "k": [
+          "Mercedes-Benz",
+          "2027 AMG GT 55 4dr Coupe"
+        ],
+        "e": 33.6,
+        "a": 9.8
+      },
+      {
+        "k": [
+          "Mercedes-Benz",
+          "2027 AMG GT 63 4dr Coupe"
+        ],
+        "e": 33.6,
+        "a": 9.8
+      },
+      {
+        "k": [
+          "Mercedes-Benz",
+          "2027 CLA250 Plus with EQ Tech"
+        ],
+        "e": 31.0,
+        "a": 11.2
+      },
+      {
+        "k": [
+          "Mercedes-Benz",
+          "2027 CLA250 Plus with EQ Tech (R22)"
+        ],
+        "e": 27.0,
+        "a": 11.5
+      },
+      {
+        "k": [
+          "Mercedes-Benz",
+          "2027 CLA350 4matic with EQ Tech"
+        ],
+        "e": 29.0,
+        "a": 10.3
+      },
+      {
+        "k": [
+          "Mercedes-Benz",
+          "2027 EQE 320 4matic (SUV)"
+        ],
+        "e": 42.0,
+        "a": 9.9
+      },
+      {
+        "k": [
+          "Mercedes-Benz",
+          "2027 EQE 320 Plus (SUV)"
+        ],
+        "e": 36.1,
+        "a": 9.5
+      },
+      {
+        "k": [
+          "Mercedes-Benz",
+          "2027 EQS 400 4matic (SUV)"
+        ],
+        "e": 43.0,
+        "a": 9.6
+      },
+      {
+        "k": [
+          "Mercedes-Benz",
+          "2027 EQS 500 4matic"
+        ],
+        "e": 29.6,
+        "a": 10.3
+      },
+      {
+        "k": [
+          "Mercedes-Benz",
+          "2027 EQS 550 4matic (SUV)"
+        ],
+        "e": 42.0,
+        "a": 9.5
+      },
+      {
+        "k": [
+          "Mercedes-Benz",
+          "2027 EQS 580 4matic"
+        ],
+        "e": 30.0,
+        "a": 11.3
+      },
+      {
+        "k": [
+          "Mercedes-Benz",
+          "2027 G 580 with EQ Technology"
+        ],
+        "e": 47.8,
+        "a": 8.5
+      },
+      {
+        "k": [
+          "Mercedes-Benz",
+          "2027 GLB 250 Plus electric"
+        ],
+        "e": 35.0,
+        "a": 11.4
+      },
+      {
+        "k": [
+          "Mercedes-Benz",
+          "2027 GLB 250 Plus electric (83R)"
+        ],
+        "e": 30.4,
+        "a": 11.4
+      },
+      {
+        "k": [
+          "Mercedes-Benz",
+          "2027 GLB 350 4matic electric"
+        ],
+        "e": 35.7,
+        "a": 11.5
+      },
+      {
+        "k": [
+          "Mercedes-Benz",
+          "2027 GLC400 4matic electric"
+        ],
+        "e": 33.0,
+        "a": 9.5
+      },
+      {
+        "k": [
+          "Mercedes-Benz",
+          "2027 GLC400 4matic electric (ST)"
+        ],
+        "e": 28.2,
+        "a": 8.6
+      },
+      {
+        "k": [
+          "Mitsubishi",
+          "2027 Eclipse Sportback"
+        ],
+        "e": 29.9,
+        "a": 7.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "2026 ARIYA FWD 63kWh"
+        ],
+        "e": 33.3,
+        "a": 7.2
+      },
+      {
+        "k": [
+          "Nissan",
+          "2026 ARIYA FWD 87kWh"
+        ],
+        "e": 34.4,
+        "a": 7.1
+      },
+      {
+        "k": [
+          "Nissan",
+          "2026 ARIYA PLATINUM+ e-4ORCE 87kWh 19in. Wheels"
+        ],
+        "e": 37.4,
+        "a": 7.1
+      },
+      {
+        "k": [
+          "Nissan",
+          "2026 ARIYA e-4ORCE 63kWh"
+        ],
+        "e": 35.3,
+        "a": 7.2
+      },
+      {
+        "k": [
+          "Nissan",
+          "2026 ARIYA e-4ORCE 87kWh"
+        ],
+        "e": 36.6,
+        "a": 7.7
+      },
+      {
+        "k": [
+          "Nissan",
+          "2026 LEAF 75kWh (18 inch alloy Wheels)"
+        ],
+        "e": 30.0,
+        "a": 7.2
+      },
+      {
+        "k": [
+          "Nissan",
+          "2026 LEAF 75kWh (18 inch steel Wheels)"
+        ],
+        "e": 27.8,
+        "a": 7.0
+      },
+      {
+        "k": [
+          "Nissan",
+          "2026 LEAF 75kWh (19 inch Wheels)"
+        ],
+        "e": 32.7,
+        "a": 7.1
+      },
+      {
+        "k": [
+          "Polestar",
+          "2026 3 Long Range Dual Motor (21 Inch Wheels)"
+        ],
+        "e": 37.5,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "Polestar",
+          "2026 3 Long Range Dual Motor (22 Inch Wheels)"
+        ],
+        "e": 41.5,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "Polestar",
+          "2026 3 Long Range Dual Motor Performance Pack"
+        ],
+        "e": 41.5,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "Polestar",
+          "2026 3 Long Range Single Motor (20 Inch Wheels)"
+        ],
+        "e": 35.5,
+        "a": 10.2
+      },
+      {
+        "k": [
+          "Polestar",
+          "2026 3 Long Range Single Motor (21 Inch Wheels)"
+        ],
+        "e": 34.7,
+        "a": 10.1
+      },
+      {
+        "k": [
+          "Polestar",
+          "2026 4 Long Range Dual Motor"
+        ],
+        "e": 40.0,
+        "a": 10.2
+      },
+      {
+        "k": [
+          "Polestar",
+          "2026 4 Long Range Dual Motor Performance"
+        ],
+        "e": 44.0,
+        "a": 10.2
+      },
+      {
+        "k": [
+          "Polestar",
+          "2026 4 Long Range Single Motor"
+        ],
+        "e": 35.0,
+        "a": 9.9
+      },
+      {
+        "k": [
+          "Porsche",
+          "2026 Cayenne Coupe Electric"
+        ],
+        "e": 36.5,
+        "a": 9.1
+      },
+      {
+        "k": [
+          "Porsche",
+          "2026 Cayenne Coupe Electric Range Setup"
+        ],
+        "e": 35.0,
+        "a": 9.1
+      },
+      {
+        "k": [
+          "Porsche",
+          "2026 Cayenne Electric"
+        ],
+        "e": 37.4,
+        "a": 9.1
+      },
+      {
+        "k": [
+          "Porsche",
+          "2026 Cayenne Electric Range Setup"
+        ],
+        "e": 35.9,
+        "a": 8.9
+      },
+      {
+        "k": [
+          "Porsche",
+          "2026 Cayenne S Coupe Electric"
+        ],
+        "e": 36.8,
+        "a": 8.9
+      },
+      {
+        "k": [
+          "Porsche",
+          "2026 Cayenne S Coupe Electric Range Setup"
+        ],
+        "e": 35.0,
+        "a": 8.9
+      },
+      {
+        "k": [
+          "Porsche",
+          "2026 Cayenne S Electric"
+        ],
+        "e": 39.2,
+        "a": 9.0
+      },
+      {
+        "k": [
+          "Porsche",
+          "2026 Cayenne S Electric Range Setup"
+        ],
+        "e": 36.3,
+        "a": 9.1
+      },
+      {
+        "k": [
+          "Porsche",
+          "2026 Cayenne Turbo Coupe Electric"
+        ],
+        "e": 39.1,
+        "a": 9.1
+      },
+      {
+        "k": [
+          "Porsche",
+          "2026 Cayenne Turbo Coupe Electric w/21in All-Season Tires"
+        ],
+        "e": 38.4,
+        "a": 9.1
+      },
+      {
+        "k": [
+          "Porsche",
+          "2026 Cayenne Turbo Electric"
+        ],
+        "e": 39.7,
+        "a": 9.1
+      },
+      {
+        "k": [
+          "Porsche",
+          "2026 Cayenne Turbo Electric w/21in All-Season Tires"
+        ],
+        "e": 39.0,
+        "a": 9.1
+      },
+      {
+        "k": [
+          "Porsche",
+          "2027 Macan 4 Electric"
+        ],
+        "e": 35.3,
+        "a": 9.3
+      },
+      {
+        "k": [
+          "Porsche",
+          "2027 Macan 4 Electric 20in Wheels"
+        ],
+        "e": 33.1,
+        "a": 9.3
+      },
+      {
+        "k": [
+          "Porsche",
+          "2027 Macan 4S Electric"
+        ],
+        "e": 36.8,
+        "a": 9.3
+      },
+      {
+        "k": [
+          "Porsche",
+          "2027 Macan Electric"
+        ],
+        "e": 34.6,
+        "a": 9.3
+      },
+      {
+        "k": [
+          "Porsche",
+          "2027 Macan Electric 20in Wheels"
+        ],
+        "e": 32.1,
+        "a": 9.3
+      },
+      {
+        "k": [
+          "Porsche",
+          "2027 Macan GTS Electric"
+        ],
+        "e": 36.7,
+        "a": 9.4
+      },
+      {
+        "k": [
+          "Porsche",
+          "2027 Macan Turbo Electric"
+        ],
+        "e": 36.9,
+        "a": 9.4
+      },
+      {
+        "k": [
+          "Porsche",
+          "2027 Taycan 4 Perf Battery Plus"
+        ],
+        "e": 38.7,
+        "a": 8.8
+      },
+      {
+        "k": [
+          "Porsche",
+          "2027 Taycan 4 Perf Battery Plus 19in All Season"
+        ],
+        "e": 36.2,
+        "a": 8.8
+      },
+      {
+        "k": [
+          "Porsche",
+          "2027 Taycan 4S Cross Turismo"
+        ],
+        "e": 42.2,
+        "a": 8.8
+      },
+      {
+        "k": [
+          "Porsche",
+          "2027 Taycan 4S Perf Battery Plus"
+        ],
+        "e": 38.5,
+        "a": 8.7
+      },
+      {
+        "k": [
+          "Porsche",
+          "2027 Taycan 4S Perf Battery Plus 19in All Season"
+        ],
+        "e": 36.2,
+        "a": 8.8
+      },
+      {
+        "k": [
+          "Porsche",
+          "2027 Taycan GTS"
+        ],
+        "e": 39.0,
+        "a": 8.8
+      },
+      {
+        "k": [
+          "Porsche",
+          "2027 Taycan Turbo"
+        ],
+        "e": 39.3,
+        "a": 8.8
+      },
+      {
+        "k": [
+          "Porsche",
+          "2027 Taycan Turbo GT"
+        ],
+        "e": 40.9,
+        "a": 8.7
+      },
+      {
+        "k": [
+          "Porsche",
+          "2027 Taycan Turbo S"
+        ],
+        "e": 42.8,
+        "a": 8.8
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1S Performance (20in AT)"
+        ],
+        "e": 49.8,
+        "a": 10.9
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1S Performance (20in)"
+        ],
+        "e": 47.0,
+        "a": 10.9
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1S Performance (22in)"
+        ],
+        "e": 44.6,
+        "a": 11.0
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1S Premium (20in AT)"
+        ],
+        "e": 44.4,
+        "a": 10.7
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1S Premium (20in)"
+        ],
+        "e": 42.9,
+        "a": 10.7
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1S Premium (22in)"
+        ],
+        "e": 39.5,
+        "a": 10.8
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1S Premium Long Range (20in AT)"
+        ],
+        "e": 43.2,
+        "a": 10.7
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1S Premium Long Range (20in)"
+        ],
+        "e": 42.0,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1S Premium Long Range (22in)"
+        ],
+        "e": 39.9,
+        "a": 10.9
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1S Quad (20in AT)"
+        ],
+        "e": 50.1,
+        "a": 11.6
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1S Quad (22in UHP)"
+        ],
+        "e": 47.3,
+        "a": 11.4
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1S Quad (22in)"
+        ],
+        "e": 44.4,
+        "a": 11.9
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1T Performance (20in AT)"
+        ],
+        "e": 49.8,
+        "a": 10.9
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1T Performance (20in)"
+        ],
+        "e": 47.0,
+        "a": 10.9
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1T Performance (22in)"
+        ],
+        "e": 44.6,
+        "a": 11.0
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1T Premium (20in AT)"
+        ],
+        "e": 44.4,
+        "a": 10.7
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1T Premium (20in)"
+        ],
+        "e": 42.9,
+        "a": 10.7
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1T Premium (22in)"
+        ],
+        "e": 39.5,
+        "a": 10.8
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1T Premium Long Range (20in AT)"
+        ],
+        "e": 43.2,
+        "a": 10.7
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1T Premium Long Range (20in)"
+        ],
+        "e": 42.0,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1T Premium Long Range (22in)"
+        ],
+        "e": 38.8,
+        "a": 10.9
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1T Quad (20in AT)"
+        ],
+        "e": 50.1,
+        "a": 11.6
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1T Quad (22in UHP)"
+        ],
+        "e": 47.3,
+        "a": 11.4
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R1T Quad (22in)"
+        ],
+        "e": 44.4,
+        "a": 11.9
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R2 Performance AWD (20in AT)"
+        ],
+        "e": 34.1,
+        "a": 11.0
+      },
+      {
+        "k": [
+          "Rivian",
+          "2027 R2 Performance AWD (21in)"
+        ],
+        "e": 32.2,
+        "a": 11.2
+      },
+      {
+        "k": [
+          "Rolls-Royce",
+          "2027 Spectre (22 inch wheels)"
+        ],
+        "e": 41.1,
+        "a": 12.1
+      },
+      {
+        "k": [
+          "Rolls-Royce",
+          "2027 Spectre (23 inch Wheels)"
+        ],
+        "e": 43.2,
+        "a": 12.1
+      },
+      {
+        "k": [
+          "Rolls-Royce",
+          "2027 Spectre Black Badge (22 inch wheels)"
+        ],
+        "e": 41.1,
+        "a": 12.1
+      },
+      {
+        "k": [
+          "Rolls-Royce",
+          "2027 Spectre Black Badge (23 inch wheels)"
+        ],
+        "e": 43.2,
+        "a": 12.1
+      },
+      {
+        "k": [
+          "Subaru",
+          "2027 Solterra 20 AWD"
+        ],
+        "e": 28.9,
+        "a": 10.1
+      },
+      {
+        "k": [
+          "Subaru",
+          "2027 Solterra AWD"
+        ],
+        "e": 28.0,
+        "a": 10.1
+      },
+      {
+        "k": [
+          "Subaru",
+          "2027 Trailseeker 20 inch AWD"
+        ],
+        "e": 30.0,
+        "a": 10.3
+      },
+      {
+        "k": [
+          "Subaru",
+          "2027 Trailseeker AWD"
+        ],
+        "e": 29.0,
+        "a": 10.2
+      },
+      {
+        "k": [
+          "Subaru",
+          "2027 Uncharted"
+        ],
+        "e": 25.7,
+        "a": 9.9
+      },
+      {
+        "k": [
+          "Subaru",
+          "2027 Uncharted 20 inch AWD"
+        ],
+        "e": 29.5,
+        "a": 10.1
+      },
+      {
+        "k": [
+          "Subaru",
+          "2027 Uncharted AWD"
+        ],
+        "e": 29.0,
+        "a": 10.4
+      },
+      {
+        "k": [
+          "Tesla",
+          "2027 Cybertruck Dual Motor AWD"
+        ],
+        "e": 45.0,
+        "a": 12.2
+      },
+      {
+        "k": [
+          "Tesla",
+          "2027 Model 3 Performance AWD"
+        ],
+        "e": 30.2,
+        "a": 8.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "2027 Model 3 Premium AWD"
+        ],
+        "e": 26.4,
+        "a": 7.8
+      },
+      {
+        "k": [
+          "Tesla",
+          "2027 Model 3 Premium RWD"
+        ],
+        "e": 26.0,
+        "a": 8.1
+      },
+      {
+        "k": [
+          "Tesla",
+          "2027 Model 3 RWD"
+        ],
+        "e": 25.0,
+        "a": 6.6
+      },
+      {
+        "k": [
+          "Tesla",
+          "2026 Model S"
+        ],
+        "e": 27.1,
+        "a": 11.5
+      },
+      {
+        "k": [
+          "Tesla",
+          "2026 Model S Plaid"
+        ],
+        "e": 30.6,
+        "a": 9.4
+      },
+      {
+        "k": [
+          "Tesla",
+          "2026 Model S Plaid (21in wheels)"
+        ],
+        "e": 36.2,
+        "a": 9.3
+      },
+      {
+        "k": [
+          "Tesla",
+          "2026 Model X"
+        ],
+        "e": 32.2,
+        "a": 8.1
+      },
+      {
+        "k": [
+          "Tesla",
+          "2026 Model X Plaid"
+        ],
+        "e": 33.7,
+        "a": 9.4
+      },
+      {
+        "k": [
+          "Tesla",
+          "2027 Model Y AWD"
+        ],
+        "e": 27.0,
+        "a": 9.9
+      },
+      {
+        "k": [
+          "Tesla",
+          "2027 Model Y L (20in Wheels)"
+        ],
+        "e": 30.0,
+        "a": 9.5
+      },
+      {
+        "k": [
+          "Tesla",
+          "2027 Model Y Performance AWD"
+        ],
+        "e": 32.0,
+        "a": 8.0
+      },
+      {
+        "k": [
+          "Tesla",
+          "2027 Model Y Premium AWD"
+        ],
+        "e": 27.5,
+        "a": 11.2
+      },
+      {
+        "k": [
+          "Tesla",
+          "2027 Model Y Premium RWD"
+        ],
+        "e": 26.0,
+        "a": 9.2
+      },
+      {
+        "k": [
+          "Tesla",
+          "2027 Model Y RWD"
+        ],
+        "e": 25.0,
+        "a": 8.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "2027 C-HR AWD 18inch"
+        ],
+        "e": 29.0,
+        "a": 10.4
+      },
+      {
+        "k": [
+          "Toyota",
+          "2027 bZ (energy capacity 191 Ah)"
+        ],
+        "e": 25.5,
+        "a": 10.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "2027 bZ (energy capacity 200 Ah)"
+        ],
+        "e": 25.8,
+        "a": 10.2
+      },
+      {
+        "k": [
+          "Toyota",
+          "2027 bZ AWD"
+        ],
+        "e": 28.0,
+        "a": 10.1
+      },
+      {
+        "k": [
+          "Toyota",
+          "2027 bZ AWD LIMITED"
+        ],
+        "e": 28.9,
+        "a": 10.1
+      },
+      {
+        "k": [
+          "Toyota",
+          "2027 bZ LIMITED"
+        ],
+        "e": 26.9,
+        "a": 10.0
+      },
+      {
+        "k": [
+          "Toyota",
+          "2027 bZ Woodland AWD 235/60R18"
+        ],
+        "e": 29.0,
+        "a": 10.2
+      },
+      {
+        "k": [
+          "Toyota",
+          "2027 bZ Woodland AWD 235/65R18"
+        ],
+        "e": 30.6,
+        "a": 9.9
+      },
+      {
+        "k": [
+          "Vinfast",
+          "2027 VF 7 Plus"
+        ],
+        "e": 44.4,
+        "a": 7.7
+      },
+      {
+        "k": [
+          "Vinfast",
+          "2027 VF 8 Eco"
+        ],
+        "e": 46.2,
+        "a": 9.9
+      },
+      {
+        "k": [
+          "Vinfast",
+          "2027 VF 8 Plus"
+        ],
+        "e": 46.0,
+        "a": 8.6
+      },
+      {
+        "k": [
+          "Vinfast",
+          "2027 VF 9 Plus"
+        ],
+        "e": 49.8,
+        "a": 9.5
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "2026 ID.4"
+        ],
+        "e": 29.8,
+        "a": 10.8
+      },
+      {
+        "k": [
+          "Volkswagen",
+          "2026 ID.4 AWD"
+        ],
+        "e": 33.0,
+        "a": 10.8
+      },
+      {
+        "k": [
+          "Volvo",
+          "2026 EC40"
+        ],
+        "e": 31.7,
+        "a": 11.8
+      },
+      {
+        "k": [
+          "Volvo",
+          "2026 EC40 Twin"
+        ],
+        "e": 34.8,
+        "a": 11.7
+      },
+      {
+        "k": [
+          "Volvo",
+          "2026 EX30 Cross Country (18 Inch Wheels)"
+        ],
+        "e": 37.8,
+        "a": 9.6
+      },
+      {
+        "k": [
+          "Volvo",
+          "2026 EX30 Cross Country (19 Inch Wheels)"
+        ],
+        "e": 34.1,
+        "a": 9.7
+      },
+      {
+        "k": [
+          "Volvo",
+          "2026 EX30 Single motor extended range"
+        ],
+        "e": 29.2,
+        "a": 9.5
+      },
+      {
+        "k": [
+          "Volvo",
+          "2026 EX30 Twin Performance"
+        ],
+        "e": 31.1,
+        "a": 9.8
+      },
+      {
+        "k": [
+          "Volvo",
+          "2026 EX40"
+        ],
+        "e": 31.7,
+        "a": 11.7
+      },
+      {
+        "k": [
+          "Volvo",
+          "2026 EX40 Twin"
+        ],
+        "e": 36.0,
+        "a": 11.7
+      },
+      {
+        "k": [
+          "Volvo",
+          "2027 EX60 P10 AWD electric"
+        ],
+        "e": 30.0,
+        "a": 11.0
+      },
+      {
+        "k": [
+          "Volvo",
+          "2027 EX60 P10 AWD electric (22 Inch Wheels)"
+        ],
+        "e": 32.4,
+        "a": 11.2
+      },
+      {
+        "k": [
+          "Volvo",
+          "2027 EX60 P6 electric"
+        ],
+        "e": 28.6,
+        "a": 11.0
+      },
+      {
+        "k": [
+          "Volvo",
+          "2027 EX60 P6 electric (22 Inch Wheels)"
+        ],
+        "e": 29.8,
+        "a": 11.0
+      },
+      {
+        "k": [
+          "Volvo",
+          "2027 EX90"
+        ],
+        "e": 36.8,
+        "a": 10.2
+      },
+      {
+        "k": [
+          "Volvo",
+          "2027 EX90 (21 Inch Wheels)"
+        ],
+        "e": 34.5,
+        "a": 10.0
+      },
+      {
+        "k": [
+          "Volvo",
+          "2027 EX90 Twin Motor"
+        ],
+        "e": 39.0,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "Volvo",
+          "2027 EX90 Twin Motor (21 Inch Wheels)"
+        ],
+        "e": 37.0,
+        "a": 10.4
+      },
+      {
+        "k": [
+          "Volvo",
+          "2027 EX90 Twin Motor Performance"
+        ],
+        "e": 39.0,
+        "a": 10.6
+      },
+      {
+        "k": [
+          "Volvo",
+          "2027 EX90 Twin Motor Performance (21 Inch Wheels)"
+        ],
+        "e": 37.0,
+        "a": 10.4
+      }
+    ],
+    "levels": [
+      "EV make",
+      "Model year and version"
+    ],
+    "start": [
+      "Tesla",
+      "2027 Model 3 RWD"
+    ],
+    "selects": [
+      {
+        "id": "v",
+        "label": "Supply",
+        "options": [
+          {
+            "value": 120,
+            "label": "120 V, household outlet"
+          },
+          {
+            "value": 208,
+            "label": "208 V, single-phase (public Level 2)"
+          },
+          {
+            "value": 240,
+            "label": "240 V, home Level 2",
+            "selected": true
+          },
+          {
+            "value": 360.2666,
+            "label": "208 V, three-phase (equipment, not EV ports)"
+          },
+          {
+            "value": 831.3844,
+            "label": "480 V, three-phase (equipment, not EV ports)"
+          },
+          {
+            "value": 12,
+            "label": "12 V DC"
+          },
+          {
+            "value": 400,
+            "label": "400 V DC"
+          },
+          {
+            "value": 800,
+            "label": "800 V DC"
+          }
+        ]
+      }
+    ],
+    "inputs": [
+      {
+        "id": "amps",
+        "label": "Current",
+        "value": 32,
+        "step": "1",
+        "unit": "A",
+        "max": 5000
+      },
+      {
+        "id": "pf",
+        "label": "Power factor (1 for chargers, heaters and DC)",
+        "value": 1,
+        "step": "0.05",
+        "unit": "",
+        "max": 1
+      },
+      {
+        "id": "mi",
+        "label": "Miles to add",
+        "value": 100,
+        "step": "10",
+        "unit": "mi",
+        "max": 1000
+      },
+      {
+        "id": "kw",
+        "label": "kW to turn into amps",
+        "value": 11.5,
+        "step": "0.1",
+        "unit": "kW",
+        "max": 5000
+      }
+    ],
+    "outs": [
+      {
+        "id": "kw",
+        "label": "power at that current",
+        "sum": [
+          [
+            0.001,
+            "i:amps",
+            "i:v",
+            "i:pf"
+          ]
+        ],
+        "digits": 2,
+        "suf": " kW"
+      },
+      {
+        "id": "brk",
+        "label": "smallest breaker rating if it runs 3 hours or more (then the next standard size)",
+        "sum": [
+          [
+            1.25,
+            "i:amps"
+          ]
+        ],
+        "digits": 0,
+        "round": "up",
+        "suf": " A"
+      },
+      {
+        "id": "mph",
+        "label": "range added per hour in this EV (single-phase or DC only)",
+        "sum": [
+          [
+            0.1,
+            "i:amps",
+            "i:v",
+            "i:pf",
+            "/f:e"
+          ]
+        ],
+        "digits": 1,
+        "suf": " mi"
+      },
+      {
+        "id": "hrs",
+        "label": "time to add your miles (single-phase or DC only)",
+        "sum": [
+          [
+            10,
+            "i:mi",
+            "f:e",
+            "/i:amps",
+            "/i:v",
+            "/i:pf"
+          ]
+        ],
+        "digits": 1,
+        "suf": " hours"
+      },
+      {
+        "id": "back",
+        "label": "current for the kW you typed",
+        "sum": [
+          [
+            1000,
+            "i:kw",
+            "/i:v",
+            "/i:pf"
+          ]
+        ],
+        "digits": 1,
+        "suf": " A"
+      }
+    ],
+    "lines": [
+      {
+        "if": [
+          [
+            1,
+            "i:v"
+          ]
+        ],
+        "op": "=",
+        "than": [
+          [
+            360.2666
+          ]
+        ],
+        "then": "Three-phase supply: ignore the range and time tiles. Level 2 ports for cars run on single-phase power."
+      },
+      {
+        "if": [
+          [
+            1,
+            "i:v"
+          ]
+        ],
+        "op": "=",
+        "than": [
+          [
+            831.3844
+          ]
+        ],
+        "then": "Three-phase supply: ignore the range and time tiles. Level 2 ports for cars run on single-phase power."
+      },
+      {
+        "if": [
+          [
+            1,
+            "o:kw"
+          ]
+        ],
+        "op": ">",
+        "than": [
+          [
+            1,
+            "f:a"
+          ]
+        ],
+        "then": "This supply offers more than the {f:a} kW this EV averages in the EPA 240-volt charging time. On AC power the car will take only what its onboard charger accepts.",
+        "else": "The supply sets the speed here: this EV averages {f:a} kW in the EPA 240-volt charging time."
+      }
+    ],
+    "note": "Formulas: volts × amps × power factor ÷ 1,000, and × 1.732 for three-phase (<a href=\"https://www.energy.gov/sites/prod/files/2014/04/f15/10097517.pdf\">DOE motor load fact sheet</a>). EV energy use is the EPA combined kWh per 100 miles, which includes charging losses on Level 2 (<a href=\"https://www.fueleconomy.gov/feg/download.shtml\">EPA and DOE fuel economy data</a>, copy of November 29, 2026). Charging slows near a full battery. An electrician sizes the real circuit."
+  },
+  "sections": [
+    {
+      "heading": "How do you convert amps to kW?",
+      "content": "<p>Multiply the current in amps by the voltage, then divide by 1,000. NIST defines the volt as one watt per ampere, so amps times volts gives watts, and 1,000 watts is one kilowatt.</p><div class=\"scroll\"><table><thead><tr><th>Supply</th><th>Amps to kW</th><th>kW to amps</th><th>Example</th></tr></thead><tbody><tr><td>DC (battery, fast charger)</td><td>A × V ÷ 1,000</td><td>kW × 1,000 ÷ V</td><td>100 A at 400 V = 40 kW</td></tr><tr><td>Single-phase AC (homes)</td><td>A × V × PF ÷ 1,000</td><td>kW × 1,000 ÷ (V × PF)</td><td>32 A at 240 V = 7.68 kW</td></tr><tr><td>Three-phase AC (commercial)</td><td>A × V × PF × 1.732 ÷ 1,000</td><td>kW × 1,000 ÷ (V × PF × 1.732)</td><td>32 A at 480 V = 26.60 kW</td></tr></tbody></table></div><p>PF is the power factor, a number from 0 to 1. Heaters sit at 1. Motors sit lower. The Department of Energy works an example for a three-phase motor: 469.7 volts, 37 amps and a power factor of 0.763 give 22.9 kW. Without the power factor the formula would say 30.1 kW, which is too high.</p><p>The three-phase voltage in the formula is the line-to-line figure, such as 208 or 480. Our calculator handles all of these supplies. It also shows how many miles the result adds to the EV you pick.</p>"
+    },
+    {
+      "heading": "What is 30, 32, 40 or 48 amps in kW?",
+      "content": "<p>At 240 volts, 30 amps is 7.20 kW, 32 amps is 7.68 kW, 40 amps is 9.60 kW and 48 amps is 11.52 kW (our arithmetic). Drop to 208 volts and those become 6.24, 6.66, 8.32 and 9.98 kW.</p><figure class=\"diagram\"><img src=\"/assets/images/amps-to-kw-diagram.webp\" alt=\"Diagram: power at 32 amps on five supplies. 3.84 kW at 120 volts, 6.66 kW at 208 volts single-phase, 7.68 kW at 240 volts, 11.53 kW at 208 volts three-phase and 26.60 kW at 480 volts three-phase. 208 volts gives 13.3% less power than 240 volts and takes 15.4% longer.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>One current, five supplies: what 32 amps delivers (our arithmetic from the DOE equation).</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>Current</th><th>120 V</th><th>208 V</th><th>240 V</th><th>208 V, three-phase</th><th>480 V, three-phase</th></tr></thead><tbody><tr><td>12 A</td><td>1.44 kW</td><td>2.50 kW</td><td>2.88 kW</td><td>4.32 kW</td><td>9.98 kW</td></tr><tr><td>16 A</td><td>1.92 kW</td><td>3.33 kW</td><td>3.84 kW</td><td>5.76 kW</td><td>13.30 kW</td></tr><tr><td>24 A</td><td>-</td><td>4.99 kW</td><td>5.76 kW</td><td>8.65 kW</td><td>19.95 kW</td></tr><tr><td>30 A</td><td>-</td><td>6.24 kW</td><td>7.20 kW</td><td>10.81 kW</td><td>24.94 kW</td></tr><tr><td>32 A</td><td>-</td><td>6.66 kW</td><td>7.68 kW</td><td>11.53 kW</td><td>26.60 kW</td></tr><tr><td>40 A</td><td>-</td><td>8.32 kW</td><td>9.60 kW</td><td>14.41 kW</td><td>33.26 kW</td></tr><tr><td>48 A</td><td>-</td><td>9.98 kW</td><td>11.52 kW</td><td>17.29 kW</td><td>39.91 kW</td></tr><tr><td>80 A</td><td>-</td><td>16.64 kW</td><td>19.20 kW</td><td>28.82 kW</td><td>66.51 kW</td></tr></tbody></table></div><p class=\"note\">Our arithmetic at a power factor of 1. The 120 V column stops at 16 amps, the usual limit for Level 1 charging equipment.</p><p>The kW figures printed on home chargers come straight from this table. A unit sold as 11.5 kW is a 48-amp charger on 240 volts. Connect the same unit to 208 volts and it delivers 10.0 kW. For watts, small appliances and 120-volt circuits, use our <a href=\"/watts-to-amps/\">watts to amps calculator</a>.</p>{{product:emporia-vue-3-energy-monitor}}"
+    },
+    {
+      "heading": "How do you convert kW to amps?",
+      "content": "<p>Multiply the kW by 1,000 and divide by the volts. One kilowatt is 8.3 amps at 120 volts, 4.8 amps at 208 volts and 4.2 amps at 240 volts (our arithmetic).</p><div class=\"scroll\"><table><thead><tr><th>Power</th><th>Amps at 120 V</th><th>Amps at 208 V</th><th>Amps at 240 V</th><th>Amps at 480 V, three-phase</th></tr></thead><tbody><tr><td>1 kW</td><td>8.3 A</td><td>4.8 A</td><td>4.2 A</td><td>1.2 A</td></tr><tr><td>1.4 kW</td><td>11.7 A</td><td>6.7 A</td><td>5.8 A</td><td>1.7 A</td></tr><tr><td>1.9 kW</td><td>15.8 A</td><td>9.1 A</td><td>7.9 A</td><td>2.3 A</td></tr><tr><td>6 kW</td><td>-</td><td>28.8 A</td><td>25.0 A</td><td>7.2 A</td></tr><tr><td>7.2 kW</td><td>-</td><td>34.6 A</td><td>30.0 A</td><td>8.7 A</td></tr><tr><td>9.6 kW</td><td>-</td><td>46.2 A</td><td>40.0 A</td><td>11.5 A</td></tr><tr><td>11.5 kW</td><td>-</td><td>55.3 A</td><td>47.9 A</td><td>13.8 A</td></tr><tr><td>19.2 kW</td><td>-</td><td>92.3 A</td><td>80.0 A</td><td>23.1 A</td></tr><tr><td>50 kW</td><td>-</td><td>-</td><td>-</td><td>60.1 A</td></tr><tr><td>150 kW</td><td>-</td><td>-</td><td>-</td><td>180.4 A</td></tr></tbody></table></div><p class=\"note\">Our arithmetic at a power factor of 1. Empty cells are combinations that ordinary circuits do not supply.</p><p>The table answers a question that charging networks rarely print: how strong is a \"Level 2\" port? Chargers built with federal money under 23 CFR part 680 must deliver at least 6 kW per AC port. The rule does not cover other public chargers. On 208-volt service that takes 28.8 amps, and on 240-volt service 25 amps. A 30-amp station therefore clears that floor on 208 volts by only 240 watts.</p><p>The Alternative Fuels Data Center lists Level 2 units from 2.9 to 19.2 kW, so look for the kW or the amps on the station, not the word \"Level 2\". Our <a href=\"/level-1-vs-level-2-charger/\">Level 1 vs Level 2 comparison</a> covers the miles per hour of each type.</p>"
+    },
+    {
+      "heading": "Why does an EV charge slower on 208 volts?",
+      "content": "<p>A Level 2 circuit has a limit in amps, not in kilowatts. When the voltage falls from 240 to 208, the current stays the same and the power falls by 13.3%. Every mile takes 15.4% longer.</p><p>The Alternative Fuels Data Center calls 240 volts typical for homes and 208 volts typical for commercial sites. So the penalty shows up at hotels, offices and parking garages, often on a 30-amp station.</p><div class=\"scroll\"><table><thead><tr><th>EV version</th><th>EPA kWh per 100 mi</th><th>100 miles at 30 A, 240 V</th><th>100 miles at 30 A, 208 V</th><th>Extra time</th><th>Full charge at 30 A, 208 V</th><th>EPA 240 V full charge</th></tr></thead><tbody><tr><td>2027 Tesla Model 3 RWD</td><td>25.0</td><td>3.5 h</td><td>4.0 h</td><td>32 min</td><td>12.9 h</td><td>12.1 h</td></tr><tr><td>2027 Chevrolet Bolt</td><td>28.2</td><td>3.9 h</td><td>4.5 h</td><td>36 min</td><td>11.8 h</td><td>6.8 h</td></tr><tr><td>2027 Hyundai Ioniq 5 Standard Range</td><td>29.0</td><td>4.0 h</td><td>4.6 h</td><td>37 min</td><td>11.4 h</td><td>6.3 h</td></tr><tr><td>2026 Ford Mustang Mach-E RWD Extended</td><td>30.7</td><td>4.3 h</td><td>4.9 h</td><td>39 min</td><td>15.7 h</td><td>9.6 h</td></tr><tr><td>2027 Chevrolet Equinox EV FWD</td><td>31.1</td><td>4.3 h</td><td>5.0 h</td><td>40 min</td><td>15.9 h</td><td>9.5 h</td></tr><tr><td>2027 Cadillac LYRIQ (11 kW charger)</td><td>36.8</td><td>5.1 h</td><td>5.9 h</td><td>47 min</td><td>19.2 h</td><td>11.2 h</td></tr><tr><td>2027 Chevrolet Silverado EV Extended Range WT</td><td>47.8</td><td>6.6 h</td><td>7.7 h</td><td>61 min</td><td>32.5 h</td><td>11.5 h</td></tr></tbody></table></div><p class=\"note\">Our analysis of EPA data. Full charge = EPA range × kWh per 100 miles ÷ 6.24 kW. The EPA column uses each car's own onboard charger on 240 volts.</p><p>For the median EV, at 36.6 kWh per 100 miles, the lower voltage adds 47 minutes to every 100 miles. A full charge takes 17.4 hours at 30 amps and 208 volts. The EPA's median time on 240 volts is 10.7 hours.</p><p><b>Overnight, it rarely fills the car.</b> Only 4 of 577 listings go from empty to full in 10 hours on that station. On 240 volts at the same 30 amps the count is 10. A 48-amp station on 208 volts raises it to 190. Arrive with half a battery and the picture is much better, because the time halves too.</p>"
+    },
+    {
+      "heading": "How many amps does a 150 kW fast charger use?",
+      "content": "<p>It depends on the battery voltage. At 400 volts, 150 kW is 375 amps. At 800 volts it is 187.5 amps, half as much (our arithmetic). DC fast charging uses the plain formula, without a power factor.</p><p>The rule for federally funded stations shows how wide the window is. Under 23 CFR 680.106, their fast charging ports must support 250 to 920 volts DC, and stations on designated corridors must offer at least 150 kW per port. At the two ends of that window, 150 kW would be 600 amps and 163 amps. Double the voltage and the cable carries half the current for the same power.</p><p>The same formula explains a slow session on a strong charger. If your car shows 390 volts and 200 amps, it is drawing 78 kW, whatever the sign on the station says. Our page on <a href=\"/ev-battery-preconditioning-before-fast-charging-time/\">battery preconditioning</a> covers the cold-battery part of that story.</p>{{product:astroai-dm6000ar-multimeter}}"
+    },
+    {
+      "heading": "How many kW can a 40-, 50- or 60-amp breaker supply?",
+      "content": "<p>For EV charging, take 80% of the breaker before you convert: a 40-amp breaker supports 32 amps or 7.68 kW at 240 volts, and a 60-amp breaker 48 amps or 11.52 kW. The federal workplace charging guide states it the other way round. Charging is a continuous load, it requires 125% overcurrent protection, and a 32-amp port needs a 40-amp breaker.</p><div class=\"scroll\"><table><thead><tr><th>Breaker</th><th>Most amps for EV charging</th><th>kW at 208 V</th><th>kW at 240 V</th><th>EV listings that average more than that, of 577</th></tr></thead><tbody><tr><td>40 A</td><td>32 A</td><td>6.66 kW</td><td>7.68 kW</td><td>554</td></tr><tr><td>50 A</td><td>40 A</td><td>8.32 kW</td><td>9.60 kW</td><td>444</td></tr><tr><td>60 A</td><td>48 A</td><td>9.98 kW</td><td>11.52 kW</td><td>125</td></tr><tr><td>100 A</td><td>80 A</td><td>16.64 kW</td><td>19.20 kW</td><td>0</td></tr></tbody></table></div><p class=\"note\">Our arithmetic and our analysis of EPA data. Average power = EPA range × kWh per 100 miles ÷ EPA 240-volt charging time.</p><p>The last column shows where bigger stops helping. The 577 listings average 6.4 to 17.7 kW over a full 240-volt charge, with a median of 10.6 kW, or 44 amps. A 50-amp breaker is slower than the car for 444 of them. A 60-amp breaker is slower for only 125, and no listing averages more than a 100-amp breaker can feed.</p><p>The rule also covers the wire, and local codes can be stricter, so a licensed electrician should size the circuit. Our guide to <a href=\"/how-many-amps-do-i-need-for-level-2-home-charger/\">choosing home charger amps</a> starts from your daily miles instead.</p>{{product:emporia-level-2-charger}}"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>The amp and kW charts are plain arithmetic from the formulas in the first section. The EV results come from the EPA and DOE fuel economy data, copy of November 29, 2026.</p><ul><li><b>Cars.</b> All 577 battery-electric listings of model years 2026 and 2027. A listing is one EPA-rated version, not cars sold, and brands with many wheel and trim versions count more often.</li><li><b>Energy from the wall.</b> EPA range × combined kWh per 100 miles. The median listing takes 109 kWh for a full charge. The EPA rating includes charging losses on Level 2.</li><li><b>Average power.</b> That energy ÷ the EPA 240-volt charging time. Charging slows near the end, so the peak is higher than this average.</li><li><b>Calculator.</b> It holds 332 versions, the newest model year of each model line.</li><li><b>Official pages.</b> We read the AFDC, eCFR, NIST and Department of Energy documents on January 1, 2027.</li></ul><p>Missing: EPA publishes no charging times for 208 volts. Our 208-volt hours assume the full current for the whole session and the same losses as on 240 volts. The data also has no field for the onboard charger's amp limit, so we used the average power instead.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/amps-to-kw-infographic.webp",
+    "width": 1200,
+    "height": 3580,
+    "alt": "Infographic: amps to kW. 32 amps is 7.68 kW at 240 volts and 6.66 kW at 208 volts, so an EV needs 15.4% more time on 208 volts. Only 4 of 577 EV listings fill from empty in 10 hours at 30 amps and 208 volts. 150 kW is 375 amps at 400 volts and 187.5 amps at 800 volts.",
+    "caption": "Amps to kW on US voltages, and what 208 volts does to the charging time of 577 EV listings."
+  },
+  "faqs": [
+    {
+      "question": "How many kW is 200 amps?",
+      "answer": "It depends on the supply. At 240 volts, a 200-amp home service is 48 kW at full rating. At 12 volts DC, 200 amps is only 2.4 kW. On a 480-volt three-phase supply, 200 amps is 166 kW at a power factor of 1."
+    },
+    {
+      "question": "Is kW the same as kVA?",
+      "answer": "Only when the power factor is 1. Volts times amps gives volt-amperes, or kVA after dividing by 1,000. Multiply kVA by the power factor to get kW. A motor that draws 10 kVA at a power factor of 0.8 uses 8 kW of real power."
+    },
+    {
+      "question": "Do amps or kW decide how fast an EV charges?",
+      "answer": "Kilowatts decide. Divide the kW by your car's kWh per 100 miles and multiply by 100 to get miles per hour. A car rated at 25 kWh per 100 miles gains 25 miles per hour from 6.24 kW and 28.8 from 7.2 kW, though both come from 30 amps."
+    },
+    {
+      "question": "Why does my 48-amp charger show less than 11.5 kW?",
+      "answer": "Check the voltage first. At 208 volts, 48 amps is 9.98 kW. At 230 volts it is 11.04 kW. Some cars also accept fewer than 48 amps, and every EV reduces the current near a full battery. If the voltage sags far below 240 at home, ask an electrician to look at the circuit."
+    },
+    {
+      "question": "Can I use the three-phase formula for a Level 2 EV charger?",
+      "answer": "No. Level 2 ports in the US run on single-phase 208- or 240-volt power, even when the building has three-phase service. The federal workplace charging guide describes them that way. Use amps × volts ÷ 1,000. The 1.732 factor belongs to motors, large equipment and the input side of fast chargers."
+    }
+  ],
+  "sources": [
+    {
+      "name": "EPA and DOE fuel economy data (copy of November 29, 2026)",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "AFDC: Electric vehicle charging stations (208 V and 240 V, Level 2 power range)",
+      "url": "https://afdc.energy.gov/fuels/electricity-stations"
+    },
+    {
+      "name": "eCFR: 23 CFR 680.106, power level of federally funded chargers",
+      "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-680/section-680.106"
+    },
+    {
+      "name": "Federal Workplace Charging Program Guide, August 2025 (125% rule, single-phase ports)",
+      "url": "https://www.energy.gov/sites/default/files/2025-08/federal-workplace-charging-program-guide_08-2025.pdf"
+    },
+    {
+      "name": "DOE: Determining electric motor load and efficiency (three-phase equation)",
+      "url": "https://www.energy.gov/sites/prod/files/2014/04/f15/10097517.pdf"
+    },
+    {
+      "name": "NIST SP 330, Section 2 (volt and watt)",
+      "url": "https://www.nist.gov/pml/special-publication-330/sp-330-section-2"
+    },
+    {
+      "name": "EPA: Fuel economy and EV range testing (ratings include charging losses)",
+      "url": "https://www.epa.gov/greenvehicles/fuel-economy-and-ev-range-testing"
+    },
+    {
+      "name": "Get Eco Driver arithmetic"
+    }
+  ]
+}

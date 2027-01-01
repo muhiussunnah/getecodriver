@@ -1,0 +1,136 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/cold-cranking-amps-infographic.webp",
+  "slug": "cold-cranking-amps",
+  "kicker": "12-volt battery",
+  "title": "What cold cranking amps tell you",
+  "subtitle": "We compared 51 GM factory ratings and 97 batteries from one maker.",
+  "hero": {
+    "value": "+45%",
+    "label": "more CCA in a 1.4-liter Buick Encore once it has stop-start",
+    "note": "525 CCA without it, 760 CCA with it."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "CCA per liter of engine",
+      "icon": "car",
+      "unit": " CCA",
+      "max": 360,
+      "items": [
+        {
+          "label": "Chevrolet Trax, 1.4 L",
+          "value": 375,
+          "text": "375"
+        },
+        {
+          "label": "Chevrolet Spark, 1.4 L",
+          "value": 293.0,
+          "text": "293"
+        },
+        {
+          "label": "Chevrolet Colorado, 3.6 L",
+          "value": 171,
+          "text": "171"
+        },
+        {
+          "label": "Silverado, 5.3 L",
+          "value": 136,
+          "text": "136"
+        },
+        {
+          "label": "Corvette, 6.2 L",
+          "value": 99.0,
+          "text": "99"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Cold hits twice",
+      "icon": "alert",
+      "columns": [
+        "Temperature",
+        "Battery energy",
+        "Needed to start"
+      ],
+      "rows": [
+        [
+          "80°F",
+          "100%",
+          "100%"
+        ],
+        [
+          "32°F",
+          "65%",
+          "165%"
+        ],
+        [
+          "0°F",
+          "40%",
+          "250%"
+        ],
+        [
+          "-20°F",
+          "25%",
+          "350%"
+        ]
+      ],
+      "note": "Viking battery tester manual (Harbor Freight)."
+    },
+    {
+      "type": "stats",
+      "title": "Same size, different battery",
+      "icon": "battery",
+      "items": [
+        {
+          "value": "460",
+          "label": "CCA of the weakest group 24F from East Penn"
+        },
+        {
+          "value": "750",
+          "label": "CCA of the strongest group 24F in the same list"
+        },
+        {
+          "value": "63%",
+          "label": "more CCA in the same group size"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Before you trust a test",
+      "icon": "check",
+      "items": [
+        {
+          "title": "Enter the SAE rating from the label",
+          "text": "Not the European EN figure, and not the old battery's.",
+          "icon": "info"
+        },
+        {
+          "title": "Warm the battery above 40°F",
+          "text": "GM says a cold battery can fail a test by mistake.",
+          "icon": "info"
+        },
+        {
+          "title": "Charge it, then test again",
+          "text": "A low charge can look like a worn battery.",
+          "icon": "info"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "A pass can be wrong",
+      "icon": "spark",
+      "tone": "blue",
+      "text": "Lexus warns of a 675 CCA battery tested as 447 CCA. It measured 475 and passed, at 70% of its real rating."
+    }
+  ],
+  "sources": [
+    "GM bulletins of 2018 and 2025, Acura bulletin and Lexus note, NHTSA files",
+    "East Penn Deka spec sheet, April 2026",
+    "Battery Council International; Viking 58759 manual",
+    "Get Eco Driver arithmetic"
+  ]
+}

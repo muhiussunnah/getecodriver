@@ -1,0 +1,112 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ct-emissions-testing-infographic.webp",
+  "slug": "ct-emissions-testing",
+  "kicker": "Connecticut drivers",
+  "title": "CT emissions testing in 2027",
+  "subtitle": "Who is tested, what it costs, and what being late does.",
+  "hero": {
+    "value": "$20",
+    "label": "every two years, in the whole state",
+    "note": "Model years 2003 to 2023 are tested in 2027."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Tested or exempt?",
+      "icon": "check",
+      "columns": [
+        "Car",
+        "In 2027"
+      ],
+      "rows": [
+        [
+          "Gas, 2003 to 2023",
+          "Tested"
+        ],
+        [
+          "Hybrid, 2003 to 2023",
+          "Tested"
+        ],
+        [
+          "Diesel, 2003 to 2023",
+          "Tested"
+        ],
+        [
+          "2024 and newer",
+          "Exempt"
+        ],
+        [
+          "2002 and older",
+          "Exempt"
+        ],
+        [
+          "Full electric",
+          "Exempt"
+        ]
+      ],
+      "note": "Up to 10,000 pounds rated weight."
+    },
+    {
+      "type": "bars",
+      "title": "Months to your next test",
+      "icon": "clock",
+      "tone": "blue",
+      "unit": "",
+      "max": 26,
+      "items": [
+        {
+          "label": "On time",
+          "value": 24,
+          "text": "24"
+        },
+        {
+          "label": "3 months late",
+          "value": 21,
+          "text": "21"
+        },
+        {
+          "label": "6 months late",
+          "value": 18,
+          "text": "18"
+        },
+        {
+          "label": "12 months late",
+          "value": 12,
+          "text": "12"
+        }
+      ],
+      "note": "A late test does not restart the two-year clock."
+    },
+    {
+      "type": "steps",
+      "title": "If the car fails",
+      "icon": "wrench",
+      "items": [
+        {
+          "title": "Days 1 to 60",
+          "text": "Repair it and use the one free retest."
+        },
+        {
+          "title": "Second fail",
+          "text": "Each further test costs $20. Ask about a waiver."
+        },
+        {
+          "title": "After day 60",
+          "text": "A new $20 test and a $20 late fee."
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Check the warranty first",
+      "icon": "info",
+      "text": "Catalytic converter and engine computer: 8 years or 80,000 miles, whichever comes first.",
+      "tone": "green"
+    }
+  ],
+  "sources": [
+    "ctemissions.com, read January 1, 2027",
+    "Connecticut DMV"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/car-registration-cost-infographic.webp",
+  "slug": "car-registration-cost",
+  "kicker": "Registration fees",
+  "title": "What it costs to register a car",
+  "subtitle": "State fees in year one, and the extra fee for electric cars.",
+  "hero": {
+    "value": "$143",
+    "label": "a year: the middle extra fee for an electric car",
+    "note": "Across 39 states with an amount (our count)."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Electric car fee against gas tax",
+      "icon": "bolt",
+      "tone": "blue",
+      "unit": "",
+      "max": 420,
+      "items": [
+        {
+          "label": "Texas: electric fee",
+          "value": 200,
+          "text": "$200"
+        },
+        {
+          "label": "Texas: gas tax",
+          "value": 100.0,
+          "text": "$100"
+        },
+        {
+          "label": "Tennessee: electric fee",
+          "value": 274,
+          "text": "$274"
+        },
+        {
+          "label": "Tennessee: gas tax",
+          "value": 137.0,
+          "text": "$137"
+        },
+        {
+          "label": "California: electric fee",
+          "value": 121,
+          "text": "$121"
+        },
+        {
+          "label": "California: gas tax",
+          "value": 368.20000000000005,
+          "text": "$368"
+        }
+      ],
+      "note": "State gas tax on 500 gallons: 15,000 miles at 30 MPG (our arithmetic)."
+    },
+    {
+      "type": "table",
+      "title": "What the fee is based on",
+      "icon": "info",
+      "columns": [
+        "Basis",
+        "Examples"
+      ],
+      "rows": [
+        [
+          "Value of the car",
+          "Arizona, Colorado, Minnesota"
+        ],
+        [
+          "Weight",
+          "DC, Maryland, New York"
+        ],
+        [
+          "Age",
+          "Idaho, Montana"
+        ],
+        [
+          "Fuel economy",
+          "Oregon"
+        ],
+        [
+          "Flat fee",
+          "Pennsylvania, Texas, Vermont"
+        ]
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Ten years of state fees",
+      "icon": "clock",
+      "tone": "amber",
+      "items": [
+        {
+          "value": "$3,030",
+          "label": "Minnesota, value-based"
+        },
+        {
+          "value": "$546",
+          "label": "Idaho, by age"
+        },
+        {
+          "value": "$480",
+          "label": "Pennsylvania, flat"
+        }
+      ],
+      "note": "A $30,000 gas car bought new (our arithmetic)."
+    },
+    {
+      "type": "fact",
+      "title": "New in Vermont",
+      "icon": "car",
+      "text": "Since January 1, 2027, electric cars pay 1.4 cents a mile, at most $178 a year.",
+      "tone": "green"
+    }
+  ],
+  "sources": [
+    "State laws and DMV pages, read January 1, 2027",
+    "Alternative Fuels Data Center, state laws",
+    "EIA, state gasoline taxes, July 2026"
+  ]
+}

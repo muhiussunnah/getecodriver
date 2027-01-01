@@ -1,0 +1,409 @@
+{
+  "slug": "smog-check",
+  "title": "Smog Check in California: Who Needs One, Cost and Exemptions",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "description": "Gas and hybrid cars need a smog check from 8 years after the model year, diesels from the start, electric cars never. See the $8.25 and $20 state fees.",
+  "datePublished": "2027-02-12T15:03:00+00:00",
+  "dateModified": "2027-02-12T15:03:00+00:00",
+  "readTime": "7 min read",
+  "products": [
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 9.4,
+      "bestFor": "Seeing stored codes on a phone before the visit"
+    },
+    {
+      "key": "topdon-bt100-battery-tester",
+      "score": 9.2,
+      "bestFor": "Testing the battery before you disconnect it"
+    },
+    {
+      "key": "noco-genius5-battery-maintainer",
+      "score": 8.9
+    },
+    {
+      "key": "innova-7111",
+      "score": 8.7
+    }
+  ],
+  "intro": "<p>A gas or hybrid car needs a smog check every other year in California, starting with the renewal that falls eight years after its model year. A 2019 car is due in 2027, and a 2020 car in 2028.</p><p>Diesels get no such grace period, electric cars are exempt, and a sale follows its own four-year rule. {{link:veepeak-obdcheck-ble-plus|A phone-based code reader}} shows a stored fault before the station does.</p>",
+  "directAnswer": "In California, gas, hybrid and flex-fuel cars of model year 1976 and newer need a smog check every other year, but not in their first eight model years. Diesels from 1998 on need one with no new-car exemption, and electric vehicles never do. The Bureau of Automotive Repair does not regulate the inspection price; only the $8.25 certificate is fixed.",
+  "keyTakeaways": [
+    "<b>Renewal:</b> add 8 to the model year to get the first check, so a 2020 car is due in 2028.",
+    "<b>Sale:</b> only the four newest model years change hands without a check.",
+    "<b>Diesel:</b> model year 1998 and newer, with no new-car exemption.",
+    "<b>Price:</b> the station sets it, and the state adds an $8.25 certificate.",
+    "<b>After a new battery:</b> the car's self-tests must run again, and a 2000 or newer gas car may show only one unfinished."
+  ],
+  "calculator": "data-tool",
+  "calculatorOptions": {
+    "title": "California Smog Check finder",
+    "help": "Pick the fuel and the event, then type the model year and the year of the renewal or sale.",
+    "levels": [
+      "Fuel",
+      "What you are doing"
+    ],
+    "rows": [
+      {
+        "k": [
+          "Gas, hybrid, flex-fuel or propane",
+          "Registration renewal"
+        ],
+        "old": 1976,
+        "gap": 8,
+        "d": "Every other year after that",
+        "fee": "$20 smog abatement fee with the renewal",
+        "n": "The renewal notice says whether you need a check, and whether it must be at a STAR station."
+      },
+      {
+        "k": [
+          "Gas, hybrid, flex-fuel or propane",
+          "Sale or change of owner"
+        ],
+        "old": 1976,
+        "gap": 4,
+        "d": "At every change of owner",
+        "fee": "$8 smog transfer fee, paid by the new owner",
+        "n": "The seller gets the check before the sale and gives the certificate to the buyer."
+      },
+      {
+        "k": [
+          "Gas, hybrid, flex-fuel or propane",
+          "First California registration, from another state"
+        ],
+        "old": 1976,
+        "gap": 0,
+        "d": "Once, before the plates",
+        "fee": "None: the check is required",
+        "n": "The guide asks for a check on all 1976 and newer vehicles from out of state."
+      },
+      {
+        "k": [
+          "Diesel, up to 14,000 lb",
+          "Registration renewal"
+        ],
+        "old": 1998,
+        "gap": 0,
+        "d": "Every other year",
+        "fee": "None: diesels have no new-car exemption",
+        "n": "A diesel with a gross weight rating over 14,000 pounds is outside this program."
+      },
+      {
+        "k": [
+          "Diesel, up to 14,000 lb",
+          "Sale or change of owner"
+        ],
+        "old": 1998,
+        "gap": 0,
+        "d": "At every change of owner",
+        "fee": "None: diesels have no new-car exemption",
+        "n": "The seller gets the check before the sale."
+      },
+      {
+        "k": [
+          "Diesel, up to 14,000 lb",
+          "First California registration, from another state"
+        ],
+        "old": 1998,
+        "gap": 0,
+        "d": "Once, before the plates",
+        "fee": "None: the check is required",
+        "n": "Model year 1997 and older diesels are exempt."
+      },
+      {
+        "k": [
+          "Fully electric",
+          "Registration renewal"
+        ],
+        "d": "Never",
+        "fee": "None",
+        "n": "Electric vehicles need no Smog Check for a renewal, a sale or a first registration."
+      },
+      {
+        "k": [
+          "Fully electric",
+          "Sale or change of owner"
+        ],
+        "d": "Never",
+        "fee": "None",
+        "n": "Electric vehicles need no Smog Check for a renewal, a sale or a first registration."
+      },
+      {
+        "k": [
+          "Fully electric",
+          "First California registration, from another state"
+        ],
+        "d": "Never",
+        "fee": "None",
+        "n": "Electric vehicles need no Smog Check for a renewal, a sale or a first registration."
+      }
+    ],
+    "start": [
+      "Gas, hybrid, flex-fuel or propane",
+      "Registration renewal"
+    ],
+    "note": "Rules of the California Bureau of Automotive Repair and DMV, read January 1, 2027. The $50 quote is only an example: the state does not set inspection prices. Your DMV notice decides, also by area.",
+    "inputs": [
+      {
+        "id": "my",
+        "label": "Model year",
+        "value": 2019,
+        "step": "1",
+        "min": 1950,
+        "max": 2030
+      },
+      {
+        "id": "cy",
+        "label": "Year of the renewal or sale",
+        "value": 2027,
+        "step": "1",
+        "min": 2027,
+        "max": 2045
+      },
+      {
+        "id": "q",
+        "label": "Price the station quotes, without certificate ($)",
+        "value": 50,
+        "step": "1",
+        "min": 0,
+        "max": 500
+      }
+    ],
+    "outs": [
+      {
+        "id": "left",
+        "label": "years until the first check",
+        "sum": [
+          [
+            1,
+            "i:my"
+          ],
+          [
+            1,
+            "f:gap"
+          ],
+          [
+            -1,
+            "i:cy"
+          ]
+        ],
+        "digits": 0,
+        "floor0": true
+      },
+      {
+        "id": "d",
+        "label": "how often",
+        "text": "f:d"
+      },
+      {
+        "id": "fee",
+        "label": "what you pay while exempt",
+        "text": "f:fee"
+      },
+      {
+        "id": "tot",
+        "label": "this check with the $8.25 certificate",
+        "sum": [
+          [
+            1,
+            "i:q"
+          ],
+          [
+            8.25,
+            "f:old",
+            "/f:old"
+          ]
+        ],
+        "digits": 2,
+        "pre": "$"
+      }
+    ],
+    "lines": [
+      {
+        "if": [
+          [
+            1,
+            "i:my",
+            "i:cy"
+          ],
+          [
+            -1,
+            "i:my",
+            "i:my"
+          ],
+          [
+            -1,
+            "f:gap",
+            "i:my"
+          ],
+          [
+            -1,
+            "f:old",
+            "i:cy"
+          ],
+          [
+            1,
+            "f:old",
+            "i:my"
+          ],
+          [
+            1,
+            "f:old",
+            "f:gap"
+          ],
+          [
+            -0.5,
+            "f:old"
+          ],
+          [
+            0.5,
+            "i:cy"
+          ],
+          [
+            -0.5,
+            "f:gap"
+          ],
+          [
+            0.25,
+            "i:my",
+            "/i:my"
+          ]
+        ],
+        "op": ">",
+        "than": 0,
+        "then": "Yes: a {i:my} vehicle needs a Smog Check for this in {i:cy}."
+      },
+      {
+        "if": [
+          [
+            1,
+            "i:my"
+          ],
+          [
+            1,
+            "f:gap"
+          ],
+          [
+            -1,
+            "i:cy"
+          ]
+        ],
+        "op": ">",
+        "than": 0,
+        "then": "Not yet: a {i:my} vehicle is still in the exemption for newer cars in {i:cy}."
+      },
+      {
+        "if": [
+          [
+            1,
+            "f:old"
+          ],
+          [
+            -1,
+            "i:my"
+          ]
+        ],
+        "op": ">",
+        "than": 0,
+        "then": "No: the program starts at model year {f:old} for this fuel, so a {i:my} vehicle is exempt."
+      },
+      {
+        "show": "f:n"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Do you need a smog check this year?",
+      "content": "<p>Fuel, event and model year settle it. Choose the fuel and what you are doing, then type the model year to see whether the check is due, how often it returns and what you pay while the car is exempt.</p><p>The DMV renewal notice has the last word, because the program also depends on where the car is registered. Look for the line \"Smog Certification Required\" or \"Smog Certification Required at a STAR station\".</p><p>There are two mistakes to avoid. Do not read \"eight years\" and sell a five-year-old car without a check, because the sale rule gives only four. And do not expect the gas-car break for a diesel: the state gives it none, so a 2026 diesel pickup can be called in from its first renewals.</p>"
+    },
+    {
+      "heading": "Which cars are exempt from a smog check?",
+      "content": "<p>Electric vehicles, gas cars of model year 1975 and older and diesels of 1997 and older are exempt for good, according to the <a href=\"https://www.bar.ca.gov/consumer/smog-check-program\">Bureau of Automotive Repair</a>.</p><figure class=\"diagram\"><img src=\"/assets/images/smog-check-diagram.webp\" alt=\"Diagram: model years of exemption from a California Smog Check. Gas and hybrid cars get 8 years at renewal and 4 at a sale; cars from another state and diesels get none. Electric cars, gas cars of 1975 and older and diesels of 1997 and older are outside the program.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>In 2027 a renewal calls in gas and hybrid cars of model year 2019 and older.</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>Vehicle</th><th>Renewal</th><th>Sale or change of owner</th><th>First registration from another state</th></tr></thead><tbody><tr><td>Gas, hybrid, flex-fuel, 1976 and newer</td><td>Yes, from the year \"model year plus 8\"</td><td>Yes, except the four newest model years</td><td>Yes</td></tr><tr><td>Gas and hybrid, 1975 and older</td><td>No</td><td>No</td><td>No</td></tr><tr><td>Diesel, 1998 and newer, up to 14,000 lb</td><td>Yes, from the start</td><td>Yes</td><td>Yes</td></tr><tr><td>Diesel, 1997 and older</td><td>No</td><td>No</td><td>No</td></tr><tr><td>Fully electric</td><td>No</td><td>No</td><td>No</td></tr></tbody></table></div><p>Hybrids are not exempt. The state added them in <a href=\"https://www.bar.ca.gov/pdf/smog-check-reference-guide.pdf\">January 2015</a>, and a <a href=\"/prius-mpg/\">Prius</a> follows the same calendar as a gas car. EPA lists 730 hybrid and plug-in hybrid versions of model years 2000 to 2019, all old enough for a renewal check in 2027 (our analysis of EPA data).</p><p>The class that joins in 2027 is model year 2019: 1,179 gas versions and 99 hybrid versions in the EPA list. If you live outside California, the rules differ a lot, and our <a href=\"/emissions-test-by-state/\">table of emissions tests by state</a> shows each program.</p>"
+    },
+    {
+      "heading": "How much does a smog check cost?",
+      "content": "<p>California has no price cap. The bureau says that inspection prices are <a href=\"https://www.bar.ca.gov/consumer/smog-check-program\">not regulated</a> and tells drivers to compare stations. The station must give you an estimate, and you must approve it before the inspection starts.</p><div class=\"scroll\"><table><thead><tr><th>What you may pay</th><th>Amount</th><th>Who sets it</th></tr></thead><tbody><tr><td>Inspection</td><td>Varies by station</td><td>The station</td></tr><tr><td>Certificate when the car passes</td><td>$8.25</td><td>The state</td></tr><tr><td>Smog abatement fee while a newer car is exempt</td><td>$20</td><td>DMV fee list</td></tr><tr><td>Smog transfer fee when a newer car is sold</td><td>$8</td><td>DMV fee list</td></tr></tbody></table></div><p>The exemption is not free. A gas car bought new pays the $20 abatement fee at seven renewals before its first check in year eight, $140 in all at today's fee (our arithmetic).</p><p>The fuel also decides how many checks you buy. Over 20 years of renewals a gas car needs seven (years 8 to 20), and a diesel needs ten. At the same station price, the diesel owner pays for three more inspections and three more certificates.</p><p>Ask for the full price on the phone: inspection, certificate and any retest. The $8.25 certificate comes on top. The abatement and transfer fees never go to the shop. You pay them to the DMV with the renewal or the title.</p><p>If the car fails, the state may help with the repair. The Consumer Assistance Program offers <a href=\"https://www.bar.ca.gov/cap/repair\">up to $1,450</a> for 1996 and newer vehicles and up to $1,100 for 1976 to 1995 models. Household income must be at or under 225% of the federal poverty level.</p>"
+    },
+    {
+      "heading": "What does the station test, and what is a STAR station?",
+      "content": "<p>For most 2000 and newer cars the station plugs into the on-board computer, and there is no tailpipe test. Older cars are measured at the tailpipe. Both get a visual and a functional check of the emissions parts, and the visit usually takes about 30 minutes.</p><p>A STAR station meets higher performance standards, and some cars may only be certified there. The state sends two groups, says its <a href=\"https://www.bar.ca.gov/pdf/smog-check-reference-guide.pdf\">reference guide</a>: cars that a statistical profile marks as likely to fail, and a random 2% of vehicles in the denser \"enhanced\" areas.</p><p>So a STAR notice does not mean that your car is dirty. A car in the random sample goes to STAR only because its number came up. Repairs can still be done elsewhere, but the certificate must come from the STAR station.</p><p>Three types of shop share the work. A test-and-repair station can inspect the car and fix it, a test-only station inspects and nothing else, and a STAR station can be either. For a car that runs well, the nearest or cheapest licensed shop is fine. For a car with the light on, start at a shop that also repairs, so you do not pay for a visit that can only end in a fail.</p>"
+    },
+    {
+      "heading": "Why can a new battery make a car fail?",
+      "content": "<p>Disconnecting the battery restarts the car's self-tests, called readiness monitors. The state says they <a href=\"https://www.bar.ca.gov/obd-test-reference\">must be rerun</a> after that, and a car with too many open monitors does not pass.</p><div class=\"scroll\"><table><thead><tr><th>Model year and fuel</th><th>Unfinished monitors allowed</th></tr></thead><tbody><tr><td>1996 to 1999, gas</td><td>Any one</td></tr><tr><td>2000 and newer, gas</td><td>Only the evaporative system</td></tr><tr><td>1998 to 2006, diesel</td><td>None</td></tr><tr><td>2007 and newer, diesel</td><td>Particulate filter and NMHC</td></tr></tbody></table></div><p>A cleared code does not help either. Since July 1, 2019, cars of model year 2010 and newer fail when a permanent trouble code is stored, even with the light off. The computer ignores that code only after 15 warm-up cycles and 200 miles.</p><p>That works out to 13 miles per warm-up. At 25 MPG and the California average of $5.178 a gallon, the 200 miles burn about $41 of gas (our arithmetic). Plan the <a href=\"/car-battery-replacement-cost/\">battery replacement</a> after the check, not the week before.</p>{{product:topdon-bt100-battery-tester}}<p>The check engine light is the simplest fail of all: lit with the engine running means no pass. The lamp must also light up with the key on and the engine off, so a dead bulb fails too. <a href=\"/how-oxygen-sensor-failure-causes-poor-gas-mileage/\">A weak oxygen sensor</a> can trigger it and use extra gas at the same time.</p>"
+    },
+    {
+      "heading": "Which models have known smog check problems?",
+      "content": "<p>The state keeps a public list of cars with known trouble in the computer test, such as a monitor that will not finish or a port that does not answer. We counted 114 entries in its main section, and Ford, BMW and Dodge with Ram make up 40% of them.</p><div class=\"scroll\"><table><thead><tr><th>Make</th><th>Entries on the state list (our count)</th><th>Examples</th></tr></thead><tbody><tr><td>Dodge and Ram</td><td>16</td><td>1999 to 2000 Caravan 3.0; 2014 to 2016 ProMaster diesel</td></tr><tr><td>Ford</td><td>15</td><td>2003 Focus; 2020 to 2022 Escape, gas and hybrid</td></tr><tr><td>BMW</td><td>15</td><td>323i built June 1999 to July 2000</td></tr><tr><td>Chevrolet</td><td>9</td><td>2001 Silverado and Tahoe; 2018 Equinox 2.0</td></tr><tr><td>GMC</td><td>7</td><td>2000 to 2005 Sierra and Yukon, federal version</td></tr><tr><td>Mazda</td><td>5</td><td>2000 MPV; 2003 to 2005 Mazda 6</td></tr><tr><td>Toyota and Lexus</td><td>4</td><td>All 2000 to 2006 Toyotas; 2007 Highlander Hybrid and RX400 Hybrid</td></tr></tbody></table></div><p>The newest cars are on it too. All 2026 and 2027 models use a newer data standard that the current test device cannot read, so the software <a href=\"https://www.bar.ca.gov/obd-test-reference\">skips the computer test</a> for now. That matters for cars arriving from another state, since a new California car has years to go.</p><p>A second section has 40 entries for cars that cannot clear a permanent code, including the 2017 to 2019 Chrysler Pacifica Hybrid. If your car appears there, ask the dealer about a recall or an extended warranty before you pay for a repair.</p>{{product:veepeak-obdcheck-ble-plus}}"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>The rules come from the Bureau of Automotive Repair program page, its OBD test reference and its reference guide, and the fees from the DMV fee list. We read all of them on January 1, 2027.</p><p>We counted the rows of two tables in the OBD reference, by make as printed there. An entry can cover one model or a whole brand, so the count shows how often a make is named, not how many cars fail. Model counts come from the EPA and DOE fuel economy file, copy of November 29, 2026.</p><p>The 20-year count assumes one renewal a year and a check every second year: years 8, 10, 12, 14, 16, 18 and 20 for gas. Missing here: a state figure for the average inspection price, which we did not find, and the county and ZIP code limits of the program. Rules change, so trust your DMV notice first.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/smog-check-infographic.webp",
+    "width": 1200,
+    "height": 3136,
+    "alt": "Infographic: California Smog Check in numbers. First renewal check 8 years after the model year, 4 newest model years exempt at a sale, electric cars always exempt. State fees: $8.25 certificate, $20 smog abatement, $8 smog transfer. State list of models with known test problems: 114 entries, Dodge and Ram 16, Ford 15, BMW 15.",
+    "caption": "California Smog Check exemptions, state fees, battery reset and flagged models, read January 1, 2027."
+  },
+  "faqs": [
+    {
+      "question": "Who pays for the smog check when a car is sold?",
+      "answer": "The seller. California asks the seller to have the check done before the sale and to hand the buyer the certificate. For the four newest model years there is no check, and the new owner pays an $8 smog transfer fee to the DMV."
+    },
+    {
+      "question": "Does a car from another state need a smog check?",
+      "answer": "Yes, if it is a gas car of model year 1976 or newer, or a diesel of 1998 or newer up to 14,000 pounds. The state guide asks for it at the first California registration, and the newer-car exemption for renewals does not apply there."
+    },
+    {
+      "question": "Do motorcycles need a smog check in California?",
+      "answer": "No. The Bureau of Automotive Repair lists motorcycles among the vehicles that do not need one, next to electric vehicles and diesels with a gross weight rating over 14,000 pounds."
+    },
+    {
+      "question": "Do I need a smog check if my hybrid runs on electricity most days?",
+      "answer": "Yes. A plug-in or regular hybrid has a gas engine, so it follows the gas-car calendar: none for the first eight model years at renewal, then every other year. Only a fully electric vehicle is exempt."
+    },
+    {
+      "question": "Is it legal to remove emissions parts to pass or to save fuel?",
+      "answer": "No. Federal law prohibits tampering with emissions controls and selling parts that defeat them, says the EPA. The California check also includes a visual inspection and, since July 2021, a test for illegally modified engine software."
+    }
+  ],
+  "sources": [
+    {
+      "name": "California Bureau of Automotive Repair: Smog Check Program",
+      "url": "https://www.bar.ca.gov/consumer/smog-check-program"
+    },
+    {
+      "name": "California BAR: On-Board Diagnostic Test Reference",
+      "url": "https://www.bar.ca.gov/obd-test-reference"
+    },
+    {
+      "name": "California BAR: Smog Check Reference Guide",
+      "url": "https://www.bar.ca.gov/pdf/smog-check-reference-guide.pdf"
+    },
+    {
+      "name": "California BAR: repair assistance",
+      "url": "https://www.bar.ca.gov/cap/repair"
+    },
+    {
+      "name": "California DMV: registration and service fees",
+      "url": "https://www.dmv.ca.gov/portal/vehicle-registration/registration-fees/"
+    },
+    {
+      "name": "EPA: defeat devices and tampering",
+      "url": "https://www.epa.gov/enforcement/national-enforcement-and-compliance-initiative-stopping-aftermarket-defeat-devices"
+    },
+    {
+      "name": "EPA and DOE fuel economy data",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "Get Eco Driver arithmetic"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/smog-check-infographic.webp",
+  "slug": "smog-check",
+  "kicker": "Smog Check",
+  "title": "California Smog Check, in numbers",
+  "subtitle": "Who needs one, what it costs and why a new battery can delay it.",
+  "hero": {
+    "value": "+8",
+    "label": "years after the model year: first check at renewal",
+    "note": "A 2020 car is first checked at renewal in 2028."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Who is exempt",
+      "icon": "check",
+      "columns": [
+        "Vehicle",
+        "Exempt"
+      ],
+      "rows": [
+        [
+          "Fully electric",
+          "Always"
+        ],
+        [
+          "Gas or hybrid, renewal",
+          "First 8 model years"
+        ],
+        [
+          "Gas or hybrid, sale",
+          "4 newest model years"
+        ],
+        [
+          "Gas, 1975 and older",
+          "Always"
+        ],
+        [
+          "Diesel",
+          "Only 1997 and older"
+        ]
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "The fees the state sets",
+      "icon": "dollar",
+      "tone": "amber",
+      "items": [
+        {
+          "value": "$8.25",
+          "label": "certificate after a pass"
+        },
+        {
+          "value": "$20",
+          "label": "smog abatement fee while exempt"
+        },
+        {
+          "value": "$8",
+          "label": "smog transfer fee on a sale"
+        }
+      ],
+      "note": "The state does not regulate the inspection price."
+    },
+    {
+      "type": "steps",
+      "title": "After a new battery or a repair",
+      "icon": "bolt",
+      "items": [
+        {
+          "title": "The self-tests reset",
+          "text": "Readiness monitors must run again after a battery disconnect.",
+          "icon": "info"
+        },
+        {
+          "title": "Drive before you book",
+          "text": "Stored permanent codes are ignored after 15 warm-ups and 200 miles.",
+          "icon": "clock"
+        },
+        {
+          "title": "Know the limit",
+          "text": "A 2000 or newer gas car may have only the evaporative monitor open.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Models with known test problems",
+      "icon": "car",
+      "tone": "blue",
+      "unit": "",
+      "max": 18,
+      "items": [
+        {
+          "label": "Dodge and Ram",
+          "value": 16,
+          "text": "16"
+        },
+        {
+          "label": "Ford",
+          "value": 15,
+          "text": "15"
+        },
+        {
+          "label": "BMW",
+          "value": 15,
+          "text": "15"
+        },
+        {
+          "label": "Chevrolet",
+          "value": 9,
+          "text": "9"
+        },
+        {
+          "label": "GMC",
+          "value": 7,
+          "text": "7"
+        },
+        {
+          "label": "Mazda",
+          "value": 5,
+          "text": "5"
+        },
+        {
+          "label": "Toyota and Lexus",
+          "value": 4,
+          "text": "4"
+        }
+      ],
+      "note": "Entries on the state list, 114 in total (our count)."
+    }
+  ],
+  "sources": [
+    "California Bureau of Automotive Repair: program page, OBD test reference, reference guide",
+    "California DMV fee list",
+    "All read January 1, 2027"
+  ]
+}

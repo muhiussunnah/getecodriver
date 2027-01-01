@@ -1,0 +1,90 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/colorado-emissions-test-infographic.webp",
+  "slug": "colorado-emissions-test",
+  "kicker": "Front Range drivers",
+  "title": "Colorado emissions test in 2027",
+  "subtitle": "Who needs one, when, and what it costs.",
+  "hero": {
+    "value": "$35",
+    "label": "for a gas or hybrid car, every two years",
+    "note": "The fee was $25 until March 2, 2026."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Model years in 2027",
+      "icon": "info",
+      "columns": [
+        "Fuel",
+        "Exempt",
+        "Tested"
+      ],
+      "rows": [
+        [
+          "Gas, hybrid",
+          "2022 and newer",
+          "2020 and older"
+        ],
+        [
+          "Light diesel",
+          "2025 and newer",
+          "2023 and older"
+        ],
+        [
+          "Electric",
+          "All",
+          "Never"
+        ]
+      ],
+      "note": "Gas 2021 and diesel 2024: only when the car changes owner."
+    },
+    {
+      "type": "steps",
+      "title": "Which test does a gas car get?",
+      "icon": "gauge",
+      "tone": "blue",
+      "items": [
+        {
+          "title": "8 to 11 model years old",
+          "text": "A cable reads the computer of the car (OBD)."
+        },
+        {
+          "title": "12 years old, back to 1982",
+          "text": "The car drives on a treadmill for four minutes (I/M 240)."
+        },
+        {
+          "title": "1976 to 1981",
+          "text": "Two-speed idle test, every year, $20."
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "If the car fails",
+      "icon": "wrench",
+      "tone": "amber",
+      "items": [
+        {
+          "value": "$0",
+          "label": "for the first retest"
+        },
+        {
+          "value": "$715",
+          "label": "of repairs before a waiver is possible"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "RapidScreen",
+      "icon": "car",
+      "text": "Two clean roadside readings, at least 60 days before your renewal month, replace the station visit.",
+      "tone": "green"
+    }
+  ],
+  "sources": [
+    "Colorado DMV, emissions requirements 2027",
+    "Air Care Colorado, read January 1, 2027"
+  ]
+}

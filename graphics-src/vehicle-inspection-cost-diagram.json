@@ -1,0 +1,94 @@
+{
+  "file": "../assets/images/vehicle-inspection-cost-diagram.webp",
+  "slug": "vehicle-inspection-cost",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Vehicle inspection cost",
+  "title": "From $0 to $84.50 a year",
+  "subtitle": "Top legal inspection fee for a gas car, averaged per year. A selection of areas (our arithmetic).",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Average a year",
+          "unit": "",
+          "max": 100,
+          "items": [
+            {
+              "label": "Las Vegas area",
+              "value": 84.5,
+              "text": "$84.50",
+              "tone": "warn"
+            },
+            {
+              "label": "New York City area",
+              "value": 37,
+              "text": "$37.00",
+              "tone": "teal"
+            },
+            {
+              "label": "Massachusetts",
+              "value": 35,
+              "text": "$35.00",
+              "tone": "teal"
+            },
+            {
+              "label": "Northern Virginia",
+              "value": 35,
+              "text": "$35.00",
+              "tone": "teal"
+            },
+            {
+              "label": "N. Carolina test area",
+              "value": 30,
+              "text": "$30.00",
+              "tone": "teal"
+            },
+            {
+              "label": "Rhode Island",
+              "value": 27.5,
+              "text": "$27.50",
+              "tone": "teal"
+            },
+            {
+              "label": "Hawaii",
+              "value": 25.75,
+              "text": "$25.75",
+              "tone": "teal"
+            },
+            {
+              "label": "Metro Atlanta",
+              "value": 25,
+              "text": "$25.00",
+              "tone": "teal"
+            },
+            {
+              "label": "West Virginia",
+              "value": 9.5,
+              "text": "$9.50",
+              "tone": "ok"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "title": "Free",
+          "items": [
+            {
+              "value": "$0",
+              "label": "in Delaware, at state stations in New Jersey, and in the test areas of Illinois and Ohio",
+              "tone": "ok"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        7,
+        3
+      ]
+    }
+  ],
+  "source": "State fee pages and laws, read January 1, 2027"
+}

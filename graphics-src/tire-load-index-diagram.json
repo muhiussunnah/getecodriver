@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/tire-load-index-diagram.webp",
+  "slug": "tire-load-index",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Load index 99",
+  "title": "One load index, two different loads",
+  "subtitle": "What a single metric tire marked 99 carries at each cold pressure",
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Pounds per tire",
+      "unit": "",
+      "max": 2000,
+      "items": [
+        {
+          "label": "Standard load, 33 psi",
+          "value": 1598,
+          "text": "1,598 lb",
+          "tone": "teal"
+        },
+        {
+          "label": "Standard load, 35 psi",
+          "value": 1653,
+          "text": "1,653 lb",
+          "tone": "teal"
+        },
+        {
+          "label": "Standard load, 36 psi",
+          "value": 1709,
+          "text": "1,709 lb",
+          "tone": "teal"
+        },
+        {
+          "label": "Extra load, 33 psi",
+          "value": 1422,
+          "text": "1,422 lb",
+          "tone": "warn"
+        },
+        {
+          "label": "Extra load, 35 psi",
+          "value": 1466,
+          "text": "1,466 lb",
+          "tone": "warn"
+        },
+        {
+          "label": "Extra load, 36 psi",
+          "value": 1521,
+          "text": "1,521 lb",
+          "tone": "warn"
+        },
+        {
+          "label": "Extra load, 42 psi",
+          "value": 1709,
+          "text": "1,709 lb",
+          "tone": "warn"
+        }
+      ]
+    }
+  ],
+  "source": "Metric load tables in Toyo Tires' load guide, 2017 edition."
+}

@@ -1,0 +1,173 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/amps-to-kw-infographic.webp",
+  "slug": "amps-to-kw",
+  "kicker": "EV charging math",
+  "title": "Amps to kW, and what 208 volts costs you",
+  "subtitle": "577 EV listings of model years 2026 and 2027, one formula.",
+  "hero": {
+    "value": "15.4%",
+    "label": "longer on a 208-volt public charger than on 240 volts at the same amps",
+    "note": "13.3% less power from the same current."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Amps to kW",
+      "icon": "layers",
+      "columns": [
+        "Current",
+        "120 V",
+        "208 V",
+        "240 V"
+      ],
+      "rows": [
+        [
+          "12 A",
+          "1.44 kW",
+          "2.50 kW",
+          "2.88 kW"
+        ],
+        [
+          "16 A",
+          "1.92 kW",
+          "3.33 kW",
+          "3.84 kW"
+        ],
+        [
+          "30 A",
+          "-",
+          "6.24 kW",
+          "7.20 kW"
+        ],
+        [
+          "32 A",
+          "-",
+          "6.66 kW",
+          "7.68 kW"
+        ],
+        [
+          "40 A",
+          "-",
+          "8.32 kW",
+          "9.60 kW"
+        ],
+        [
+          "48 A",
+          "-",
+          "9.98 kW",
+          "11.52 kW"
+        ],
+        [
+          "80 A",
+          "-",
+          "16.64 kW",
+          "19.20 kW"
+        ]
+      ],
+      "note": "Single-phase, power factor 1. kW = amps × volts ÷ 1,000."
+    },
+    {
+      "type": "bars",
+      "title": "Hours to add 100 miles at 30 amps, 208 volts",
+      "icon": "clock",
+      "unit": " h",
+      "max": 8.5,
+      "items": [
+        {
+          "label": "Tesla Model 3 RWD",
+          "value": 4.0,
+          "text": "4.0 h"
+        },
+        {
+          "label": "Chevy Bolt",
+          "value": 4.5,
+          "text": "4.5 h"
+        },
+        {
+          "label": "Hyundai Ioniq 5",
+          "value": 4.6,
+          "text": "4.6 h"
+        },
+        {
+          "label": "Ford Mach-E",
+          "value": 4.9,
+          "text": "4.9 h"
+        },
+        {
+          "label": "Chevy Equinox EV FWD",
+          "value": 5.0,
+          "text": "5.0 h"
+        },
+        {
+          "label": "Cadillac LYRIQ",
+          "value": 5.9,
+          "text": "5.9 h"
+        },
+        {
+          "label": "Chevy Silverado EV WT",
+          "value": 7.7,
+          "text": "7.7 h"
+        }
+      ],
+      "note": "From the EPA combined kWh per 100 miles of each version."
+    },
+    {
+      "type": "stats",
+      "title": "From empty to full in 10 hours",
+      "icon": "moon",
+      "items": [
+        {
+          "value": "4 of 577",
+          "label": "EVs at 30 A, 208 V"
+        },
+        {
+          "value": "10 of 577",
+          "label": "EVs at 30 A, 240 V"
+        },
+        {
+          "value": "190 of 577",
+          "label": "EVs at 48 A, 208 V"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "What 150 kW needs in amps",
+      "icon": "shield",
+      "left": {
+        "title": "At 400 volts",
+        "icon": "alert",
+        "tone": "amber",
+        "value": "375 A",
+        "caption": "Direct current",
+        "points": [
+          "150,000 ÷ 400"
+        ]
+      },
+      "right": {
+        "title": "At 800 volts",
+        "icon": "check",
+        "tone": "green",
+        "value": "187.5 A",
+        "caption": "Direct current",
+        "points": [
+          "150,000 ÷ 800"
+        ]
+      }
+    },
+    {
+      "type": "fact",
+      "title": "The 125% rule",
+      "icon": "law",
+      "tone": "red",
+      "text": "EV charging is a continuous load. A 32-amp charger needs a 40-amp breaker. An electrician sizes the circuit."
+    }
+  ],
+  "sources": [
+    "EPA and DOE fuel economy data, copy of November 29, 2026",
+    "DOE motor load fact sheet; Federal Workplace Charging Program Guide",
+    "23 CFR 680.106 (eCFR); AFDC charging stations page",
+    "Get Eco Driver arithmetic and analysis"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "file": "../assets/images/ct-emissions-testing-diagram.webp",
+  "slug": "ct-emissions-testing",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "CT emissions testing",
+  "title": "A failed and late test costs three times as much",
+  "subtitle": "Test fees and late fee in one two-year cycle, repairs not included.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "What you pay",
+          "unit": "",
+          "max": 70,
+          "items": [
+            {
+              "label": "Pass on time",
+              "value": 20,
+              "text": "$20",
+              "tone": "ok"
+            },
+            {
+              "label": "Fail, free retest",
+              "value": 20,
+              "text": "$20",
+              "tone": "ok"
+            },
+            {
+              "label": "Pass late",
+              "value": 40,
+              "text": "$40",
+              "tone": "warn"
+            },
+            {
+              "label": "Fail twice",
+              "value": 40,
+              "text": "$40",
+              "tone": "warn"
+            },
+            {
+              "label": "Fail, late retest",
+              "value": 60,
+              "text": "$60",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "title": "Cost waiver",
+          "items": [
+            {
+              "value": "$1,137",
+              "label": "of certified repairs is the minimum for it in 2027",
+              "tone": "teal"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        6,
+        4
+      ]
+    }
+  ],
+  "source": "ctemissions.com and Connecticut DMV, read January 1, 2027"
+}

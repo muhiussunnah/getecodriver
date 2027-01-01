@@ -1,0 +1,63 @@
+{
+  "file": "../assets/images/hybrid-battery-warning-light-diagram.webp",
+  "slug": "hybrid-battery-warning-light",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Owner reports to NHTSA",
+  "title": "Which hybrids show the warning in owner reports",
+  "subtitle": "924 complaints name a hybrid warning light or message. Counts, not failure rates.",
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Complaints that name the warning, model years 2010-2026",
+      "unit": "",
+      "max": 310,
+      "items": [
+        {
+          "label": "Hyundai Sonata Hybrid",
+          "value": 261,
+          "text": "261",
+          "tone": "warn"
+        },
+        {
+          "label": "Kia Optima Hybrid",
+          "value": 111,
+          "text": "111",
+          "tone": "teal"
+        },
+        {
+          "label": "Chrysler Pacifica Hybrid",
+          "value": 107,
+          "text": "107",
+          "tone": "teal"
+        },
+        {
+          "label": "Jeep Grand Cherokee 4xe",
+          "value": 96,
+          "text": "96",
+          "tone": "teal"
+        },
+        {
+          "label": "Toyota Prius",
+          "value": 95,
+          "text": "95",
+          "tone": "teal"
+        },
+        {
+          "label": "Toyota Prius v",
+          "value": 45,
+          "text": "45",
+          "tone": "teal"
+        },
+        {
+          "label": "Kia Sorento Hybrid",
+          "value": 31,
+          "text": "31",
+          "tone": "teal"
+        }
+      ]
+    }
+  ],
+  "source": "NHTSA complaint data, read January 1, 2027. Get Eco Driver count."
+}

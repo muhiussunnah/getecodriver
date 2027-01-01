@@ -1,0 +1,1750 @@
+{
+  "slug": "ct-emissions-testing",
+  "title": "CT Emissions Testing: $20 Fee, Exempt Years and Late Rules",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "description": "CT emissions testing costs $20 every two years. In 2027 it covers model years 2003 to 2023. See your next due year, the late fee and the $1,137 waiver rule.",
+  "datePublished": "2027-03-03T04:08:00+00:00",
+  "dateModified": "2027-03-03T04:08:00+00:00",
+  "readTime": "7 min read",
+  "products": [
+    {
+      "key": "veepeak-obdcheck-ble-plus",
+      "score": 9.4,
+      "bestFor": "Seeing why the warning light is on before you pay for a test"
+    },
+    {
+      "key": "topdon-bt100-battery-tester",
+      "score": 9.0,
+      "bestFor": "Checking an old battery well before the due date"
+    },
+    {
+      "key": "autel-maxicom-mk808s",
+      "score": 8.9
+    },
+    {
+      "key": "crc-maf-sensor-cleaner",
+      "score": 8.6
+    }
+  ],
+  "intro": "<p>CT emissions testing costs $20 every two years and covers the whole state. In 2027 it applies to gas, hybrid and diesel cars of model years 2003 to 2023, and full electric cars are exempt.</p><p>A lit check engine light is an automatic fail. {{link:veepeak-obdcheck-ble-plus|A plug-in code reader}} shows the cause before you drive to the test center. All rules here were read on January 1, 2027, and the state changes them.</p>",
+  "directAnswer": "Connecticut tests most cars every two years for $20, starting when the car is four model years old. In 2027 that means model years 2003 to 2023, according to the exemption list of the state program. Full electric cars are exempt and hybrids are not. Testing more than 30 days late adds a $20 late fee, and a failed car gets one free retest within 60 days.",
+  "keyTakeaways": [
+    "<b>Fee:</b> $20 per test, with no county exceptions.",
+    "<b>Tested in 2027:</b> model years 2003 to 2023, hybrids and plug-in hybrids included.",
+    "<b>Late test:</b> 12 months late costs $40 for 12 months of cover, $3.33 a month against $0.83 on time (our arithmetic).",
+    "<b>Waiver:</b> the 2027 minimum is $1,137 of certified repairs, the price of 57 tests.",
+    "<b>New cars pay too:</b> a $40 fee at first registration, so 25 years add up to $260 (our arithmetic)."
+  ],
+  "calculator": "data-tool",
+  "calculatorOptions": {
+    "title": "CT emissions test cost and due-date tool",
+    "help": "Pick the model year and what happens at the test center. Enter how late you are and how far you drive.",
+    "levels": [
+      "Model year",
+      "What happens"
+    ],
+    "rows": [
+      {
+        "k": [
+          "2027",
+          "No test needed"
+        ],
+        "b": "Exempt in 2027",
+        "y": "2031",
+        "c": 0,
+        "v": 0,
+        "a": 0,
+        "m": "A 2027 model is too young. Its first test comes in 2031."
+      },
+      {
+        "k": [
+          "2026",
+          "No test needed"
+        ],
+        "b": "Exempt in 2027",
+        "y": "2030",
+        "c": 0,
+        "v": 0,
+        "a": 1,
+        "m": "A 2026 model is too young. Its first test comes in 2030."
+      },
+      {
+        "k": [
+          "2025",
+          "No test needed"
+        ],
+        "b": "Exempt in 2027",
+        "y": "2029",
+        "c": 0,
+        "v": 0,
+        "a": 2,
+        "m": "A 2025 model is too young. Its first test comes in 2029."
+      },
+      {
+        "k": [
+          "2024",
+          "No test needed"
+        ],
+        "b": "Exempt in 2027",
+        "y": "2028",
+        "c": 0,
+        "v": 0,
+        "a": 3,
+        "m": "A 2024 model is too young. Its first test comes in 2028."
+      },
+      {
+        "k": [
+          "2023",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 4,
+        "w": 1
+      },
+      {
+        "k": [
+          "2023",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 4,
+        "w": 1
+      },
+      {
+        "k": [
+          "2023",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 4,
+        "w": 1
+      },
+      {
+        "k": [
+          "2023",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 4,
+        "w": 1
+      },
+      {
+        "k": [
+          "2023",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 4,
+        "w": 1
+      },
+      {
+        "k": [
+          "2022",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 5,
+        "w": 1
+      },
+      {
+        "k": [
+          "2022",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 5,
+        "w": 1
+      },
+      {
+        "k": [
+          "2022",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 5,
+        "w": 1
+      },
+      {
+        "k": [
+          "2022",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 5,
+        "w": 1
+      },
+      {
+        "k": [
+          "2022",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 5,
+        "w": 1
+      },
+      {
+        "k": [
+          "2021",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 6,
+        "w": 1
+      },
+      {
+        "k": [
+          "2021",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 6,
+        "w": 1
+      },
+      {
+        "k": [
+          "2021",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 6,
+        "w": 1
+      },
+      {
+        "k": [
+          "2021",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 6,
+        "w": 1
+      },
+      {
+        "k": [
+          "2021",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 6,
+        "w": 1
+      },
+      {
+        "k": [
+          "2020",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 7,
+        "w": 1
+      },
+      {
+        "k": [
+          "2020",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 7,
+        "w": 1
+      },
+      {
+        "k": [
+          "2020",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 7,
+        "w": 1
+      },
+      {
+        "k": [
+          "2020",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 7,
+        "w": 1
+      },
+      {
+        "k": [
+          "2020",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 7,
+        "w": 1
+      },
+      {
+        "k": [
+          "2019",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 8
+      },
+      {
+        "k": [
+          "2019",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 8
+      },
+      {
+        "k": [
+          "2019",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 8
+      },
+      {
+        "k": [
+          "2019",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 8
+      },
+      {
+        "k": [
+          "2019",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 8
+      },
+      {
+        "k": [
+          "2018",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 9
+      },
+      {
+        "k": [
+          "2018",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 9
+      },
+      {
+        "k": [
+          "2018",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 9
+      },
+      {
+        "k": [
+          "2018",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 9
+      },
+      {
+        "k": [
+          "2018",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 9
+      },
+      {
+        "k": [
+          "2017",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 10
+      },
+      {
+        "k": [
+          "2017",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 10
+      },
+      {
+        "k": [
+          "2017",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 10
+      },
+      {
+        "k": [
+          "2017",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 10
+      },
+      {
+        "k": [
+          "2017",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 10
+      },
+      {
+        "k": [
+          "2016",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 11
+      },
+      {
+        "k": [
+          "2016",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 11
+      },
+      {
+        "k": [
+          "2016",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 11
+      },
+      {
+        "k": [
+          "2016",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 11
+      },
+      {
+        "k": [
+          "2016",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 11
+      },
+      {
+        "k": [
+          "2015",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 12
+      },
+      {
+        "k": [
+          "2015",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 12
+      },
+      {
+        "k": [
+          "2015",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 12
+      },
+      {
+        "k": [
+          "2015",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 12
+      },
+      {
+        "k": [
+          "2015",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 12
+      },
+      {
+        "k": [
+          "2014",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 13
+      },
+      {
+        "k": [
+          "2014",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 13
+      },
+      {
+        "k": [
+          "2014",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 13
+      },
+      {
+        "k": [
+          "2014",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 13
+      },
+      {
+        "k": [
+          "2014",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 13
+      },
+      {
+        "k": [
+          "2013",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 14
+      },
+      {
+        "k": [
+          "2013",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 14
+      },
+      {
+        "k": [
+          "2013",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 14
+      },
+      {
+        "k": [
+          "2013",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 14
+      },
+      {
+        "k": [
+          "2013",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 14
+      },
+      {
+        "k": [
+          "2012",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 15
+      },
+      {
+        "k": [
+          "2012",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 15
+      },
+      {
+        "k": [
+          "2012",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 15
+      },
+      {
+        "k": [
+          "2012",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 15
+      },
+      {
+        "k": [
+          "2012",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 15
+      },
+      {
+        "k": [
+          "2011",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 16
+      },
+      {
+        "k": [
+          "2011",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 16
+      },
+      {
+        "k": [
+          "2011",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 16
+      },
+      {
+        "k": [
+          "2011",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 16
+      },
+      {
+        "k": [
+          "2011",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 16
+      },
+      {
+        "k": [
+          "2010",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 17
+      },
+      {
+        "k": [
+          "2010",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 17
+      },
+      {
+        "k": [
+          "2010",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 17
+      },
+      {
+        "k": [
+          "2010",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 17
+      },
+      {
+        "k": [
+          "2010",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 17
+      },
+      {
+        "k": [
+          "2009",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 18
+      },
+      {
+        "k": [
+          "2009",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 18
+      },
+      {
+        "k": [
+          "2009",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 18
+      },
+      {
+        "k": [
+          "2009",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 18
+      },
+      {
+        "k": [
+          "2009",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 18
+      },
+      {
+        "k": [
+          "2008",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 19
+      },
+      {
+        "k": [
+          "2008",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 19
+      },
+      {
+        "k": [
+          "2008",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 19
+      },
+      {
+        "k": [
+          "2008",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 19
+      },
+      {
+        "k": [
+          "2008",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 19
+      },
+      {
+        "k": [
+          "2007",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 20
+      },
+      {
+        "k": [
+          "2007",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 20
+      },
+      {
+        "k": [
+          "2007",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 20
+      },
+      {
+        "k": [
+          "2007",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 20
+      },
+      {
+        "k": [
+          "2007",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 20
+      },
+      {
+        "k": [
+          "2006",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 21
+      },
+      {
+        "k": [
+          "2006",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 21
+      },
+      {
+        "k": [
+          "2006",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 21
+      },
+      {
+        "k": [
+          "2006",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 21
+      },
+      {
+        "k": [
+          "2006",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 21
+      },
+      {
+        "k": [
+          "2005",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 22
+      },
+      {
+        "k": [
+          "2005",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 22
+      },
+      {
+        "k": [
+          "2005",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 22
+      },
+      {
+        "k": [
+          "2005",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 22
+      },
+      {
+        "k": [
+          "2005",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 22
+      },
+      {
+        "k": [
+          "2004",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 23
+      },
+      {
+        "k": [
+          "2004",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 23
+      },
+      {
+        "k": [
+          "2004",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 23
+      },
+      {
+        "k": [
+          "2004",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 23
+      },
+      {
+        "k": [
+          "2004",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2028",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 23
+      },
+      {
+        "k": [
+          "2003",
+          "Pass on time, or up to 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 1,
+        "L": 0,
+        "o": 1,
+        "a": 24
+      },
+      {
+        "k": [
+          "2003",
+          "Pass more than 30 days late"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 1,
+        "L": 1,
+        "o": 1,
+        "a": 24
+      },
+      {
+        "k": [
+          "2003",
+          "Fail, then pass the free retest within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 20,
+        "v": 2,
+        "L": 0,
+        "o": 1,
+        "a": 24
+      },
+      {
+        "k": [
+          "2003",
+          "Fail twice, then pass within 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 40,
+        "v": 3,
+        "L": 0,
+        "o": 1,
+        "a": 24
+      },
+      {
+        "k": [
+          "2003",
+          "Fail, then pass after more than 60 days"
+        ],
+        "b": "Tested every two years",
+        "y": "2027",
+        "c": 60,
+        "v": 2,
+        "L": 1,
+        "o": 1,
+        "a": 24
+      },
+      {
+        "k": [
+          "2002",
+          "No test needed"
+        ],
+        "b": "Exempt in 2027",
+        "y": "none",
+        "c": 0,
+        "v": 0,
+        "a": 25,
+        "m": "Two state pages differ here: the program list exempts 2002 and older, the DMV page 2001 and older. Look up the due date first."
+      },
+      {
+        "k": [
+          "2001",
+          "No test needed"
+        ],
+        "b": "Exempt in 2027",
+        "y": "none",
+        "c": 0,
+        "v": 0,
+        "a": 26,
+        "m": "The car is past the last tested model year."
+      },
+      {
+        "k": [
+          "2000",
+          "No test needed"
+        ],
+        "b": "Exempt in 2027",
+        "y": "none",
+        "c": 0,
+        "v": 0,
+        "a": 27,
+        "m": "The car is past the last tested model year."
+      },
+      {
+        "k": [
+          "Any electric car",
+          "No test needed"
+        ],
+        "b": "Exempt",
+        "y": "none",
+        "c": 0,
+        "v": 0,
+        "m": "Full electric cars are exempt in every model year. Hybrids are not."
+      }
+    ],
+    "start": [
+      "2023",
+      "Pass on time, or up to 30 days late"
+    ],
+    "note": "Connecticut rules read January 1, 2027, for gas cars, hybrids and diesels up to 10,000 pounds. The next test year assumes that the car has kept its first schedule. The due-date lookup of the state has the final date.",
+    "inputs": [
+      {
+        "id": "m",
+        "label": "Months after the due date (used for a late test)",
+        "value": 6,
+        "step": "1",
+        "min": 0,
+        "max": 60
+      },
+      {
+        "id": "mi",
+        "label": "Miles a year",
+        "value": 12000,
+        "step": "500",
+        "min": 0,
+        "max": 100000
+      }
+    ],
+    "outs": [
+      {
+        "id": "b",
+        "label": "rule in 2027",
+        "text": "f:b"
+      },
+      {
+        "id": "y",
+        "label": "next test on the standard cycle",
+        "text": "f:y"
+      },
+      {
+        "id": "c",
+        "label": "test and late fees for this cycle",
+        "sum": [
+          [
+            1,
+            "f:c"
+          ]
+        ],
+        "digits": 0,
+        "pre": "$"
+      },
+      {
+        "id": "x",
+        "label": "months you get beyond the one-year minimum",
+        "sum": [
+          [
+            12,
+            "f:o"
+          ],
+          [
+            -1,
+            "f:L",
+            "i:m"
+          ]
+        ],
+        "digits": 0,
+        "floor0": true
+      },
+      {
+        "id": "nx",
+        "label": "months from that test to the next one",
+        "sum": [
+          [
+            12,
+            "f:o"
+          ],
+          [
+            1,
+            "o:x"
+          ]
+        ],
+        "digits": 0
+      },
+      {
+        "id": "pm",
+        "label": "fees per month until the next test",
+        "sum": [
+          [
+            1,
+            "f:c",
+            "/o:nx"
+          ]
+        ],
+        "digits": 2,
+        "pre": "$"
+      },
+      {
+        "id": "od",
+        "label": "estimated miles on the car in 2027",
+        "sum": [
+          [
+            1,
+            "f:a",
+            "i:mi"
+          ]
+        ],
+        "digits": 0
+      }
+    ],
+    "lines": [
+      {
+        "if": [
+          [
+            80000,
+            "f:w"
+          ],
+          [
+            -1,
+            "f:a",
+            "i:mi",
+            "f:w"
+          ]
+        ],
+        "op": ">",
+        "than": 0,
+        "then": "The car is under 8 years and 80,000 miles, so the federal warranty on the catalytic converter and the engine computer may still apply.",
+        "else": "The car is past 80,000 miles, so the 8-year, 80,000-mile federal emissions warranty no longer applies."
+      },
+      {
+        "show": "f:m"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "When is your car due, and what will you pay?",
+      "content": "<p>Choose the model year and what happens at the test center, from a clean pass to a late retest. The tool adds the test and late fees, and it shows how many months you get before the next test. A 2023 car has its first test in 2027, and a 2022 car on its first schedule has its next one in 2028.</p><p>It also estimates the mileage of the car. That number matters if it fails, because the long federal emissions warranty ends at 8 years or 80,000 miles. For the exact day, use the postcard from the state, which is sent at least 45 days ahead, or the due-date lookup on ctemissions.com.</p>"
+    },
+    {
+      "heading": "What does a CT emissions test cost if you pass, fail or come late?",
+      "content": "<p>A pass costs $20, and so does a failure that you fix in time, because the first retest is free. The bill grows to $60 when you fail and return after 60 days: the first test, a second paid test and the late fee.</p><figure class=\"diagram\"><img src=\"/assets/images/ct-emissions-testing-diagram.webp\" alt=\"Diagram: test and late fees in one Connecticut emissions cycle. Pass on time $20, fail and pass the free retest $20, pass late $40, fail twice and pass $40, fail and pass after 60 days $60. The cost waiver needs at least $1,137 of certified repairs in 2027.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Repairs and time off work are not included.</figcaption></figure><p>The late fee does not go to the test center. The DMV bills it by mail, and you pay it separately from the registration. New cars do not escape the program entirely either: the state charges <a href=\"https://ctemissions.com/Content/MiscellaneousFAQs\">a $40 administrative fee</a> when a car up to four model years old is first registered in Connecticut.</p><p>Put together, a gas car pays $40 at the start and 11 tests by year 24, or $260 over 25 years. That is $10.40 a year (our arithmetic at today's fees).</p>"
+    },
+    {
+      "heading": "Which cars does Connecticut test in 2027?",
+      "content": "<p>Model years 2003 to 2023. The <a href=\"https://ctemissions.com/Content/ExemptVehicles\">exemption list</a> of the program frees cars younger than four model years and, at the old end, 2002 and older.</p><div class=\"scroll\"><table><thead><tr><th>Car</th><th>In 2027</th><th>Note</th></tr></thead><tbody><tr><td>Model years 2024 to 2027</td><td>Exempt</td><td>Younger than four model years</td></tr><tr><td>Model years 2003 to 2023</td><td>Tested</td><td>Every two years, gas, hybrid and diesel</td></tr><tr><td>Model years 2002 and older</td><td>Exempt</td><td>The DMV page says 2001</td></tr><tr><td>Full electric cars</td><td>Exempt</td><td>All model years</td></tr><tr><td>Vehicles of 10,001 pounds GVWR or more</td><td>Exempt</td><td>Rated weight, not curb weight</td></tr><tr><td>Motorcycles and farm vehicles</td><td>Exempt</td><td>All model years</td></tr></tbody></table></div><p>Two official pages differ here. The DMV overview says \"2001 and older\", while the program list says 2002 and older. If you own a 2002 car, look up its due date before you pay for a test. Cars from 2001 are free on both lists, so the doubt is about one model year only.</p><p>Nearly every car in that range gets the plug-in test: a cable reads the computer for stored faults, and the inspector checks that the catalytic converter is there. Trucks and vans with a rated weight of 8,501 to 10,000 pounds can get another test. In that weight group only, gas models up to 2007 run a two-speed idle test with a gas cap check, and diesels up to 2006 get a smoke test, which not every center offers.</p><p>Unlike many states, Connecticut has no free counties. Our <a href=\"/emissions-test-by-state/\">state-by-state emissions table</a> shows where testing covers only some areas, and the <a href=\"/colorado-emissions-test/\">Colorado rules</a> are a good example.</p>"
+    },
+    {
+      "heading": "How does a late test shorten your next cycle?",
+      "content": "<p>A late test keeps the old clock running. The state gives you <a href=\"https://ctemissions.com/Content/FeesAndPenaltiesFAQs\">the balance of the two-year cycle or one year, whichever is greater</a>. So a car tested six months late is due again after 18 months, not 24.</p><div class=\"scroll\"><table><thead><tr><th>You test</th><th>You pay</th><th>Months to the next test</th><th>Cost per month</th></tr></thead><tbody><tr><td>Up to 90 days early</td><td>$20</td><td>24</td><td>$0.83</td></tr><tr><td>On time, or up to 30 days late</td><td>$20</td><td>24</td><td>$0.83</td></tr><tr><td>3 months late</td><td>$40</td><td>21</td><td>$1.90</td></tr><tr><td>6 months late</td><td>$40</td><td>18</td><td>$2.22</td></tr><tr><td>12 months late</td><td>$40</td><td>12</td><td>$3.33</td></tr><tr><td>18 months late</td><td>$40</td><td>12</td><td>$3.33</td></tr></tbody></table></div><p>At 12 months late you pay double for half the time, which is four times the price per month. Later than that, the one-year minimum protects you. You do not save a test by waiting, and the DMV can refuse to renew the registration until the car passes.</p><p>Early is better than late, and it costs nothing extra. Up to 90 days before the due date you keep the same date for the next cycle. Earlier than that, the two years start on the day of the test.</p>"
+    },
+    {
+      "heading": "What should you do after a failed test?",
+      "content": "<p>Act within 60 days, because that is how long the free retest lasts. Take the repair form with you: without it the center turns you away, even if you did the work yourself. There is one trap for buyers. If you buy a used car from a private owner and it had already failed, the free retest is gone and you pay for every visit.</p><p>Look at the warranty before you pay a shop. <a href=\"https://ctemissions.com/emissions-component-warranties\">Catalytic converters, the engine computer and the diagnostic system</a> are covered for 8 years or 80,000 miles. The general emissions warranty of 2 years or 24,000 miles is over before the first Connecticut test at four years.</p><div class=\"scroll\"><table><thead><tr><th>Test</th><th>Age of the car</th><th>10,000 miles a year</th><th>12,000 miles a year</th><th>15,000 miles a year</th></tr></thead><tbody><tr><td>First</td><td>4 years</td><td>40,000 miles</td><td>48,000 miles</td><td>60,000 miles</td></tr><tr><td>Second</td><td>6 years</td><td>60,000 miles</td><td>72,000 miles</td><td>90,000 miles</td></tr><tr><td>Third</td><td>8 years</td><td>80,000 miles</td><td>96,000 miles</td><td>120,000 miles</td></tr></tbody></table></div><p>At 12,000 miles a year, the first two tests fall inside the long warranty and the third one does not. Above 20,000 miles a year, even the first test is too late (our arithmetic).</p>{{product:veepeak-obdcheck-ble-plus}}<p>If the car fails again, each further test costs $20, and there are three waivers: repair cost, diagnostic and economic hardship. The cost waiver needs at least $1,137 of repairs, the amount set from January 1, 2027, and only work by a certified emissions repair facility counts. Missing converters are an automatic fail, so read about <a href=\"/prius-catalytic-converter-theft-prevention-shield/\">converter theft protection</a> if yours is a common target. Federal law, the <a href=\"https://www.epa.gov/enforcement/national-enforcement-and-compliance-initiative-stopping-aftermarket-defeat-devices-vehicles-and\">Clean Air Act</a>, prohibits tampering with emission controls.</p>"
+    },
+    {
+      "heading": "Do hybrids and electric cars need CT emissions testing?",
+      "content": "<p>Hybrids do, electric cars do not. Of the 2023 models that reach their first test in 2027, EPA lists 1,181 versions with an engine, and 223 of them are hybrids or plug-in hybrids. The 144 electric versions of that year stay exempt (our analysis of EPA data).</p><p>Connecticut is also kind to electric cars at the DMV. The federal law database lists no extra yearly fee for them, unlike most states in our <a href=\"/car-registration-cost/\">registration fee comparison</a>.</p><p>For cars with an engine, the DMV says that the test also finds out \"when fuel is being wasted\". The middle 2023 gas car is rated 21 MPG and uses $1,966 of gas in 12,000 miles at Connecticut prices. A fault that takes 5% off its MPG adds $103 a year, more than five tests (our arithmetic). If you notice that, start with <a href=\"/why-is-my-gas-mileage-getting-worse-all-of-a-sudden/\">the usual causes of a sudden MPG drop</a>.</p>{{product:crc-maf-sensor-cleaner}}"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We read the pages of the Connecticut Emissions Program and the Connecticut DMV on January 1, 2027, and used their fees, day limits and exemptions without changes. Where the two differ on old cars, we followed the exemption list of the program.</p><p>The schedule puts the first test in the fourth year after the model year and repeats it every two years. Months to the next test are 24 minus the months late, with a minimum of 12. The 25-year total uses 11 tests, at ages 4 to 24, and the $40 registration fee.</p><p>Mileage is age times miles a year, so your real warranty start date can shift it. Versions and MPG come from <a href=\"https://www.fueleconomy.gov/feg/download.shtml\">EPA's fuel economy file</a> for 2023, and the gas price is the AAA average for Connecticut, $3.44. The 5% loss is an example. Missing: repair prices, and the waiver amount of earlier years.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/ct-emissions-testing-infographic.webp",
+    "width": 1200,
+    "height": 2872,
+    "alt": "Infographic: CT emissions testing in 2027. $20 every two years in the whole state. Tested: gas, hybrid and diesel cars of model years 2003 to 2023. Exempt: full electric cars, 2024 and newer, 2002 and older. Months to the next test: 24 on time, 21 at three months late, 18 at six months late, 12 at twelve months late.",
+    "caption": "Connecticut emissions rules, read January 1, 2027."
+  },
+  "faqs": [
+    {
+      "question": "Do I need an appointment for a CT emissions test?",
+      "answer": "No, you can drive up to any of the more than 200 test centers, which are private repair shops. Some take appointments. Centers test Monday to Friday from 8 a.m. to 5 p.m. and Saturday from 8 a.m. to 1 p.m. Bring cash, because not all accept cards."
+    },
+    {
+      "question": "What if my car is out of state when the test is due?",
+      "answer": "Connecticut residents can ask for a six-month extension, and active military members for 12 months. You need a VIN form signed by a law enforcement or DMV official where the car is. Some other states also offer a test that Connecticut accepts."
+    },
+    {
+      "question": "Do I need an emissions test when I move to Connecticut?",
+      "answer": "Yes, unless the car is exempt. The test comes before the registration, and you can take it with your old out-of-state plates. The same rule applies to a used car that you buy in another state."
+    },
+    {
+      "question": "Can a CT emissions late fee be cancelled?",
+      "answer": "Yes, in six cases. They include a car that was stolen, sold or under repair after an accident when the test became late, a military owner whose car is out of state, and an owner who moved to another state but did not cancel the Connecticut registration. Forgetting the date is not one of them. Send documents with your request."
+    },
+    {
+      "question": "Why was my car \"not ready\" for the test?",
+      "answer": "Its computer had not finished checking itself, usually because the battery was disconnected or codes were cleared. The program says that about a week of mixed city and highway driving normally resets it. Drive at least three separate trips, and keep the tank between a quarter and three quarters full."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Connecticut Emissions Program: exempt vehicles",
+      "url": "https://ctemissions.com/Content/ExemptVehicles"
+    },
+    {
+      "name": "Connecticut Emissions Program: fees and penalties",
+      "url": "https://ctemissions.com/Content/FeesAndPenaltiesFAQs"
+    },
+    {
+      "name": "Connecticut Emissions Program: waiver information",
+      "url": "https://ctemissions.com/WaiverFAQs"
+    },
+    {
+      "name": "Connecticut Emissions Program: emissions component warranties",
+      "url": "https://ctemissions.com/emissions-component-warranties"
+    },
+    {
+      "name": "Connecticut Emissions Program: failed test resources",
+      "url": "https://ctemissions.com/MyVehicleFailedFAQs"
+    },
+    {
+      "name": "Connecticut DMV: emissions testing program",
+      "url": "https://portal.ct.gov/dmv/vehicle-services/emissions-testing-overview"
+    },
+    {
+      "name": "AAA state gas price averages, December 31, 2026",
+      "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+    },
+    {
+      "name": "Get Eco Driver arithmetic"
+    }
+  ]
+}

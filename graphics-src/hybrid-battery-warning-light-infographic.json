@@ -1,0 +1,107 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/hybrid-battery-warning-light-infographic.webp",
+  "slug": "hybrid-battery-warning-light",
+  "kicker": "Dashboard warnings",
+  "title": "The hybrid warning light, in owner reports",
+  "subtitle": "We searched 188,172 complaints and found 924 that name it.",
+  "hero": {
+    "value": "53%",
+    "label": "or more of these reports also describe lost power, a stall or a shutdown",
+    "note": "Owner reports to NHTSA. They are not failure rates."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "What the message asks you to do",
+      "icon": "alert",
+      "columns": [
+        "Message",
+        "Maker's instruction"
+      ],
+      "rows": [
+        [
+          "Check Hybrid system (Hyundai, Kia)",
+          "Refrain from driving"
+        ],
+        [
+          "Stop safely (Kia)",
+          "Do not drive while it shows"
+        ],
+        [
+          "Stop safely now (Ford)",
+          "Stop as soon as it is safe"
+        ],
+        [
+          "Will shut off soon (Chrysler, Jeep)",
+          "Stop, then transport to dealer"
+        ],
+        [
+          "Service hybrid system (Chrysler, Jeep)",
+          "Dealer as soon as possible"
+        ]
+      ],
+      "note": "From owner's manuals. Yours comes first."
+    },
+    {
+      "type": "bars",
+      "title": "Parts that owners name",
+      "icon": "wrench",
+      "unit": "",
+      "max": 130,
+      "items": [
+        {
+          "label": "Hybrid battery",
+          "value": 113,
+          "text": "113"
+        },
+        {
+          "label": "Inverter",
+          "value": 69,
+          "text": "69"
+        },
+        {
+          "label": "12-volt battery",
+          "value": 33,
+          "text": "33"
+        },
+        {
+          "label": "Pump",
+          "value": 17,
+          "text": "17"
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "What happened on the road",
+      "icon": "car",
+      "items": [
+        {
+          "value": "40%",
+          "label": "mention a highway, freeway or interstate"
+        },
+        {
+          "value": "34%",
+          "label": "mention a tow"
+        },
+        {
+          "value": "8%",
+          "label": "say it would not start"
+        }
+      ]
+    },
+    {
+      "type": "fact",
+      "title": "Check for a recall first",
+      "icon": "check",
+      "tone": "blue",
+      "text": "41% of the reports are about a model year with a recall of hybrid parts. Recall repairs are normally free. Enter your VIN at nhtsa.gov/recalls."
+    }
+  ],
+  "sources": [
+    "NHTSA complaints and recalls, read January 1, 2027",
+    "Owner's manuals of Hyundai, Kia, Ford, Chrysler and Jeep",
+    "Counts by Get Eco Driver"
+  ]
+}

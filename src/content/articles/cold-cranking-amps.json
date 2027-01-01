@@ -1,0 +1,726 @@
+{
+  "slug": "cold-cranking-amps",
+  "title": "Cold Cranking Amps: Why a 1.5L Malibu Beats a Corvette V8",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "description": "Cold cranking amps are the amps a battery holds for 30 seconds at 0°F. GM fits 615 CCA to a 6.2L Corvette but 700 to a 1.5L Malibu. See how to read a test.",
+  "datePublished": "2027-03-03T12:13:00+00:00",
+  "dateModified": "2027-03-03T12:13:00+00:00",
+  "readTime": "8 min read",
+  "products": [
+    {
+      "key": "topdon-bt100-battery-tester",
+      "score": 9.4,
+      "bestFor": "Measuring CCA at home"
+    },
+    {
+      "key": "noco-boost-plus-gb40",
+      "score": 9.0,
+      "bestFor": "Starting a car with a weak battery"
+    },
+    {
+      "key": "noco-genius5-battery-maintainer",
+      "score": 8.9
+    }
+  ],
+  "intro": "<p>Cold cranking amps (CCA) are the amps a new, fully charged battery can supply for 30 seconds at 0°F while staying at 7.2 volts or more. A higher number means more starting power on a freezing morning.</p><p>Engine size is a poor guide to how much you need. GM's own battery list gives the 6.2-liter Corvette 615 CCA and the 1.5-liter Malibu 700. We went through 51 GM ratings and 97 batteries from one maker to see what drives the number. A {{link:topdon-bt100-battery-tester|12-volt battery tester}} shows what yours has left.</p>",
+  "directAnswer": "Cold cranking amps are the current a 12-volt battery can deliver for 30 seconds at 0°F without dropping below 7.2 volts, as Battery Council International defines it. Use the CCA in your owner's manual or on the original battery. In a GM service bulletin for 2016-2018 models, factory ratings run from 410 CCA in a Chevrolet Spark to 850 in a Colorado diesel.",
+  "keyTakeaways": [
+    "<b>Range:</b> GM's factory batteries run from 410 to 850 CCA across 51 model and engine pairs.",
+    "<b>Stop-start:</b> it raises the rating by 19% to 45% on the same engine.",
+    "<b>Engine size:</b> 293 CCA per liter in a Spark, 99 in a Corvette.",
+    "<b>Same size, not same power:</b> group 24F batteries from one maker run from 460 to 750 CCA.",
+    "<b>Test result:</b> Acura asks for 85% of capacity and 70% of charge. Using 85% for CCA is our rule of thumb."
+  ],
+  "calculator": "data-tool",
+  "calculatorOptions": {
+    "title": "Cold cranking amps test checker",
+    "help": "Enter the CCA printed on your battery and the CCA your tester measured. Pick a GM model to compare with a factory battery.",
+    "rows": [
+      {
+        "k": [
+          "Chevrolet Spark",
+          "1.4 L 4-cyl"
+        ],
+        "c": 410,
+        "s": 450
+      },
+      {
+        "k": [
+          "Chevrolet City Express",
+          "2.0 L 4-cyl"
+        ],
+        "c": 470,
+        "s": 600
+      },
+      {
+        "k": [
+          "Chevrolet Bolt EV",
+          "electric"
+        ],
+        "c": 520,
+        "s": 560
+      },
+      {
+        "k": [
+          "Chevrolet Spark EV",
+          "electric"
+        ],
+        "c": 520,
+        "s": 560
+      },
+      {
+        "k": [
+          "Chevrolet Trax",
+          "1.4 L 4-cyl"
+        ],
+        "c": 525,
+        "s": 525
+      },
+      {
+        "k": [
+          "Chevrolet Trax",
+          "1.4 L 4-cyl, stop-start"
+        ],
+        "c": 700,
+        "s": 730
+      },
+      {
+        "k": [
+          "Buick Encore",
+          "1.4 L 4-cyl"
+        ],
+        "c": 525,
+        "s": 525
+      },
+      {
+        "k": [
+          "Buick Encore",
+          "1.4 L 4-cyl, stop-start"
+        ],
+        "c": 760,
+        "s": 760
+      },
+      {
+        "k": [
+          "Chevrolet Sonic",
+          "1.4 or 1.8 L 4-cyl"
+        ],
+        "c": 525,
+        "s": 525
+      },
+      {
+        "k": [
+          "Chevrolet Malibu Hybrid",
+          "1.8 L hybrid"
+        ],
+        "c": 525,
+        "s": 525
+      },
+      {
+        "k": [
+          "Chevrolet Malibu",
+          "1.5 L 4-cyl, stop-start"
+        ],
+        "c": 700,
+        "s": 760
+      },
+      {
+        "k": [
+          "Chevrolet Malibu",
+          "2.0 L 4-cyl"
+        ],
+        "c": 660,
+        "s": 660
+      },
+      {
+        "k": [
+          "Chevrolet Equinox",
+          "1.5 L 4-cyl"
+        ],
+        "c": 525,
+        "s": 525
+      },
+      {
+        "k": [
+          "Chevrolet Equinox",
+          "1.5 L 4-cyl, stop-start"
+        ],
+        "c": 700,
+        "s": 760
+      },
+      {
+        "k": [
+          "Chevrolet Equinox",
+          "2.0 L 4-cyl"
+        ],
+        "c": 700,
+        "s": 760
+      },
+      {
+        "k": [
+          "Chevrolet Equinox / GMC Terrain",
+          "2.4 L 4-cyl"
+        ],
+        "c": 525,
+        "s": 525
+      },
+      {
+        "k": [
+          "Chevrolet Equinox / GMC Terrain",
+          "3.6 L V6"
+        ],
+        "c": 660,
+        "s": 660
+      },
+      {
+        "k": [
+          "Chevrolet Cruze",
+          "1.4 L 4-cyl, stop-start"
+        ],
+        "c": 730,
+        "s": 900
+      },
+      {
+        "k": [
+          "Chevrolet Cruze",
+          "1.6 L diesel"
+        ],
+        "c": 720,
+        "s": 800
+      },
+      {
+        "k": [
+          "Chevrolet Impala",
+          "2.5 L 4-cyl"
+        ],
+        "c": 615,
+        "s": 615
+      },
+      {
+        "k": [
+          "Chevrolet Impala",
+          "2.5 L 4-cyl, stop-start"
+        ],
+        "c": 730,
+        "s": 850
+      },
+      {
+        "k": [
+          "Chevrolet Impala",
+          "3.6 L V6"
+        ],
+        "c": 615,
+        "s": 615
+      },
+      {
+        "k": [
+          "Chevrolet Impala Limited",
+          "3.6 L V6"
+        ],
+        "c": 600,
+        "s": 660
+      },
+      {
+        "k": [
+          "Chevrolet Volt",
+          "1.5 L plug-in"
+        ],
+        "c": 600,
+        "s": 630
+      },
+      {
+        "k": [
+          "Cadillac ELR",
+          "1.4 L plug-in"
+        ],
+        "c": 600,
+        "s": 630
+      },
+      {
+        "k": [
+          "Cadillac CT6 (all gas engines)",
+          "2.0 to 3.6 L"
+        ],
+        "c": 850,
+        "s": 900
+      },
+      {
+        "k": [
+          "Cadillac CTS Sedan",
+          "all engines"
+        ],
+        "c": 730,
+        "s": 850
+      },
+      {
+        "k": [
+          "Cadillac ATS",
+          "all engines"
+        ],
+        "c": 700,
+        "s": 760
+      },
+      {
+        "k": [
+          "Cadillac SRX",
+          "3.6 L V6"
+        ],
+        "c": 660,
+        "s": 660
+      },
+      {
+        "k": [
+          "Cadillac XTS",
+          "3.6 L V6"
+        ],
+        "c": 660,
+        "s": 660
+      },
+      {
+        "k": [
+          "Cadillac XT5",
+          "3.6 L V6, stop-start"
+        ],
+        "c": 730,
+        "s": 850
+      },
+      {
+        "k": [
+          "Buick Cascada",
+          "1.6 L 4-cyl"
+        ],
+        "c": 760,
+        "s": 800
+      },
+      {
+        "k": [
+          "Buick Verano",
+          "2.0 or 2.4 L 4-cyl"
+        ],
+        "c": 615,
+        "s": 615
+      },
+      {
+        "k": [
+          "Buick LaCrosse",
+          "2.4 L eAssist"
+        ],
+        "c": 525,
+        "s": 525
+      },
+      {
+        "k": [
+          "Buick Envision",
+          "2.5 L 4-cyl, stop-start"
+        ],
+        "c": 700,
+        "s": 850
+      },
+      {
+        "k": [
+          "Buick Enclave",
+          "3.6 L V6, stop-start"
+        ],
+        "c": 730,
+        "s": 850
+      },
+      {
+        "k": [
+          "GMC Acadia",
+          "2.5 L 4-cyl, stop-start"
+        ],
+        "c": 730,
+        "s": 850
+      },
+      {
+        "k": [
+          "GMC Acadia",
+          "3.6 L V6"
+        ],
+        "c": 660,
+        "s": 660
+      },
+      {
+        "k": [
+          "Chevrolet Colorado / GMC Canyon",
+          "2.5 L 4-cyl"
+        ],
+        "c": 615,
+        "s": 615
+      },
+      {
+        "k": [
+          "Chevrolet Colorado / GMC Canyon",
+          "3.6 L V6"
+        ],
+        "c": 615,
+        "s": 615
+      },
+      {
+        "k": [
+          "Chevrolet Colorado / GMC Canyon",
+          "2.8 L diesel"
+        ],
+        "c": 850,
+        "s": 900
+      },
+      {
+        "k": [
+          "Chevrolet Silverado / GMC Sierra",
+          "4.3 L V6"
+        ],
+        "c": 770,
+        "s": 770
+      },
+      {
+        "k": [
+          "Chevrolet Silverado / GMC Sierra",
+          "5.3 L V8"
+        ],
+        "c": 720,
+        "s": 800
+      },
+      {
+        "k": [
+          "Chevrolet Silverado / GMC Sierra",
+          "6.2 L V8"
+        ],
+        "c": 720,
+        "s": 800
+      },
+      {
+        "k": [
+          "Silverado HD / Sierra HD",
+          "6.0 L V8"
+        ],
+        "c": 770,
+        "s": 760
+      },
+      {
+        "k": [
+          "Silverado HD / Sierra HD",
+          "6.6 L diesel"
+        ],
+        "c": 770,
+        "s": 770
+      },
+      {
+        "k": [
+          "Chevrolet Corvette",
+          "6.2 L V8"
+        ],
+        "c": 615,
+        "s": 615
+      },
+      {
+        "k": [
+          "Chevrolet Camaro",
+          "2.0 L 4-cyl"
+        ],
+        "c": 700,
+        "s": 760
+      },
+      {
+        "k": [
+          "Chevrolet Camaro",
+          "3.6 L V6"
+        ],
+        "c": 700,
+        "s": 760
+      },
+      {
+        "k": [
+          "Chevrolet Camaro",
+          "6.2 L V8"
+        ],
+        "c": 700,
+        "s": 760
+      },
+      {
+        "k": [
+          "Chevrolet SS",
+          "6.2 L V8"
+        ],
+        "c": 700,
+        "s": 760
+      }
+    ],
+    "levels": [
+      "GM model, 2016-2018",
+      "Engine"
+    ],
+    "start": [
+      "Chevrolet Malibu",
+      "1.5 L 4-cyl, stop-start"
+    ],
+    "inputs": [
+      {
+        "id": "r",
+        "label": "CCA rating on the label (SAE)",
+        "value": 700,
+        "step": "10",
+        "unit": "CCA",
+        "max": 3000
+      },
+      {
+        "id": "m",
+        "label": "CCA your tester measured",
+        "value": 560,
+        "step": "10",
+        "unit": "CCA",
+        "max": 3000
+      }
+    ],
+    "selects": [
+      {
+        "id": "t",
+        "label": "Coldest morning",
+        "options": [
+          {
+            "value": 1,
+            "label": "80°F"
+          },
+          {
+            "value": 0.65,
+            "label": "32°F"
+          },
+          {
+            "value": 0.4,
+            "label": "0°F",
+            "selected": true
+          },
+          {
+            "value": 0.25,
+            "label": "-20°F"
+          }
+        ]
+      }
+    ],
+    "outs": [
+      {
+        "id": "pct",
+        "label": "of the rated CCA is left",
+        "sum": [
+          [
+            100,
+            "i:m",
+            "/i:r"
+          ]
+        ],
+        "digits": 0,
+        "suf": "%"
+      },
+      {
+        "id": "line",
+        "label": "85% of your rating (our rule of thumb)",
+        "sum": [
+          [
+            0.85,
+            "i:r"
+          ]
+        ],
+        "digits": 0,
+        "suf": " CCA"
+      },
+      {
+        "id": "half",
+        "label": "current for a half-CCA load test",
+        "sum": [
+          [
+            0.5,
+            "i:r"
+          ]
+        ],
+        "digits": 0,
+        "suf": " A"
+      },
+      {
+        "id": "cold",
+        "label": "battery energy at that temperature (80°F = 100%)",
+        "sum": [
+          [
+            100,
+            "i:t"
+          ]
+        ],
+        "digits": 0,
+        "suf": "%"
+      },
+      {
+        "id": "oem",
+        "label": "factory CCA of the GM model you picked",
+        "sum": [
+          [
+            1,
+            "f:c"
+          ]
+        ],
+        "digits": 0,
+        "suf": " CCA"
+      },
+      {
+        "id": "fit",
+        "label": "your label rating compared with that factory battery",
+        "sum": [
+          [
+            100,
+            "i:r",
+            "/f:c"
+          ]
+        ],
+        "digits": 0,
+        "suf": "%"
+      }
+    ],
+    "lines": [
+      {
+        "if": [
+          [
+            100,
+            "i:m",
+            "/i:r"
+          ]
+        ],
+        "op": "<",
+        "than": [
+          [
+            85
+          ]
+        ],
+        "then": "Your reading is under 85% of the label, our rule of thumb. Charge the battery, warm it up and test again before you replace it.",
+        "else": "Your reading is at least 85% of the label, our rule of thumb. The battery also needs enough charge: Acura asks for at least 70%."
+      },
+      {
+        "if": [
+          [
+            1,
+            "i:r"
+          ]
+        ],
+        "op": "<",
+        "than": [
+          [
+            1,
+            "f:c"
+          ]
+        ],
+        "then": "Your label shows less than the {f:c} CCA GM fitted to the {f:k0} ({f:k1}).",
+        "else": "Your label meets the {f:c} CCA GM fitted to the {f:k0} ({f:k1})."
+      }
+    ],
+    "list": {
+      "match": 1,
+      "title": "Factory CCA: {0}",
+      "cols": [
+        {
+          "label": "Engine",
+          "f": "k1"
+        },
+        {
+          "label": "Factory CCA",
+          "f": "c"
+        },
+        {
+          "label": "GM replacement CCA",
+          "f": "s"
+        }
+      ]
+    },
+    "note": "Factory ratings: <a href=\"https://static.nhtsa.gov/odi/tsbs/2018/MC-10137559-9999.pdf\">GM bulletin 15-06-03-002M</a> of April 2018, on file with NHTSA. The 85% line is our rule of thumb. <a href=\"https://static.nhtsa.gov/odi/tsbs/2015/SB-10108179-9340.pdf\">Acura bulletin 88-016</a> uses 85% for capacity, not CCA, and also asks for 70% charge. Energy by temperature: <a href=\"https://manuals.harborfreight.com/manuals/58000-58999/58759-193175446282.pdf\">Viking battery tester manual</a>. A tester may judge more than CCA, so follow the verdict on the screen and your owner's manual."
+  },
+  "sections": [
+    {
+      "heading": "What do cold cranking amps mean?",
+      "content": "<p>CCA describes one lab test. The battery is new, fully charged and cooled to 0°F. It must then deliver the rated amps for 30 seconds and stay at 1.2 volts per cell, or 7.2 volts for a car battery.</p><p>That is tougher than real life. East Penn, which makes Deka batteries, points out that the rating covers 30 seconds while modern cars start in milliseconds. So CCA is a yardstick for comparing batteries, not the current your starter draws.</p><ul><li><b>CA or MCA</b> is the same idea at 32°F. The number is higher, so never compare it with a CCA figure.</li><li><b>EN</b> is a European rating with a somewhat different test. A 2025 GM bulletin tells dealers to use the SAE number, the North American one.</li><li><b>Reserve capacity and Ah</b> measure endurance, not starting power. A battery can score well on one and poorly on the other.</li></ul><p>The checker takes the rating on your label and the value from a tester. It shows the percentage left and compares your battery with a GM factory battery.</p>"
+    },
+    {
+      "heading": "How many cold cranking amps do I need?",
+      "content": "<p>Match or beat the CCA in your owner's manual or on the original battery. There is no reliable rule by engine size, and GM's list shows why.</p><figure class=\"diagram\"><img src=\"/assets/images/cold-cranking-amps-diagram.webp\" alt=\"Diagram: factory cold cranking amps from a GM bulletin for 2016 to 2018 models. Chevrolet Spark 1.4 liter 410, Chevrolet Bolt EV 520, Chevrolet Corvette 6.2 liter V8 615, Chevrolet Malibu 1.5 liter with stop-start 700, Buick Encore 1.4 liter with stop-start 760, Chevrolet Colorado 2.8 liter diesel 850.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>Factory ratings do not follow engine size (GM bulletin 15-06-03-002M).</figcaption></figure><div class=\"scroll\"><table><thead><tr><th>GM model, 2016-2018</th><th>Engine</th><th>Factory CCA</th><th>GM replacement CCA</th><th>Battery type</th><th>CCA per liter</th></tr></thead><tbody><tr><td>Chevrolet Spark</td><td>1.4 L 4-cyl</td><td>410</td><td>450</td><td>Flooded</td><td>293</td></tr><tr><td>Chevrolet Bolt EV</td><td>electric</td><td>520</td><td>560</td><td>AGM</td><td>no engine</td></tr><tr><td>Chevrolet Trax</td><td>1.4 L 4-cyl</td><td>525</td><td>525</td><td>Flooded</td><td>375</td></tr><tr><td>Chevrolet Malibu Hybrid</td><td>1.8 L hybrid</td><td>525</td><td>525</td><td>Flooded</td><td>292</td></tr><tr><td>Chevrolet Equinox / GMC Terrain</td><td>2.4 L 4-cyl</td><td>525</td><td>525</td><td>Flooded</td><td>219</td></tr><tr><td>Chevrolet Volt</td><td>1.5 L plug-in</td><td>600</td><td>630</td><td>AGM</td><td>400</td></tr><tr><td>Chevrolet Corvette</td><td>6.2 L V8</td><td>615</td><td>615</td><td>Flooded</td><td>99</td></tr><tr><td>Chevrolet Colorado / GMC Canyon</td><td>3.6 L V6</td><td>615</td><td>615</td><td>Flooded</td><td>171</td></tr><tr><td>GMC Acadia</td><td>3.6 L V6</td><td>660</td><td>660</td><td>Flooded</td><td>183</td></tr><tr><td>Chevrolet Malibu</td><td>1.5 L 4-cyl, stop-start</td><td>700</td><td>760</td><td>AGM</td><td>467</td></tr><tr><td>Chevrolet Camaro</td><td>6.2 L V8</td><td>700</td><td>760</td><td>AGM</td><td>113</td></tr><tr><td>Chevrolet Silverado / GMC Sierra</td><td>5.3 L V8</td><td>720</td><td>800</td><td>Flooded</td><td>136</td></tr><tr><td>Chevrolet Silverado / GMC Sierra</td><td>4.3 L V6</td><td>770</td><td>770</td><td>Flooded</td><td>179</td></tr><tr><td>Chevrolet Colorado / GMC Canyon</td><td>2.8 L diesel</td><td>850</td><td>900</td><td>AGM</td><td>304</td></tr></tbody></table></div><p class=\"note\">Ratings from GM bulletin 15-06-03-002M. Engine sizes from EPA data. CCA per liter is our arithmetic.</p><ul><li><b>The V6 truck gets more than the V8.</b> A Silverado with the 4.3-liter V6 lists 770 CCA, the 5.3-liter V8 720.</li><li><b>One battery, three engines.</b> The Camaro uses 700 CCA with four, six or eight cylinders.</li><li><b>An electric car has one too.</b> The Bolt EV carries a 520 CCA battery with no engine to crank. It runs the 12-volt electronics.</li></ul><p>GM's replacement batteries beat the factory rating in 29 of these 51 rows and equal it in 21 (our count). The one exception is small: the 6.0-liter Silverado HD goes from 770 to 760 when it gets an AGM battery. Equal or higher is a sound rule for your own purchase. For price ranges by type, see <a href=\"/car-battery-replacement-cost/\">car battery replacement cost</a>.</p>"
+    },
+    {
+      "heading": "Why does a stop-start car need more CCA?",
+      "content": "<p>Its battery restarts the engine at traffic lights, many times per trip. GM raises the rating and changes the battery type when it adds the system to the same engine.</p><div class=\"scroll\"><table><thead><tr><th>Model</th><th>Without stop-start</th><th>With stop-start</th><th>Difference</th></tr></thead><tbody><tr><td>Buick Encore 1.4 L</td><td>525 CCA</td><td>760 CCA</td><td>45%</td></tr><tr><td>Chevrolet Trax 1.4 L</td><td>525 CCA</td><td>700 CCA</td><td>33%</td></tr><tr><td>Chevrolet Equinox 1.5 L</td><td>525 CCA</td><td>700 CCA</td><td>33%</td></tr><tr><td>Chevrolet Impala 2.5 L</td><td>615 CCA</td><td>730 CCA</td><td>19%</td></tr></tbody></table></div><p class=\"note\">Same model and engine in GM bulletin 15-06-03-002M. Difference: our arithmetic.</p><p>All 10 stop-start rows in our set use an AGM battery, with a median of 730 CCA. The four-cylinder gas models without it have a median of 570. So if your car shuts off at red lights, do not fit a cheaper flooded battery of the same size. The type matters as much as the CCA.</p>{{product:noco-genius5-battery-maintainer}}"
+    },
+    {
+      "heading": "Is a battery with higher CCA always better?",
+      "content": "<p>No. Extra CCA is fine, and GM itself often fits a stronger replacement, but the number is not a mark of quality. East Penn answers the question in its own FAQ: the best batteries do not always have the highest CCA.</p><p>The group number only fixes the box size and terminals. Inside the same box, ratings differ widely:</p><div class=\"scroll\"><table><thead><tr><th>Size</th><th>Batteries</th><th>CCA</th><th>Spread</th><th>Reserve capacity</th><th>Weight</th></tr></thead><tbody><tr><td>Group 24F</td><td>5</td><td>460 to 750</td><td>63%</td><td>70 to 120 min</td><td>34 to 44.5 lb</td></tr><tr><td>Group 34</td><td>4</td><td>600 to 800</td><td>33%</td><td>90 to 120 min</td><td>34 to 42.5 lb</td></tr><tr><td>Group 48</td><td>4</td><td>615 to 760</td><td>24%</td><td>95 to 120 min</td><td>37 to 47.5 lb</td></tr><tr><td>Group 65</td><td>4</td><td>675 to 850</td><td>26%</td><td>130 to 150 min</td><td>41.5 to 47.5 lb</td></tr><tr><td>Group 75</td><td>3</td><td>540 to 690</td><td>28%</td><td>85 to 95 min</td><td>31.5 to 35 lb</td></tr><tr><td>Group 78</td><td>4</td><td>600 to 800</td><td>33%</td><td>90 to 120 min</td><td>34 to 43 lb</td></tr></tbody></table></div><p class=\"note\">12-volt car batteries in the East Penn Deka spec sheet, effective April 1, 2026. Spread: our arithmetic.</p><p>Two checks help you choose between batteries that all meet the factory CCA:</p><ul><li><b>Reserve capacity.</b> In group 34, the Deka with the highest rating has 800 CCA and 115 minutes of reserve. The AGM version has 750 CCA and 120 minutes. With a dash camera or long parking times, the second suits you better.</li><li><b>Weight.</b> Among the flooded group 24F batteries, CCA and weight rise together: 34 pounds for 460 CCA, 42.5 pounds for 750 CCA.</li></ul><p>Our page on <a href=\"/how-long-does-a-car-battery-last/\">how long a car battery lasts</a> covers what wears it out.</p>"
+    },
+    {
+      "heading": "How much power does a battery lose in the cold?",
+      "content": "<p>At 0°F a battery has about 40% of the energy it has at 80°F, according to the manual of Harbor Freight's Viking battery tester. At the same time the engine needs 250% as much to start.</p><div class=\"scroll\"><table><thead><tr><th>Temperature</th><th>Battery energy left</th><th>Energy needed to start</th><th>Need ÷ supply</th></tr></thead><tbody><tr><td>80°F</td><td>100%</td><td>100%</td><td>1.00</td></tr><tr><td>32°F</td><td>65%</td><td>165%</td><td>2.54</td></tr><tr><td>0°F</td><td>40%</td><td>250%</td><td>6.25</td></tr><tr><td>-20°F</td><td>25%</td><td>350%</td><td>14</td></tr></tbody></table></div><p class=\"note\">First three columns from the Viking 58759 manual. Need ÷ supply is our arithmetic.</p><p>East Penn's ratings show the step from 32°F to 0°F separately. We compared the amps it lists for both temperatures on 97 batteries. The drop runs from 10% to 20%, with a median of 19% (our analysis). East Penn notes that its 32°F figures are approximations.</p><p>The two sources measure different things, energy and short-burst current, so the percentages do not match. The lesson is the same. A battery that starts a car easily in October can fail in January with nothing new wrong with it. Hybrids hide this longer, because most do not use the 12-volt battery to crank the engine. Look for the <a href=\"/signs-of-weak-12v-battery-in-hybrid-car/\">signs of a weak 12-volt battery in a hybrid</a> instead.</p>{{product:noco-boost-plus-gb40}}"
+    },
+    {
+      "heading": "What is a bad CCA reading on a battery test?",
+      "content": "<p>We found no official cutoff in CCA. Acura comes closest. Its bulletin calls a battery good when it has at least 85% of its capacity and 70% of its charge. Capacity is not the same as the CCA on a tester.</p><p>So treat this as our rule of thumb: be wary when the reading is under 85% of the label. For a 700 CCA battery, that is 595 CCA. A tester may judge more than CCA. The Viking 58759 gives one of these verdicts:</p><div class=\"scroll\"><table><thead><tr><th>Verdict on the screen</th><th>What the Viking 58759 manual says</th></tr></thead><tbody><tr><td>Good battery</td><td>No issues, okay to use</td></tr><tr><td>Good, recharge</td><td>Healthy but low on charge: recharge before use</td></tr><tr><td>Charge, retest</td><td>Unstable: recharge and test again, replace if the result repeats</td></tr><tr><td>Replace</td><td>Near or past the end of its life</td></tr><tr><td>Bad cell, replace</td><td>Inner damage, bad cell or short circuit</td></tr></tbody></table></div><p>Another yardstick is the half-CCA load test. Subaru's bulletin says its charger's cranking result matches the battery's ability to pass it. For 700 CCA, that is a load of 350 amps.</p><p><b>Three mistakes that spoil the result.</b></p><ol><li><b>The wrong rating.</b> A Lexus note in an NHTSA file describes a 675 CCA battery tested as if it were 447. It measured 475, which is 106% of the wrong number and a pass. Against the real rating it is 70%.</li><li><b>A cold battery.</b> GM says batteries below freezing can falsely fail. It tells dealers to warm them for at least 12 hours.</li><li><b>A poor connection.</b> Clamp onto clean lead posts, and retest with the cables off before you buy a new battery.</li></ol>{{product:topdon-bt100-battery-tester}}"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>Factory ratings come from GM bulletin 15-06-03-002M of April 2018, which NHTSA keeps on file. We read it on January 1, 2027, and took 51 model and engine pairs from its tables for cars, SUVs and pickups.</p><ul><li><b>Engine sizes.</b> The bulletin often names an engine only by code. We added liters from EPA listings for the 2016-2018 model years.</li><li><b>Left out.</b> Police and commercial models, small auxiliary batteries of 155 CCA, and rows that list two different factory batteries for one engine.</li><li><b>Battery makers.</b> 97 12-volt car batteries from the East Penn Deka spec sheet of April 2026: AGM, premium flooded, standard and value lines.</li><li><b>Test guidance.</b> Bulletins from Acura (2015), Subaru (2022) and GM (2025), and the Viking 58759 tester manual.</li></ul><p>Missing: we found no public list from GM that is newer than 2018, and no similar list by engine from Ford, Toyota or Honda. The figures show how ratings vary. They do not replace the number for your own car, which is in the owner's manual or on the battery label.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/cold-cranking-amps-infographic.webp",
+    "width": 1200,
+    "height": 3264,
+    "alt": "Infographic: cold cranking amps. A Buick Encore 1.4 needs 525 CCA without stop-start and 760 with it. CCA per liter: 375 in a Trax, 293 in a Spark, 99 in a Corvette. Battery energy falls to 65% at 32°F, 40% at 0°F and 25% at -20°F. Group 24F batteries range from 460 to 750 CCA.",
+    "caption": "Cold cranking amps by engine, size and temperature, from GM bulletins and battery makers' data."
+  },
+  "faqs": [
+    {
+      "question": "Is 600 cold cranking amps enough?",
+      "answer": "For many small and midsize cars, yes. GM fits 525 CCA to several four-cylinder models and 600 to the Chevrolet Volt. It is too little for most stop-start cars in the same list, where the median is 730. Check the rating in your owner's manual or on the original battery before you buy."
+    },
+    {
+      "question": "Can I use a battery with a lower CCA than the original?",
+      "answer": "It may start the car in mild weather, but you lose the margin you need at 0°F and as the battery ages. In our set of 51 GM rows, just one replacement battery has a lower rating than the factory one, by 10 amps. Choose the same CCA or more, in the same group size and battery type."
+    },
+    {
+      "question": "What is the difference between CCA and CA?",
+      "answer": "The temperature. CCA is measured at 0°F and CA, or cranking amps, at 32°F. The same battery always shows a higher CA. In East Penn's list the median battery has 19% fewer amps at 0°F than at 32°F. A label that shows only CA looks stronger than it is."
+    },
+    {
+      "question": "Does a low CCA reading mean I need a new battery?",
+      "answer": "Not on its own. Charge the battery fully, let it warm above 40°F and test again with the correct SAE rating. If the tester still says replace, or reports a bad cell, plan for a new battery. GM also asks its dealers for a replace verdict before a warranty battery."
+    },
+    {
+      "question": "How many CCA does a diesel need?",
+      "answer": "Often more than a gas engine, but not always. In the GM list the Colorado with the 2.8-liter diesel has 850 CCA, against 615 for the 2.5-liter and 3.6-liter gas engines. That is 38% more. But the 6.6-liter diesel and the 6.0-liter gas engine in the Silverado HD both have 770 CCA."
+    }
+  ],
+  "sources": [
+    {
+      "name": "GM bulletin 15-06-03-002M: original equipment batteries, April 2018 (NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10137559-9999.pdf"
+    },
+    {
+      "name": "Battery Council International: definition of cold cranking amps",
+      "url": "https://batterycouncil.org/battery-facts-and-applications/battery-terms/"
+    },
+    {
+      "name": "East Penn Deka SLI spec sheet, effective April 1, 2026",
+      "url": "https://www.eastpennmanufacturing.com/wp-content/uploads/0007-DEKA-SLI-Spec-Sheet.pdf"
+    },
+    {
+      "name": "Harbor Freight: Viking 58759 battery tester manual",
+      "url": "https://manuals.harborfreight.com/manuals/58000-58999/58759-193175446282.pdf"
+    },
+    {
+      "name": "Acura bulletin 88-016: battery testing and replacement (NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2015/SB-10108179-9340.pdf"
+    },
+    {
+      "name": "Subaru bulletin 07-178-21R: battery testing (NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10231301-0001.pdf"
+    },
+    {
+      "name": "Lexus note on CCA ratings in testers (NHTSA file PE21005)",
+      "url": "https://static.nhtsa.gov/odi/inv/2021/INRD-PE21005-16753.pdf"
+    },
+    {
+      "name": "GM 12V battery bulletin, 2025 (NHTSA)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11012929-0001.pdf"
+    }
+  ]
+}

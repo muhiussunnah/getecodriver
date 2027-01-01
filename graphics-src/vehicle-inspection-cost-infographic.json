@@ -1,0 +1,153 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/vehicle-inspection-cost-infographic.webp",
+  "slug": "vehicle-inspection-cost",
+  "kicker": "Inspection cost",
+  "title": "What a vehicle inspection costs",
+  "subtitle": "Legal and published fees for a private car.",
+  "hero": {
+    "value": "$17.50",
+    "label": "a year is the middle value across 25 areas",
+    "note": "Fees for a gas car, two-year fees halved (our arithmetic)."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Ten years of inspections",
+      "icon": "dollar",
+      "tone": "amber",
+      "unit": "",
+      "max": 950,
+      "items": [
+        {
+          "label": "Las Vegas area",
+          "value": 845.0,
+          "text": "$845"
+        },
+        {
+          "label": "New York City area",
+          "value": 370,
+          "text": "$370"
+        },
+        {
+          "label": "Massachusetts",
+          "value": 350,
+          "text": "$350"
+        },
+        {
+          "label": "Northern Virginia",
+          "value": 350,
+          "text": "$350"
+        },
+        {
+          "label": "N. Carolina test area",
+          "value": 300,
+          "text": "$300"
+        },
+        {
+          "label": "Rhode Island",
+          "value": 275.0,
+          "text": "$275"
+        },
+        {
+          "label": "Hawaii",
+          "value": 257.5,
+          "text": "$258"
+        },
+        {
+          "label": "Metro Atlanta",
+          "value": 250,
+          "text": "$250"
+        },
+        {
+          "label": "West Virginia",
+          "value": 95.0,
+          "text": "$95"
+        },
+        {
+          "label": "Delaware",
+          "value": 0,
+          "text": "$0"
+        }
+      ],
+      "note": "A selection of areas. For a car old enough to be inspected, at today's fee."
+    },
+    {
+      "type": "table",
+      "title": "What the fee buys",
+      "icon": "check",
+      "columns": [
+        "State",
+        "Inspected",
+        "Fee"
+      ],
+      "rows": [
+        [
+          "Hawaii",
+          "Safety",
+          "$25.75 a year"
+        ],
+        [
+          "Massachusetts",
+          "Safety and emissions",
+          "$35 a year"
+        ],
+        [
+          "Rhode Island",
+          "Safety and emissions",
+          "$55, 2 years"
+        ],
+        [
+          "West Virginia",
+          "Safety",
+          "$19, 2 years"
+        ],
+        [
+          "Connecticut",
+          "Emissions",
+          "$20, 2 years"
+        ]
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Northern Virginia, ten years",
+      "icon": "car",
+      "left": {
+        "title": "Gas car",
+        "value": "$350",
+        "points": [
+          "$20 safety, every year",
+          "$30 emissions, every 2 years"
+        ]
+      },
+      "right": {
+        "title": "Electric car",
+        "value": "$200",
+        "points": [
+          "$20 safety, every year",
+          "No emissions test"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "Recent changes",
+      "icon": "clock",
+      "items": [
+        {
+          "value": "2024",
+          "label": "West Virginia moved to every 2 years"
+        },
+        {
+          "value": "2025",
+          "label": "Texas ended the private-car safety inspection"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "State fee pages and laws, read January 1, 2027",
+    "Federal Register notices 2021 and 2023"
+  ]
+}

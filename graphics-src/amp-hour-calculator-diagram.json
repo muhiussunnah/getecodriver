@@ -1,0 +1,57 @@
+{
+  "file": "../assets/images/amp-hour-calculator-diagram.webp",
+  "slug": "amp-hour-calculator",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Amp hours and energy",
+  "title": "The same 120.6 Ah holds 63.1 or 84.1 kWh",
+  "subtitle": "Energy = amp hours × volts. Two packs can share an Ah figure and differ by a third.",
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Energy from each maker's own Ah and volts",
+      "unit": " kWh",
+      "max": 185,
+      "items": [
+        {
+          "label": "Ioniq 5 Standard, 120.6 Ah × 523 V",
+          "value": 63.1,
+          "text": "63.1 kWh",
+          "tone": "warn"
+        },
+        {
+          "label": "Ioniq 5 RWD, 120.6 Ah × 697 V",
+          "value": 84.1,
+          "text": "84.1 kWh",
+          "tone": "warn"
+        },
+        {
+          "label": "Tesla Model Y, 228 Ah × 358 V",
+          "value": 81.6,
+          "text": "81.6 kWh",
+          "tone": "teal"
+        },
+        {
+          "label": "Tesla Cybertruck, 174 Ah × 710 V",
+          "value": 123.5,
+          "text": "123.5 kWh",
+          "tone": "teal"
+        },
+        {
+          "label": "Rivian R1S Quad, 382 Ah × 392 V",
+          "value": 149.7,
+          "text": "149.7 kWh",
+          "tone": "teal"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Small Ah, more energy",
+      "tone": "ok",
+      "text": "A Toyota Prius pack lists 4.08 Ah at 222 V: 906 Wh. A 70 Ah, 12-volt car battery holds 840 Wh."
+    }
+  ],
+  "source": "Makers' EPA certification reports; East Penn Deka spec sheet. Get Eco Driver arithmetic."
+}
