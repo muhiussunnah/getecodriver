@@ -1,0 +1,140 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ford-f150-towing-capacity-infographic.webp",
+  "slug": "ford-f150-towing-capacity",
+  "kicker": "F-150 towing capacity",
+  "title": "One line in 63 tows 13,500 pounds",
+  "subtitle": "Ford's own tables, counted line by line, with the fuel bill and the family added.",
+  "hero": {
+    "value": "3 of 63",
+    "label": "2027 tow ratings reach 13,000 pounds",
+    "note": "All three are SuperCrew trucks with the 3.5L EcoBoost and the Max Tow Axle."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Best rating by engine, SuperCrew 4x4 with the 5.5-ft box",
+      "icon": "car",
+      "unit": "",
+      "max": 14500,
+      "items": [
+        {
+          "label": "3.5L EcoBoost V6",
+          "value": 13100,
+          "text": "13,100 lb",
+          "tone": "green"
+        },
+        {
+          "label": "5.0L V8",
+          "value": 12800,
+          "text": "12,800 lb",
+          "tone": "blue"
+        },
+        {
+          "label": "3.5L hybrid",
+          "value": 11600,
+          "text": "11,600 lb",
+          "tone": "blue"
+        },
+        {
+          "label": "2.7L EcoBoost V6",
+          "value": 8000,
+          "text": "8,000 lb",
+          "tone": "amber"
+        }
+      ],
+      "note": "Model year 2026, when every engine has an EPA label."
+    },
+    {
+      "type": "stats",
+      "title": "Gas a year for the same four",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "$2,177",
+          "label": "hybrid, 23 MPG",
+          "icon": "drop",
+          "tone": "green"
+        },
+        {
+          "value": "$2,504",
+          "label": "2.7L V6, 20 MPG",
+          "icon": "drop",
+          "tone": "amber"
+        },
+        {
+          "value": "$2,635",
+          "label": "5.0L V8 or 3.5L V6, 19 MPG",
+          "icon": "drop",
+          "tone": "red"
+        }
+      ],
+      "note": "15,000 miles without a trailer, regular at $3.338."
+    },
+    {
+      "type": "table",
+      "title": "People and gear use the payload first",
+      "icon": "layers",
+      "columns": [
+        "In the truck",
+        "Payload left",
+        "Trailer at 10% tongue"
+      ],
+      "rows": [
+        [
+          "Two people",
+          "1,645 lb",
+          "13,500 lb"
+        ],
+        [
+          "Four people, 100 lb gear",
+          "1,245 lb",
+          "12,450 lb"
+        ],
+        [
+          "Five people, 200 lb gear",
+          "995 lb",
+          "9,950 lb"
+        ],
+        [
+          "Five people, 500 lb gear",
+          "695 lb",
+          "6,950 lb"
+        ]
+      ],
+      "note": "SuperCrew 4x4, 6.5-ft box, 3.5L: Ford's highest payload for it is 1,945 pounds. Options lower yours."
+    },
+    {
+      "type": "stats",
+      "title": "What Ford requires",
+      "icon": "tool",
+      "items": [
+        {
+          "value": "5,000 lb",
+          "label": "the most without a weight-distributing hitch",
+          "icon": "alert",
+          "tone": "amber"
+        },
+        {
+          "value": "11,600 lb",
+          "label": "above this, gas trucks need the Max Tow Axle",
+          "icon": "tool",
+          "tone": "blue"
+        },
+        {
+          "value": "10,800 lb",
+          "label": "above this, the hybrid needs it too",
+          "icon": "tool",
+          "tone": "blue"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Ford 2026 and 2027 F-150 Towing Guides",
+    "Ford.com F-150 specifications, read Jan 1, 2027",
+    "EPA and DOE fuel economy data, Nov 29, 2026 copy",
+    "AAA gas prices, Dec 31, 2026",
+    "Get Eco Driver arithmetic"
+  ]
+}

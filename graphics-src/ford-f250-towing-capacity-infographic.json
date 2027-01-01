@@ -1,0 +1,130 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ford-f250-towing-capacity-infographic.webp",
+  "slug": "ford-f250-towing-capacity",
+  "kicker": "Ford F-250 towing",
+  "title": "What it takes to tow more than 18,200 pounds",
+  "subtitle": "Ford's 2027 table, counted rating by rating.",
+  "hero": {
+    "value": "16 of 62",
+    "label": "ball-hitch ratings in the 2027 table are above 18,200 pounds",
+    "note": "All of them pair the high-output diesel with package 535."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Diesel with package 535, by body",
+      "icon": "car",
+      "unit": "",
+      "max": 24000,
+      "items": [
+        {
+          "label": "Crew Cab 4x4",
+          "value": 22000,
+          "text": "22,000 lb",
+          "tone": "green"
+        },
+        {
+          "label": "Regular Cab 4x4",
+          "value": 20000,
+          "text": "20,000 lb",
+          "tone": "blue"
+        },
+        {
+          "label": "Crew Cab 4x2",
+          "value": 19500,
+          "text": "19,500 lb",
+          "tone": "blue"
+        },
+        {
+          "label": "Regular Cab 4x2",
+          "value": 18200,
+          "text": "18,200 lb",
+          "tone": "amber"
+        }
+      ],
+      "note": "The 7.3L gas V8 with the 4.30 axle is rated at 18,200 pounds in every body."
+    },
+    {
+      "type": "compare",
+      "title": "Same truck, two hitches: Crew Cab 4x4 with 535",
+      "icon": "layers",
+      "left": {
+        "title": "Ball hitch",
+        "icon": "check",
+        "points": [
+          "22,000 lb rating",
+          "2,200 lb on the truck",
+          "1,469 lb payload left"
+        ]
+      },
+      "right": {
+        "title": "Fifth wheel",
+        "icon": "alert",
+        "points": [
+          "20,400 lb rating",
+          "3,060 lb on the truck",
+          "609 lb payload left"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "Gas or diesel at the pump",
+      "icon": "dollar",
+      "items": [
+        {
+          "value": "46%",
+          "label": "more per gallon for diesel than for regular",
+          "icon": "dollar",
+          "tone": "red"
+        },
+        {
+          "value": "14.6 MPG",
+          "label": "is what a diesel needs to match a 10 MPG gas truck on cost",
+          "icon": "drop",
+          "tone": "amber"
+        }
+      ],
+      "note": "US averages of December 31, 2026. EPA publishes no MPG for the F-250."
+    },
+    {
+      "type": "table",
+      "title": "Best ball-hitch rating by year",
+      "icon": "clock",
+      "columns": [
+        "Model year",
+        "Gas",
+        "Diesel"
+      ],
+      "rows": [
+        [
+          "2008",
+          "12,500 lb",
+          "12,500 lb"
+        ],
+        [
+          "2011",
+          "12,500 lb",
+          "14,000 lb"
+        ],
+        [
+          "2020",
+          "15,000 lb",
+          "20,000 lb"
+        ],
+        [
+          "2027",
+          "18,200 lb",
+          "22,000 lb"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    "Ford towing guides 2008, 2011, 2020, 2023 and 2027",
+    "Ford Super Duty specifications",
+    "fueleconomy.gov",
+    "AAA prices, Get Eco Driver arithmetic"
+  ]
+}

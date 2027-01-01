@@ -1,0 +1,1008 @@
+{
+  "slug": "gcwr-meaning",
+  "title": "GCWR Meaning: The Truck Plus Trailer Limit and What Stops You First",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "description": "GCWR is the most a loaded truck and its loaded trailer may weigh together. F-150 ratings run from 12,300 to 19,400 lb, but payload often stops you first.",
+  "datePublished": "2027-03-06T03:48:00+00:00",
+  "dateModified": "2027-03-06T03:48:00+00:00",
+  "readTime": "7 min read",
+  "products": [
+    {
+      "key": "astroai-pro-digital-tire-gauge",
+      "score": 9.1,
+      "bestFor": "Truck and trailer tires"
+    },
+    {
+      "key": "scangauge-3",
+      "score": 9.0,
+      "bestFor": "Watching fuel use while towing"
+    },
+    {
+      "key": "portable-tire-inflator",
+      "score": 8.8
+    }
+  ],
+  "intro": "<p>GCWR stands for gross combination weight rating. It is the most that a loaded truck and its loaded trailer may weigh together, as set by the truck maker. Subtract your loaded truck from it, and the rest is the heaviest trailer the combination can take.</p><p>That is only one of three limits. We checked 52 towing setups of the 2027 Ford F-150. With four adults and some gear on board, payload stopped the truck before GCWR in about half of them. A {{link:scangauge-3|trip computer}} then shows what the trailer does to your mileage.</p>",
+  "directAnswer": "GCWR, the gross combination weight rating, is the maximum weight of the tow vehicle plus the trailer, with people, cargo and fuel in both. A 2027 Ford F-150 is rated from 12,300 to 19,400 pounds. To find the trailer it leaves, subtract the loaded truck. Then check payload, because a full cabin often sets a lower trailer limit than GCWR does.",
+  "keyTakeaways": [
+    "<b>Two maximums clash:</b> in 51 of 52 F-150 setups, full GVWR plus the top trailer rating passes the GCWR (our count).",
+    "<b>Payload comes first:</b> with four adults, 200 pounds of gear and 13% on the hitch, payload is the lowest limit in 50 of 52 setups.",
+    "<b>Axle ratio:</b> moving the SuperCrew V8 4x4 from a 3.31 to a 3.73 axle adds 1,000 pounds of GCWR.",
+    "<b>Max Tow on a 4x4:</b> it raises GCWR and adds no payload.",
+    "<b>Real case:</b> a 13,000-pound rating shrinks to 9,750 pounds with a family on board (our arithmetic)."
+  ],
+  "calculator": "data-tool",
+  "calculatorOptions": {
+    "title": "Trailer limit finder",
+    "help": "Pick a truck and add your load. The lowest of the three trailer limits is yours.",
+    "levels": [
+      "Truck",
+      "Version"
+    ],
+    "start": [
+      "Ford F-150 (2027)",
+      "SuperCrew, 5.5 ft box, 4x4, 3.5L EcoBoost, 3.55 axle, Max Tow, 19,400 lb GCWR"
+    ],
+    "rows": [
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "Regular Cab, 8 ft box, 4x2, 3.0L EcoBoost, 3.15 or 3.55 axle, 12,300 lb GCWR"
+        ],
+        "g": 12300,
+        "c": 4414,
+        "p": 1755,
+        "t": 7400
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "Regular Cab, 8 ft box, 4x4, 3.0L EcoBoost, 3.55 axle, 12,700 lb GCWR"
+        ],
+        "g": 12700,
+        "c": 4697,
+        "p": 1700,
+        "t": 7500
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "Regular Cab, 8 ft box, 4x2, 3.0L EcoBoost, 3.73 axle, 13,300 lb GCWR"
+        ],
+        "g": 13300,
+        "c": 4414,
+        "p": 1755,
+        "t": 8400
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "Regular Cab, 8 ft box, 4x4, 3.0L EcoBoost, 3.73 axle, 13,400 lb GCWR"
+        ],
+        "g": 13400,
+        "c": 4697,
+        "p": 1700,
+        "t": 8200
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "Regular Cab, 8 ft box, 4x4, 5.0L V8, 3.31 axle, 14,900 lb GCWR"
+        ],
+        "g": 14900,
+        "c": 4878,
+        "p": 2065,
+        "t": 9500
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "Regular Cab, 6.5 ft box, 4x2, 5.0L V8, 3.73 axle, 13,900 lb GCWR"
+        ],
+        "g": 13900,
+        "c": 4422,
+        "p": 1775,
+        "t": 9000
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "Regular Cab, 8 ft box, 4x2, 5.0L V8, 3.73 axle, 15,300 lb GCWR"
+        ],
+        "g": 15300,
+        "c": 4626,
+        "p": 2120,
+        "t": 10200
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "Regular Cab, 6.5 ft box, 4x4, 5.0L V8, 3.73 axle, 14,600 lb GCWR"
+        ],
+        "g": 14600,
+        "c": 4686,
+        "p": 1710,
+        "t": 9400
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "Regular Cab, 8 ft box, 4x4, 5.0L V8, 3.73 axle, 15,700 lb GCWR"
+        ],
+        "g": 15700,
+        "c": 4878,
+        "p": 2065,
+        "t": 10300
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "Regular Cab, 8 ft box, 4x2, 3.5L EcoBoost, 3.31 or 3.55 axle, 16,200 lb GCWR"
+        ],
+        "g": 16200,
+        "c": 4617,
+        "p": 2430,
+        "t": 11000
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "Regular Cab, 8 ft box, 4x4, 3.5L EcoBoost, 3.31 or 3.55 axle, 16,500 lb GCWR"
+        ],
+        "g": 16500,
+        "c": 4879,
+        "p": 2165,
+        "t": 11000
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCab, 6.5 ft box, 4x2, 3.0L EcoBoost, 3.15 or 3.55 axle, 12,700 lb GCWR"
+        ],
+        "g": 12700,
+        "c": 4659,
+        "p": 1650,
+        "t": 7500
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCab, 6.5 ft box, 4x4, 3.0L EcoBoost, 3.55 axle, 12,800 lb GCWR"
+        ],
+        "g": 12800,
+        "c": 4913,
+        "p": 1580,
+        "t": 7400
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCab, 6.5 ft box, 4x2, 3.0L EcoBoost, 3.73 axle, 13,400 lb GCWR"
+        ],
+        "g": 13400,
+        "c": 4659,
+        "p": 1650,
+        "t": 8200
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCab, 6.5 ft box, 4x4, 3.0L EcoBoost, 3.73 axle, 13,400 lb GCWR"
+        ],
+        "g": 13400,
+        "c": 4913,
+        "p": 1580,
+        "t": 8000
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCab, 6.5 ft box, 4x2, 5.0L V8, 3.15 or 3.31 axle, 14,800 lb GCWR"
+        ],
+        "g": 14800,
+        "c": 4704,
+        "p": 2180,
+        "t": 9600
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCab, 6.5 ft box, 4x4, 5.0L V8, 3.31 axle, 14,900 lb GCWR"
+        ],
+        "g": 14900,
+        "c": 4960,
+        "p": 2085,
+        "t": 9400
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCab, 6.5 ft box, 4x2, 5.0L V8, 3.73 axle, 15,600 lb GCWR"
+        ],
+        "g": 15600,
+        "c": 4704,
+        "p": 2180,
+        "t": 10400
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCab, 6.5 ft box, 4x4, 5.0L V8, 3.73 axle, 15,900 lb GCWR"
+        ],
+        "g": 15900,
+        "c": 4960,
+        "p": 2085,
+        "t": 10400
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCab, 6.5 ft box, 4x2, 5.0L V8, 3.73 axle, 18,100 lb GCWR"
+        ],
+        "g": 18100,
+        "c": 4704,
+        "p": 2180,
+        "t": 12800
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCab, 6.5 ft box, 4x2, 3.5L EcoBoost, 3.31 or 3.55 axle, 16,300 lb GCWR"
+        ],
+        "g": 16300,
+        "c": 4796,
+        "p": 2050,
+        "t": 10900
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCab, 6.5 ft box, 4x4, 3.5L EcoBoost, 3.31 or 3.55 axle, 16,600 lb GCWR"
+        ],
+        "g": 16600,
+        "c": 5089,
+        "p": 1955,
+        "t": 10600
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCab, 6.5 ft box, 4x4, 3.5L EcoBoost, 3.55 axle, Max Tow, 17,700 lb GCWR"
+        ],
+        "g": 17700,
+        "c": 5089,
+        "p": 1955,
+        "t": 10600
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x2, 3.0L EcoBoost, 3.55 axle, 12,800 lb GCWR"
+        ],
+        "g": 12800,
+        "c": 4705,
+        "p": 1665,
+        "t": 7600
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x4, 3.0L EcoBoost, 3.55 axle, 13,000 lb GCWR"
+        ],
+        "g": 13000,
+        "c": 4971,
+        "p": 1670,
+        "t": 7500
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x2, 3.0L EcoBoost, 3.73 axle, 13,400 lb GCWR"
+        ],
+        "g": 13400,
+        "c": 4705,
+        "p": 1665,
+        "t": 8200
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x4, 3.0L EcoBoost, 3.73 axle, Max Tow, 13,500 lb GCWR"
+        ],
+        "g": 13500,
+        "c": 4971,
+        "p": 1670,
+        "t": 8000
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x2, 5.0L V8, 3.15 or 3.31 axle, 14,800 lb GCWR"
+        ],
+        "g": 14800,
+        "c": 4821,
+        "p": 1975,
+        "t": 9500
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x4, 5.0L V8, 3.31 axle, 14,800 lb GCWR"
+        ],
+        "g": 14800,
+        "c": 5072,
+        "p": 1970,
+        "t": 9200
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 6.5 ft box, 4x4, 5.0L V8, 3.31 axle, 14,800 lb GCWR"
+        ],
+        "g": 14800,
+        "c": 5174,
+        "p": 1965,
+        "t": 9100
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x2, 5.0L V8, 3.73 axle, 15,700 lb GCWR"
+        ],
+        "g": 15700,
+        "c": 4821,
+        "p": 1975,
+        "t": 10400
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x4, 5.0L V8, 3.73 axle, 15,800 lb GCWR"
+        ],
+        "g": 15800,
+        "c": 5072,
+        "p": 1970,
+        "t": 10200
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 6.5 ft box, 4x4, 5.0L V8, 3.73 axle, 15,800 lb GCWR"
+        ],
+        "g": 15800,
+        "c": 5174,
+        "p": 1965,
+        "t": 10100
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x2, 5.0L V8, 3.73 axle, Max Tow, 18,100 lb GCWR"
+        ],
+        "g": 18100,
+        "c": 4821,
+        "p": 2225,
+        "t": 12800
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x4, 5.0L V8, 3.73 axle, Max Tow, 18,400 lb GCWR"
+        ],
+        "g": 18400,
+        "c": 5072,
+        "p": 1970,
+        "t": 12900
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 6.5 ft box, 4x4, 5.0L V8, 3.73 axle, Max Tow, 18,400 lb GCWR"
+        ],
+        "g": 18400,
+        "c": 5174,
+        "p": 1965,
+        "t": 12700
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x2, 3.5L EcoBoost, 3.31 or 3.55 axle, 16,500 lb GCWR"
+        ],
+        "g": 16500,
+        "c": 4895,
+        "p": 1850,
+        "t": 10600
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x4, 3.5L EcoBoost, 3.31 or 3.55 axle, 16,500 lb GCWR"
+        ],
+        "g": 16500,
+        "c": 5194,
+        "p": 1895,
+        "t": 11000
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x4, 3.5L EcoBoost, 3.31 or 3.55 axle, 16,800 lb GCWR"
+        ],
+        "g": 16800,
+        "c": 5194,
+        "p": 1895,
+        "t": 10400
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 6.5 ft box, 4x4, 3.5L EcoBoost, 3.31 or 3.55 axle, 16,800 lb GCWR"
+        ],
+        "g": 16800,
+        "c": 5194,
+        "p": 1945,
+        "t": 10800
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x2, 3.5L EcoBoost, 3.55 axle, Max Tow, 19,300 lb GCWR"
+        ],
+        "g": 19300,
+        "c": 4895,
+        "p": 2150,
+        "t": 13200
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x4, 3.5L EcoBoost, 3.55 axle, Max Tow, 19,400 lb GCWR"
+        ],
+        "g": 19400,
+        "c": 5194,
+        "p": 1895,
+        "t": 13000
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 6.5 ft box, 4x4, 3.5L EcoBoost, 3.55 axle, Max Tow, 19,400 lb GCWR"
+        ],
+        "g": 19400,
+        "c": 5194,
+        "p": 1945,
+        "t": 13500
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x4, 3.5L EcoBoost, Tremor, 3.73 axle, 17,100 lb GCWR"
+        ],
+        "g": 17100,
+        "c": 5260,
+        "p": 1685,
+        "t": 10500
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x2, 3.5L PowerBoost hybrid, 3.55 axle, 17,100 lb GCWR"
+        ],
+        "g": 17100,
+        "c": 5329,
+        "p": 2010,
+        "t": 11100
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x2, 3.5L PowerBoost hybrid, 3.55 axle, 18,400 lb GCWR"
+        ],
+        "g": 18400,
+        "c": 5329,
+        "p": 2010,
+        "t": 12100
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x2, 3.5L PowerBoost hybrid, 3.73 axle, 17,100 lb GCWR"
+        ],
+        "g": 17100,
+        "c": 5329,
+        "p": 2010,
+        "t": 11100
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x4, 3.5L PowerBoost hybrid, 3.73 axle, 17,100 lb GCWR"
+        ],
+        "g": 17100,
+        "c": 5595,
+        "p": 1740,
+        "t": 10800
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 6.5 ft box, 4x4, 3.5L PowerBoost hybrid, 3.73 axle, 17,100 lb GCWR"
+        ],
+        "g": 17100,
+        "c": 5609,
+        "p": 1725,
+        "t": 10800
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x4, 3.5L PowerBoost hybrid, 3.73 axle, Max Tow, 18,400 lb GCWR"
+        ],
+        "g": 18400,
+        "c": 5595,
+        "p": 1740,
+        "t": 11600
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 6.5 ft box, 4x4, 3.5L PowerBoost hybrid, 3.73 axle, Max Tow, 18,400 lb GCWR"
+        ],
+        "g": 18400,
+        "c": 5609,
+        "p": 1725,
+        "t": 11500
+      },
+      {
+        "k": [
+          "Ford F-150 (2027)",
+          "SuperCrew, 5.5 ft box, 4x4, 3.5L High-Output, Raptor, 4.1 axle, 14,500 lb GCWR"
+        ],
+        "g": 14500,
+        "c": 5710,
+        "p": 1410,
+        "t": 8200
+      },
+      {
+        "k": [
+          "Toyota Sequoia (2026)",
+          "TRD Pro, 4WD"
+        ],
+        "g": 15600,
+        "c": 6140,
+        "p": 1435,
+        "t": 9020
+      },
+      {
+        "k": [
+          "Toyota Sequoia (2026)",
+          "Platinum, 4WD"
+        ],
+        "g": 15600,
+        "c": 6150,
+        "p": 1410,
+        "t": 9010
+      },
+      {
+        "k": [
+          "Toyota Sequoia (2026)",
+          "1794 Edition, 4WD"
+        ],
+        "g": 15600,
+        "c": 6150,
+        "p": 1410,
+        "t": 9010
+      },
+      {
+        "k": [
+          "Toyota Sequoia (2026)",
+          "Capstone, 4WD"
+        ],
+        "g": 15600,
+        "c": 6150,
+        "p": 1375,
+        "t": 8980
+      },
+      {
+        "k": [
+          "Toyota Sequoia (2026)",
+          "SR5, RWD"
+        ],
+        "g": 15600,
+        "c": 5635,
+        "p": 1730,
+        "t": 9500
+      },
+      {
+        "k": [
+          "Toyota Sequoia (2026)",
+          "SR5, 4WD"
+        ],
+        "g": 15600,
+        "c": 6030,
+        "p": 1555,
+        "t": 9120
+      },
+      {
+        "k": [
+          "Toyota Sequoia (2026)",
+          "Limited, RWD"
+        ],
+        "g": 15600,
+        "c": 5865,
+        "p": 1565,
+        "t": 9300
+      },
+      {
+        "k": [
+          "Toyota Sequoia (2026)",
+          "Limited, 4WD"
+        ],
+        "g": 15600,
+        "c": 6185,
+        "p": 1485,
+        "t": 9020
+      },
+      {
+        "k": [
+          "Ford Ranger (2026)",
+          "2.3L EcoBoost, 4x2"
+        ],
+        "g": 12370,
+        "c": 4240,
+        "p": 1767,
+        "t": 7500
+      },
+      {
+        "k": [
+          "Ford Ranger (2026)",
+          "2.3L EcoBoost, 4x4"
+        ],
+        "g": 12590,
+        "c": 4462,
+        "p": 1763,
+        "t": 7500
+      },
+      {
+        "k": [
+          "Ford Ranger (2026)",
+          "2.7L EcoBoost V6, 4x4"
+        ],
+        "g": 12745,
+        "c": 4610,
+        "p": 1513,
+        "t": 7500
+      },
+      {
+        "k": [
+          "Ford Ranger (2026)",
+          "3.0L Raptor, 4x4"
+        ],
+        "g": 11465,
+        "c": 5363,
+        "p": 1373,
+        "t": 5510
+      },
+      {
+        "k": [
+          "Ford Bronco (2026)",
+          "2-door Base, 2.3L automatic, 4x4"
+        ],
+        "g": 8500,
+        "c": 4356,
+        "p": 1188,
+        "t": 3500
+      },
+      {
+        "k": [
+          "Ford Bronco (2026)",
+          "4-door Base, 2.3L automatic, 4x4"
+        ],
+        "g": 8500,
+        "c": 4525,
+        "p": 1395,
+        "t": 3500
+      },
+      {
+        "k": [
+          "Ford Bronco (2026)",
+          "4-door Badlands, 2.3L automatic, 4x4"
+        ],
+        "g": 8980,
+        "c": 4919,
+        "p": 1177,
+        "t": 3500
+      },
+      {
+        "k": [
+          "Ford Bronco (2026)",
+          "4-door Badlands, 2.7L V6, 4x4"
+        ],
+        "g": 9120,
+        "c": 5046,
+        "p": 1204,
+        "t": 3460
+      },
+      {
+        "k": [
+          "Ford Bronco (2026)",
+          "4-door Raptor, 3.0L V6, 4x4"
+        ],
+        "g": 10650,
+        "c": 5814,
+        "p": 1155,
+        "t": 4500
+      }
+    ],
+    "inputs": [
+      {
+        "id": "n",
+        "label": "People, driver included",
+        "value": 4,
+        "step": "1",
+        "min": 0,
+        "max": 15
+      },
+      {
+        "id": "w",
+        "label": "Average weight of a person",
+        "value": 180,
+        "step": "5",
+        "unit": "lb",
+        "min": 0,
+        "max": 600
+      },
+      {
+        "id": "c",
+        "label": "Cargo and accessories in the truck",
+        "value": 200,
+        "step": "10",
+        "unit": "lb",
+        "min": 0,
+        "max": 10000
+      },
+      {
+        "id": "q",
+        "label": "Share of the trailer on the hitch",
+        "value": 10,
+        "step": "1",
+        "unit": "%",
+        "min": 5,
+        "max": 30
+      }
+    ],
+    "outs": [
+      {
+        "id": "G",
+        "label": "trailer limit by GCWR",
+        "sum": [
+          [
+            1,
+            "f:g"
+          ],
+          [
+            -1,
+            "f:c"
+          ],
+          [
+            -1,
+            "i:n",
+            "i:w"
+          ],
+          [
+            -1,
+            "i:c"
+          ]
+        ],
+        "suf": " lb",
+        "floor0": true
+      },
+      {
+        "id": "P",
+        "label": "trailer limit by payload",
+        "sum": [
+          [
+            100,
+            "f:p"
+          ],
+          [
+            -100,
+            "i:n",
+            "i:w"
+          ],
+          [
+            -100,
+            "i:c"
+          ]
+        ],
+        "over": [
+          [
+            1,
+            "i:q"
+          ]
+        ],
+        "suf": " lb",
+        "floor0": true
+      },
+      {
+        "id": "T",
+        "label": "maker's trailer rating",
+        "sum": [
+          [
+            1,
+            "f:t"
+          ]
+        ],
+        "suf": " lb"
+      },
+      {
+        "id": "g",
+        "label": "GCWR of this version",
+        "sum": [
+          [
+            1,
+            "f:g"
+          ]
+        ],
+        "suf": " lb"
+      },
+      {
+        "id": "p",
+        "label": "maximum payload",
+        "sum": [
+          [
+            1,
+            "f:p"
+          ]
+        ],
+        "suf": " lb"
+      }
+    ],
+    "lines": [
+      {
+        "if": [
+          [
+            1,
+            "o:P"
+          ],
+          [
+            -1,
+            "o:G"
+          ]
+        ],
+        "op": "<",
+        "than": 0,
+        "then": "Payload runs out before the combination rating.",
+        "else": "The combination rating runs out before payload."
+      },
+      {
+        "if": [
+          [
+            1,
+            "o:P"
+          ],
+          [
+            -1,
+            "o:T"
+          ]
+        ],
+        "op": "<",
+        "than": 0,
+        "then": "With this load, payload also stops you short of the maker's trailer rating.",
+        "else": "Payload leaves room for the maker's full trailer rating."
+      },
+      {
+        "if": [
+          [
+            1,
+            "o:G"
+          ],
+          [
+            -1,
+            "o:T"
+          ]
+        ],
+        "op": "<",
+        "than": 0,
+        "then": "The combination rating is below the trailer rating once this load is on board.",
+        "else": "The combination rating leaves room for the full trailer rating."
+      }
+    ],
+    "note": "Figures: Ford 2026 and 2027 specification pages and Toyota 2026 pages, read January 1, 2027. Base curb weight and maximum payload are used, so a truck with options has less room. Use the payload on your own door label, and check the hitch, axle and tire ratings."
+  },
+  "sections": [
+    {
+      "heading": "What does GCWR mean for the trailer you want to pull?",
+      "content": "<p>It sets the total on the scale, not the size of the trailer. Federal rules define GCWR as the value the manufacturer gives for the loaded weight of a combination vehicle. Ford puts it in one line: the combined weight of vehicle and trailer cannot exceed the listed GCWR.</p><p>So the trailer gets what the truck leaves. Each passenger, toolbox and bed cover takes pounds away from it.</p><p>The finder holds 69 setups from Ford and Toyota. Enter your people, your cargo and the share of the trailer that rests on the hitch. It returns three trailer limits, and the lowest one is yours.</p>"
+    },
+    {
+      "heading": "Can you load the truck and the trailer to the maximum together?",
+      "content": "<p>Almost never. In 51 of the 52 F-150 setups, a truck at its full GVWR with the largest rated trailer would be over the GCWR. The middle overshoot among those 51 is 1,320 pounds.</p><figure class=\"diagram\"><img src=\"/assets/images/gcwr-meaning-diagram.webp\" alt=\"Diagram: bars of the trailer weight allowed by GCWR (13,286 lb), by the trailer rating (13,000 lb) and by payload (9,750 lb) for a 2027 F-150 SuperCrew 4x4 with Max Tow, four adults and 200 lb of gear\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>The same truck has three trailer limits. Payload is the lowest here.</figcaption></figure><p>Take the SuperCrew 4x4 with the 3.5L and Max Tow. Its GVWR of 7,100 pounds and its 13,000-pound trailer add up to 20,100. The GCWR is 19,400, so the pair is 700 pounds too heavy. With the truck at GVWR, 12,300 pounds remain for the trailer.</p><p>The trailer rating assumes a light truck. Ford's 2026 guide bases it on a 150-pound driver and a 150-pound passenger. In the 2027 table, GCWR minus curb weight minus the trailer rating leaves a middle 529 pounds for people, hitch gear and options.</p>"
+    },
+    {
+      "heading": "Which limit do you reach first with a family on board?",
+      "content": "<p>Often payload, and sometimes GCWR. The table uses four adults of 180 pounds and 200 pounds of gear, 920 pounds in all, with 10% of the trailer on the hitch.</p><div class=\"scroll\"><table><thead><tr><th>Truck</th><th>Trailer rating, lb</th><th>Limit by GCWR, lb</th><th>Limit by payload, lb</th><th>Reached first</th></tr></thead><tbody><tr><td>F-150 SuperCrew 4x4, 3.5L, Max Tow</td><td>13,000</td><td>13,286</td><td>9,750</td><td>Payload</td></tr><tr><td>F-150 SuperCrew 4x4, 5.0L, 3.73 axle</td><td>10,200</td><td>9,808</td><td>10,500</td><td>GCWR</td></tr><tr><td>F-150 SuperCrew 4x4, hybrid, Max Tow</td><td>11,600</td><td>11,885</td><td>8,200</td><td>Payload</td></tr><tr><td>F-150 SuperCrew 4x4, 3.5L Tremor</td><td>10,500</td><td>10,920</td><td>7,650</td><td>Payload</td></tr><tr><td>F-150 SuperCrew 4x4, 3.0L, 3.55 axle</td><td>7,500</td><td>7,109</td><td>7,500</td><td>GCWR</td></tr><tr><td>F-150 Regular Cab 4x2, 3.5L</td><td>11,000</td><td>10,663</td><td>15,100</td><td>GCWR</td></tr><tr><td>Ford Ranger 4x4, 2.3L</td><td>7,500</td><td>7,208</td><td>8,430</td><td>GCWR</td></tr><tr><td>Toyota Sequoia SR5 4WD</td><td>9,120</td><td>8,650</td><td>6,350</td><td>Payload</td></tr></tbody></table></div><p>The result depends on the tongue share. At 10%, payload was the lowest limit in 25 of 52 F-150 setups. At 13% it was the lowest in 50. With two people of 150 pounds and an empty bed, payload came first in 0 setups at 10% and in 5 at 13%.</p><p>The first truck shows the size of the loss. Its rating says 13,000 pounds, and the family leaves room for 9,750. That is 3,250 pounds less, and none of it appears in an advertisement.</p><p>The regular cab 4x2 shows the other side. It has so much payload that the combination rating decides. Our <a href=\"/payload-capacity/\">payload calculator</a> starts from your own door label and is the better tool when the cabin is full.</p><p>Fifth-wheel trailers press harder on payload, because about 15% of their weight sits in the bed. Ford has a separate rating table for them, and that rating is the limit even when payload and GCWR have room left. Take the 2027 F-250 diesel crew cab 4x4 with the long box, the 3.31 axle and the 23,500-pound GCWR. Ford rates it for a 12,100-pound fifth-wheel at the 10,000-pound GVWR. The rating is 11,500 pounds with the fixed 9,900-pound GVWR and 15,300 with the option Ford calls \"10,000 plus\".</p><p>Payload is still worth a check. Two adults of 180 pounds and 15% of a 12,100-pound trailer use 2,175 of the 2,415 pounds, which leaves 240 for the hitch and your gear.</p>{{product:scangauge-3}}"
+    },
+    {
+      "heading": "How do the axle ratio and the engine change it?",
+      "content": "<p>A higher axle ratio usually raises GCWR, and so does a towing package. Engine and cooling hardware set the ceiling. Payload usually stays where it was.</p><div class=\"scroll\"><table><thead><tr><th>2027 F-150</th><th>Axle ratio</th><th>GCWR, lb</th><th>Trailer rating, lb</th><th>Maximum payload, lb</th></tr></thead><tbody><tr><td>Regular Cab 4x2, 3.0L</td><td>3.15 or 3.55</td><td>12,300</td><td>7,400</td><td>1,755</td></tr><tr><td>Regular Cab 4x2, 3.0L</td><td>3.73</td><td>13,300</td><td>8,400</td><td>1,755</td></tr><tr><td>SuperCrew 5.5 ft 4x4, 5.0L V8</td><td>3.31</td><td>14,800</td><td>9,200</td><td>1,970</td></tr><tr><td>SuperCrew 5.5 ft 4x4, 5.0L V8</td><td>3.73</td><td>15,800</td><td>10,200</td><td>1,970</td></tr><tr><td>SuperCrew 5.5 ft 4x4, 5.0L V8</td><td>3.73 with Max Tow</td><td>18,400</td><td>12,900</td><td>1,970</td></tr><tr><td>SuperCrew 6.5 ft 4x4, 3.5L</td><td>3.31 or 3.55</td><td>16,800</td><td>10,800</td><td>1,945</td></tr><tr><td>SuperCrew 6.5 ft 4x4, 3.5L</td><td>3.55 with Max Tow</td><td>19,400</td><td>13,500</td><td>1,945</td></tr><tr><td>SuperCrew 5.5 ft 4x4, hybrid</td><td>3.73</td><td>17,100</td><td>10,800</td><td>1,740</td></tr><tr><td>SuperCrew 5.5 ft 4x4, hybrid</td><td>3.73 with Max Tow</td><td>18,400</td><td>11,600</td><td>1,740</td></tr></tbody></table></div><p>The SuperCrew V8 4x4 is the clearest case. From the 3.31 axle to the 3.73 axle with Max Tow, GCWR climbs 3,600 pounds and the trailer rating climbs 3,700. The payload rating stays at 1,970 pounds through both steps.</p><p>Ford's own rating for the trailer moves almost pound for pound with GCWR, because the truck itself hardly changes. A 1,000-pound step in GCWR gave a 1,000-pound step in the trailer rating on both the SuperCrew V8 4x4 and the 3.0L regular cab 4x2.</p><p>That is the trap in a towing package. It lets the truck pull more, but the hitch weight of the larger trailer lands on the same payload. A higher axle ratio also turns the engine faster at a given speed. Our <a href=\"/best-driving-speed-for-fuel-economy-in-pickup-trucks/\">pickup speed and fuel page</a> shows why slower is cheaper.</p>"
+    },
+    {
+      "heading": "What GCWR do common trucks and SUVs have?",
+      "content": "<p>From about 6,000 pounds for a small pickup to 48,000 for a dually with Ford's gooseneck package. The trailer column covers a conventional ball hitch.</p><div class=\"scroll\"><table><thead><tr><th>Vehicle</th><th>GCWR range, lb</th><th>Trailer rating range, lb</th></tr></thead><tbody><tr><td>Ford Maverick, 2026</td><td>5,945 to 8,315</td><td>2,000 to 4,000</td></tr><tr><td>Ford Bronco, 2026</td><td>8,500 to 10,650</td><td>3,460 to 4,500</td></tr><tr><td>Ford Explorer, 2026</td><td>10,000 to 10,800</td><td>5,000</td></tr><tr><td>Ford Ranger, 2026</td><td>11,465 to 12,745</td><td>5,510 to 7,500</td></tr><tr><td>Ford F-150, 2027</td><td>12,300 to 19,400</td><td>7,400 to 13,500</td></tr><tr><td>Toyota Sequoia, 2026</td><td>15,600</td><td>8,980 to 9,500</td></tr><tr><td>Ford F-250, 2027</td><td>23,500 to 31,000</td><td>15,500 to 22,000</td></tr><tr><td>Ford F-350 single rear wheel, 2027</td><td>25,200 to 35,200</td><td>17,700 to 25,000</td></tr><tr><td>Ford F-350 and F-450 dually, 2027</td><td>25,700 to 48,000</td><td>17,800 to 30,000</td></tr></tbody></table></div><p>Look at the distance between rows. A Ranger and the lowest F-150 setup nearly touch, while the F-250 starts 4,100 pounds above the best F-150. Our <a href=\"/ford-f150-gvwr/\">F-150 and Super Duty GVWR tables</a> list the single-vehicle ratings that go with these.</p><p>Find your own figure by axle ratio. Ford lists it in the towing guide and the owner's manual. Chevrolet prints it on the trailering label in the door frame of its Silverado, Tahoe and Suburban.</p>{{product:astroai-pro-digital-tire-gauge}}"
+    },
+    {
+      "heading": "How do you check your own combination on a scale?",
+      "content": "<p>Weigh it loaded, the way you travel. A public truck scale with separate platforms gives all the numbers in one stop.</p><ol><li>Park with the truck axles on their platforms and the trailer axles on theirs. The total is your gross combination weight. Keep it at or under GCWR.</li><li>Add the two truck axles. That sum must be at or under the truck's GVWR, and each axle under its own rating.</li><li>Unhook the trailer and weigh the truck alone. The difference from step two is the hitch weight.</li></ol><p>Passing the GCWR check does not cover the brakes. Ford states that the brake system of the tow vehicle is rated for GVWR, not GCWR, and tells owners to use separate trailer brakes above 1,500 pounds loaded. State law can require more.</p><p>Work use adds rules. A combination rated at 10,001 pounds or more counts as a commercial motor vehicle in interstate business under 49 CFR 390.5. Check with FMCSA before you haul for pay.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We read Ford's 2027 F-150 towing table on January 1, 2027. We joined each row with the curb weight, GVWR and payload for the same cab, box, drive and engine. That gave 52 setups. Ranger, Bronco, Maverick, Explorer and Sequoia figures are for 2026. Super Duty figures are for 2027.</p><p>The limit by GCWR is the rating minus base curb weight, people and cargo. The limit by payload is what remains of payload divided by the hitch share. Counts are setups on a list, not trucks sold.</p><p>Ford's table has small slips, such as a 5.0L V9 that must be the V8, and two GCWR values for one 3.5L 4x4. We kept the rows as listed. Ram, Jeep and Honda pages refused our reader. We found no official MPG figure for towing at GCWR, so we give none.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/gcwr-meaning-infographic.webp",
+    "width": 1200,
+    "height": 3370,
+    "alt": "Infographic: GCWR by truck from the Ford Maverick (5,945 to 8,315 lb) to the F-350 and F-450 dually (25,700 to 48,000 lb), and the number of F-150 setups where payload is the first limit: 0 of 52 with two people and 10% on the hitch, 25 with a family at 10% and 50 with a family at 13%.",
+    "caption": "GCWR by truck, and how often payload is reached first in 52 F-150 towing setups."
+  },
+  "faqs": [
+    {
+      "question": "What is the difference between GVWR and GCWR?",
+      "answer": "GVWR covers one vehicle with everything in it, including the hitch weight of a trailer. GCWR covers the truck and the trailer together. You must stay under both. A truck can pass one check and fail the other."
+    },
+    {
+      "question": "Is GCWR the same as towing capacity?",
+      "answer": "No. Towing capacity is the trailer alone, worked out for a lightly loaded truck. GCWR is the trailer plus the truck. For a 2027 F-150 SuperCrew 4x4 with Max Tow, the figures are 13,000 and 19,400 pounds."
+    },
+    {
+      "question": "Does GCWR decide whether I need a commercial license?",
+      "answer": "It can. Federal rule 49 CFR 383.5 puts a commercial combination in Group A at 26,001 pounds or more when the towed unit is over 10,000 pounds. States run the licensing and have their own rules for personal and RV use, so ask your state."
+    },
+    {
+      "question": "Does tongue weight count toward GCWR twice?",
+      "answer": "No. The whole trailer counts once in the combination, hitch weight included. The same hitch weight also counts against payload and GVWR, because those ratings look at the truck alone. That is why payload can run out while GCWR still has room."
+    },
+    {
+      "question": "Can I raise the GCWR with a different axle ratio?",
+      "answer": "Changing parts does not change the maker's rating for your truck. The maker tests and rates a full set of engine, axle, cooling and brakes. If you need a higher rating, choose the truck that was built with it."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ford F-150 specifications and towing table, 2027",
+      "url": "https://www.ford.com/trucks/f150/specifications/view-all/"
+    },
+    {
+      "name": "Ford Super Duty specifications, 2027",
+      "url": "https://www.ford.com/trucks/super-duty/specifications/view-all/"
+    },
+    {
+      "name": "Ford RV and Trailer Towing Guide, 2026",
+      "url": "https://www.ford.com/content/dam/brand_ford/en_us/brand/towing/pdf/2026-Ford-RV-and-Trailer-Towing-Guide-v5.pdf"
+    },
+    {
+      "name": "Ford Explorer Towing Guide, 2026",
+      "url": "https://www.ford.com/content/dam/brand_ford/en_us/brand/towing/pdf/2026-Ford-Explorer-Towing-Guide_v2.pdf"
+    },
+    {
+      "name": "Toyota 2026 Sequoia features and weights",
+      "url": "https://www.toyota.com/sequoia/2026/features/"
+    },
+    {
+      "name": "49 CFR 571.3, definition of GCWR",
+      "url": "https://www.law.cornell.edu/cfr/text/49/571.3"
+    },
+    {
+      "name": "49 CFR 383.5, commercial vehicle groups",
+      "url": "https://www.law.cornell.edu/cfr/text/49/383.5"
+    },
+    {
+      "name": "Get Eco Driver arithmetic"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ford-ranger-towing-capacity-infographic.webp",
+  "slug": "ford-ranger-towing-capacity",
+  "kicker": "Ford Ranger towing",
+  "title": "7,500 pounds, if the right code is on the sticker",
+  "subtitle": "Ratings for new and used US Rangers, and what the towing ability costs in gas.",
+  "hero": {
+    "value": "53R",
+    "label": "is the option code that lifts a Ranger from 3,500 to 7,500 pounds",
+    "note": "The Raptor has its own standard package and stops at 5,510."
+  },
+  "sections": [
+    {
+      "type": "bars",
+      "title": "Pounds of tow rating per fuel dollar",
+      "icon": "dollar",
+      "unit": "",
+      "max": 6,
+      "items": [
+        {
+          "label": "F-150 hybrid 4x4",
+          "value": 5.3,
+          "text": "5.3",
+          "tone": "green"
+        },
+        {
+          "label": "F-150 3.5L 4x4",
+          "value": 5.0,
+          "text": "5.0",
+          "tone": "green"
+        },
+        {
+          "label": "Ranger 2.3L 4x2",
+          "value": 3.4,
+          "text": "3.4",
+          "tone": "blue"
+        },
+        {
+          "label": "Ranger 2.3L 4x4",
+          "value": 3.1,
+          "text": "3.1",
+          "tone": "blue"
+        },
+        {
+          "label": "Maverick hybrid AWD",
+          "value": 3.0,
+          "text": "3.0",
+          "tone": "blue"
+        },
+        {
+          "label": "Ranger Raptor",
+          "value": 1.5,
+          "text": "1.5",
+          "tone": "red"
+        }
+      ],
+      "note": "Rating divided by a year of gas: 15,000 miles, EPA combined, US averages."
+    },
+    {
+      "type": "compare",
+      "title": "Used Ranger with the 4.0L V6: ask about the gearbox",
+      "icon": "layers",
+      "left": {
+        "title": "Automatic",
+        "icon": "check",
+        "points": [
+          "2011 SuperCab 4x2: 5,800 lb",
+          "2008 SuperCab 4x2: 5,860 lb",
+          "17 MPG combined"
+        ]
+      },
+      "right": {
+        "title": "Manual",
+        "icon": "alert",
+        "points": [
+          "2011 SuperCab 4x2: 3,340 lb",
+          "2008 SuperCab 4x2: 3,400 lb",
+          "17 to 18 MPG combined"
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "A 7,500-pound Ranger with four people",
+      "icon": "car",
+      "items": [
+        {
+          "value": "7,200 lb",
+          "label": "is the largest trailer left",
+          "icon": "info",
+          "tone": "amber"
+        },
+        {
+          "value": "447 lb",
+          "label": "of payload left for cargo, 2.3L 4x2",
+          "icon": "info",
+          "tone": "amber"
+        },
+        {
+          "value": "193 lb",
+          "label": "of payload left for cargo, 2.7L V6",
+          "icon": "alert",
+          "tone": "red"
+        }
+      ],
+      "note": "Ford's rating includes two people at 150 pounds. Payload: Ford's maximum minus four people and 10% tongue weight."
+    }
+  ],
+  "sources": [
+    "Ford towing guides 2008, 2011, 2026 and 2027",
+    "Ford 2026 Ranger specifications",
+    "EPA and DOE data, AAA gas prices, Get Eco Driver arithmetic"
+  ]
+}

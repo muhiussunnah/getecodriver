@@ -1,0 +1,897 @@
+{
+  "slug": "ford-ranger-towing-capacity",
+  "title": "Ford Ranger Towing Capacity: 7,500 Pounds, 3,500 Without 53R",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "description": "A Ford Ranger tows 7,500 pounds with tow package 53R and 3,500 without it. The Raptor stops at 5,510. Compare it with a Maverick or F-150 per fuel dollar.",
+  "datePublished": "2027-02-20T00:29:00+00:00",
+  "dateModified": "2027-02-20T00:29:00+00:00",
+  "readTime": "7 min read",
+  "products": [
+    {
+      "key": "curt-23518-hitch-lock",
+      "score": 9.2,
+      "bestFor": "Locking a ball mount in a 2-inch receiver"
+    },
+    {
+      "key": "astroai-pro-digital-tire-gauge",
+      "score": 9.1,
+      "bestFor": "Checking truck and trailer tires cold"
+    },
+    {
+      "key": "milton-mil507kit-digital-inflator-gauge",
+      "score": 8.9
+    },
+    {
+      "key": "big-red-jack-stands",
+      "score": 8.7
+    }
+  ],
+  "intro": "<p>A Ford Ranger can tow 7,500 pounds when it has the Trailer Tow Package, option code 53R. Without that package the limit is 3,500 pounds, and the Raptor is rated at 5,510.</p>\n<p>The engine does not change the number. In the 2026 guide the four-cylinder and the V6 share the same rating, so the option sheet matters more than what is under the hood. On older US Rangers a different detail decides: the gearbox.</p>\n<p>Before any tow, check the tires on both vehicles. A {{link:astroai-pro-digital-tire-gauge|digital pressure gauge}} reads truck and trailer tires with the same scale.</p>",
+  "directAnswer": "The towing capacity of a Ford Ranger is 7,500 pounds with the Trailer Tow Package (53R) and 3,500 pounds without it, according to Ford's guides for 2019, 2020 and 2022 to 2027. The 2024 to 2027 Ranger Raptor is rated at 5,510 pounds. A 2011 Ranger SuperCab 4x2 with the 4.0L V6 tows 5,800 pounds with the automatic, but only 3,340 with the manual gearbox.",
+  "keyTakeaways": [
+    "<b>The code to look for:</b> 53R adds 4,000 pounds of rating to an XL, XLT or Lariat.",
+    "<b>V6 or four-cylinder:</b> both tow 7,500 pounds, and the 2.7L 4x4 uses about $120 more gas a year.",
+    "<b>Per fuel dollar:</b> an F-150 hybrid 4x4 with the Max Tow Axle tows 4,100 pounds more than a Ranger 2.3L 4x4 on $207 less gas a year.",
+    "<b>Full cab:</b> Ford's rating includes two people at 150 pounds. With four on board, 7,500 pounds becomes 7,200.",
+    "<b>Used trucks:</b> a 2011 SuperCab V6 with a manual gearbox is rated 2,460 pounds below the automatic."
+  ],
+  "calculator": "data-tool",
+  "calculatorOptions": {
+    "title": "Which truck tows your trailer for less gas?",
+    "help": "Pick two trucks, then type the loaded trailer weight and who rides along. The tool shows the rating, the yearly gas bill and the pounds of rating per fuel dollar for both.",
+    "picks": 2,
+    "pickLabels": [
+      "First truck",
+      "Second truck"
+    ],
+    "levels": [
+      "Truck",
+      "Version"
+    ],
+    "rows": [
+      {
+        "k": [
+          "2026 Ranger",
+          "2.3L 4x2, tow package"
+        ],
+        "rate": 7500,
+        "b": 300,
+        "mpg": 23,
+        "r": 1,
+        "p": 0,
+        "n": "2026 Ranger 2.3L 4x2, tow package: Above 3,500 pounds Ford requires the Trailer Tow Package (53R)."
+      },
+      {
+        "k": [
+          "2026 Ranger",
+          "2.3L 4x4, tow package"
+        ],
+        "rate": 7500,
+        "b": 300,
+        "mpg": 21,
+        "r": 1,
+        "p": 0,
+        "n": "2026 Ranger 2.3L 4x4, tow package: Above 3,500 pounds Ford requires the Trailer Tow Package (53R)."
+      },
+      {
+        "k": [
+          "2026 Ranger",
+          "2.7L V6 4x4, tow package"
+        ],
+        "rate": 7500,
+        "b": 300,
+        "mpg": 20,
+        "r": 1,
+        "p": 0,
+        "n": "2026 Ranger 2.7L V6 4x4, tow package: Above 3,500 pounds Ford requires the Trailer Tow Package (53R)."
+      },
+      {
+        "k": [
+          "2026 Ranger",
+          "2.3L 4x2, no tow package"
+        ],
+        "rate": 3500,
+        "b": 300,
+        "mpg": 23,
+        "r": 1,
+        "p": 0,
+        "n": "2026 Ranger 2.3L 4x2, no tow package: This is the limit without the Trailer Tow Package (53R) or when you tow from the bumper."
+      },
+      {
+        "k": [
+          "2026 Ranger",
+          "2.3L 4x4, no tow package"
+        ],
+        "rate": 3500,
+        "b": 300,
+        "mpg": 21,
+        "r": 1,
+        "p": 0,
+        "n": "2026 Ranger 2.3L 4x4, no tow package: This is the limit without the Trailer Tow Package (53R) or when you tow from the bumper."
+      },
+      {
+        "k": [
+          "2026 Ranger",
+          "Raptor 3.0L V6"
+        ],
+        "rate": 5510,
+        "b": 300,
+        "mpg": 17,
+        "r": 0,
+        "p": 1,
+        "n": "2026 Ranger Raptor 3.0L V6: The Raptor has its tow package as standard. Ford recommends premium gas for it, so the fuel line uses premium."
+      },
+      {
+        "k": [
+          "2026 Maverick",
+          "Hybrid AWD, 4K Tow Package"
+        ],
+        "rate": 4000,
+        "b": 300,
+        "mpg": 37,
+        "r": 1,
+        "p": 0,
+        "n": "2026 Maverick Hybrid AWD, 4K Tow Package: Above 2,000 pounds the Maverick needs AWD and the 4K Tow Package (53Q)."
+      },
+      {
+        "k": [
+          "2026 Maverick",
+          "Hybrid FWD"
+        ],
+        "rate": 2000,
+        "b": 300,
+        "mpg": 38,
+        "r": 1,
+        "p": 0,
+        "n": "2026 Maverick Hybrid FWD: The front-wheel-drive hybrid is not offered with the 4,000-pound rating."
+      },
+      {
+        "k": [
+          "2026 Maverick",
+          "2.0L EcoBoost AWD, 4K Tow Package"
+        ],
+        "rate": 4000,
+        "b": 300,
+        "mpg": 25,
+        "r": 1,
+        "p": 0,
+        "n": "2026 Maverick 2.0L EcoBoost AWD, 4K Tow Package: Above 2,000 pounds the Maverick needs AWD and the 4K Tow Package (53Q)."
+      },
+      {
+        "k": [
+          "2026 F-150 SuperCrew 4x4",
+          "3.5L hybrid"
+        ],
+        "rate": 11600,
+        "b": 300,
+        "mpg": 23,
+        "r": 1,
+        "p": 0,
+        "n": "2026 F-150 SuperCrew 4x4 3.5L hybrid: This F-150 rating needs the Max Tow Axle. Without it the hybrid is rated at 10,800 pounds."
+      },
+      {
+        "k": [
+          "2026 F-150 SuperCrew 4x4",
+          "2.7L V6"
+        ],
+        "rate": 8000,
+        "b": 300,
+        "mpg": 20,
+        "r": 1,
+        "p": 0,
+        "n": "2026 F-150 SuperCrew 4x4 2.7L V6: This is the 3.73 axle in the 5.5-foot box truck."
+      },
+      {
+        "k": [
+          "2026 F-150 SuperCrew 4x4",
+          "3.5L EcoBoost V6"
+        ],
+        "rate": 13100,
+        "b": 300,
+        "mpg": 19,
+        "r": 1,
+        "p": 0,
+        "n": "2026 F-150 SuperCrew 4x4 3.5L EcoBoost V6: This F-150 rating needs the Max Tow Axle. Without it the truck is rated at 10,500 pounds."
+      },
+      {
+        "k": [
+          "2026 F-150 SuperCrew 4x4",
+          "5.0L V8"
+        ],
+        "rate": 12800,
+        "b": 300,
+        "mpg": 19,
+        "r": 1,
+        "p": 0,
+        "n": "2026 F-150 SuperCrew 4x4 5.0L V8: This F-150 rating needs the Max Tow Axle. Without it the truck is rated at 10,200 pounds."
+      },
+      {
+        "k": [
+          "2020 Ranger",
+          "2.3L SuperCab 4x2, tow package"
+        ],
+        "rate": 7500,
+        "b": 300,
+        "mpg": 23,
+        "r": 1,
+        "p": 0,
+        "n": "2020 Ranger 2.3L SuperCab 4x2, tow package: Above 3,500 pounds Ford requires the Trailer Tow Package (53R)."
+      },
+      {
+        "k": [
+          "2020 Ranger",
+          "2.3L SuperCab 4x2, no tow package"
+        ],
+        "rate": 3500,
+        "b": 300,
+        "mpg": 23,
+        "r": 1,
+        "p": 0,
+        "n": "2020 Ranger 2.3L SuperCab 4x2, no tow package: This is the limit without the Trailer Tow Package (53R) or when you tow from the bumper."
+      },
+      {
+        "k": [
+          "2020 Ranger",
+          "2.3L SuperCab 4x4, tow package"
+        ],
+        "rate": 7500,
+        "b": 300,
+        "mpg": 22,
+        "r": 1,
+        "p": 0,
+        "n": "2020 Ranger 2.3L SuperCab 4x4, tow package: Above 3,500 pounds Ford requires the Trailer Tow Package (53R)."
+      },
+      {
+        "k": [
+          "2020 Ranger",
+          "2.3L SuperCab 4x4, no tow package"
+        ],
+        "rate": 3500,
+        "b": 300,
+        "mpg": 22,
+        "r": 1,
+        "p": 0,
+        "n": "2020 Ranger 2.3L SuperCab 4x4, no tow package: This is the limit without the Trailer Tow Package (53R) or when you tow from the bumper."
+      },
+      {
+        "k": [
+          "2020 Ranger",
+          "2.3L SuperCrew 4x2, tow package"
+        ],
+        "rate": 7500,
+        "b": 300,
+        "mpg": 23,
+        "r": 1,
+        "p": 0,
+        "n": "2020 Ranger 2.3L SuperCrew 4x2, tow package: Above 3,500 pounds Ford requires the Trailer Tow Package (53R)."
+      },
+      {
+        "k": [
+          "2020 Ranger",
+          "2.3L SuperCrew 4x2, no tow package"
+        ],
+        "rate": 3500,
+        "b": 300,
+        "mpg": 23,
+        "r": 1,
+        "p": 0,
+        "n": "2020 Ranger 2.3L SuperCrew 4x2, no tow package: This is the limit without the Trailer Tow Package (53R) or when you tow from the bumper."
+      },
+      {
+        "k": [
+          "2020 Ranger",
+          "2.3L SuperCrew 4x4, tow package"
+        ],
+        "rate": 7500,
+        "b": 300,
+        "mpg": 22,
+        "r": 1,
+        "p": 0,
+        "n": "2020 Ranger 2.3L SuperCrew 4x4, tow package: Above 3,500 pounds Ford requires the Trailer Tow Package (53R)."
+      },
+      {
+        "k": [
+          "2020 Ranger",
+          "2.3L SuperCrew 4x4, no tow package"
+        ],
+        "rate": 3500,
+        "b": 300,
+        "mpg": 22,
+        "r": 1,
+        "p": 0,
+        "n": "2020 Ranger 2.3L SuperCrew 4x4, no tow package: This is the limit without the Trailer Tow Package (53R) or when you tow from the bumper."
+      },
+      {
+        "k": [
+          "2011 Ranger",
+          "4.0L V6 automatic, SuperCab 4x2"
+        ],
+        "rate": 5800,
+        "b": 150,
+        "mpg": 17,
+        "r": 1,
+        "p": 0,
+        "n": "2011 Ranger 4.0L V6 automatic, SuperCab 4x2: Ford notes that this Ranger has no wiring connector for electric trailer brakes, and that some states require them above a set weight."
+      },
+      {
+        "k": [
+          "2011 Ranger",
+          "4.0L V6 automatic, SuperCab 4x4"
+        ],
+        "rate": 5560,
+        "b": 150,
+        "mpg": 16,
+        "r": 1,
+        "p": 0,
+        "n": "2011 Ranger 4.0L V6 automatic, SuperCab 4x4: Ford notes that this Ranger has no wiring connector for electric trailer brakes, and that some states require them above a set weight."
+      },
+      {
+        "k": [
+          "2011 Ranger",
+          "4.0L V6 manual, SuperCab 4x2"
+        ],
+        "rate": 3340,
+        "b": 150,
+        "mpg": 18,
+        "r": 1,
+        "p": 0,
+        "n": "2011 Ranger 4.0L V6 manual, SuperCab 4x2: Ford notes that this Ranger has no wiring connector for electric trailer brakes, and that some states require them above a set weight."
+      },
+      {
+        "k": [
+          "2011 Ranger",
+          "4.0L V6 manual, SuperCab 4x4"
+        ],
+        "rate": 3100,
+        "b": 150,
+        "mpg": 17,
+        "r": 1,
+        "p": 0,
+        "n": "2011 Ranger 4.0L V6 manual, SuperCab 4x4: Ford notes that this Ranger has no wiring connector for electric trailer brakes, and that some states require them above a set weight."
+      },
+      {
+        "k": [
+          "2011 Ranger",
+          "2.3L automatic, SuperCab 4x2"
+        ],
+        "rate": 2000,
+        "b": 150,
+        "mpg": 20,
+        "r": 1,
+        "p": 0,
+        "n": "2011 Ranger 2.3L automatic, SuperCab 4x2: Ford notes that this Ranger has no wiring connector for electric trailer brakes, and that some states require them above a set weight."
+      },
+      {
+        "k": [
+          "2011 Ranger",
+          "2.3L manual, SuperCab 4x2"
+        ],
+        "rate": 1340,
+        "b": 150,
+        "mpg": 24,
+        "r": 1,
+        "p": 0,
+        "n": "2011 Ranger 2.3L manual, SuperCab 4x2: Ford notes that this Ranger has no wiring connector for electric trailer brakes, and that some states require them above a set weight."
+      },
+      {
+        "k": [
+          "2011 Ranger",
+          "2.3L automatic, Regular Cab 4x2"
+        ],
+        "rate": 2160,
+        "b": 150,
+        "mpg": 20,
+        "r": 1,
+        "p": 0,
+        "n": "2011 Ranger 2.3L automatic, Regular Cab 4x2: Ford notes that this Ranger has no wiring connector for electric trailer brakes, and that some states require them above a set weight."
+      },
+      {
+        "k": [
+          "2011 Ranger",
+          "2.3L manual, Regular Cab 4x2"
+        ],
+        "rate": 1500,
+        "b": 150,
+        "mpg": 24,
+        "r": 1,
+        "p": 0,
+        "n": "2011 Ranger 2.3L manual, Regular Cab 4x2: Ford notes that this Ranger has no wiring connector for electric trailer brakes, and that some states require them above a set weight."
+      },
+      {
+        "k": [
+          "2008 Ranger",
+          "4.0L V6 automatic, SuperCab 4x2"
+        ],
+        "rate": 5860,
+        "b": 150,
+        "mpg": 17,
+        "r": 1,
+        "p": 0,
+        "n": "2008 Ranger 4.0L V6 automatic, SuperCab 4x2: Ford notes that this Ranger has no wiring connector for electric trailer brakes, and that some states require them above a set weight."
+      },
+      {
+        "k": [
+          "2008 Ranger",
+          "4.0L V6 automatic, SuperCab 4x4"
+        ],
+        "rate": 5600,
+        "b": 150,
+        "mpg": 15,
+        "r": 1,
+        "p": 0,
+        "n": "2008 Ranger 4.0L V6 automatic, SuperCab 4x4: Ford notes that this Ranger has no wiring connector for electric trailer brakes, and that some states require them above a set weight."
+      },
+      {
+        "k": [
+          "2008 Ranger",
+          "4.0L V6 manual, SuperCab 4x2"
+        ],
+        "rate": 3400,
+        "b": 150,
+        "mpg": 17,
+        "r": 1,
+        "p": 0,
+        "n": "2008 Ranger 4.0L V6 manual, SuperCab 4x2: Ford notes that this Ranger has no wiring connector for electric trailer brakes, and that some states require them above a set weight."
+      },
+      {
+        "k": [
+          "2008 Ranger",
+          "4.0L V6 manual, SuperCab 4x4"
+        ],
+        "rate": 3140,
+        "b": 150,
+        "mpg": 16,
+        "r": 1,
+        "p": 0,
+        "n": "2008 Ranger 4.0L V6 manual, SuperCab 4x4: Ford notes that this Ranger has no wiring connector for electric trailer brakes, and that some states require them above a set weight."
+      },
+      {
+        "k": [
+          "2008 Ranger",
+          "3.0L V6 automatic, SuperCab 4x2"
+        ],
+        "rate": 2420,
+        "b": 150,
+        "mpg": 17,
+        "r": 1,
+        "p": 0,
+        "n": "2008 Ranger 3.0L V6 automatic, SuperCab 4x2: Ford notes that this Ranger has no wiring connector for electric trailer brakes, and that some states require them above a set weight."
+      },
+      {
+        "k": [
+          "2008 Ranger",
+          "3.0L V6 manual, SuperCab 4x2"
+        ],
+        "rate": 2460,
+        "b": 150,
+        "mpg": 18,
+        "r": 1,
+        "p": 0,
+        "n": "2008 Ranger 3.0L V6 manual, SuperCab 4x2: Ford notes that this Ranger has no wiring connector for electric trailer brakes, and that some states require them above a set weight."
+      },
+      {
+        "k": [
+          "2008 Ranger",
+          "2.3L automatic, SuperCab 4x2"
+        ],
+        "rate": 2080,
+        "b": 150,
+        "mpg": 21,
+        "r": 1,
+        "p": 0,
+        "n": "2008 Ranger 2.3L automatic, SuperCab 4x2: Ford notes that this Ranger has no wiring connector for electric trailer brakes, and that some states require them above a set weight."
+      },
+      {
+        "k": [
+          "2008 Ranger",
+          "2.3L manual, SuperCab 4x2"
+        ],
+        "rate": 1420,
+        "b": 150,
+        "mpg": 23,
+        "r": 1,
+        "p": 0,
+        "n": "2008 Ranger 2.3L manual, SuperCab 4x2: Ford notes that this Ranger has no wiring connector for electric trailer brakes, and that some states require them above a set weight."
+      }
+    ],
+    "start": [
+      "2026 Ranger",
+      "2.3L 4x4, tow package"
+    ],
+    "start2": [
+      "2026 F-150 SuperCrew 4x4",
+      "3.5L hybrid"
+    ],
+    "inputs": [
+      {
+        "id": "t",
+        "label": "Trailer weight, loaded",
+        "value": 6000,
+        "step": "100",
+        "unit": "lb"
+      },
+      {
+        "id": "n",
+        "label": "People in the truck",
+        "value": 4,
+        "step": "1",
+        "unit": "people",
+        "max": 6
+      },
+      {
+        "id": "w",
+        "label": "Average weight per person",
+        "value": 150,
+        "step": "5",
+        "unit": "lb"
+      },
+      {
+        "id": "c",
+        "label": "Cargo in cab and bed",
+        "value": 200,
+        "step": "10",
+        "unit": "lb"
+      },
+      {
+        "id": "mi",
+        "label": "Miles a year",
+        "value": 15000,
+        "step": "500",
+        "unit": "mi"
+      }
+    ],
+    "state": {
+      "label": "Your state",
+      "start": "US"
+    },
+    "outs": [
+      {
+        "id": "x",
+        "label": "first truck: load beyond what Ford's rating includes",
+        "sum": [
+          [
+            1,
+            "i:n",
+            "i:w"
+          ],
+          [
+            1,
+            "i:c"
+          ],
+          [
+            -1,
+            "f:b"
+          ]
+        ],
+        "floor0": true,
+        "suf": " lb"
+      },
+      {
+        "id": "y",
+        "label": "second truck: load beyond what Ford's rating includes",
+        "sum": [
+          [
+            1,
+            "i:n",
+            "i:w"
+          ],
+          [
+            1,
+            "i:c"
+          ],
+          [
+            -1,
+            "g:b"
+          ]
+        ],
+        "floor0": true,
+        "suf": " lb"
+      },
+      {
+        "id": "a",
+        "label": "first truck: trailer allowed with this load",
+        "sum": [
+          [
+            1,
+            "f:rate"
+          ],
+          [
+            -1,
+            "o:x"
+          ]
+        ],
+        "suf": " lb"
+      },
+      {
+        "id": "b",
+        "label": "second truck: trailer allowed with this load",
+        "sum": [
+          [
+            1,
+            "g:rate"
+          ],
+          [
+            -1,
+            "o:y"
+          ]
+        ],
+        "suf": " lb"
+      },
+      {
+        "id": "ga",
+        "label": "first truck: gas a year",
+        "sum": [
+          [
+            1,
+            "i:mi",
+            "/f:mpg",
+            "s:regular",
+            "f:r"
+          ],
+          [
+            1,
+            "i:mi",
+            "/f:mpg",
+            "s:premium",
+            "f:p"
+          ]
+        ],
+        "pre": "$"
+      },
+      {
+        "id": "gb",
+        "label": "second truck: gas a year",
+        "sum": [
+          [
+            1,
+            "i:mi",
+            "/g:mpg",
+            "s:regular",
+            "g:r"
+          ],
+          [
+            1,
+            "i:mi",
+            "/g:mpg",
+            "s:premium",
+            "g:p"
+          ]
+        ],
+        "pre": "$"
+      },
+      {
+        "id": "pa",
+        "label": "first truck: lb of rating per fuel dollar",
+        "sum": [
+          [
+            1,
+            "f:rate"
+          ]
+        ],
+        "over": [
+          [
+            1,
+            "i:mi",
+            "/f:mpg",
+            "s:regular",
+            "f:r"
+          ],
+          [
+            1,
+            "i:mi",
+            "/f:mpg",
+            "s:premium",
+            "f:p"
+          ]
+        ],
+        "digits": 1
+      },
+      {
+        "id": "pb",
+        "label": "second truck: lb of rating per fuel dollar",
+        "sum": [
+          [
+            1,
+            "g:rate"
+          ]
+        ],
+        "over": [
+          [
+            1,
+            "i:mi",
+            "/g:mpg",
+            "s:regular",
+            "g:r"
+          ],
+          [
+            1,
+            "i:mi",
+            "/g:mpg",
+            "s:premium",
+            "g:p"
+          ]
+        ],
+        "digits": 1
+      },
+      {
+        "id": "d",
+        "label": "second truck compared with the first, gas a year",
+        "sum": [
+          [
+            1,
+            "o:gb"
+          ],
+          [
+            -1,
+            "o:ga"
+          ]
+        ],
+        "pre": "$",
+        "words": [
+          "more",
+          "less",
+          "the same"
+        ]
+      }
+    ],
+    "lines": [
+      {
+        "if": [
+          [
+            1,
+            "o:a"
+          ],
+          [
+            -1,
+            "i:t"
+          ]
+        ],
+        "op": "<",
+        "than": 0,
+        "then": "The first truck is not rated for this trailer with that load.",
+        "else": "The first truck is rated for this trailer with that load."
+      },
+      {
+        "if": [
+          [
+            1,
+            "o:b"
+          ],
+          [
+            -1,
+            "i:t"
+          ]
+        ],
+        "op": "<",
+        "than": 0,
+        "then": "The second truck is not rated for this trailer with that load.",
+        "else": "The second truck is rated for this trailer with that load."
+      },
+      {
+        "show": "f:n"
+      },
+      {
+        "show": "g:n"
+      }
+    ],
+    "note": "Ratings: Ford towing guides for 2008, 2011, 2020 and 2026. F-150 rows are the SuperCrew 4x4 with the 5.5-foot box. Ford's 2020 and 2026 ratings include a driver and a passenger at 150 pounds each, the 2008 and 2011 ratings only a 150-pound driver. The tool takes everything above that off the rating. Gas is for driving without a trailer: EPA combined MPG and AAA averages of December 31, 2026. Payload is not checked here; compare it with the sticker on your door."
+  },
+  "sections": [
+    {
+      "heading": "How does Ford Ranger towing compare with a Maverick or an F-150?",
+      "content": "<p>The Ranger sits in the middle: 4,000 pounds for the best Maverick, 7,500 for the Ranger and up to 13,100 for the F-150 crew cab we compared. Fuel does not follow the same order, and that is where the choice gets interesting.</p>\n<p>Put two trucks side by side in the tool. It holds 37 versions, among them Rangers from 2008, 2011 and 2020, and takes your trailer, passengers and state gas price. The last lines tell you whether each truck is rated for the job and which option its rating depends on.</p>"
+    },
+    {
+      "heading": "When does a Ranger stop at 3,500 pounds?",
+      "content": "<p>It stops there when the Trailer Tow Package is missing or when the trailer hangs on the bumper. Ford writes that towing more than 3,500 pounds without the package may void the New Vehicle Limited Warranty.</p>\n<figure class=\"diagram\"><img src=\"/assets/images/ford-ranger-towing-capacity-diagram.webp\" alt=\"Diagram: Ford Ranger tow ratings in pounds. 2026 with tow package 53R 7,500, 2026 Raptor 5,510, 2026 without the package 3,500, 2011 V6 automatic 5,800, 2011 V6 manual 3,340.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>The tow package is worth 4,000 pounds on a 2026 Ranger. On the 2011 V6 the automatic is worth 2,460. Ratings from Ford's guides.</figcaption></figure>\n<p>The package brings a Class IV receiver and a 4-pin and 7-pin connector. With it, the receiver may carry 750 pounds of tongue weight, against 350 on the bumper. The allowed front of the trailer also grows, from 30 to 55 square feet, and a tall camper may need that as much as the pounds.</p>\n<p>One item is not in 53R: the trailer brake controller. In the 2026 guide it came with packages 67P and 67G. The 2027 table shows it only on the Raptor, so ask the dealer before ordering if your trailer has electric brakes.</p>\n{{product:curt-23518-hitch-lock}}"
+    },
+    {
+      "heading": "Does the V6 Ranger tow more than the 2.3L?",
+      "content": "<p>No. Ford rates both at 7,500 pounds. The 2.7L V6 has more power, 315 horsepower and 400 pound-feet against 270 and 310. The extra power does not raise the limit.</p>\n<div class=\"scroll\"><table><thead><tr><th>2026 Ranger</th><th>Tow rating</th><th>Trailer left with four people</th><th>Maximum payload</th><th>Payload left with both</th></tr></thead><tbody><tr><td>2.3L 4x2</td><td>7,500 lb</td><td>7,200 lb</td><td>1,767 lb</td><td>447 lb</td></tr><tr><td>2.3L 4x4</td><td>7,500 lb</td><td>7,200 lb</td><td>1,763 lb</td><td>443 lb</td></tr><tr><td>2.7L V6 4x4</td><td>7,500 lb</td><td>7,200 lb</td><td>1,513 lb</td><td>193 lb</td></tr><tr><td>Raptor 3.0L V6</td><td>5,510 lb</td><td>5,210 lb</td><td>1,373 lb</td><td>252 lb</td></tr></tbody></table></div>\n<p>Two rules stand behind the table, and the tool uses the first one. Ford's rating includes a driver and a passenger at 150 pounds each, so everyone and everything beyond those 300 pounds comes off the trailer. Four people leave 7,200 pounds.</p>\n<p>Payload is the second rule, and it counts all four people plus the tongue weight. At 7,200 pounds the tongue carries about 720, so a 2.3L 4x2 has 447 pounds left for cargo and the V6 only 193 (our arithmetic).</p>\n<p>A lighter trailer eases both. With four people, 200 pounds of cargo and a 6,000-pound trailer, the rating would allow 7,000 pounds. Payload still has 367 of its 1,767 pounds free in a 2.3L 4x2.</p>\n<p>The V6 also has 250 pounds less payload than the 2.3L 4x4. For 2027, Ford's table replaces the 2.7L with a 3.0L V6 at the same GCWR and the same 7,500 pounds. The EPA data of November 2026 has no label for it yet.</p>"
+    },
+    {
+      "heading": "Which truck gives the most towing per fuel dollar?",
+      "content": "<p>An F-150 hybrid does, with the 3.5L and 5.0L F-150 close behind. We divided each 2026 tow rating by a year of gas at 15,000 miles and got 5.3 pounds per dollar for it and 3.1 for a Ranger 2.3L 4x4.</p>\n<div class=\"scroll\"><table><thead><tr><th>2026 truck</th><th>Tow rating</th><th>EPA combined</th><th>Gas a year</th><th>Pounds of rating per fuel dollar</th></tr></thead><tbody><tr><td>F-150 hybrid 4x4</td><td>11,600 lb</td><td>23 MPG</td><td>$2,177</td><td>5.3</td></tr><tr><td>F-150 3.5L EcoBoost 4x4</td><td>13,100 lb</td><td>19 MPG</td><td>$2,635</td><td>5.0</td></tr><tr><td>F-150 5.0L V8 4x4</td><td>12,800 lb</td><td>19 MPG</td><td>$2,635</td><td>4.9</td></tr><tr><td>Ranger 2.3L 4x2</td><td>7,500 lb</td><td>23 MPG</td><td>$2,177</td><td>3.4</td></tr><tr><td>F-150 2.7L 4x4</td><td>8,000 lb</td><td>20 MPG</td><td>$2,504</td><td>3.2</td></tr><tr><td>Ranger 2.3L 4x4</td><td>7,500 lb</td><td>21 MPG</td><td>$2,384</td><td>3.1</td></tr><tr><td>Ranger 2.7L 4x4</td><td>7,500 lb</td><td>20 MPG</td><td>$2,504</td><td>3.0</td></tr><tr><td>Maverick hybrid AWD</td><td>4,000 lb</td><td>37 MPG</td><td>$1,353</td><td>3.0</td></tr><tr><td>Ranger Raptor (premium)</td><td>5,510 lb</td><td>17 MPG</td><td>$3,760</td><td>1.5</td></tr></tbody></table></div>\n<p>So a Ranger 4x4 is not the thrifty way to tow. The F-150 hybrid burns $207 less gas a year and the 3.5L EcoBoost $251 more, for thousands of extra pounds. The Ranger makes sense if you want a smaller truck and your trailer stays well under 7,500. If it stays under 4,000, the <a href=\"/ford-maverick-towing-capacity/\">Maverick with AWD and the 4K package</a> uses far less gas.</p>\n<p>This count leaves out purchase price, insurance and tires. F-150 ratings are for the SuperCrew 4x4 with the 5.5-foot box, and all but the 2.7L need the Max Tow Axle. Our <a href=\"/ford-f150-towing-capacity/\">F-150 towing page</a> has the other cabs.</p>"
+    },
+    {
+      "heading": "How much can an older Ford Ranger tow?",
+      "content": "<p>Rangers sold in the US in 2008 and 2011 range from 1,340 to 6,000 pounds. The 4.0L V6 is the only engine that gets past 3,000, and it needs the automatic to get past 3,500.</p>\n<div class=\"scroll\"><table><thead><tr><th>SuperCab Ranger</th><th>2008 automatic</th><th>2008 manual</th><th>2011 automatic</th><th>2011 manual</th></tr></thead><tbody><tr><td>4.0L V6, 4x2</td><td>5,860</td><td>3,400</td><td>5,800</td><td>3,340</td></tr><tr><td>4.0L V6, 4x4</td><td>5,600</td><td>3,140</td><td>5,560</td><td>3,100</td></tr><tr><td>3.0L V6, 4x2</td><td>2,420</td><td>2,460</td><td>Not offered</td><td>Not offered</td></tr><tr><td>2.3L, 4x2</td><td>2,080</td><td>1,420</td><td>2,000</td><td>1,340</td></tr></tbody></table></div>\n<p>All numbers are pounds for the SuperCab. In 2011 the manual V6 4x2 was rated 2,460 pounds below the automatic, a cut of 42%, although EPA gave it one more mile per gallon. The highest rating of those years is 6,000 pounds, for a 2008 regular cab 4x2 with the 7-foot box, the V6 and the automatic.</p>\n<p>Ford adds a warning in those guides: the truck's electrical system has no connector for electric trailer brakes. Some states require such brakes above a set weight, so the legal limit could be lower than the table.</p>\n<p>The Ranger returned for 2019 with one engine and today's two numbers, 3,500 and 7,500. That is 1,700 pounds above the best 2011 SuperCab.</p>"
+    },
+    {
+      "heading": "Why does the Ranger Raptor tow only 5,510 pounds?",
+      "content": "<p>Its limits are lower almost everywhere. The Raptor has a GCWR of 11,465 pounds, about 1,300 below the V6 Ranger, and it weighs 5,363 pounds empty, the heaviest of the range. Both facts leave less for a trailer.</p>\n<p>It is rated 1,990 pounds below the other Rangers and costs more to run. EPA gives it 17 MPG combined, and Ford recommends 91 octane, so a year of gas comes to $3,760, or $1,376 more than a 2.3L 4x4 on regular. If you tow often, pick it for other reasons than the trailer. <a href=\"/most-fuel-efficient-trucks/\">Our truck MPG ranking</a> shows where the rest stand.</p>\n{{product:milton-mil507kit-digital-inflator-gauge}}"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We read the Ranger tables on the printed pages of Ford's guides for 2007, 2008, 2011, 2019, 2020 and 2022 to 2027. The guides for 2024 to 2027 show identical ratings, and so do those for 2019, 2020, 2022 and 2023. EPA lists no Ranger for 2012 to 2018, so nothing is missing between the two generations. The older guides do not name the SAE J2807 test method and include only a driver, so compare old and new ratings with care.</p>\n<p>Curb weight and payload come from Ford's 2026 specification page and describe the lightest truck. Your door sticker decides. MPG is the EPA combined label in the copy of November 29, 2026. Gas is the AAA average of December 31, 2026: $3.338 for regular and $4.261 for premium.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/ford-ranger-towing-capacity-infographic.webp",
+    "width": 1200,
+    "height": 2486,
+    "alt": "Infographic: Ford Ranger towing capacity. Option code 53R lifts the rating from 3,500 to 7,500 pounds, the Raptor tows 5,510. Pounds of rating per fuel dollar: F-150 hybrid 5.3, F-150 3.5L 5.0, Ranger 2.3L 4x2 3.4, Ranger 2.3L 4x4 3.1, Maverick hybrid AWD 3.0, Ranger Raptor 1.5. 2011 SuperCab V6 5,800 pounds with automatic, 3,340 with manual. With four people on board, 7,500 pounds becomes 7,200.",
+    "caption": "Ranger ratings by option code and gearbox, and towing ability per fuel dollar."
+  },
+  "faqs": [
+    {
+      "question": "Can a Ford Ranger tow a 5,000-pound trailer?",
+      "answer": "Yes, if it has the Trailer Tow Package (53R) and the trailer's front stays under 55 square feet. A Ranger without the package is limited to 3,500 pounds. The Raptor is rated at 5,510 pounds, so 5,000 leaves it only about 500 pounds for cargo and people beyond the driver and one passenger."
+    },
+    {
+      "question": "How do I know if my Ranger has the tow package?",
+      "answer": "Look for option code 53R on the window sticker or ask a Ford dealer to check the VIN. A factory receiver under the bumper and a 7-pin connector are good signs, but an earlier owner may have added them. Ford says the receiver limit is printed on a label on the receiver."
+    },
+    {
+      "question": "What is the tongue weight limit of a Ford Ranger?",
+      "answer": "Ford lists 750 pounds on the factory receiver, 550 on the Raptor and 350 on the rear step bumper. Tongue weight also counts as payload. On a 2.7L V6 Ranger, 750 pounds is about half of the 1,513-pound maximum payload."
+    },
+    {
+      "question": "Can a 2.3L Ranger from 2011 or 2008 tow a small camper?",
+      "answer": "Only a very light one. Ford rated the old 2.3L at 1,960 to 2,240 pounds with the automatic and 1,340 to 1,580 with the manual. That has to cover the camper, water, propane and gear. It is a different engine from the turbocharged 2.3L EcoBoost sold since 2019."
+    },
+    {
+      "question": "Does a lift kit or bigger tires change Ranger towing capacity?",
+      "answer": "Ford's rating applies to the truck as built with the required equipment, so the tables do not cover a modified Ranger. Extra parts add weight, and that weight comes off payload and off the combined limit. Ask the dealer before you tow with a changed suspension or tire size."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ford: 2027 RV and Trailer Towing Guide (PDF)",
+      "url": "https://www.ford.com/content/dam/brand_ford/en_us/brand/towing/pdf/2027-Ford-RV-and-Trailer-Towing-Guide.pdf"
+    },
+    {
+      "name": "Ford: 2026 RV and Trailer Towing Guide (PDF)",
+      "url": "https://www.ford.com/content/dam/brand_ford/en_us/brand/towing/pdf/2026-Ford-RV-and-Trailer-Towing-Guide-v5.pdf"
+    },
+    {
+      "name": "Ford: 2026 Ranger specifications",
+      "url": "https://www.ford.com/trucks/ranger/specifications/view-all/"
+    },
+    {
+      "name": "Ford: 2026 Ranger technical specifications (PDF)",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/specs/2026_Ford_Ranger%20Technical_Specs.pdf"
+    },
+    {
+      "name": "Ford: 2025 RV and Trailer Towing Guide (PDF)",
+      "url": "https://www.ford.com/content/dam/brand_ford/en_us/brand/towing/pdf/2025-Ford-RV-and-Trailer-Towing-Guide-v5.pdf"
+    },
+    {
+      "name": "Ford: 2024 RV and Trailer Towing Guide (PDF)",
+      "url": "https://www.ford.com/content/dam/brand_ford/en_us/brand/towing/pdf/2024-Ford-RV-and-Trailer-Towing-Guide-v3.pdf"
+    },
+    {
+      "name": "Ford: 2023 RV and Trailer Towing Guide (PDF)",
+      "url": "https://www.ford.com/content/dam/brand_ford/en_us/brand/towing/pdf/2023-Ford-RV-and-Trailer-Towing-Guide.pdf"
+    },
+    {
+      "name": "Ford: 2022 RV and Trailer Towing Guide (PDF)",
+      "url": "https://content.fordpro.com/content/dam/fordpro/us/en-us/pdf/towing-guides/2022-Ford_RVandTrailerTowingGuide_Calculator-Fleet_r10_May25.pdf"
+    },
+    {
+      "name": "Ford: 2020 RV and Trailer Towing Guide (PDF)",
+      "url": "https://content.fordpro.com/content/dam/fordpro/us/en-us/pdf/towing-guides/2020_Ford_RVandTrailerTowingGuide_r6_Aug8.pdf"
+    },
+    {
+      "name": "Ford: 2019 RV and Trailer Towing Guide (PDF)",
+      "url": "https://content.fordpro.com/content/dam/fordpro/us/en-us/pdf/towing-guides/2019_Ford_RVandTrailerTowingGuide.pdf"
+    },
+    {
+      "name": "Ford: 2011 RV and Trailer Towing Guide (PDF)",
+      "url": "https://content.fordpro.com/content/dam/fordpro/us/en-us/pdf/towing-guides/Ford_Linc_11RVTTowGuide.pdf"
+    },
+    {
+      "name": "Ford: 2008 RV and Trailer Towing Guide (PDF)",
+      "url": "https://content.fordpro.com/content/dam/fordpro/us/en-us/pdf/towing-guides/Ford_Linc_08RVTTowGuide.pdf"
+    },
+    {
+      "name": "EPA and DOE: fuel economy data",
+      "url": "https://www.fueleconomy.gov/feg/download.shtml"
+    },
+    {
+      "name": "Get Eco Driver arithmetic"
+    }
+  ]
+}

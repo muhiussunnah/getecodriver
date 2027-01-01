@@ -1,0 +1,81 @@
+{
+  "file": "../assets/images/payload-capacity-diagram.webp",
+  "slug": "payload-capacity",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Payload capacity",
+  "title": "How one family trip uses up 1,895 pounds",
+  "subtitle": "Ford F-150 SuperCrew 4x4, 3.5L EcoBoost: maximum payload rating and a typical towing load.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Where the payload goes",
+          "unit": " lb",
+          "max": 2300,
+          "items": [
+            {
+              "label": "Rating",
+              "value": 1895,
+              "text": "1,895 lb",
+              "tone": "teal"
+            },
+            {
+              "label": "4 people, 180 lb each",
+              "value": 720,
+              "text": "720 lb",
+              "tone": "warn"
+            },
+            {
+              "label": "7,000 lb trailer, 10%",
+              "value": 700,
+              "text": "700 lb",
+              "tone": "warn"
+            },
+            {
+              "label": "Cooler, tools, hitch",
+              "value": 200,
+              "text": "200 lb",
+              "tone": "warn"
+            },
+            {
+              "label": "Left over",
+              "value": 275,
+              "text": "275 lb",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "title": "Best and worst versions",
+          "items": [
+            {
+              "value": "2,430 lb",
+              "label": "F-150 regular cab 4x2, 3.5L",
+              "tone": "ok"
+            },
+            {
+              "value": "1,410 lb",
+              "label": "F-150 Raptor",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Use your own number:",
+      "text": "The label on the driver door jamb belongs to your truck. Brochure ratings belong to the lightest version.",
+      "tone": "teal"
+    }
+  ],
+  "source": "Ford 2027 F-150 specifications; 49 CFR 571.110; Get Eco Driver arithmetic"
+}

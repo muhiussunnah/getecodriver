@@ -1,0 +1,151 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/gcwr-meaning-infographic.webp",
+  "slug": "gcwr-meaning",
+  "kicker": "GCWR",
+  "title": "GCWR: what truck and trailer may weigh together",
+  "subtitle": "52 F-150 towing setups checked against payload, GVWR and GCWR.",
+  "hero": {
+    "value": "51/52",
+    "label": "F-150 setups cannot use both maximums",
+    "note": "A truck at full GVWR with the largest rated trailer would pass the GCWR."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "GCWR by truck",
+      "icon": "car",
+      "columns": [
+        "Truck",
+        "GCWR, lb"
+      ],
+      "rows": [
+        [
+          "Ford Maverick",
+          "5,945 to 8,315"
+        ],
+        [
+          "Ford Bronco",
+          "8,500 to 10,650"
+        ],
+        [
+          "Ford Explorer",
+          "10,000 to 10,800"
+        ],
+        [
+          "Ford Ranger",
+          "11,465 to 12,745"
+        ],
+        [
+          "Ford F-150",
+          "12,300 to 19,400"
+        ],
+        [
+          "Toyota Sequoia",
+          "15,600"
+        ],
+        [
+          "Ford F-250",
+          "23,500 to 31,000"
+        ],
+        [
+          "Ford F-350 single rear wheel",
+          "25,200 to 35,200"
+        ],
+        [
+          "Ford F-350 and F-450 dually",
+          "25,700 to 48,000"
+        ]
+      ],
+      "note": "Ford 2026 and 2027, Toyota 2026."
+    },
+    {
+      "type": "bars",
+      "title": "Setups where payload stops you first",
+      "icon": "layers",
+      "unit": "",
+      "max": 56,
+      "items": [
+        {
+          "label": "Two people, 10% on hitch",
+          "value": 0,
+          "text": "0 of 52",
+          "tone": "green"
+        },
+        {
+          "label": "Family, 10% on hitch",
+          "value": 25,
+          "text": "25 of 52",
+          "tone": "amber"
+        },
+        {
+          "label": "Family, 13% on hitch",
+          "value": 50,
+          "text": "50 of 52",
+          "tone": "red"
+        }
+      ],
+      "note": "Two people means 150 lb each. Family means four adults of 180 lb and 200 lb of gear."
+    },
+    {
+      "type": "table",
+      "title": "Axle and package, F-150 SuperCrew V8 4x4",
+      "icon": "bolt",
+      "columns": [
+        "Setup",
+        "GCWR",
+        "Trailer",
+        "Payload"
+      ],
+      "rows": [
+        [
+          "3.31 axle",
+          "14,800",
+          "9,200",
+          "1,970"
+        ],
+        [
+          "3.73 axle",
+          "15,800",
+          "10,200",
+          "1,970"
+        ],
+        [
+          "3.73, Max Tow",
+          "18,400",
+          "12,900",
+          "1,970"
+        ]
+      ],
+      "note": "The combination rating climbs. Payload does not."
+    },
+    {
+      "type": "steps",
+      "title": "Find your own limit",
+      "icon": "info",
+      "items": [
+        {
+          "title": "By GCWR",
+          "text": "GCWR minus the loaded truck"
+        },
+        {
+          "title": "By payload",
+          "text": "Payload left, divided by the hitch share"
+        },
+        {
+          "title": "By rating",
+          "text": "The trailer rating for your axle ratio"
+        },
+        {
+          "title": "Yours",
+          "text": "The lowest of the three"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Ford 2026 and 2027 specification pages and towing guides; Toyota 2026 Sequoia page",
+    "49 CFR 571.3",
+    "Get Eco Driver arithmetic"
+  ]
+}

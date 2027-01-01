@@ -1,0 +1,125 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ford-maverick-towing-capacity-infographic.webp",
+  "slug": "ford-maverick-towing-capacity",
+  "kicker": "Ford Maverick towing",
+  "title": "Two thousand pounds or four? Check three things",
+  "subtitle": "Drive, package and the size of the trailer decide it, not the engine.",
+  "hero": {
+    "value": "3,700 lb",
+    "label": "is the largest trailer for a 4,000-pound Maverick with four people on board",
+    "note": "Ford's rating includes a driver and passenger at 150 pounds each. The other 300 pounds come off the trailer."
+  },
+  "sections": [
+    {
+      "type": "compare",
+      "title": "What each truck may pull",
+      "icon": "car",
+      "left": {
+        "title": "2,000 pounds",
+        "icon": "alert",
+        "points": [
+          "Any front-wheel drive Maverick",
+          "Every Lobo and Tremor",
+          "AWD trucks without the 4K package"
+        ]
+      },
+      "right": {
+        "title": "4,000 pounds",
+        "icon": "check",
+        "points": [
+          "Hybrid AWD with the 4K package",
+          "EcoBoost AWD with the 4K package",
+          "Only as a factory option"
+        ]
+      }
+    },
+    {
+      "type": "bars",
+      "title": "Gas a year for the two 4,000-pound trucks",
+      "icon": "dollar",
+      "unit": "",
+      "max": 2900,
+      "items": [
+        {
+          "label": "Hybrid AWD, 37 MPG",
+          "value": 1353,
+          "text": "$1,353",
+          "tone": "green"
+        },
+        {
+          "label": "EcoBoost AWD, 25 MPG",
+          "value": 2003,
+          "text": "$2,003",
+          "tone": "amber"
+        },
+        {
+          "label": "EcoBoost AWD on premium",
+          "value": 2557,
+          "text": "$2,557",
+          "tone": "red"
+        }
+      ],
+      "note": "15,000 miles. Ford's 2026 spec sheet recommends 91 octane for the EcoBoost."
+    },
+    {
+      "type": "table",
+      "title": "Small campers, big differences",
+      "icon": "layers",
+      "columns": [
+        "Camper",
+        "Loaded limit",
+        "Hitch weight"
+      ],
+      "rows": [
+        [
+          "Scamp 13",
+          "2,200 lb",
+          "180 lb"
+        ],
+        [
+          "Scamp 16",
+          "3,500 lb",
+          "200 lb"
+        ],
+        [
+          "Airstream Bambi 16RB",
+          "3,500 lb",
+          "475 lb"
+        ],
+        [
+          "Airstream Basecamp 20X",
+          "4,300 lb",
+          "535 lb"
+        ]
+      ],
+      "note": "Ford lists 400 pounds as the most the Maverick receiver may carry on the tongue."
+    },
+    {
+      "type": "stats",
+      "title": "The front of the trailer has a limit too",
+      "icon": "windshield",
+      "items": [
+        {
+          "value": "29 sq ft",
+          "label": "without the 4K package",
+          "icon": "alert",
+          "tone": "amber"
+        },
+        {
+          "value": "40 sq ft",
+          "label": "with the 4K package",
+          "icon": "check",
+          "tone": "green"
+        }
+      ],
+      "note": "At 6 feet wide, 40 square feet is a body 6.7 feet tall."
+    }
+  ],
+  "sources": [
+    "Ford 2026 and 2027 towing guides",
+    "Ford 2026 Maverick technical specifications",
+    "Scamp and Airstream, read Jan 1, 2027",
+    "EPA and DOE data, AAA gas prices, Get Eco Driver arithmetic"
+  ]
+}

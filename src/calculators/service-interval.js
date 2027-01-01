@@ -142,6 +142,7 @@ module.exports = {
   function num(id){var t=el(id).value;if(t===''||t===null)return NaN;var n=parseFloat(t);return isFinite(n)?n:NaN;}
   function day(id){var m=/^(\\d{4})-(\\d{2})-(\\d{2})$/.exec(el(id).value||'');return m?Date.UTC(+m[1],+m[2]-1,+m[3]):NaN;}
   function set(id,t){el(id).textContent=t;}
+  function lab(id,t){var s=document.querySelector('label[for="'+id+'"] span');if(s)s.textContent=t;}
   function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
   function commas(n){return String(Math.round(n)).replace(/\\B(?=(\\d{3})+(?!\\d))/g,',');}
   function when(t){var d=new Date(t);return M[d.getUTCMonth()]+' '+d.getUTCDate()+', '+d.getUTCFullYear();}
@@ -194,6 +195,8 @@ module.exports = {
     var pace=el('si-pace').value===''?null:num('si-pace');if(pace!==pace)pace=-1;
     var res=siCalc({severe:severe,last:num('si-last'),lastDay:day('si-date'),odo:num('si-odo'),today:today,pace:pace,
       plan:all,newDay:all?day('si-new'):0},use);
+    if(D.many){lab('si-last',all?'Odometer at the last service':'Odometer when this item was last done (0 if never)');
+      lab('si-date',all?'Date of the last service':'Date it was last done (if never, date of first use)');}
     if(D.many){el('si-newbox').style.display=all?'':'none';el('si-tiles').style.display=all?'none':'';el('si-list').style.display=all?'':'none';}
     if(!res||!res.length){for(k=0;k<tiles.length;k++)set(tiles[k],'-');if(D.many)el('si-list').innerHTML=all?'<p>-</p>':'';
       set('si-basis','Check the inputs: the odometer now must be at least the reading at the last service, and dates cannot be in the future.');el('si-cond').innerHTML='';return;}
@@ -218,6 +221,12 @@ module.exports = {
     set('si-left',r.milesLeft===null?'-':(r.milesLeft>0?commas(r.milesLeft)+' mi':(r.milesLeft===0?'0 mi, due now':commas(-r.milesLeft)+' mi over')));
     var s=x.make+' '+carOf(x)+', '+(D.names[x.item]||x.item).toLowerCase()+', '+(severe?'severe':'normal')+' driving. ';
     if(r.overdue)s+='This service is due now. ';
+    /* an item whose first change comes at another point than the repeat: say which one was counted */
+    if((x.firstMiles||x.firstMonths)&&!r.usedSevere){
+      var fa=(x.firstMiles?commas(x.firstMiles)+' mi':'')+(x.firstMiles&&x.firstMonths?' / ':'')+(x.firstMonths?x.firstMonths+' mo':'');
+      s+=num('si-last')===0?'This is the first one, set at '+fa+' from new. Later ones follow the interval above. '
+        :'This counts from a service of this item at '+commas(num('si-last'))+' miles. If it has never been done, enter 0 and the date the car was first used: the first one is due at '+fa+'. ';
+    }
     if(severe&&!r.severeKnown)s+=(x.kind==='max'||x.kind==='monitor')?'The manual gives no severe number: the car\\'s monitor calls the service earlier, so follow its message. ':'The manual gives no severe number for this item'+(c?', so shorten the gap yourself if a condition below fits you. ':'. ');
     if(x.kind==='max'&&!r.usedSevere)s+='This is the longest gap allowed. Change it sooner if the car\\'s message comes on. ';
     if(x.kind==='monitor')s+='The car decides the mileage, so there is no fixed number to count down. ';

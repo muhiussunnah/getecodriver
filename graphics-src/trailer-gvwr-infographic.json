@@ -1,0 +1,163 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/trailer-gvwr-infographic.webp",
+  "slug": "trailer-gvwr",
+  "kicker": "Trailer GVWR",
+  "title": "How much can a trailer carry?",
+  "subtitle": "GVWR, empty weight and cargo room for 86 trailers from 6 makers.",
+  "hero": {
+    "value": "350 lb",
+    "label": "is all the cargo a 16-foot Airstream Bambi can take",
+    "note": "GVWR 3,500 lb, base weight 3,150 lb."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Cargo room by trailer",
+      "icon": "car",
+      "columns": [
+        "Trailer",
+        "GVWR",
+        "Empty",
+        "Cargo"
+      ],
+      "rows": [
+        [
+          "Scamp 13 ft",
+          "2,200",
+          "1,600",
+          "600"
+        ],
+        [
+          "Airstream Flying Cloud 25FB",
+          "7,300",
+          "5,750",
+          "1,550"
+        ],
+        [
+          "Carry-On 5x8 cargo",
+          "2,990",
+          "890",
+          "2,100"
+        ],
+        [
+          "Carry-On 8.5x20 cargo",
+          "7,000",
+          "3,330",
+          "3,670"
+        ],
+        [
+          "Big Tex 35SA-12 utility",
+          "2,995",
+          "983",
+          "2,012"
+        ],
+        [
+          "PJ 18 ft car hauler",
+          "7,000",
+          "2,100",
+          "4,900"
+        ],
+        [
+          "PJ 20 ft equipment",
+          "14,000",
+          "3,000",
+          "11,000"
+        ]
+      ],
+      "note": "Pounds. Base weights, before options."
+    },
+    {
+      "type": "bars",
+      "title": "Average share of GVWR left for cargo",
+      "icon": "layers",
+      "unit": "%",
+      "max": 100,
+      "items": [
+        {
+          "label": "Equipment",
+          "value": 79,
+          "text": "79%",
+          "tone": "green"
+        },
+        {
+          "label": "Utility, 2 axles",
+          "value": 75,
+          "text": "75%",
+          "tone": "green"
+        },
+        {
+          "label": "Enclosed cargo",
+          "value": 67,
+          "text": "67%",
+          "tone": "amber"
+        },
+        {
+          "label": "Travel trailers",
+          "value": 20,
+          "text": "20%",
+          "tone": "red"
+        }
+      ],
+      "note": "Simple averages of the versions in our list of 86."
+    },
+    {
+      "type": "table",
+      "title": "When trailer brakes are required",
+      "icon": "doc",
+      "columns": [
+        "State",
+        "Starts at"
+      ],
+      "rows": [
+        [
+          "Arizona",
+          "3,000 lb gross"
+        ],
+        [
+          "Florida",
+          "over 3,000 lb gross"
+        ],
+        [
+          "Minnesota",
+          "over 3,000 lb gross"
+        ],
+        [
+          "New York",
+          "over 1,000 lb empty"
+        ],
+        [
+          "Virginia",
+          "3,000 lb gross"
+        ],
+        [
+          "Washington",
+          "over 3,000 lb gross"
+        ]
+      ],
+      "note": "Six state laws read January 1, 2027. New York also counts a maximum gross weight over 3,000 lb."
+    },
+    {
+      "type": "stats",
+      "title": "Fuel cost of a trailer",
+      "icon": "drop",
+      "items": [
+        {
+          "value": "30%",
+          "label": "MPG lost in the city, 3,500 lb trailer",
+          "tone": "amber"
+        },
+        {
+          "value": "50%",
+          "label": "MPG lost at 80 mph, same trailer",
+          "tone": "red"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Airstream, Scamp, Casita, Carry-On, Big Tex and PJ specification pages, January 1, 2027",
+    "State codes named in the article; Oak Ridge National Laboratory (ORNL), 2014",
+    "Get Eco Driver arithmetic"
+  ]
+}

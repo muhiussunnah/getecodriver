@@ -1,0 +1,56 @@
+{
+  "file": "../assets/images/ford-f250-towing-capacity-diagram.webp",
+  "slug": "ford-f250-towing-capacity",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "2027 F-250 Crew Cab 4x4, 6.75-foot box",
+  "title": "One F-250 body, from 15,800 to 22,000 pounds",
+  "subtitle": "Without package 535 a standard diesel is rated below both gas V8 versions",
+  "blocks": [
+    {
+      "type": "bars",
+      "unit": "",
+      "max": 24000,
+      "items": [
+        {
+          "label": "Diesel with package 535",
+          "value": 22000,
+          "text": "22,000",
+          "tone": "ok"
+        },
+        {
+          "label": "7.3L gas, 4.30 axle",
+          "value": 18200,
+          "text": "18,200",
+          "tone": "teal"
+        },
+        {
+          "label": "Diesel Tremor",
+          "value": 18200,
+          "text": "18,200",
+          "tone": "teal"
+        },
+        {
+          "label": "7.3L gas, 3.73 axle",
+          "value": 16600,
+          "text": "16,600",
+          "tone": "warn"
+        },
+        {
+          "label": "Diesel, no 535 or Tremor",
+          "value": 15800,
+          "text": "15,800",
+          "tone": "bad"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "label": "What to check",
+      "text": "The package code on the window sticker and the axle code on the door label. The engine badge alone is not enough."
+    }
+  ],
+  "source": "Ford 2027 RV and Trailer Towing Guide; compiled by Get Eco Driver"
+}

@@ -1,0 +1,87 @@
+{
+  "file": "../assets/images/trailer-gvwr-diagram.webp",
+  "slug": "trailer-gvwr",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Trailer GVWR",
+  "title": "Same kind of rating, very different room for cargo",
+  "subtitle": "Each bar runs from the empty trailer to its GVWR. The number is the cargo that fits between them.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "ranges",
+          "title": "Empty weight to GVWR",
+          "min": 0,
+          "max": 10000,
+          "unit": " lb",
+          "items": [
+            {
+              "label": "Big Tex 30SA utility",
+              "lo": 663,
+              "hi": 2995,
+              "tone": "ok",
+              "text": "2,332 lb"
+            },
+            {
+              "label": "Airstream Bambi 16RB",
+              "lo": 3150,
+              "hi": 3500,
+              "tone": "bad",
+              "text": "350 lb"
+            },
+            {
+              "label": "Carry-On 7x14 cargo",
+              "lo": 2065,
+              "hi": 7000,
+              "tone": "ok",
+              "text": "4,935 lb"
+            },
+            {
+              "label": "PJ 18 ft car hauler",
+              "lo": 2100,
+              "hi": 7000,
+              "tone": "ok",
+              "text": "4,900 lb"
+            },
+            {
+              "label": "Airstream 25FB",
+              "lo": 5750,
+              "hi": 7300,
+              "tone": "warn",
+              "text": "1,550 lb"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "title": "Average share left for cargo",
+          "items": [
+            {
+              "value": "20%",
+              "label": "of GVWR, travel trailers",
+              "tone": "bad"
+            },
+            {
+              "value": "75%",
+              "label": "of GVWR, tandem utility",
+              "tone": "ok"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Read the label:",
+      "text": "It sits on the front half of the left side and shows GVWR and each axle rating.",
+      "tone": "teal"
+    }
+  ],
+  "source": "Airstream, Big Tex, Carry-On and PJ specification pages, January 1, 2027; 49 CFR 567.4; Get Eco Driver arithmetic"
+}

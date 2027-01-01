@@ -1,0 +1,94 @@
+{
+  "file": "../assets/images/curb-weight-diagram.webp",
+  "slug": "curb-weight",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Curb weight",
+  "title": "Empty, full tank, nobody inside: that is curb weight",
+  "subtitle": "Maker figures for six 2026 and 2027 models, in pounds.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Curb weight by model",
+          "unit": " lb",
+          "max": 8200,
+          "items": [
+            {
+              "label": "Corolla LE",
+              "value": 2955,
+              "text": "2,955 lb",
+              "tone": "ok"
+            },
+            {
+              "label": "RAV4 LE AWD",
+              "value": 3715,
+              "text": "3,715 lb",
+              "tone": "teal"
+            },
+            {
+              "label": "Explorer RWD",
+              "value": 4248,
+              "text": "4,248 lb",
+              "tone": "teal"
+            },
+            {
+              "label": "Tacoma SR5 4WD",
+              "value": 4500,
+              "text": "4,500 lb",
+              "tone": "teal"
+            },
+            {
+              "label": "F-150 crew 4x4",
+              "value": 5072,
+              "text": "5,072 lb",
+              "tone": "warn"
+            },
+            {
+              "label": "F-250 crew 4x4",
+              "value": 6440,
+              "text": "6,440 lb",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "title": "",
+          "left": {
+            "title": "Counted",
+            "tone": "ok",
+            "points": [
+              "Standard equipment",
+              "Full tank of fuel",
+              "Oil and coolant"
+            ]
+          },
+          "right": {
+            "title": "Not counted",
+            "tone": "bad",
+            "points": [
+              "Driver and riders",
+              "Cargo",
+              "Hitch weight",
+              "Many options"
+            ]
+          }
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Battery versions weigh more:",
+      "text": "The 2025 electric Hyundai Kona carries 566 lb more than the 2027 gas Kona.",
+      "tone": "warn"
+    }
+  ],
+  "source": "Toyota, Ford and Hyundai specification pages read January 1, 2027; 49 CFR 571.3"
+}

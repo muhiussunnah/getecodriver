@@ -1,0 +1,160 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/payload-capacity-infographic.webp",
+  "slug": "payload-capacity",
+  "kicker": "Payload capacity",
+  "title": "How much can your truck really carry?",
+  "subtitle": "Maker payload ratings for 262 pickup, SUV and engine versions, compared.",
+  "hero": {
+    "value": "275 lb",
+    "label": "is left on a 1,895 lb F-150",
+    "note": "After four adults, a 7,000 lb trailer and 200 lb of gear."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Payload by model",
+      "icon": "car",
+      "columns": [
+        "Model",
+        "Lowest",
+        "Highest"
+      ],
+      "rows": [
+        [
+          "Ford F-350 DRW",
+          "5,850 lb",
+          "7,900 lb"
+        ],
+        [
+          "Ford F-450 DRW",
+          "5,303 lb",
+          "6,482 lb"
+        ],
+        [
+          "Ford F-350 SRW",
+          "3,652 lb",
+          "4,857 lb"
+        ],
+        [
+          "Ford F-250",
+          "2,415 lb",
+          "4,175 lb"
+        ],
+        [
+          "Ford F-150",
+          "1,410 lb",
+          "2,430 lb"
+        ],
+        [
+          "Chevrolet Silverado 1500",
+          "1,510 lb",
+          "2,340 lb"
+        ],
+        [
+          "Ram 1500",
+          "1,140 lb",
+          "2,340 lb"
+        ],
+        [
+          "Toyota Tundra",
+          "1,420 lb",
+          "1,850 lb"
+        ],
+        [
+          "Ford Ranger",
+          "1,373 lb",
+          "1,767 lb"
+        ],
+        [
+          "Toyota Tacoma",
+          "1,230 lb",
+          "1,705 lb"
+        ],
+        [
+          "Nissan Frontier",
+          "1,200 lb",
+          "1,590 lb"
+        ],
+        [
+          "Ford Maverick",
+          "1,045 lb",
+          "1,500 lb"
+        ]
+      ],
+      "note": "Lowest and highest maker rating, 2026 and 2027. F-350 and F-450 tops need an option package. Ram prints one maximum per engine."
+    },
+    {
+      "type": "bars",
+      "title": "Payload lost to trim",
+      "icon": "layers",
+      "unit": " lb",
+      "max": 600,
+      "items": [
+        {
+          "label": "Maverick AWD to Lobo",
+          "value": 455,
+          "text": "-455 lb",
+          "tone": "red"
+        },
+        {
+          "label": "Tundra SR5 to Capstone",
+          "value": 290,
+          "text": "-290 lb",
+          "tone": "amber"
+        }
+      ],
+      "note": "Same model, same drive, higher trim."
+    },
+    {
+      "type": "table",
+      "title": "Hybrid against gas",
+      "icon": "spark",
+      "columns": [
+        "Truck",
+        "Gas",
+        "Hybrid"
+      ],
+      "rows": [
+        [
+          "F-150 crew 4x2",
+          "1,850 lb",
+          "2,010 lb"
+        ],
+        [
+          "F-150 crew 4x4",
+          "1,895 lb",
+          "1,740 lb"
+        ],
+        [
+          "Tundra Limited 4WD",
+          "1,640 lb",
+          "1,575 lb"
+        ],
+        [
+          "Tacoma Off-Road 4WD",
+          "1,610 lb",
+          "1,705 lb"
+        ],
+        [
+          "Maverick AWD",
+          "1,500 lb",
+          "1,400 lb"
+        ]
+      ],
+      "note": "The maker can raise the gross rating to make up for the battery, or not."
+    },
+    {
+      "type": "fact",
+      "title": "The sticker beats the brochure",
+      "icon": "info",
+      "tone": "green",
+      "text": "Look for this line on the door label: the combined weight of occupants and cargo should never exceed."
+    }
+  ],
+  "sources": [
+    "Ford, Toyota, Chevrolet, Nissan and Ram pages, January 1, 2027",
+    "49 CFR 571.110",
+    "Get Eco Driver arithmetic"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "file": "../assets/images/ford-f150-gvwr-diagram.webp",
+  "slug": "ford-f150-gvwr",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Ford F-150 GVWR",
+  "title": "One crew cab F-150, six different gross ratings",
+  "subtitle": "2027 F-150 SuperCrew with the 5.5-foot box: GVWR by engine and drive, in pounds.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "ranges",
+          "title": "Empty truck and payload inside each GVWR",
+          "min": 4000,
+          "max": 7600,
+          "unit": " lb",
+          "items": [
+            {
+              "label": "3.0L 4x2",
+              "lo": 4761,
+              "hi": 6426,
+              "tone": "teal",
+              "text": "6,426 lb"
+            },
+            {
+              "label": "3.0L 4x4",
+              "lo": 5030,
+              "hi": 6700,
+              "tone": "teal",
+              "text": "6,700 lb"
+            },
+            {
+              "label": "3.5L 4x2",
+              "lo": 4950,
+              "hi": 6800,
+              "tone": "ok",
+              "text": "6,800 lb"
+            },
+            {
+              "label": "5.0L V8 4x2",
+              "lo": 4875,
+              "hi": 6850,
+              "tone": "ok",
+              "text": "6,850 lb"
+            },
+            {
+              "label": "5.0L V8 4x4",
+              "lo": 5130,
+              "hi": 7100,
+              "tone": "ok",
+              "text": "7,100 lb"
+            },
+            {
+              "label": "Hybrid, 4x2 or 4x4",
+              "lo": 5660,
+              "hi": 7400,
+              "tone": "warn",
+              "text": "7,400 lb"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "title": "Whole F-150 line",
+          "items": [
+            {
+              "value": "6,220 lb",
+              "label": "lowest: regular cab 3.0L 4x2",
+              "tone": "teal"
+            },
+            {
+              "value": "7,400 lb",
+              "label": "highest: PowerBoost hybrid",
+              "tone": "warn"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "How to read a bar:",
+      "text": "The left end is the truck before its load. The right end is the GVWR. The length is payload.",
+      "tone": "teal"
+    }
+  ],
+  "source": "Ford 2027 F-150 specifications, read January 1, 2027; Get Eco Driver arithmetic"
+}

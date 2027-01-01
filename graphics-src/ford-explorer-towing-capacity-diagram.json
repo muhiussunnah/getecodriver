@@ -1,0 +1,69 @@
+{
+  "file": "../assets/images/ford-explorer-towing-capacity-diagram.webp",
+  "slug": "ford-explorer-towing-capacity",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Explorer towing by year",
+  "title": "A used Explorer can tow 2,000 pounds or 7,310",
+  "subtitle": "Ford's trailer rating, lowest to highest, for the regular versions of each year",
+  "blocks": [
+    {
+      "type": "ranges",
+      "unit": "lb",
+      "min": 0,
+      "max": 8000,
+      "items": [
+        {
+          "label": "2008 V8",
+          "lo": 3500,
+          "hi": 7310,
+          "text": "3,500 to 7,310",
+          "tone": "ok"
+        },
+        {
+          "label": "2008 V6",
+          "lo": 3500,
+          "hi": 5395,
+          "text": "3,500 to 5,395",
+          "tone": "teal"
+        },
+        {
+          "label": "2011 V6",
+          "lo": 2000,
+          "hi": 5000,
+          "text": "2,000 to 5,000",
+          "tone": "teal"
+        },
+        {
+          "label": "2019 2.3L",
+          "lo": 2000,
+          "hi": 3000,
+          "text": "2,000 to 3,000",
+          "tone": "bad"
+        },
+        {
+          "label": "2022 2.3L",
+          "lo": 3000,
+          "hi": 5300,
+          "text": "3,000 to 5,300",
+          "tone": "teal"
+        },
+        {
+          "label": "2027, all",
+          "lo": 4950,
+          "hi": 5050,
+          "text": "5,000",
+          "tone": "ok"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warn",
+      "label": "How to read it",
+      "text": "The left end is the Explorer without the tow package (Class II in 2008). The right end needs the top package."
+    }
+  ],
+  "source": "Ford RV and Trailer Towing Guides 2008 to 2027; compiled by Get Eco Driver"
+}

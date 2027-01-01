@@ -1,0 +1,57 @@
+{
+  "file": "../assets/images/ford-maverick-towing-capacity-diagram.webp",
+  "slug": "ford-maverick-towing-capacity",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Maverick towing",
+  "title": "The 4,000-pound rating does not need the thirsty engine",
+  "subtitle": "2026 Ford Maverick: gas a year at 15,000 miles, with Ford's top trailer rating",
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Gas a year, regular at $3.338",
+      "unit": "",
+      "max": 2450,
+      "items": [
+        {
+          "label": "Hybrid FWD, 2,000 lb",
+          "value": 1318,
+          "text": "$1,318",
+          "tone": "gray"
+        },
+        {
+          "label": "Hybrid AWD, 4,000 lb",
+          "value": 1353,
+          "text": "$1,353",
+          "tone": "ok"
+        },
+        {
+          "label": "EcoBoost AWD, 4,000 lb",
+          "value": 2003,
+          "text": "$2,003",
+          "tone": "warn"
+        },
+        {
+          "label": "Lobo, 2,000 lb",
+          "value": 2086,
+          "text": "$2,086",
+          "tone": "gray"
+        },
+        {
+          "label": "Tremor, 2,000 lb",
+          "value": 2177,
+          "text": "$2,177",
+          "tone": "gray"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "ok",
+      "label": "Same rating, less gas",
+      "text": "The hybrid AWD tows the same 4,000 pounds as the EcoBoost AWD and burns $650 less gas a year. Both need the 4K Tow Package."
+    }
+  ],
+  "source": "Ford 2026 towing guide, EPA combined MPG, AAA Dec 31, 2026; arithmetic by Get Eco Driver"
+}

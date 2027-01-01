@@ -1,0 +1,126 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ford-explorer-towing-capacity-infographic.webp",
+  "slug": "ford-explorer-towing-capacity",
+  "kicker": "Ford Explorer towing",
+  "title": "Same badge, very different trailers",
+  "subtitle": "What eleven of Ford's own towing guides say about the Explorer you own or want to buy.",
+  "hero": {
+    "value": "5,000 lb",
+    "label": "is the rating of every new Explorer, with either engine",
+    "note": "The Class III tow package is standard on model years 2025 to 2027."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "Check the year before you buy",
+      "icon": "clock",
+      "columns": [
+        "Explorer",
+        "No package",
+        "Top package"
+      ],
+      "rows": [
+        [
+          "2008 V8",
+          "3,500 lb",
+          "7,310 lb"
+        ],
+        [
+          "2011 V6",
+          "2,000 lb",
+          "5,000 lb"
+        ],
+        [
+          "2019 2.3L",
+          "2,000 lb",
+          "3,000 lb"
+        ],
+        [
+          "2022 2.3L",
+          "3,000 lb",
+          "5,300 lb"
+        ],
+        [
+          "2022 3.0L V6",
+          "Included",
+          "5,600 lb"
+        ]
+      ],
+      "note": "2008 without the top package means the Class II package."
+    },
+    {
+      "type": "stats",
+      "title": "What is left of 5,000 pounds with a full car",
+      "icon": "layers",
+      "items": [
+        {
+          "value": "4,700 lb",
+          "label": "of trailer with four people on board",
+          "icon": "check",
+          "tone": "green"
+        },
+        {
+          "value": "4,400 lb",
+          "label": "of trailer with six people",
+          "icon": "info",
+          "tone": "amber"
+        },
+        {
+          "value": "4,250 lb",
+          "label": "of trailer with seven people",
+          "icon": "alert",
+          "tone": "red"
+        }
+      ],
+      "note": "People at 150 pounds, no luggage, either engine. Ford's rating includes two people. The others come off the trailer."
+    },
+    {
+      "type": "bars",
+      "title": "Gas a year without a trailer, 2026 RWD",
+      "icon": "dollar",
+      "unit": "",
+      "max": 2800,
+      "items": [
+        {
+          "label": "2.3L, 24 MPG",
+          "value": 2086,
+          "text": "$2,086",
+          "tone": "green"
+        },
+        {
+          "label": "3.0L V6, 21 MPG",
+          "value": 2384,
+          "text": "$2,384",
+          "tone": "amber"
+        }
+      ],
+      "note": "15,000 miles, regular at $3.338."
+    },
+    {
+      "type": "stats",
+      "title": "What a 3,500-pound trailer did to a 2009 Explorer",
+      "icon": "drop",
+      "items": [
+        {
+          "value": "-30%",
+          "label": "fuel economy in city driving",
+          "icon": "car",
+          "tone": "amber"
+        },
+        {
+          "value": "-50%",
+          "label": "fuel economy at 80 mph",
+          "icon": "alert",
+          "tone": "red"
+        }
+      ],
+      "note": "Measured by Oak Ridge National Laboratory with an enclosed cargo trailer."
+    }
+  ],
+  "sources": [
+    "Ford towing guides, model years 2007 to 2027",
+    "Oak Ridge National Laboratory, 2014",
+    "EPA and DOE data, AAA gas prices, Get Eco Driver arithmetic"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "file": "../assets/images/ford-ranger-towing-capacity-diagram.webp",
+  "slug": "ford-ranger-towing-capacity",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "Ford Ranger tow ratings",
+  "title": "One option code is worth 4,000 pounds",
+  "subtitle": "Maximum loaded trailer weight from Ford's guides, in pounds",
+  "blocks": [
+    {
+      "type": "bars",
+      "unit": "",
+      "max": 8200,
+      "items": [
+        {
+          "label": "2026, tow package 53R",
+          "value": 7500,
+          "text": "7,500",
+          "tone": "ok"
+        },
+        {
+          "label": "2026 Raptor",
+          "value": 5510,
+          "text": "5,510",
+          "tone": "teal"
+        },
+        {
+          "label": "2026, no tow package",
+          "value": 3500,
+          "text": "3,500",
+          "tone": "bad"
+        },
+        {
+          "label": "2011 V6 automatic",
+          "value": 5800,
+          "text": "5,800",
+          "tone": "teal"
+        },
+        {
+          "label": "2011 V6 manual",
+          "value": 3340,
+          "text": "3,340",
+          "tone": "bad"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "label": "Look past the badge",
+      "text": "On a new Ranger the tow package decides. On a 2011 V6 Ranger the gearbox does."
+    }
+  ],
+  "source": "Ford RV and Trailer Towing Guides 2011 and 2026, SuperCab 4x2 for 2011; compiled by Get Eco Driver"
+}

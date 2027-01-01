@@ -1,0 +1,69 @@
+{
+  "file": "../assets/images/gcwr-meaning-diagram.webp",
+  "slug": "gcwr-meaning",
+  "brand_name": "Get Eco Driver",
+  "site": "getecodriver.com",
+  "size": "wide",
+  "kicker": "GCWR",
+  "title": "Three trailer limits, and the lowest one wins",
+  "subtitle": "2027 F-150 SuperCrew 4x4, 3.5L with Max Tow, carrying four adults and 200 pounds of gear.",
+  "blocks": [
+    {
+      "row": [
+        {
+          "type": "bars",
+          "title": "Trailer weight each limit allows",
+          "unit": " lb",
+          "max": 16500,
+          "items": [
+            {
+              "label": "GCWR",
+              "value": 13286,
+              "text": "13,286 lb",
+              "tone": "teal"
+            },
+            {
+              "label": "Trailer rating",
+              "value": 13000,
+              "text": "13,000 lb",
+              "tone": "teal"
+            },
+            {
+              "label": "Payload",
+              "value": 9750,
+              "text": "9,750 lb",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "title": "The ratings behind them",
+          "items": [
+            {
+              "value": "19,400 lb",
+              "label": "GCWR, truck plus trailer",
+              "tone": "teal"
+            },
+            {
+              "value": "1,895 lb",
+              "label": "payload, people plus hitch weight",
+              "tone": "bad"
+            }
+          ]
+        }
+      ],
+      "widths": [
+        3,
+        2
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "What it costs:",
+      "text": "The family takes 3,250 pounds off the advertised trailer rating before the trailer is loaded.",
+      "tone": "warn"
+    }
+  ],
+  "source": "Ford 2027 F-150 specifications, read January 1, 2027; 10% of the trailer on the hitch; Get Eco Driver arithmetic"
+}

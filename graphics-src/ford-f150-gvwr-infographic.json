@@ -1,0 +1,137 @@
+{
+  "brand": "getecodriver",
+  "file": "../assets/images/ford-f150-gvwr-infographic.webp",
+  "slug": "ford-f150-gvwr",
+  "kicker": "Ford F-150 GVWR",
+  "title": "Ford truck GVWR, F-150 to F-450",
+  "subtitle": "Gross weight ratings for 31 F-150 versions and 119 Super Duty versions, model year 2027.",
+  "hero": {
+    "value": "7,400 lb",
+    "label": "is the highest F-150 GVWR",
+    "note": "The lowest is 6,220 lb. Ford uses 17 different ratings across 31 versions."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "title": "SuperCrew, 5.5 ft box",
+      "icon": "car",
+      "columns": [
+        "Engine",
+        "4x2 GVWR",
+        "4x4 GVWR"
+      ],
+      "rows": [
+        [
+          "3.0L EcoBoost",
+          "6,426 lb",
+          "6,700 lb"
+        ],
+        [
+          "5.0L V8",
+          "6,850 lb",
+          "7,100 lb"
+        ],
+        [
+          "3.5L EcoBoost",
+          "6,800 lb",
+          "7,100 lb"
+        ],
+        [
+          "3.5L PowerBoost hybrid",
+          "7,400 lb",
+          "7,400 lb"
+        ]
+      ],
+      "note": "Max Tow lifts the 4x2 to 7,100 lb with either the 5.0L or the 3.5L."
+    },
+    {
+      "type": "bars",
+      "title": "Highest GVWR by truck",
+      "icon": "layers",
+      "unit": " lb",
+      "max": 14500,
+      "items": [
+        {
+          "label": "F-150",
+          "value": 7400,
+          "text": "7,400 lb",
+          "tone": "blue"
+        },
+        {
+          "label": "F-250",
+          "value": 11400,
+          "text": "11,400 lb",
+          "tone": "amber"
+        },
+        {
+          "label": "F-350 single rear wheel",
+          "value": 12400,
+          "text": "12,400 lb",
+          "tone": "amber"
+        },
+        {
+          "label": "F-350 and F-450 dually",
+          "value": 14000,
+          "text": "14,000 lb",
+          "tone": "red"
+        }
+      ],
+      "note": "Every F-250 combination is also sold at exactly 10,000 lb."
+    },
+    {
+      "type": "table",
+      "title": "VIN weight class",
+      "icon": "doc",
+      "columns": [
+        "Class",
+        "GVWR",
+        "Ford trucks in it"
+      ],
+      "rows": [
+        [
+          "E",
+          "6,001 to 7,000 lb",
+          "lighter F-150s"
+        ],
+        [
+          "F",
+          "7,001 to 8,000 lb",
+          "heavier F-150s"
+        ],
+        [
+          "H",
+          "9,001 to 10,000 lb",
+          "F-250 at 10,000 lb"
+        ],
+        [
+          "3",
+          "10,001 to 14,000 lb",
+          "most Super Duty trucks"
+        ]
+      ],
+      "note": "Classes from 49 CFR 565.15."
+    },
+    {
+      "type": "stats",
+      "title": "What moves the number",
+      "icon": "info",
+      "items": [
+        {
+          "value": "+200 lb",
+          "label": "middle step from 4x2 to 4x4",
+          "tone": "navy"
+        },
+        {
+          "value": "-68 lb",
+          "label": "middle payload change for 4x4",
+          "tone": "green"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Ford 2027 F-150 and Super Duty specification pages, January 1, 2027",
+    "49 CFR 565.15 and 567.4",
+    "Get Eco Driver arithmetic"
+  ]
+}

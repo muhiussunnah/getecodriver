@@ -1,0 +1,2066 @@
+{
+  "slug": "ford-f250-towing-capacity",
+  "title": "Ford F-250 Towing Capacity: 22,000 Pounds Needs Package 535",
+  "categorySlug": "eco-maintenance-and-gear",
+  "categoryName": "Eco Maintenance & Gear",
+  "type": "info",
+  "description": "The Ford F-250 tows up to 22,000 pounds on a ball hitch, but only as a diesel with package 535. Gas tops out at 18,200. Check your cab, axle and payload.",
+  "datePublished": "2027-02-26T03:12:00+00:00",
+  "dateModified": "2027-02-26T03:12:00+00:00",
+  "readTime": "7 min read",
+  "products": [
+    {
+      "key": "maxxhaul-70472-wheel-chocks",
+      "score": 9.2,
+      "bestFor": "Holding a trailer still while you hitch up"
+    },
+    {
+      "key": "milton-mil507kit-digital-inflator-gauge",
+      "score": 9.1,
+      "bestFor": "Setting truck and trailer tires at the compressor"
+    },
+    {
+      "key": "performance-tool-w1498-warning-triangles",
+      "score": 8.9
+    },
+    {
+      "key": "click-torque-wrench",
+      "score": 8.7
+    }
+  ],
+  "intro": "<p>A Ford F-250 can tow up to 22,000 pounds on a ball hitch, 22,100 with a fifth wheel and 23,000 with a gooseneck. Those are the best lines in Ford's 2027 table, and only a few versions reach them.</p>\n<p>On a ball hitch the gas V8 stops at 18,200 pounds. A diesel without the right package stops even lower, unless it is a Tremor. So the useful question is not what an F-250 tows, but what yours tows.</p>\n<p>Keep a pair of {{link:maxxhaul-70472-wheel-chocks|wheel chocks}} in the truck. Ford's guide calls for them when you have to park with a trailer on a slope.</p>",
+  "directAnswer": "The towing capacity of an F-250 is 22,000 pounds at most on a ball hitch, according to Ford's 2026 and 2027 towing guides. That needs the 6.7L diesel, the right 4x4 cab and the High-Capacity Axle Upgrade Package (535). The 7.3L gas V8 tows up to 18,200 pounds with the 4.30 axle. Without package 535 the 2027 diesel is rated at 15,500 to 16,600 pounds, or 18,200 as a Tremor.",
+  "keyTakeaways": [
+    "<b>Rare at the top:</b> 16 of 62 ratings in the 2027 ball-hitch table are above 18,200 pounds, and only 6 reach 22,000 (our count).",
+    "<b>Package 535:</b> it adds 6,200 pounds to a Crew Cab 4x4 diesel with the 6.75-foot box.",
+    "<b>Gas surprise:</b> in that same truck, the 7.3L with the 4.30 axle tows 2,400 pounds more than a regular diesel without 535.",
+    "<b>Fifth wheel:</b> in the same Crew Cab 4x4 it is rated 1,600 pounds lower than a ball hitch, because payload runs out.",
+    "<b>No MPG label:</b> EPA does not test pickups this heavy, so you have to measure your own."
+  ],
+  "calculator": "data-tool",
+  "calculatorOptions": {
+    "title": "Will your F-250 take this trailer?",
+    "help": "Choose the year, cab and engine line, then the hitch type. Add the trailer, the people and cargo, and the payload from your own door sticker.",
+    "levels": [
+      "Model year",
+      "Cab, drive and box",
+      "Engine and axle"
+    ],
+    "rows": [
+      {
+        "k": [
+          "2027",
+          "Crew Cab 4x4, 6.75-foot box",
+          "High-output diesel, package 535"
+        ],
+        "conv": 22000,
+        "fifth": 20400,
+        "g": 31000,
+        "curb": 7321,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2027",
+          "Crew Cab 4x4, 6.75-foot box",
+          "High-output diesel, no package 535"
+        ],
+        "conv": 15800,
+        "fifth": 14200,
+        "g": 23500,
+        "curb": 7204,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for a diesel without package 535."
+      },
+      {
+        "k": [
+          "2027",
+          "Crew Cab 4x4, 6.75-foot box",
+          "7.3L gas V8, 4.30 axle"
+        ],
+        "conv": 18200,
+        "fifth": 18900,
+        "g": 26000,
+        "curb": 6440,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2027",
+          "Crew Cab 4x4, 6.75-foot box",
+          "7.3L gas V8, 3.73 axle"
+        ],
+        "conv": 16600,
+        "fifth": 16400,
+        "g": 23500,
+        "curb": 6440,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2027",
+          "Crew Cab 4x4, 6.75-foot box",
+          "High-output diesel Tremor"
+        ],
+        "conv": 18200,
+        "fifth": 18900,
+        "g": 28300,
+        "curb": 7204,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for the Tremor Off-Road Package (17Y)."
+      },
+      {
+        "k": [
+          "2027",
+          "Crew Cab 4x4, 8-foot box",
+          "High-output diesel, package 535"
+        ],
+        "conv": 22000,
+        "fifth": 19800,
+        "g": 31000,
+        "curb": 7645,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2027",
+          "Crew Cab 4x4, 8-foot box",
+          "High-output diesel, no package 535"
+        ],
+        "conv": 15500,
+        "fifth": 12100,
+        "g": 23500,
+        "curb": 7517,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for a diesel without package 535."
+      },
+      {
+        "k": [
+          "2027",
+          "Crew Cab 4x4, 8-foot box",
+          "7.3L gas V8, 4.30 axle"
+        ],
+        "conv": 18200,
+        "fifth": 17300,
+        "g": 26000,
+        "curb": 6743,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2027",
+          "Crew Cab 4x4, 8-foot box",
+          "7.3L gas V8, 3.73 axle"
+        ],
+        "conv": 16300,
+        "fifth": 16100,
+        "g": 23500,
+        "curb": 6743,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2027",
+          "Crew Cab 4x2, 6.75-foot box",
+          "High-output diesel, package 535"
+        ],
+        "conv": 19500,
+        "fifth": 20800,
+        "g": 31000,
+        "curb": 6978,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2027",
+          "Crew Cab 4x2, 6.75-foot box",
+          "High-output diesel, no package 535"
+        ],
+        "conv": 16200,
+        "fifth": 15900,
+        "g": 23500,
+        "curb": 6850,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for a diesel without package 535."
+      },
+      {
+        "k": [
+          "2027",
+          "Crew Cab 4x2, 6.75-foot box",
+          "7.3L gas V8, 4.30 axle"
+        ],
+        "conv": 18200,
+        "fifth": 19200,
+        "g": 26000,
+        "curb": 6084,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2027",
+          "Crew Cab 4x2, 6.75-foot box",
+          "7.3L gas V8, 3.73 axle"
+        ],
+        "conv": 16900,
+        "fifth": 16700,
+        "g": 23500,
+        "curb": 6084,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2027",
+          "Crew Cab 4x2, 8-foot box",
+          "High-output diesel, package 535"
+        ],
+        "conv": 19500,
+        "fifth": 20100,
+        "g": 31000,
+        "curb": 7225,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2027",
+          "Crew Cab 4x2, 8-foot box",
+          "High-output diesel, no package 535"
+        ],
+        "conv": 15900,
+        "fifth": 14900,
+        "g": 23500,
+        "curb": 7097,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for a diesel without package 535."
+      },
+      {
+        "k": [
+          "2027",
+          "Crew Cab 4x2, 8-foot box",
+          "7.3L gas V8, 4.30 axle"
+        ],
+        "conv": 18200,
+        "fifth": 19000,
+        "g": 26000,
+        "curb": 6308,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2027",
+          "Crew Cab 4x2, 8-foot box",
+          "7.3L gas V8, 3.73 axle"
+        ],
+        "conv": 16700,
+        "fifth": 16500,
+        "g": 23500,
+        "curb": 6308,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2027",
+          "SuperCab 4x4, 6.75-foot box",
+          "High-output diesel, package 535"
+        ],
+        "conv": 20000,
+        "fifth": 20300,
+        "g": 31000,
+        "curb": 7283,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2027",
+          "SuperCab 4x4, 6.75-foot box",
+          "High-output diesel, no package 535"
+        ],
+        "conv": 15900,
+        "fifth": 14500,
+        "g": 23500,
+        "curb": 7155,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for a diesel without package 535."
+      },
+      {
+        "k": [
+          "2027",
+          "SuperCab 4x4, 6.75-foot box",
+          "7.3L gas V8, 4.30 axle"
+        ],
+        "conv": 18200,
+        "fifth": 18800,
+        "g": 26000,
+        "curb": 6459,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2027",
+          "SuperCab 4x4, 6.75-foot box",
+          "7.3L gas V8, 3.73 axle"
+        ],
+        "conv": 16600,
+        "fifth": 16300,
+        "g": 23500,
+        "curb": 6459,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2027",
+          "SuperCab 4x4, 8-foot box",
+          "High-output diesel, package 535"
+        ],
+        "conv": 22000,
+        "fifth": 20500,
+        "g": 31000,
+        "curb": 7371,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2027",
+          "SuperCab 4x4, 8-foot box",
+          "High-output diesel, no package 535"
+        ],
+        "conv": 15800,
+        "fifth": 13900,
+        "g": 23500,
+        "curb": 7256,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for a diesel without package 535."
+      },
+      {
+        "k": [
+          "2027",
+          "SuperCab 4x4, 8-foot box",
+          "7.3L gas V8, 4.30 axle"
+        ],
+        "conv": 18200,
+        "fifth": 18800,
+        "g": 26000,
+        "curb": 6517,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2027",
+          "SuperCab 4x4, 8-foot box",
+          "7.3L gas V8, 3.73 axle"
+        ],
+        "conv": 16500,
+        "fifth": 16300,
+        "g": 23500,
+        "curb": 6517,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2027",
+          "SuperCab 4x2, 6.75-foot box",
+          "High-output diesel, package 535"
+        ],
+        "conv": 18200,
+        "fifth": 20800,
+        "g": 31000,
+        "curb": 6885,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2027",
+          "SuperCab 4x2, 6.75-foot box",
+          "High-output diesel, no package 535"
+        ],
+        "conv": 16300,
+        "fifth": 16000,
+        "g": 23500,
+        "curb": 6757,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for a diesel without package 535."
+      },
+      {
+        "k": [
+          "2027",
+          "SuperCab 4x2, 6.75-foot box",
+          "7.3L gas V8, 4.30 axle"
+        ],
+        "conv": 18200,
+        "fifth": 19300,
+        "g": 26000,
+        "curb": 6038,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2027",
+          "SuperCab 4x2, 6.75-foot box",
+          "7.3L gas V8, 3.73 axle"
+        ],
+        "conv": 17000,
+        "fifth": 16800,
+        "g": 23500,
+        "curb": 6038,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2027",
+          "SuperCab 4x2, 8-foot box",
+          "High-output diesel, package 535"
+        ],
+        "conv": 19500,
+        "fifth": 20800,
+        "g": 31000,
+        "curb": 7014,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2027",
+          "SuperCab 4x2, 8-foot box",
+          "High-output diesel, no package 535"
+        ],
+        "conv": 16100,
+        "fifth": 15900,
+        "g": 23500,
+        "curb": 6886,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for a diesel without package 535."
+      },
+      {
+        "k": [
+          "2027",
+          "SuperCab 4x2, 8-foot box",
+          "7.3L gas V8, 4.30 axle"
+        ],
+        "conv": 18200,
+        "fifth": 19100,
+        "g": 26000,
+        "curb": 6147,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2027",
+          "SuperCab 4x2, 8-foot box",
+          "7.3L gas V8, 3.73 axle"
+        ],
+        "conv": 16900,
+        "fifth": 16600,
+        "g": 23500,
+        "curb": 6147,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2027",
+          "Regular Cab 4x2, 8-foot box",
+          "High-output diesel, package 535"
+        ],
+        "conv": 18200,
+        "fifth": 22100,
+        "g": 31000,
+        "curb": 6598,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2027",
+          "Regular Cab 4x2, 8-foot box",
+          "High-output diesel, no package 535"
+        ],
+        "conv": 16600,
+        "fifth": 16300,
+        "g": 23500,
+        "curb": 6470,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for a diesel without package 535."
+      },
+      {
+        "k": [
+          "2027",
+          "Regular Cab 4x2, 8-foot box",
+          "7.3L gas V8, 4.30 axle"
+        ],
+        "conv": 18200,
+        "fifth": 19500,
+        "g": 26000,
+        "curb": 5761,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2027",
+          "Regular Cab 4x2, 8-foot box",
+          "7.3L gas V8, 3.73 axle"
+        ],
+        "conv": 17300,
+        "fifth": 17000,
+        "g": 23500,
+        "curb": 5761,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2027",
+          "Regular Cab 4x4, 8-foot box",
+          "High-output diesel, package 535"
+        ],
+        "conv": 20000,
+        "fifth": 21500,
+        "g": 31000,
+        "curb": 6996,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2027",
+          "Regular Cab 4x4, 8-foot box",
+          "High-output diesel, no package 535"
+        ],
+        "conv": 16200,
+        "fifth": 15900,
+        "g": 23500,
+        "curb": 6868,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for a diesel without package 535."
+      },
+      {
+        "k": [
+          "2027",
+          "Regular Cab 4x4, 8-foot box",
+          "7.3L gas V8, 4.30 axle"
+        ],
+        "conv": 18200,
+        "fifth": 19100,
+        "g": 26000,
+        "curb": 6152,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2027",
+          "Regular Cab 4x4, 8-foot box",
+          "7.3L gas V8, 3.73 axle"
+        ],
+        "conv": 16900,
+        "fifth": 16600,
+        "g": 23500,
+        "curb": 6152,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x4, 6.75-foot box",
+          "High-output diesel, package 535"
+        ],
+        "conv": 22000,
+        "fifth": 20500,
+        "g": 31000,
+        "curb": 7321,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x4, 6.75-foot box",
+          "6.7L diesel, package 535"
+        ],
+        "conv": 22000,
+        "fifth": 20500,
+        "g": 30000,
+        "curb": 7178,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x4, 6.75-foot box",
+          "6.7L diesel, no package 535"
+        ],
+        "conv": 15900,
+        "fifth": 14400,
+        "g": 23500,
+        "curb": 7178,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for a diesel without package 535."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x4, 6.75-foot box",
+          "7.3L gas V8, 4.30 axle"
+        ],
+        "conv": 18200,
+        "fifth": 18900,
+        "g": 26000,
+        "curb": 6370,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x4, 6.75-foot box",
+          "7.3L gas V8, 3.73 locking axle"
+        ],
+        "conv": 17800,
+        "fifth": 17500,
+        "g": 24600,
+        "curb": 6370,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x4, 6.75-foot box",
+          "7.3L gas V8, 3.73 axle"
+        ],
+        "conv": 16700,
+        "fifth": 16400,
+        "g": 23500,
+        "curb": 6370,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x4, 6.75-foot box",
+          "6.8L gas V8, 4.30 axle"
+        ],
+        "conv": 16600,
+        "fifth": 16400,
+        "g": 23500,
+        "curb": 6396,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x4, 6.75-foot box",
+          "6.8L gas V8, 3.73 axle"
+        ],
+        "conv": 14100,
+        "fifth": 13900,
+        "g": 21000,
+        "curb": 6396,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x4, 6.75-foot box",
+          "High-output diesel Tremor"
+        ],
+        "conv": 18200,
+        "fifth": 18900,
+        "g": 28300,
+        "curb": 7321,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for the Tremor Off-Road Package (17Y)."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x4, 8-foot box",
+          "High-output diesel, package 535"
+        ],
+        "conv": 22000,
+        "fifth": 19800,
+        "g": 31000,
+        "curb": 7645,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x4, 8-foot box",
+          "6.7L diesel, package 535"
+        ],
+        "conv": 21900,
+        "fifth": 19400,
+        "g": 30000,
+        "curb": 7502,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x4, 8-foot box",
+          "6.7L diesel, no package 535"
+        ],
+        "conv": 15500,
+        "fifth": 12200,
+        "g": 23500,
+        "curb": 7502,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for a diesel without package 535."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x4, 8-foot box",
+          "7.3L gas V8, 4.30 axle"
+        ],
+        "conv": 18200,
+        "fifth": 17800,
+        "g": 26000,
+        "curb": 6673,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x4, 8-foot box",
+          "7.3L gas V8, 3.73 locking axle"
+        ],
+        "conv": 17500,
+        "fifth": 17200,
+        "g": 24600,
+        "curb": 6673,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x4, 8-foot box",
+          "7.3L gas V8, 3.73 axle"
+        ],
+        "conv": 16400,
+        "fifth": 16100,
+        "g": 23500,
+        "curb": 6673,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x4, 8-foot box",
+          "6.8L gas V8, 4.30 axle"
+        ],
+        "conv": 16300,
+        "fifth": 16100,
+        "g": 23500,
+        "curb": 6699,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x4, 8-foot box",
+          "6.8L gas V8, 3.73 axle"
+        ],
+        "conv": 13800,
+        "fifth": 13600,
+        "g": 21000,
+        "curb": 6699,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x2, 6.75-foot box",
+          "High-output diesel, package 535"
+        ],
+        "conv": 19500,
+        "fifth": 20900,
+        "g": 31000,
+        "curb": 6978,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x2, 6.75-foot box",
+          "6.7L diesel, package 535"
+        ],
+        "conv": 19500,
+        "fifth": 20900,
+        "g": 30000,
+        "curb": 6835,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x2, 6.75-foot box",
+          "6.7L diesel, no package 535"
+        ],
+        "conv": 16200,
+        "fifth": 16000,
+        "g": 23500,
+        "curb": 6835,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for a diesel without package 535."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x2, 6.75-foot box",
+          "7.3L gas V8, 4.30 axle"
+        ],
+        "conv": 18200,
+        "fifth": 19300,
+        "g": 26000,
+        "curb": 6014,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x2, 6.75-foot box",
+          "7.3L gas V8, 3.73 locking axle"
+        ],
+        "conv": 18100,
+        "fifth": 17900,
+        "g": 24600,
+        "curb": 6014,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x2, 6.75-foot box",
+          "6.8L gas V8, 4.30 axle"
+        ],
+        "conv": 17000,
+        "fifth": 16800,
+        "g": 23500,
+        "curb": 6041,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x2, 6.75-foot box",
+          "6.8L gas V8, 3.73 axle"
+        ],
+        "conv": 14500,
+        "fifth": 14300,
+        "g": 21000,
+        "curb": 6041,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x2, 8-foot box",
+          "High-output diesel, package 535"
+        ],
+        "conv": 19500,
+        "fifth": 20200,
+        "g": 31000,
+        "curb": 7225,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x2, 8-foot box",
+          "6.7L diesel, package 535"
+        ],
+        "conv": 19500,
+        "fifth": 20200,
+        "g": 30000,
+        "curb": 7082,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x2, 8-foot box",
+          "6.7L diesel, no package 535"
+        ],
+        "conv": 15900,
+        "fifth": 15000,
+        "g": 23500,
+        "curb": 7082,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for a diesel without package 535."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x2, 8-foot box",
+          "7.3L gas V8, 4.30 axle"
+        ],
+        "conv": 18200,
+        "fifth": 19100,
+        "g": 26000,
+        "curb": 6238,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x2, 8-foot box",
+          "7.3L gas V8, 3.73 locking axle"
+        ],
+        "conv": 17900,
+        "fifth": 17700,
+        "g": 24600,
+        "curb": 6238,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x2, 8-foot box",
+          "6.8L gas V8, 4.30 axle"
+        ],
+        "conv": 16800,
+        "fifth": 16500,
+        "g": 23500,
+        "curb": 6264,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Crew Cab 4x2, 8-foot box",
+          "6.8L gas V8, 3.73 axle"
+        ],
+        "conv": 14300,
+        "fifth": 14000,
+        "g": 21000,
+        "curb": 6264,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x4, 6.75-foot box",
+          "High-output diesel, package 535"
+        ],
+        "conv": 20000,
+        "fifth": 20400,
+        "g": 31000,
+        "curb": 7283,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x4, 6.75-foot box",
+          "6.7L diesel, package 535"
+        ],
+        "conv": 20000,
+        "fifth": 20400,
+        "g": 30000,
+        "curb": 7140,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x4, 6.75-foot box",
+          "6.7L diesel, no package 535"
+        ],
+        "conv": 15900,
+        "fifth": 14600,
+        "g": 23500,
+        "curb": 7140,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for a diesel without package 535."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x4, 6.75-foot box",
+          "7.3L gas V8, 4.30 axle"
+        ],
+        "conv": 18200,
+        "fifth": 18900,
+        "g": 26000,
+        "curb": 6389,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x4, 6.75-foot box",
+          "7.3L gas V8, 3.73 locking axle"
+        ],
+        "conv": 17700,
+        "fifth": 17500,
+        "g": 24600,
+        "curb": 6389,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x4, 6.75-foot box",
+          "7.3L gas V8, 3.73 axle"
+        ],
+        "conv": 16600,
+        "fifth": 16400,
+        "g": 23500,
+        "curb": 6389,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x4, 6.75-foot box",
+          "6.8L gas V8, 4.30 axle"
+        ],
+        "conv": 16600,
+        "fifth": 16400,
+        "g": 23500,
+        "curb": 6415,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x4, 6.75-foot box",
+          "6.8L gas V8, 3.73 axle"
+        ],
+        "conv": 14100,
+        "fifth": 13900,
+        "g": 21000,
+        "curb": 6415,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x4, 8-foot box",
+          "High-output diesel, package 535"
+        ],
+        "conv": 22000,
+        "fifth": 20600,
+        "g": 31000,
+        "curb": 7371,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x4, 8-foot box",
+          "6.7L diesel, package 535"
+        ],
+        "conv": 22000,
+        "fifth": 20600,
+        "g": 30000,
+        "curb": 7228,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x4, 8-foot box",
+          "6.7L diesel, no package 535"
+        ],
+        "conv": 15800,
+        "fifth": 14100,
+        "g": 23500,
+        "curb": 7228,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for a diesel without package 535."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x4, 8-foot box",
+          "7.3L gas V8, 4.30 axle"
+        ],
+        "conv": 18200,
+        "fifth": 18800,
+        "g": 26000,
+        "curb": 6447,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x4, 8-foot box",
+          "7.3L gas V8, 3.73 locking axle"
+        ],
+        "conv": 17700,
+        "fifth": 17400,
+        "g": 24600,
+        "curb": 6447,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x4, 8-foot box",
+          "7.3L gas V8, 3.73 axle"
+        ],
+        "conv": 16600,
+        "fifth": 16300,
+        "g": 23500,
+        "curb": 6447,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x4, 8-foot box",
+          "6.8L gas V8, 4.30 axle"
+        ],
+        "conv": 16600,
+        "fifth": 16300,
+        "g": 23500,
+        "curb": 6459,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x4, 8-foot box",
+          "6.8L gas V8, 3.73 axle"
+        ],
+        "conv": 14100,
+        "fifth": 13800,
+        "g": 21000,
+        "curb": 6459,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x2, 6.75-foot box",
+          "High-output diesel, package 535"
+        ],
+        "conv": 18200,
+        "fifth": 20900,
+        "g": 31000,
+        "curb": 6885,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x2, 6.75-foot box",
+          "6.7L diesel, package 535"
+        ],
+        "conv": 18200,
+        "fifth": 20900,
+        "g": 30000,
+        "curb": 6870,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x2, 6.75-foot box",
+          "7.3L gas V8, 4.30 axle"
+        ],
+        "conv": 18200,
+        "fifth": 19300,
+        "g": 26000,
+        "curb": 5968,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x2, 6.75-foot box",
+          "7.3L gas V8, 3.73 locking axle"
+        ],
+        "conv": 18200,
+        "fifth": 17900,
+        "g": 24600,
+        "curb": 5968,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x2, 6.75-foot box",
+          "7.3L gas V8, 3.73 axle"
+        ],
+        "conv": 17100,
+        "fifth": 16800,
+        "g": 23500,
+        "curb": 5968,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x2, 6.75-foot box",
+          "6.8L gas V8, 4.30 axle"
+        ],
+        "conv": 17000,
+        "fifth": 16800,
+        "g": 23500,
+        "curb": 5995,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x2, 6.75-foot box",
+          "6.8L gas V8, 3.73 axle"
+        ],
+        "conv": 14500,
+        "fifth": 14300,
+        "g": 21000,
+        "curb": 5995,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x2, 8-foot box",
+          "High-output diesel, package 535"
+        ],
+        "conv": 19500,
+        "fifth": 20900,
+        "g": 31000,
+        "curb": 7014,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x2, 8-foot box",
+          "6.7L diesel, package 535"
+        ],
+        "conv": 19500,
+        "fifth": 20900,
+        "g": 30000,
+        "curb": 6871,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x2, 8-foot box",
+          "6.7L diesel, no package 535"
+        ],
+        "conv": 16200,
+        "fifth": 15900,
+        "g": 23500,
+        "curb": 6871,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for a diesel without package 535."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x2, 8-foot box",
+          "7.3L gas V8, 4.30 axle"
+        ],
+        "conv": 18200,
+        "fifth": 19200,
+        "g": 26000,
+        "curb": 6087,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x2, 8-foot box",
+          "7.3L gas V8, 3.73 locking axle"
+        ],
+        "conv": 18100,
+        "fifth": 17800,
+        "g": 24600,
+        "curb": 6087,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x2, 8-foot box",
+          "7.3L gas V8, 3.73 axle"
+        ],
+        "conv": 17000,
+        "fifth": 16700,
+        "g": 23500,
+        "curb": 6087,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x2, 8-foot box",
+          "6.8L gas V8, 4.30 axle"
+        ],
+        "conv": 17000,
+        "fifth": 16700,
+        "g": 23500,
+        "curb": 6074,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "SuperCab 4x2, 8-foot box",
+          "6.8L gas V8, 3.73 axle"
+        ],
+        "conv": 14500,
+        "fifth": 14200,
+        "g": 21000,
+        "curb": 6074,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Regular Cab 4x2, 8-foot box",
+          "High-output diesel, package 535"
+        ],
+        "conv": 18200,
+        "fifth": 22300,
+        "g": 31000,
+        "curb": 6598,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2026",
+          "Regular Cab 4x2, 8-foot box",
+          "6.7L diesel, package 535"
+        ],
+        "conv": 18200,
+        "fifth": 22300,
+        "g": 30000,
+        "curb": 6455,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2026",
+          "Regular Cab 4x2, 8-foot box",
+          "6.7L diesel, no package 535"
+        ],
+        "conv": 16600,
+        "fifth": 16300,
+        "g": 23500,
+        "curb": 6455,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for a diesel without package 535."
+      },
+      {
+        "k": [
+          "2026",
+          "Regular Cab 4x2, 8-foot box",
+          "7.3L gas V8, 4.30 axle"
+        ],
+        "conv": 18200,
+        "fifth": 19500,
+        "g": 26000,
+        "curb": 5691,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Regular Cab 4x2, 8-foot box",
+          "7.3L gas V8, 3.73 locking axle"
+        ],
+        "conv": 18200,
+        "fifth": 18200,
+        "g": 24600,
+        "curb": 5691,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Regular Cab 4x2, 8-foot box",
+          "6.8L gas V8, 4.30 axle"
+        ],
+        "conv": 17300,
+        "fifth": 17100,
+        "g": 23500,
+        "curb": 5697,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Regular Cab 4x2, 8-foot box",
+          "6.8L gas V8, 3.73 axle"
+        ],
+        "conv": 14800,
+        "fifth": 14600,
+        "g": 21000,
+        "curb": 5697,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Regular Cab 4x4, 8-foot box",
+          "High-output diesel, package 535"
+        ],
+        "conv": 20000,
+        "fifth": 21600,
+        "g": 31000,
+        "curb": 6996,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2026",
+          "Regular Cab 4x4, 8-foot box",
+          "6.7L diesel, package 535"
+        ],
+        "conv": 20000,
+        "fifth": 21600,
+        "g": 30000,
+        "curb": 6853,
+        "d": 1,
+        "r": 0,
+        "n": "This line needs the High-Capacity Axle Upgrade Package (535) with 18-inch all-season or 20-inch all-terrain tires."
+      },
+      {
+        "k": [
+          "2026",
+          "Regular Cab 4x4, 8-foot box",
+          "6.7L diesel, no package 535"
+        ],
+        "conv": 16200,
+        "fifth": 15900,
+        "g": 23500,
+        "curb": 6853,
+        "d": 1,
+        "r": 0,
+        "n": "This line is for a diesel without package 535."
+      },
+      {
+        "k": [
+          "2026",
+          "Regular Cab 4x4, 8-foot box",
+          "7.3L gas V8, 4.30 axle"
+        ],
+        "conv": 18200,
+        "fifth": 19200,
+        "g": 26000,
+        "curb": 6082,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Regular Cab 4x4, 8-foot box",
+          "7.3L gas V8, 3.73 locking axle"
+        ],
+        "conv": 18000,
+        "fifth": 17800,
+        "g": 24600,
+        "curb": 6082,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Regular Cab 4x4, 8-foot box",
+          "7.3L gas V8, 3.73 axle"
+        ],
+        "conv": 16900,
+        "fifth": 16700,
+        "g": 23500,
+        "curb": 6082,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Regular Cab 4x4, 8-foot box",
+          "6.8L gas V8, 4.30 axle"
+        ],
+        "conv": 16900,
+        "fifth": 16700,
+        "g": 23500,
+        "curb": 6093,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      },
+      {
+        "k": [
+          "2026",
+          "Regular Cab 4x4, 8-foot box",
+          "6.8L gas V8, 3.73 axle"
+        ],
+        "conv": 14400,
+        "fifth": 14200,
+        "g": 21000,
+        "curb": 6093,
+        "d": 0,
+        "r": 1,
+        "n": "Ford asks for no extra towing package on this line, but the axle must match. Check the code on the door label."
+      }
+    ],
+    "start": [
+      "2027",
+      "Crew Cab 4x4, 6.75-foot box",
+      "High-output diesel, package 535"
+    ],
+    "inputs": [
+      {
+        "id": "t",
+        "label": "Trailer weight, loaded",
+        "value": 14000,
+        "step": "100",
+        "unit": "lb"
+      },
+      {
+        "id": "l",
+        "label": "People and cargo in the truck",
+        "value": 600,
+        "step": "10",
+        "unit": "lb"
+      },
+      {
+        "id": "pay",
+        "label": "Payload on your door sticker (example filled in)",
+        "value": 3300,
+        "step": "5",
+        "unit": "lb"
+      },
+      {
+        "id": "alt",
+        "label": "Highest point of the trip",
+        "value": 0,
+        "step": "500",
+        "unit": "ft",
+        "max": 14000
+      },
+      {
+        "id": "mi",
+        "label": "Miles towed",
+        "value": 200,
+        "step": "10",
+        "unit": "mi"
+      },
+      {
+        "id": "mpg",
+        "label": "Your own MPG with a trailer (example filled in)",
+        "value": 10,
+        "step": "0.5",
+        "unit": "MPG"
+      }
+    ],
+    "selects": [
+      {
+        "id": "h",
+        "label": "Hitch type",
+        "options": [
+          {
+            "value": 0,
+            "label": "Ball hitch (conventional)",
+            "selected": true
+          },
+          {
+            "value": 1,
+            "label": "Fifth wheel"
+          }
+        ]
+      }
+    ],
+    "state": {
+      "label": "Your state",
+      "start": "US"
+    },
+    "outs": [
+      {
+        "id": "rate",
+        "label": "Ford's trailer rating",
+        "sum": [
+          [
+            1,
+            "f:conv"
+          ],
+          [
+            -1,
+            "f:conv",
+            "i:h"
+          ],
+          [
+            1,
+            "f:fifth",
+            "i:h"
+          ]
+        ],
+        "suf": " lb"
+      },
+      {
+        "id": "x",
+        "label": "people and cargo above Ford's 300 lb",
+        "sum": [
+          [
+            1,
+            "i:l"
+          ],
+          [
+            -300
+          ]
+        ],
+        "floor0": true,
+        "suf": " lb"
+      },
+      {
+        "id": "max",
+        "label": "heaviest trailer with this load",
+        "sum": [
+          [
+            1,
+            "o:rate"
+          ],
+          [
+            -1,
+            "o:x"
+          ]
+        ],
+        "suf": " lb"
+      },
+      {
+        "id": "pin",
+        "label": "weight on the hitch (10%, fifth wheel 15%)",
+        "sum": [
+          [
+            0.1,
+            "i:t"
+          ],
+          [
+            0.05,
+            "i:t",
+            "i:h"
+          ]
+        ],
+        "suf": " lb"
+      },
+      {
+        "id": "pl",
+        "label": "payload left",
+        "sum": [
+          [
+            1,
+            "i:pay"
+          ],
+          [
+            -1,
+            "i:l"
+          ],
+          [
+            -1,
+            "o:pin"
+          ]
+        ],
+        "suf": " lb"
+      },
+      {
+        "id": "room",
+        "label": "combined weight left at that elevation",
+        "sum": [
+          [
+            1,
+            "f:g"
+          ],
+          [
+            -2e-05,
+            "f:g",
+            "i:alt"
+          ],
+          [
+            -1,
+            "f:curb"
+          ],
+          [
+            -1,
+            "i:l"
+          ],
+          [
+            -1,
+            "i:t"
+          ]
+        ],
+        "suf": " lb"
+      },
+      {
+        "id": "fuel",
+        "label": "fuel for the towing miles",
+        "sum": [
+          [
+            1,
+            "i:mi",
+            "/i:mpg",
+            "s:regular",
+            "f:r"
+          ],
+          [
+            1,
+            "i:mi",
+            "/i:mpg",
+            "s:diesel",
+            "f:d"
+          ]
+        ],
+        "pre": "$"
+      }
+    ],
+    "lines": [
+      {
+        "if": [
+          [
+            1,
+            "o:max"
+          ],
+          [
+            -1,
+            "i:t"
+          ]
+        ],
+        "op": "<",
+        "than": 0,
+        "then": "The trailer is above the rating of this truck with that load.",
+        "else": "The trailer is inside the tow rating with that load."
+      },
+      {
+        "if": [
+          [
+            1,
+            "o:pl"
+          ]
+        ],
+        "op": "<",
+        "than": 0,
+        "then": "The payload sticker is passed, so this load does not work even if the tow rating allows it.",
+        "else": "The payload sticker holds."
+      },
+      {
+        "if": [
+          [
+            1,
+            "o:room"
+          ]
+        ],
+        "op": "<",
+        "than": 0,
+        "then": "The combined weight is above Ford's limit at that elevation.",
+        "else": "The combined weight holds at that elevation."
+      },
+      {
+        "show": "f:n"
+      }
+    ],
+    "note": "Ratings and GCWR: Ford 2027 towing guide and 2026 Super Duty guide. Ford's ratings include a driver and a passenger at 150 pounds each, so the tool takes everything above 300 pounds off the rating. Fifth-wheel figures are for the standard 10,000-pound GVWR; some lines are lower with the 9,900-pound GVWR. Empty weight: Ford base curb weights. Elevation: Ford advises 2% less combined weight per 1,000 feet. Fuel: AAA averages of December 31, 2026. EPA publishes no MPG for the F-250, so type what you measure."
+  },
+  "sections": [
+    {
+      "heading": "How much can your own F-250 tow?",
+      "content": "<p>Start with four facts: the model year, the cab and box, the drive and the axle line. Each of them moves the rating, and a friend's F-250 with the same badge can be thousands of pounds apart.</p>\n<p>The tool has 118 F-250 lines from the 2026 and 2027 guides. Ford's ratings include a driver and a passenger at 150 pounds each, so the tool takes everyone and everything above those 300 pounds off the trailer. It also checks the payload on your own door sticker and lowers the combined limit for the elevation of your trip. Replace the two example values, payload and MPG, with your own.</p>"
+    },
+    {
+      "heading": "Which F-250 is rated for 22,000 pounds?",
+      "content": "<p>Only a 4x4 diesel with package 535, and only as a Crew Cab or as a SuperCab with the 8-foot box. We counted 62 ball-hitch ratings in Ford's 2027 table: 6 say 22,000, and 16 are above 18,200.</p>\n<figure class=\"diagram\"><img src=\"/assets/images/ford-f250-towing-capacity-diagram.webp\" alt=\"Diagram: 2027 Ford F-250 Crew Cab 4x4 ball-hitch ratings in pounds. Diesel with package 535 22,000, 7.3L gas with 4.30 axle 18,200, diesel Tremor 18,200, 7.3L gas with 3.73 axle 16,600, diesel without package 535 15,800.\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"><figcaption>The gap between the two diesels is larger than the gap between diesel and gas.</figcaption></figure>\n<div class=\"scroll\"><table><thead><tr><th>2027 F-250 body</th><th>Diesel with 535</th><th>Diesel without 535</th><th>7.3L gas, 4.30 axle</th><th>7.3L gas, 3.73 axle</th></tr></thead><tbody><tr><td>Regular Cab 4x2, 8-ft box</td><td>18,200</td><td>16,600</td><td>18,200</td><td>17,300</td></tr><tr><td>Regular Cab 4x4, 8-ft box</td><td>20,000</td><td>16,200</td><td>18,200</td><td>16,900</td></tr><tr><td>SuperCab 4x4, 6.75-ft box</td><td>20,000</td><td>15,900</td><td>18,200</td><td>16,600</td></tr><tr><td>SuperCab 4x4, 8-ft box</td><td>22,000</td><td>15,800</td><td>18,200</td><td>16,500</td></tr><tr><td>Crew Cab 4x2, 6.75-ft box</td><td>19,500</td><td>16,200</td><td>18,200</td><td>16,900</td></tr><tr><td>Crew Cab 4x4, 6.75-ft box</td><td>22,000</td><td>15,800</td><td>18,200</td><td>16,600</td></tr><tr><td>Crew Cab 4x4, 8-ft box</td><td>22,000</td><td>15,500</td><td>18,200</td><td>16,300</td></tr></tbody></table></div>\n<p>All numbers are pounds of loaded trailer. With package 535 a 4x4 diesel tows more than a 4x2. Without it the 4x4 tows less, 16,200 pounds against 16,600 in a regular cab, and that is also the pattern in <a href=\"/ford-f150-towing-capacity/\">most F-150 versions</a>. A regular cab 4x2 diesel gains nothing over the gas truck with the 4.30 axle: both are rated at 18,200.</p>\n<p>Ford requires package 535 above 18,200 pounds, with 18-inch all-season or 20-inch all-terrain tires, and writes that the warranty may be voided without it. The factory receiver is 2.5 inches wide and carries 22,000 pounds and 2,200 pounds on the tongue.</p>\n<p>The choice got shorter for 2027. The 6.8L gas V8 and the standard diesel of the 2026 table are gone from the F-250 list.</p>"
+    },
+    {
+      "heading": "Should you tow with the gas V8 or the diesel?",
+      "content": "<p>Up to 18,200 pounds the 7.3L gas V8 does the job on paper, if it has the 4.30 axle. Above that you need the diesel. The step is 3,800 pounds in a Crew Cab 4x4, and the diesel truck weighs 881 pounds more when empty.</p>\n<p>Fuel is the other half. On December 31, 2026 diesel cost 46% more per gallon than regular in the US average ($4.877 against $3.338). The diesel has to go that much farther on each gallon just to match the gas truck.</p>\n<div class=\"scroll\"><table><thead><tr><th>If the gas F-250 gets</th><th>Gas per 100 miles</th><th>The diesel must get</th></tr></thead><tbody><tr><td>8 MPG</td><td>$41.73</td><td>11.7 MPG</td></tr><tr><td>10 MPG</td><td>$33.38</td><td>14.6 MPG</td></tr><tr><td>12 MPG</td><td>$27.82</td><td>17.5 MPG</td></tr></tbody></table></div>\n<p>The left column is an example, not a claim about your truck. The right column is our arithmetic. Our guide to <a href=\"/diesel-vs-gas-truck/\">diesel against gas trucks</a> goes through the other costs.</p>\n{{product:milton-mil507kit-digital-inflator-gauge}}"
+    },
+    {
+      "heading": "Does a fifth wheel raise the limit of an F-250?",
+      "content": "<p>For a 2027 diesel with package 535, yes in seven of ten bodies, but not in the three with the highest ball-hitch rating. Without the package the fifth-wheel rating of the diesel is lower in every body. A regular cab 4x2 diesel with package 535 goes from 18,200 pounds on a ball to 22,100 with a fifth wheel, 3,900 more. A Crew Cab 4x4 goes down, from 22,000 to 20,400.</p>\n<p>The reason is the weight on the truck. Ford plans with 10% of the trailer on a ball hitch and 15% on a fifth-wheel pin. A 15,000-pound trailer puts 1,500 pounds on the ball but 2,250 on the pin.</p>\n<div class=\"scroll\"><table><thead><tr><th>2027 Crew Cab 4x4, 6.75-ft box</th><th>Rating</th><th>Weight on the truck</th><th>Maximum payload</th><th>Left for people and cargo</th></tr></thead><tbody><tr><td>Diesel with 535, ball hitch</td><td>22,000 lb</td><td>2,200 lb</td><td>3,669 lb</td><td>1,469 lb</td></tr><tr><td>Diesel with 535, fifth wheel</td><td>20,400 lb</td><td>3,060 lb</td><td>3,669 lb</td><td>609 lb</td></tr><tr><td>Diesel without 535, fifth wheel</td><td>14,200 lb</td><td>2,130 lb</td><td>2,731 lb</td><td>601 lb</td></tr><tr><td>7.3L gas 4.30, fifth wheel</td><td>18,900 lb</td><td>2,835 lb</td><td>3,502 lb</td><td>667 lb</td></tr></tbody></table></div>\n<p>Look at the last column (our arithmetic with Ford's maximum payloads). At the full fifth-wheel rating each of these trucks keeps between 601 and 667 pounds of payload for people, hitch and cargo. Options reduce payload further, and the fifth-wheel hitch itself sits in the bed. Four adults and some tools can use that up. They also lower the tow rating, because Ford counts only two people at 150 pounds.</p>\n<p>You can turn the sum around to shop for a trailer. Take a door sticker of 3,300 pounds and subtract 600 for people and cargo. The 2,700 pounds that remain, divided by 15%, allow a fifth wheel of about 18,000 pounds loaded, well under the 20,100 that the tow rating allows with that load. On a ball hitch the tow rating gives way first, at 21,700 pounds. <a href=\"/ford-ranger-towing-capacity/\">A Ranger shows the same squeeze</a> at a third of the weight.</p>"
+    },
+    {
+      "heading": "Why is there no official MPG for the F-250?",
+      "content": "<p>It is too heavy for the rule. The EPA and DOE site lists pickup trucks with a GVWR over 8,500 pounds and an interior bed of 72 inches or more as exempt from fuel economy testing, and it names the Ford F-250 as an example.</p>\n<p>A 2027 F-250 starts at a GVWR of about 10,000 pounds, and its shorter box is 6.75 feet, or 81 inches. So there is no window sticker number, and any MPG figure you read for it does not come from a federal label.</p>\n<p>Measure yours instead. Fill the tank, tow for a day, fill it again and divide the miles by the gallons. Do it once with the trailer and once without, and keep the speed steady, since <a href=\"/best-driving-speed-for-fuel-economy-in-pickup-trucks/\">speed changes a pickup's fuel use</a>. Then put the result into the tool for a trip cost.</p>\n{{product:performance-tool-w1498-warning-triangles}}"
+    },
+    {
+      "heading": "How much did older F-250 trucks tow?",
+      "content": "<p>Much less, above all on a ball hitch. In 2008 both the gas V10 and the diesel stopped at 12,500 pounds. The top rating has grown by 9,500 pounds since then.</p>\n<div class=\"scroll\"><table><thead><tr><th>Model year</th><th>Best gas rating</th><th>Best diesel rating</th></tr></thead><tbody><tr><td>2008</td><td>12,500 lb</td><td>12,500 lb</td></tr><tr><td>2011</td><td>12,500 lb</td><td>14,000 lb</td></tr><tr><td>2020</td><td>15,000 lb</td><td>20,000 lb</td></tr><tr><td>2023 to 2027</td><td>18,200 lb</td><td>22,000 lb</td></tr></tbody></table></div>\n<p>These are the best F-250 lines with single rear wheels in the Ford guide of each year. The big steps came between the 2011 and 2020 guides and again by 2023. If you shop for a used truck, get the guide for that exact year and match the axle ratio on the door label. On a ball hitch a 2020 diesel was rated anywhere from 14,000 to 20,000 pounds, depending on cab, box, tow package and whether the hitch spreads the weight.</p>"
+    },
+    {
+      "heading": "How did we build these numbers?",
+      "content": "<p>We typed the F-250 tables from Ford's 2027 guide and from the 2026 Super Duty guide, revised November 24, 2025, and checked them against the file text and the printed page. The count of 62 covers every ball-hitch rating in the 2027 F-250 table, including lines that repeat for two axles. It counts table lines, not trucks sold.</p>\n<p>Empty weight and payload come from Ford's Super Duty specification page and the 2026 specification sheet. We paired the 20,400-pound line with the 11,100-pound GVWR that Ford ties to its tow package. Ratings follow SAE J2807 and include a 150-pound driver and passenger. Fuel prices are AAA averages of December 31, 2026. Your own door label and owner's manual come before all of it.</p>"
+    }
+  ],
+  "infographic": {
+    "src": "/assets/images/ford-f250-towing-capacity-infographic.webp",
+    "width": 1200,
+    "height": 2883,
+    "alt": "Infographic: Ford F-250 towing capacity. 16 of 62 ball-hitch ratings in the 2027 table are above 18,200 pounds, all diesels with package 535. Crew Cab 4x4 22,000, Regular Cab 4x4 20,000, Crew Cab 4x2 19,500, Regular Cab 4x2 18,200. Fifth wheel on the Crew Cab 4x4: 20,400 with 609 pounds of payload left. Diesel costs 46% more per gallon.",
+    "caption": "Who reaches the top F-250 rating, what a fifth wheel changes and how ratings grew since 2008."
+  },
+  "faqs": [
+    {
+      "question": "What is the towing capacity of a 2026 F-250 with the 6.8L gas engine?",
+      "answer": "Ford rates the 6.8L at 13,800 to 14,800 pounds with the 3.73 axle and at 16,300 to 17,300 pounds with the 4.30 axle, on a ball hitch. The axle alone is worth about 2,500 pounds. Ford's 2027 table no longer lists this engine for the F-250."
+    },
+    {
+      "question": "Does altitude reduce F-250 towing capacity?",
+      "answer": "Ford advises cutting the combined weight by 2% for every 1,000 feet of elevation. At 7,000 feet the 26,000-pound limit of a gas truck becomes 22,360. For a Crew Cab 4x4 with two people, that leaves about 15,620 pounds of trailer instead of 18,200."
+    },
+    {
+      "question": "How can I find the axle ratio of my F-250?",
+      "answer": "Read the Safety Compliance Certification Label on the driver's door frame. Under the bar code you find the word AXLE and a two-digit code. Ford lists 31 or 3H for 3.31, 35, 3K or 3J for 3.55, 37, 3L or 3E for 3.73, and 4L or 4M for 4.30."
+    },
+    {
+      "question": "Is the F-250 Tremor weaker for towing?",
+      "answer": "On a ball hitch, yes, if you compare it with package 535. The diesel Tremor is rated at 18,200 pounds and its receiver is limited to 1,820 pounds on the tongue. A Crew Cab 4x4 diesel with package 535 reaches 22,000 pounds."
+    },
+    {
+      "question": "How big can the trailer be in front?",
+      "answer": "Ford limits the frontal area to 60 square feet for ball-hitch trailers and 75 square feet for fifth-wheel and gooseneck trailers behind an F-250. Multiply width by height in feet for a rough flat-front estimate. Above the limit, Ford says performance may drop significantly."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ford: 2027 RV and Trailer Towing Guide (PDF)",
+      "url": "https://www.ford.com/content/dam/brand_ford/en_us/brand/towing/pdf/2027-Ford-RV-and-Trailer-Towing-Guide.pdf"
+    },
+    {
+      "name": "Ford: 2026 Super Duty Pickup Towing Guide (PDF)",
+      "url": "https://www.ford.com/content/dam/brand_ford/en_us/brand/towing/pdf/2026-Ford-Super-Duty-Pickup-Towing-Guide_v3.pdf"
+    },
+    {
+      "name": "Ford: Super Duty specifications",
+      "url": "https://www.ford.com/trucks/super-duty/specifications/view-all/"
+    },
+    {
+      "name": "Ford: 2026 Super Duty technical specifications (PDF)",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/specs/2026_Super_Duty_Pickups_Technical_Specifications_FINAL.pdf"
+    },
+    {
+      "name": "EPA and DOE: which vehicles are tested",
+      "url": "https://www.fueleconomy.gov/feg/which_tested.shtml"
+    },
+    {
+      "name": "Ford: 2025 RV and Trailer Towing Guide (PDF)",
+      "url": "https://www.ford.com/content/dam/brand_ford/en_us/brand/towing/pdf/2025-Ford-RV-and-Trailer-Towing-Guide-v5.pdf"
+    },
+    {
+      "name": "Ford: 2024 RV and Trailer Towing Guide (PDF)",
+      "url": "https://www.ford.com/content/dam/brand_ford/en_us/brand/towing/pdf/2024-Ford-RV-and-Trailer-Towing-Guide-v3.pdf"
+    },
+    {
+      "name": "Ford: 2023 RV and Trailer Towing Guide (PDF)",
+      "url": "https://www.ford.com/content/dam/brand_ford/en_us/brand/towing/pdf/2023-Ford-RV-and-Trailer-Towing-Guide.pdf"
+    },
+    {
+      "name": "Ford: 2020 RV and Trailer Towing Guide (PDF)",
+      "url": "https://content.fordpro.com/content/dam/fordpro/us/en-us/pdf/towing-guides/2020_Ford_RVandTrailerTowingGuide_r6_Aug8.pdf"
+    },
+    {
+      "name": "Ford: 2011 RV and Trailer Towing Guide (PDF)",
+      "url": "https://content.fordpro.com/content/dam/fordpro/us/en-us/pdf/towing-guides/Ford_Linc_11RVTTowGuide.pdf"
+    },
+    {
+      "name": "Ford: 2008 RV and Trailer Towing Guide (PDF)",
+      "url": "https://content.fordpro.com/content/dam/fordpro/us/en-us/pdf/towing-guides/Ford_Linc_08RVTTowGuide.pdf"
+    },
+    {
+      "name": "Get Eco Driver arithmetic"
+    }
+  ]
+}
